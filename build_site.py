@@ -12,6 +12,17 @@ from urllib.parse import quote
 KOFI_URL = "https://ko-fi.com/M1W32BNCA0"
 SITE_TITLE = "Mindmaps for the FRCA"
 SITE_URL = "https://mindmaps-for-the-frca.onrender.com"
+GOATCOUNTER = "https://frcamindmaps.goatcounter.com/count"
+# Page views plus click events (PDF/ZIP downloads, sources, Ko-fi, issue reports). No cookies.
+GC_HEAD = (f'<script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>'
+           """<script>function gcEvent(p,t){try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:p,title:t||p,event:true})}catch(e){}}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'',f=h.split('/').pop();
+if(/\\.pdf$/.test(h))gcEvent('pdf/'+f.replace(/\\.pdf$/,''),'PDF download');
+else if(/\\.zip$/.test(h))gcEvent('zip/'+f.replace(/\\.zip$/,''),'Section ZIP download');
+else if(h.indexOf('ko-fi.com')>-1)gcEvent('kofi','Ko-fi click');
+else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+(cd?cd.dataset.s:(location.pathname.split('/').pop().replace(/\\.html$/,'')||'home')),'Report an issue')};
+else if(/doi\\.org|npeu\\.ox\\.ac\\.uk/.test(h))gcEvent('source/'+h.replace(/^https?:\\/\\//,'').slice(0,80),'Original source');
+else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</script>""")
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 JSON_DIR, PDF_DIR, OUT = (os.path.join(ROOT, d) for d in ("mindmaps_json", "mindmaps_pdf", "site"))
@@ -241,7 +252,8 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 JS = r"""
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
 cards.forEach(c=>c._q=c.dataset.q);let idx=null;
-function loadIdx(){if(idx)return;idx=fetch('assets/search.json').then(r=>r.json()).then(d=>{cards.forEach(c=>c._q=c.dataset.q+' '+(d[c.dataset.s]||''));if(q.value.trim())filter()}).catch(()=>{idx=null})}
+let idxReady=false,gcT;
+function loadIdx(){if(idx)return;idx=fetch('assets/search.json').then(r=>r.json()).then(d=>{idxReady=true;cards.forEach(c=>c._q=c.dataset.q+' '+(d[c.dataset.s]||''));if(q.value.trim())filter()}).catch(()=>{idx=null})}
 q.addEventListener('focus',loadIdx);
 const RK='frca-revised-v1',hideRev=document.getElementById('hideRev');
 function getRev(){try{return new Set(JSON.parse(localStorage.getItem(RK)||'[]'))}catch(e){return new Set()}}
@@ -264,7 +276,8 @@ function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).fi
  document.querySelectorAll('section.sec').forEach(s=>{const n=s.querySelectorAll('.card:not(.hidden)').length;total+=n;
   s.classList.toggle('hidden',!n);s.querySelector('.count').textContent=n+(n===1?' map':' maps');
   const l=document.querySelector('.toc a[href="#'+s.id+'"]');if(l){l.parentElement.classList.toggle('hidden',!n);l.querySelector('.n').textContent=n}});
- empty.classList.toggle('hidden',total>0);empty.textContent=hr&&!t.length?'Everything here is revised. Untick “Hide revised” to see them again.':'No mindmaps match your search.'}
+ empty.classList.toggle('hidden',total>0);clearTimeout(gcT);
+ if(t.length&&!total&&idxReady){const term=q.value.trim().toLowerCase().slice(0,60);gcT=setTimeout(()=>gcEvent('search-none/'+term,'Search with no results'),2000)}empty.textContent=hr&&!t.length?'Everything here is revised. Untick “Hide revised” to see them again.':'No mindmaps match your search.'}
 q.addEventListener('input',filter);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'){q.value='';filter()}});
 const links=[...document.querySelectorAll('.toc a')];
@@ -281,7 +294,8 @@ DISCLAIMER = ("An independent revision resource. Not affiliated with or endorsed
 MAIL_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.3 18.4 7H5.6Z"/></svg>'
 MAILTO = (f'<a class="mail" href="mailto:{REPORT_EMAIL}?subject=Mindmaps%20for%20the%20FRCA%20-%20issue">'
           f'{MAIL_ICON}{REPORT_EMAIL}</a>')
-FOOTER = f'{html.escape(DISCLAIMER)} Report issues to {MAILTO}.'
+FOOTER = (f'{html.escape(DISCLAIMER)} Report issues to {MAILTO}. Anonymous visit counts via '
+          f'<a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>; no cookies.')
 WARN_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2Zm0 4.2L19.5 19h-15L12 6.2ZM11 10v5h2v-5h-2Zm0 6v2h2v-2h-2Z"/></svg>'
 BOOK_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a.5.5 0 0 0 0 1H20v3H6.5A2.5 2.5 0 0 1 4 19.5v-15ZM6.5 4a.5.5 0 0 0-.5.5v12.55c.16-.03.33-.05.5-.05H18V4H6.5Z"/></svg>'
 WARN_P = (f'<p class="warn">{WARN_ICON}<span><strong>Not verified.</strong> These mindmaps have not been '
@@ -318,6 +332,7 @@ def head(title, desc, base="", path=""):
 <meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/{path}"><link rel="canonical" href="{SITE_URL}/{path}">
 <script>try{{const t=localStorage.getItem("frca-theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <meta name="theme-color" content="#f7f4ef" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e1420" media="(prefers-color-scheme: dark)">
+{GC_HEAD}
 <link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css"></head>"""
 
 
