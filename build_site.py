@@ -200,12 +200,13 @@ MAILTO = (f'<a class="mail" href="mailto:{REPORT_EMAIL}?subject=Mindmaps%20for%2
 FOOTER = f'{html.escape(DISCLAIMER)} Report issues to {MAILTO}.'
 WARN_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2Zm0 4.2L19.5 19h-15L12 6.2ZM11 10v5h2v-5h-2Zm0 6v2h2v-2h-2Z"/></svg>'
 BOOK_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a.5.5 0 0 0 0 1H20v3H6.5A2.5 2.5 0 0 1 4 19.5v-15ZM6.5 4a.5.5 0 0 0-.5.5v12.55c.16-.03.33-.05.5-.05H18V4H6.5Z"/></svg>'
-NOTICE = (f'<div class="notice"><p class="warn">{WARN_ICON}<span><strong>Not verified.</strong> These mindmaps have not been '
+WARN_P = (f'<p class="warn">{WARN_ICON}<span><strong>Not verified.</strong> These mindmaps have not been '
           f'checked or peer reviewed and may contain errors. Spotted a problem? Email '
-          f'{MAILTO}.</span></p>'
-          f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Most mindmaps are drawn from BJA Education '
+          f'{MAILTO}.</span></p>')
+READ_P = (f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Most mindmaps are drawn from BJA Education '
           f'articles. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
-          f'MCQs and CPD, and support the authors who wrote them.</span></p></div>')
+          f'MCQs and CPD, and support the authors who wrote them.</span></p>')
+NOTICE = f'<div class="notice">{WARN_P}{READ_P}</div>'
 
 MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="mission-h">About this project</h2>'
            f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site has been rebuilt '
@@ -384,7 +385,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
-{NOTICE}</main><p class="fineprint">{FOOTER}</p></body></html>"""
+<div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p></body></html>"""
 
 
 def main():
