@@ -363,7 +363,7 @@ def card(m):
     return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}">'
             f'<button class="rv" type="button" aria-pressed="false" title="Mark as revised" aria-label="Mark {e(m["title"])} as revised">{CHECK_ICON}</button>'
             f'<a class="map" href="m/{m["slug"]}.html">'
-            f'{e(m["title"])}</a><span class="tag">{e(m["tagline"])}</span>'
+            f'{e(m["title"])}</a> <span class="tag">{e(m["tagline"])}</span> '
             f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span><span class="links">'
             f'<a href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener" title="Open the A4 PDF">PDF</a>{src}'
             f'<a class="rep" href="{e(report_href(m))}" title="Report an issue with this map" aria-label="Report an issue with {e(m["title"])}">{MAIL_ICON}</a>'
@@ -560,14 +560,14 @@ def build_map_pages(maps):
         if prev or nxt:
             pn = '<nav class="pn" aria-label="More in this section">'
             if prev:
-                pn += f'<a href="{prev["slug"]}.html"><small>← Previous</small><b>{e(prev["title"])}</b></a>'
+                pn += f'<a href="{prev["slug"]}.html"><small>← Previous</small> <b>{e(prev["title"])}</b></a>'
             if nxt:
-                pn += f'<a class="nx" href="{nxt["slug"]}.html"><small>Next →</small><b>{e(nxt["title"])}</b></a>'
+                pn += f'<a class="nx" href="{nxt["slug"]}.html"><small>Next →</small> <b>{e(nxt["title"])}</b></a>'
             pn += "</nav>"
         rl = ""
         if rel.get(m["slug"]):
             rl = ('<section class="rel"><h2>Related mindmaps</h2><ul>' + "".join(
-                f'<li><a href="{r["slug"]}.html"><b>{e(r["title"])}</b><small>{e(secinfo.get(r["sec"], secinfo["OT"])[0])}</small></a></li>'
+                f'<li><a href="{r["slug"]}.html"><b>{e(r["title"])}</b> <small>{e(secinfo.get(r["sec"], secinfo["OT"])[0])}</small></a></li>'
                 for r in rel[m["slug"]]) + "</ul></section>")
         centre = d.get("centre", [m["title"], ""])
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
