@@ -18,7 +18,7 @@ const card = (s) => `<div class="card"><h3>${esc(s.h)}</h3>${list(s.items)}</div
 
 function pageHtml(m) {
   const [c1, c2] = Array.isArray(m.centre) ? m.centre : [m.centre || m.title, ""];
-  const doi = m.doi ? ` <a href="https://doi.org/${esc(m.doi)}">https://doi.org/${esc(m.doi)}</a>` : "";
+  const doi = m.doi ? ` <a href="https://doi.org/${esc(m.doi)}">https://doi.org/${esc(m.doi)}</a>` : m.url ? ` <a href="${esc(m.url)}">${esc(m.url)}</a>` : "";
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   @page { size: 297mm 210mm; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }

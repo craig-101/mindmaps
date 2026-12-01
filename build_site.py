@@ -48,6 +48,8 @@ SECTIONS = [
       "U": "Ultrasound & echocardiography", "D": "Decision-making, scoring & organ donation"}),
     ("RS", "Resuscitation, Trauma & Transfer", "Resuscitation guidelines, major trauma, prehospital care and transfer.", {}),
     ("GL", "Global Health & Environmental Medicine", "Tropical medicine, low-resource settings, altitude, diving and sustainability.", {}),
+    ("NA", "National Audits & Reports", "RCoA National Audit Projects and the latest MBRRACE-UK maternal deaths report.",
+     {"N": "National Audit Projects (NAPs)", "M": "MBRRACE-UK maternal reports"}),
     ("PR", "Professional Practice", "Safety and quality, human factors, education, ethics and law.",
      {"S": "Safety, quality & human factors", "E": "Education & training", "L": "Ethics, law & wellbeing"}),
 ]
@@ -199,8 +201,8 @@ BOOK_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
 NOTICE = (f'<div class="notice"><p class="warn">{WARN_ICON}<span><strong>Not verified.</strong> These mindmaps have not been '
           f'checked or peer reviewed and may contain errors. Spotted a problem? Email '
           f'{MAILTO}.</span></p>'
-          f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Every mindmap is drawn from a BJA Education '
-          f'article. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
+          f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Most mindmaps are drawn from BJA Education '
+          f'articles. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
           f'MCQs and CPD, and support the authors who wrote them.</span></p></div>')
 
 e = lambda s: html.escape(str(s), quote=True)
@@ -224,16 +226,16 @@ def load_maps():
     for f in sorted(os.listdir(JSON_DIR)):
         if not f.endswith(".json"):
             continue
-        m = re.search(r"\((PMC\d+)\)", f)
+        m = re.search(r"\((PMC\d+|[A-Z][A-Z0-9-]+)\)\.json$", f)
         pdf = os.path.join(PDF_DIR, f[:-5] + ".pdf")
         if not m or not os.path.exists(pdf):
-            print("skip (no PMC id or PDF):", f)
+            print("skip (no id or PDF):", f)
             continue
         d = json.load(open(os.path.join(JSON_DIR, f)))
         pmc = m.group(1)
         sec = sections.get(pmc, ["OT"])
-        maps.append(dict(pmc=pmc, title=d["title"], tagline=d.get("tagline", ""), doi=d.get("doi", ""),
-                         citation=d.get("citation", ""), year=f[:4], pdf=pdf, slug=slug(d["title"], pmc),
+        maps.append(dict(pmc=pmc, title=d["title"], tagline=d.get("tagline", ""), doi=d.get("doi", ""), url=d.get("url", ""),
+                         source=d.get("source", "BJA Education"), citation=d.get("citation", ""), year=f[:4], pdf=pdf, slug=slug(d["title"], pmc),
                          sec=sec[0], sub=sec[1] if len(sec) > 1 else ""))
     return maps
 
@@ -254,11 +256,12 @@ def copy_pdfs(maps):
 
 def card(m):
     q = e(f"{m['title']} {m['tagline']} {m['year']}".lower())
-    src = (f'<a class="src" href="https://doi.org/{e(m["doi"])}" target="_blank" rel="noopener" '
-           f'title="{e(m["citation"])}">Source article ↗</a>') if m["doi"] else ""
+    link = f'https://doi.org/{m["doi"]}' if m["doi"] else m["url"]
+    src = (f'<a class="src" href="{e(link)}" target="_blank" rel="noopener" '
+           f'title="{e(m["citation"])}">Source ↗</a>') if link else ""
     return (f'<li class="card" data-q="{q}"><a class="map" href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener">'
             f'{e(m["title"])}</a><span class="tag">{e(m["tagline"])}</span>'
-            f'<div class="meta"><span>BJA Education · {m["year"]}</span>{src}</div></li>')
+            f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span>{src}</div></li>')
 
 
 def sort_key(m):
@@ -346,7 +349,7 @@ def build_maps_page(maps):
 <a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p>{NOTICE}</div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p>{NOTICE}</div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
 <div id="mm"><svg id="mmsvg" role="application" aria-label="Mindmap of all mindmaps"></svg>
@@ -358,15 +361,15 @@ def build_maps_page(maps):
 
 
 def build_landing(n_maps, n_secs, years):
-    return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles for FRCA revision, organised by the RCoA syllabus.") + f"""
+    return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.") + f"""
 <body class="landing"><main class="hero">
 <img class="logo" src="assets/logo.svg" alt="{SITE_TITLE} logo">
 <h1>Mindmaps <em>for the</em> FRCA</h1>
-<p class="lede">One-page visual summaries of BJA Education articles, arranged by the RCoA syllabus. Built for revision on the go.</p>
+<p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a></p>
-<ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>BJA Education</li></ul>
+<ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {NOTICE}</main><p class="fineprint">{FOOTER}</p></body></html>"""
 
 
