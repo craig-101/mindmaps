@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mindmaps-for-the-frca
+    runtime: static
+    buildCommand: echo "Site is prebuilt by build_site.py"
+    staticPublishPath: ./site
+    headers:
+      - path: /downloads/*
+        name: Content-Disposition
+        value: attachment
