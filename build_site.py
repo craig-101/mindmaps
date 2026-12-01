@@ -156,6 +156,12 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 .mm-hint{transition:opacity .4s}.mm-hint.gone{opacity:0;pointer-events:none}
 .dl{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.22rem .7rem;white-space:nowrap;align-self:center}
 .dl:hover{background:var(--teal);color:#fff}
+.notice{margin:1.4rem 0 0;display:grid;gap:.6rem;text-align:left;max-width:640px;font-size:.93rem}
+.notice p{margin:0;display:flex;gap:.7rem;align-items:flex-start;padding:.8rem 1rem;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.notice svg{flex:0 0 auto;margin-top:.1rem}.notice a{font-weight:600;color:var(--ink)}
+.notice .warn{border-left:4px solid var(--gold)}.notice .warn svg{color:var(--gold)}
+.notice .read{border-left:4px solid var(--teal)}.notice .read svg{color:var(--teal)}
+.hero .notice{margin-top:2.4rem}
 .alt{margin:1.2rem 0 0;color:var(--muted)}.alt a{color:var(--ink);font-weight:600}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
 """
@@ -176,9 +182,20 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.
 document.querySelectorAll('section.sec').forEach(s=>io.observe(s));
 """
 
+REPORT_EMAIL = "c_johnstone@hotmail.co.uk"
+BJAED_URL = "https://www.bjaed.org"
 DISCLAIMER = ("An independent revision resource. Not affiliated with or endorsed by the Royal College of Anaesthetists "
-              "or BJA Education. Each mindmap summarises a published BJA Education article; always check the original "
-              "source and current guidance before applying anything in clinical practice.")
+              "or BJA Education. The content has not been verified and may contain errors. Each mindmap summarises a "
+              "published BJA Education article; always check the original source and current guidance before applying "
+              f"anything in clinical practice. Report issues to {REPORT_EMAIL}.")
+WARN_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2Zm0 4.2L19.5 19h-15L12 6.2ZM11 10v5h2v-5h-2Zm0 6v2h2v-2h-2Z"/></svg>'
+BOOK_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a.5.5 0 0 0 0 1H20v3H6.5A2.5 2.5 0 0 1 4 19.5v-15ZM6.5 4a.5.5 0 0 0-.5.5v12.55c.16-.03.33-.05.5-.05H18V4H6.5Z"/></svg>'
+NOTICE = (f'<div class="notice"><p class="warn">{WARN_ICON}<span><strong>Not verified.</strong> These mindmaps have not been '
+          f'checked or peer reviewed and may contain errors. Spotted a problem? Email '
+          f'<a href="mailto:{REPORT_EMAIL}?subject=Mindmaps%20for%20the%20FRCA%20-%20issue">{REPORT_EMAIL}</a>.</span></p>'
+          f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Every mindmap is drawn from a BJA Education '
+          f'article. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
+          f'MCQs and CPD, and support the authors who wrote them.</span></p></div>')
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -323,7 +340,7 @@ def build_maps_page(maps):
 <a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p>{NOTICE}</div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{e(DISCLAIMER)}</footer>
 <div id="mm"><svg id="mmsvg" role="application" aria-label="Mindmap of all mindmaps"></svg>
@@ -344,7 +361,7 @@ def build_landing(n_maps, n_secs, years):
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>BJA Education</li></ul>
-</main><p class="fineprint">{e(DISCLAIMER)}</p></body></html>"""
+{NOTICE}</main><p class="fineprint">{e(DISCLAIMER)}</p></body></html>"""
 
 
 def main():

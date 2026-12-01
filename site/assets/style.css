@@ -84,5 +84,11 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 .mm-hint{transition:opacity .4s}.mm-hint.gone{opacity:0;pointer-events:none}
 .dl{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.22rem .7rem;white-space:nowrap;align-self:center}
 .dl:hover{background:var(--teal);color:#fff}
+.notice{margin:1.4rem 0 0;display:grid;gap:.6rem;text-align:left;max-width:640px;font-size:.93rem}
+.notice p{margin:0;display:flex;gap:.7rem;align-items:flex-start;padding:.8rem 1rem;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.notice svg{flex:0 0 auto;margin-top:.1rem}.notice a{font-weight:600;color:var(--ink)}
+.notice .warn{border-left:4px solid var(--gold)}.notice .warn svg{color:var(--gold)}
+.notice .read{border-left:4px solid var(--teal)}.notice .read svg{color:var(--teal)}
+.hero .notice{margin-top:2.4rem}
 .alt{margin:1.2rem 0 0;color:var(--muted)}.alt a{color:var(--ink);font-weight:600}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
