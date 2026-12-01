@@ -200,6 +200,33 @@ section.sec{margin-bottom:2.6rem}
 .rel a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 .rel a:hover{border-color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.08)}.rel b{display:block;font-weight:650;line-height:1.3;font-size:.93rem}
 .rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
+.page.wide{max-width:1320px}
+.intro a{color:var(--ink);font-weight:600}
+.dtools{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin:0 0 1.2rem;position:sticky;top:62px;z-index:5;background:var(--glass);backdrop-filter:blur(8px);padding:.6rem 0}
+.dtools .search{flex:1 1 220px;max-width:340px;margin-left:0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.4rem .85rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
+.chips button span{color:var(--muted);font-weight:500;margin-left:.15rem}
+.chips button[aria-pressed="true"]{background:var(--pri-bg);color:var(--pri-fg);border-color:var(--pri-bg)}.chips button[aria-pressed="true"] span{color:inherit;opacity:.75}
+.dcount{color:var(--muted);font-size:.88rem;margin-left:auto}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.dg{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.dg:hover{box-shadow:0 8px 20px rgba(20,33,61,.12);transform:translateY(-2px)}
+.dg a{display:block;background:#fff;aspect-ratio:4/3;padding:.6rem;cursor:zoom-in;overflow:hidden}
+.dg img{display:block;width:100%;height:100%;object-fit:contain}
+@media (max-width:560px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.dg a{padding:.35rem}.dg figcaption{font-size:.8rem;padding:.45rem .55rem .55rem}.dg figcaption small{font-size:.66rem}}
+.dg figcaption{padding:.6rem .8rem .7rem;font-weight:600;font-size:.9rem;line-height:1.35;border-top:1px solid var(--line)}
+.dg figcaption small{display:block;color:var(--teal);font-weight:600;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;margin-top:.25rem}
+#lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+#lb::backdrop{background:rgba(8,12,20,.88)}
+#lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3.5rem 4.5rem 3.5rem}
+#lb img{max-width:100%;max-height:calc(100vh - 9rem);background:#fff;border-radius:8px;padding:.8rem;object-fit:contain}
+#lb figcaption{color:#fff;font-weight:600;margin-top:.8rem;text-align:center}
+#lb button{position:fixed;border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:50%;width:48px;height:48px;font-size:1.8rem;line-height:1;cursor:pointer}
+#lb button:hover{background:rgba(255,255,255,.28)}#lb button:focus-visible{outline:3px solid var(--teal)}
+#lb .x{top:1rem;right:1rem}#lb .pv{left:1rem;top:50%;transform:translateY(-50%)}#lb .nx{right:1rem;top:50%;transform:translateY(-50%)}
+#lb a.full{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);color:#cfd6e4;font-size:.88rem}
+@media (max-width:760px){#lb figure{padding:3.5rem .6rem 4rem}#lb .pv,#lb .nx{top:auto;bottom:.8rem;transform:none}.dtools{top:56px}.dcount{width:100%;margin-left:0}}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pn a{text-decoration:none;max-width:48%}.pn a:hover b{text-decoration:underline}.pn small{display:block;color:var(--muted)}.pn .nx{text-align:right;margin-left:auto}
 @media (max-width:760px){.halves,.boxes{grid-template-columns:1fr}.topbar .nav>a.all span{display:none}}
@@ -498,7 +525,7 @@ def build_maps_page(maps):
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -644,11 +671,82 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    urls = ["", "maps.html"] + [f"m/{m['slug']}.html" for m in seq]
+    urls = ["", "maps.html", "diagrams.html"] + [f"m/{m['slug']}.html" for m in seq]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+
+
+DIAG_JS = r"""
+(()=>{const figs=[...document.querySelectorAll('.dg')],q=document.getElementById('dq'),chips=[...document.querySelectorAll('.chips button')],cnt=document.getElementById('dcount');
+let cat='All';
+function filt(){const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+ figs.forEach(f=>{const ok=(cat==='All'||f.dataset.c===cat)&&t.every(w=>f.dataset.q.includes(w));f.hidden=!ok;n+=ok});cnt.textContent=n+(n===1?' diagram':' diagrams')}
+chips.forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.c;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));filt()}));
+q.addEventListener('input',filt);
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption'),lo=lb.querySelector('a.full');let cur=-1;
+function vis(){return figs.filter(f=>!f.hidden)}
+function show(f){const v=vis();cur=v.indexOf(f);const a=f.querySelector('a');li.src=a.getAttribute('href');li.alt=f.dataset.t;
+ lc.textContent=f.dataset.t+' · '+f.dataset.c;lo.href=a.getAttribute('href');if(!lb.open)lb.showModal();if(window.gcEvent)gcEvent('diagram/'+f.dataset.id,'Diagram opened')}
+function step(d){const v=vis();if(!v.length)return;show(v[(cur+d+v.length)%v.length])}
+figs.forEach(f=>f.querySelector('a').addEventListener('click',e=>{e.preventDefault();show(f)}));
+lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.querySelector('.pv').addEventListener('click',()=>step(-1));lb.querySelector('.nx').addEventListener('click',()=>step(1));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null});
+filt()})();
+"""
+
+
+def build_diagrams_page():
+    items = json.load(open(os.path.join(ROOT, "site_diagrams.json")))
+    src = os.path.join(ROOT, "diagrams")
+    dest = os.path.join(OUT, "diagrams")
+    os.makedirs(dest, exist_ok=True)
+    keep = set()
+    for i, _t, _c in items:
+        keep.add(i + ".png")
+        a, b = os.path.join(src, i + ".png"), os.path.join(dest, i + ".png")
+        if not os.path.exists(b) or os.path.getmtime(b) < os.path.getmtime(a):
+            shutil.copy2(a, b)
+    for f in os.listdir(dest):
+        if f not in keep:
+            os.remove(os.path.join(dest, f))
+    pdf_src = os.path.join(src, "must-know-diagrams.pdf")
+    pdf_dst = os.path.join(OUT, "downloads", "must-know-diagrams.pdf")
+    if not os.path.exists(pdf_dst) or os.path.getmtime(pdf_dst) < os.path.getmtime(pdf_src):
+        shutil.copy2(pdf_src, pdf_dst)
+    cats = ["All"] + sorted({c for _i, _t, c in items})
+    chips = "".join(f'<button type="button" data-c="{e(c)}" aria-pressed="{str(c == "All").lower()}">{e(c)}'
+                    f'{"" if c == "All" else f" <span>{sum(1 for x in items if x[2] == c)}</span>"}</button>' for c in cats)
+    figs = "".join(
+        f'<figure class="dg" data-id="{i}" data-c="{e(c)}" data-t="{e(t)}" data-q="{e((t + " " + c).lower())}">'
+        f'<a href="diagrams/{i}.png"><img src="diagrams/{i}.png" alt="{e(t)}" loading="lazy" decoding="async"></a>'
+        f'<figcaption>{e(t)} <small>{e(c)}</small></figcaption></figure>'
+        for i, t, c in sorted(items, key=lambda x: (x[2], x[1].lower())))
+    search_icon = ('<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" '
+                   'd="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>')
+    pdf_mb = mb(os.path.getsize(pdf_dst))
+    return head(f"Must-know diagrams · {SITE_TITLE}",
+                f"{len(items)} must-know FRCA diagrams and graphs: anatomy, physiology, pharmacology, physics and clinical measurement.",
+                "", "diagrams.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div class="intro"><h1>Must-know diagrams</h1>
+<p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them.</p>
+<div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a></div></div>
+<div class="dtools"><div class="chips" role="group" aria-label="Filter by subject">{chips}</div>
+<label class="search">{search_icon}<input id="dq" type="search" aria-label="Search diagrams" placeholder="Search diagrams…" autocomplete="off"></label>
+<span id="dcount" class="dcount" aria-live="polite"></span></div>
+<div class="dgrid">{figs}</div></main>
+<dialog id="lb" aria-label="Diagram viewer"><button class="x" type="button" aria-label="Close">×</button>
+<button class="pv" type="button" aria-label="Previous diagram">‹</button><button class="nx" type="button" aria-label="Next diagram">›</button>
+<figure><img alt=""><figcaption></figcaption></figure><a class="full" href="#" target="_blank" rel="noopener">Open full size ↗</a></dialog>
+<footer class="site">{FOOTER}</footer><script>{DIAG_JS}</script>{THEME_JS}</body></html>"""
 
 
 def build_landing(n_maps, n_secs, years):
@@ -659,7 +757,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a></p>
+<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
@@ -674,6 +772,7 @@ def main():
     copy_pdfs(maps)
     page, n_secs = build_maps_page(maps)
     build_map_pages(maps)
+    open(os.path.join(OUT, "diagrams.html"), "w").write(build_diagrams_page())
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "maps.html"), "w").write(page)
