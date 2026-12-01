@@ -103,7 +103,7 @@
         const t = text(g, n.label, { x: left + 14, y: n.y + 4.5, fill: n.color, "font-size": st.fs, "font-weight": st.fw });
         const c = el("tspan", { fill: "#8a8f98", "font-weight": 600, "font-size": 12, dx: 8 }, t); c.textContent = words.length ? countMatches(n) : n.children.length;
       } else {
-        const a = el("a", { href: n.url, target: "_blank", rel: "noopener", class: "mm-leaf" }, nodes);
+        const a = el("a", { href: n.url, class: "mm-leaf" }, nodes);
         el("title", {}, a).textContent = n.label + (n.tag ? " — " + n.tag : "");
         const cx = n.x + n.side * 5;
         el("rect", { x: left - 4, y: n.y - 11, width: n.w + 8, height: 22, rx: 6, class: "hit" }, a);

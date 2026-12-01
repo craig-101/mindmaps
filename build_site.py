@@ -7,9 +7,11 @@ Output: site/index.html (landing), site/maps.html (master index), site/assets/*,
 Re-run after adding mindmaps; anything not in site_sections.json is listed under "Other".
 """
 import hashlib, html, json, os, re, shutil, zipfile
+from urllib.parse import quote
 
 KOFI_URL = "https://ko-fi.com/M1W32BNCA0"
 SITE_TITLE = "Mindmaps for the FRCA"
+SITE_URL = "https://mindmaps-for-the-frca.onrender.com"
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 JSON_DIR, PDF_DIR, OUT = (os.path.join(ROOT, d) for d in ("mindmaps_json", "mindmaps_pdf", "site"))
@@ -133,9 +135,39 @@ section.sec{margin-bottom:2.6rem}
 .card a.map::after{content:"";position:absolute;inset:0}
 .card .tag{display:block;color:var(--muted);font-size:.86rem;margin-top:.3rem;line-height:1.35}
 .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
-.card .src{position:relative;z-index:1;color:var(--muted);text-decoration:none;border-bottom:1px dotted}
-.card .src:hover{color:var(--accent)}
+.card .links{position:relative;z-index:1;display:flex;align-items:center;gap:.7rem}
+.card .links a{color:var(--muted);text-decoration:none;border-bottom:1px dotted}.card .links a:hover{color:var(--accent)}
+.card .links a.rep{border:0;display:inline-flex;padding:2px}.card .links a.rep svg{width:15px;height:15px}
 .hidden{display:none!important}
+/* single map page */
+.topbar .nav{margin-left:auto;display:flex;align-items:center;gap:.8rem}.topbar .nav>a.all{font-weight:600;text-decoration:none;font-size:.95rem}
+.page{max-width:1100px;margin:0 auto;padding:1.4rem 1.25rem 3rem}
+.crumbs{font-size:.86rem;color:var(--muted);margin:0 0 .8rem}.crumbs a{color:var(--muted)}
+.page h1{font-family:var(--serif);font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.15;margin:0 0 .4rem}
+.page .tagline{font-size:1.12rem;color:var(--muted);margin:0 0 .5rem}
+.page .bymeta{font-size:.88rem;color:var(--muted);margin:0 0 1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.6rem}
+.acts a{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
+.acts a:hover{border-color:var(--ink)}.acts a.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
+.acts svg{width:15px;height:15px}
+.hub{display:flex;justify-content:center;margin:0 0 1.2rem}
+.hub div{background:var(--ink);color:#fff;border-radius:999px;padding:.7rem 1.6rem;text-align:center;font-family:var(--serif);font-weight:700;font-size:1.2rem;line-height:1.2}
+.hub small{display:block;font-family:var(--sans);font-weight:500;font-size:.85rem;opacity:.85}
+.halves{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.half h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 .6rem;color:var(--teal)}
+.half.r h2{color:var(--accent)}
+.br{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem .6rem;margin-bottom:.7rem}
+.half.r .br{border-left-color:var(--accent)}
+.br h3{font-size:1rem;margin:0 0 .3rem}.br ul{margin:0;padding-left:1.1rem}.br li{margin:.15rem 0;line-height:1.4}
+.boxes{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem;margin-top:1rem}
+.box{border-radius:12px;padding:1rem 1.2rem;background:#fff;border:1px solid var(--line)}
+.box h2{font-family:var(--serif);font-size:1.2rem;margin:0 0 .5rem}.box ol,.box ul{margin:0;padding-left:1.2rem}.box li{margin:.3rem 0;line-height:1.45}
+.box.kp{border-top:4px solid var(--ink)}.box.tp{border-top:4px solid var(--gold);background:#fffaf0}
+.cite{font-size:.86rem;color:var(--muted);margin:1.4rem 0 0}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
+.pn a{text-decoration:none;max-width:48%}.pn a:hover b{text-decoration:underline}.pn small{display:block;color:var(--muted)}.pn .nx{text-align:right;margin-left:auto}
+@media (max-width:760px){.halves,.boxes{grid-template-columns:1fr}.topbar .nav>a.all span{display:none}}
+@media print{.topbar,.acts,.pn,footer.site,.crumbs{display:none}.br,.box{break-inside:avoid}}
 #empty{padding:3rem 1rem;text-align:center;color:var(--muted)}
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;text-align:center;padding:1.5rem}
 @media (max-width:860px){.layout{grid-template-columns:1fr}.toc{position:static;max-height:none}
@@ -174,8 +206,11 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 
 JS = r"""
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
-function filter(){const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;
- cards.forEach(c=>{const ok=t.every(w=>c.dataset.q.includes(w));c.classList.toggle('hidden',!ok)});
+cards.forEach(c=>c._q=c.dataset.q);let idx=null;
+function loadIdx(){if(idx)return;idx=fetch('assets/search.json').then(r=>r.json()).then(d=>{cards.forEach(c=>c._q=c.dataset.q+' '+(d[c.dataset.s]||''));if(q.value.trim())filter()}).catch(()=>{idx=null})}
+q.addEventListener('focus',loadIdx);
+function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;
+ cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w));c.classList.toggle('hidden',!ok)});
  document.querySelectorAll('.sub').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)')));
  document.querySelectorAll('section.sec').forEach(s=>{const n=s.querySelectorAll('.card:not(.hidden)').length;total+=n;
   s.classList.toggle('hidden',!n);s.querySelector('.count').textContent=n+(n===1?' map':' maps');
@@ -227,11 +262,28 @@ def slug(title, pmc):
     return f"{s}-{pmc.lower()}"
 
 
-def head(title, desc):
+def head(title, desc, base="", path=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
 <meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"></head>"""
+<meta property="og:type" content="website"><meta property="og:url" content="{SITE_URL}/{path}"><link rel="canonical" href="{SITE_URL}/{path}">
+<link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css"></head>"""
+
+
+def report_href(m):
+    subj = f"{SITE_TITLE} - issue: {m['title']}"
+    body = f"Mindmap: {SITE_URL}/m/{m['slug']}.html\n\nWhat looks wrong (and the correct version, with a source if possible):\n\n"
+    return f"mailto:{REPORT_EMAIL}?subject={quote(subj)}&body={quote(body)}"
+
+
+def words(d):
+    """Unique lower-case words from every text field of a mindmap, for full-text search."""
+    parts = [d.get("title", ""), d.get("tagline", ""), d.get("source", ""), *d.get("centre", []),
+             d.get("leftHeading", ""), d.get("rightHeading", ""), *d.get("keyPoints", []), *d.get("tips", [])]
+    for b in d.get("left", []) + d.get("right", []):
+        parts += [b.get("h", ""), *b.get("items", [])]
+    seen = dict.fromkeys(w for w in re.findall(r"[a-z0-9][a-z0-9+·.%/-]*[a-z0-9%]|[a-z0-9]", " ".join(parts).lower()))
+    return " ".join(seen)
 
 
 def load_maps():
@@ -250,7 +302,7 @@ def load_maps():
         sec = sections.get(pmc, ["OT"])
         maps.append(dict(pmc=pmc, title=d["title"], tagline=d.get("tagline", ""), doi=d.get("doi", ""), url=d.get("url", ""),
                          source=d.get("source", "BJA Education"), citation=d.get("citation", ""), year=f[:4], pdf=pdf, slug=slug(d["title"], pmc),
-                         sec=sec[0], sub=sec[1] if len(sec) > 1 else ""))
+                         sec=sec[0], sub=sec[1] if len(sec) > 1 else "", data=d, words=words(d)))
     return maps
 
 
@@ -268,14 +320,20 @@ def copy_pdfs(maps):
             os.remove(os.path.join(dest, f))
 
 
+def src_link(m):
+    return f'https://doi.org/{m["doi"]}' if m["doi"] else m["url"]
+
+
 def card(m):
     q = e(f"{m['title']} {m['tagline']} {m['year']}".lower())
-    link = f'https://doi.org/{m["doi"]}' if m["doi"] else m["url"]
-    src = (f'<a class="src" href="{e(link)}" target="_blank" rel="noopener" '
-           f'title="{e(m["citation"])}">Source ↗</a>') if link else ""
-    return (f'<li class="card" data-q="{q}"><a class="map" href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener">'
+    link = src_link(m)
+    src = (f'<a href="{e(link)}" target="_blank" rel="noopener" title="{e(m["citation"])}">Source ↗</a>') if link else ""
+    return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}"><a class="map" href="m/{m["slug"]}.html">'
             f'{e(m["title"])}</a><span class="tag">{e(m["tagline"])}</span>'
-            f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span>{src}</div></li>')
+            f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span><span class="links">'
+            f'<a href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener" title="Open the A4 PDF">PDF</a>{src}'
+            f'<a class="rep" href="{e(report_href(m))}" title="Report an issue with this map" aria-label="Report an issue with {e(m["title"])}">{MAIL_ICON}</a>'
+            f'</span></div></li>')
 
 
 def sort_key(m):
@@ -342,7 +400,7 @@ def build_maps_page(maps):
                    for gn, g in groups for m in g]
         zhref, zsize = make_zip(f"frca-mindmaps-{sid[2:]}.zip", entries)
         zips.add(os.path.basename(zhref))
-        mmdata.append({"n": name, "s": [{"n": gn, "m": [{"t": m["title"], "u": f"maps/{m['slug']}.pdf", "g": m["tagline"]}
+        mmdata.append({"n": name, "s": [{"n": gn, "m": [{"t": m["title"], "u": f"m/{m['slug']}.html", "g": m["tagline"]}
                                                        for m in g]} for gn, g in groups]})
         inner = "".join(
             f'<div class="sub">{f"<h3>{e(gn)}</h3>" if gn else ""}<ul class="grid">{"".join(card(m) for m in g)}</ul></div>'
@@ -355,7 +413,7 @@ def build_maps_page(maps):
     mmjson = json.dumps(mmdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     search_icon = ('<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" '
                    'd="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>')
-    page = head(f"All mindmaps · {SITE_TITLE}", f"{len(maps)} one-page mindmaps for FRCA revision, organised by the RCoA syllabus.") + f"""
+    page = head(f"All mindmaps · {SITE_TITLE}", f"{len(maps)} one-page mindmaps for FRCA revision, organised by the RCoA syllabus.", "", "maps.html") + f"""
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="seg" role="group" aria-label="View"><button data-view="list" class="on" aria-pressed="true">List</button><button data-view="map" aria-pressed="false">Mindmap</button></div>
@@ -363,7 +421,7 @@ def build_maps_page(maps):
 <a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p><div class="notice">{READ_P}</div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles.</p><div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
 <div id="mm"><svg id="mmsvg" role="application" aria-label="Mindmap of all mindmaps"></svg>
@@ -372,6 +430,78 @@ def build_maps_page(maps):
 <script type="application/json" id="mmdata">{mmjson}</script>
 <script>{JS}</script><script src="assets/mindmap.js"></script></body></html>"""
     return page, sum(1 for s in secs if any(m["sec"] == s[0] for m in maps))
+
+
+def ordered(maps):
+    """Maps in the same order as the master page (section, sub-section, title)."""
+    sidx = {c: i for i, (c, *_rest) in enumerate(SECTIONS)}
+    subs = {c: list(sb) for c, _n, _d, sb in SECTIONS}
+    def k(m):
+        sl = subs.get(m["sec"], [])
+        return (sidx.get(m["sec"], 99), sl.index(m["sub"]) if m["sub"] in sl else 99, sort_key(m))
+    return sorted(maps, key=k)
+
+
+def branch(b):
+    return f'<div class="br"><h3>{e(b["h"])}</h3><ul>{"".join(f"<li>{e(i)}</li>" for i in b["items"])}</ul></div>'
+
+
+def build_map_pages(maps):
+    dest = os.path.join(OUT, "m")
+    os.makedirs(dest, exist_ok=True)
+    secinfo = {c: (n, sb, "s-" + re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")) for c, n, _d, sb in SECTIONS}
+    secinfo["OT"] = ("Other", {}, "s-other")
+    seq, keep = ordered(maps), set()
+    for i, m in enumerate(seq):
+        d = m["data"]
+        sname, subs, sid = secinfo.get(m["sec"], secinfo["OT"])
+        crumb = f'<a href="../maps.html">All mindmaps</a> › <a href="../maps.html#{sid}">{e(sname)}</a>'
+        if subs.get(m["sub"]):
+            crumb += f' › {e(subs[m["sub"]])}'
+        link = src_link(m)
+        prev = seq[i - 1] if i > 0 and seq[i - 1]["sec"] == m["sec"] else None
+        nxt = seq[i + 1] if i + 1 < len(seq) and seq[i + 1]["sec"] == m["sec"] else None
+        pn = ""
+        if prev or nxt:
+            pn = '<nav class="pn" aria-label="More in this section">'
+            if prev:
+                pn += f'<a href="{prev["slug"]}.html"><small>← Previous</small><b>{e(prev["title"])}</b></a>'
+            if nxt:
+                pn += f'<a class="nx" href="{nxt["slug"]}.html"><small>Next →</small><b>{e(nxt["title"])}</b></a>'
+            pn += "</nav>"
+        centre = d.get("centre", [m["title"], ""])
+        page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
+                    "../", f"m/{m['slug']}.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="../index.html"><img src="../assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="../maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page"><p class="crumbs">{crumb}</p>
+<h1>{e(m["title"])}</h1><p class="tagline">{e(m["tagline"])}</p>
+<p class="bymeta">{e(m["source"])} · {m["year"]}</p>
+<div class="acts"><a class="pri" href="../maps/{m["slug"]}.pdf" target="_blank" rel="noopener">{DL_ICON}A4 PDF</a>
+{f'<a href="{e(link)}" target="_blank" rel="noopener">Original source ↗</a>' if link else ""}
+<a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a></div>
+<div class="hub"><div>{e(centre[0])}{f"<small>{e(centre[1])}</small>" if len(centre) > 1 and centre[1] else ""}</div></div>
+<div class="halves"><section class="half l"><h2>{e(d.get("leftHeading", ""))}</h2>{"".join(branch(b) for b in d.get("left", []))}</section>
+<section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b) for b in d.get("right", []))}</section></div>
+<div class="boxes"><section class="box kp"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
+<section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
+<p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
+{pn}</main>
+<footer class="site">{FOOTER}</footer></body></html>"""
+        fn = m["slug"] + ".html"
+        keep.add(fn)
+        open(os.path.join(dest, fn), "w").write(page)
+    for f in os.listdir(dest):
+        if f not in keep:
+            os.remove(os.path.join(dest, f))
+    urls = ["", "maps.html"] + [f"m/{m['slug']}.html" for m in seq]
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
 
 def build_landing(n_maps, n_secs, years):
@@ -396,6 +526,9 @@ def main():
     shutil.copy(os.path.join(ROOT, "site_mindmap.js"), os.path.join(OUT, "assets", "mindmap.js"))
     copy_pdfs(maps)
     page, n_secs = build_maps_page(maps)
+    build_map_pages(maps)
+    json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
+              ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "maps.html"), "w").write(page)
     yrs = sorted({m["year"] for m in maps})
     open(os.path.join(OUT, "index.html"), "w").write(build_landing(len(maps), n_secs, f"{yrs[0]}–{yrs[-1]}"))
