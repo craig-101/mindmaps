@@ -1,0 +1,103 @@
+{
+ "title": "Core concepts in statistics and research methods. Part 7: regression",
+ "tagline": "One framework for most statistical inference",
+ "citation": "Sidebotham D, Jones PM. BJA Education 2026;26(6):256–265.",
+ "doi": "10.1016/j.bjae.2026.02.004",
+ "centre": [
+  "Regression",
+  ""
+ ],
+ "leftHeading": "Linear models",
+ "rightHeading": "Beyond linear models",
+ "left": [
+  {
+   "h": "What & why",
+   "items": [
+    "Quantifies how a response varies with explanatory variable(s)",
+    "Unified framework replacing t-test, ANOVA, χ² etc.",
+    "Galton: 'regression to the mean'",
+    "Synonyms: outcome/dependent vs predictor/independent/feature"
+   ]
+  },
+  {
+   "h": "Simple linear regression",
+   "items": [
+    "y = β₀ + β₁x",
+    "β₁ slope: change in y per unit x (e.g. 0.5 kg per cm)",
+    "Assumptions: Independence; Linearity; Residuals normal, mean 0, constant variance; Check residual & normal probability plots; transform if needed",
+    "Interpolation OK; extrapolation risky",
+    "Test H₀: β₁ = 0 (t-distribution, 95% CI)"
+   ]
+  },
+  {
+   "h": "Categorical predictors",
+   "items": [
+    "Dummy coding 0/1",
+    "weight ~ sex: females 71.4, males +12.7 kg",
+    "Equivalent to t-test / ANOVA"
+   ]
+  },
+  {
+   "h": "Multivariable regression",
+   "items": [
+    "Each coefficient = effect holding others constant",
+    "Sex effect falls to 9.8 kg after adjusting for height",
+    "Interactions: non-parallel lines",
+    "'Independent predictor' ≠ causal",
+    "Sample size grows with number of variables"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Generalised linear models",
+   "items": [
+    "Binary, count, ordinal, categorical responses",
+    "Link function maps linear predictor to response scale",
+    "Poisson / negative binomial for counts",
+    "Multinomial for unordered categories"
+   ]
+  },
+  {
+   "h": "Logistic regression",
+   "items": [
+    "Binary outcome; logit link",
+    "Exponentiated coefficient = odds ratio",
+    "Example VA-ECMO: age OR 1.04/yr; non-transplant OR 2.26",
+    "CKD significant unadjusted but not adjusted",
+    "Used in RCTs (univariable) & observational studies (adjusted)"
+   ]
+  },
+  {
+   "h": "Model building",
+   "items": [
+    "Fit: adjusted R², AIC",
+    "Variable selection – don't rely only on univariable p-values",
+    "Multicollinearity",
+    "Underfitting misses confounding; overfitting won't generalise"
+   ]
+  },
+  {
+   "h": "Mixed effects models",
+   "items": [
+    "Clustered data (e.g. multicentre trials)",
+    "Random effects for centre",
+    "Wider SE/CI than standard model",
+    "Need ≥5 levels of the clustering factor",
+    "Alternative for confounding: propensity scores"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Regression is a unified framework for inference",
+  "Quantifies response vs explanatory variables",
+  "GLMs handle virtually all data types",
+  "Logistic regression models binary outcomes"
+ ],
+ "tips": [
+  "Extrapolation beyond the data is risky",
+  "'Independent predictor' does not mean causal",
+  "Avoid selecting variables by univariable p-values alone",
+  "Use mixed models for clustered data"
+ ]
+}

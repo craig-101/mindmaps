@@ -1,0 +1,137 @@
+{
+ "title": "Airway pressure release ventilation",
+ "citation": "Swindin J, Sampson C, Howatson A. BJA Education 2020;20(3):80–88.",
+ "doi": "10.1016/j.bjae.2019.12.001",
+ "tagline": "Rationale, evidence, set-up, troubleshooting and weaning of APRV, an open-lung spontaneous ventilation mode",
+ "centre": [
+  "Airway Pressure",
+  "Release Ventilation"
+ ],
+ "leftHeading": "Concept & Evidence",
+ "rightHeading": "Practical Use",
+ "left": [
+  {
+   "h": "Definition",
+   "items": [
+    "Pressure-controlled open-lung mode",
+    "Long P-high with brief time-cycled releases",
+    "Spontaneous breathing throughout",
+    "First described 1987; Habashi personalised method"
+   ]
+  },
+  {
+   "h": "Nomenclature",
+   "items": [
+    "P-high: highest pressure; T-high: time there",
+    "P-low usually 0 cmH₂O",
+    "T-low short: lungs never fully empty",
+    "Auto-PEEP keeps alveoli open"
+   ]
+  },
+  {
+   "h": "Physiology",
+   "items": [
+    "Near-continuous recruitment manoeuvre",
+    "↑Mean airway pressure → oxygenation",
+    "Releases clear CO₂",
+    "Bigger end-expiratory volume → less strain"
+   ]
+  },
+  {
+   "h": "Benefits & concerns",
+   "items": [
+    "Spontaneous breaths recruit dependent lung",
+    "Less sedation and vasopressor need",
+    "Concern: patient self-inflicted lung injury",
+    "Tidal volumes may exceed 6 ml/kg"
+   ]
+  },
+  {
+   "h": "Evidence",
+   "items": [
+    "Septic pig model: APRV prevented ARDS",
+    "Trauma cohort: ARDS 1.3% vs 14%",
+    "Zhou RCT: more ventilator-free days (19 vs 2)",
+    "Paediatric RCT stopped early: higher mortality"
+   ]
+  },
+  {
+   "h": "Indications & CIs",
+   "items": [
+    "Recruitable lungs: ARDS, multifocal pneumonia",
+    "When prone is contraindicated or failed",
+    "Avoid: hypovolaemia, bronchospasm, BPF, pneumothorax",
+    "Caution: RV failure, recent lung resection, TBI"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Initiation",
+   "items": [
+    "FiO₂ 1.0, then reduce",
+    "P-high = current plateau (~≤30 cmH₂O)",
+    "P-low 0; T-high 5 s (3–8 s)",
+    "T-low 0.5 s (0.3–0.8 s)"
+   ]
+  },
+  {
+   "h": "Setting T-low",
+   "items": [
+    "End expiratory flow at 75% of peak",
+    "Adjust in 0.1 s steps",
+    "Recheck after any setting change",
+    "Remove pressure support; use tube compensation"
+   ]
+  },
+  {
+   "h": "Sedation & CO₂",
+   "items": [
+    "Stop NMB when starting APRV",
+    "Lighten sedation to allow breathing",
+    "Accept pH ≥7.25",
+    "Not with ↑ICP unless ICP monitored"
+   ]
+  },
+  {
+   "h": "Troubleshooting",
+   "items": [
+    "Hypoxaemia: P-high +2; T-high +0.5–1 s",
+    "Hypercapnia: less sedation; T-high −0.2 s (min 3 s)",
+    "Hypotension: 250–500 ml fluid, echo",
+    "No better in 4–6 h: unlikely to benefit"
+   ]
+  },
+  {
+   "h": "Weaning",
+   "items": [
+    "Reduce FiO₂ to 0.4–0.5 first",
+    "Then P-high −2 cmH₂O every 2–6 h",
+    "At P-high 20: lengthen T-high 1–2 s each step",
+    "Wean to CPAP <10, or PEEP + PS 5"
+   ]
+  },
+  {
+   "h": "Prone & transfer",
+   "items": [
+    "Prone first for PF <150 mmHg",
+    "APRV is not a substitute for prone",
+    "Can combine both",
+    "Transfer on ICU vent or keep PEEP ≥15"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "APRV is an open-lung mode that encourages spontaneous breathing",
+  "Long inspiratory times raise mean airway pressure and oxygenation",
+  "Brief low-pressure releases clear CO₂",
+  "Its terms, set-up and weaning differ from conventional modes",
+  "Use is increasing despite little high-quality evidence"
+ ],
+ "tips": [
+  "Watch the flow trace when setting T-low",
+  "Use echo before and after starting",
+  "Monitor ICP if there is brain injury",
+  "Prone position remains standard for severe ARDS"
+ ]
+}

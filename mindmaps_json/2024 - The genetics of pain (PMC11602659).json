@@ -1,0 +1,134 @@
+{
+ "title": "The genetics of pain",
+ "citation": "Cox JJ, Srivastava D. BJA Education 2024;24(11):417–425.",
+ "doi": "10.1016/j.bjae.2024.07.004",
+ "tagline": "Heritability, rare pain genes, GWAS and pharmacogenomics – towards personalised pain medicine",
+ "centre": [
+  "The genetics",
+  "of pain"
+ ],
+ "leftHeading": "Genetic basis and inheritance",
+ "rightHeading": "Discovery tools and clinical application",
+ "left": [
+  {
+   "h": "Basics",
+   "items": [
+    "Gene = DNA transcribed to RNA (coding or non-coding)",
+    "~3 billion bases; ~20 000 protein-coding genes (1.5%)",
+    "Non-coding 'dark genome' regulates gene expression (ENCODE)",
+    "Individuals differ from reference genome by ~0.4%",
+    "SNP = single base change; often benign"
+   ]
+  },
+  {
+   "h": "Pain phenotypes (ICD-11)",
+   "items": [
+    "Acute pain <3 months",
+    "Chronic pain >3 months; affects 1 in 5",
+    "Chronic primary: fibromyalgia, CRPS, IBS, primary headache",
+    "Chronic secondary: neuropathic, postsurgical, cancer, arthritis"
+   ]
+  },
+  {
+   "h": "Inheritance",
+   "items": [
+    "Monogenic (Mendelian): rare, high impact",
+    "Chronic pain usually polygenic",
+    "Both interact with environment",
+    "Overlap with mood, cognition, negative affect"
+   ]
+  },
+  {
+   "h": "Heritability",
+   "items": [
+    "Family clustering: 6.7–30%",
+    "Fibromyalgia sibling risk ratio ~13",
+    "Generation Scotland: h² 16% chronic pain, 30% severe",
+    "Twins: 27% (TMD) to 59% (rheumatological)",
+    "Falconer: h² = 2(rMZ − rDZ)"
+   ]
+  },
+  {
+   "h": "Monogenic pain disorders",
+   "items": [
+    ">20 genes for CIP/HSAN or inherited pain",
+    "SCN9A (NaV1.7): loss → CIP + anosmia; gain → erythromelalgia, PEPD, SFN",
+    "NGF/NTRK1: CIP with anhidrosis",
+    "FAAH-OUT: painless, low anxiety, fast healing",
+    "Mechanisms: Na channels, neurotrophins, ER, axonal transport, epigenetics"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Finding mutations",
+   "items": [
+    "Exome/genome sequencing replaces linkage + Sanger",
+    "Filter against dbSNP, gnomAD; predict with MutationTaster",
+    "Many variants of uncertain significance",
+    "Functional validation in cell or animal models"
+   ]
+  },
+  {
+   "h": "GWAS",
+   "items": [
+    "Common SNPs (>1%) modulate susceptibility",
+    "Most map to non-coding regulatory regions",
+    "Manhattan plot: −log p by chromosome position",
+    "'Winner's curse' inflates first effect sizes",
+    "Migraine: 123 loci incl. CGRP and 5-HT1F – drug targets",
+    "Back pain: 13 loci for chronic, none acute; brain-expressed genes"
+   ]
+  },
+  {
+   "h": "Transcriptomics",
+   "items": [
+    "Single-cell and spatial RNA-seq catalogue DRG neurones",
+    "Neutrophil activation protective against chronic back pain",
+    "NSAIDs for acute back pain linked to ↑ chronic risk"
+   ]
+  },
+  {
+   "h": "New therapies",
+   "items": [
+    "NaV1.7 blockers disappointing (autonomic effects)",
+    "Lacosamide some benefit in NaV1.7 SFN",
+    "CRISPR interference silencing Scn9a or FAAH-OUT (preclinical)",
+    "AAV delivery to DRG may avoid systemic effects",
+    "Hurdles: cost, delivery, safety"
+   ]
+  },
+  {
+   "h": "Pharmacogenomics",
+   "items": [
+    "Genetics alters PK (metabolism) and PD (receptor)",
+    "CYP2D6: poor, intermediate, normal, ultrarapid metabolisers",
+    "Codeine → morphine: avoid in poor (no effect) and ultrarapid (toxicity)",
+    "Tramadol, oxycodone also CYP2D6; fentanyl, buprenorphine CYP3A4",
+    "Nortriptyline dose varies 10× with CYP2D6",
+    "Direct-to-consumer tests need expert interpretation"
+   ]
+  },
+  {
+   "h": "Future research",
+   "items": [
+    "Map genetics onto ICD-11 pain categories",
+    "GWAS for postoperative pain",
+    "Epigenetic mechanisms of chronic pain"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Chronic pain heritability: 6.7–30% in families, 27–59% in twins",
+  "Pharmacogenomics is the nearest clinical application",
+  "More than 20 genes cause congenital insensitivity to pain",
+  "GWAS show shared genetic, neurobiological and psychosocial vulnerability",
+  "Need studies targeting faulty pathways"
+ ],
+ "tips": [
+  "Codeine fails or harms at the CYP2D6 extremes – avoid in children <12",
+  "NaV1.7 is the classic pain gene: loss = painless, gain = painful",
+  "GWAS hits are mostly regulatory, not coding",
+  "Genotype results should be interpreted by a clinician or counsellor"
+ ]
+}

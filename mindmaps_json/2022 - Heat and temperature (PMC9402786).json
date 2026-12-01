@@ -1,0 +1,130 @@
+{
+ "title": "Heat and temperature",
+ "citation": "Sullivan G, Spencer M. BJA Education 2022;22(9):350–356.",
+ "doi": "10.1016/j.bjae.2022.06.002",
+ "tagline": "Heat and temperature: thermodynamics, heat capacity and latent heat, mechanisms of heat loss, thermometry and perioperative warming",
+ "centre": [
+  "Heat and",
+  "temperature"
+ ],
+ "leftHeading": "Physics",
+ "rightHeading": "Measurement & clinical",
+ "left": [
+  {
+   "h": "Definitions",
+   "items": [
+    "Heat: energy transfer (J); rate in W = J/s",
+    "Temperature: mean molecular kinetic energy",
+    "Heat flows down temperature gradients",
+    "Kelvin fixed to Boltzmann constant (2019)"
+   ]
+  },
+  {
+   "h": "Laws of thermodynamics",
+   "items": [
+    "Zeroth: thermal equilibrium is transitive",
+    "First: energy is conserved",
+    "Second: entropy never falls (one-way heat flow)",
+    "Third: entropy constant near absolute zero"
+   ]
+  },
+  {
+   "h": "Heat capacity & conductivity",
+   "items": [
+    "Specific heat: J/kg/K",
+    "Water 4184; steel ~400; plastic ~1600",
+    "Steel conducts ~10,000× better than plastic",
+    "Air: low capacity and conductivity"
+   ]
+  },
+  {
+   "h": "Latent heat",
+   "items": [
+    "Energy for phase change at constant temperature",
+    "Water: fusion 6 kJ/mol, vaporisation 40.7 kJ/mol",
+    "Vaporiser copper heat sink",
+    "Discharging cylinder feels cold"
+   ]
+  },
+  {
+   "h": "Heat loss mechanisms",
+   "items": [
+    "Radiation 50–60% (Stefan–Boltzmann, T⁴)",
+    "Skin emissivity 0.97–0.99",
+    "Convection ~15%; ∝ √air velocity",
+    "Evaporation 20%: 2430 J/g; ~1°C per 100 ml",
+    "Conduction <5% (Fourier's law)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Why it matters",
+   "items": [
+    "Hypothermia: bleeding, transfusion (<1°C)",
+    "Myocardial injury; altered drug handling",
+    "Possibly more wound infection",
+    "+1.5°C raises BMR 25%"
+   ]
+  },
+  {
+   "h": "Thermistors & resistors",
+   "items": [
+    "Thermistor: metal oxide semiconductor",
+    "Usually negative coefficient; non-linear",
+    "PA catheters, oesophageal probes",
+    "Resistance thermometer: linear, slow, bulky"
+   ]
+  },
+  {
+   "h": "Thermocouples & infrared",
+   "items": [
+    "Seebeck effect: 40–50 µV/°C",
+    "Thermopile = thermocouples in series",
+    "Tympanic IR tracks core well",
+    "Forehead 2–3°C below oral",
+    "IR errors: emissivity, sweat, angle"
+   ]
+  },
+  {
+   "h": "Anaesthesia & heat",
+   "items": [
+    "BMR 80–100 W; thermoneutral 25–29°C naked",
+    "Phase 1: redistribution core → periphery",
+    "Phases 2–3: BMR falls 15–40%",
+    "Radiative loss ~133 W at 18°C"
+   ]
+  },
+  {
+   "h": "Warming devices",
+   "items": [
+    "Prewarming reduces redistribution",
+    "Forced air: rebuilds boundary layer",
+    "Space blanket reflects 97% radiation",
+    "Fluid warmers ≤42°C: preventive only",
+    "1 L room-temperature fluid: core −0.25°C"
+   ]
+  },
+  {
+   "h": "Conductive devices",
+   "items": [
+    "Resistive mats, water mattresses",
+    "No better than forced air",
+    "Thermochemical blankets ≈ forced air"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Heat and temperature principles appear throughout anaesthesia",
+  "Preventing heat loss is more efficient than restoring it",
+  "Understanding the physics allows rational use of warming devices",
+  "Temperature is measured electrically, with guidelines for perioperative use",
+  "Radiation is the main route of heat loss"
+ ],
+ "tips": [
+  "Prewarm before induction",
+  "Cover as much skin as possible with forced air",
+  "Warm all fluids during major cases",
+  "Don't trust forehead IR for core temperature"
+ ]
+}

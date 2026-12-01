@@ -1,0 +1,132 @@
+{
+ "title": "Bacterial endotoxins and exotoxins in intensive care medicine",
+ "citation": "Sheehan JR, Sadlier C, O'Brien B. BJA Education 2022;22(6):224–230.",
+ "doi": "10.1016/j.bjae.2022.01.003",
+ "tagline": "Bacterial endotoxins and exotoxins: LPS, superantigens, membrane-damaging and A–B toxins, toxin-mediated diseases and antitoxin therapy",
+ "centre": [
+  "Bacterial endotoxins",
+  "& exotoxins"
+ ],
+ "leftHeading": "Toxin biology",
+ "rightHeading": "Diseases & treatment",
+ "left": [
+  {
+   "h": "Endotoxin (LPS)",
+   "items": [
+    "Gram-negative cell wall: lipid A, core, O-antigen",
+    "Heat stable (>1 h at 100°C)",
+    "No durable adaptive immunity, so no vaccine",
+    "Released in bulk on cell lysis"
+   ]
+  },
+  {
+   "h": "LPS signalling",
+   "items": [
+    "LPS-binding protein + CD14 + TLR-4",
+    "Activates NF-κB",
+    "TNF-α, IL-1 storm + complement",
+    "Septic shock, multiorgan failure"
+   ]
+  },
+  {
+   "h": "Exotoxins",
+   "items": [
+    "Secreted proteins; mostly Gram-positive",
+    "Highly antigenic",
+    "Mostly destroyed >60°C",
+    "Toxoids → vaccines (tetanus, diphtheria)"
+   ]
+  },
+  {
+   "h": "Type 1: superantigens",
+   "items": [
+    "Bypass antigen processing",
+    "Bind MHC-II and TCR directly",
+    "Activate up to 40% of T cells (normally <1%)",
+    "IFN-γ → massive IL-1, IL-6, TNF",
+    "TSS toxin (S. aureus); SPE (S. pyogenes)"
+   ]
+  },
+  {
+   "h": "Type 2: membrane damage",
+   "items": [
+    "Pore-forming or phospholipase",
+    "DAMPs trigger TLR inflammation",
+    "Spread along tissue planes",
+    "e.g. PVL, C. perfringens, C. difficile"
+   ]
+  },
+  {
+   "h": "Type 3: A–B toxins",
+   "items": [
+    "A active (ADP-ribosylation); B binding",
+    "Type III secretion 'needle'",
+    "Tetanus, botulism",
+    "Basis for toxoid vaccines"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Gram-negative shock",
+   "items": [
+    "Antibiotics, fluids, early vasopressors",
+    "Anti-endotoxin IgM (CHESS): no benefit",
+    "Polymyxin B haemoperfusion (EUPHRATES): no benefit",
+    "IVIG: insufficient evidence"
+   ]
+  },
+  {
+   "h": "TSS & STSS",
+   "items": [
+    "Shock out of proportion to infection",
+    "TSS: macular rash; desquamation at 1–2 weeks",
+    "STSS: pain out of proportion, necrotising fasciitis",
+    "Blood cultures: TSS <5%, STSS >60%",
+    "Look for tampon or foreign body"
+   ]
+  },
+  {
+   "h": "TSS treatment",
+   "items": [
+    "Broad-spectrum (pip-taz + vancomycin)",
+    "Add clindamycin to cut toxin production",
+    "Linezolid if clindamycin resistance (GAS 9%)",
+    "Source control: debride, remove foreign body",
+    "IVIG improves STSS outcome"
+   ]
+  },
+  {
+   "h": "Other toxin diseases",
+   "items": [
+    "PVL: recurrent abscesses, necrotising pneumonia",
+    "Gas gangrene: alpha toxin, musty bullae",
+    "C. difficile: toxins A/B, toxic megacolon",
+    "Tetanus: trismus, spasms, autonomic storm",
+    "Botulism: descending flaccid paralysis; ~1 ng/kg lethal"
+   ]
+  },
+  {
+   "h": "Diagnosis",
+   "items": [
+    "Mostly clinical: treat on suspicion",
+    "Culture, PCR for toxigenic strains",
+    "ELISA bioassays; mouse bioassay (botulism)",
+    "Low antitoxin IgG suggests susceptibility"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Bacterial toxins can cause shock disproportionate to the infection",
+  "Exotoxins cause TSS, STSS, tetanus and botulism",
+  "Exotoxins also cause local tissue breakdown that helps bacteria spread",
+  "TSS is hard to diagnose: treat on clinical suspicion, e.g. a rash",
+  "Clindamycin acts on ribosomes to reduce exotoxin production"
+ ],
+ "tips": [
+  "Add clindamycin when toxin disease is suspected",
+  "Examine for a retained tampon or other foreign body",
+  "Early surgical source control is critical in STSS",
+  "Give IVIG for streptococcal toxic shock"
+ ]
+}

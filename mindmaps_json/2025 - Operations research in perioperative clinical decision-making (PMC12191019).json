@@ -1,0 +1,115 @@
+{
+ "title": "Operations research in perioperative clinical decision-making",
+ "citation": "Guven I, Bai L, Huang J. BJA Education 2025;25(7):289–298.",
+ "doi": "10.1016/j.bjae.2025.04.001",
+ "tagline": "Maths for better decisions: optimise, simulate, analyse, act over time",
+ "centre": [
+  "Operations research in",
+  "perioperative decision-making"
+ ],
+ "leftHeading": "Concepts, optimisation and simulation",
+ "rightHeading": "Decision analysis and Markov decision processes",
+ "left": [
+  {
+   "h": "Operations research",
+   "items": [
+    "Born in WWII military planning; an early form of AI",
+    "Models a system mathematically and solves it with algorithms",
+    "Static vs dynamic; deterministic vs stochastic",
+    "Prescriptive vs predictive"
+   ]
+  },
+  {
+   "h": "Optimisation",
+   "items": [
+    "Decision variables, objective, constraints",
+    "Feasible solutions meet all constraints; optimal is best of these",
+    "Gives guaranteed optimal or near-optimal answers",
+    "Needs simplifying assumptions; can be computationally heavy"
+   ]
+  },
+  {
+   "h": "Nurse scheduling examples",
+   "items": [
+    "ILP: minimise nurses, 5 days on/2 off, meet nightly demand",
+    "LP if continuous variables (e.g. fluid volume)",
+    "NLP: minimise variance in start days (quadratic objective)",
+    "Stochastic: chance constraint – meet demand with ≥95% probability"
+   ]
+  },
+  {
+   "h": "Simulation",
+   "items": [
+    "Mimics a stochastic system with probability distributions",
+    "Poisson arrivals, exponential service times",
+    "Many replications → what-if analysis cheaply",
+    "Guides, but doesn't replace, real experiments"
+   ]
+  },
+  {
+   "h": "Types of simulation",
+   "items": [
+    "Monte Carlo: one anaesthetist across >1 theatre → high risk of staffing failure",
+    "Discrete event: parallel induction more cost-efficient than baseline",
+    "Agent-based: autonomous agents interacting (e.g. pandemic policy)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Decision analysis",
+   "items": [
+    "Handles ill-structured problems and expert opinion",
+    "1 Structure objectives and alternatives",
+    "2 Assess outcomes with probabilities",
+    "3 Quantify preferences and risk attitude (utility)",
+    "4 Rank by maximum expected utility"
+   ]
+  },
+  {
+   "h": "Decision trees",
+   "items": [
+    "Decision nodes (squares), chance nodes (circles), end nodes (triangles)",
+    "Aspirin in infrainguinal bypass: expected utility 14.79 vs 14.72 → continue aspirin",
+    "Adding cost as a criterion may change the answer"
+   ]
+  },
+  {
+   "h": "Multi-criteria decision-making",
+   "items": [
+    "Aggregate scores across criteria and experts",
+    "Fuzzy logic converts 'very good' etc. to numbers",
+    "Used by NICE; 3.5% discount rate in economic evaluation",
+    "Example: GA without penile block chosen for paediatric surgery"
+   ]
+  },
+  {
+   "h": "Markov decision process",
+   "items": [
+    "Sequential decisions under uncertainty",
+    "States, actions, transition probabilities, rewards",
+    "Markov: next state depends only on current state and action",
+    "Aim: optimal policy maximising total expected reward"
+   ]
+  },
+  {
+   "h": "Reinforcement learning",
+   "items": [
+    "Machine learning built on MDPs",
+    "Model-free methods learn without known transitions",
+    "Closed-loop propofol: states BIS and MAP, targets 65 and 80, 6-s epochs",
+    "Needs large datasets and mathematical expertise"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Operations research uses mathematical models to study interacting systems",
+  "Four techniques: optimisation, simulation, decision analysis, MDP",
+  "Uses: nurse rotas, theatre scheduling, closed-loop anaesthesia, cancer treatment planning"
+ ],
+ "tips": [
+  "Match the tool to the question: prescribe, predict or compare",
+  "Results are only as good as the assumptions and data",
+  "Use simulation to choose which changes to pilot"
+ ]
+}

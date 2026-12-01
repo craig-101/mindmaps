@@ -1,0 +1,137 @@
+{
+ "title": "Monitoring the brain",
+ "citation": "Elwishi M, Dinsmore J. BJA Education 2019;19(2):54–59.",
+ "doi": "10.1016/j.bjae.2018.12.001",
+ "tagline": "Principles and uses of ICP, cerebral oxygenation, blood flow and metabolic monitoring",
+ "centre": [
+  "Monitoring",
+  "the Brain"
+ ],
+ "leftHeading": "Pressure & Oxygenation",
+ "rightHeading": "Blood Flow & Metabolism",
+ "left": [
+  {
+   "h": "ICP",
+   "items": [
+    "Adults 10–15 mmHg; infants 3–4",
+    "Waveform: P1 percussion, P2 tidal, P3 dicrotic",
+    "P2 > P1 suggests poor compliance",
+    "Lundberg A waves 50–100 mmHg for 5–20 min"
+   ]
+  },
+  {
+   "h": "ICP devices",
+   "items": [
+    "Intraventricular: gold standard; drains CSF",
+    "Infection risk; hard with small ventricles",
+    "Intraparenchymal: common, local, may drift",
+    "Treat ICP >22 mmHg in severe TBI"
+   ]
+  },
+  {
+   "h": "CPP & PRx",
+   "items": [
+    "CPP = MAP − ICP",
+    "Zero both at external auditory meatus",
+    "Target CPP 60–70 mmHg",
+    "PRx positive = impaired autoregulation"
+   ]
+  },
+  {
+   "h": "Jugular bulb SjvO2",
+   "items": [
+    "Global supply–demand balance",
+    "Tip at C1/C2 on lateral X-ray",
+    "Normal 55–75%; <55% ischaemia",
+    "High: hyperaemia, coma, infarction"
+   ]
+  },
+  {
+   "h": "NIRS",
+   "items": [
+    "700–1000 nm light; modified Beer–Lambert",
+    "Regional, non-invasive; rSO2 60–75%",
+    "Device variability; extracranial contamination",
+    "Used in cardiac and carotid surgery"
+   ]
+  },
+  {
+   "h": "Brain tissue PtiO2",
+   "items": [
+    "Licox: Clark electrode in parenchyma",
+    "Normal 20–35 mmHg",
+    "Intervene below 15–20 mmHg",
+    "Local only: misleading in haematoma"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Transcranial Doppler",
+   "items": [
+    "2 MHz pulsed wave via bone windows",
+    "Flow velocity tracks CBF if vessel and angle constant",
+    "MCA via temporal window: 43–77 cm/s",
+    "Pulsatility index estimates ICP"
+   ]
+  },
+  {
+   "h": "Vasospasm after SAH",
+   "items": [
+    "MCA mean FV >120 cm/s",
+    "Lindegaard index MCA/ICA 3–6",
+    "Colour duplex improves accuracy",
+    "Also detects microemboli"
+   ]
+  },
+  {
+   "h": "CT perfusion",
+   "items": [
+    "CBF = CBV / MTT",
+    "Penumbra: ↑MTT, ↓CBF, preserved CBV",
+    "Time-to-peak sensitive to ischaemia",
+    "High radiation dose"
+   ]
+  },
+  {
+   "h": "Other flow imaging",
+   "items": [
+    "Xenon CT: Kety–Schmidt washout",
+    "MRI arterial spin labelling (no contrast)",
+    "Gadolinium susceptibility MRI",
+    "PET (15O water), SPECT (99mTc)"
+   ]
+  },
+  {
+   "h": "Microdialysis",
+   "items": [
+    "0.6 mm catheter; samples hourly",
+    "Glucose, lactate, pyruvate",
+    "↑Lactate/pyruvate ratio = ischaemia",
+    "Glycerol, glutamate rise with cell injury"
+   ]
+  },
+  {
+   "h": "Multimodal monitoring",
+   "items": [
+    "No single monitor sees everything",
+    "Combine ICP, PtiO2, microdialysis",
+    "Individualise CPP and oxygen targets",
+    "Interpret with catheter position and clinical state"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Zero ICP and MAP transducers at the external auditory meatus for CPP",
+  "Many invasive and non-invasive methods measure cerebral blood flow",
+  "Lactate/pyruvate ratio marks ischaemia alongside ICP and PtiO2",
+  "PtiO2 is a useful marker of tissue hypoxia",
+  "Multimodal monitoring allows individualised targets"
+ ],
+ "tips": [
+  "Place SjvO2 on the dominant or worst-affected side",
+  "Check SjvO2 tip position on X-ray",
+  "Don't assume no ischaemia when SjvO2 is normal",
+  "Use TCD daily to screen for vasospasm after SAH"
+ ]
+}

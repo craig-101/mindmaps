@@ -1,0 +1,137 @@
+{
+ "title": "Detection and response to acute systemic hypoxia",
+ "citation": "Kane AD, Kothmann E, Giussani DA. BJA Education 2020;20(2):58–64.",
+ "doi": "10.1016/j.bjae.2019.10.004",
+ "tagline": "How the body senses hypoxaemia and mounts respiratory, cardiovascular, cerebral and cellular responses, adult vs fetus",
+ "centre": [
+  "Acute Systemic",
+  "Hypoxia"
+ ],
+ "leftHeading": "Causes & Detection",
+ "rightHeading": "Adult & Fetal Responses",
+ "left": [
+  {
+   "h": "Oxygen cascade",
+   "items": [
+    "Inspired PO₂ ~21 kPa; humidified 19.8 kPa",
+    "Alveolar ~14 kPa; arterial 13 kPa",
+    "Mitochondria only 1–2 kPa",
+    "Hypoxia = a block anywhere in the cascade"
+   ]
+  },
+  {
+   "h": "Four types (Barcroft)",
+   "items": [
+    "Hypoxaemic: altitude, lung disease, ARDS",
+    "Circulatory/stagnant: shock of any type",
+    "Anaemic: low Hb, haemoglobinopathy",
+    "Histotoxic: sepsis, cyanide, CO (↑SvO₂)"
+   ]
+  },
+  {
+   "h": "Oxygen delivery",
+   "items": [
+    "DO₂ = (1.34 × Hb × SaO₂ + 0.023 × PaO₂) × CO",
+    "Adult DO₂ ≈ 1,000 ml/min",
+    "VO₂ ≈ 250 ml/min (25% extraction)",
+    "Mixed venous saturation ~75%"
+   ]
+  },
+  {
+   "h": "Carotid body",
+   "items": [
+    "Type 1 glomus cells; carotid sinus nerve (IX)",
+    "Aortic bodies via vagus",
+    "Firing rises steeply at PaO₂ 8–10.5 kPa",
+    "Hypoxia closes TASK K⁺ channels → depolarisation"
+   ]
+  },
+  {
+   "h": "What it senses",
+   "items": [
+    "High flow for its metabolism: SvO₂ ≈ SaO₂",
+    "Senses PaO₂ only, not Hb or flow",
+    "Kidney EPO cells sense PaO₂ and Hb",
+    "Volatile agents blunt carotid body response"
+   ]
+  },
+  {
+   "h": "Central integration",
+   "items": [
+    "Afferents to nucleus tractus solitarius",
+    "Glutamate onto NMDA receptors",
+    "Pre-Bötzinger complex: ventilatory drive",
+    "RVLM: sympathetic output"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Ventilatory response",
+   "items": [
+    "↑Tidal volume and rate",
+    "Hypoxic ventilatory decline over ~30 min",
+    "Chronic (altitude): further rise in ventilation",
+    "PAO₂ ≈ PiO₂ − PACO₂/R"
+   ]
+  },
+  {
+   "h": "Cardiovascular response",
+   "items": [
+    "Sympathetic: ↑HR, BP, cardiac output",
+    "Constriction of skin, renal, gut beds",
+    "Dilation of brain, heart, skeletal muscle",
+    "Muscle sympatholysis: adenosine → NO"
+   ]
+  },
+  {
+   "h": "Cerebral response",
+   "items": [
+    "CBF ~0.5 ml/g/min nearly doubles below 6.6 kPa",
+    "Hypocapnia opposes; asphyxia augments",
+    "Deoxy-Hb converts nitrite to NO",
+    "SNO-Hb and red cell ATP add to dilation"
+   ]
+  },
+  {
+   "h": "Cellular sensing (HIF)",
+   "items": [
+    "Normoxia: prolyl hydroxylase tags HIF-1α",
+    "VHL ubiquitinates; proteasome destroys it",
+    "Hypoxia: HIF-1α accumulates",
+    "Erythropoiesis, angiogenesis, survival (Nobel 2019)"
+   ]
+  },
+  {
+   "h": "Fetal response",
+   "items": [
+    "Umbilical venous PO₂ ~4 kPa; saturation ~50%",
+    "Breathing movements stop; response is cardiovascular",
+    "Vagal bradycardia (CTG deceleration)",
+    "Peripheral constriction; brain sparing"
+   ]
+  },
+  {
+   "h": "Neonate & child",
+   "items": [
+    "Fetal hormones augment vasoconstriction",
+    "↑Glucose and lactate",
+    "Neonates: biphasic ventilation; bradycardia",
+    "Dive reflex: better cold-water drowning survival"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Tissue hypoxia can come from a block anywhere in the oxygen cascade",
+  "The carotid body detects hypoxaemia (low PaO₂)",
+  "The response involves breathing, circulation, metabolism and cerebral flow",
+  "The fetus redistributes blood to the brain and cuts O₂ use",
+  "Neonates are vulnerable until their responses mature"
+ ],
+ "tips": [
+  "Histotoxic hypoxia raises venous saturation",
+  "Anaesthetics blunt the hypoxic ventilatory response",
+  "Bradycardia in a hypoxic child is ominous",
+  "Use the A–a gradient to spot V/Q or diffusion problems"
+ ]
+}

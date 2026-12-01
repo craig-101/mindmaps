@@ -1,0 +1,125 @@
+{
+ "title": "Metabolic acidosis in anaesthesia and critical care",
+ "citation": "Park MAJ, Cave G, Freebairn RC. BJA Education 2024;24(3):91–99.",
+ "doi": "10.1016/j.bjae.2023.12.005",
+ "tagline": "Combine bicarbonate and Stewart approaches to find the cause – treat the underlying condition, not the pH",
+ "centre": [
+  "Metabolic",
+  "acidosis"
+ ],
+ "leftHeading": "Physiology and causes",
+ "rightHeading": "Evaluation and management",
+ "left": [
+  {
+   "h": "Three mechanisms",
+   "items": [
+    "↑ Endogenous acid (lactate, ketones, renal failure)",
+    "Exogenous acid or toxin (salicylate, ethylene glycol)",
+    "↑ Cl⁻ relative to Na⁺ (0.9% saline, acetazolamide)",
+    "Only the first two raise the anion gap"
+   ]
+  },
+  {
+   "h": "Compensation",
+   "items": [
+    "Bicarbonate buffering: seconds",
+    "Respiratory: ↑ minute ventilation (lost if ventilated)",
+    "Renal: hours–days; ↑ NH₄⁺ excretion, NHE3",
+    "Liver: metabolises lactate, acetate, citrate"
+   ]
+  },
+  {
+   "h": "Common ICU causes",
+   "items": [
+    "DKA, lactic acidosis, chloride-associated",
+    "Sepsis: multifactorial",
+    "Renal failure: phosphate, sulphate, urate",
+    "SGLT2 inhibitors: ketones + Cl⁻ effect",
+    "β2-agonist (adrenaline) lactate – relatively benign"
+   ]
+  },
+  {
+   "h": "Less common",
+   "items": [
+    "Pyroglutamic acid: paracetamol, flucloxacillin",
+    "Methanol/ethylene glycol: osmolar gap first",
+    "Renal tubular acidosis",
+    "Propofol infusion syndrome; citrate toxicity"
+   ]
+  },
+  {
+   "h": "Consequences",
+   "items": [
+    "↓ Contractility and catecholamine response",
+    "Arrhythmias, vasodilatation, ↑ PVR",
+    "Hyperkalaemia; right shift of O₂ curve",
+    "Cause matters: lactic pH <6.9 lethal, DKA much less so",
+    "Chronic: bone loss, CKD progression, muscle wasting"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Traditional tools",
+   "items": [
+    "AG = Na⁺ + K⁺ − Cl⁻ − HCO₃⁻ (normal 6–12)",
+    "Expected AG = albumin (g/L) ÷ 4",
+    "Low albumin masks a high AG",
+    "Base deficit doesn't show cause – don't 'chase' it with saline"
+   ]
+  },
+  {
+   "h": "Stewart approach",
+   "items": [
+    "Determinants: SID, A_TOT, PCO₂",
+    "SIDa = Na⁺ − Cl⁻ (normal ~35)",
+    "SIDa <35 → chloride-associated (NAGMA)",
+    "SIG = actual AG − albumin/4 (normal 0 ± 2)",
+    "↑ SIG = albumin-corrected HAGMA"
+   ]
+  },
+  {
+   "h": "Stepwise approach",
+   "items": [
+    "1. Hypoalbuminaemia? (masks acidosis)",
+    "2. SIDa reduced? → chloride excess",
+    "3. SIG >2? → lactate, ketones, renal, toxins",
+    "4. Expected PaCO₂ = 1.5×HCO₃⁻ + 8 ± 2 mmHg",
+    "PaCO₂ ≈ last two digits of the pH"
+   ]
+  },
+  {
+   "h": "Treat the cause",
+   "items": [
+    "Lactate: restore perfusion; source control",
+    "DKA: insulin, fluid, electrolytes",
+    "Toxic alcohols: fomepizole/ethanol, RRT",
+    "Pyroglutamic: NAC, stop paracetamol/fluclox",
+    "Chloride: stop saline; balanced or high-SID fluid"
+   ]
+  },
+  {
+   "h": "Bicarbonate",
+   "items": [
+    "BICAR-ICU: no overall benefit",
+    "Subgroup with AKI: ↓ mortality and RRT",
+    "Paeds: no benefit; ↓ Ca²⁺, ↓ K⁺, ↑ Na⁺",
+    "Useful in salicylate and toxic alcohol poisoning",
+    "CKD: oral if HCO₃⁻ <22 to slow GFR decline"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Causes: ↑ endogenous acid, exogenous acid, ↑ Cl⁻ relative to Na⁺",
+  "Use traditional and Stewart approaches together",
+  "Outcome depends on the cause",
+  "Lactic acidosis does badly; DKA usually does well",
+  "Treat the underlying condition, not the acidosis"
+ ],
+ "tips": [
+  "DKA after 6 L saline: HAGMA becomes a chloride-associated acidosis",
+  "Always correct the AG for albumin",
+  "Ventilated patients can't compensate by breathing",
+  "Mild acidosis may even protect cells"
+ ]
+}

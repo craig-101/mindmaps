@@ -1,0 +1,137 @@
+{
+ "title": "Pharmacokinetics in sepsis",
+ "citation": "Charlton M, Thompson JP. BJA Education 2019;19(1):7–13.",
+ "doi": "10.1016/j.bjae.2018.09.006",
+ "tagline": "Absorption, distribution, metabolism and elimination all shift: dose from first principles",
+ "centre": [
+  "Pharmacokinetics",
+  "in Sepsis"
+ ],
+ "leftHeading": "PK Principles",
+ "rightHeading": "Drug Classes",
+ "left": [
+  {
+   "h": "Why PK changes",
+   "items": [
+    "Cytokines, capillary leak",
+    "Fluid resuscitation expands body water",
+    "Microcirculatory failure",
+    "Variable, dynamic, hard to predict"
+   ]
+  },
+  {
+   "h": "Absorption",
+   "items": [
+    "Gastroparesis, ileus, opioids",
+    "Vasopressors cut gut flow",
+    "SC/IM erratic (LMWH anti-Xa)",
+    "Transdermal increased in fever"
+   ]
+  },
+  {
+   "h": "Distribution",
+   "items": [
+    "Lipophilic: lower VD, higher levels",
+    "Hydrophilic: higher VD, underdosing",
+    "Acidaemia: weak bases more ionised",
+    "Extracorporeal circuits raise VD"
+   ]
+  },
+  {
+   "h": "Protein binding",
+   "items": [
+    "Low albumin: more free acidic drug",
+    "Midazolam faster onset",
+    "High AAG: less free basic drug",
+    "Opioids less effective"
+   ]
+  },
+  {
+   "h": "Metabolism",
+   "items": [
+    "High ER (>0.7): flow dependent",
+    "Morphine, fentanyl, propofol, ketamine",
+    "Low ER: enzyme dependent (CYP450)",
+    "Cytokines, hypoxic hepatitis, cholestasis"
+   ]
+  },
+  {
+   "h": "Elimination",
+   "items": [
+    "AKI in 15–38%",
+    "Augmented renal clearance early",
+    "Load normally; adjust interval/dose",
+    "CRRT clears only free drug"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "IV anaesthetics",
+   "items": [
+    "Propofol 98% bound: reduce, titrate",
+    "Avoid propofol >4 mg/kg/h (PRIS)",
+    "Thiopental: zero-order on infusion",
+    "Ketamine 0.25–0.5 mg/kg in shock"
+   ]
+  },
+  {
+   "h": "Volatiles and benzos",
+   "items": [
+    "Low B:G (haemodilution, fever): faster",
+    "MAC reduced in sepsis models",
+    "Benzos: VD up to 3×; active metabolites",
+    "Bolus rather than infuse"
+   ]
+  },
+  {
+   "h": "NMBAs",
+   "items": [
+    "Atracurium: organ independent",
+    "Rocuronium: bile; prolonged in liver failure",
+    "Low K, Ca; high Mg; acidosis prolong",
+    "Sux: low cholinesterase in sepsis"
+   ]
+  },
+  {
+   "h": "Reversal and opioids",
+   "items": [
+    "Neostigmine: no change",
+    "Sugammadex: avoid in AKI",
+    "Morphine-6-G accumulates in AKI",
+    "Remifentanil unaffected"
+   ]
+  },
+  {
+   "h": "Vasoactive drugs",
+   "items": [
+    "Vascular hyporesponsiveness",
+    "Receptor down-regulation, NO",
+    "KATP channels open with acidosis",
+    "Alter other drugs' PK via flow"
+   ]
+  },
+  {
+   "h": "Antimicrobials",
+   "items": [
+    "Hydrophilic: β-lactams, aminoglycosides",
+    "Give maximal loading dose",
+    "β-lactams by extended/continuous infusion",
+    "Metronidazole ⅓ dose in liver failure"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Sepsis alters drug handling even without overt organ failure",
+  "Absorption, distribution, metabolism and elimination are all affected",
+  "Treatments such as fluids and vasopressors can increase PK variability",
+  "Hydrophilic antibiotics need maximal loading doses",
+  "Reduce and titrate anaesthetic and sedative doses; involve pharmacists"
+ ],
+ "tips": [
+  "Avoid transdermal opioids in sepsis",
+  "Use neuromuscular monitoring",
+  "Prefer remifentanil or atracurium in organ failure",
+  "Use the Renal Drug Handbook"
+ ]
+}

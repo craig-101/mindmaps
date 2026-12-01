@@ -1,0 +1,139 @@
+{
+ "title": "Causes and management of impaired gas exchange in critically ill patients",
+ "citation": "Morris T, Young A, Thomas C. BJA Education 2025;25(3):90–98.",
+ "doi": "10.1016/j.bjae.2024.11.001",
+ "tagline": "V/Q mismatch underlies most ICU hypoxaemia – treat the mechanism",
+ "centre": [
+  "Impaired gas exchange",
+  "in the critically ill"
+ ],
+ "leftHeading": "Physiology and mechanisms",
+ "rightHeading": "Causes and management",
+ "left": [
+  {
+   "h": "Ventilation",
+   "items": [
+    "Dependent alveoli on steeper compliance curve – ventilated more",
+    "Compliance best near FRC",
+    "Closing capacity > FRC (age, disease) – airway closure, shunt"
+   ]
+  },
+  {
+   "h": "Perfusion",
+   "items": [
+    "Gravity: bases perfused more (~30 cmH₂O gradient upright)",
+    "Dorsal regions stay preferentially perfused when prone",
+    "PVR lowest at FRC",
+    "West zones 1–4 change with volume status, CO and ventilation"
+   ]
+  },
+  {
+   "h": "V/Q matching",
+   "items": [
+    "Overall V/Q ~0.8; rises base to apex",
+    "Low V/Q → shunt, hypoxaemia",
+    "High V/Q → dead space, hypercarbia",
+    "HPV ↑ by acidaemia, hypercarbia; ↓ by alkalosis, vasodilators, volatiles (not IV agents)"
+   ]
+  },
+  {
+   "h": "Diffusion and A–a gradient",
+   "items": [
+    "Fick's law: SA × D × ΔP / thickness",
+    "O₂ normally perfusion-limited; CO₂ 20× more soluble",
+    "A–a gradient normally <2 kPa",
+    "Normal gradient: hypoventilation, low FiO₂",
+    "Raised: shunt, V/Q mismatch, diffusion"
+   ]
+  },
+  {
+   "h": "Shunt",
+   "items": [
+    "Physiological <5% CO (bronchial, Thebesian veins)",
+    "True shunt (V=0) barely responds to O₂; low V/Q does",
+    "Little effect on CO₂",
+    "Low SvO₂ (low CO) worsens shunt hypoxaemia"
+   ]
+  },
+  {
+   "h": "Dead space",
+   "items": [
+    "VA = f × (VT − VD); anatomical ~2 ml/kg",
+    "Low CO + high airway pressure → ↑ West zone 1",
+    "↑ PaCO₂ lowers PAO₂ (alveolar gas equation)",
+    "Ventilatory ratio >2 predicts ARDS mortality",
+    "PaCO₂–ETCO₂ >1 kPa = high alveolar dead space"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Causes",
+   "items": [
+    "Alveolar hypoventilation: sedation, weakness, exhaustion, rapid shallow breathing",
+    "V/Q mismatch: pneumonia, ARDS, atelectasis, oedema, contusion",
+    "PE: dead space + shunt from inflammation",
+    "Obstructive disease: hyperinflation, high V/Q, hypoventilation",
+    "Diffusion (rarely primary): oedema, emphysema, fibrosis",
+    "R→L shunt via PFO (up to 25% of people) – check with TOE"
+   ]
+  },
+  {
+   "h": "Ventilation and PEEP",
+   "items": [
+    "PEEP ≥5 cmH₂O in all ventilated patients (5–10 if obese)",
+    "5–20 cmH₂O in low-compliance lung; ↓ oedema",
+    "PPV ↓ LV afterload (helps LV failure) but may harm RV",
+    "Lung protection: VT 4–8 ml/kg IBW, Pplat <30, permissive hypercapnia",
+    "I:E 1:1 or inverse ↑ mean airway pressure"
+   ]
+  },
+  {
+   "h": "Positioning",
+   "items": [
+    "Semi-recumbent reduces atelectasis",
+    "Prone ≥16 h/day ↓ mortality in severe ARDS",
+    "Better V/Q, less abdominal compression, drainage",
+    "Risks: tube obstruction, instability, eye and pressure injury"
+   ]
+  },
+  {
+   "h": "Sedation, NMB, recruitment",
+   "items": [
+    "NMBD: no mortality benefit; ↓ barotrauma; rescue use",
+    "Recruitment e.g. 30–35 cmH₂O for 30 s – caution if hypovolaemic",
+    "Routine recruitment in ARDS linked to ↑ mortality (very high PEEP)"
+   ]
+  },
+  {
+   "h": "Airway clearance",
+   "items": [
+    "Humidification, nebulised saline, mucolytics",
+    "Suction and bronchoscopy interrupt PEEP – only when indicated",
+    "Bronchoscopy for mucus plugging and sampling",
+    "Physiotherapy and early mobilisation"
+   ]
+  },
+  {
+   "h": "Circulation",
+   "items": [
+    "Correct low CO to raise SvO₂ and improve oxygenation",
+    "Excess fluid causes pulmonary oedema",
+    "Guide fluids with echocardiography"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Normal gas exchange needs matched ventilation and perfusion",
+  "Many diseases impair ventilation, perfusion or both",
+  "Target treatment at the underlying mechanism",
+  "Heart–lung interactions matter in ventilated patients",
+  "Recruit lung, clear airways and optimise pulmonary blood flow"
+ ],
+ "tips": [
+  "Use the A–a gradient to separate hypoventilation from shunt or V/Q mismatch",
+  "Rising PaCO₂–ETCO₂ gap? Think low CO, high PEEP or PE",
+  "Unexplained refractory hypoxaemia – look for a PFO",
+  "Cardiac output affects oxygenation via SvO₂"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "title": "Management of paediatric acute respiratory distress syndrome",
+ "tagline": "Paediatric-specific definition, lung-protective ventilation and rescue therapies",
+ "citation": "Schneider N, Johnson M. BJA Education 2022;22(9):364–370.",
+ "doi": "10.1016/j.bjae.2022.04.004",
+ "centre": [
+  "Paediatric ARDS",
+  "(PARDS)"
+ ],
+ "leftHeading": "Definition, physiology and ventilation",
+ "rightHeading": "Rescue and adjunct therapies",
+ "left": [
+  {
+   "h": "PALICC definition",
+   "items": [
+    "Within 7 days of known insult",
+    "New infiltrate(s) of parenchymal disease (not necessarily bilateral)",
+    "Not explained by cardiac failure / fluid overload",
+    "Exclude perinatal lung disease",
+    "Severity by OI / OSI (not P/F): Mild: OI 4–8 / OSI 5–7.5; Moderate: OI 8–16 / OSI 7.5–12.3; Severe: OI ≥16 / OSI ≥12.3",
+    "Adapted criteria: cyanotic CHD, chronic lung disease, LV dysfunction"
+   ]
+  },
+  {
+   "h": "Paediatric physiology",
+   "items": [
+    "Small compliant airways: resistance ∝ 1/r⁴",
+    "Horizontal ribs, diaphragmatic breathing",
+    "Compliant chest wall → low FRC",
+    "Closing volume > FRC until 6–8 yr → atelectasis",
+    "Limited reserve; benefit from PEEP/CPAP"
+   ]
+  },
+  {
+   "h": "Aetiology & outcome",
+   "items": [
+    "Pneumonia/LRTI 67% (mortality 12%)",
+    "Sepsis 16% (30%)",
+    "Aspiration 8%; trauma 4%",
+    "Drowning (67%) & non-septic shock (60%) highest mortality",
+    "PARDIE: 145 PICUs, 27 countries"
+   ]
+  },
+  {
+   "h": "Lung-protective ventilation",
+   "items": [
+    "No mode proven superior",
+    "Vt 5–8 ml/kg PBW (3–6 if poor compliance)",
+    "Plateau ≤28 cmH₂O (29–32 if stiff chest wall)",
+    "Moderately raised PEEP (10–15) titrated",
+    "Recruitment: slow stepwise PEEP; no sustained inflation",
+    "Gas targets: SpO₂ 92–97% (PEEP <10); SpO₂ 88–92% in severe (PEEP ≥10); Permissive hypercapnia pH 7.15–7.30; Exclude ↑ICP, PHT, unstable/cardiac patients"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "HFOV",
+   "items": [
+    "For refractory hypoxaemia; consider if Pplat ≥28",
+    "Tiny Vt (1–3 ml/kg) at 3–20 Hz, high mean pressure",
+    "Gas exchange: Bulk flow; Taylor dispersion; Pendelluft; Cardiogenic mixing, molecular diffusion",
+    "Setup: MAP 2–4 above conventional; FiO₂ 1.0 then wean; Hz: preterm 10–13, term 8–10, child 6–8; ΔP: wiggle to mid-thigh; I:E 1:3; Usually neuromuscular block",
+    "Troubleshoot & wean: Hypoxia → FiO₂, then MAP +1; Hypercapnia → ↑ΔP, ↓Hz, check tube; Hypotension → fluids; ↓MAP if overinflated; Wean FiO₂ <0.4, then MAP to ~15 → conventional",
+    "Adult OSCILLATE/OSCAR negative; PROSpect ongoing"
+   ]
+  },
+  {
+   "h": "Non-ventilatory",
+   "items": [
+    "Steroids: not routine (insufficient data)",
+    "iNO: not routine – PHT, RV failure, bridge to ECMO",
+    "Prone: consider in severe, not routine",
+    "Surfactant: not recommended",
+    "Neuromuscular block: minimal effective dose",
+    "Fluids: avoid positive balance after resuscitation"
+   ]
+  },
+  {
+   "h": "ECMO",
+   "items": [
+    "Survival to discharge ~60% (ELSO 2019)",
+    "Indications: P/F <60–80 or OI >40 sustained; Failure of rescue therapies; MAP >20–25 (conventional) / >30 (HFOV); pH <7.1 from hypercapnia",
+    "Reversible disease, no anticoagulation contraindication",
+    "Refer early"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "PALICC: parenchymal disease, not necessarily bilateral infiltrates",
+  "Severity graded by OI/OSI rather than P/F ratio",
+  "HFOV is used for refractory hypoxaemia",
+  "Few robust trials – practice is largely institutional"
+ ],
+ "tips": [
+  "Vt 5–8 ml/kg PBW; plateau ≤28 cmH₂O",
+  "Titrate moderately raised PEEP (10–15)",
+  "Steroids, iNO and surfactant are not routine",
+  "Refer early for ECMO"
+ ]
+}

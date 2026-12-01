@@ -1,0 +1,109 @@
+{
+ "title": "Severe community-acquired pneumonia",
+ "tagline": "Recognise severity early, treat promptly and look hard when patients fail to improve",
+ "citation": "Morgan AJ, Glossop AJ. BJA Education 2015;16(5):167–172.",
+ "doi": "10.1093/bjaed/mkv052",
+ "centre": [
+  "Severe CAP",
+  "in intensive care"
+ ],
+ "leftHeading": "Disease and diagnosis",
+ "rightHeading": "Assessment and management",
+ "left": [
+  {
+   "h": "Definition & epidemiology",
+   "items": [
+    "Acute parenchymal lung infection, onset in community (or <48 h of admission)",
+    "Incidence 1.6–10.6 per 1000 adults/yr (Europe)",
+    "1.2–10% of hospitalised CAP need ICU",
+    "Commonest cause of septic shock needing ICU; high mortality"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "items": [
+    "Infective signs: fever, leucocytosis",
+    "Cough, sputum, tachypnoea, pleuritic pain",
+    "New infiltrate on CXR",
+    "Elderly/immunosuppressed may present atypically"
+   ]
+  },
+  {
+   "h": "Pathogens",
+   "items": [
+    "S. pneumoniae (commonest): Alcohol, HIV, IVDU, hyposplenism; Effusion, empyema; falling with vaccination",
+    "S. aureus / PVL-SA: Post-influenza; necrotising, cavitating; Haemoptysis, shock, leucopenia, skin pustules; High mortality",
+    "Legionella: Smoking, travel; Neuro signs, ↑CK, diarrhoea, LFTs, relative bradycardia",
+    "Gram-negatives: Klebsiella, Pseudomonas, Acinetobacter; Structural lung disease, aspiration, recent antibiotics",
+    "Viruses: 18–30% of severe CAP; ~20% bacterial–viral co-infection → more severe",
+    "Atypicals: Mycoplasma, Chlamydophila, Coxiella"
+   ]
+  },
+  {
+   "h": "Healthcare-associated pneumonia",
+   "items": [
+    "Recent hospital stay >2 days in 90 days",
+    "Nursing home, haemodialysis",
+    "Recent i.v. antibiotics, chemo, wound care",
+    "Immunosuppression → risk of MDR organisms"
+   ]
+  },
+  {
+   "h": "Investigations",
+   "items": [
+    "Radiology: CXR first-line; Multilobar: Legionella, Strep, Staph; Cavitation: S. aureus, Gram-negatives, TB",
+    "Microbiology: No pathogen in ≥30%; Sputum & blood cultures, respiratory PCR; Urinary pneumococcal & Legionella antigen; HIV test if pneumococcal/severe/atypical"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Severity scoring",
+   "items": [
+    "CURB-65 (1 point each): Confusion; Urea >7 mmol/L; RR ≥30; SBP <90 or DBP ≤60; Age ≥65; 0–1 low; 2 intermediate; 3–5 high (>15% mortality)",
+    "IDSA/ATS: Major: invasive ventilation, vasopressor shock; Minor: RR ≥30, P/F ≤250, multilobar, confusion, urea, ↓WBC, ↓plt, hypothermia, hypotension",
+    "SMART-COP predicts need for ventilatory/vasopressor support",
+    "NICE: CURB-65 + clinical judgement + ABG"
+   ]
+  },
+  {
+   "h": "Management",
+   "items": [
+    "Antimicrobials: Early empirical, broad (BTS/NICE + local); Cover pneumococcus, S. aureus, Legionella, Gram-negatives; 7–10 days initially; Antivirals for severe influenza",
+    "Respiratory: HFO → NIV (immunosuppressed, COPD, PJP) or intubation; Lung-protective ventilation; Refractory: prone, ECCO2R, ECMO",
+    "Cardiovascular: Surviving Sepsis approach; Fluids, vasopressors guided by flow monitoring/echo",
+    "Supportive: VAP & line bundles, nutrition; VTE & stress-ulcer prophylaxis; Steroids not routine (except PJP)"
+   ]
+  },
+  {
+   "h": "Complications",
+   "items": [
+    "Effusion/empyema in up to 60% → US-guided aspiration",
+    "ARDS",
+    "Cavitation / abscess",
+    "Cardiac: MI, arrhythmia, heart failure",
+    "Multi-organ failure, CNS events"
+   ]
+  },
+  {
+   "h": "Non-response",
+   "items": [
+    "No improvement by 72 h",
+    "Up to 40% in ICU patients; mortality ↑ several-fold",
+    "Consider resistant organism, TB, fungus, empyema, non-infective mimic"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Commonest cause of septic shock needing ICU",
+  "Use severity scores plus clinical judgement",
+  "Prompt appropriate antimicrobials are central",
+  "Up to 40% of ICU patients fail to respond"
+ ],
+ "tips": [
+  "Ask about healthcare contact – raises MDR risk",
+  "Elderly or immunosuppressed may present atypically",
+  "No improvement by 72 h → look for resistant organism, TB, empyema",
+  "Ultrasound-guide aspiration of effusions"
+ ]
+}

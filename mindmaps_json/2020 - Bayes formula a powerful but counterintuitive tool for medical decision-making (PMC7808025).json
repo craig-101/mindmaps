@@ -1,0 +1,137 @@
+{
+ "title": "Bayes' formula: a powerful but counterintuitive tool for medical decision-making",
+ "citation": "Webb MPK, Sidebotham D. BJA Education 2020;20(6):208–213.",
+ "doi": "10.1016/j.bjae.2020.03.002",
+ "tagline": "Using conditional probability and Bayes' formula to interpret diagnostic tests, P-values and Bayesian trial analyses",
+ "centre": [
+  "Bayes'",
+  "Formula"
+ ],
+ "leftHeading": "Diagnostic Testing",
+ "rightHeading": "Hypothesis Testing & Bayesian Inference",
+ "left": [
+  {
+   "h": "Conditional probability",
+   "items": [
+    "P(A|B): A given B is true",
+    "Independent: P(A and B) = P(A) × P(B)",
+    "P(fever|lymphoma) ≠ P(lymphoma|fever)",
+    "Prior × information → posterior"
+   ]
+  },
+  {
+   "h": "Bayes' formula",
+   "items": [
+    "P(A|B) = P(A) × P(B|A) / P(B)",
+    "Prior = prevalence",
+    "Information = sensitivity and specificity",
+    "Posterior = predictive value"
+   ]
+  },
+  {
+   "h": "Test properties",
+   "items": [
+    "Sensitivity P(T+|D+): about the test",
+    "Specificity P(T−|D−): about the test",
+    "PPV P(D+|T+) and NPV: about the patient",
+    "PPV and NPV vary with prevalence"
+   ]
+  },
+  {
+   "h": "Odds form",
+   "items": [
+    "Post-test odds = pre-test odds × likelihood ratio",
+    "LR+ = sensitivity / (1 − specificity)",
+    "Odds = P / (1 − P)",
+    "LR shows how much a test shifts belief"
+   ]
+  },
+  {
+   "h": "Prevalence effect",
+   "items": [
+    "99%/99% test, prevalence 1 in 100,000: PPV 0.01%",
+    "Prevalence 1%: PPV 50%",
+    "Prevalence 10%: PPV 92%",
+    "Low specificity slashes PPV"
+   ]
+  },
+  {
+   "h": "Real examples",
+   "items": [
+    "Mammography (87%/89%, 1% prevalence): PPV ~7%, NPV >99%",
+    "Adding ultrasound: fewer missed cancers, more false alarms",
+    "HIT immunoassay (90%/40%): PPV 1.5%",
+    "High 4T score lifts PPV to ~60%; confirm with functional assay"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "P-values",
+   "items": [
+    "P(data|H₀), not P(H₀|data)",
+    "Says nothing about whether H₁ is true",
+    "Like sensitivity: about the test, not the hypothesis",
+    "Common source of misinterpretation"
+   ]
+  },
+  {
+   "h": "Error terms",
+   "items": [
+    "Alpha = P(T+|H₀): type I error (≈1 − specificity)",
+    "Power = P(T+|H₁) (≈ sensitivity)",
+    "Beta = 1 − power: type II error",
+    "Usually alpha 0.05, power 0.8"
+   ]
+  },
+  {
+   "h": "False positive risk",
+   "items": [
+    "FPR = P(H₀|T+)",
+    "FPR = (1−prior)α / [(1−prior)α + prior × power]",
+    "Prior 0.5, power 0.8: FPR ~6%",
+    "Prior 0.2, power 0.2: FPR 50%"
+   ]
+  },
+  {
+   "h": "Why findings mislead",
+   "items": [
+    "Small discovery trials often underpowered",
+    "'Long-shot' hypotheses have low priors",
+    "FPR often >50% despite P <0.05",
+    "Basis of Ioannidis' critique"
+   ]
+  },
+  {
+   "h": "Bayesian inference",
+   "items": [
+    "Posterior odds = prior odds × likelihood ratio",
+    "No privileged null hypothesis",
+    "Updated as new data appear",
+    "No binary positive/negative result"
+   ]
+  },
+  {
+   "h": "EOLIA re-analysis",
+   "items": [
+    "ECMO in ARDS: 35% vs 45% mortality, P = 0.09",
+    "Prior evidence favoured ECMO",
+    "Enthusiastic prior: 95% probability of ≥4% benefit",
+    "Bayesian view showed likely benefit"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Bayes' formula updates a prior probability with new information",
+  "Predictive values depend heavily on disease prevalence",
+  "A positive result for a rare disease is usually a false positive",
+  "A P-value is not the probability that the hypothesis is false",
+  "Underpowered studies of unlikely hypotheses have high false positive risk"
+ ],
+ "tips": [
+  "Estimate pre-test probability before ordering a test",
+  "Use clinical scores (e.g. 4T) to raise the prior",
+  "Use high-sensitivity tests to rule out disease",
+  "Ask about power and prior plausibility when reading a positive trial"
+ ]
+}

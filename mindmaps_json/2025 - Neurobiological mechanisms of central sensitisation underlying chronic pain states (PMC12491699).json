@@ -1,0 +1,114 @@
+{
+ "title": "Neurobiological mechanisms of central sensitisation underlying chronic pain states",
+ "citation": "Poisbeau P, Salvat E. BJA Education 2025;25(10):411–418.",
+ "doi": "10.1016/j.bjae.2025.06.005",
+ "tagline": "How amplified excitation and lost inhibition turn acute pain chronic",
+ "centre": [
+  "Central sensitisation",
+  "mechanisms in chronic pain"
+ ],
+ "leftHeading": "Concept and excitatory mechanisms",
+ "rightHeading": "Disinhibition, glia and clinical implications",
+ "left": [
+  {
+   "h": "Concept",
+   "items": [
+    "IASP: ↑responsiveness of central nociceptive neurones to normal or subthreshold input",
+    "'Gain control amplification' of pain signalling",
+    "Clinical signs: dynamic tactile allodynia, temporal summation, secondary hyperalgesia",
+    "Seen in spinal cord, thalamus, amygdala, anterior cingulate cortex"
+   ]
+  },
+  {
+   "h": "History",
+   "items": [
+    "Kandel (Aplysia): habituation and sensitisation",
+    "Woolf: spinal neurones become hyperexcitable, respond to touch, receptive fields widen",
+    "Aβ fibres recruited; local anaesthetic doesn't reverse it"
+   ]
+  },
+  {
+   "h": "Induction phase",
+   "items": [
+    "Requires intense, sustained C-fibre input (TRPV1/TRPA1)",
+    "Windup: short-term plasticity at the spinal synapse",
+    "Glutamate → AMPA, then NMDA once the Mg²⁺ block is removed",
+    "Substance P, CGRP and BDNF amplify the Ca²⁺ rise"
+   ]
+  },
+  {
+   "h": "Enzymatic and genomic phases",
+   "items": [
+    "Ca²⁺ activates PKC, CaMKII, ERK1/2 → receptor phosphorylation",
+    "More glutamate receptors inserted; PP2A opposes this (morphine stimulates PP2A)",
+    "CREB → gene transcription, new synapses",
+    "Long-term change resembles LTP ('molecular memory')"
+   ]
+  },
+  {
+   "h": "Circuit reorganisation",
+   "items": [
+    "Aβ fibres access nociceptive neurones → allodynia",
+    "Gate opens via PKCγ interneurones",
+    "Possible Aβ sprouting into superficial laminae (debated)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Loss of GABA/glycine inhibition",
+   "items": [
+    "Apoptosis of GABAergic interneurones after nerve injury",
+    "↓GABA synthesis by GAD",
+    "Microglia remove inhibitory synapses",
+    "PGE2 → EP2 → phosphorylated α3 glycine receptor → ↓Cl⁻ current"
+   ]
+  },
+  {
+   "h": "Chloride homeostasis",
+   "items": [
+    "KCC2 exports Cl⁻; NKCC1 imports it",
+    "Neuropathy: KCC2 ↓ (microglial BDNF in males; immune cells/CGRP in females)",
+    "↑Intracellular Cl⁻ weakens or reverses inhibition",
+    "NKCC1 overexpression after neonatal stress, inflammation"
+   ]
+  },
+  {
+   "h": "Descending control",
+   "items": [
+    "Rostroventral medulla ON/OFF cell balance shifts to ON",
+    "Opioid restoration fails in neuropathic pain",
+    "↓α2-noradrenergic inhibition; ↑5-HT3 facilitation"
+   ]
+  },
+  {
+   "h": "Glial cells",
+   "items": [
+    "Microglia M1 (pro-inflammatory: IL-1, IL-6, TNFα, CCL2) vs M2",
+    "Minocycline trials inconclusive so far",
+    "Astrocytes: A1 neurotoxic vs A2 protective; astrogliosis",
+    "ACC astrocytes may link to anxiety and depression"
+   ]
+  },
+  {
+   "h": "Clinical implications",
+   "items": [
+    "Treat acute pain well to prevent chronicity",
+    "Block C-fibre input: topical agents, toxins",
+    "Ketamine (NMDA antagonist) during induction or with a peripheral generator",
+    "Body and mind interventions; drugs alone are not enough"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Sensitisation and circuit reorganisation may explain chronic pain",
+  "Central sensitisation covers many molecular mechanisms of hyperexcitability",
+  "Clinically it is a gain amplification producing pain hypersensitivity"
+ ],
+ "tips": [
+  "Allodynia and spreading hyperalgesia suggest central sensitisation",
+  "C fibres and NMDA receptors drive induction",
+  "Inhibitory failure matters as much as excitation",
+  "Combine drug and non-drug treatment"
+ ]
+}

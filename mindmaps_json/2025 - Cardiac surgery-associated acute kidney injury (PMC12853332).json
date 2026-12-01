@@ -1,0 +1,94 @@
+{
+ "title": "Cardiac surgery-associated acute kidney injury",
+ "tagline": "Common, harmful and only partly preventable",
+ "citation": "Oosterom-Eijmael MJP, Hermanns H, Lankadeva YR, Hulst AH. BJA Education 2025;26(2):92–100.",
+ "doi": "10.1016/j.bjae.2025.11.001",
+ "centre": [
+  "Cardiac surgery-associated",
+  "AKI"
+ ],
+ "leftHeading": "Mechanisms and diagnosis",
+ "rightHeading": "Prevention",
+ "left": [
+  {
+   "h": "Why it matters",
+   "items": [
+    "2nd commonest cause of ICU AKI (after sepsis)",
+    "5× risk of CKD",
+    "↑ mortality up to 10 years"
+   ]
+  },
+  {
+   "h": "Pathophysiology",
+   "items": [
+    "Hypoperfusion: Low CO, hypotension, CPB, cross-clamp; Autoregulation lost below MAP ~80; Hypothermia, haemodilution, non-pulsatile flow; Venous congestion ↓ GFR",
+    "Hypoxia: Medulla PO₂ 10–30 vs cortex ~50 mmHg; Haemodilution, O₂ shunting; Hyperglycaemia ↑ O₂ demand",
+    "Neurohumoral: Sympathetic vasoconstriction; Angiotensin II: ↑filtration fraction, ↓cortical O₂",
+    "Inflammation & oxidative stress: DAMPs, CPB circuit contact; Reperfusion: leucocytes, succinate → ROS; Haemolysis: free Hb scavenges NO"
+   ]
+  },
+  {
+   "h": "Risk factors",
+   "items": [
+    "Patient: CKD / low renal reserve; Age, diabetes, heart failure, low EF; COPD, anaemia, PVD; Female sex (some scores)",
+    "Surgical: Long CPB & clamp time; Complex, emergency, redo surgery; Hypotension, low-flow phases; Transfusion, vasoactive drugs, congestion",
+    "Scores: Cleveland Clinic, Mehta, Simplified Renal Index"
+   ]
+  },
+  {
+   "h": "Diagnosis",
+   "items": [
+    "KDIGO: Stage 1: creatinine +26.5 µmol/L in 48 h or ×1.5 in 7 days; UO <0.5 ml/kg/h 6–12 h; Stage 2: ×2–2.9; UO <0.5 >12 h; Stage 3: ×3, ≥353.6 µmol/L or RRT; UO <0.3 >24 h or anuria 12 h",
+    "Creatinine rises late; UO confounded by fluids/diuretics",
+    "Biomarkers: NephroCheck (TIMP-2·IGFBP7) – FDA approved; NGAL – peaks 6 h; KIM-1, DKK3 (research)",
+    "Renal functional reserve, urinary PO₂, renal resistive index"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Prevention – perfusion",
+   "items": [
+    "Amino acid infusion ↓ AKI (26.9 vs 31.7%)",
+    "Higher MAP target – no benefit",
+    "Vasopressin may beat noradrenaline (efferent constriction)",
+    "NO via CPB circuit – small studies",
+    "Avoid rapid rewarming & hyperthermia",
+    "Off-pump surgery ↓ AKI"
+   ]
+  },
+  {
+   "h": "Prevention – oxygen & inflammation",
+   "items": [
+    "Treat preoperative anaemia; limit transfusion",
+    "SGLT2 inhibitors (pilot RCT)",
+    "Goal-directed perfusion (DO₂ targets)",
+    "Dexmedetomidine – possible benefit",
+    "No benefit: furosemide, steroids, bicarbonate, vitamin C",
+    "Cytokine filtration – one positive trial"
+   ]
+  },
+  {
+   "h": "KDIGO bundle",
+   "items": [
+    "Stop ACEi/ARB first 48 h",
+    "Avoid NSAIDs, aminoglycosides, contrast",
+    "Optimise volume & MAP ≥65 with monitoring",
+    "Close creatinine & UO monitoring",
+    "Glucose 6.1–8.3 mmol/L"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "A common complication with long-term harm",
+  "Hypoperfusion, hypoxia, inflammation and neurohumoral activation",
+  "KDIGO criteria diagnose and stage AKI",
+  "Reduced renal oxygen delivery increases risk"
+ ],
+ "tips": [
+  "Apply the KDIGO bundle in high-risk patients",
+  "Stop ACEi/ARB for the first 48 h",
+  "Avoid nephrotoxins: NSAIDs, aminoglycosides, contrast",
+  "Amino acid infusion reduced AKI in one large trial"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "title": "Perioperative atrial fibrillation",
+ "citation": "Haysley J, Soliman-Aboumarie H, Huang J, Kalra DK. BJA Education 2025;25(3):99–106.",
+ "doi": "10.1016/j.bjae.2024.10.006",
+ "tagline": "Common, mostly self-limiting, but a marker of harm – prevent, rate-control, anticoagulate wisely",
+ "centre": [
+  "Perioperative",
+  "atrial fibrillation"
+ ],
+ "leftHeading": "Incidence, mechanisms and risk",
+ "rightHeading": "Prevention and management",
+ "left": [
+  {
+   "h": "Incidence",
+   "items": [
+    "Peak ~48 h; 70% within 4 days; late (to 30 days) in 4% after cardiac surgery",
+    "Non-cardiac 3–8%; thoracic up to 30%; cardiac up to 80%",
+    "CABG 15–40%; valve 37–50%; mitral ~50%; CABG + valve ~70%",
+    "Open abdominal > laparoscopic; 25% of >85s after abdominal surgery"
+   ]
+  },
+  {
+   "h": "Mechanisms",
+   "items": [
+    "Sympathetic surge and catecholamines from stress and pain",
+    "Hypoxaemia, hypercarbia → pulmonary vasoconstriction → RA dilation",
+    "Hypo/hypervolaemia, hypotension, anaemia, electrolytes",
+    "Cardiac surgery: inflammation, CPB, cross-clamp, cannulation injury",
+    "ICU: sepsis; adrenaline and dopamine most arrhythmogenic"
+   ]
+  },
+  {
+   "h": "Patient risk factors",
+   "items": [
+    "Age, male sex, high BMI, hypertension, diabetes, OSA",
+    "Low LVEF, valve and coronary disease, cardiomyopathy",
+    "Renal and hepatic dysfunction (high MELD)",
+    "Enlarged left atrium"
+   ]
+  },
+  {
+   "h": "Postoperative triggers",
+   "items": [
+    "Stopping beta-blockers (or ACEI)",
+    "Hypomagnesaemia and other electrolyte disturbance",
+    "Critical illness; prolonged ICU stay"
+   ]
+  },
+  {
+   "h": "Risk prediction",
+   "items": [
+    "CHA₂DS₂-VASc, POAF score, HATCH",
+    "COM-AF combines them – best discrimination",
+    "Machine learning models show promise"
+   ]
+  },
+  {
+   "h": "Consequences",
+   "items": [
+    "Stroke: OR 3.5 at 30 days (POISE); doubled 1-yr risk",
+    "↑ CHF (RR 3.9), MI (4.2), cardiac arrest (8.0), pneumonia",
+    "Longer stay (+2.5 days), readmission, cost"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "General prevention",
+   "items": [
+    "Euvolaemia; correct K⁺ and Mg²⁺",
+    "Avoid hypoxaemia, hypercarbia, hypotension",
+    "Optimise chronic illness"
+   ]
+  },
+  {
+   "h": "Drug prophylaxis",
+   "items": [
+    "Continue beta-blockers; start after cardiac surgery (class I) – ↓ POAF 51–68%",
+    "Don't start new beta-blocker pre-/intra-op",
+    "Amiodarone second line: ↓ 57%, NNT 7.4; bradycardia, hypotension, toxicity",
+    "Non-DHP calcium channel blockers if beta-blocker contraindicated",
+    "Magnesium after CABG (meta-analysis); ESC doesn't advise routinely"
+   ]
+  },
+  {
+   "h": "Other strategies",
+   "items": [
+    "Vasopressin rather than noradrenaline in vasoplegia",
+    "Dexmedetomidine sedation (13.6% vs 36.4% with propofol)",
+    "Atorvastatin 7 days before CPB; steroids (IIb); colchicine (COPPS)",
+    "Atrial pacing, posterior pericardiotomy",
+    "Thoracic epidural in non-cardiac surgery – limited data"
+   ]
+  },
+  {
+   "h": "Acute management",
+   "items": [
+    "First treat the cause",
+    "Unstable or very symptomatic → synchronised DC cardioversion",
+    "Stable: rate control – 80% revert within 24 h",
+    "Beta-blocker first; amiodarone, diltiazem, digoxin alternatives",
+    "Target HR <100 (<80 if symptomatic or poor LV)"
+   ]
+  },
+  {
+   "h": "Rhythm control and long term",
+   "items": [
+    "AFFIRM: rate vs rhythm control equivalent",
+    "Amiodarone, flecainide, procainamide, vernakalant (Europe)",
+    "Anticoagulate if POAF >48 h – weigh CHA₂DS₂-VASc vs HAS-BLED and surgical bleeding",
+    "Left atrial appendage exclusion; ablation (surgical MAZE, catheter)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "AF is the commonest perioperative arrhythmia and increases morbidity and mortality",
+  "Understanding pathogenesis helps reduce risk",
+  "Identify high-risk patients and procedures",
+  "Risk factors span patient, surgery and anaesthesia",
+  "Treatment depends on clinical state and the MDT"
+ ],
+ "tips": [
+  "Never forget to restart beta-blockers",
+  "Check potassium and magnesium first",
+  "Rate control and wait – most revert",
+  "Shock with new AF → cardiovert"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "title": "Objective methods for preoperative assessment of functional capacity",
+ "citation": "Silvapulle E, Darvall J. BJA Education 2022;22(8):312–320.",
+ "doi": "10.1016/j.bjae.2022.03.003",
+ "tagline": "Objective functional capacity: stress echo, 6MWT, shuttle walk and CPET for preoperative risk",
+ "centre": [
+  "Objective functional",
+  "capacity"
+ ],
+ "leftHeading": "CPET variables",
+ "rightHeading": "Tests & evidence",
+ "left": [
+  {
+   "h": "Stress echo",
+   "items": [
+    "ESE or DSE detect inducible ischaemia",
+    "NPV >0.95 for postoperative cardiac events",
+    "Modest sensitivity (0.68 ESE, 0.79 DSE)",
+    "DSE not a direct measure of functional capacity"
+   ]
+  },
+  {
+   "h": "V̇O2 peak",
+   "items": [
+    "Peak O2 uptake at symptom limitation (effort-dependent)",
+    "Distinct from V̇O2 max (plateau – rarely reached)",
+    "<15 ml/kg/min = ↑risk; 15 ≈ 4.28 METs",
+    "Lung resection: >20 low risk, <12 high risk; <10 prohibitive"
+   ]
+  },
+  {
+   "h": "Anaerobic threshold",
+   "items": [
+    "V̇O2 at which anaerobic metabolism begins",
+    "<11 ml/kg/min = ↑risk",
+    "Effort-independent but greater inter-rater variability",
+    "Normal ~50–60% of predicted V̇O2 max"
+   ]
+  },
+  {
+   "h": "V̇E/V̇CO2 at AT",
+   "items": [
+    "Ventilatory efficiency: air moved per litre CO2",
+    "Effort-independent, reproducible",
+    ">34 = ventilatory inefficiency; predicts morbidity",
+    "Rises with age"
+   ]
+  },
+  {
+   "h": "CPET practicalities",
+   "items": [
+    "Incremental cycle ergometry with breath-by-breath gas analysis",
+    "HR, BP, 12-lead ECG, SpO2, work rate",
+    "Global fitness – can't isolate cause of limitation",
+    "Expensive; needs staff, equipment, facility"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "6-min walk test",
+   "items": [
+    "Distance on 30 m corridor; healthy 500–600 m",
+    "<450 m predicted V̇O2 peak <15 in one study; METS: poor correlation",
+    "6MWD >510 m → >3× likelihood of 12-month DFS",
+    "Poorly predicts DFS and 12-month mortality overall"
+   ]
+  },
+  {
+   "h": "Incremental shuttle walk",
+   "items": [
+    "10 m shuttles, speed rises each minute; healthy 560–820 m",
+    "<250 m: fair prediction of complications after colorectal surgery",
+    "<350 m: poorer survival after oesophagectomy",
+    ">400 m probably adequate – no further testing"
+   ]
+  },
+  {
+   "h": "CPET evidence",
+   "items": [
+    "METS: V̇O2 peak <14 linked to pulmonary complications, SSI, ICU",
+    "Adding CPET to age/sex/RCRI didn't improve prediction",
+    "Colson 1725 pts: AT/V̇E/V̇CO2 AUROC 0.47–0.55",
+    "West colorectal: combined model AUROC 0.83"
+   ]
+  },
+  {
+   "h": "Interpretation",
+   "items": [
+    "High NPV – good at identifying low risk",
+    "Low PPV – poor at identifying high risk",
+    "METS cohort low risk (0.4% mortality)",
+    "Multiple sub-threshold variables may predict better than one"
+   ]
+  },
+  {
+   "h": "Guidelines",
+   "items": [
+    "ATS: CPET before lung resection, LVRS, transplant",
+    "ATS: 6MWT before lung resection/transplant",
+    "No CPET guideline for other surgery",
+    "Interpret with age, comorbidity and surgery type"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "The 6-minute walk distance poorly predicts disability-free survival and 12-month mortality after major surgery.",
+  "An ISWD below 250 m gives fair prediction of complications and 30-day mortality after colorectal surgery.",
+  "V̇O2 peak >14–15, AT >11 and V̇E/V̇CO2 at AT ≤41–42 predict low risk after non-cardiopulmonary surgery.",
+  "Values below these thresholds poorly identify high-risk patients.",
+  "No single variable predicts risk adequately; combine results with clinical factors."
+ ],
+ "tips": [
+  "Use CPET mainly to reassure: a good result reliably indicates low risk.",
+  "Don't cancel surgery on a single sub-threshold CPET value.",
+  "A 6MWD over 510 m suggests further testing is unnecessary.",
+  "For lung resection, V̇O2 peak <10 ml/kg/min (<35% predicted) is prohibitive."
+ ]
+}

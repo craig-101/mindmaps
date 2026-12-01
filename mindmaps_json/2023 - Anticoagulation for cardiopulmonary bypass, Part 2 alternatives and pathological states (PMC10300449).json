@@ -1,0 +1,119 @@
+{
+ "title": "Anticoagulation for cardiopulmonary bypass, Part 2: alternatives and pathological states",
+ "citation": "Cartwright B, Mundell N. BJA Education 2023;23(7):256–263.",
+ "doi": "10.1016/j.bjae.2023.03.008",
+ "tagline": "HIT is an immune thrombotic syndrome, not just an antibody – delay surgery if possible, otherwise use bivalirudin; thrombophilias make monitoring unreliable",
+ "centre": [
+  "Anticoagulation for CPB",
+  "Part 2: alternatives and pathology"
+ ],
+ "leftHeading": "HIT and direct thrombin inhibitors",
+ "rightHeading": "Thrombophilia and haemophilia",
+ "left": [
+  {
+   "h": "HIT pathophysiology",
+   "items": [
+    "Type 1: non-immune, 48–72 h, benign",
+    "Type 2: IgG to heparin–PF4, 5–14 days",
+    "Platelet activation, thrombin, endothelial damage",
+    "Thrombosis in 30–50%",
+    "Risk: UFH > LMWH, IV, >4 days, female, bovine"
+   ]
+  },
+  {
+   "h": "Diagnosis",
+   "items": [
+    "4T score: <3 low (NPV >99%), >5 high",
+    "Thrombocytopenia, timing, thrombosis, other causes",
+    "ELISA detects antibody – not the syndrome",
+    "Functional (serotonin release) assay confirms",
+    "Antiplatelet drugs cause false negatives"
+   ]
+  },
+  {
+   "h": "Timing surgery (ASH)",
+   "items": [
+    "Acute/subacute A: delay until functional assay negative (~100 days)",
+    "Urgent: bivalirudin preferred",
+    "Alternatives: plasma exchange then heparin, or heparin + tirofiban/iloprost",
+    "Subacute B or remote HIT: heparin acceptable",
+    "Monitor platelets for 5–10 days after"
+   ]
+  },
+  {
+   "h": "Bivalirudin",
+   "items": [
+    "Bivalent DTI: free and clot-bound thrombin",
+    "Prime 50 mg, bolus 1 mg/kg, infusion 2.5 mg/kg/h",
+    "Half-life 25 min; 80% proteolysis, 20% renal",
+    "Target ACT >2.5× baseline (>300 s)",
+    "No reversal – ultrafiltration, dialysis, factors",
+    "Stagnant blood clots: recirculate shunts every 15–20 min"
+   ]
+  },
+  {
+   "h": "Argatroban",
+   "items": [
+    "Univalent DTI; hepatic clearance – for renal failure",
+    "Bolus 0.1–0.3 mg/kg, infusion 5–25 µg/kg/min",
+    "ACT >450–500 s; narrow window",
+    "More bleeding and transfusion after CPB",
+    "Ecarin clotting time is specific but rarely available"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Antiphospholipid syndrome",
+   "items": [
+    "Thrombotic in vivo, prolonged clotting in vitro",
+    "Raised baseline ACT; unpredictable heparin response",
+    "Celite ACT (less affected than kaolin) >480 s",
+    "Heparin 300–400 IU/kg",
+    "Protamine: often half the calculated dose or less"
+   ]
+  },
+  {
+   "h": "Factor V Leiden",
+   "items": [
+    "Commonest inherited thrombophilia: 5% heterozygous",
+    "Heterozygous 7×, homozygous 80× thrombosis risk",
+    "Resistant to activated protein C",
+    "Graft occlusion and stroke risk",
+    "Standard heparin, ACT and protamine"
+   ]
+  },
+  {
+   "h": "Protein C and S deficiency",
+   "items": [
+    "Protein C: 0.2–0.5%; homozygous 7× risk",
+    "Protein S heterozygous 9× risk; homozygous lethal",
+    "Graft occlusion risk",
+    "Standard or higher heparin; variable antifibrinolytic"
+   ]
+  },
+  {
+   "h": "Haemophilia",
+   "items": [
+    "A (VIII), B (IX): bleeding tracks factor level",
+    "C (XI): bleeding depends on mutation",
+    "Check for factor inhibitors",
+    "Replace to >80–100% on the morning of surgery",
+    "Then heparin to ACT >450 s; tranexamic acid",
+    "Emicizumab makes ACT/aPTT unpredictable"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "HIT type 2 is an immune syndrome of platelet activation, consumption and endothelial damage",
+  "Bivalirudin and argatroban are direct thrombin inhibitors",
+  "Thrombophilia alters anticoagulant pharmacodynamics and monitoring",
+  "Haemophilia: restore factor activity, which normalises clotting tests"
+ ],
+ "tips": [
+  "Tirofiban 0.4 µg/kg/min for 30 min then 0.1 µg/kg/min",
+  "Cangrelor unreliable against HIT-mediated activation",
+  "Argatroban when renal failure rules out bivalirudin",
+  "Involve haematology early"
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "Subjective methods for preoperative assessment of functional capacity",
+ "citation": "Silvapulle E, Darvall J. BJA Education 2022;22(7):249–257.",
+ "doi": "10.1016/j.bjae.2022.02.007",
+ "tagline": "Subjective functional capacity: stair climbing, activities of daily living and the DASI questionnaire",
+ "centre": [
+  "Subjective functional",
+  "capacity"
+ ],
+ "leftHeading": "Methods",
+ "rightHeading": "Evidence & practice",
+ "left": [
+  {
+   "h": "Background",
+   "items": [
+    "4 METs ≈ metabolic cost of major surgery (contested)",
+    "<4.6 METs on treadmill → lower survival in CAD",
+    "V̇O2 peak (best effort) is the reference, not V̇O2 max",
+    "Risk thresholds: V̇O2 peak <15, AT <11 ml/kg/min"
+   ]
+  },
+  {
+   "h": "Stair climbing",
+   "items": [
+    "Two flights (~44 stairs) or four blocks (~600 m)",
+    "Two flights ≈ V̇O2 peak 14–21 ml/kg/min (4–6 METs)",
+    "Timed 12 stairs: ≥26.5 s → complications; ≤15 s → none",
+    "Speed rarely asked; unsuitable if arthritis/back pain limits"
+   ]
+  },
+  {
+   "h": "ADL assessment",
+   "items": [
+    "Poor <4, moderate 4–6, good 7–10, excellent >10 METs",
+    "4 METs: 2 flights, raking leaves, weeding",
+    "Underestimates METs by 3.3 vs stress test (κ = 0.02)",
+    "No validated questionnaire – poor inter-rater reliability"
+   ]
+  },
+  {
+   "h": "DASI",
+   "items": [
+    "12 weighted self-reported activities, <5 min",
+    "V̇O2 peak = 0.43 × DASI + 9.6; METs = V̇O2/3.5",
+    "Score range 0–58.2 (2.74–9.89 METs)",
+    "Correlation with V̇O2 peak only r = 0.43 in METS"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Stair climb evidence",
+   "items": [
+    "Reilly: sens 0.71, spec 0.47, LR+ 1.3",
+    "Buse (4,560 CVD patients): adding to RCRI AUROC 0.67 → 0.72",
+    "Associated with events mainly before high-risk surgery",
+    "METS: poor prediction (AUROC 0.57)"
+   ]
+  },
+  {
+   "h": "ADL evidence",
+   "items": [
+    "Wiklund 5,939: <4 METs predicts cardiac complications AUROC 0.66",
+    "Mortality AUROC 0.52",
+    "Marsman: NPV 0.87 but PPV 0.22 for myocardial injury",
+    "Didn't improve age + RCRI model"
+   ]
+  },
+  {
+   "h": "DASI evidence",
+   "items": [
+    "DASI 34 (≈6.9 METs) achieved only ~5 METs on CPET",
+    "Formula overestimates by ~2 METs at 34",
+    "DASI <34: OR 1.05/point for 30-day death or MI",
+    "Adding to RCRI + NT-proBNP: AUROC 0.67"
+   ]
+  },
+  {
+   "h": "Why DASI still helps",
+   "items": [
+    "Captures strength, cognition, frailty",
+    "Predicted complications where V̇O2 peak didn't",
+    "Most evidence-based threshold: DASI <34",
+    "Consider further cardiac testing below 34"
+   ]
+  },
+  {
+   "h": "Guidelines",
+   "items": [
+    "ACC/AHA: further testing if <4 METs (by DASI)",
+    "ESC/ESA: RCRI + abridged ADL compendium",
+    "Stair climb alone not a screening tool",
+    "Combine with RCRI, biomarkers and surgical risk"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Inability to climb two flights predicts cardiovascular and neurological events with fair sensitivity (0.71) but poor specificity (0.47).",
+  "Unstructured ADL assessment poorly predicts cardiac complications (AUROC 0.66) and mortality (0.52).",
+  "DASI estimates V̇O2 peak inaccurately; don't use it to estimate METs.",
+  "DASI <34 is associated with 30-day death and MI (OR 1.05 per point).",
+  "In a risk model DASI discriminates poorly (AUROC 0.67)."
+ ],
+ "tips": [
+  "Ask how fast the patient climbs stairs, not just whether they can.",
+  "Use the 12-item DASI rather than unstructured ADL questions.",
+  "Treat a DASI score below 34 as a prompt to consider further cardiac assessment.",
+  "Identify non-cardiorespiratory limits (joints, back) that invalidate stair-climbing answers."
+ ]
+}

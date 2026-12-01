@@ -1,0 +1,122 @@
+{
+ "title": "Acid–base balance: a review of normal physiology",
+ "citation": "Shaw I, Gregory K. BJA Education 2022;22(10):396–401.",
+ "doi": "10.1016/j.bjae.2022.06.003",
+ "tagline": "Normal acid–base physiology: why pH matters, buffers, and respiratory, renal and hepatic control",
+ "centre": [
+  "Acid–base balance",
+  "Normal physiology"
+ ],
+ "leftHeading": "pH & buffers",
+ "rightHeading": "Respiratory, renal & hepatic control",
+ "left": [
+  {
+   "h": "History",
+   "items": [
+    "Copenhagen polio epidemic 1952",
+    "Ibsen: deaths from hypoventilation, not alkalosis",
+    "Astrup's pH electrode proved acidaemia",
+    "Hand ventilation via tracheostomy → modern ICU"
+   ]
+  },
+  {
+   "h": "Why pH matters",
+   "items": [
+    "Normal pH 7.35–7.45 = [H⁺] 35–45 nmol/L",
+    "Enzyme function is pH-dependent",
+    "Acidosis ↓ muscle contractility (less free Ca²⁺)",
+    "Bohr effect: ↑ H⁺ stabilises T-state Hb",
+    "At pH 7.2 tissue a–v O₂ difference rises 60→90 ml/L"
+   ]
+  },
+  {
+   "h": "Acid production",
+   "items": [
+    "~13 mol/day, mostly volatile CO₂",
+    "Non-volatile ~80 mmol/day",
+    "Organic: lactate, fatty acids, ketones",
+    "Inorganic: sulphuric, phosphoric"
+   ]
+  },
+  {
+   "h": "Buffers",
+   "items": [
+    "Weak acid + conjugate base",
+    "pH = pKa + log [A⁻]/[HA]",
+    "Strongest near its pKa",
+    "Capacity ~75 mmol/L at pH 7.4",
+    "ECF: bicarbonate, plasma proteins; ICF: Hb, phosphate"
+   ]
+  },
+  {
+   "h": "Bicarbonate system",
+   "items": [
+    "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺ (carbonic anhydrase)",
+    "pKa 6.1; ratio 20:1 at pH 7.4",
+    "Most plentiful buffer",
+    "Open system: lungs remove CO₂",
+    "CO₂ carried as HCO₃⁻ 60%, carbamino 30%, dissolved 10%"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Respiratory control",
+   "items": [
+    "CO₂ crosses BBB; forms H⁺ in poorly buffered CSF",
+    "Medullary chemoreceptors respond to H⁺",
+    "VA rises 1–2 L/min per 0.1 kPa PCO₂",
+    "Response to pH alone only one-tenth as great",
+    "Haldane effect: deoxy-Hb binds more H⁺"
+   ]
+  },
+  {
+   "h": "Renal HCO₃⁻ reabsorption",
+   "items": [
+    ">4000 mmol/day filtered",
+    "80–90% reabsorbed in PCT",
+    "Na⁺/H⁺ exchange + luminal carbonic anhydrase",
+    "Rest reabsorbed in DCT (H⁺/K⁺-ATPase, aldosterone)"
+   ]
+  },
+  {
+   "h": "Renal acid excretion",
+   "items": [
+    "Urine pH 4.5–8; little free H⁺ excreted",
+    "Titratable acid mainly phosphate (pKa 6.8)",
+    "Phosphate: 30–40 mEq H⁺/day",
+    "Ammonium: 40–50 mmol/day"
+   ]
+  },
+  {
+   "h": "Liver–kidney ammonium",
+   "items": [
+    "Urea cycle uses NH₄⁺ + HCO₃⁻ (neutral)",
+    "Glutamine route spares HCO₃⁻",
+    "PCT glutaminase releases NH₄⁺; α-KG → glucose",
+    "Acidosis: ↑ glutamine; 3× NH₄⁺ clearance in 1–2 days"
+   ]
+  },
+  {
+   "h": "Timescales",
+   "items": [
+    "Buffers: seconds to minutes",
+    "Lungs: minutes to hours",
+    "Kidneys: hours to days"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "pH strongly affects enzyme, muscle and haemoglobin function",
+  "Buffers blunt acute acid loads while lungs and kidneys act",
+  "Bicarbonate is the main buffer and works as an open system",
+  "Kidneys reabsorb bicarbonate and excrete acid as phosphate and ammonium",
+  "The liver contributes through the glutamine pathway"
+ ],
+ "tips": [
+  "Remember HCO₃⁻:CO₂ ratio 20:1 gives pH 7.4",
+  "Acidosis shifts the O₂ curve right (Bohr)",
+  "Respiratory compensation is fast, renal is slow",
+  "Lactate is a marker, not a direct perfusion measure"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "title": "Recent advances in skeletal muscle physiology",
+ "tagline": "Calcium handling, energy supply and muscle disease",
+ "citation": "Kaura V, Hopkins PM. BJA Education 2024;24(3):84–90.",
+ "doi": "10.1016/j.bjae.2023.12.003",
+ "centre": [
+  "Skeletal muscle",
+  "physiology"
+ ],
+ "leftHeading": "Normal function",
+ "rightHeading": "Calcium entry and disease",
+ "left": [
+  {
+   "h": "Overview",
+   "items": [
+    "~40% body weight; 50–75% of body protein",
+    "Movement, heat, substrate storage, glucose uptake"
+   ]
+  },
+  {
+   "h": "Action potential",
+   "items": [
+    "Resting potential −70 to −90 mV",
+    "ACh at NMJ → nicotinic receptors → endplate potential",
+    "Nav1.4 propagates AP over sarcolemma",
+    "T-tubules carry AP deep into fibre",
+    "Basis of neuromuscular monitoring; direct depolarisation (sux)"
+   ]
+  },
+  {
+   "h": "Excitation–contraction coupling",
+   "items": [
+    "Cav1.1 (DHPR) senses voltage in t-tubule",
+    "Mechanically coupled to RYR1 – no Ca²⁺ entry needed",
+    "STAC3 – newly recognised essential protein",
+    "Calcium release unit: calsequestrin, triadin, junctophilin",
+    "SR total Ca²⁺ ~11 mM; cytosol ~100 nM",
+    "SERCA re-uptake; NCX & PMCA extrusion"
+   ]
+  },
+  {
+   "h": "Energy",
+   "items": [
+    "ATP stores last <1 s",
+    "Phosphocreatine buffer",
+    "Anaerobic: 2 ATP/glucose – fast, O₂-independent",
+    "Aerobic: up to 38 ATP/glucose",
+    "Metabolic & mitochondrial myopathies (e.g. Barth syndrome)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "New Ca²⁺ entry pathways",
+   "items": [
+    "Store-operated (SOCE): STIM1 senses SR depletion; Opens Orai1 channels; Refills stores during sustained activity",
+    "Excitation-coupled (ECCE): sustains transients with repetitive depolarisation; Cav1.1-dependent",
+    "Resting Ca²⁺ entry: maintains basal Ca²⁺; RYR1 leak contributes"
+   ]
+  },
+  {
+   "h": "Malignant hyperthermia",
+   "items": [
+    "Triggers: volatiles, succinylcholine",
+    "RYR1 main gene; also CACNA1S, STAC3",
+    "Uncontrolled SR release → store depletion → SOCE amplifies",
+    "↑ECCE in MH variants",
+    "Dantrolene inhibits RYR1 & ECCE",
+    "MH susceptibility → altered glucose handling, hyperglycaemia"
+   ]
+  },
+  {
+   "h": "ICU-acquired weakness",
+   "items": [
+    "Critical illness myopathy",
+    "Critical illness polyneuropathy",
+    "Combined neuromyopathy",
+    "Loss of membrane excitability (Nav1.4 inactivation), myosin loss"
+   ]
+  },
+  {
+   "h": "Fatigue & sarcopenia",
+   "items": [
+    "Fatigue: energy supply or neuromuscular failure",
+    "Sarcopenia: low strength, quantity/quality, performance",
+    "Anabolic resistance (insulin, testosterone)",
+    "↓ autophagy, mitochondrial dysfunction, inflammation",
+    "Exercise & nutrition are mainstays"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Skeletal muscle holds up to 75% of body protein",
+  "Contraction depends on Cav1.1–RYR1 coupling",
+  "New calcium entry pathways matter",
+  "Derangements cause MH, ICU weakness and sarcopenia"
+ ],
+ "tips": [
+  "Volatiles and succinylcholine trigger MH",
+  "Dantrolene inhibits RYR1 and ECCE",
+  "Neuromuscular monitoring relies on muscle AP physiology",
+  "Exercise and nutrition are mainstays for sarcopenia"
+ ]
+}

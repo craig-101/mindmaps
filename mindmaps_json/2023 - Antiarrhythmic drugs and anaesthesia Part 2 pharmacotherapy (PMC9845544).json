@@ -1,0 +1,125 @@
+{
+ "title": "Antiarrhythmic drugs and anaesthesia. Part 2: pharmacotherapy",
+ "citation": "Kim CJ, Lever N, Cooper JO. BJA Education 2023;23(2):52–60.",
+ "doi": "10.1016/j.bjae.2022.11.005",
+ "tagline": "How antiarrhythmics work, the modified Singh–Vaughan Williams classes, key doses and a perioperative treatment approach",
+ "centre": [
+  "Antiarrhythmic drugs",
+  "Part 2: pharmacotherapy"
+ ],
+ "leftHeading": "Principles & classes 0–I",
+ "rightHeading": "Classes II–IV & practice",
+ "left": [
+  {
+   "h": "Mechanisms",
+   "items": [
+    "Suppress automaticity: hyperpolarise, flatten phase 4",
+    "Raise threshold (Na⁺/Ca²⁺ block) or lengthen AP",
+    "DADs: reduce Ca²⁺ (β-blockers, CCBs)",
+    "EADs: shorten AP (β-blockers, CCBs, Ib)",
+    "Re-entry: prolong ERP (Ia, Ic, III)"
+   ]
+  },
+  {
+   "h": "Use dependency",
+   "items": [
+    "Block active/inactive channels, not resting",
+    "Greater effect at fast rates and in ischaemia",
+    "High doses become proarrhythmic",
+    "Class III (IKr): reverse use dependency"
+   ]
+  },
+  {
+   "h": "Classification (AHA 2018)",
+   "items": [
+    "0 HCN · I Na⁺ · II autonomic",
+    "III K⁺ · IV Ca²⁺",
+    "V–VI: no clinical drugs",
+    "VII: upstream (ACEi, ARB)",
+    "Simple but oversimplifies multi-action drugs"
+   ]
+  },
+  {
+   "h": "Class 0 & Ia/Ib",
+   "items": [
+    "Ivabradine: blocks If; oral only",
+    "Ia (quinidine, procainamide): rarely used",
+    "Ib lidocaine: VT in ischaemia; no atrial effect",
+    "Lidocaine 2 mg/kg then 1–4 mg/min",
+    "Reduce lidocaine dose in low CO/liver disease"
+   ]
+  },
+  {
+   "h": "Class Ic & Id",
+   "items": [
+    "Flecainide: slow dissociation, AF 'pill in pocket'",
+    "CAST: ↑ sudden death after MI",
+    "Only for structurally normal hearts",
+    "Ranolazine: late Na⁺; post-cardiac surgery AF",
+    "Ranolazine CI if CrCl <30 ml/min"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Class II",
+   "items": [
+    "β-blockers ↓ If and ICaL; reduce mortality",
+    "Esmolol 0.5–1 mg/kg, then 50–300 µg/kg/min",
+    "Esmolol offset ~20 min",
+    "Atropine 600 µg (≤3 mg), glycopyrrolate 200–400 µg"
+   ]
+  },
+  {
+   "h": "Digoxin & adenosine",
+   "items": [
+    "Digoxin 0.25–0.5 mg (≤1 mg/24 h); narrow index",
+    "Avoid digoxin in pre-excitation (WPW)",
+    "Adenosine 6 mg + rapid flush, then 6–12 mg",
+    "Adenosine t½ 10 s; caution in asthma"
+   ]
+  },
+  {
+   "h": "Class III",
+   "items": [
+    "Amiodarone 300 mg/10 min, then 900 mg/23 h",
+    "Amiodarone: all classes; t½ 29 days",
+    "Cuts post-cardiac-surgery AF by 50–65%",
+    "Sotalol/ibutilide: pure IKr → torsade risk",
+    "Vernakalant 3 mg/kg (+2 mg/kg): atrial-specific"
+   ]
+  },
+  {
+   "h": "Class IV & magnesium",
+   "items": [
+    "Verapamil 5–10 mg; diltiazem 20 mg",
+    "Avoid CCBs in pre-excitation and heart failure",
+    "Magnesium 1–2 g for torsade (even if Mg normal)",
+    "Mg also for digoxin toxicity"
+   ]
+  },
+  {
+   "h": "Perioperative approach",
+   "items": [
+    "Correct precipitants first; define goal",
+    "Unstable: synchronised DC ×3 + amiodarone",
+    "Broad complex: treat as VT until proven otherwise",
+    "Narrow regular: adenosine",
+    "AF: rate (β-blocker) or rhythm (amiodarone)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Antiarrhythmics act on automaticity, triggered activity and re-entry",
+  "Use dependency: greater effect at fast rates and in diseased tissue",
+  "Amiodarone is effective for most perioperative arrhythmias with little proarrhythmia",
+  "Avoid flecainide in structural heart disease, and sotalol with long QT",
+  "Avoid digoxin and CCBs in pre-excitation"
+ ],
+ "tips": [
+  "Magnesium for torsade de pointes",
+  "Fix K⁺ and Mg²⁺ before giving drugs",
+  "AF is the most common perioperative arrhythmia (up to 50% after cardiac surgery)",
+  "No drug therapy needed for PVCs and non-sustained VT"
+ ]
+}

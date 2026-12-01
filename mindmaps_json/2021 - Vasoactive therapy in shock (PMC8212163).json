@@ -1,0 +1,137 @@
+{
+ "title": "Vasoactive therapy in shock",
+ "citation": "Jha A, Zilahi G, Rhodes A. BJA Education 2021;21(7):270–277.",
+ "doi": "10.1016/j.bjae.2021.03.002",
+ "tagline": "Vasoactive therapy in shock: matching the vasopressor to the haemodynamic profile of distributive, cardiogenic, obstructive and hypovolaemic shock",
+ "centre": [
+  "Vasoactive therapy",
+  "in shock"
+ ],
+ "leftHeading": "Physiology & the drugs",
+ "rightHeading": "Shock states & evidence",
+ "left": [
+  {
+   "h": "Shock basics",
+   "items": [
+    "Acute circulatory failure, poor cellular O₂ use",
+    "Distributive, cardiogenic, hypovolaemic, obstructive",
+    "Septic commonest: ICU mortality ~35%",
+    "Types often coexist"
+   ]
+  },
+  {
+   "h": "Pathophysiology",
+   "items": [
+    "Venous return driven by MSFP − RAP",
+    "↓ vascular tone: NO, prostacyclin, ↓ receptors",
+    "Relative vasopressin deficiency",
+    "Septic LV depression recovers over 8–10 days"
+   ]
+  },
+  {
+   "h": "Assessment",
+   "items": [
+    "Echo, thermodilution, dynamic fluid tests",
+    "Mentation, urine output, mottling",
+    "Lactate, ScvO₂, CO₂ gap",
+    "Always look for RV failure"
+   ]
+  },
+  {
+   "h": "Catecholamines",
+   "items": [
+    "Noradrenaline 0.01–0.5 µg/kg/min: first line",
+    "Adrenaline: β at low doses, α >0.1 µg/kg/min",
+    "Adrenaline: ↑ lactate, glucose, arrhythmias",
+    "Dopamine: more arrhythmias, ↑ mortality"
+   ]
+  },
+  {
+   "h": "α-agonists",
+   "items": [
+    "Phenylephrine 0.4–4 µg/kg/min",
+    "Can ↓ CO; higher mortality vs noradrenaline",
+    "Metaraminol 0.5–1 mg boluses, peripheral",
+    "Both cause reflex bradycardia"
+   ]
+  },
+  {
+   "h": "Non-catecholamines",
+   "items": [
+    "Vasopressin 0.01–0.04 U/min: second line",
+    "Less AF, more digital ischaemia",
+    "Angiotensin II: ATHOS-3 ↑ MAP",
+    "Methylene blue: falsely low SpO₂"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Initial approach",
+   "items": [
+    "MAP <65, lactate >2, oliguria, mottling",
+    "Fluid boluses 4 ml/kg if fluid responsive",
+    "Reassess after each step",
+    "Target the predominant type first"
+   ]
+  },
+  {
+   "h": "Septic / distributive",
+   "items": [
+    "Vasodilatation + hypovolaemia + myocardial depression",
+    "Fill first, then vasopressor; MAP 65",
+    "Inotrope only if myocardial depression dominates",
+    "Refractory: NA >0.5 µg/kg/min → add vasopressin or adrenaline, steroids"
+   ]
+  },
+  {
+   "h": "Cardiogenic",
+   "items": [
+    "Commonest cause: MI with LV failure",
+    "Revascularise; optimise preload",
+    "Dobutamine first, levosimendan second",
+    "Vasopressor raises afterload: titrate carefully"
+   ]
+  },
+  {
+   "h": "Obstructive & hypovolaemic",
+   "items": [
+    "PE, tamponade, tension PTX: relieve obstruction",
+    "Noradrenaline can help RV in PE",
+    "Hypovolaemia: restore volume, control bleeding",
+    "Early vasopressor in trauma may ↑ mortality"
+   ]
+  },
+  {
+   "h": "Landmark trials",
+   "items": [
+    "VASST/VANISH: vasopressin = NA; less RRT",
+    "SOAP II: dopamine more arrhythmias",
+    "CATS/CAT: adrenaline = noradrenaline",
+    "SEPSIS-ACT: selepressin no benefit"
+   ]
+  },
+  {
+   "h": "Future",
+   "items": [
+    "'Broad-spectrum' multi-agent vasopressors",
+    "Dynamic arterial elastance (Eadyn)",
+    "Biomarker-guided choice",
+    "AI and closed-loop systems"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Septic shock is the most common type of shock.",
+  "Multimodal assessment of myocardial function and the systemic and pulmonary vasculature should guide vasopressor choice.",
+  "Noradrenaline is the recommended first-line agent in septic shock.",
+  "Individualise vasopressor therapy to the predominant shock subtype and adapt as physiology changes.",
+  "Dynamic arterial elastance and biomarker-guided therapy hold promise."
+ ],
+ "tips": [
+  "Profile the circulation before choosing a drug.",
+  "Add vasopressin early when noradrenaline doses escalate.",
+  "Avoid dopamine except in shock driven by bradycardia.",
+  "Repeat echo after each intervention."
+ ]
+}

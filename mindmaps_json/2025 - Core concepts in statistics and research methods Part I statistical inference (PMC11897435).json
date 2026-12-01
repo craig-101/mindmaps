@@ -1,0 +1,135 @@
+{
+ "title": "Core concepts in statistics and research methods. Part I: statistical inference",
+ "citation": "Sidebotham D, Hewson D. BJA Education 2025;25(1):29–37.",
+ "doi": "10.1016/j.bjae.2024.09.001",
+ "tagline": "From sample to population – point estimates, distributions, p-values and confidence intervals",
+ "centre": [
+  "Statistical",
+  "inference"
+ ],
+ "leftHeading": "Data and distributions",
+ "rightHeading": "Estimating effects and testing",
+ "left": [
+  {
+   "h": "Samples and populations",
+   "items": [
+    "Inference: use a sample to draw conclusions about a population",
+    "Observation = information on one patient",
+    "Variable: quantity that varies (random variable)",
+    "Parameter: population value defining a model (μ, σ)",
+    "Estimator: sample statistic estimating a parameter (x̄ for μ)"
+   ]
+  },
+  {
+   "h": "Types of data",
+   "items": [
+    "Numeric: continuous (BP) or count (vomiting episodes)",
+    "Categorical: ordinal (Likert) or nominal (blood group)",
+    "Binary/dichotomous: e.g. dead vs alive",
+    "Categorising continuous data loses information"
+   ]
+  },
+  {
+   "h": "Summaries",
+   "items": [
+    "Location: mean, median",
+    "Dispersion: SD, interquartile range",
+    "Symmetric: mean ± SD",
+    "Skewed (often right-skew, e.g. length of stay): median + IQR",
+    "Log/square/cube-root transforms can normalise"
+   ]
+  },
+  {
+   "h": "Normal distribution",
+   "items": [
+    "Symmetric bell shape; area under curve = 1",
+    "±1 SD ≈ 68%; ±2 SD ≈ 95%",
+    "Standard normal: μ 0, σ 1; Z = (X − μ)/σ",
+    "|z| ≥1.96 → two-tailed p = 0.05",
+    "'All models are wrong, but some are useful'"
+   ]
+  },
+  {
+   "h": "Central limit theorem",
+   "items": [
+    "Sample means ~ normal for large n (>30), whatever the source distribution",
+    "SEM = σ/√n (estimated s/√n)",
+    "SEM quantifies imprecision of the mean",
+    "Larger n → smaller SEM",
+    "Also applies to difference in proportions, log OR"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Point estimates (2×2 table)",
+   "items": [
+    "Risk difference = a/n₁ − c/n₂ (null 0)",
+    "Relative risk = (a/n₁)/(c/n₂) (null 1)",
+    "Odds ratio = ad/bc (null 1)",
+    "Relative effect = RD / control rate",
+    "NNT = 1/RD – only if real effect believed"
+   ]
+  },
+  {
+   "h": "RR vs OR",
+   "items": [
+    "RR intuitive: 0.7 = 30% lower risk",
+    "Similar when events rare (<10%); diverge when common",
+    "RR capped when baseline common; OR not",
+    "OR unchanged by swapping labels",
+    "Only OR valid in case-control; from logistic regression"
+   ]
+  },
+  {
+   "h": "Null hypothesis testing",
+   "items": [
+    "Assume no effect in population",
+    "Test statistic = estimate / standard error",
+    "Compare with null distribution",
+    "Choose test a priori – avoid cherry-picking"
+   ]
+  },
+  {
+   "h": "p-values",
+   "items": [
+    "P(data at least this extreme | null true)",
+    "Measures compatibility with the null",
+    "NOT the probability the null is true",
+    "Identical studies can give different p-values",
+    "0.05 threshold is arbitrary"
+   ]
+  },
+  {
+   "h": "Confidence intervals",
+   "items": [
+    "95% CI ≈ estimate ± 1.96 × SE",
+    "Wider with small n or large SD; 99% wider than 95%",
+    "95% of repeated CIs contain the true value",
+    "Not '95% chance this CI contains it'",
+    "Plausible range for the effect"
+   ]
+  },
+  {
+   "h": "OPTIMISE example",
+   "items": [
+    "Composite outcome 36.6% vs 43.4%",
+    "RD −6.8%; RR 0.84 (0.71–1.01); OR 0.75",
+    "Fisher p = 0.07; z-tests p ≈ 0.06",
+    "Data only modestly incompatible with no effect"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Inference uses sample data to draw conclusions about a population",
+  "The effect size in a sample is the point estimate",
+  "Sampling variability causes imprecision; the CI quantifies it; sample size is key",
+  "A p-value measures compatibility of the data with the null hypothesis"
+ ],
+ "tips": [
+  "Report median and IQR for skewed data",
+  "Check whether a CI crosses 0 (differences) or 1 (ratios)",
+  "Don't call p = 0.06 'no effect'",
+  "Pre-specify the analysis plan"
+ ]
+}

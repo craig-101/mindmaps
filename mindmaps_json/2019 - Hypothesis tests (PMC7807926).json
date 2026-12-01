@@ -1,0 +1,137 @@
+{
+ "title": "Hypothesis tests",
+ "citation": "Walker J. BJA Education 2019;19(7):227–231.",
+ "doi": "10.1016/j.bjae.2019.03.006",
+ "tagline": "Why we use hypothesis tests, how to choose one, and what a p-value really means",
+ "centre": [
+  "Hypothesis",
+  "Tests"
+ ],
+ "leftHeading": "Principles",
+ "rightHeading": "Choosing & Interpreting",
+ "left": [
+  {
+   "h": "Why test?",
+   "items": [
+    "Can't measure whole populations",
+    "Samples estimate population parameters",
+    "Statistics (x̄, SD) vs parameters (μ, σ)",
+    "Is a difference real or sampling error?"
+   ]
+  },
+  {
+   "h": "Sampling error",
+   "items": [
+    "Every sample mean differs",
+    "SEM = SD / √n",
+    "Smaller with larger samples",
+    "95% CI = x̄ ± 1.96 × SEM"
+   ]
+  },
+  {
+   "h": "SD vs SEM",
+   "items": [
+    "SD: spread of the data",
+    "x̄ ± 1.96 SD holds 95% of data",
+    "SEM: precision of the mean",
+    "Non-overlapping CIs suggest a difference"
+   ]
+  },
+  {
+   "h": "Null hypothesis (Fisher)",
+   "items": [
+    "Assume both samples from one population",
+    "Calculate probability of these data",
+    "If low, reject the null",
+    "Alternate must be mutually exclusive"
+   ]
+  },
+  {
+   "h": "The p-value",
+   "items": [
+    "P(this result or more extreme | null true)",
+    "Alpha cut-off usually 0.05",
+    "Easy, well-defined starting point",
+    "Not the probability the null is true"
+   ]
+  },
+  {
+   "h": "GOST",
+   "items": [
+    "Groups: how many; paired or independent",
+    "Outcome: categorical or continuous",
+    "Summary statistic",
+    "Test statistic → p-value"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Categorical tests",
+   "items": [
+    "χ² compares observed with expected",
+    "Fisher's exact for 2×2 tables",
+    "McNemar for paired; binomial vs standard",
+    "PROXI: 131 vs 141 SSIs, p = 0.64"
+   ]
+  },
+  {
+   "h": "Normal continuous",
+   "items": [
+    "One-sample t vs a standard",
+    "Paired t for before/after",
+    "Independent t for two groups",
+    "ANOVA for more than two"
+   ]
+  },
+  {
+   "h": "Non-parametric",
+   "items": [
+    "Sign or Wilcoxon for paired",
+    "Mann–Whitney U for two groups",
+    "Kruskal–Wallis for more than two",
+    "Spearman's rank correlation"
+   ]
+  },
+  {
+   "h": "Planning",
+   "items": [
+    "Choose the test before the study",
+    "Name a primary outcome",
+    "Correct for multiple comparisons",
+    "Calculate sample size (power)"
+   ]
+  },
+  {
+   "h": "Misconceptions",
+   "items": [
+    "'Flipping the conditional'",
+    "P(data|null) ≠ P(null|data)",
+    "Null true: all p-values equally likely",
+    "Type I error rate = alpha"
+   ]
+  },
+  {
+   "h": "Beyond p-values",
+   "items": [
+    "Statistical ≠ clinical significance",
+    "Power 80%: 1 in 5 real effects missed",
+    "Bayes factor: >10 strong, >100 decisive",
+    "Report alongside effect sizes"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Hypothesis tests ask if a sample difference reflects a real population difference",
+  "Start from a null hypothesis of no difference",
+  "The p-value is the probability of the data if the null is true",
+  "When the null is false p-values tend to be small; when true, any p is equally likely",
+  "Decide whether a significant result matters clinically"
+ ],
+ "tips": [
+  "Use a table of data type × number of groups to pick a test",
+  "Post hoc tests are needed to find which group differs",
+  "Don't hunt through many outcomes for p <0.05",
+  "Quote confidence intervals, not just p-values"
+ ]
+}

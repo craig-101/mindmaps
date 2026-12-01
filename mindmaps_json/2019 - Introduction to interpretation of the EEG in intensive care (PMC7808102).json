@@ -1,0 +1,137 @@
+{
+ "title": "Introduction to interpretation of the EEG in intensive care",
+ "citation": "Sewell L, Abbas A, Kane N. BJA Education 2019;19(3):74–82.",
+ "doi": "10.1016/j.bjae.2018.11.002",
+ "tagline": "Basic EEG principles, encephalopathy and seizure patterns, and EEG/SSEP for prognosis in coma",
+ "centre": [
+  "EEG Interpretation",
+  "in Intensive Care"
+ ],
+ "leftHeading": "Principles & Patterns",
+ "rightHeading": "Seizures & Prognosis",
+ "left": [
+  {
+   "h": "Basic principles",
+   "items": [
+    "Potential differences between scalp electrodes",
+    "Amplitude 20–100 µV; filtered 0.3–70 Hz",
+    "21 electrodes on the 10–20 system",
+    "Even = right, odd = left, z = midline"
+   ]
+  },
+  {
+   "h": "Waveforms",
+   "items": [
+    "Beta 13–30 Hz: frontal",
+    "Alpha 8–13 Hz: occipital, blocks on eye opening",
+    "Theta 4–8 Hz and delta <4 Hz: diffuse",
+    "Slower waves have higher amplitude"
+   ]
+  },
+  {
+   "h": "Drug effects",
+   "items": [
+    "Sedatives initially ↑beta",
+    "Propofol: alpha 'anteriorisation'",
+    "Deeper: slowing → burst suppression",
+    "Wean sedation for clearer background"
+   ]
+  },
+  {
+   "h": "Encephalopathy",
+   "items": [
+    "Sensitive but not aetiology-specific",
+    "Earliest sign: slowing of alpha rhythm",
+    "Slow waves >50% of record is abnormal",
+    "Asymmetric slowing suggests structural lesion"
+   ]
+  },
+  {
+   "h": "FIRDA & triphasic",
+   "items": [
+    "FIRDA: 1.5–2.5 Hz frontal bursts",
+    "FIRDA: metabolic + cerebrovascular disease",
+    "Triphasic: hepatic, toxic, hypoxic, CJD",
+    "Triphasic in lithium, baclofen, valproate"
+   ]
+  },
+  {
+   "h": "Periodic discharges",
+   "items": [
+    "LPDs: stroke, tumour, HSE; ~90% seize",
+    "BIPDs: HIE, hypoglycaemia, CNS infection",
+    "GPDs: toxic/metabolic/HIE; poor prognosis",
+    "SIRPIDs: triggered by alerting stimuli"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Suppression",
+   "items": [
+    "Voltage <10 µV in all channels",
+    "Gross cerebral disturbance; poor prognosis",
+    "Electrocerebral inactivity <2 µV",
+    "Exclude hypothermia, hypotension, drugs"
+   ]
+  },
+  {
+   "h": "Burst suppression",
+   "items": [
+    "Bursts alternate with suppression >50% of record",
+    "Anaesthetics, status epilepticus, HIE",
+    "Trial sedation hold unless therapeutic",
+    "With myoclonic status after HIE: grave"
+   ]
+  },
+  {
+   "h": "NCS & NCSE",
+   "items": [
+    "Suspect in coma, after neurosurgery, stroke",
+    "Also after convulsive status seems to stop",
+    "Discharges >2.5 Hz for ≥10 s (NCS)",
+    "≥30 min for NCSE; response to i.v. AED trial"
+   ]
+  },
+  {
+   "h": "Continuous EEG",
+   "items": [
+    "Hours to weeks, often with video",
+    "Detects NCS/NCSE and mimics",
+    "Titrates burst suppression in refractory SE",
+    "Resource-heavy; needs expert reading"
+   ]
+  },
+  {
+   "h": "Coma prognosis",
+   "items": [
+    "Favourable: continuous, reactive rhythm",
+    "Reactivity: change with alerting/noxious stimulus",
+    "Unfavourable: non-reactive, suppressed",
+    "Epileptiform discharges or GPDs: poor"
+   ]
+  },
+  {
+   "h": "SSEPs",
+   "items": [
+    "Median nerve stimulated at wrist",
+    "N20 cortical response at ~20 ms",
+    "Bilateral absent N20 in HIE: ~100% specific",
+    "Do after 24 h, normothermic, light sedation"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "EEG and SSEP give objective measures of cerebral function",
+  "EEG is sensitive for cerebral disturbance but not specific to cause",
+  "Use it to grade encephalopathy and find non-convulsive seizures",
+  "EEG guides depth of sedation in induced coma",
+  "Combine with imaging and biochemistry for prognosis after arrest or TBI"
+ ],
+ "tips": [
+  "Consider NCSE in any unexplained reduced consciousness",
+  "LPDs + fever + delirium: think HSE",
+  "Unilateral suppression: urgent imaging for subdural",
+  "Exclude reversible causes before calling ECI"
+ ]
+}

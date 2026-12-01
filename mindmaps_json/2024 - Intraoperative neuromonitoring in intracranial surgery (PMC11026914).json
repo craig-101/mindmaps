@@ -1,0 +1,129 @@
+{
+ "title": "Intraoperative neuromonitoring in intracranial surgery",
+ "citation": "Adkins GB, Mirallave Pescador A, Koht AH, Gosavi SP. BJA Education 2024;24(5):173–182.",
+ "doi": "10.1016/j.bjae.2024.02.002",
+ "tagline": "Real-time monitoring of neural pathways during brain surgery – stable physiology, TIVA and a coordinated team response to signal change",
+ "centre": [
+  "Intracranial",
+  "neuromonitoring"
+ ],
+ "leftHeading": "Modalities and indications",
+ "rightHeading": "Influences and response",
+ "left": [
+  {
+   "h": "Principles",
+   "items": [
+    "Free-running (EMG) vs evoked potentials",
+    "Amplitude, latency and waveform pattern",
+    "SSEP alert: ↓ amplitude 50% or ↑ latency 10%",
+    "MEP/BAEP alert: ~50% ↓ amplitude",
+    "Needing a stronger stimulus is also a warning"
+   ]
+  },
+  {
+   "h": "Modalities",
+   "items": [
+    "SSEP: dorsal columns → sensory cortex",
+    "MEP: transcranial or direct cortical → muscle",
+    "Corticobulbar MEP: facial and bulbar muscles",
+    "BAEP (auditory), VEP (visual)",
+    "EMG; brainstem reflexes (blink, LAR)",
+    "Language mapping: direct stimulation, awake"
+   ]
+  },
+  {
+   "h": "Indications",
+   "items": [
+    "Tumours near eloquent cortex or tracts",
+    "Aneurysm and AVM repair (incl. endovascular)",
+    "Epilepsy surgery and DBS",
+    "Posterior fossa, CP angle, brainstem",
+    "Microvascular decompression; vestibular schwannoma"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "items": [
+    "Anatomy varies; imaging misses white-matter tracts",
+    "Allows wider resection more safely",
+    "MEPs detect ischaemia ~15 min before SSEPs",
+    "Motor pathways have less perfusion redundancy",
+    "No UK consensus – practice varies"
+   ]
+  },
+  {
+   "h": "Safety",
+   "items": [
+    "Bite block for all MEP cases",
+    "Patient movement can dislodge lines",
+    "Needle electrodes: sharps care; bleeding",
+    "Care near tracheal tube and lines"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Physiology",
+   "items": [
+    "Hypothermia: conduction ↓ 15% per °C",
+    "Keep temperature within ~2°C of baseline",
+    "Hypocapnia → vasoconstriction, signal loss",
+    "Keep haematocrit >30%; avoid hypoxia",
+    "Below autoregulation threshold MAP ↓ SSEP/MEP"
+   ]
+  },
+  {
+   "h": "Anaesthetic agents",
+   "items": [
+    "Volatiles: dose-dependent ↓ – MEPs most sensitive",
+    "Propofol–remifentanil TIVA preferred",
+    "Vasopressor infusion to support MAP",
+    "Ketamine enhances signals; large bolus ↓ MEP",
+    "Etomidate ↑ cortical SSEP amplitude",
+    "BAEP and EMG resistant to anaesthetics"
+   ]
+  },
+  {
+   "h": "Other drugs",
+   "items": [
+    "NMBA abolishes MEP and EMG",
+    "Rocuronium effect on MEPs can outlast clinical block",
+    "Midazolam low dose: minimal effect",
+    "Dexmedetomidine 0.3–0.5 µg/kg/h acceptable",
+    "Clonidine: marked MEP effect in spinal surgery"
+   ]
+  },
+  {
+   "h": "Signal change: team",
+   "items": [
+    "Pause; announce alert; inform seniors",
+    "Neurophysiologist: repeat, check electrodes and artefact",
+    "Anaesthetist: depth, NMB, position, Hb, CO₂, temp",
+    "MAP ≥70 mmHg or 10–20% above baseline",
+    "Surgeon: stop and reverse manoeuvre, irrigate, papaverine"
+   ]
+  },
+  {
+   "h": "Interpreting",
+   "items": [
+    "Anaesthetic causes: global change",
+    "Surgical injury: focal or asymmetrical",
+    "Recovery may take 30 min or more",
+    "Consider burst suppression; review whether to continue"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Indications: tumours, vascular lesions, posterior fossa/CPA/brainstem surgery",
+  "Modalities: MEPs, SSEPs, BAEPs, VEPs and EMG",
+  "Technical, physiological, surgical, anaesthetic and positional factors affect signals",
+  "Signal change needs a methodical review by the whole team",
+  "Multidisciplinary communication is key"
+ ],
+ "tips": [
+  "Record baselines once anaesthesia is stable",
+  "Avoid changing technique during monitoring",
+  "Unilateral loss: check neck and limb position",
+  "Dexmedetomidine rate printed as mg in article – corrected to µg"
+ ]
+}

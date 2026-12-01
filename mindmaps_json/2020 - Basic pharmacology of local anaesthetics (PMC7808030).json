@@ -1,0 +1,137 @@
+{
+ "title": "Basic pharmacology of local anaesthetics",
+ "citation": "Taylor A, McLeod G. BJA Education 2020;20(2):34–41.",
+ "doi": "10.1016/j.bjae.2019.10.002",
+ "tagline": "How local anaesthetics block sodium channels, how structure sets onset, potency and duration, and their toxicity",
+ "centre": [
+  "Basic Pharmacology of",
+  "Local Anaesthetics"
+ ],
+ "leftHeading": "Nerves & Mechanism",
+ "rightHeading": "Properties, Kinetics & Toxicity",
+ "left": [
+  {
+   "h": "Nerve fibres",
+   "items": [
+    "Aα motor; Aβ touch; Aγ spindles",
+    "Aδ sharp pain and cold",
+    "B preganglionic autonomic",
+    "C unmyelinated: dull pain"
+   ]
+  },
+  {
+   "h": "Na⁺ channel",
+   "items": [
+    "α subunit: 4 domains × 6 segments",
+    "S4 is the voltage sensor",
+    "III–IV loop forms inactivation gate",
+    "Resting, open, inactivated states"
+   ]
+  },
+  {
+   "h": "Action potential",
+   "items": [
+    "Resting −70 mV; threshold −55 mV",
+    "Na⁺ influx peaks at +40 mV",
+    "K⁺ efflux repolarises; Na⁺/K⁺ pump restores",
+    "NaV1.7/1.8 sensory; NaV1.5 cardiac"
+   ]
+  },
+  {
+   "h": "Mechanism",
+   "items": [
+    "Unionised form crosses membrane",
+    "Ionised form binds S6 of domain IV from inside",
+    "Use-dependent (phasic) block",
+    "Stabilises inactivated state"
+   ]
+  },
+  {
+   "h": "Differential block",
+   "items": [
+    "Sympathetic blocked first (highest level)",
+    "Then temperature, pinprick, proprioception",
+    "Motor last",
+    "Touch may persist at Caesarean"
+   ]
+  },
+  {
+   "h": "Bupivacaine & the heart",
+   "items": [
+    "Binds cardiac Na⁺ channels avidly, slow to leave",
+    "Accumulates in diastole → re-entry arrhythmias",
+    "Levobupivacaine and ropivacaine less cardiotoxic",
+    "Ropivacaine more sensory-selective"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Structure",
+   "items": [
+    "Aromatic ring – ester or amide link – tertiary amine",
+    "Esters: chloroprocaine, cocaine, tetracaine",
+    "Amides: lidocaine, prilocaine, bupivacaine, ropivacaine",
+    "Longer carbon chains ↑ lipid solubility and duration"
+   ]
+  },
+  {
+   "h": "Key properties",
+   "items": [
+    "pKa → onset (lidocaine 7.8 faster than bupivacaine 8.1)",
+    "Lipid solubility → potency",
+    "Protein binding → duration",
+    "Acidic, inflamed tissue slows onset"
+   ]
+  },
+  {
+   "h": "Absorption & distribution",
+   "items": [
+    "Intrapleural > intercostal > epidural > brachial plexus",
+    "> subcutaneous > sciatic > femoral",
+    "Adrenaline 1:800,000 enough to vasoconstrict",
+    "Hypoxia, acidosis, infants <6 months: less protein binding"
+   ]
+  },
+  {
+   "h": "Metabolism",
+   "items": [
+    "Esters: plasma cholinesterase → PABA (allergy)",
+    "Amides: hepatic, slower, accumulate in liver failure",
+    "Lidocaine clearance depends on hepatic blood flow",
+    "Prilocaine partly metabolised in lungs"
+   ]
+  },
+  {
+   "h": "Max doses (mg/kg)",
+   "items": [
+    "Lidocaine 3 (7 with adrenaline; 9 airway topical)",
+    "Bupivacaine/levobupivacaine 2",
+    "Ropivacaine 3",
+    "Prilocaine 6 (8 with adrenaline)"
+   ]
+  },
+  {
+   "h": "Toxicity & new agents",
+   "items": [
+    "Prilocaine → o-toluidine → methaemoglobinaemia",
+    "Intra-articular chondrotoxicity (least with ropivacaine)",
+    "Placenta: ion trapping in acidotic fetus",
+    "Liposomal bupivacaine, neosaxitoxin, HTX-011, SABER"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Local anaesthetics block voltage-gated Na⁺ channels from inside the cell",
+  "pKa, lipid solubility and protein binding set onset, potency and duration",
+  "Esters are hydrolysed in plasma; amides in the liver",
+  "Bupivacaine is more cardiotoxic than its levo-enantiomers",
+  "All local anaesthetics carry a risk of toxicity"
+ ],
+ "tips": [
+  "Expect slower, weaker blocks in infected tissue",
+  "Add bicarbonate to speed epidural onset",
+  "Reduce doses in hepatic impairment and low cardiac output",
+  "Allergy to amides is usually to preservatives or adrenaline effects"
+ ]
+}

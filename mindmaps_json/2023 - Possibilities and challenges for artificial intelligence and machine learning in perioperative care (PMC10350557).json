@@ -1,0 +1,107 @@
+{
+ "title": "Possibilities and challenges for artificial intelligence and machine learning in perioperative care",
+ "citation": "van der Meijden SL, Arbous MS, Geerts BF. BJA Education 2023;23(8):288–294.",
+ "doi": "10.1016/j.bjae.2023.04.003",
+ "tagline": "Many AI models, few implemented – judge discrimination, calibration and net benefit, demand external validation, and mind bias and the black box",
+ "centre": [
+  "AI and machine learning",
+  "in perioperative care"
+ ],
+ "leftHeading": "Concepts and applications",
+ "rightHeading": "Appraisal and challenges",
+ "left": [
+  {
+   "h": "What AI is",
+   "items": [
+    "Algorithms performing human-like cognitive tasks",
+    "ML learns from data without explicit programming",
+    "Deep learning – a subset of ML",
+    "Supervised: labelled outcomes; unsupervised: clustering",
+    "NLP for free text; DL for images"
+   ]
+  },
+  {
+   "h": "AI vs statistics",
+   "items": [
+    "ML learns non-linear patterns automatically",
+    "Needs big data to avoid overfitting",
+    "Not better than logistic regression on small tabular data",
+    "Best suited to images and text"
+   ]
+  },
+  {
+   "h": "Anaesthesia",
+   "items": [
+    "Assistive AI for ultrasound-guided regional blocks",
+    "Hypotension Prediction Index – may cut hypotension",
+    "Closed-loop anaesthesia and haemodynamics",
+    "PK/PD modelling – overfitting risk"
+   ]
+  },
+  {
+   "h": "Surgery, risk and logistics",
+   "items": [
+    "Video analysis: tool, phase and cancer detection",
+    "Robotic skill assessment – unproven",
+    "Predict complications (AUROC often >0.9)",
+    "Theatre scheduling, cancellations, length of stay",
+    "Nursing: alarms, documentation, pain assessment"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Development and validation",
+   "items": [
+    "Preprocess: clean, impute, label",
+    "Split e.g. 80% train / 20% test – internal validation",
+    "External validation: temporal, then geographical",
+    "Performance usually drops – recalibrate or retrain",
+    "Few impact studies vs many development studies"
+   ]
+  },
+  {
+   "h": "Performance metrics",
+   "items": [
+    "Discrimination: AUROC >0.7 acceptable, >0.8 good",
+    "Accuracy misleads with imbalanced outcomes",
+    "Calibration: predicted = observed (slope 1, intercept 0)",
+    "Decision-curve analysis gives net benefit",
+    "Compare with a benchmark score or clinicians"
+   ]
+  },
+  {
+   "h": "Reporting guidelines",
+   "items": [
+    "TRIPOD-AI – development and validation",
+    "PROBAST-AI – risk of bias",
+    "DECIDE-AI – early clinical evaluation",
+    "SPIRIT-AI and CONSORT-AI – trials"
+   ]
+  },
+  {
+   "h": "Challenges",
+   "items": [
+    "Epic Sepsis Model performed poorly externally",
+    "Black box – limited explainability",
+    "Bias against under-represented groups",
+    "Data standardisation and IT infrastructure",
+    "Regulation: MDR, FDA, MHRA, GDPR",
+    "LLMs like ChatGPT can be confidently wrong"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "AI: algorithms that learn to perform human-like cognitive tasks",
+  "Main uses: risk prediction and image/video processing",
+  "Evaluate discrimination, calibration and decision curves first",
+  "Then look for clinical and economic impact studies",
+  "Barriers: bias, poor generalisability, regulation, data and explainability"
+ ],
+ "tips": [
+  "Ask: externally validated? benchmarked? subgroup-tested?",
+  "Post hoc explanations can show bias, not correctness",
+  "Co-develop with clinicians and patients (Topol review)",
+  "Human factors and usability testing close the implementation gap"
+ ]
+}

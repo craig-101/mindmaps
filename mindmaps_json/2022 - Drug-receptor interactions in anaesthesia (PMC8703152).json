@@ -1,0 +1,110 @@
+{
+ "title": "Drug–receptor interactions in anaesthesia",
+ "citation": "McDonald J, Lambert DG. BJA Education 2022;22(1):20–25.",
+ "doi": "10.1016/j.bjae.2021.07.009",
+ "tagline": "Drug–receptor interactions: receptor types, affinity, potency, efficacy, antagonism, bias and mixed opioids",
+ "centre": [
+  "Drug–receptor",
+  "interactions"
+ ],
+ "leftHeading": "Targets & receptors",
+ "rightHeading": "Pharmacological concepts",
+ "left": [
+  {
+   "h": "Drug targets",
+   "items": [
+    "Enzymes: COX (NSAIDs), PDE-5, acetylcholinesterase",
+    "Ion channels: Ca²⁺ channel blockers",
+    "Carriers: monoamine reuptake transporters",
+    "Receptors – the main focus"
+   ]
+  },
+  {
+   "h": "GPCRs",
+   "items": [
+    "Largest membrane protein class; most drug targets",
+    "7 transmembrane domains; αβγ G-protein",
+    "Second messengers: cAMP, Ca²⁺, DAG",
+    "Opioids: ↓cAMP, K⁺ efflux, ↓Ca²⁺ → hyperpolarisation"
+   ]
+  },
+  {
+   "h": "Ligand-gated ion channels",
+   "items": [
+    "Nicotinic ACh receptor – NMBDs",
+    "GABA-A (Cl⁻) – propofol, benzodiazepines",
+    "NMDA (glutamate) – ketamine",
+    "Shift open–closed gating equilibrium"
+   ]
+  },
+  {
+   "h": "Other receptors",
+   "items": [
+    "Intracellular: steroids, lipophilic vitamins → transcription",
+    "Tyrosine kinase: insulin, growth factors, cytokines",
+    "Receptors show selectivity, not specificity",
+    "Sugammadex: encapsulation, not a receptor action"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Affinity",
+   "items": [
+    "Strength of binding (association vs dissociation)",
+    "KD = concentration occupying 50% of receptors",
+    "Measured by radioligand binding",
+    "Some binding effectively irreversible"
+   ]
+  },
+  {
+   "h": "Potency & efficacy",
+   "items": [
+    "Potency: EC50/ED50 on dose–response curve",
+    "Efficacy: response per drug–receptor complex",
+    "Full vs partial agonists (fentanyl vs buprenorphine)",
+    "Inverse agonists: β-carbolines at benzodiazepine site"
+   ]
+  },
+  {
+   "h": "Receptor reserve",
+   "items": [
+    "Full response without 100% occupancy",
+    "Partial agonist looks 'full' in high-reserve tissue",
+    "Falls short where reserve is low",
+    "Partial agonists antagonise full agonists"
+   ]
+  },
+  {
+   "h": "Antagonists",
+   "items": [
+    "Affinity without efficacy",
+    "Competitive, surmountable: naloxone, flumazenil",
+    "Non-competitive: ketamine (channel block)",
+    "Naloxone doesn't act at NOP"
+   ]
+  },
+  {
+   "h": "Bias & mixed opioids",
+   "items": [
+    "G-protein bias → analgesia; β-arrestin → adverse effects",
+    "Oliceridine: biased or just partial agonist?",
+    "Buprenorphine: MOP/NOP partial; respiratory ceiling",
+    "Cebranopadol (MOP/NOP): less tolerance and respiratory depression"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "The four main receptor classes are GPCRs, ligand-gated ion channels, intracellular and tyrosine kinase-linked receptors.",
+  "Drug–receptor interactions are described by affinity, potency and efficacy.",
+  "Full agonists, partial agonists and antagonists give broad treatment options.",
+  "Receptor reserve determines how a partial agonist behaves in a given tissue.",
+  "Biased and mixed opioids aim to separate analgesia from adverse effects."
+ ],
+ "tips": [
+  "Expect a reduced fentanyl effect in patients taking buprenorphine.",
+  "Naloxone reversal can wear off before long-acting opioids – watch for renarcotisation.",
+  "Potency is not efficacy: a more potent drug isn't necessarily more effective.",
+  "Ketamine block can't be overcome by more glutamate – it is non-competitive."
+ ]
+}

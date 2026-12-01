@@ -1,0 +1,130 @@
+{
+ "title": "Opioid-induced respiratory depression",
+ "citation": "Jansen SC, Dahan A. BJA Education 2024;24(3):100–106.",
+ "doi": "10.1016/j.bjae.2023.12.007",
+ "tagline": "Opioids silence the brainstem unpredictably – know who's at risk, monitor them, and know naloxone's limits",
+ "centre": [
+  "Opioid-induced",
+  "respiratory depression"
+ ],
+ "leftHeading": "Mechanism and risk",
+ "rightHeading": "Rescue",
+ "left": [
+  {
+   "h": "Control of breathing",
+   "items": [
+    "Chemical control dominates under GA and in NREM sleep",
+    "Central chemoreceptors: 70–80% of CO2 response",
+    "Carotid bodies: 20–30% of CO2 response, all of hypoxic response",
+    "Hyperoxia silences the carotid bodies"
+   ]
+  },
+  {
+   "h": "Where opioids act",
+   "items": [
+    "μ-opioid receptors in pons, medulla, carotid bodies",
+    "Pre-Bötzinger complex – rhythm generator",
+    "Parabrachial/Kölliker-Fuse – upper airway patency",
+    "High doses depress phrenic output directly"
+   ]
+  },
+  {
+   "h": "Clinical pattern",
+   "items": [
+    "Irregular → periodic breathing → gasping → apnoea",
+    "Sometimes sudden apnoea without warning",
+    "Asphyxia → arrhythmia → cardiac arrest"
+   ]
+  },
+  {
+   "h": "CO2 response curve",
+   "items": [
+    "Hockey-stick shape",
+    "Opioids shift it right",
+    "Flatten the slope",
+    "Slowly reduce baseline ventilation"
+   ]
+  },
+  {
+   "h": "Biased agonism",
+   "items": [
+    "G-protein → analgesia; β-arrestin → side-effects",
+    "Oliceridine: G-protein biased",
+    "Utility (analgesia minus harm): positive for oliceridine",
+    "Negative for morphine and fentanyl"
+   ]
+  },
+  {
+   "h": "PRODIGY risk factors",
+   "items": [
+    "OIRD event in 46% of ward patients",
+    "Age ≥60 (points rise with age), male sex",
+    "Opioid naive",
+    "Sleep-disordered breathing (or high STOP-BANG)",
+    "Chronic heart failure; high risk ≥15 points"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Tolerance",
+   "items": [
+    "Chronic users ~4× less sensitive to OIRD",
+    "Respiratory tolerance develops slower than analgesic",
+    "Higher doses raise overdose risk",
+    "Tolerance falls with abstinence"
+   ]
+  },
+  {
+   "h": "Receptor affinity",
+   "items": [
+    "Low (Ki >25): codeine, oxycodone",
+    "Intermediate: methadone, fentanyl, hydromorphone",
+    "High (Ki <1): buprenorphine, sufentanil, carfentanil",
+    "Higher affinity → harder for naloxone to displace",
+    "Buprenorphine blocks fentanyl's effects"
+   ]
+  },
+  {
+   "h": "Naloxone perioperatively",
+   "items": [
+    "IV increments up to 400 µg usually suffice",
+    "Often preserves analgesia",
+    "Short half-life (~32 min) → renarcotisation"
+   ]
+  },
+  {
+   "h": "Naloxone limits",
+   "items": [
+    "Fails in 20–50% of massive fentanyl overdoses",
+    "Withdrawal: tachycardia, hypertension, agitation",
+    "Rare: pulmonary oedema, seizures, arrest",
+    "No effect on benzos, gabapentinoids, alcohol, xylazine",
+    "Delay reduces success"
+   ]
+  },
+  {
+   "h": "New options",
+   "items": [
+    "Longer-acting antagonists: nalmefene, methocinnamox",
+    "Agnostic stimulants work regardless of cause",
+    "Carotid body: doxapram, ENA-001",
+    "Brainstem: ketamine, ampakines (CX717)",
+    "Most still experimental"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Opioids remain important for moderate-to-severe pain",
+  "Risk factors: older age, male sex, opioid naivety, SDB, heart failure",
+  "Serious OIRD needs rapid CPR and naloxone",
+  "Naloxone is limited by short action, withdrawal and non-opioid co-depressants",
+  "Agnostic respiratory stimulants may become available"
+ ],
+ "tips": [
+  "Use PRODIGY to target continuous monitoring",
+  "Titrate naloxone in small IV increments",
+  "Watch for renarcotisation after naloxone wears off",
+  "Suspect co-intoxication if naloxone fails"
+ ]
+}

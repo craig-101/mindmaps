@@ -1,0 +1,108 @@
+{
+ "title": "Core concepts in statistics and research methods. Part 3: essentials of Bayesian inference",
+ "citation": "Barlow CJ, Sidebotham D. BJA Education 2025;25(8):326–334.",
+ "doi": "10.1016/j.bjae.2025.02.006",
+ "tagline": "Prior + likelihood = posterior: direct probability statements about treatment effects",
+ "centre": [
+  "Essentials of",
+  "Bayesian inference"
+ ],
+ "leftHeading": "Concepts and comparison",
+ "rightHeading": "Model components and interpretation",
+ "left": [
+  {
+   "h": "Why Bayesian?",
+   "items": [
+    "Answers direct questions: 'P(mortality ↓ ≥5%)?'",
+    "NHST is often misinterpreted",
+    "Computing power now makes it easy",
+    "Clinical reasoning is Bayesian reasoning (updating diagnosis)"
+   ]
+  },
+  {
+   "h": "Bayes' theorem",
+   "items": [
+    "Posterior ∝ likelihood × prior",
+    "p(θ|x) = p(x|θ) × p(θ) / p(x)",
+    "Posterior from study 1 becomes prior for study 2",
+    "Consistent data progressively narrow uncertainty"
+   ]
+  },
+  {
+   "h": "Bayesian vs frequentist",
+   "items": [
+    "Bayesian: parameter is uncertain (a distribution)",
+    "Frequentist: parameter fixed but unknown",
+    "Bayesian priors are explicit; NHST subjectivity is hidden (hypotheses, α, sample size)",
+    "No 'statistical significance' in Bayesian analysis"
+   ]
+  },
+  {
+   "h": "Computational machinery",
+   "items": [
+    "Conjugate models, e.g. beta-binomial for a proportion",
+    "Conjugate + simulation for differences between groups",
+    "Markov chain Monte Carlo for complex models",
+    "Free 'point and click' software: JASP"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "The prior",
+   "items": [
+    "Location: neutral vs enthusiastic/optimistic",
+    "Strength (spread): informative, weakly informative, flat",
+    "Strong priors can overwhelm the data",
+    "Use a range of priors to test sensitivity"
+   ]
+  },
+  {
+   "h": "Likelihood and posterior",
+   "items": [
+    "Likelihood = probability of data across θ values (not a distribution)",
+    "Bigger study → narrower likelihood → more influence",
+    "Posterior lies between prior and likelihood, and is narrower",
+    "Triple plot shows all three"
+   ]
+  },
+  {
+   "h": "Interpreting the posterior",
+   "items": [
+    "95% credible interval: θ lies within it with 95% probability",
+    "Usually highest-density interval; 95% is only convention",
+    "ROPE: values equivalent to 'no effect'",
+    "Zero inside the credible interval has no special meaning"
+   ]
+  },
+  {
+   "h": "OPTIMISE reanalysis",
+   "items": [
+    "Frequentist: RR 0.84 (0.71–1.01), p = 0.07 'not significant'",
+    "Neutral prior: 95% chance of benefit; 55% chance ≥5% benefit",
+    "Optimistic prior: 99% chance of benefit; 82% chance ≥5%"
+   ]
+  },
+  {
+   "h": "Trial design and reporting",
+   "items": [
+    "Same analysis for superiority, equivalence or non-inferiority",
+    "No type II error; interim looks don't inflate error",
+    "Simple stopping rules from posterior probabilities",
+    "Reporting: BayesWatch, BARG, ROBUST – state priors, model, code"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Bayesian inference is an alternative to frequentist methods",
+  "The parameter is uncertain and represented as a probability distribution",
+  "The prior is updated by the likelihood to give the posterior",
+  "Posteriors are summarised by credible intervals and ROPEs"
+ ],
+ "tips": [
+  "Always check how sensitive results are to the prior",
+  "A weak neutral prior gives results close to frequentist",
+  "Report the probability of a clinically important effect",
+  "Credible ≠ confidence interval"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Electronics and biological signal processing",
+ "citation": "Tooley MA. BJA Education 2023;23(4):122–127.",
+ "doi": "10.1016/j.bjae.2022.12.004",
+ "tagline": "How physiological signals travel from electrode or transducer through amplifiers and filters to digital processing",
+ "centre": [
+  "Electronics and",
+  "biological signal processing"
+ ],
+ "leftHeading": "Sensing the signal",
+ "rightHeading": "Processing the signal",
+ "left": [
+  {
+   "h": "Signal chain",
+   "items": [
+    "Electrode/transducer → differential amplifier",
+    "→ filters → analogue processing",
+    "→ ADC → computer"
+   ]
+  },
+  {
+   "h": "Electrodes",
+   "items": [
+    "Metal–gel interface: source + capacitor + resistor",
+    "Silver–silver chloride: stable, low drift and noise",
+    "Electrode impedance ≪ amplifier input impedance",
+    "Forms a voltage divider with amplifier",
+    "Abrade and clean skin to cut impedance and artefact"
+   ]
+  },
+  {
+   "h": "Reducing interference",
+   "items": [
+    "Mains pickup via stray capacitance",
+    "Induced V = I × electrode R: keep R low",
+    "Move away from or switch off mains devices",
+    "Battery-powered equipment"
+   ]
+  },
+  {
+   "h": "Transducer types",
+   "items": [
+    "Resistive: thermistors, strain gauges",
+    "Inductive and capacitive (pressure)",
+    "Photoelectric: pulse oximetry",
+    "Piezoelectric: ultrasound, accelerometers",
+    "Chemical: blood and respiratory gases"
+   ]
+  },
+  {
+   "h": "Wheatstone bridge",
+   "items": [
+    "Two voltage dividers in parallel",
+    "Balanced: no voltage between x and y",
+    "Strain gauge change unbalances bridge",
+    "Removes resting offset; detects tiny changes"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Frequency content",
+   "items": [
+    "Fundamental + diminishing harmonics",
+    "Baseline wander: movement, respiration",
+    "Drift: electronic origin",
+    "Pass only the signal's frequency band"
+   ]
+  },
+  {
+   "h": "Filters",
+   "items": [
+    "Low pass (RC): removes high-frequency noise, e.g. EMG from EEG",
+    "High pass (CR): blocks DC and drift",
+    "Cut-off f = 1/(2πRC)",
+    "First-order: output halves per doubling of frequency",
+    "Sharp filters need many op-amps"
+   ]
+  },
+  {
+   "h": "Operational amplifiers",
+   "items": [
+    "Gain >10⁶, input resistance >10⁶ Ω",
+    "Differential inputs",
+    "Feedback sets gain and stability",
+    "Buffer filters to prevent loading"
+   ]
+  },
+  {
+   "h": "Differential amplifier",
+   "items": [
+    "Single-ended amp picks up mains hum and earths patient",
+    "Amplifies difference between two electrodes",
+    "Common-mode (mains) signal rejected",
+    "CMRR = differential gain / common-mode gain",
+    "ECG reference on right leg"
+   ]
+  },
+  {
+   "h": "Patient isolation",
+   "items": [
+    "Isolating transformer powers patient side",
+    "Signal crosses via opto-isolator/fibreoptic",
+    "Patient circuit floating, not earthed"
+   ]
+  },
+  {
+   "h": "Digital processing",
+   "items": [
+    "ADC samples at fixed intervals",
+    "8-bit = 0–255; 16-bit ≈ 65,536 levels",
+    "Nyquist: sample >2× highest frequency",
+    "Undersampling causes aliasing",
+    "Digital filtering, differentiation (B − A)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Electrode signals are tiny and need careful amplification",
+  "Keep electrode impedance low relative to amplifier input impedance",
+  "Differential amplifiers reject common-mode mains interference (CMRR)",
+  "Low-pass and high-pass filters limit the band to the signal",
+  "Sample above the Nyquist rate to avoid aliasing"
+ ],
+ "tips": [
+  "Prepare skin to reduce impedance and artefact",
+  "Isolated (floating) amplifiers protect patients",
+  "Bridge circuits detect small resistance changes",
+  "More bits = finer amplitude resolution"
+ ]
+}

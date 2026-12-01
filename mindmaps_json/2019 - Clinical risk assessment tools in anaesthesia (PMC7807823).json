@@ -1,0 +1,137 @@
+{
+ "title": "Clinical risk assessment tools in anaesthesia",
+ "citation": "Stones J, Yates D. BJA Education 2019;19(2):47–53.",
+ "doi": "10.1016/j.bjae.2018.09.009",
+ "tagline": "Risk scores vs risk prediction models: what each tool predicts and where it fails",
+ "centre": [
+  "Clinical Risk",
+  "Assessment Tools"
+ ],
+ "leftHeading": "Risk Scores",
+ "rightHeading": "Risk Prediction Models",
+ "left": [
+  {
+   "h": "Why assess risk",
+   "items": [
+    "Identify high-risk patients",
+    "Guide level of postoperative care",
+    "Shared decision-making and consent",
+    "NCEPOD: document risk on consent"
+   ]
+  },
+  {
+   "h": "Scores vs models",
+   "items": [
+    "Score: weighted sum of predictors",
+    "Score: simple; ranks patients",
+    "Model: individual probability",
+    "Model: more accurate, more complex"
+   ]
+  },
+  {
+   "h": "ASA-PS",
+   "items": [
+    "Six classes; updated 2014 (BMI, smoking)",
+    "Mortality: ASA1 0.1%, ASA3 3.5%",
+    "ASA4 18.3%, ASA5 93.3%",
+    "Subjective; ignores the surgery"
+   ]
+  },
+  {
+   "h": "Lee RCRI",
+   "items": [
+    "High-risk surgery, IHD, CCF",
+    "CVA/TIA, insulin, creatinine >176 µmol/L",
+    "1 point each: 0.4, 0.9, 6.6, 11%",
+    "Single centre, elective, 1999 data"
+   ]
+  },
+  {
+   "h": "ARISCAT (PPCs)",
+   "items": [
+    "Age, SpO2, recent chest infection",
+    "Hb <10 g/dl, incision site",
+    "Duration, emergency",
+    "Low <26, intermediate 26–44, high ≥45"
+   ]
+  },
+  {
+   "h": "ARISCAT caveats",
+   "items": [
+    "PPC 30-day mortality 14–30%",
+    "Modifiable: anaemia, recent infection",
+    "Can guide timing of surgery",
+    "PPC definitions vary"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "P-POSSUM",
+   "items": [
+    "12 physiological + 6 operative variables",
+    "30-day mortality only",
+    "Needs intraoperative findings",
+    "Overestimates risk when >15%"
+   ]
+  },
+  {
+   "h": "NELA calculator",
+   "items": [
+    "Built from >38,000 laparotomies",
+    "Accurate for emergency laparotomy",
+    "On NELA app with P-POSSUM",
+    "Time consuming; no morbidity"
+   ]
+  },
+  {
+   "h": "SORT",
+   "items": [
+    "6 preop variables: ASA, urgency",
+    "Specialty, severity, cancer, age",
+    "Simple; online and app",
+    "Excludes cardiac, neuro, obstetric"
+   ]
+  },
+  {
+   "h": "ACS NSQIP",
+   "items": [
+    "21 preop factors, 14 outcomes",
+    "Morbidity, readmission, return to theatre",
+    "1.4 million US patients",
+    "Costly; generalisability uncertain"
+   ]
+  },
+  {
+   "h": "Cardiac surgery",
+   "items": [
+    "EuroSCORE most widely used",
+    "STS algorithms; Parsonnet",
+    "Focus on operative mortality",
+    "Morbidity far more common"
+   ]
+  },
+  {
+   "h": "Using tools well",
+   "items": [
+    "No perfect tool; part of judgement",
+    "NELA: undocumented risk did as badly as high risk",
+    "Recalibrate as practice changes",
+    "Shift from 30-day mortality to morbidity"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Risk scores are simple weighted sums; prediction models give individual probabilities",
+  "ASA-PS is subjective but still correlates with outcome",
+  "RCRI predicts cardiac complications; ARISCAT predicts pulmonary complications",
+  "P-POSSUM overestimates high risk; NELA and SORT are UK alternatives",
+  "Morbidity is common and harms long-term survival but most models ignore it"
+ ],
+ "tips": [
+  "Document a numerical risk on consent",
+  "Use SORT before surgery; NELA at laparotomy",
+  "Treat anaemia and infection to lower ARISCAT",
+  "Combine tools with clinical judgement"
+ ]
+}

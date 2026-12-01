@@ -1,0 +1,143 @@
+{
+ "title": "Electrical safety, defibrillation and diathermy",
+ "citation": "Tooley MA. BJA Education 2023;23(3):84–91.",
+ "doi": "10.1016/j.bjae.2022.11.006",
+ "tagline": "Earthing, isolation and residual current devices keep staff and patients safe; defibrillators and diathermy deliver large energies safely by design",
+ "centre": [
+  "Electrical safety,",
+  "defib & diathermy"
+ ],
+ "leftHeading": "Electrical safety",
+ "rightHeading": "Defibrillators and diathermy",
+ "left": [
+  {
+   "h": "The supply",
+   "items": [
+    "Neutral bonded to earth at substation",
+    "Live carries the danger",
+    "Fuse on live – blows only at amps",
+    "Small fault currents won't blow a fuse"
+   ]
+  },
+  {
+   "h": "Equipment classes",
+   "items": [
+    "Class 1: earthed metal case",
+    "Class 2: double insulated, no earth",
+    "Class 3: <25 V AC or <60 V DC",
+    "Type B / BF: body; F = floating",
+    "Type CF: only type for direct cardiac connection"
+   ]
+  },
+  {
+   "h": "Leakage current",
+   "items": [
+    "Stray capacitance even with intact insulation",
+    "Earth leakage limit 5 mA (10 mA single fault)",
+    "Touch current safe limit 500 µA if earth lost",
+    "CF limits 10% of B/BF (10 µA vs 100 µA)"
+   ]
+  },
+  {
+   "h": "Earth faults",
+   "items": [
+    "Damaged cable, bad wiring, corroded pipes",
+    "Single fault: unnoticed ('fuzzy' feel)",
+    "Two faults: current through the person",
+    "Dry, antistatic floor ~20 kΩ → 11.5 mA (painful)",
+    "Wet hand + tap <2 kΩ → 115 mA → VF"
+   ]
+  },
+  {
+   "h": "Macro vs microshock",
+   "items": [
+    "External current >50 mA can kill",
+    "Intracardiac path: VF at ~50 µA (microshock)",
+    "Pacing wires, saline catheters",
+    "50 Hz most dangerous",
+    "MHz currents burn but don't cause VF"
+   ]
+  },
+  {
+   "h": "Protection",
+   "items": [
+    "RCD: trips on live–neutral imbalance",
+    "RCD cuts all power – a problem in ICU/theatre",
+    "Isolating transformer → earth-free supply",
+    "No complete path through patient"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Defibrillator basics",
+   "items": [
+    "~125 kW peak – more than a socket provides",
+    "Capacitor ~80 µF charged to ~2500 V",
+    "E = ½CV² ≈ 250 J",
+    "Battery: oscillator + step-up transformer"
+   ]
+  },
+  {
+   "h": "Waveforms",
+   "items": [
+    "Monophasic: critically damped sine (inductor)",
+    "Plain capacitor discharge: high peak, long tail",
+    "Biphasic: higher first-shock success, less energy",
+    "Truncated exponential: polarity reverses after ~4 ms",
+    "All new UK external defibrillators biphasic"
+   ]
+  },
+  {
+   "h": "Diathermy principles",
+   "items": [
+    ">100 kHz: heating only, no nerve/muscle effects",
+    "Heat ∝ current density (I²R)",
+    "Cutting: continuous ~500 kHz, 250 V",
+    "Coagulation: bursts ~8 kV, 6% of the time",
+    "~200 W total"
+   ]
+  },
+  {
+   "h": "Monopolar vs bipolar",
+   "items": [
+    "Monopolar: large passive plate; high power",
+    "Current may heat prostheses or pacemakers",
+    "Bipolar: both electrodes in forceps",
+    "Precise; less cutting power",
+    "Bipolar preferred with pacemakers"
+   ]
+  },
+  {
+   "h": "Diathermy burns",
+   "items": [
+    "Output isolated from earth",
+    "Stray capacitance conducts at high frequency",
+    "Poor plate + earthed object → burn",
+    "Partly attached plate → high current density",
+    "~500 kHz compromise limits stray current"
+   ]
+  },
+  {
+   "h": "Practical safety",
+   "items": [
+    "Plate fully attached, large contact area",
+    "Nothing else touching the patient",
+    "Stray-current alarms",
+    "Regular earth checks by engineering"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Understanding electrical safety prevents harm from equipment",
+  "Earth is a key safety feature; earth faults can harm users",
+  "Defibrillators deliver brief high-voltage, high-current, usually biphasic shocks",
+  "Diathermy uses high-voltage, high-frequency current to cut or coagulate"
+ ],
+ "tips": [
+  "Any 'tingling' equipment → take out of service",
+  "Use CF-rated equipment for intracardiac connections",
+  "Check plate site after long cases",
+  "Current units corrected to µA/µF where the article's symbols were lost"
+ ]
+}

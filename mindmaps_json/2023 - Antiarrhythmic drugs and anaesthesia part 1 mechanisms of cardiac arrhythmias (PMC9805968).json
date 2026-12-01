@@ -1,0 +1,136 @@
+{
+ "title": "Antiarrhythmic drugs and anaesthesia: part 1. mechanisms of cardiac arrhythmias",
+ "citation": "Kim CJ, Lever N, Cooper JO. BJA Education 2023;23(1):8–16.",
+ "doi": "10.1016/j.bjae.2022.11.001",
+ "tagline": "Cardiac electrophysiology, the three mechanisms of arrhythmia, and perioperative risk factors and management principles",
+ "centre": [
+  "Antiarrhythmic drugs",
+  "Part 1: mechanisms"
+ ],
+ "leftHeading": "Electrophysiology & mechanisms",
+ "rightHeading": "Perioperative factors & management",
+ "left": [
+  {
+   "h": "Myocyte action potential",
+   "items": [
+    "RMP ~−90 mV, set by K⁺ (Nernst); IK1",
+    "Phase 0: INa to +30 mV (~1 ms)",
+    "Phase 1: Ito notch; phase 2: ICaL vs IKr/IKs",
+    "Phase 3: repolarisation; ARP then RRP",
+    "Ischaemia: ↑ extracellular K⁺ → partial depolarisation"
+   ]
+  },
+  {
+   "h": "Nodal action potential",
+   "items": [
+    "Phase 4: funny current If via HCN",
+    "ICaT at ~−50 mV to threshold",
+    "Phase 0: slow ICaL → slow conduction",
+    "SA node overdrive-suppresses latent pacemakers",
+    "AV delay ~0.15 s for ventricular filling"
+   ]
+  },
+  {
+   "h": "Heterogeneity",
+   "items": [
+    "Atrial AP shorter (larger Ito)",
+    "Epicardial, endocardial and M-cells differ",
+    "M-cells and Purkinje: longest AP",
+    "Transmural dispersion of repolarisation (TDR)"
+   ]
+  },
+  {
+   "h": "Automaticity",
+   "items": [
+    "Normal: sinus tachycardia (β, vagolysis, ↓K⁺)",
+    "Abnormal: injured cells with RMP −60 to −40 mV",
+    "Ectopic atrial and ventricular tachycardias"
+   ]
+  },
+  {
+   "h": "Triggered activity",
+   "items": [
+    "DADs: Ca²⁺ overload (ischaemia, catecholamines, digoxin)",
+    "EADs: prolonged AP / long QT",
+    "EADs → torsade de pointes"
+   ]
+  },
+  {
+   "h": "Re-entry",
+   "items": [
+    "Slow conduction + unidirectional block",
+    "Anatomical (accessory pathway) or functional (ischaemia)",
+    "Multiple circuits → AF/VF",
+    "↑ TDR drives torsade in long QT"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Physiological triggers",
+   "items": [
+    "Sympathetic surge: laryngoscopy, incision, ketamine",
+    "Vagal bradycardia (laparoscopy) → ↑ TDR",
+    "Ischaemia: DADs + slow conduction",
+    "Hypoxaemia, hypercarbia, acidosis"
+   ]
+  },
+  {
+   "h": "Electrolytes",
+   "items": [
+    "K⁺ <3.5: replace; <2.5 → EADs/DADs",
+    "K⁺ >7: conduction block, VF, asystole",
+    "iCa <1.17: long AP, torsade",
+    "Mg <0.74 → long QT; >4 → block, bradycardia"
+   ]
+  },
+  {
+   "h": "Anaesthetic drugs",
+   "items": [
+    "Induction agents: ↓ sympathetic tone, bradycardia",
+    "Alfentanil/remifentanil boluses: severe bradycardia",
+    "Neostigmine: give with anticholinergic",
+    "Vasoconstrictors: reflex bradycardia only"
+   ]
+  },
+  {
+   "h": "QT prolongation",
+   "items": [
+    "Risk if QTc >450 ms (M) / >460 ms (F)",
+    "Volatiles, thiopental, midazolam, etomidate: safe",
+    "Ketamine and methadone ↑ TDR: avoid in long QT"
+   ]
+  },
+  {
+   "h": "Preoperative",
+   "items": [
+    "ECG if cardiovascular disease; echo if new findings",
+    "Postpone: 2nd/3rd-degree or trifascicular block",
+    "Postpone: new LBBB, AF, flutter, SVT, sustained VT",
+    "Correct risk factors before surgery"
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "items": [
+    "Most need no antiarrhythmic",
+    "Find and remove cause; make accurate diagnosis",
+    "CAST, SWORD, AFFIRM: drugs can increase mortality",
+    "Postop: new AF or AV block → monitor, cardiology"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Three mechanisms: enhanced automaticity, triggered activity, re-entry",
+  "Most perioperative arrhythmias resolve once the cause is treated",
+  "Correct K⁺, Mg²⁺ and Ca²⁺ abnormalities",
+  "Many anaesthetic drugs can cause arrhythmia; ketamine and methadone ↑ torsade risk",
+  "Inappropriate antiarrhythmic use increases mortality"
+ ],
+ "tips": [
+  "Check for sepsis, ischaemia, hypoxia before reaching for drugs",
+  "Give anticholinergic with neostigmine",
+  "Avoid ketamine in long QT",
+  "Consider structural heart disease before choosing a drug"
+ ]
+}

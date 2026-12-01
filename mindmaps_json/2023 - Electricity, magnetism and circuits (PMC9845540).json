@@ -1,0 +1,126 @@
+{
+ "title": "Electricity, magnetism and circuits",
+ "citation": "Tooley MA. BJA Education 2023;23(2):61–65.",
+ "doi": "10.1016/j.bjae.2022.11.007",
+ "tagline": "Basic electricity for anaesthetists: charge, current, voltage, power, magnetism, components, transformers and the mains supply",
+ "centre": [
+  "Electricity, magnetism",
+  "and circuits"
+ ],
+ "leftHeading": "Basic quantities",
+ "rightHeading": "Components & supply",
+ "left": [
+  {
+   "h": "Charge & current",
+   "items": [
+    "Charge in coulombs: 1 C = 6.24 × 10¹⁸ electrons",
+    "Current (A) = 1 C/s",
+    "Conventional current + → −; electrons flow opposite",
+    "Effects: heating, light, magnetism"
+   ]
+  },
+  {
+   "h": "Voltage",
+   "items": [
+    "Potential energy per charge: V = J/C",
+    "Work per unit charge to move from A to B",
+    "Analogy: water pressure difference driving a turbine"
+   ]
+  },
+  {
+   "h": "Power",
+   "items": [
+    "P = V × I (watts, J/s)",
+    "Transmission loss = I²R",
+    "High voltage, low current reduces loss"
+   ]
+  },
+  {
+   "h": "Magnetism",
+   "items": [
+    "Opposite poles attract, like poles repel",
+    "Current in a wire creates a magnetic field",
+    "Moving wire in a field induces current (dynamo)",
+    "Coils and iron cores intensify the field"
+   ]
+  },
+  {
+   "h": "AC vs DC",
+   "items": [
+    "DC: constant direction (batteries)",
+    "AC: oscillates around zero (mains)",
+    "Capacitors and inductors behave differently in each"
+   ]
+  },
+  {
+   "h": "Ohm's law",
+   "items": [
+    "V = IR",
+    "9 V across 1 MΩ → 9 µA",
+    "Series: resistances add; same current",
+    "Parallel: 1/R = Σ 1/Rₙ; total < smallest"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Resistors",
+   "items": [
+    "Passive, two terminals",
+    "Reduce current",
+    "Same behaviour in AC and DC",
+    "Series pairs form voltage dividers (bridges)"
+   ]
+  },
+  {
+   "h": "Capacitors",
+   "items": [
+    "Two plates separated by an insulator",
+    "DC: charges exponentially, time constant RC",
+    "AC: current leads voltage by 90°",
+    "Reactance Xc = 1/(2πfC): falls with frequency"
+   ]
+  },
+  {
+   "h": "Inductors",
+   "items": [
+    "Coil around a magnetic core",
+    "Opposes change in current (back EMF)",
+    "Time constant L/R",
+    "AC: voltage leads current by 90°; XL = 2πfL"
+   ]
+  },
+  {
+   "h": "Transformers",
+   "items": [
+    "Two coils on iron core; no direct connection",
+    "Blocks DC; isolates patient circuits",
+    "Vs/Vp = Ns/Np",
+    "NpIp = NsIs: step voltage down, current up"
+   ]
+  },
+  {
+   "h": "Mains supply",
+   "items": [
+    "UK 50 Hz (USA 60 Hz): most dangerous range",
+    "230 V RMS = 325 V peak",
+    "Transmission >11 kV on tall pylons",
+    "Substation: neutral bonded to earth at star point",
+    "Live, neutral and separate earth to socket"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Current is the flow of charge (amperes); voltage is energy per charge (volts)",
+  "Ohm's law V = IR solves most simple circuits",
+  "Capacitor reactance falls with frequency; inductor reactance rises",
+  "Transformers change voltage and isolate circuits",
+  "Mains is 230 V RMS at 50 Hz, a frequency dangerous to humans"
+ ],
+ "tips": [
+  "RMS = DC value giving the same heating",
+  "Capacitor: current leads; inductor: voltage leads",
+  "Parallel resistors always give less than the smallest",
+  "Remember I²R loss for why grids use high voltage"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Jet ventilation",
+ "citation": "Lyons C, Badiger S. BJA Education 2025;25(4):131–138.",
+ "doi": "10.1016/j.bjae.2024.11.004",
+ "tagline": "High-pressure gas into an open airway – ventilation without a tracheal tube",
+ "centre": [
+  "Jet",
+  "ventilation"
+ ],
+ "leftHeading": "Principles, modes and routes",
+ "rightHeading": "Gas exchange, indications and safety",
+ "left": [
+  {
+   "h": "Four key variables",
+   "items": [
+    "Frequency (jets/min)",
+    "Driving pressure (lungs not exposed to it – open system)",
+    "Inspiratory time (% of cycle or I:E)",
+    "Jet gas composition – alveolar FiO₂ lower due to Venturi entrainment"
+   ]
+  },
+  {
+   "h": "Low-frequency (LFJV)",
+   "items": [
+    "<1 Hz (60/min); tidal volume > dead space",
+    "Manual (Sanders, Manujet) or automated",
+    "Start 1 bar, ↑ until chest rises; ~12/min, 1 s in : 4 s out",
+    "Wait for full chest recoil before next jet"
+   ]
+  },
+  {
+   "h": "High-frequency (HFJV)",
+   "items": [
+    "Supraphysiological rate; tidal volume < dead space",
+    "Automated (Monsoon, TwinStream), 4–1600/min",
+    "Start: 1 bar, 120/min, 40% inspiratory, FjetO₂ 1.0",
+    "Pause pressure limit 20–30 mbar stops jetting",
+    "Less movement – precision and laser surgery"
+   ]
+  },
+  {
+   "h": "Superimposed (SHFJV)",
+   "items": [
+    "HFJV (~1200/min) for oxygenation + LFJV for CO₂ removal",
+    "HF stream tents airways open, less field movement",
+    "Suspend LF component for delicate steps"
+   ]
+  },
+  {
+   "h": "Mechanisms",
+   "items": [
+    "Bulk flow (main for LFJV)",
+    "Laminar flow and Taylor dispersion",
+    "Pendelluft between lung units",
+    "Cardiogenic mixing; molecular diffusion"
+   ]
+  },
+  {
+   "h": "Routes",
+   "items": [
+    "Supraglottic: via laryngoscope; no tube in airway; Venturi entrainment, ↑ pressures, gas trapping risk",
+    "Subglottic: catheter (Hunsaker, LaserJet); predictable FiO₂, monitoring; barotrauma if outflow obstructed",
+    "Transtracheal: cricothyroid cannula; out of surgical field; kinking, bleeding",
+    "Ventrain: active expiration via narrow cannula"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Improving oxygenation",
+   "items": [
+    "Align jet with airway",
+    "↑ FiO₂",
+    "↑ driving pressure",
+    "↑ frequency; ↑ inspiratory time"
+   ]
+  },
+  {
+   "h": "Improving CO₂ elimination",
+   "items": [
+    "Align jet with airway",
+    "↑ driving pressure",
+    "↓ frequency (HFJV); ↓ inspiratory time",
+    "ETCO₂ unreliable – use LF breaths, transcutaneous or blood gas"
+   ]
+  },
+  {
+   "h": "Indications",
+   "items": [
+    "Laryngeal, tracheal, bronchial surgery – tubeless field",
+    "Thoracic: HFJV to non-dependent lung; bronchopleural fistula",
+    "Difficult airway – pre-emptive transtracheal or CICO rescue",
+    "Motionless field: liver/cardiac ablation, navigational bronchoscopy, ESWL",
+    "ICU: low airway pressures, airway leak"
+   ]
+  },
+  {
+   "h": "Relative contraindications",
+   "items": [
+    "Airway obstruction – no route for expiration",
+    "Airway trauma – gas tracks into tissues",
+    "Foreign body – may be pushed distally"
+   ]
+  },
+  {
+   "h": "Complications",
+   "items": [
+    "Barotrauma: pneumothorax, pneumomediastinum, surgical emphysema",
+    "Haemodynamic instability; CO₂ retention arrhythmias",
+    "Gastric rupture, airway soiling, airway fire",
+    "Necrotising tracheobronchitis from dry gas"
+   ]
+  },
+  {
+   "h": "Anaesthetic technique",
+   "items": [
+    "TIVA (propofol + remifentanil) with depth monitoring",
+    "Neuromuscular block (rocuronium + sugammadex)",
+    "Oxygenate via mask, SAD or HFNO before and after",
+    "Always plan for failure; consider awake intubation if difficult airway"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Jet ventilation can be low, high or combined frequency",
+  "Supraglottic, subglottic and transtracheal routes",
+  "Key variables: frequency, driving pressure, inspiratory time, gas composition",
+  "Allows airway surgery without a tracheal tube",
+  "Barotrauma is uncommon but severe"
+ ],
+ "tips": [
+  "Unrecognised outflow obstruction is the main cause of barotrauma",
+  "Ensure upper airway patency, especially with subglottic or transtracheal jets",
+  "Automated systems add pressure-monitoring safety cut-outs",
+  "Unfamiliar team? Favour conventional ventilation"
+ ]
+}

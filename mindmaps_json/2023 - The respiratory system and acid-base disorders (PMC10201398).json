@@ -1,0 +1,136 @@
+{
+ "title": "The respiratory system and acid–base disorders",
+ "citation": "Pippalapalli J, Lumb AB. BJA Education 2023;23(6):221–228.",
+ "doi": "10.1016/j.bjae.2023.03.002",
+ "tagline": "The respiratory centre controls PaCO₂ to keep pH normal – causes and effects of hypo- and hypercapnia, and the place of permissive hypercapnia",
+ "centre": [
+  "Respiratory",
+  "acid–base"
+ ],
+ "leftHeading": "Control and causes",
+ "rightHeading": "Effects and hypercapnia",
+ "left": [
+  {
+   "h": "CO₂ basics",
+   "items": [
+    "pH 7.35–7.45; [H⁺] 40 nmol/L",
+    "PaCO₂ 4.1–6.1 kPa; not affected by age",
+    "Carried as HCO₃⁻, dissolved, carbamino",
+    "Carbamino ~⅓ of transport (Haldane effect)"
+   ]
+  },
+  {
+   "h": "Chemoreceptors",
+   "items": [
+    "Central (medulla): 80% of CO₂ response",
+    "CO₂ crosses BBB → H⁺ in ECF",
+    "Peripheral (carotid): fast; hypoxia × CO₂ interaction",
+    "Response linear; slope ~15 L/min/kPa",
+    "Apnoeic threshold – cortex overrides when awake, not under GA"
+   ]
+  },
+  {
+   "h": "Modifiers",
+   "items": [
+    "↓ By opioids, volatiles, sedatives, obesity",
+    "Volatiles: right shift, flatter slope (not at 0.2 MAC)",
+    "Pregnancy: progesterone ↑ sensitivity",
+    "Chronic hypercapnia ↓ sensitivity (submarines, COPD)",
+    "Doxapram ↑ slope; side effects limit use"
+   ]
+  },
+  {
+   "h": "Respiratory alkalosis",
+   "items": [
+    "Hypoxaemia – commonest cause",
+    "Anxiety, CNS blood, lung nociceptors",
+    "Iatrogenic hyperventilation (↓ with capnography)",
+    "Altitude: hypoxic ventilatory decline, then acclimatisation"
+   ]
+  },
+  {
+   "h": "Respiratory acidosis",
+   "items": [
+    "↑ Inspired CO₂ (rebreathing, equipment fault)",
+    "↑ V̇CO₂: sepsis, laparoscopy, MH, thyrotoxicosis",
+    "Alveolar hypoventilation: centre → nerve → muscle → chest wall → airway",
+    "↑ Dead space: low Vt, low CO, PE, emphysema",
+    "Renal compensation over hours to days"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Dead space",
+   "items": [
+    "Normal ~150 ml (⅓ of Vt)",
+    "Anatomical: 3.3 ml/kg infant → 2 ml/kg adult",
+    "Alveolar: high V̇/Q̇ regions",
+    "Small Vt → dead space a larger fraction",
+    "Apparatus dead space matters in small children"
+   ]
+  },
+  {
+   "h": "Cellular effects",
+   "items": [
+    "Soluble adenylyl cyclase senses CO₂/HCO₃⁻",
+    "↓ NF-κB, IL-6, TNF – anti-inflammatory",
+    "But ↓ phagocytosis and bacterial killing",
+    "↓ Alveolar Na⁺/K⁺-ATPase → impaired fluid clearance",
+    "Impaired alveolar epithelial repair"
+   ]
+  },
+  {
+   "h": "Organ effects",
+   "items": [
+    "Sympathetic activation opposes direct depression",
+    "PaCO₂ 7 kPa: ↑ CO, small ↑ BP, flushed",
+    "PVR ↑ ~⅓ → RV strain, acute cor pulmonale",
+    "Narcosis; unconscious above ~12 kPa",
+    "Right shift of O₂ curve (Bohr effect)"
+   ]
+  },
+  {
+   "h": "Cerebral blood flow",
+   "items": [
+    "↑ 22–45% per kPa above normal",
+    "↓ 7–22% per kPa below normal",
+    "Rises until PaCO₂ ~10 kPa",
+    "Response lost in severe hypotension",
+    "Pial arterioles: main site of control"
+   ]
+  },
+  {
+   "h": "Permissive hypercapnia",
+   "items": [
+    "PaCO₂ >6.1 kPa accepted with LPV",
+    "LPV reduces ARDS mortality",
+    "Large cohorts: hypercapnia linked to ↑ mortality",
+    "Benefit only as part of LPV",
+    "Avoid severe hypercapnia if possible"
+   ]
+  },
+  {
+   "h": "Limiting CO₂",
+   "items": [
+    "Recruitment, PEEP, driving pressure",
+    "↑ Rate; prone positioning",
+    "Bicarbonate: no proven benefit; paradoxical acidosis",
+    "ECCO₂R: no 90-day mortality benefit"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Respiratory centre controls PaCO₂ by altering ventilation",
+  "CO₂ response linear; varies with circadian rhythm, pregnancy and drugs",
+  "Respiratory alkalosis: hypoxaemia, iatrogenic hyperventilation",
+  "Type 2 failure: ↓ alveolar ventilation, ↑ dead space or both",
+  "Permissive hypercapnia reduces VILI but has uncertain biological effects"
+ ],
+ "tips": [
+  "Hypocapnic patients under GA stay apnoeic – no cortical drive",
+  "Hypercapnia? Check CO₂ production as well as ventilation",
+  "Weaning after prolonged hypocapnia: expect hyperventilation for hours",
+  "Severe hypercapnia: watch the right ventricle"
+ ]
+}

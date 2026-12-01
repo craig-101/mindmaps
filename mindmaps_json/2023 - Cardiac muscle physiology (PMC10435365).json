@@ -1,0 +1,103 @@
+{
+ "title": "Cardiac muscle physiology",
+ "tagline": "From ion channels to cross-bridges and cellular energetics",
+ "citation": "Szedlak P, Steele DS, Hopkins PM. BJA Education 2023;23(9):350–357.",
+ "doi": "10.1016/j.bjae.2023.05.004",
+ "centre": [
+  "Cardiac muscle",
+  "physiology"
+ ],
+ "leftHeading": "Electrical activity",
+ "rightHeading": "Contraction and energy",
+ "left": [
+  {
+   "h": "Resting membrane potential",
+   "items": [
+    "≈ −90 mV in non-pacemaker cells",
+    "Set by ion gradients + permeability",
+    "K⁺ dominant (highest resting permeability)",
+    "Nernst & Goldman–Hodgkin–Katz equations",
+    "Concentrations (in / out, mM): K⁺ 150 / 4; Na⁺ 20 / 145; Ca²⁺ 0.0001 / 2.5; Cl⁻ 4 / 120",
+    "Maintained by Na⁺/K⁺-ATPase & exchangers"
+   ]
+  },
+  {
+   "h": "Pacemaker cells",
+   "items": [
+    "SA 70–80, AV 40–60, Purkinje 15–40 bpm",
+    "No stable resting potential – slow diastolic depolarisation",
+    "Funny current (If, HCN) + 'calcium clock'",
+    "Upstroke via L-type Ca²⁺ channels",
+    "AV node = only atrioventricular path in health"
+   ]
+  },
+  {
+   "h": "Ventricular action potential",
+   "items": [
+    "Phase 0: Na⁺ influx (Nav1.5)",
+    "Phase 1: transient K⁺ out (Ito, Kv4.3)",
+    "Phase 2: plateau – Ca²⁺ in balances K⁺ out",
+    "Phase 3: repolarisation (IKr, IKs)",
+    "Phase 4: resting (IK1)",
+    "Mid-myocardial > endo > epicardial AP duration – prevents re-entry",
+    "Channel variants → long QT, Brugada etc.",
+    "Cardioplegia K⁺ 16–20 mM → −50 mV → Nav1.5 inactivated → diastolic arrest"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Excitation–contraction coupling",
+   "items": [
+    "T-tubules carry AP into cell (lost in heart failure)",
+    "L-type Ca²⁺ entry → RyR2 → Ca²⁺-induced Ca²⁺ release from SR",
+    "Inotropy depends on Ca²⁺ rise & myofilament sensitivity",
+    "Relaxation: SERCA2a re-uptake (inhibited by phospholamban); Na⁺/Ca²⁺ exchanger extrusion",
+    "β-adrenergic (cAMP → PKA): Phosphorylates phospholamban (main lusitropy); L-type channels, RyR2; Troponin I, myosin-binding protein C"
+   ]
+  },
+  {
+   "h": "Myofilaments",
+   "items": [
+    "Ca²⁺ binds troponin C → tropomyosin moves → actin sites exposed",
+    "Myosin: 2 heavy + 4 light chains; head = motor",
+    "Cross-bridge cycling uses ATP",
+    "cMyBP-C: brake when dephosphorylated",
+    "Myosin heads 'on' / 'off' states – regulatory light chain",
+    "cTnI Ser23/24 phosphorylation ↓Ca²⁺ sensitivity → lusitropy",
+    "Titin: spring, Z- to M-line; variants → dilated cardiomyopathy"
+   ]
+  },
+  {
+   "h": "Metabolism",
+   "items": [
+    "Highest O₂ extraction of any tissue",
+    "~6 kg ATP turned over daily",
+    "Mainly fatty acids (CD36) in health; glucose via GLUT1/GLUT4",
+    "Failing heart shifts to glucose (fetal pattern)",
+    "Mitochondrial dysfunction with progression",
+    "Therapeutic target: e.g. GIK, metabolic modulators"
+   ]
+  },
+  {
+   "h": "Disease relevance",
+   "items": [
+    "Abnormal Ca²⁺ handling → heart failure, arrhythmias",
+    "Sarcomere mutations → cardiomyopathies",
+    "Metabolic remodelling – future therapies"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "K⁺ dominates the resting membrane potential",
+  "Distinct Na⁺, Ca²⁺ and K⁺ channels shape the action potential",
+  "RyR2 drives calcium-induced calcium release",
+  "Calcium handling and metabolic remodelling underlie heart failure"
+ ],
+ "tips": [
+  "Channel variants explain long QT and Brugada syndromes",
+  "Cardioplegia (K⁺ 16–20 mM) arrests the heart in diastole",
+  "The failing heart shifts from fatty acids to glucose",
+  "Metabolism is an emerging therapeutic target"
+ ]
+}

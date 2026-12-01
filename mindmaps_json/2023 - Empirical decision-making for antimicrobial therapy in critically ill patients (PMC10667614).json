@@ -1,0 +1,95 @@
+{
+ "title": "Empirical decision-making for antimicrobial therapy in critically ill patients",
+ "tagline": "Balancing timely broad cover against resistance and harm",
+ "citation": "Ippolito M, Cortegiani A. BJA Education 2023;23(12):480–487.",
+ "doi": "10.1016/j.bjae.2023.09.001",
+ "centre": [
+  "Empirical antimicrobials",
+  "in critical illness"
+ ],
+ "leftHeading": "Deciding what to give",
+ "rightHeading": "Organisms and dosing",
+ "left": [
+  {
+   "h": "Context",
+   "items": [
+    "54% of ICU patients have suspected/proven infection; 22% ICU-acquired",
+    "Timely appropriate therapy ↓ mortality in sepsis",
+    "Balance cover vs unnecessary broad spectrum (resistance, C. difficile, toxicity)",
+    "Early MDT involvement & local stewardship"
+   ]
+  },
+  {
+   "h": "Site of infection",
+   "items": [
+    "Guides likely organisms & drug penetration",
+    "Sample before antibiotics; source control",
+    "Penetration: Lung: ELF hard to reach; linezolid good; colistin/aminoglycosides poor – nebulise; Urine: renally excreted drugs; Abdomen: polymicrobial – Gram-negatives, anaerobes, enterococci, Candida; CNS: needs inflamed BBB; high-dose meropenem; intrathecal options; Bone/soft tissue: clindamycin, linezolid, daptomycin; Blood: plasma = effect site",
+    "Drug factors: low MW, lipophilic, low protein binding penetrate better"
+   ]
+  },
+  {
+   "h": "MDR risk factors",
+   "items": [
+    "Prior MDR colonisation/infection",
+    "Broad-spectrum antibiotics in last 90 days",
+    "Ventilation or ICU stay ≥48 h",
+    "Hospital stay ≥5 days in last 90 days",
+    "Invasive procedures, immunosuppression",
+    "MRSA risk: Previous MRSA, recent i.v. antibiotics; Chronic wounds, devices, haemodialysis",
+    "Community-acquired without risk factors → first-line agents"
+   ]
+  },
+  {
+   "h": "Surviving Sepsis 2021",
+   "items": [
+    "MRSA cover only if high risk",
+    "Two Gram-negative agents if high MDR risk",
+    "Inadequate AND unnecessarily broad therapy both ↑ mortality"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Microbiology",
+   "items": [
+    "ESKAPE pathogens",
+    "Rapid molecular tests (2–6 h): organism + resistance genes",
+    "Detect KPC, OXA-48, NDM, VIM, CTX-M, mecA",
+    "Cannot separate colonisation from infection"
+   ]
+  },
+  {
+   "h": "Resistance mechanisms",
+   "items": [
+    "β-lactamases; porin loss; efflux pumps; altered targets",
+    "Match drug to mechanism: ESBL → carbapenem; AmpC → carbapenem, ceftolozane–tazobactam; KPC → ceftazidime–avibactam, meropenem–vaborbactam; Metallo (NDM/VIM) → ceftazidime–avibactam + aztreonam, cefiderocol; OXA-48 → ceftazidime–avibactam; MRSA → vancomycin, linezolid, daptomycin",
+    "Pseudomonas & Acinetobacter: intrinsic resistance; combinations, cefiderocol, colistin"
+   ]
+  },
+  {
+   "h": "Dosing (PK/PD)",
+   "items": [
+    "β-lactams: time > MIC → extended/continuous infusion",
+    "Aminoglycosides: peak concentration-dependent",
+    "Larger Vd in sepsis/capillary leak → full loading dose",
+    "Augmented renal clearance; RRT effects",
+    "Don't routinely reduce day-1 dose for AKI",
+    "Obesity: weight-based adjustment",
+    "TDM where available"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Empirical therapy is a complex decision",
+  "Involve the multidisciplinary team early",
+  "Consider infection site, organisms and local epidemiology",
+  "Assess risk factors for multidrug resistance"
+ ],
+ "tips": [
+  "Sample before antibiotics and achieve source control",
+  "Give a full loading dose – don't cut day-1 dose for AKI",
+  "Extended or continuous infusion for β-lactams",
+  "Use therapeutic drug monitoring where available"
+ ]
+}

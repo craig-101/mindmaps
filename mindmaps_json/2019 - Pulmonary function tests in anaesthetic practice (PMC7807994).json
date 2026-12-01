@@ -1,0 +1,137 @@
+{
+ "title": "Pulmonary function tests in anaesthetic practice",
+ "citation": "Ntima NO, Lumb AB. BJA Education 2019;19(7):206–211.",
+ "doi": "10.1016/j.bjae.2019.02.001",
+ "tagline": "Interpreting PFTs, their limited role in preoperative assessment, and their use before lung resection",
+ "centre": [
+  "Pulmonary Function",
+  "Tests in Anaesthesia"
+ ],
+ "leftHeading": "Interpretation & Disease",
+ "rightHeading": "Preoperative & Thoracic Use",
+ "left": [
+  {
+   "h": "Start clinically",
+   "items": [
+    "History, activity, examination first",
+    "Self-reported exercise is unreliable",
+    "Bedside: RR, cough, SpO2, ABG",
+    "Then objective tests if needed"
+   ]
+  },
+  {
+   "h": "Reference values",
+   "items": [
+    "Vary with sex, age, height, ethnicity",
+    "GLI 2012: 74,187 healthy non-smokers",
+    "'FEV1 >1 L is fine' no longer holds",
+    "Best of three attempts"
+   ]
+  },
+  {
+   "h": "Reporting",
+   "items": [
+    "% predicted vs reference mean",
+    "LLN = 5th percentile",
+    "Z-score: SDs from mean",
+    "Z = −1.64 equals LLN"
+   ]
+  },
+  {
+   "h": "Asthma",
+   "items": [
+    "Clinical diagnosis",
+    "Reversibility; PEF variability >20%",
+    "Challenge tests (methacholine)",
+    "Symptoms in last 30 days predict bronchospasm"
+   ]
+  },
+  {
+   "h": "COPD",
+   "items": [
+    "Post-bronchodilator FEV1/FVC <70%",
+    "Below LLN avoids overdiagnosis in elderly",
+    "GOLD grades by FEV1 % predicted",
+    "RV/FRC show hyperinflation"
+   ]
+  },
+  {
+   "h": "Other uses",
+   "items": [
+    "Low TLCO: ILD, fibrosis, emphysema",
+    "Unexplained low TLCO needs work-up",
+    "Guillain–Barré: serial FVC",
+    "FVC <20 ml/kg or 30% fall: ventilate"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Predicting PPCs",
+   "items": [
+    "PFTs predict complications poorly",
+    "Recent infection, low SpO2 predict better",
+    "NICE: no routine preop spirometry",
+    "ASA 3–4 respiratory: senior advice"
+   ]
+  },
+  {
+   "h": "CPET",
+   "items": [
+    "Peak VO2, AT, VE/VCO2",
+    "Peak VO2 <10 ml/kg/min or <35%: high risk",
+    "Low AT: cardiac complications",
+    "High VE/VCO2: pulmonary complications"
+   ]
+  },
+  {
+   "h": "Lung resection workup",
+   "items": [
+    "Cardiac risk screen first (RCRI)",
+    "Spirometry and TLCO",
+    "Low risk: proceed",
+    "Moderate–high: exercise testing"
+   ]
+  },
+  {
+   "h": "Risk thresholds",
+   "items": [
+    "FEV1 <60% predicted: more complications",
+    "ppoFEV1 <30%: risk up to 60%",
+    "ppoTLCO predicts long-term survival",
+    "VO2max 10–15: high risk; >20 low"
+   ]
+  },
+  {
+   "h": "Calculating ppo values",
+   "items": [
+    "Anatomical: 19 segments (10 right, 9 left)",
+    "ppo = preop × (1 − resected/total unobstructed)",
+    "Perfusion scan for pneumonectomy",
+    "Methods tend to underestimate"
+   ]
+  },
+  {
+   "h": "Lung volume reduction",
+   "items": [
+    "Palliative for upper-lobe emphysema",
+    "NETT: no survival benefit; better QoL",
+    "FEV1 or TLCO <20%: high mortality",
+    "NICE: both >20%, PaCO2 <7.3 kPa"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Compare results with matched reference values",
+  "FEV1 and FVC are used to diagnose and manage airway disease",
+  "Preoperative PFTs predict postoperative complications poorly",
+  "Lung resection workup covers mechanics, parenchyma and cardiopulmonary reserve",
+  "Predicted postoperative values stratify risk before resection"
+ ],
+ "tips": [
+  "Use z-scores rather than fixed cut-offs",
+  "Watch effort-dependent tests in neuromuscular weakness",
+  "Stair climb <22 m: proceed to CPET",
+  "Exclude obstructed segments in ppo calculations"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Scoring systems in the critically ill: uses, cautions, and future directions",
+ "citation": "Desai N, Gross J. BJA Education 2019;19(7):212–218.",
+ "doi": "10.1016/j.bjae.2019.03.002",
+ "tagline": "Severity scores, outcome prediction and decision-support tools in critical care, and their limits",
+ "centre": [
+  "Scoring Systems",
+  "in the Critically Ill"
+ ],
+ "leftHeading": "Types & Bedside Tools",
+ "rightHeading": "Audit, Research & Limits",
+ "left": [
+  {
+   "h": "Three types",
+   "items": [
+    "Illness severity (SOFA)",
+    "Outcome prediction (APACHE)",
+    "Decision support (EWS, risk tools)",
+    "Combine easily measured data into one score"
+   ]
+  },
+  {
+   "h": "APACHE series",
+   "items": [
+    "APACHE II: 17 variables, score 0–71",
+    "25 ≈ 50% mortality; >35 ≈ 80%",
+    "APACHE IV: 142 variables, AUROC 0.88",
+    "Worst values in first 24 h"
+   ]
+  },
+  {
+   "h": "Performance",
+   "items": [
+    "Discrimination: survivors vs non-survivors",
+    "Calibration: predicted vs observed",
+    "Calibration drifts over time",
+    "AUROC >0.7 acceptable, >0.9 outstanding"
+   ]
+  },
+  {
+   "h": "Early warning scores",
+   "items": [
+    "Track-and-trigger escalation",
+    "Common language for staff",
+    "Errors in recording; chronic abnormal physiology",
+    "Never replace clinical judgement"
+   ]
+  },
+  {
+   "h": "NEWS2",
+   "items": [
+    "RR, SpO2, temp, SBP, HR, consciousness, O2",
+    "New confusion now scores",
+    "Separate SpO2 scale for hypercapnic risk",
+    "Score ≥5: consider sepsis"
+   ]
+  },
+  {
+   "h": "Sepsis scores",
+   "items": [
+    "Sepsis-3: organ dysfunction from infection",
+    "SOFA: 6 organs, 0–4 each",
+    "ΔSOFA ≥2 ≈ 10% ↑mortality",
+    "qSOFA: RR ≥22, altered mentation, SBP ≤100"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Not for ICU admission",
+   "items": [
+    "Not accurate for individuals",
+    "Ignore wishes, resources, harms",
+    "Lead-time bias; 24 h lag",
+    "Inter-observer variation"
+   ]
+  },
+  {
+   "h": "Quality assurance",
+   "items": [
+    "ICNARC Case Mix Programme",
+    "SICSQIG in Scotland (APACHE II)",
+    "Standardised mortality ratio = observed/expected",
+    "High SMR prompts review of practice"
+   ]
+  },
+  {
+   "h": "Benchmarking limits",
+   "items": [
+    "APACHE II excludes <16 yr, burns, CABG",
+    "Overestimates DKA and postop risk",
+    "Refused admissions not counted",
+    "Specialist centres hard to compare"
+   ]
+  },
+  {
+   "h": "Research uses",
+   "items": [
+    "Match groups; adjust for severity",
+    "Subgroups: PROWESS used APACHE II >25",
+    "May exclude young but sick patients",
+    "SOFA as scalar endpoint"
+   ]
+  },
+  {
+   "h": "SOFA as endpoint",
+   "items": [
+    "Smaller sample sizes than mortality",
+    "Change doesn't always mean survival",
+    "ΔSOFA tracks mortality better",
+    "Fixed-day SOFA used more often"
+   ]
+  },
+  {
+   "h": "Future",
+   "items": [
+    "Ageing, multimorbid, frail patients",
+    "Frailty-aware scores needed",
+    "EHR data, biomarkers, genomics",
+    "Include non-mortality outcomes"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Main types: illness severity, outcome prediction and decision-support tools",
+  "Severity and prediction scores benchmark ICU performance and support research",
+  "Decision-support tools aid ward care but shouldn't decide ICU admission",
+  "Scores must be recalibrated as populations change",
+  "Non-mortality outcomes deserve more attention"
+ ],
+ "tips": [
+  "Use NEWS2 to trigger, not replace, review",
+  "Interpret SMR with case-mix limits in mind",
+  "Look for frailty, which scores often miss",
+  "Remember APACHE scores ignore pre-ICU resuscitation"
+ ]
+}

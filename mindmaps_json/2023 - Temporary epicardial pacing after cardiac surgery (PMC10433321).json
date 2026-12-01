@@ -1,0 +1,135 @@
+{
+ "title": "Temporary epicardial pacing after cardiac surgery",
+ "citation": "Gillham MJ, Barr TM. BJA Education 2023;23(9):337–349.",
+ "doi": "10.1016/j.bjae.2023.05.003",
+ "tagline": "Epicardial wires protect against bradycardia after cardiac surgery – but poorly sensing systems cause R-on-T arrests, so check thresholds and set modes carefully",
+ "centre": [
+  "Temporary",
+  "epicardial pacing"
+ ],
+ "leftHeading": "Need and modes",
+ "rightHeading": "Checks and problems",
+ "left": [
+  {
+   "h": "Why pace?",
+   "items": [
+    "Hypothermia, oedema, ischaemia, electrolytes",
+    "Sutures near AV node/His; antiarrhythmics",
+    "17.5% paced on ICU arrival",
+    "AVB: CABG 2.4%, MVR 23.5%, mechanical AVR 10.3%",
+    "Optimise CO; atrial pacing ↓ AF"
+   ]
+  },
+  {
+   "h": "Permanent pacemaker risk",
+   "items": [
+    "PPM: AVR+MVR 11.3%, MVR 8.6%, AVR 5.2%",
+    "Older, high EuroSCORE, low EF, pulmonary hypertension",
+    "Pre-op conduction disease; root abscess",
+    "Long CPB, reoperation, multiple valves"
+   ]
+  },
+  {
+   "h": "NBG code",
+   "items": [
+    "1st letter: chamber paced",
+    "2nd: chamber sensed",
+    "3rd: response – I, T, D or O",
+    "Asynchronous (VOO/DOO): emergency or theatre only"
+   ]
+  },
+  {
+   "h": "Modes",
+   "items": [
+    "AAI: physiological if AV conduction intact",
+    "VVI: broad QRS, no atrial kick (~25% filling)",
+    "DDD: tracks atrial rate (triggers V)",
+    "DDI: no tracking – good for paroxysmal AF",
+    "Rapid atrial pacing for flutter: 260–340/min, ≤20 s"
+   ]
+  },
+  {
+   "h": "In theatre",
+   "items": [
+    "Pace 70–90/min weaning from CPB",
+    "AOO/DOO while diathermy in use",
+    "AOO preferred if PR <200 ms",
+    "Capture <5 mA good; 5–10 discuss; >10 mA replace wires",
+    "Switch to demand mode when diathermy finished"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Sensitivity vs threshold",
+   "items": [
+    "Sensing threshold = measured signal size",
+    "Sensitivity = value you set",
+    "Lower sensitivity value → detects smaller signals",
+    "Good sensing = high threshold"
+   ]
+  },
+  {
+   "h": "Pacing check",
+   "items": [
+    "Normothermic (>36°C), normokalaemic; at least daily",
+    "Ventricular wire first; other output to 0",
+    "Sensing first: rate below intrinsic, output 0.1 mA",
+    "Capture: output = 2× threshold (min 5 mA)",
+    "Patient in bed; defibrillator close"
+   ]
+  },
+  {
+   "h": "Setting sensitivity",
+   "items": [
+    "V threshold <2 mV: high risk – consider pacing off",
+    "A threshold <1 mV: caution with A/dual modes",
+    "Otherwise 30–50% of threshold",
+    "Not checked (dependent): lowest value; involve EP"
+   ]
+  },
+  {
+   "h": "Problems",
+   "items": [
+    "Failure to pace: connections, oversensing, box",
+    "Failure to capture: migration, effusion, threshold",
+    "Oversensing: shivering, diathermy → raise value",
+    "Intermittent: native rate ≈ paced rate",
+    "Crosstalk with a permanent pacemaker"
+   ]
+  },
+  {
+   "h": "Dangerous rhythms",
+   "items": [
+    "Undersensing → R-on-T → polymorphic VT/VF",
+    "Atrial undersensing in DDD + blanking → R-on-T",
+    "R-on-T: pause, defibrillate, CPR",
+    "PMT: retrograde P → loop; pause box, ↑ PVARP",
+    "DDD tracking AF → DDI/VVI"
+   ]
+  },
+  {
+   "h": "Wire removal",
+   "items": [
+    "After day 2; ≥24 h before discharge",
+    "Heparin held, platelets >100, INR <3",
+    "Remove before DOACs",
+    "Tamponade 9–18 per 10 000 – observe 24 h",
+    "Resistant wire: stop; may cut flush"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Pacing optimises haemodynamics, prevents AF and protects from bradycardic death",
+  "Temporary epicardial pacing carries risk of morbidity and mortality",
+  "Check system performance frequently",
+  "Sensing threshold is measured; sensitivity is set from it",
+  "Lower sensitivity value detects smaller signals"
+ ],
+ "tips": [
+  "Never discharge to the ward on back-up pacing with poor sensing",
+  "Use the pause button – don't unplug leads",
+  "Pacing-dependent patients need EP review before ICU discharge",
+  "New hypotension after wire removal → urgent echo"
+ ]
+}

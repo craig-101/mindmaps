@@ -1,0 +1,104 @@
+{
+ "title": "Principles of radiation safety for anaesthetists",
+ "citation": "Lalabekyan B, Rennie A, Luoma V. BJA Education 2025;25(5):181–190.",
+ "doi": "10.1016/j.bjae.2025.01.005",
+ "tagline": "Time, distance, shielding – and wear your lead glasses",
+ "centre": [
+  "Radiation safety",
+  "for anaesthetists"
+ ],
+ "leftHeading": "Physics, risks and regulation",
+ "rightHeading": "Exposure in practice and protection",
+ "left": [
+  {
+   "h": "Radiation physics",
+   "items": [
+    "Ionising: x-rays, γ-rays, α/β particles, neutrons",
+    "X-rays: bremsstrahlung and characteristic radiation (tungsten target)",
+    "Inverse square law",
+    "Scatter from the patient = main staff exposure",
+    "Paper stops α; x-rays need lead"
+   ]
+  },
+  {
+   "h": "Measurement",
+   "items": [
+    "Absorbed dose: gray (J/kg)",
+    "Equivalent dose: Sv = Gy × radiation weighting (x-ray 1, α 20)",
+    "Effective dose: Sv weighted by tissue (marrow, breast, lung 0.12)",
+    "Dosimeters: Hp(10), Hp(0.07), Hp(3) for the lens"
+   ]
+  },
+  {
+   "h": "Biological effects",
+   "items": [
+    "Deterministic (dose-related, e.g. burns) vs stochastic (cancer)",
+    "Linear no-threshold model: no safe dose",
+    "Lens very radiosensitive – cataracts may have no threshold",
+    "Cancer risk ~6.65%/Sv; fetus most at risk in 1st trimester"
+   ]
+  },
+  {
+   "h": "Regulation (UK)",
+   "items": [
+    "IRR17 (staff, enforced by HSE); IR(ME)R (patients, CQC)",
+    "Limit 20 mSv/yr (max 50); lens 20 mSv; pregnancy 1 mSv",
+    "Classified worker if >6 mSv/yr or >15 mSv lens",
+    "UK background ~2.7 mSv/yr; CT chest 6.6 mSv"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "What increases scatter",
+   "items": [
+    "Large patients; complex, long procedures",
+    "Tube on the anaesthetist's side: LAO, lateral, caudal views",
+    "Detector far from patient; no collimation",
+    "Cine/DSA more than pulsed fluoroscopy; O-arm 2× C-arm"
+   ]
+  },
+  {
+   "h": "High-exposure settings",
+   "items": [
+    "TAVI: eye dose 13× the cardiologist's",
+    "Neurointervention: up to 3× the radiologist's",
+    "EVAR: anaesthetist dose 2× radiologist's",
+    "ERCP lists, pain procedures, cone-beam CT spine/pelvis"
+   ]
+  },
+  {
+   "h": "Time, distance, shielding",
+   "items": [
+    "Minimise time near the source",
+    "Doubling distance → ¼ dose – the single most effective step",
+    "Lead apron 0.5 mm (lightweight may fail >100 kV)",
+    "Thyroid collar ↓ thyroid dose 12×",
+    "Lead glasses 0.75 mm with side shields ↓ eye dose >85%"
+   ]
+  },
+  {
+   "h": "Practical protection",
+   "items": [
+    "Ceiling shields protect the operator, not you – use mobile shields",
+    "Stand on the image-detector side",
+    "Inspect aprons; replace if defect >15 mm²",
+    "Wear dosimeters; multi-site staff need joined-up dosimetry",
+    "Step back during acquisitions"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Anaesthetists risk significant occupational radiation exposure",
+  "Radiation causes cataracts and cancer – no safe threshold",
+  "Highest scatter in cardiac, endovascular and neurointerventional work",
+  "Reduce time, increase distance, use protective equipment",
+  "Inconsistent PPE use is a safety risk"
+ ],
+ "tips": [
+  "Step back whenever images are taken",
+  "Wear lead glasses and a thyroid collar",
+  "Use a mobile screen between you and the patient",
+  "Tell the radiation protection supervisor if pregnant"
+ ]
+}

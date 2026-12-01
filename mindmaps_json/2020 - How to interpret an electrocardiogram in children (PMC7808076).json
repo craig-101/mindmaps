@@ -1,0 +1,137 @@
+{
+ "title": "How to interpret an electrocardiogram in children",
+ "citation": "Lambrechts L, Fourie B. BJA Education 2020;20(8):266–277.",
+ "doi": "10.1016/j.bjae.2020.03.009",
+ "tagline": "A structured, age-aware approach to the paediatric ECG, key patterns and arrhythmia management",
+ "centre": [
+  "Paediatric ECG",
+  "Interpretation"
+ ],
+ "leftHeading": "Normal & Structured Approach",
+ "rightHeading": "Patterns & Arrhythmias",
+ "left": [
+  {
+   "h": "Developmental changes",
+   "items": [
+    "RV dominant at birth, up to ~3 yrs",
+    "Right axis; dominant R in V1",
+    "T upright in V1 for the first week, then inverted",
+    "T in V1 upright again in adolescence (~8 yrs+)"
+   ]
+  },
+  {
+   "h": "Technical checks",
+   "items": [
+    "Patient name and age; lead placement",
+    "Positive aVR or flat limb lead: misplaced leads",
+    "LA/RA reversal mimics dextrocardia",
+    "Right-sided leads V3R/V4R; posterior V7"
+   ]
+  },
+  {
+   "h": "Machine settings",
+   "items": [
+    "Standard 25 mm/s; 50 mm/s prolongs intervals",
+    "Standard gain 10 mm/mV",
+    "5 mm/mV gain can hide LVH",
+    "Filters last; spot tremor and mains artefact"
+   ]
+  },
+  {
+   "h": "Rate & rhythm",
+   "items": [
+    "Neonate 90–180; infant 110–160 bpm",
+    "1–5 yrs 100–150; 6–12 yrs 80–120",
+    "Rate = 1,500 ÷ RR (small squares)",
+    "Sinus arrhythmia is normal in children"
+   ]
+  },
+  {
+   "h": "Axis & waves",
+   "items": [
+    "Neonatal QRS axis 30–180°",
+    "Superior axis (−30 to −180°) is abnormal",
+    "RAE: P >3 mm (<6 months) or >2.5 mm",
+    "Q waves up to 8 mm normal under 3 yrs"
+   ]
+  },
+  {
+   "h": "Intervals",
+   "items": [
+    "PR upper limit: neonate 120, >12 yrs 210 ms",
+    "QRS upper limit: neonate 70, >12 yrs 100 ms",
+    "QTc ≤440 ms (children), ≤490 ms (neonates)",
+    "Bazett; Fridericia in neonates"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Congenital lesions",
+   "items": [
+    "Trisomy 21 + superior axis: AVSD",
+    "Cyanosis + superior axis: tricuspid atresia",
+    "Tetralogy of Fallot: RVH, upright T in V1",
+    "Ebstein's: peaked P, small R in V1–V2"
+   ]
+  },
+  {
+   "h": "Acquired & other",
+   "items": [
+    "ALCAPA: lateral Q waves and ST changes",
+    "Rheumatic fever: long PR",
+    "Pericarditis: concave ST↑, PR depression",
+    "Pulmonary hypertension: tall P, RVH, RAD"
+   ]
+  },
+  {
+   "h": "Electrolytes & long QT",
+   "items": [
+    "K <2.5: U waves, flat T, ST depression",
+    "K >6: peaked T → wide QRS → sine wave",
+    "Long QT: Romano–Ward; Jervell–Lange-Nielsen",
+    "Drugs: macrolides, droperidol, 5-HT₃ antagonists"
+   ]
+  },
+  {
+   "h": "Re-entry SVT",
+   "items": [
+    "Unstable: synchronised cardioversion 1–2 J/kg",
+    "Stable: vagal, then adenosine 0.1→0.2→0.3 mg/kg",
+    "AVNRT: P buried in or just after the QRS",
+    "AVRT: P midway; WPW has delta wave and short PR"
+   ]
+  },
+  {
+   "h": "Automatic SVT & JET",
+   "items": [
+    "Gradual onset; resists adenosine and DC shock",
+    "JET mostly after cardiac surgery; cannon waves",
+    "Correct electrolytes, hypoxia, acidosis; cut inotropes",
+    "Cool, sedate, dexmedetomidine, amiodarone, pace"
+   ]
+  },
+  {
+   "h": "VT, VF & bradycardia",
+   "items": [
+    "Pulsed VT: unstable 1–2 J/kg; stable amiodarone 5 mg/kg",
+    "VF: CPR + defibrillation 4 J/kg",
+    "HR <60 with shock: start compressions",
+    "Neonatal CHB: test mother for anti-Ro/La"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Always use age-appropriate reference ranges",
+  "RV dominance (tall R in V1) can be normal up to 3 yrs",
+  "T waves in V1 are upright only in week 1 and after adolescence",
+  "Superior axis: tricuspid atresia if cyanotic; AVSD if not",
+  "Automatic SVTs resist treatments for re-entrant SVT"
+ ],
+ "tips": [
+  "Check paper speed and gain before diagnosing",
+  "Measure axis from leads I and aVF",
+  "Torsade: magnesium, then defibrillate if pulseless",
+  "Atropine 20 µg/kg for vagal bradycardia"
+ ]
+}

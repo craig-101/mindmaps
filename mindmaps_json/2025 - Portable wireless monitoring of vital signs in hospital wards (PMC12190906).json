@@ -1,0 +1,117 @@
+{
+ "title": "Portable wireless monitoring of vital signs in hospital wards",
+ "citation": "Hicks MH, Tore M, Michard F, Khanna AK. BJA Education 2025;25(7):265–272.",
+ "doi": "10.1016/j.bjae.2025.04.004",
+ "tagline": "Deterioration happens between spot checks – continuous wearables close the gap",
+ "centre": [
+  "Portable wireless",
+  "ward monitoring"
+ ],
+ "leftHeading": "The problem with intermittent monitoring",
+ "rightHeading": "Continuous monitoring: evidence and implementation",
+ "left": [
+  {
+   "h": "Where patients die",
+   "items": [
+    "99.3% of surgical deaths occur postoperatively",
+    "Most never reach ICU",
+    "Spot checks every 4–12 h → mostly unmonitored"
+   ]
+  },
+  {
+   "h": "What spot checks miss",
+   "items": [
+    "79% of hypotension and 83% of desaturation occur between checks",
+    "~Half of postoperative hypotension missed",
+    "After abdominal surgery: SpO₂ <90% >1 h in a third, >6 h in 10%",
+    "Deterioration evolves over hours to days"
+   ]
+  },
+  {
+   "h": "Documentation",
+   "items": [
+    "Manual SpO₂ on average 6.5% higher than automated",
+    "Only 65% fully documented in first 3 postoperative days",
+    "A quarter incomplete, a third late"
+   ]
+  },
+  {
+   "h": "Respiratory instability and OIRD",
+   "items": [
+    "Change in RR trend is the best predictor of an event",
+    "PRODIGY: ~half had respiratory depression, mostly undetected",
+    "Closed claims: half of OIRD within 2 h of last nurse check",
+    "Opioids + other sedatives → ~3.5× arrest risk"
+   ]
+  },
+  {
+   "h": "Sepsis",
+   "items": [
+    "Vague presentation; RR changes often missed",
+    "SIRS and qSOFA: poor sensitivity",
+    "EWS rely on intermittent data",
+    "15-min delay in response → ↑ death and ICU admission"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Evidence",
+   "items": [
+    "Before–after and propensity studies: ↓ rescue events, ICU admission, arrests, mortality, LOS",
+    "Rowland 2024 (n≈8000): ↓ in-hospital mortality and ICU admission",
+    "Meta-analysis: better desaturation detection, no change in reintubation/ICU transfer",
+    "Adequately powered RCTs still needed"
+   ]
+  },
+  {
+   "h": "Technology",
+   "items": [
+    "Pulse oximetry, chest patch ECG, impedance/accelerometer RR",
+    "Bed-based piezoelectric sensors",
+    "cNIBP from pulse arrival time (cuff-calibrated daily)",
+    "Posture and mobility data support early mobilisation"
+   ]
+  },
+  {
+   "h": "Ideal system",
+   "items": [
+    "Non-invasive, wireless, comfortable; doesn't impede mobility",
+    "Simple interface; integrated trends, no information overload",
+    "Threshold alarms linked to RRT paging and EWS",
+    "Seamless EMR integration and extractable timestamped data",
+    "Layered predictive analytics and AI"
+   ]
+  },
+  {
+   "h": "Barriers",
+   "items": [
+    "Cost – offset by ↓ LOS and ICU days (break-even 6–9 months)",
+    "Alarm fatigue: ward ratios 1:6–1:8 → up to 120 alarms/nurse/h",
+    "Connectivity, storage, data security",
+    "Validation against gold standard essential"
+   ]
+  },
+  {
+   "h": "Taming alarms",
+   "items": [
+    "Artefact removal + duration–severity criteria: 137 → 19 alerts/patient/day",
+    "Combined advisory index; AI filtering",
+    "Escalation if alarm unanswered",
+    "Efferent limb (timely response) as important as the sensor"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Intermittent spot checks miss most vital-sign changes on wards",
+  "Continuous monitoring is associated with fewer unplanned ICU admissions, arrests and deaths",
+  "Alarm fatigue, connectivity and cost are barriers",
+  "Large pragmatic prospective trials are needed"
+ ],
+ "tips": [
+  "Treat a rising RR trend as an early warning",
+  "Highest-risk: opioids plus other sedatives",
+  "Set thresholds and delays to cut false alarms",
+  "Plan the response pathway, not just the device"
+ ]
+}

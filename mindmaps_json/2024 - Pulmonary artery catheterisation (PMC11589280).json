@@ -1,0 +1,138 @@
+{
+ "title": "Pulmonary artery catheterisation",
+ "citation": "Gilbert-Kawai N, Chen R, Patel S. BJA Education 2024;24(12):447–457.",
+ "doi": "10.1016/j.bjae.2024.08.003",
+ "tagline": "Right patient, right setting, right heart – float it carefully, read it at end-expiration, respect its risks",
+ "centre": [
+  "Pulmonary artery",
+  "catheterisation"
+ ],
+ "leftHeading": "Catheter, insertion and waveforms",
+ "rightHeading": "Measurements and applications",
+ "left": [
+  {
+   "h": "Role",
+   "items": [
+    "Swan–Ganz (1970s); gold standard for CO",
+    "RCTs show no outcome benefit and some harm",
+    "Revival in cardiothoracic, liver and RV failure care",
+    "Separates RV from LV pathology; continuous data",
+    "Echo alternative is intermittent and operator-dependent"
+   ]
+  },
+  {
+   "h": "Catheter anatomy",
+   "items": [
+    "110 cm, 7 Fr; depth marks every 10 cm",
+    "1.5 ml balloon at the tip; thermistor 4 cm back",
+    "Proximal injectate port 26 cm (blue) – CVP, bolus CO",
+    "Distal PA lumen (yellow) – PAP, SvO2",
+    "Copper thermal filament 15–25 cm back for CCO"
+   ]
+  },
+  {
+   "h": "Floating it (right IJ)",
+   "items": [
+    "8 Fr introducer with US; inflate balloon beyond 20 cm",
+    "RA ~20 cm: 1–6 mmHg, a-c-v waves",
+    "RV 25–30 cm: 15–25/0–8",
+    "PA 40–45 cm: diastolic step-up",
+    "Wedge ~50 cm; deflate, pull back 1–2 cm, lock balloon",
+    "Left IJ: add 5 cm"
+   ]
+  },
+  {
+   "h": "Difficult flotation",
+   "items": [
+    "Low CO, TR, severe PH, dilated RV",
+    "Point the curve left; rotate clockwise in RV",
+    "No PA trace >60 cm: check proximal lumen for looping",
+    "Head down for TV; head-up right lateral for RVOT",
+    "Stiffen with ice-cold flush; use TOE or fluoroscopy"
+   ]
+  },
+  {
+   "h": "Accurate readings",
+   "items": [
+    "Wedge must be in West Zone 3",
+    "Zone 3 check: PCWP < PADP; clear a and v waves",
+    "PCWP changes <50% of a PEEP change",
+    "Measure at end-expiration",
+    "PEEP >10 cmH2O overestimates PCWP and RAP"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Cardiac output",
+   "items": [
+    "Direct Fick is the reference; estimated Fick up to 40% error",
+    "Thermodilution: Stewart–Hamilton",
+    "CCO: 'trend' 4–12 min average, 'stat' 30–60 s",
+    "Errors: shunts, TR, hypothermia, fluids via PAC",
+    "Invalid on VV or VA ECMO"
+   ]
+  },
+  {
+   "h": "Derived values",
+   "items": [
+    "SvO2 65–80% – O2 delivery vs consumption",
+    "PCWP 6–12 ≈ LVEDP (if assumptions hold)",
+    "PVR = 80 × (mPAP − PCWP)/CO; <2 WU",
+    "SVR 800–1200 dyn·s·cm⁻⁵",
+    "RVEF and RVEDV from thermodilution"
+   ]
+  },
+  {
+   "h": "PCWP ≠ LVEDP",
+   "items": [
+    "Higher: outside Zone 3, high PEEP, mitral stenosis or MR",
+    "Higher: pulmonary venous obstruction",
+    "Lower: stiff LV (LVH, MI), aortic regurgitation",
+    "Rising PCWP/CVP without CO rise → stop fluids"
+   ]
+  },
+  {
+   "h": "Right and left failure",
+   "items": [
+    "PAPi = (sPAP − dPAP)/RAP; <1.85 → RV failure risk",
+    "Cardiac power output = MAP × CO/451",
+    "LV failure: PCWP >15, low CI and SvO2",
+    "Normal PCWP points to isolated RV failure"
+   ]
+  },
+  {
+   "h": "Pulmonary hypertension",
+   "items": [
+    "RHC needed for diagnosis: mPAP >20 mmHg",
+    "Pre-capillary: PCWP ≤15, PVR >2 WU",
+    "Isolated post-capillary: PCWP >15, PVR <2",
+    "Combined: PCWP >15 and PVR >2",
+    "Shunt: SVC→PA saturation step-up >6%"
+   ]
+  },
+  {
+   "h": "Contraindications and complications",
+   "items": [
+    "Coagulopathy, mechanical TV/PV, new pacing lead",
+    "Right-sided endocarditis or mass; large ASD",
+    "Knotting ~1%, arrhythmias, RBBB/CHB",
+    "Mural thrombus up to 30%; PV endocarditis 2%",
+    "PA rupture 0.2% with 30–70% mortality"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "The PAC is valuable in the right patient and setting",
+  "Monitors many left and right heart variables continuously",
+  "Correct insertion and waveform interpretation are essential",
+  "Right heart catheterisation is required to diagnose and classify PH",
+  "Use only under close supervision of experienced staff"
+ ],
+ "tips": [
+  "Always deflate and pull back after wedging",
+  "Proximal port showing an RV trace = looping",
+  "Never leave the balloon wedged – PA rupture risk",
+  "Only class IA indication: cardiac transplant assessment"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Physiology and conduct of pulmonary function tests",
+ "citation": "Ntima NO, Lumb AB. BJA Education 2019;19(6):198–204.",
+ "doi": "10.1016/j.bjae.2019.02.002",
+ "tagline": "How lung volumes, flows, resistance, gas transfer and exercise capacity are actually measured",
+ "centre": [
+  "Physiology & Conduct",
+  "of Pulmonary Function Tests"
+ ],
+ "leftHeading": "Volumes & Mechanics",
+ "rightHeading": "Gas Transfer & Exercise",
+ "left": [
+  {
+   "h": "Basic measurements",
+   "items": [
+    "Pressure: transducers",
+    "Flow: pneumotachograph (small resistance)",
+    "Volume: spirometer, turbine, integrated flow",
+    "Convert to BTPS"
+   ]
+  },
+  {
+   "h": "Static volumes",
+   "items": [
+    "Measured with no airflow",
+    "VT, IRV, ERV, RV; capacities = sums",
+    "Spirometry can't measure RV",
+    "RV needs dilution, washout or plethysmography"
+   ]
+  },
+  {
+   "h": "Helium dilution",
+   "items": [
+    "Closed circuit, inert insoluble gas",
+    "FRC = Vspiro × (FHe1 − FHe2)/FHe2",
+    "Start at end-expiration",
+    "Misses gas trapped behind closed airways"
+   ]
+  },
+  {
+   "h": "N2 washout & plethysmography",
+   "items": [
+    "Breathe 100% O2 for ~7 min; collect N2",
+    "Correct for ~275 ml tissue N2",
+    "Body box: Boyle's law, panting at shutter",
+    "FRCpleth includes trapped gas"
+   ]
+  },
+  {
+   "h": "Dynamic volumes",
+   "items": [
+    "FVC: forced; usually < slow VC",
+    "FEV1: good screening test",
+    "FEV1/FVC independent of size",
+    "Effort-dependent; note on report"
+   ]
+  },
+  {
+   "h": "Flow–volume loops",
+   "items": [
+    "Sharp rise to PEFR then linear fall",
+    "Obstruction: concave expiratory limb",
+    "Fixed large-airway obstruction: both limbs flat",
+    "Ventilators display tidal loops"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Airway resistance",
+   "items": [
+    "Mostly large airways and larynx",
+    "Falls as lung volume rises",
+    "sGaw: volume-independent bronchomotor tone",
+    "Resistance = pressure ÷ flow"
+   ]
+  },
+  {
+   "h": "Measuring resistance",
+   "items": [
+    "Body box or interrupter: airway resistance",
+    "Interrupter <100 ms: good for children",
+    "Oesophageal balloon: pulmonary resistance",
+    "Forced oscillation: whole respiratory system"
+   ]
+  },
+  {
+   "h": "Transfer factor",
+   "items": [
+    "CO as surrogate for O2",
+    "End-capillary PCO assumed zero",
+    "Membrane + reactive conductance in series",
+    "TLCO = KCO × VA"
+   ]
+  },
+  {
+   "h": "Single-breath TLCO",
+   "items": [
+    "Exhale to RV; inhale 0.3% CO + helium",
+    "Hold breath 8–10 s",
+    "Sample after ~750 ml dead-space washout",
+    "Helium dilution gives VA"
+   ]
+  },
+  {
+   "h": "Interpreting TLCO",
+   "items": [
+    "Varies with age, sex, height, ethnicity",
+    "Low with anaemia; corrected to standard Hb",
+    "↑Supine; affected by COHb, FiO2",
+    "Look at KCO and VA separately"
+   ]
+  },
+  {
+   "h": "Exercise tests",
+   "items": [
+    "Stair climbing predicts complications",
+    "6MWD 400–700 m in health",
+    "ISWT >400 m ≈ VO2max ≥15 ml/kg/min",
+    "CPET is the gold standard; 1 MET = 3.5 ml/kg/min"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Static volumes are measured with no gas flow",
+  "Dynamic volumes measure flow against time or pressure",
+  "Resistance needs simultaneous pressure and flow; methods measure different components",
+  "Transfer factor uses CO uptake to reflect parenchymal function",
+  "Integrated cardiopulmonary tests range from walking tests to CPET"
+ ],
+ "tips": [
+  "FRC by helium < plethysmography suggests gas trapping",
+  "FEV1 falls in both obstruction and restriction",
+  "Check if TLCO is Hb-corrected",
+  "Effort affects spirometry: read the technician's comments"
+ ]
+}

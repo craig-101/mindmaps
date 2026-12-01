@@ -1,0 +1,105 @@
+{
+ "title": "Core concepts in statistics and research methods. Part 2: clinical research principles and observational studies",
+ "tagline": "Observational designs, bias and confounding",
+ "citation": "Hewson DW, Stuart B. BJA Education 2025;25(4):146–154.",
+ "doi": "10.1016/j.bjae.2024.11.006",
+ "centre": [
+  "Observational",
+  "research"
+ ],
+ "leftHeading": "Principles and designs",
+ "rightHeading": "Bias and confounding",
+ "left": [
+  {
+   "h": "Research types",
+   "items": [
+    "Primary (new data) vs secondary (e.g. systematic review)",
+    "Observational: no allocation by researcher",
+    "Experimental: researcher assigns intervention",
+    "James Lind's scurvy experiment 1747"
+   ]
+  },
+  {
+   "h": "Ethics",
+   "items": [
+    "Autonomy, beneficence, non-maleficence, justice",
+    "Nuremberg Code 1947",
+    "Declaration of Helsinki 1964",
+    "Good Clinical Practice"
+   ]
+  },
+  {
+   "h": "Study designs",
+   "items": [
+    "Case report/series – novel features",
+    "Cross-sectional – snapshot, prevalence",
+    "Cohort – by exposure; incidence, temporality; RR",
+    "Case-control – by outcome; rare diseases; OR",
+    "Strengths: large samples, rare outcomes, real world",
+    "Cannot prove causation"
+   ]
+  },
+  {
+   "h": "Association vs causation",
+   "items": [
+    "Association: one variable informs another",
+    "Correlation: linear association",
+    "Causation: usually needs RCT",
+    "Causal inference criteria (e.g. Bradford Hill)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Bias",
+   "items": [
+    "Present in all observational studies",
+    "Selection/attrition: sample ≠ population; loss to follow-up",
+    "Measurement (information) bias: misclassification, recall",
+    "Minimise at design stage"
+   ]
+  },
+  {
+   "h": "Third variables",
+   "items": [
+    "Confounder: linked to exposure & causes outcome",
+    "Mediator: on causal pathway",
+    "Collider: caused by both – don't adjust",
+    "Moderator: modifies effect size",
+    "Simpson's paradox: Effect reverses when stratified; Example: epidural vs paravertebral by rib-fracture count"
+   ]
+  },
+  {
+   "h": "Controlling confounding",
+   "items": [
+    "Matching (individual/frequency)",
+    "Stratification",
+    "Multivariable regression – mind sample size",
+    "Propensity score: matching, stratification, weighting",
+    "Propensity limitation: measured confounders only",
+    "Instrumental variables: handle unmeasured confounding"
+   ]
+  },
+  {
+   "h": "Reporting & appraisal",
+   "items": [
+    "STROBE and other EQUATOR guidelines",
+    "Clear question, design, bias handling",
+    "Interpret as association, not causation",
+    "Work with statisticians"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Research is observational or experimental",
+  "Bias is present in all observational studies",
+  "Confounders distort exposure–outcome relationships",
+  "Matching, regression and propensity scores address confounding"
+ ],
+ "tips": [
+  "Interpret results as association, not causation",
+  "Don't adjust for colliders",
+  "Propensity scores handle only measured confounders",
+  "Report using STROBE"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Core concepts in statistics and research methods. Part 5: systematic review and meta-analysis",
+ "tagline": "Finding, appraising and pooling all the evidence",
+ "citation": "Doleman B, Hardman JG. BJA Education 2025;26(2):63–73.",
+ "doi": "10.1016/j.bjae.2025.10.002",
+ "centre": [
+  "Systematic review",
+  "and meta-analysis"
+ ],
+ "leftHeading": "Doing the review",
+ "rightHeading": "Pooling and certainty",
+ "left": [
+  {
+   "h": "Basics",
+   "items": [
+    "Systematic review: explicit methods to find & appraise all evidence",
+    "Meta-analysis: statistical pooling",
+    "↑ power; explore subgroups",
+    "Top of hierarchy – but high-certainty evidence is rare"
+   ]
+  },
+  {
+   "h": "Doing the review",
+   "items": [
+    "PICOS question",
+    "Register (PROSPERO, OSF)",
+    "Comprehensive search incl. grey literature",
+    "2 reviewers for selection & extraction",
+    "Cochrane Risk of Bias 2 tool"
+   ]
+  },
+  {
+   "h": "RoB 2 domains",
+   "items": [
+    "Randomisation & concealment",
+    "Deviations from intended intervention (blinding)",
+    "Missing outcome data",
+    "Outcome measurement",
+    "Selective reporting",
+    "Any 'high' → study high risk"
+   ]
+  },
+  {
+   "h": "Pooling",
+   "items": [
+    "Inverse variance weighting w = 1/SE²",
+    "Larger studies weigh more; pooled SE smaller",
+    "Forest plot",
+    "Binary: OR, RR, risk difference",
+    "Continuous: MD, SMD (different scales)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Fixed vs random effects",
+   "items": [
+    "Fixed: one common true effect",
+    "Random: distribution of effects; adds τ²",
+    "Choose by assumptions, not by heterogeneity statistic"
+   ]
+  },
+  {
+   "h": "Heterogeneity",
+   "items": [
+    "Clinical: patients, interventions, conduct",
+    "Statistical: τ², I² (% variability between studies)",
+    "Prediction intervals",
+    "Subgroup analysis & meta-regression (bubble plot)"
+   ]
+  },
+  {
+   "h": "Publication bias",
+   "items": [
+    "Positive studies published more & faster",
+    "Funnel plot asymmetry",
+    "Egger's test"
+   ]
+  },
+  {
+   "h": "Variants",
+   "items": [
+    "Network MA: direct + indirect → ranking (needs transitivity)",
+    "Trial sequential analysis: required information size, ↓ type I error",
+    "Individual patient data MA",
+    "Bayesian MA: credible intervals",
+    "AI may automate review steps"
+   ]
+  },
+  {
+   "h": "GRADE certainty",
+   "items": [
+    "Risk of bias",
+    "Inconsistency",
+    "Indirectness",
+    "Imprecision",
+    "Publication bias",
+    "Example: i.v. lidocaine for CPSP → low certainty"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Traditionally the top of the evidence hierarchy",
+  "Bias and error make high-certainty evidence rare",
+  "GRADE summarises certainty of evidence",
+  "Heterogeneity and publication bias must be assessed"
+ ],
+ "tips": [
+  "Choose fixed vs random effects by assumptions",
+  "Look at prediction intervals, not just I²",
+  "A funnel plot can suggest publication bias",
+  "Register the protocol (PROSPERO)"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Acid–base quantification: a review of developing technology",
+ "citation": "Shaw I, Magee P. BJA Education 2022;22(11):440–447.",
+ "doi": "10.1016/j.bjae.2022.07.006",
+ "tagline": "Acid–base quantification: history of the electrodes, Siggaard-Andersen and Davenport, anion gap, Stewart and point-of-care testing",
+ "centre": [
+  "Acid–base",
+  "quantification"
+ ],
+ "leftHeading": "Measurement",
+ "rightHeading": "Models",
+ "left": [
+  {
+   "h": "History",
+   "items": [
+    "1952 Copenhagen polio epidemic",
+    "Ibsen: hypoventilation, high PCO₂",
+    "Astrup estimated PCO₂ from pH",
+    "First blood gas analyser 1959"
+   ]
+  },
+  {
+   "h": "pH electrode",
+   "items": [
+    "H⁺-sensitive glass membrane",
+    "Ag/AgCl + calomel half-cells",
+    "~60 mV per pH unit at 37°C",
+    "Measures activity, not concentration",
+    "Two-point calibration: pH 6.841, 7.383"
+   ]
+  },
+  {
+   "h": "Astrup method",
+   "items": [
+    "Measure sample pH",
+    "Equilibrate at two known PCO₂",
+    "Plot line; read PCO₂ and HCO₃⁻",
+    "Laborious"
+   ]
+  },
+  {
+   "h": "Siggaard-Andersen",
+   "items": [
+    "Adds non-bicarbonate buffers (Hb)",
+    "Buffer base ~48 mEq/L",
+    "BE: acid to restore pH 7.4 at PCO₂ 5.33 kPa",
+    "Standard BE assumes Hb 50 g/L (ECF)"
+   ]
+  },
+  {
+   "h": "Severinghaus PCO₂ electrode",
+   "items": [
+    "pH electrode behind CO₂-permeable membrane",
+    "Bicarbonate buffer improved stability",
+    "Correct to 37°C",
+    "Errors: bubbles, excess heparin, protein"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Bicarbonate model",
+   "items": [
+    "Henderson–Hasselbalch: pKa 6.1",
+    "CO₂ solubility 0.03 mmol/L/mmHg",
+    "Important because HCO₃⁻ concentration is high",
+    "Davenport diagram: pH vs HCO₃⁻ isopleths"
+   ]
+  },
+  {
+   "h": "Anion gap",
+   "items": [
+    "(Na⁺+K⁺) − (Cl⁻+HCO₃⁻)",
+    "Normal 8–16 mmol/L",
+    "Mostly albumin in health",
+    "Raised: lactate, ketoacids, toxins"
+   ]
+  },
+  {
+   "h": "Stewart approach",
+   "items": [
+    "Independent: PCO₂, ATOT, SID",
+    "SID ≈ Na⁺+K⁺−Cl⁻ ≈ 40 mEq/L",
+    "Low SID = acidosis; high = alkalosis",
+    "HCO₃⁻ is a follower, not a leader"
+   ]
+  },
+  {
+   "h": "Stewart examples",
+   "items": [
+    "0.9% saline SID 0: hyperchloraemic acidosis",
+    "Low albumin: metabolic alkalosis",
+    "Albumin BE = 0.25 × (42 − albumin g/L)",
+    "Complex maths now solved by apps"
+   ]
+  },
+  {
+   "h": "Point-of-care",
+   "items": [
+    "Lactate and β-hydroxybutyrate at bedside",
+    "Salicylate, paracetamol, ethanol, drugs",
+    "Enzymatic electrochemical biosensors",
+    "Lactate guides sepsis resuscitation"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Acid–base methods have followed the available technology",
+  "Traditional models estimate unmeasured substances",
+  "The bicarbonate model reflects the dominant human buffer",
+  "Stewart: strong ions, weak acids and PCO₂ determine pH",
+  "POC testing measures former unknowns, easing the classical vs Stewart debate"
+ ],
+ "tips": [
+  "Correct the anion gap for low albumin",
+  "Saline acidosis is a low-SID effect",
+  "Hypoalbuminaemia can mask a metabolic acidosis",
+  "Measure lactate and ketones directly"
+ ]
+}

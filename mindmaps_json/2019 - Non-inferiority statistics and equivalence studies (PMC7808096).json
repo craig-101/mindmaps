@@ -1,0 +1,137 @@
+{
+ "title": "Non-inferiority statistics and equivalence studies",
+ "citation": "Walker J. BJA Education 2019;19(8):267–271.",
+ "doi": "10.1016/j.bjae.2019.03.004",
+ "tagline": "How non-inferiority and equivalence trials are designed, sized, analysed and appraised",
+ "centre": [
+  "Non-Inferiority &",
+  "Equivalence Studies"
+ ],
+ "leftHeading": "Concepts & Statistics",
+ "rightHeading": "Design Pitfalls & Analysis",
+ "left": [
+  {
+   "h": "Why needed",
+   "items": [
+    "New drugs may be cheaper or easier, not better",
+    "Placebo comparison unethical",
+    "Compare with an 'active control'",
+    "Show 'not worse', not 'better'"
+   ]
+  },
+  {
+   "h": "Superiority tests can't show sameness",
+   "items": [
+    "Absence of evidence ≠ evidence of absence",
+    "'No difference' is one value in the CI",
+    "Underpowered trials give wide CIs",
+    "Samples can't prove populations identical"
+   ]
+  },
+  {
+   "h": "Inferiority margin (δ)",
+   "items": [
+    "Largest loss of effect we'd accept",
+    "Set and documented before the trial",
+    "Must preserve benefit over placebo",
+    "May need meta-analysis of placebo trials"
+   ]
+  },
+  {
+   "h": "Interpreting the CI",
+   "items": [
+    "CI entirely above margin: non-inferior",
+    "CI crosses margin: inconclusive",
+    "CI wholly below: inferior",
+    "CIs clearer than p-values here"
+   ]
+  },
+  {
+   "h": "Error types",
+   "items": [
+    "Null: new ≤ inferiority margin",
+    "Type 1: call inferior drug non-inferior",
+    "Type 2: call non-inferior drug inferior",
+    "Rates still α and β"
+   ]
+  },
+  {
+   "h": "Sample size",
+   "items": [
+    "n per arm = 2(Z1−β + Z1−α)²σ² / (Δ − δ)²",
+    "One-sided α 2.5%, power 0.9",
+    "If no expected difference: 21 × (σ/δ)²",
+    "Worked example: σ 8, δ 5 → 54 per arm"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Poor trials 'succeed'",
+   "items": [
+    "Sloppy design favours non-inferiority",
+    "Rewards poor practice",
+    "Needs extra rigour",
+    "'ABC' of non-inferiority"
+   ]
+  },
+  {
+   "h": "Assay sensitivity",
+   "items": [
+    "Could the trial detect a difference?",
+    "Insensitive measures always show 'no difference'",
+    "Beware surrogate outcomes",
+    "Copy methods that showed drug–placebo effect"
+   ]
+  },
+  {
+   "h": "Bias",
+   "items": [
+    "Indirectly comparing with old placebo trials",
+    "Similar patients and doses needed",
+    "Underdosing control favours new drug",
+    "Easy-to-treat groups favour new drug"
+   ]
+  },
+  {
+   "h": "Constancy & biocreep",
+   "items": [
+    "Control must work as well as it used to",
+    "Practice changes over decades",
+    "Successive non-inferior drugs drift",
+    "May end up accepting a drug no better than placebo"
+   ]
+  },
+  {
+   "h": "ITT vs per protocol",
+   "items": [
+    "ITT: effect of prescribing",
+    "Per protocol: effect of taking it",
+    "ITT makes arms look alike",
+    "Per protocol preferred; best if both agree"
+   ]
+  },
+  {
+   "h": "As good as or better; equivalence",
+   "items": [
+    "Test superiority after non-inferiority",
+    "No penalty if pre-specified",
+    "Equivalence: two one-sided tests (TOST)",
+    "CI within −δ to +δ"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Traditional tests show differences, not similarity",
+  "Non-inferiority is shown when the CI stays clear of a pre-set margin",
+  "The margin must keep the new drug better than placebo",
+  "Flawed design makes accepting an inferior drug more likely",
+  "Use per-protocol analysis, ideally confirmed with ITT"
+ ],
+ "tips": [
+  "Check the margin was set before the trial",
+  "Ask if the control was dosed properly",
+  "Look for biocreep across successive trials",
+  "Don't read a negative superiority trial as equivalence"
+ ]
+}

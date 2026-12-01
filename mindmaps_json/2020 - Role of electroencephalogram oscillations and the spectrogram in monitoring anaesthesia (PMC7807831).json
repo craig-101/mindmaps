@@ -1,0 +1,137 @@
+{
+ "title": "Role of electroencephalogram oscillations and the spectrogram in monitoring anaesthesia",
+ "citation": "Kim MC, Fricchione GL, Brown EN, Akeju O. BJA Education 2020;20(5):166–172.",
+ "doi": "10.1016/j.bjae.2020.01.004",
+ "tagline": "Reading the raw EEG and spectrogram to track drug-specific, age-dependent states of sedation and anaesthesia",
+ "centre": [
+  "EEG Oscillations &",
+  "the Spectrogram"
+ ],
+ "leftHeading": "Why Look Beyond Indices",
+ "rightHeading": "Drug & Age Signatures",
+ "left": [
+  {
+   "h": "Problem with dosing",
+   "items": [
+    "Drugs titrated to HR and BP",
+    "Overdose: cardiorespiratory effects, slow recovery",
+    "Underdose: awareness and PTSD",
+    "EEG enables personalised dosing"
+   ]
+  },
+  {
+   "h": "Limits of indices",
+   "items": [
+    "0–100 number hides the oscillations",
+    "Like monitoring heart rate without the rhythm",
+    "Proprietary algorithms",
+    "Unreliable with ketamine, in children, with drug combinations"
+   ]
+  },
+  {
+   "h": "BIS & paralysis",
+   "items": [
+    "Awake paralysed volunteers showed 'anaesthetic' BIS",
+    "Algorithm weights β activity (muscle artefact)",
+    "NAP5: most awareness under neuromuscular block",
+    "BIS no better than end-tidal monitoring in RCTs"
+   ]
+  },
+  {
+   "h": "The spectrogram",
+   "items": [
+    "Frequency on y-axis, time on x-axis",
+    "Power shown in colour",
+    "Tracks oscillations over time",
+    "Many monitors show raw EEG and spectrogram"
+   ]
+  },
+  {
+   "h": "Frequency bands",
+   "items": [
+    "Slow-δ 0.1–4 Hz; θ 4–8 Hz",
+    "α 8–12 Hz; spindles 13–16 Hz",
+    "β 13–33 Hz",
+    "γ >33 Hz"
+   ]
+  },
+  {
+   "h": "Clinical value",
+   "items": [
+    "Target anaesthetic depth mechanistically",
+    "Burst suppression linked to delirium",
+    "Flag patients for focused postoperative care",
+    "Training: icetap.org and MGH resources"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Sevoflurane & propofol",
+   "items": [
+    "Sedation: ↑β and slow-δ",
+    "Anaesthesia: ↑α and slow-δ",
+    "Sevoflurane adds frontal θ (even power δ→α)",
+    "α from thalamocortical GABA-A coupling"
+   ]
+  },
+  {
+   "h": "Burst suppression",
+   "items": [
+    "Isoelectric periods with bursts",
+    "Seen at high anaesthetic concentrations",
+    "Used for status epilepticus and raised ICP",
+    "Associated with postoperative delirium"
+   ]
+  },
+  {
+   "h": "Ketamine",
+   "items": [
+    "NMDA antagonist on inhibitory interneurones",
+    "Anaesthesia: γ bursts alternating with slow waves",
+    "Then ↑θ and γ, ↓α–β",
+    "High β/γ makes indices read high"
+   ]
+  },
+  {
+   "h": "Sevoflurane + ketamine",
+   "items": [
+    "α and δ power reduced",
+    "Broadband β increase",
+    "Propofol α shifts to β with ketamine",
+    "Adjunct ketamine can cause burst suppression"
+   ]
+  },
+  {
+   "h": "Dexmedetomidine",
+   "items": [
+    "α₂ agonist acting on locus coeruleus",
+    "↑slow-δ and spindles (13–16 Hz); ↓β",
+    "Resembles NREM stage I–II sleep",
+    "May explain less delirium"
+   ]
+  },
+  {
+   "h": "Age effects",
+   "items": [
+    "0–3 months: slow-δ only",
+    "α and δ power fall with age",
+    "α nearly absent in some >60 yr",
+    "Large variation between individuals"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Each anaesthetic drug class produces its own EEG oscillations",
+  "The spectrogram shows EEG frequency content over time",
+  "Indices can mislead, especially with paralysis or ketamine",
+  "Use the raw EEG and spectrogram together",
+  "Signatures change with drug, dose and patient age"
+ ],
+ "tips": [
+  "Expect α plus slow-δ in adequate propofol or sevoflurane anaesthesia",
+  "Don't chase a high index after ketamine",
+  "Watch for burst suppression in older patients",
+  "Lower α power in the elderly doesn't mean light anaesthesia"
+ ]
+}

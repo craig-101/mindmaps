@@ -1,0 +1,99 @@
+{
+ "title": "Advances in spinal cord stimulation",
+ "citation": "Suiter C, Russo M. BJA Education 2025;25(12):511–519.",
+ "doi": "10.1016/j.bjae.2025.09.004",
+ "tagline": "New hardware, waveforms and closed-loop control – with a contested evidence base",
+ "centre": [
+  "Spinal cord",
+  "stimulation"
+ ],
+ "leftHeading": "Mechanism and technology",
+ "rightHeading": "Waveforms and evidence",
+ "left": [
+  {
+   "h": "Mechanism",
+   "items": [
+    "Activates large Aβ fibres",
+    "Antidromic: GABAergic dorsal horn inhibition",
+    "Orthodromic: thalamus, S1, cingulate, insula",
+    "Descending serotonergic and noradrenergic inhibition"
+   ]
+  },
+  {
+   "h": "Hardware",
+   "items": [
+    "Smaller IPGs with Bluetooth; wireless systems avoid IPG pocket",
+    "Rechargeable IPG median 7.2 yr vs primary cell 3.7 yr",
+    "Primary cell for cognitive impairment, disability or end of life",
+    "New electrode materials still experimental"
+   ]
+  },
+  {
+   "h": "MRI conditionality",
+   "items": [
+    "Risks: torque, induced current, RF heating at lead tip",
+    "Lead impedance rises over time (18.5% by 2.25 yr, 43% by 5 yr)",
+    "MRI-conditional status can be lost – check impedance before scans",
+    "Impedance-independent systems if future MRI likely"
+   ]
+  },
+  {
+   "h": "Remote care and AI",
+   "items": [
+    "Remote monitoring and programming now recommended",
+    "Machine learning predicts 1-yr responders (~73% vs ~40% clinically)",
+    "May replace trial stimulation; wearables for closed-loop tuning",
+    "Barriers: broadband, data security, regulation"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Closed-loop (ECAP)",
+   "items": [
+    "Adjusts output to evoked compound action potential each pulse",
+    "Compensates for posture and movement",
+    "EVOKE RCT: better responder rates, function, opioid reduction at 24 months",
+    "Avalon: 89.5% ≥50% relief at 2 yr"
+   ]
+  },
+  {
+   "h": "Paraesthesia-free waveforms",
+   "items": [
+    "10 kHz: SENZA-RCT 85% back-pain responders vs 44%",
+    "10 kHz in diabetic neuropathy: 85% vs 5% responders",
+    "Burst (500 Hz in 40 Hz bursts): superior to tonic (SUNBURST)",
+    "DTM: 83.7% vs 51.1% responders; targets glia"
+   ]
+  },
+  {
+   "h": "Other targets",
+   "items": [
+    "DRG stimulation: focal pain, e.g. CRPS (ACCURATE 81% vs 57%)",
+    "DRG is technically demanding; CSF leak, migration",
+    "Ultra-low frequency, dorsal horn 'subwave', multiphase – early data"
+   ]
+  },
+  {
+   "h": "Evidence and real world",
+   "items": [
+    "Cochrane reviews: probably no better than placebo for back pain – criticised",
+    "Trials limited by size, follow-up, blinding",
+    "RELIEF registry: 7.6% explant over 3 yr; infection <1%",
+    "Swedish registry: 21% explanted by 10 yr"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "SCS has advanced greatly over 50 years",
+  "AI and machine learning will enhance SCS",
+  "Effective for a small, highly selected group",
+  "Efficacy and access challenges remain"
+ ],
+ "tips": [
+  "Treat SCS as palliation within a biopsychosocial model",
+  "Patient selection drives outcome",
+  "Check lead impedance before any MRI",
+  "Judge success beyond pain scores alone"
+ ]
+}

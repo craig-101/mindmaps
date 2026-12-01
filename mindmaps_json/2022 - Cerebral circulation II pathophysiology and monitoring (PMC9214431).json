@@ -1,0 +1,123 @@
+{
+ "title": "Cerebral circulation II: pathophysiology and monitoring",
+ "citation": "Lavinio A. BJA Education 2022;22(7):282–288.",
+ "doi": "10.1016/j.bjae.2022.02.005",
+ "tagline": "Cerebral circulation II: perioperative neuroprotection and intraoperative neuromonitoring with ICP, TCD, processed EEG and NIRS",
+ "centre": [
+  "Cerebral circulation II:",
+  "neuromonitoring"
+ ],
+ "leftHeading": "Risk & indications",
+ "rightHeading": "Monitoring modalities",
+ "left": [
+  {
+   "h": "The problem",
+   "items": [
+    "Silent stroke 7% (≥65 yrs, major non-cardiac surgery)",
+    "POCD ~20% after hip surgery, up to 60% cardiac",
+    "Defer elective surgery ≥9 months after stroke",
+    "Outcome tracks depth and duration of desaturation"
+   ]
+  },
+  {
+   "h": "Neuroprotection",
+   "items": [
+    "Prevent or rapidly correct hypoperfusion",
+    "Correct hypoxia, extreme hypocapnia, hypoglycaemia",
+    "Control intracranial hypertension",
+    "Reduce CMRO₂: anaesthetic, temperature, seizures"
+   ]
+  },
+  {
+   "h": "Hypoperfusion",
+   "items": [
+    "CBF/metabolic demand mismatch",
+    "Low CBF, high CMRO₂ or low CaO₂",
+    "Fever and seizures raise demand",
+    "Sedation and hypothermia lower demand"
+   ]
+  },
+  {
+   "h": "Indications",
+   "items": [
+    "Acute encephalopathy/TBI needing extracranial surgery",
+    "Carotid or aortic arch clamping",
+    "Poorly controlled hypertension (right-shifted curve)",
+    "Cardiac surgery, major bleeding, deliberate hypotension",
+    "Elderly, cerebrovascular disease, cognitive decline"
+   ]
+  },
+  {
+   "h": "ICP principles",
+   "items": [
+    "CPP = MAP − ICP; keep >50–60 mmHg",
+    "Effaced cisterns: keep ICP <20–25 mmHg",
+    "Bolt: easy, bedside, small ventricles",
+    "EVD: drains CSF; ventriculitis risk"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Transcranial Doppler",
+   "items": [
+    "MCA via temporal window",
+    "Adult MCA velocity ~40–50 cm/s",
+    "CEA: fall >50% or <25 cm/s = stroke risk",
+    "Detects emboli (HITS), shunt problems",
+    "Lost diastolic flow: ICP ≥ diastolic BP"
+   ]
+  },
+  {
+   "h": "TCD limitations",
+   "items": [
+    "Technically challenging",
+    "Normal velocity ≠ adequate perfusion",
+    "No oxygen extraction data",
+    "Trends and asymmetry beat absolute values"
+   ]
+  },
+  {
+   "h": "Processed EEG",
+   "items": [
+    "BIS, PSI, entropy from frontal EEG",
+    "Recommended for TIVA with paralysis",
+    "POCD fell from 14.7% to 10.2%",
+    "BALANCED: BIS 35–50 safe range",
+    "Sudden drop: ischaemia, embolism, bleeding"
+   ]
+  },
+  {
+   "h": "Burst suppression",
+   "items": [
+    "SR = % time isoelectric",
+    "SR ≥50% ≈ maximal CMRO₂ suppression",
+    "Learn raw EEG and spectrograms, not just numbers",
+    "PSI/BIS fall >30% suggests hypoperfusion"
+   ]
+  },
+  {
+   "h": "NIRS",
+   "items": [
+    "700–1000 nm light; oxy- vs deoxy-Hb",
+    "rSO₂ reflects oxygen extraction",
+    "Normal ~68%; devices not interchangeable",
+    "Fall to <80% of baseline or <50% absolute",
+    "Linked to delirium and stroke"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Adverse neurological outcomes are common: 7% silent stroke, 20% POCD after hip surgery",
+  "They correlate with the depth and duration of cerebral desaturation, which NIRS can detect",
+  "Safe anaesthesia means correcting hypoperfusion, high ICP, hypoxia and hypoglycaemia",
+  "pEEG and NIRS may reduce awareness, delirium and POCD",
+  "ICP monitoring is key for TBI patients having extracranial surgery"
+ ],
+ "tips": [
+  "Use baseline rSO₂ and respond to falls >20%",
+  "Avoid deep burst suppression in the elderly",
+  "Raise MAP first when TCD velocity falls on clamping",
+  "Learn to read the spectrogram"
+ ]
+}

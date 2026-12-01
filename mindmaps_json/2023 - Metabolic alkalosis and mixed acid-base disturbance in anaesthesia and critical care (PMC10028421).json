@@ -1,0 +1,133 @@
+{
+ "title": "Metabolic alkalosis and mixed acid–base disturbance in anaesthesia and critical care",
+ "citation": "Park M, Sidebotham D. BJA Education 2023;23(4):128–135.",
+ "doi": "10.1016/j.bjae.2023.01.002",
+ "tagline": "Metabolic alkalosis through traditional and Stewart lenses, a four-step approach to mixed disturbances, and fluid effects",
+ "centre": [
+  "Metabolic alkalosis",
+  "& mixed acid–base"
+ ],
+ "leftHeading": "Concepts & causes",
+ "rightHeading": "Diagnosis & treatment",
+ "left": [
+  {
+   "h": "Definitions",
+   "items": [
+    "Alkalosis = process lowering [H⁺]",
+    "Alkalaemia = pH >7.45",
+    "Mixed = ≥2 primary processes",
+    "Commonest disorder after first ICU days"
+   ]
+  },
+  {
+   "h": "Traditional model",
+   "items": [
+    "pH = 6.1 + log [HCO₃⁻]/(0.03 × PCO₂)",
+    "HCO₃⁻ not independent of pH",
+    "Alkalosis = HCO₃⁻ gain or H⁺ loss",
+    "Anion gap = Na + K − Cl − HCO₃ (5–10)"
+   ]
+  },
+  {
+   "h": "Stewart model",
+   "items": [
+    "Independent variables: PaCO₂, ATOT, SID",
+    "SIDa ≈ Na − Cl ≈ 35 mEq/L",
+    "Alkalosis = ↑ SID or ↓ ATOT",
+    "ATOT mainly albumin (+ phosphate)",
+    "SIG = AG − albumin/4 (normal ±2)"
+   ]
+  },
+  {
+   "h": "Causes: ↑ SID",
+   "items": [
+    "Chloride loss: vomiting, NG losses",
+    "Loop > thiazide diuretics",
+    "Chronic hypercapnia compensation",
+    "Sodium gain: bicarbonate, citrate, Plasma-Lyte",
+    "RAAS / Conn's / Cushing's"
+   ]
+  },
+  {
+   "h": "Causes: ↓ ATOT",
+   "items": [
+    "Hypoalbuminaemia very common in ICU",
+    "Lowers anion gap",
+    "Can mask metabolic acidosis",
+    "Kidney retains Cl⁻ in compensation"
+   ]
+  },
+  {
+   "h": "Compensation & harm",
+   "items": [
+    "Hypoventilation within minutes–hours",
+    "Renal: pendrin excretes HCO₃⁻ over 3–5 days",
+    "RAAS activation maintains alkalosis",
+    "↓ iCa²⁺, ↓ K⁺: arrhythmia, tetany, seizures",
+    "Left-shifted O₂ curve, ↓ CBF"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Step 1–2",
+   "items": [
+    "Step 1: low albumin? → ATOT alkalosis",
+    "Step 2: SIDa >35 → alkalosis; <35 → acidosis",
+    "Use lab (not blood gas) Na and Cl"
+   ]
+  },
+  {
+   "h": "Step 3–4",
+   "items": [
+    "Step 3: SIG >2 → unmeasured anions",
+    "Compare SIG with lactate; excess = other anions",
+    "Step 4: expected PaCO₂",
+    "Alkalaemia: 0.7 × HCO₃ + 20 (±2)",
+    "Acidaemia: 1.5 × HCO₃ + 8 (±2)"
+   ]
+  },
+  {
+   "h": "Chloride-responsive",
+   "items": [
+    "Volume-contracted (vomiting, diuretics)",
+    "0.9% saline",
+    "KCl if hypokalaemic",
+    "40 mmol KCl in 1 L saline over 2–4 h centrally",
+    "Stop if K⁺ >5 mmol/L"
+   ]
+  },
+  {
+   "h": "Chloride-resistant",
+   "items": [
+    "Volume-expanded / mineralocorticoid excess",
+    "Acetazolamide or spironolactone",
+    "Add saline for faster correction",
+    "HCl not routinely recommended"
+   ]
+  },
+  {
+   "h": "Fluids",
+   "items": [
+    "In vivo SID <25 acidifies; >25 alkalinises",
+    "0.9% saline and 5% dextrose: SID 0",
+    "Dilution of ATOT alkalinises",
+    "Hartmann's: lactate metabolised → alkalinising",
+    "Don't chase base deficit after saline"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Metabolic alkalosis usually occurs as part of a mixed disturbance",
+  "Stewart: alkalosis comes from raised SID or reduced weak acids (albumin)",
+  "Hypoalbuminaemia can hide a metabolic acidosis",
+  "Four steps: albumin, SIDa, SIG, expected PaCO₂",
+  "Treat the cause; chloride-responsive forms respond to saline ± KCl"
+ ],
+ "tips": [
+  "Calculate SIG = AG − albumin/4",
+  "Watch for post-hypercapnic alkalosis after ventilation",
+  "Correct K⁺ and Mg²⁺ alongside chloride",
+  "Use lab chloride, not blood gas chloride"
+ ]
+}

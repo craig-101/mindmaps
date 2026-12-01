@@ -1,0 +1,128 @@
+{
+ "title": "Systems-based models for investigating patient safety incidents",
+ "citation": "Sampson P, Back J, Drage S. BJA Education 2021;21(8):307–313.",
+ "doi": "10.1016/j.bjae.2021.03.004",
+ "tagline": "Systems-based models for investigating patient safety incidents: complexity, Safety-I vs Safety-II, SEIPS and FRAM",
+ "centre": [
+  "Systems-based safety",
+  "investigation"
+ ],
+ "leftHeading": "Why a systems approach",
+ "rightHeading": "Models & methods",
+ "left": [
+  {
+   "h": "Limits of traditional RCA",
+   "items": [
+    "Assumes a linear chain of events",
+    "Components studied in isolation",
+    "302 RCAs: same events recurred repeatedly",
+    "Mostly proposes training and policy fixes"
+   ]
+  },
+  {
+   "h": "Healthcare is a complex system",
+   "items": [
+    "Work can't be fully specified in advance",
+    "Poorly defined boundaries; open to external agents",
+    "Changing membership: rotational, temporary staff",
+    "Dispersed, decentralised control"
+   ]
+  },
+  {
+   "h": "Workarounds & trade-offs",
+   "items": [
+    "Deviation from prescribed process to meet demand",
+    "Efficiency traded for thoroughness",
+    "May compensate for poor design or equipment",
+    "Systems approach ≠ blaming the system"
+   ]
+  },
+  {
+   "h": "Hierarchy of effectiveness",
+   "items": [
+    "Least: education, retraining, rules and policies",
+    "Middle: simplification, standardisation, checklists",
+    "Most: automation, forcing functions (e.g. NRFit)",
+    "Culture change: most lasting but hardest"
+   ]
+  },
+  {
+   "h": "National context",
+   "items": [
+    "HSIB (England) operational April 2017",
+    "Independent, learning-focused, no blame",
+    "PSIRF (March 2020): move away from RCA",
+    "National patient safety syllabus (2020)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "SEIPS (work system)",
+   "items": [
+    "Person at centre; design should support people",
+    "Tasks, tools/technology, organisation, environment",
+    "Work system → processes → outcomes",
+    "Patient, staff and organisational outcomes, with feedback"
+   ]
+  },
+  {
+   "h": "SEIPS example: retained guidewire",
+   "items": [
+    "Person: experience, workload, time of day",
+    "Tools: CVC pack, ultrasound, bed",
+    "Environment: bed-space layout, distractions",
+    "Organisation: supervision, staffing, protocols"
+   ]
+  },
+  {
+   "h": "Safety-I (reactive)",
+   "items": [
+    "Safety = absence of incidents",
+    "Incidents caused by deviation from prescribed work",
+    "Remedies: compliance and training",
+    "Assumes predictable, decomposable events"
+   ]
+  },
+  {
+   "h": "Safety-II (resilience)",
+   "items": [
+    "Safety = ability to succeed under varying conditions",
+    "Performance variability is a strength",
+    "Learn from what normally goes right",
+    "Humans are a resource for flexibility"
+   ]
+  },
+  {
+   "h": "Work-as-imagined vs done",
+   "items": [
+    "WAI: ideal conditions; formalised as work-as-prescribed",
+    "WAD: real adjustments and workarounds",
+    "Stop-before-you-block assumes an engaged assistant",
+    "Observe the shop floor before recommending"
+   ]
+  },
+  {
+   "h": "FRAM",
+   "items": [
+    "System modelled as everyday functions",
+    "Each function has six aspects linking it to others",
+    "Variability: human, technological, organisational",
+    "Describes how variability combines – not a single cause"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Healthcare has the properties of a complex system.",
+  "A systems approach to investigation considers how a system's structure influences behaviour.",
+  "A system's resilience depends on people's ability to adjust to varying conditions.",
+  "System-level interventions are more effective than person-based ones such as retraining.",
+  "PSIRF promotes systems-based analysis that identifies strengths as well as problems."
+ ],
+ "tips": [
+  "When writing incident actions, aim higher up the hierarchy of effectiveness than 'retrain staff'.",
+  "Ask how work is actually done, not just what the policy says.",
+  "Use SEIPS to scope an investigation's terms of reference.",
+  "Study successful days too – they show where the system's resilience comes from."
+ ]
+}

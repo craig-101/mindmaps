@@ -1,0 +1,119 @@
+{
+ "title": "Ventilator-associated pneumonia",
+ "citation": "Jayasimhan D, Young PJ. BJA Education 2025;25(10):391–399.",
+ "doi": "10.1016/j.bjae.2025.07.002",
+ "tagline": "Uncertain definitions, debatable prevention, shorter targeted treatment",
+ "centre": [
+  "Ventilator-associated",
+  "pneumonia (VAP)"
+ ],
+ "leftHeading": "Definition, diagnosis and risk",
+ "rightHeading": "Prevention and treatment",
+ "left": [
+  {
+   "h": "Epidemiology",
+   "items": [
+    "Pneumonia ≥48 h after starting invasive ventilation",
+    "Prevalence 15–20%; 13.6 per 1000 ventilator days",
+    "Higher reported rates in Europe than the Americas",
+    "Up to +6 ventilator days, +10 ICU days; attributable mortality ≤13%"
+   ]
+  },
+  {
+   "h": "Pathogenesis",
+   "items": [
+    "Tube and sedation blunt cough and mucociliary clearance",
+    "Critical-illness immune impairment",
+    "Spectrum: colonisation → tracheobronchitis → pneumonia"
+   ]
+  },
+  {
+   "h": "Definitions",
+   "items": [
+    "ATS/IDSA: new infiltrate + fever, purulent sputum, leucocytosis, ↓oxygenation",
+    "CPIS >6 suggests VAP but accuracy is poor",
+    "HELICS (Europe): radiological + systemic + respiratory criteria",
+    "CDC ventilator-associated events: sensitive, not specific",
+    "Mimics: atelectasis, fluid overload, mucus plugging"
+   ]
+  },
+  {
+   "h": "Sampling and diagnostics",
+   "items": [
+    "Tracheal aspirate: cheap, but picks up colonisation",
+    "BAL with quantitative culture: may reduce antibiotic use; invasive",
+    "No outcome difference between invasive and non-invasive sampling",
+    "Multiplex PCR (50–60% concordance); HME-filter VOCs (research)"
+   ]
+  },
+  {
+   "h": "Risk factors and organisms",
+   "items": [
+    "Older age, male, smoking, immunosuppression, diabetes",
+    "Coma, burns, trauma, prior antibiotics, long ventilation",
+    "Pseudomonas, Klebsiella, E. coli, Acinetobacter, S. aureus",
+    "MDR ~⅓ of Pseudomonas; risk ↑ with late onset (>5 d)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Prevention – limited evidence",
+   "items": [
+    "Ventilator bundles: only before/after observational data",
+    "PPIs probably don't increase VAP (PEPTIC, placebo trials)",
+    "Routine gastric residual volume monitoring not needed",
+    "No proven mortality benefit from most measures"
+   ]
+  },
+  {
+   "h": "Prevention – promising",
+   "items": [
+    "Selective digestive decontamination: probable ↓ mortality and VAP (Bayesian meta-analysis)",
+    "Most benefit in acute brain injury (SuDDICU reanalysis)",
+    "Inhaled amikacin 3 days ↓ VAP (AMIKINHAL)",
+    "Ceftriaxone single dose in brain injury ↓ early VAP (PROPHY-VAP)"
+   ]
+  },
+  {
+   "h": "Empirical antibiotics",
+   "items": [
+    "Early onset, no MDR risk: 3rd-gen cephalosporin or co-amoxiclav",
+    "Late onset or MDR risk: piperacillin-tazobactam, cefepime or meropenem",
+    "Add vancomycin or linezolid if MRSA risk",
+    "Cefepime → more delirium; prefer pip-taz if choice is equal",
+    "Narrow to culture results quickly"
+   ]
+  },
+  {
+   "h": "Infusion and duration",
+   "items": [
+    "Continuous β-lactam infusion in sepsis (BLING-III, meta-analysis)",
+    "7–8 days standard (guidelines)",
+    "3–5 days may suffice (REGARD-VAP)",
+    "Longer for abscess, cavitation, empyema, structural lung disease"
+   ]
+  },
+  {
+   "h": "Supportive care",
+   "items": [
+    "Lung-protective ventilation (ARDS risk)",
+    "No evidence for corticosteroids in VAP",
+    "IDSA/ATS and ERS/ESICM guidelines differ on sampling and combination therapy"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "VAP incidence varies widely between regions",
+  "Definitions and diagnostic methods explain much of the variation",
+  "Prevention strategies have mixed effectiveness",
+  "Route and duration of antibiotics may improve outcomes and limit resistance",
+  "International guidelines differ"
+ ],
+ "tips": [
+  "Exclude atelectasis and fluid overload before diagnosing VAP",
+  "Use the local antibiogram",
+  "Give β-lactams as continuous infusion in sepsis",
+  "Stop antibiotics at 5–7 days if responding"
+ ]
+}

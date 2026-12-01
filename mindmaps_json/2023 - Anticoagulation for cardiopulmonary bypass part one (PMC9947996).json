@@ -1,0 +1,136 @@
+{
+ "title": "Anticoagulation for cardiopulmonary bypass: part one",
+ "citation": "Cartwright B, Mundell N. BJA Education 2023;23(3):110–116.",
+ "doi": "10.1016/j.bjae.2022.12.003",
+ "tagline": "Heparin for CPB: dose, ACT monitoring, heparin resistance and rebound, and protamine reversal",
+ "centre": [
+  "Anticoagulation for CPB",
+  "Part one: heparin & protamine"
+ ],
+ "leftHeading": "Heparin",
+ "rightHeading": "Protamine",
+ "left": [
+  {
+   "h": "Mechanism",
+   "items": [
+    "UFH 3–30 kDa, porcine intestine",
+    "Pentasaccharide binds AT → up to 1000× activity",
+    "Inhibits IIa and Xa; not fibrin-bound thrombin",
+    "At >4 IU/ml: heparin cofactor II and TFPI effects",
+    "Side effects: hyperkalaemia, hypotension, platelet activation"
+   ]
+  },
+  {
+   "h": "Dosing (STS/SCA 2018)",
+   "items": [
+    "300–400 IU/kg total body weight",
+    "Target ACT >480 s before CPB",
+    "Response variable: 6/100 had ACT <350 s at 300 IU/kg",
+    "Half-life dose-dependent: 30→60→150 min",
+    "Redose ⅓ initial bolus at 90 min, then every 60 min"
+   ]
+  },
+  {
+   "h": "Monitoring",
+   "items": [
+    "ACT = standard of care (celite or kaolin)",
+    "Historic safe zone 300–600 s",
+    "Avoid celite ACT with aprotinin",
+    "aPTT inaccurate >1 IU/ml",
+    "Anti-Xa not point-of-care (~30 min)"
+   ]
+  },
+  {
+   "h": "Heparin resistance",
+   "items": [
+    "ACT not >480 s despite 300–400 U/kg",
+    "AT deficiency: <80%; <60% makes HR likely",
+    "Preop heparin lowers AT 5–7%/day",
+    "AT-independent: endocarditis, sepsis, platelets >300k",
+    "Pseudo-resistance: high FVIII/fibrinogen; anti-Xa normal"
+   ]
+  },
+  {
+   "h": "Managing resistance",
+   "items": [
+    "More heparin (ceiling ~4 U/ml)",
+    "FFP ~1 IU/ml AT (2 units ≈ 500 U)",
+    "AT concentrate 1000 U; half-life 2–4 days",
+    "Dose = (100 − AT%) × weight × 0.8",
+    "Low-dose bivalirudin 0.1 mg/kg boluses"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Pharmacology",
+   "items": [
+    "Cationic protamine binds anionic heparin",
+    "Frees AT; enhanced by PF4",
+    "Complex cleared by reticuloendothelial system",
+    "Elimination half-life 7.4 min"
+   ]
+  },
+  {
+   "h": "Haemodynamic reactions",
+   "items": [
+    "Incidence 0.1–13%, mostly within 10 min",
+    "Hypotension: SBP <100 or MAP fall >10 mmHg",
+    "Rapid injection raises risk",
+    "Risks: NPH insulin, fish allergy, prior reaction",
+    "Anaphylaxis 0.19% (IgE/IgG, complement)"
+   ]
+  },
+  {
+   "h": "Pulmonary hypertension (PIPH)",
+   "items": [
+    "Incidence 0.6%; thromboxane A2",
+    "PA rise >7 mmHg or RV failure + SBP <90",
+    "Stop protamine; RV support",
+    "iNO or prostacyclin; CPB if refractory",
+    "Aspirin may reduce risk"
+   ]
+  },
+  {
+   "h": "Effects on coagulation",
+   "items": [
+    "Platelet aggregation ↓ up to 50% if ratio >1:1",
+    "Thrombin downregulated >1.3:1, steep >2.6:1",
+    "Prolongs ACT and INTEM when in excess",
+    "Enhances fibrinolysis, weakens clot"
+   ]
+  },
+  {
+   "h": "Dosing",
+   "items": [
+    "Titrate to residual heparin, not initial dose",
+    "STS/SCA: never exceed 2.6:1",
+    "EACTS: ≤1:1 of initial bolus",
+    "0.6:1 may beat 0.8:1; <0.6 → more bleeding",
+    "HepCon titration: little proven benefit"
+   ]
+  },
+  {
+   "h": "Heparin rebound",
+   "items": [
+    "Residual heparin after reversal",
+    "Fat sequestration, protein binding",
+    "10–15% detectable at 2 h after >400 IU/kg",
+    "Protamine infusion 25 mg/h for 6 h"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Heparin 300–400 IU/kg; ACT >480 s before going on bypass",
+  "Heparin resistance: give more heparin, AT concentrate, or adjuvant",
+  "AT <60% makes resistance likely",
+  "Base protamine dose on residual heparin; excess protamine is itself anticoagulant",
+  "Protamine reactions: hypotension, pulmonary hypertension, anaphylaxis"
+ ],
+ "tips": [
+  "Give protamine slowly and watch PA pressure",
+  "Ask about NPH insulin and fish allergy",
+  "One 1000 U vial of AT usually corrects resistance",
+  "Low-dose protamine infusion limits rebound"
+ ]
+}

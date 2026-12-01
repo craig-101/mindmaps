@@ -1,0 +1,137 @@
+{
+ "title": "Essential notes on the physics of Doppler ultrasound",
+ "citation": "Magee P. BJA Education 2020;20(4):112–113.",
+ "doi": "10.1016/j.bjae.2020.01.003",
+ "tagline": "How piezoelectric transducers and the Doppler shift let us image tissue and measure blood velocity and flow",
+ "centre": [
+  "Physics of",
+  "Doppler Ultrasound"
+ ],
+ "leftHeading": "Ultrasound Basics",
+ "rightHeading": "Doppler Principles",
+ "left": [
+  {
+   "h": "Ultrasound",
+   "items": [
+    "Frequency above 20 kHz, into the MHz range",
+    "Low-energy, non-ionising",
+    "Mild local tissue heating from absorbed energy",
+    "Used for imaging, therapy and blood velocity"
+   ]
+  },
+  {
+   "h": "Piezoelectric crystal",
+   "items": [
+    "AC electrical input → vibrating pressure wave",
+    "Reflected pressure wave → electrical output",
+    "Same crystal transmits and receives",
+    "Pulsing links each echo to its transmitted wave"
+   ]
+  },
+  {
+   "h": "Image modes",
+   "items": [
+    "Reflection at tissue interfaces of different density",
+    "B-mode: brightness, real-time 2-D image",
+    "Linear arrays build the full image",
+    "M-mode: rapid sampling of motion along one line"
+   ]
+  },
+  {
+   "h": "Wave equation",
+   "items": [
+    "c = fλ",
+    "Soft tissue 1460–1630 m/s",
+    "Bone 2700–4100 m/s",
+    "Bone attenuates ~10× more than soft tissue"
+   ]
+  },
+  {
+   "h": "Frequency trade-off",
+   "items": [
+    "Attenuation rises with frequency",
+    "Low frequency: deep penetration, poor resolution",
+    "High frequency: fine detail, shallow",
+    "e.g. 3 MHz kidneys; 20 MHz needles and catheters"
+   ]
+  },
+  {
+   "h": "Safety",
+   "items": [
+    "Less hazardous than ionising imaging",
+    "Energy absorption causes heating",
+    "Pulsed beams limit exposure",
+    "Choose lowest frequency giving adequate detail"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Doppler effect",
+   "items": [
+    "Stationary reflector: same frequency returned",
+    "Moving towards probe: frequency rises",
+    "Moving away: frequency falls",
+    "Red cells act as the moving reflectors"
+   ]
+  },
+  {
+   "h": "Doppler equation",
+   "items": [
+    "Shift = 2vf₀cosθ / c",
+    "Shift proportional to velocity and frequency",
+    "Reflector acts as a moving source (factor 2)",
+    "Can be made audible or converted to velocity"
+   ]
+  },
+  {
+   "h": "Angle of insonation",
+   "items": [
+    "cosθ falls as the angle widens",
+    "Align the beam with the vessel",
+    "Smallest angle gives greatest accuracy",
+    "Perpendicular beam gives no shift"
+   ]
+  },
+  {
+   "h": "Measuring flow",
+   "items": [
+    "Flow = mean velocity × cross-sectional area",
+    "Vessel diameter must also be measured",
+    "Aorta: estimate of cardiac output",
+    "Profile flat (turbulent) or parabolic (laminar)"
+   ]
+  },
+  {
+   "h": "CW vs PW Doppler",
+   "items": [
+    "Continuous wave: separate transmit and receive crystals",
+    "Pulsed wave: one crystal, sampled at depth",
+    "PW samples specific structures",
+    "PW limited by sampling rate"
+   ]
+  },
+  {
+   "h": "Aliasing & spectra",
+   "items": [
+    "Aliasing: velocity exceeds half the sampling rate",
+    "Flow direction can be misread",
+    "Duplex: B-mode plus colour flow (speed and direction)",
+    "Spectral analysis shows the velocity distribution"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Piezoelectric crystals convert electrical signals to pressure waves and back",
+  "Higher frequency gives better resolution but less penetration",
+  "Doppler shift = 2vf₀cosθ/c",
+  "Keep the insonation angle small for accurate velocities",
+  "Pulsed wave Doppler is prone to aliasing at high velocities"
+ ],
+ "tips": [
+  "Use high-frequency probes for superficial needle work",
+  "Align the beam with flow when estimating cardiac output",
+  "Flow needs both velocity and vessel area",
+  "Recognise aliasing before interpreting flow direction"
+ ]
+}
