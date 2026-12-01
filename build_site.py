@@ -166,6 +166,8 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 .hero .notice{margin-top:2.4rem}
 a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inline-block;vertical-align:-.2em;margin:0 .3em 0 .1em}
 .notice a.mail svg{margin-top:0}
+.mission{margin:2.4rem auto 0;max-width:640px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.5rem}
+.mission h2{font-family:var(--serif);font-size:1.35rem;margin:0 0 .6rem}.mission p{margin:0 0 .7rem;line-height:1.6}.mission p:last-child{margin:0}
 .alt{margin:1.2rem 0 0;color:var(--muted)}.alt a{color:var(--ink);font-weight:600}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
 """
@@ -190,7 +192,7 @@ REPORT_EMAIL = "c_johnstone@hotmail.co.uk"
 BJAED_URL = "https://www.bjaed.org"
 DISCLAIMER = ("An independent revision resource. Not affiliated with or endorsed by the Royal College of Anaesthetists "
               "or BJA Education. The content has not been verified and may contain errors. Each mindmap summarises a "
-              "published BJA Education article; always check the original source and current guidance before applying "
+              "published article or national report; always check the original source and current guidance before applying "
               "anything in clinical practice.")
 MAIL_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.3 18.4 7H5.6Z"/></svg>'
 MAILTO = (f'<a class="mail" href="mailto:{REPORT_EMAIL}?subject=Mindmaps%20for%20the%20FRCA%20-%20issue">'
@@ -204,6 +206,16 @@ NOTICE = (f'<div class="notice"><p class="warn">{WARN_ICON}<span><strong>Not ver
           f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong> Most mindmaps are drawn from BJA Education '
           f'articles. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
           f'MCQs and CPD, and support the authors who wrote them.</span></p></div>')
+
+MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="mission-h">About this project</h2>'
+           f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site has been rebuilt '
+           f'with the help of AI. The original content has been refactored into a consistent one-page format, and hundreds of '
+           f'new mindmaps have been added from BJA Education articles, the National Audit Projects and MBRRACE-UK.</p>'
+           f'<p>The aim is unchanged: to make the breadth of the FRCA syllabus quicker to understand and revise, and to keep it '
+           f'free for every trainee.</p>'
+           f'<p>AI has made this scale possible, but it also means I have not been able to verify every mindmap for accuracy. '
+           f'Please use them as a revision aid and a route into the original sources, not as a definitive reference. If you '
+           f'spot an error, email {MAILTO} and I will put it right.</p></section>')
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -370,6 +382,7 @@ def build_landing(n_maps, n_secs, years):
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
+{MISSION}
 {NOTICE}</main><p class="fineprint">{FOOTER}</p></body></html>"""
 
 
