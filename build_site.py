@@ -363,7 +363,7 @@ def build_maps_page(maps):
 <a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p>{NOTICE}</div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open the A4 PDF, or download a whole section as a ZIP.</p><div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
 <div id="mm"><svg id="mmsvg" role="application" aria-label="Mindmap of all mindmaps"></svg>
