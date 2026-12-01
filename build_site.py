@@ -176,10 +176,15 @@ section.sec{margin-bottom:2.6rem}
 .box h2{font-family:var(--serif);font-size:1.2rem;margin:0 0 .5rem}.box ol,.box ul{margin:0;padding-left:1.2rem}.box li{margin:.3rem 0;line-height:1.45}
 .box.kp{border-top:4px solid var(--ink)}.box.tp{border-top:4px solid var(--gold);background:#fffaf0}
 .cite{font-size:.86rem;color:var(--muted);margin:1.4rem 0 0}
+.rel{margin-top:2rem}.rel h2{font-family:var(--serif);font-size:1.25rem;margin:0 0 .7rem}
+.rel ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem}
+.rel a{display:block;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+.rel a:hover{border-color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.08)}.rel b{display:block;font-weight:650;line-height:1.3;font-size:.93rem}
+.rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pn a{text-decoration:none;max-width:48%}.pn a:hover b{text-decoration:underline}.pn small{display:block;color:var(--muted)}.pn .nx{text-align:right;margin-left:auto}
 @media (max-width:760px){.halves,.boxes{grid-template-columns:1fr}.topbar .nav>a.all span{display:none}}
-@media print{.topbar,.acts,.pn,footer.site,.crumbs{display:none}.br,.box{break-inside:avoid}}
+@media print{.topbar,.acts,.pn,.rel,footer.site,.crumbs{display:none}.br,.box{break-inside:avoid}}
 #empty{padding:3rem 1rem;text-align:center;color:var(--muted)}
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;text-align:center;padding:1.5rem}
 @media (max-width:860px){.layout{grid-template-columns:1fr}.toc{position:static;max-height:none}
@@ -464,6 +469,63 @@ def build_maps_page(maps):
     return page, sum(1 for s in secs if any(m["sec"] == s[0] for m in maps))
 
 
+STOP = set("""the and for with from into that this are was were has have had its their them they than then there these those which
+what when where who why how not but can may also more most less very such use used using uses via per after before during over under
+between within without about across other others all any each both one two three first second new old high low common commonly often
+including include includes associated management review part based role risk patients patient care clinical anaesthesia anaesthetic
+anaesthetists practice key points tips exam should must will would could being been does done""".split())
+
+
+def terms(d):
+    """Weighted bag of terms for relatedness: title counts most, then headings, then bullet text."""
+    bag = {}
+    def add(text, w):
+        for t in re.findall(r"[a-z][a-z0-9-]{2,}", text.lower()):
+            t = t.strip("-")
+            if len(t) > 4 and t.endswith("s") and not t.endswith("ss"):
+                t = t[:-1]
+            if len(t) > 2 and t not in STOP:
+                bag[t] = bag.get(t, 0) + w
+    add(d.get("title", ""), 4)
+    add(d.get("tagline", ""), 2)
+    add(" ".join(d.get("centre", [])), 2)
+    for b in d.get("left", []) + d.get("right", []):
+        add(b.get("h", ""), 1.5)
+        add(" ".join(b.get("items", [])), 1)
+    add(" ".join(d.get("keyPoints", []) + d.get("tips", [])), 1)
+    return bag
+
+
+def related(maps, k=5):
+    """Top-k most similar maps for each map (TF-IDF cosine). Returns {slug: [map, ...]}."""
+    import math
+    bags = [terms(m["data"]) for m in maps]
+    df = {}
+    for b in bags:
+        for t in b:
+            df[t] = df.get(t, 0) + 1
+    n = len(maps)
+    vecs = []
+    for b in bags:
+        v = {t: (1 + math.log(w)) * math.log(n / df[t]) for t, w in b.items() if df[t] > 1 and df[t] < n * 0.25}
+        norm = math.sqrt(sum(x * x for x in v.values())) or 1
+        vecs.append({t: x / norm for t, x in v.items()})
+    inv = {}
+    for i, v in enumerate(vecs):
+        for t in v:
+            inv.setdefault(t, []).append(i)
+    out = {}
+    for i, v in enumerate(vecs):
+        sc = {}
+        for t, x in v.items():
+            for j in inv[t]:
+                if j != i:
+                    sc[j] = sc.get(j, 0) + x * vecs[j][t]
+        best = sorted(sc.items(), key=lambda p: -p[1])[:k]
+        out[maps[i]["slug"]] = [maps[j] for j, s in best if s > 0.05]
+    return out
+
+
 def ordered(maps):
     """Maps in the same order as the master page (section, sub-section, title)."""
     sidx = {c: i for i, (c, *_rest) in enumerate(SECTIONS)}
@@ -484,6 +546,7 @@ def build_map_pages(maps):
     secinfo = {c: (n, sb, "s-" + re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")) for c, n, _d, sb in SECTIONS}
     secinfo["OT"] = ("Other", {}, "s-other")
     seq, keep = ordered(maps), set()
+    rel = related(seq)
     for i, m in enumerate(seq):
         d = m["data"]
         sname, subs, sid = secinfo.get(m["sec"], secinfo["OT"])
@@ -501,6 +564,11 @@ def build_map_pages(maps):
             if nxt:
                 pn += f'<a class="nx" href="{nxt["slug"]}.html"><small>Next →</small><b>{e(nxt["title"])}</b></a>'
             pn += "</nav>"
+        rl = ""
+        if rel.get(m["slug"]):
+            rl = ('<section class="rel"><h2>Related mindmaps</h2><ul>' + "".join(
+                f'<li><a href="{r["slug"]}.html"><b>{e(r["title"])}</b><small>{e(secinfo.get(r["sec"], secinfo["OT"])[0])}</small></a></li>'
+                for r in rel[m["slug"]]) + "</ul></section>")
         centre = d.get("centre", [m["title"], ""])
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
                     "../", f"m/{m['slug']}.html") + f"""
@@ -522,7 +590,7 @@ def build_map_pages(maps):
 <div class="boxes"><section class="box kp"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
 <section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
 <p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
-{pn}</main>
+{rl}{pn}</main>
 <footer class="site">{FOOTER}</footer>
 <script>(()=>{{const K="{RV_KEY}",S="{m["slug"]}",b=document.querySelector(".rvb"),t=b.querySelector("span");
 const get=()=>{{try{{return new Set(JSON.parse(localStorage.getItem(K)||"[]"))}}catch(e){{return new Set()}}}};
