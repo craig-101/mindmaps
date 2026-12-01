@@ -7,6 +7,6 @@ One-page visual summaries of BJA Education articles, arranged by the RCoA syllab
 - `site_sections.json` maps each article (PMC id) to a syllabus section and subsection
 - `build_site.py` rebuilds `site/` from the above: `python3 build_site.py`
 
-The site is deployed to GitHub Pages from `site/` by `.github/workflows/pages.yml`.
+The site is deployed as a Render static site from `site/` (see `render.yaml`); pushing to `main` redeploys it.
 
 An independent revision resource, not affiliated with or endorsed by the Royal College of Anaesthetists or BJA Education.
