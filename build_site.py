@@ -131,13 +131,25 @@ section.sec{margin-bottom:2.6rem}
 .card{position:relative;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.8rem .9rem .7rem;transition:box-shadow .15s,transform .15s}
 .card:nth-child(3n+2){border-left-color:var(--accent)}.card:nth-child(3n){border-left-color:var(--gold)}
 .card:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}
-.card a.map{text-decoration:none;font-weight:650;line-height:1.3;display:block}
+.card a.map{padding-right:1.9rem;text-decoration:none;font-weight:650;line-height:1.3;display:block}
 .card a.map::after{content:"";position:absolute;inset:0}
 .card .tag{display:block;color:var(--muted);font-size:.86rem;margin-top:.3rem;line-height:1.35}
 .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
+.card .meta>span:first-child{white-space:nowrap}.card .links a{white-space:nowrap}
 .card .links{position:relative;z-index:1;display:flex;align-items:center;gap:.7rem}
 .card .links a{color:var(--muted);text-decoration:none;border-bottom:1px dotted}.card .links a:hover{color:var(--accent)}
 .card .links a.rep{border:0;display:inline-flex;padding:2px}.card .links a.rep svg{width:15px;height:15px}
+.card .rv{position:absolute;top:.65rem;right:.65rem;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1.5px solid #c9c2b6;background:#fff;color:transparent;cursor:pointer;padding:0}
+.card .rv:hover{border-color:var(--teal);color:var(--teal)}.card .rv:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.card.done .rv{background:var(--teal);border-color:var(--teal);color:#fff}
+.card.done{background:#f3faf8}.card.done a.map{color:#3b5a55}
+.sec .rvn{color:var(--teal);font-size:.85rem;font-weight:600;white-space:nowrap;margin-left:auto}.sec .rvn:not([hidden])+.count{margin-left:0}
+.prog{margin:1rem 0 0;max-width:640px}.prog .pt{display:flex;align-items:center;gap:.4rem;font-size:.93rem;color:var(--muted)}.prog b{color:var(--teal);font-size:1.05rem}
+.prog label{margin-left:auto;display:flex;align-items:center;gap:.4rem;cursor:pointer;color:var(--ink);font-weight:600;font-size:.9rem}
+.prog input{width:17px;height:17px;accent-color:var(--teal)}
+.prog .bar{height:8px;border-radius:99px;background:#e9e3d8;margin-top:.45rem;overflow:hidden}.prog .bar i{display:block;height:100%;width:0;background:var(--teal);border-radius:99px;transition:width .3s}
+.acts button.rvb{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:600;font-size:.92rem;color:var(--ink);cursor:pointer}
+.acts button.rvb:hover{border-color:var(--teal)}.acts button.rvb[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
 .hidden{display:none!important}
 /* single map page */
 .topbar .nav{margin-left:auto;display:flex;align-items:center;gap:.8rem}.topbar .nav>a.all{font-weight:600;text-decoration:none;font-size:.95rem}
@@ -209,13 +221,28 @@ const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card'
 cards.forEach(c=>c._q=c.dataset.q);let idx=null;
 function loadIdx(){if(idx)return;idx=fetch('assets/search.json').then(r=>r.json()).then(d=>{cards.forEach(c=>c._q=c.dataset.q+' '+(d[c.dataset.s]||''));if(q.value.trim())filter()}).catch(()=>{idx=null})}
 q.addEventListener('focus',loadIdx);
-function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;
- cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w));c.classList.toggle('hidden',!ok)});
+const RK='frca-revised-v1',hideRev=document.getElementById('hideRev');
+function getRev(){try{return new Set(JSON.parse(localStorage.getItem(RK)||'[]'))}catch(e){return new Set()}}
+let rev=getRev();
+function saveRev(){try{localStorage.setItem(RK,JSON.stringify([...rev]))}catch(e){}}
+function paintRev(){cards.forEach(c=>{const d=rev.has(c.dataset.s);c.classList.toggle('done',d);const b=c.querySelector('.rv');b.setAttribute('aria-pressed',d);b.title=d?'Revised – click to undo':'Mark as revised'});
+ const n=cards.filter(c=>rev.has(c.dataset.s)).length,pg=document.querySelector('.prog');pg.hidden=false;
+ document.getElementById('pgn').textContent=n;document.getElementById('pgb').style.width=(100*n/cards.length)+'%';
+ document.querySelectorAll('section.sec').forEach(s=>{const cs=[...s.querySelectorAll('.card')],k=cs.filter(c=>rev.has(c.dataset.s)).length,r=s.querySelector('.rvn');
+  r.hidden=!k;r.textContent='✓ '+k+'/'+cs.length+' revised'});
+ hideRev.checked=localStorage.getItem(RK+'-hide')==='1'}
+document.addEventListener('click',e=>{const b=e.target.closest('.rv');if(!b)return;e.preventDefault();const s=b.closest('.card').dataset.s;
+ rev.has(s)?rev.delete(s):rev.add(s);saveRev();paintRev();if(hideRev.checked)filter()});
+hideRev.addEventListener('change',()=>{try{localStorage.setItem(RK+'-hide',hideRev.checked?'1':'0')}catch(e){}filter()});
+window.addEventListener('storage',e=>{if(e.key===RK){rev=getRev();paintRev();filter()}});
+window.addEventListener('pageshow',()=>{rev=getRev();paintRev();filter()});
+function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;const hr=hideRev.checked;
+ cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w))&&!(hr&&rev.has(c.dataset.s));c.classList.toggle('hidden',!ok)});
  document.querySelectorAll('.sub').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)')));
  document.querySelectorAll('section.sec').forEach(s=>{const n=s.querySelectorAll('.card:not(.hidden)').length;total+=n;
   s.classList.toggle('hidden',!n);s.querySelector('.count').textContent=n+(n===1?' map':' maps');
   const l=document.querySelector('.toc a[href="#'+s.id+'"]');if(l){l.parentElement.classList.toggle('hidden',!n);l.querySelector('.n').textContent=n}});
- empty.classList.toggle('hidden',total>0)}
+ empty.classList.toggle('hidden',total>0);empty.textContent=hr&&!t.length?'Everything here is revised. Untick “Hide revised” to see them again.':'No mindmaps match your search.'}
 q.addEventListener('input',filter);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'){q.value='';filter()}});
 const links=[...document.querySelectorAll('.toc a')];
@@ -328,7 +355,9 @@ def card(m):
     q = e(f"{m['title']} {m['tagline']} {m['year']}".lower())
     link = src_link(m)
     src = (f'<a href="{e(link)}" target="_blank" rel="noopener" title="{e(m["citation"])}">Source ↗</a>') if link else ""
-    return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}"><a class="map" href="m/{m["slug"]}.html">'
+    return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}">'
+            f'<button class="rv" type="button" aria-pressed="false" title="Mark as revised" aria-label="Mark {e(m["title"])} as revised">{CHECK_ICON}</button>'
+            f'<a class="map" href="m/{m["slug"]}.html">'
             f'{e(m["title"])}</a><span class="tag">{e(m["tagline"])}</span>'
             f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span><span class="links">'
             f'<a href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener" title="Open the A4 PDF">PDF</a>{src}'
@@ -340,6 +369,8 @@ def sort_key(m):
     return re.sub(r"^(the|a|an)\s+|[‘’'\"]", "", m["title"].lower())
 
 
+CHECK_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg>'
+RV_KEY = "frca-revised-v1"
 DL_ICON = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4 6.3 10.7l1.4-1.4 3.3 3.3V3ZM4 18h16v2H4z"/></svg>'
 
 
@@ -406,7 +437,7 @@ def build_maps_page(maps):
             f'<div class="sub">{f"<h3>{e(gn)}</h3>" if gn else ""}<ul class="grid">{"".join(card(m) for m in g)}</ul></div>'
             for gn, g in groups)
         body.append(f'<section class="sec" id="{sid}"><header><h2><span class="num">{i:02d}</span>{e(name)}</h2>'
-                    f'<span class="count">{len(items)} maps</span><a class="dl" href="{zhref}" download title="Download all {len(items)} PDFs in this section">{DL_ICON}ZIP · {mb(zsize)}</a></header><p class="desc">{e(desc)}</p>{inner}</section>')
+                    f'<span class="rvn" hidden></span><span class="count">{len(items)} maps</span><a class="dl" href="{zhref}" download title="Download all {len(items)} PDFs in this section">{DL_ICON}ZIP · {mb(zsize)}</a></header><p class="desc">{e(desc)}</p>{inner}</section>')
     for f in os.listdir(os.path.join(OUT, "downloads")):  # remove zips for sections that no longer exist
         if f.endswith(".zip") and f not in zips:
             os.remove(os.path.join(OUT, "downloads", f))
@@ -421,7 +452,8 @@ def build_maps_page(maps):
 <a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles.</p><div class="notice">{READ_P}</div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
 <div id="mm"><svg id="mmsvg" role="application" aria-label="Mindmap of all mindmaps"></svg>
@@ -482,7 +514,8 @@ def build_map_pages(maps):
 <p class="bymeta">{e(m["source"])} · {m["year"]}</p>
 <div class="acts"><a class="pri" href="../maps/{m["slug"]}.pdf" target="_blank" rel="noopener">{DL_ICON}A4 PDF</a>
 {f'<a href="{e(link)}" target="_blank" rel="noopener">Original source ↗</a>' if link else ""}
-<a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a></div>
+<a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a>
+<button class="rvb" type="button" aria-pressed="false">{CHECK_ICON}<span>Mark as revised</span></button></div>
 <div class="hub"><div>{e(centre[0])}{f"<small>{e(centre[1])}</small>" if len(centre) > 1 and centre[1] else ""}</div></div>
 <div class="halves"><section class="half l"><h2>{e(d.get("leftHeading", ""))}</h2>{"".join(branch(b) for b in d.get("left", []))}</section>
 <section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b) for b in d.get("right", []))}</section></div>
@@ -490,7 +523,12 @@ def build_map_pages(maps):
 <section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
 <p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
 {pn}</main>
-<footer class="site">{FOOTER}</footer></body></html>"""
+<footer class="site">{FOOTER}</footer>
+<script>(()=>{{const K="{RV_KEY}",S="{m["slug"]}",b=document.querySelector(".rvb"),t=b.querySelector("span");
+const get=()=>{{try{{return new Set(JSON.parse(localStorage.getItem(K)||"[]"))}}catch(e){{return new Set()}}}};
+const paint=()=>{{const d=get().has(S);b.setAttribute("aria-pressed",d);t.textContent=d?"Revised":"Mark as revised"}};
+b.addEventListener("click",()=>{{const r=get();r.has(S)?r.delete(S):r.add(S);try{{localStorage.setItem(K,JSON.stringify([...r]))}}catch(e){{}}paint()}});
+paint();addEventListener("pageshow",paint)}})()</script></body></html>"""
         fn = m["slug"] + ".html"
         keep.add(fn)
         open(os.path.join(dest, fn), "w").write(page)
