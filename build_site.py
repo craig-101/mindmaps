@@ -551,7 +551,7 @@ def build_maps_page(maps):
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="seg" role="group" aria-label="View"><button data-view="list" class="on" aria-pressed="true">List</button><button data-view="map" aria-pressed="false">Mindmap</button></div>
-<label class="search">{search_icon}<input id="q" type="search" aria-label="Search mindmaps" placeholder="Search {len(maps)} mindmaps… (press /)" autocomplete="off"></label>
+<label class="search">{search_icon}<input id="q" type="search" aria-label="Search mindmaps" placeholder="Search {len(maps)} mindmaps…" autocomplete="off"></label>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
