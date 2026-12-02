@@ -660,6 +660,119 @@ def nephron():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------ glomerulus
+def glomerulus():
+    import math
+    W, H = 1720, 1120
+    o = [title(W, "THE GLOMERULUS AND FILTRATION BARRIER", "Renal corpuscle, the three-layer barrier and the Starling forces that drive filtration")]
+
+    def tube(d, col, w):
+        return pathd(d, "#333", w + 6) + pathd(d, col, w)
+    cx, cy, R = 470, 600, 235
+    # PCT leaving the urinary pole
+    a = math.radians(50)
+    ux, uy = cx + R * math.cos(a), cy + R * math.sin(a)
+    o.append(tube("M%.0f,%.0f C%.0f,%.0f %.0f,%.0f %.0f,%.0f" % (ux - 10, uy - 10, ux + 60, uy + 50, ux + 40, uy + 140, ux + 120, uy + 190),
+                  "#bbf7d0", 46))
+    # Bowman's capsule: parietal layer with gaps at the poles
+    o.append(circle(cx, cy, R, fill="#fef9c3", stroke="#333", sw=10))
+    o.append(rect(cx - 70, cy - R - 12, 140, 30, fill="#fef9c3", stroke="none", sw=0))
+    o.append(circle(ux - 6, uy - 6, 26, fill="#fef9c3", stroke="none", sw=0))
+    # arterioles
+    o.append(tube("M250,170 C320,230 380,300 432,%d" % (cy - R + 40), "#f87171", 40))
+    o.append(tube("M508,%d C560,300 610,230 670,150" % (cy - R + 40), "#b91c1c", 26))
+    # granular (JG) cells on afferent wall
+    for t in range(5):
+        o.append(circle(318 + t * 22, 225 + t * 22, 7, fill="#7c2d12", stroke="none", sw=0))
+    # macula densa (DCT in cross-section between the arterioles)
+    o.append(ellipse(470, 205, 62, 34, fill="#fbcfe8", stroke="#333", sw=3))
+    for k in range(7):
+        o.append(circle(424 + k * 15, 230, 5, fill="#7c2d12", stroke="none", sw=0))
+    # capillary tuft
+    loops = ((-90, -90), (0, -120), (90, -85), (-120, 10), (-40, -10), (50, -20), (120, 30), (-90, 100), (0, 90), (90, 110))
+    for dx, dy in loops:
+        o.append(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="57" fill="none" stroke="#7c3aed" stroke-width="7" stroke-dasharray="5 4"/>')
+    for dx, dy in loops:
+        o.append(circle(cx + dx, cy + dy, 52, fill="#fecaca", stroke="#b91c1c", sw=3))
+    for dx, dy in loops:
+        o.append(circle(cx + dx, cy + dy, 30, fill="#fca5a5", stroke="none", sw=0))
+    # mesangial cells (between loops)
+    for dx, dy in ((-45, -60), (45, -55), (-80, 50), (40, 45), (0, 30)):
+        o.append(ellipse(cx + dx, cy + dy, 20, 12, fill="#86efac", stroke="#166534", sw=2))
+    # podocytes on the outside of loops
+    for dx, dy in ((-150, -120), (40, -185), (175, -80), (-185, 40), (180, 90), (-110, 175), (60, 180)):
+        x, y = cx + dx, cy + dy
+        o.append(ellipse(x, y, 24, 15, fill="#c4b5fd", stroke="#4c1d95", sw=2.5))
+        o.append(circle(x, y, 6, fill="#4c1d95", stroke="none", sw=0))
+
+    def lab(x, y, name, contents, target, colour, anchor="start"):
+        lines = [name] + [(c, {"size": 16, "weight": "600", "fill": colour}) for c in contents]
+        t = text(x, y, lines, size=19, lh=20, anchor=anchor)
+        wdt = 10.6 * len(name)
+        ax = x + wdt + 8 if anchor == "start" else x - wdt - 8
+        return t + "\n" + arrow(ax, y - 6, target[0], target[1])
+    o.append(lab(30, 300, "Afferent arteriole", ["Wider; JG (granular) cells", "secrete renin"], (352, 262), "#b91c1c"))
+    o.append(lab(930, 160, "Efferent arteriole", ["Narrower: keeps P(GC) high"], (628, 205), "#7f1d1d", anchor="end"))
+    o.append(lab(930, 300, "Macula densa", ["Senses distal NaCl:", "tubuloglomerular feedback"], (530, 225), "#9d174d", anchor="end"))
+    o.append(lab(30, 420, "Bowman's capsule", ["Parietal epithelium"], (cx - R + 8, cy - 140), "#333"))
+    o.append(lab(30, 560, "Bowman's space", ["Receives filtrate"], (cx - R + 28, cy - 40), "#a16207"))
+    o.append(lab(30, 700, "Podocytes", ["Visceral epithelium; foot", "processes (dashed) wrap loops"], (cx - 207, cy + 38), PURPLE))
+    o.append(lab(30, 860, "Mesangial cells", ["Support, phagocytosis,", "contract to alter surface area"], (cx - 80, cy + 50), GREEN))
+    o.append(lab(930, 470, "Glomerular capillaries", ["≈ 50 parallel loops between", "two arterioles"], (cx + 140, cy + 30), "#b91c1c", anchor="end"))
+    o.append(lab(930, 960, "Proximal tubule", ["Urinary pole"], (ux + 70, uy + 150), "#166534", anchor="end"))
+
+    # ---- filtration barrier (top right)
+    X0, X1 = 1020, 1680
+    o.append(text((X0 + X1) / 2, 140, "THE FILTRATION BARRIER", size=21, fill=TITLE, anchor="middle"))
+    o.append(rect(X0, 160, X1 - X0, 80, fill="#fecaca", stroke="none", sw=0))
+    o.append(text(X0 + 14, 190, "Capillary lumen", size=17, fill="#7f1d1d"))
+    for x in (1280, 1400, 1520):
+        o.append(ellipse(x, 205, 22, 11, fill="#dc2626", stroke="#7f1d1d", sw=1))
+    # endothelium with fenestrae
+    for k in range(8):
+        x = X0 + k * 82
+        o.append(rect(x + 4, 240, 64, 22, fill="#fda4af", stroke="#9f1239", sw=2, rx=6))
+    o.append(rect(X0, 262, X1 - X0, 36, fill="#9ca3af", stroke="#4b5563", sw=2))
+    for k in range(10):
+        o.append(text(X0 + 30 + k * 66, 286, "−", size=22, fill="#111", anchor="middle"))
+    # podocyte foot processes with slit diaphragms
+    for k in range(15):
+        x = X0 + 14 + k * 44
+        o.append(pathd("M%d,298 C%d,330 %d,330 %d,298 Z" % (x, x, x + 34, x + 34), "#4c1d95", 2, fill="#c4b5fd"))
+        if k < 14:
+            o.append(line(x + 36, 300, x + 42, 300, col="#111", w=2))
+    o.append(rect(X0, 334, X1 - X0, 60, fill="#fef9c3", stroke="none", sw=0))
+    o.append(text(X0 + 14, 372, "Bowman's space", size=17, fill="#a16207"))
+    o.append(line(1600, 210, 1600, 380, col=BLUE, w=4, marker="ars"))
+    o.append(text(1592, 200, "Filtrate", size=16, fill=BLUE, anchor="end"))
+    bar = (("Fenestrated endothelium", "70–100 nm pores: stops cells", 251),
+           ("Basement membrane", "Negatively charged (heparan sulfate): repels albumin", 280),
+           ("Podocyte slit diaphragms", "Nephrin: final size barrier", 316))
+    yy = 432
+    for nm, d, ty in bar:
+        o.append(text(X0, yy, nm, size=18))
+        o.append(text(X0, yy + 20, d, size=15, weight="600", fill="#444"))
+        yy += 52
+    o.append(note(X0, yy + 2, ["Freely filtered < 7 kDa; albumin (69 kDa, anionic) barely filtered.",
+                               "Cations pass more easily than anions of the same size."], size=15))
+
+    # ---- Starling forces (bottom right)
+    g = Graph(1100, 980, 420, 260, (0, 1), (0, 60))
+    o.append(text((X0 + X1) / 2, 668, "PRESSURES ALONG THE GLOMERULAR CAPILLARY", size=19, fill=TITLE, anchor="middle"))
+    o.append(g.axes("Afferent  →  efferent end", "mmHg", yticks=[0, 15, 30, 45, 60]))
+    o.append(g.curve(lambda t: 55 - 2 * t, 0, 1, RED, w=4))
+    o.append(g.curve(lambda t: 15, 0, 1, GREEN, w=4))
+    o.append(g.curve(lambda t: 25 + 10 * t, 0, 1, BLUE, w=4))
+    o.append(g.curve(lambda t: 15 - 12 * t, 0, 1, "#111", w=3, dash="9 6"))
+    o.append(g.label(1, 53, "P(GC) ≈ 55", col=RED, size=16, dx=8, dy=6))
+    o.append(g.label(1, 35, "π(GC) 25 → 35", col=BLUE, size=16, dx=8, dy=6))
+    o.append(g.label(1, 15, "P(BS) ≈ 15", col=GREEN, size=16, dx=8, dy=6))
+    o.append(g.label(1, 3, "Net ≈ 15 → 3", col="#111", size=16, dx=8, dy=6))
+    o.append(note(1020, 1068, ["Net filtration = P(GC) − P(BS) − π(GC); oncotic pressure rises as",
+                               "protein-free fluid is filtered. GFR ≈ 125 ml/min; FF ≈ 0.2."], size=15))
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "frank_starling": frank_starling,
     "guyton_curves": guyton,
@@ -675,4 +788,5 @@ DIAGRAMS = {
     "ecg_complex": ecg,
     "loop_of_henle": loop_of_henle,
     "nephron": nephron,
+    "glomerulus": glomerulus,
 }
