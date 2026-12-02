@@ -217,8 +217,9 @@ section.sec{margin-bottom:2.6rem}
 .rel a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 .rel a:hover{border-color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.08)}.rel b{display:block;font-weight:650;line-height:1.3;font-size:.93rem}
 .rdg a{cursor:zoom-in}
-#dgp{position:fixed;z-index:50;width:min(640px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 44px rgba(8,12,20,.28);padding:.6rem;pointer-events:none}
-#dgp img{display:block;width:100%;max-height:70vh;object-fit:contain}
+#dgp{position:fixed;z-index:50;left:0;top:0;width:min(640px,calc(100vw - 32px));height:min(480px,60vh);box-sizing:border-box;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 44px rgba(8,12,20,.28);padding:.6rem;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s}
+#dgp.on{opacity:1;visibility:visible;transition:opacity .15s}
+#dgp img{display:block;width:100%;height:100%;object-fit:contain}
 .rdg img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:6px;margin-bottom:.5rem}
 .rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
 .page.wide{max-width:1320px}
@@ -746,16 +747,21 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
 
-DG_VIEWER = """<div id="dgp" hidden><img alt=""></div>
+DG_VIEWER = """<div id="dgp" aria-hidden="true"><img alt=""></div>
 <dialog id="lb" aria-label="Diagram viewer"><button class="x" type="button" aria-label="Close">×</button>
 <figure><img alt=""><figcaption></figcaption></figure></dialog>
 <script>(()=>{const r=document.querySelector('.rdg'),lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption'),
 pv=document.getElementById('dgp'),pi=pv.querySelector('img'),hov=matchMedia('(hover:hover) and (pointer:fine)').matches;
-function place(a){const b=a.getBoundingClientRect(),w=pv.offsetWidth,x=Math.max(16,Math.min(b.left+b.width/2-w/2,innerWidth-w-16));
-pv.style.left=x+'px';if(b.top>innerHeight/2){pv.style.top='';pv.style.bottom=(innerHeight-b.top+12)+'px'}else{pv.style.bottom='';pv.style.top=(b.bottom+12)+'px'}}
+let t=0;
+function place(){const b=r.querySelector('ul').getBoundingClientRect(),w=pv.offsetWidth,h=pv.offsetHeight,
+x=Math.max(16,Math.min(b.left+b.width/2-w/2,innerWidth-w-16)),y=b.top-h-12>=8?b.top-h-12:Math.min(b.bottom+12,innerHeight-h-8);
+pv.style.left=x+'px';pv.style.top=Math.max(8,y)+'px'}
+function hide(){clearTimeout(t);t=setTimeout(()=>pv.classList.remove('on'),120)}
 r.querySelectorAll('a').forEach(a=>{
-a.addEventListener('click',e=>{e.preventDefault();pv.hidden=true;li.src=a.getAttribute('href');li.alt=a.dataset.t;lc.textContent=a.dataset.t;lb.showModal()});
-if(hov){a.addEventListener('mouseenter',()=>{pi.src=a.getAttribute('href');pv.hidden=false;place(a)});a.addEventListener('mouseleave',()=>{pv.hidden=true})}});
+a.addEventListener('click',e=>{e.preventDefault();clearTimeout(t);pv.classList.remove('on');li.src=a.getAttribute('href');li.alt=a.dataset.t;lc.textContent=a.dataset.t;lb.showModal()});
+if(hov){a.addEventListener('mouseenter',()=>{clearTimeout(t);const u=a.getAttribute('href');if(pi.getAttribute('src')!==u)pi.src=u;
+if(!pv.classList.contains('on')){place();pv.classList.add('on')}});a.addEventListener('mouseleave',hide)}});
+addEventListener('scroll',()=>{clearTimeout(t);pv.classList.remove('on')},{passive:true});
 lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()})})()</script>"""
 
 DIAG_JS = r"""
