@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">ION TRAPPING ACROSS THE PLACENTA</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Bupivacaine (weak base, pKa 8.1): only the unionised form crosses</text>
+<rect x="140.0" y="128.0" width="440" height="64" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="360" y="155.2" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">MATERNAL PLASMA</text>
+<text x="360" y="178.8" font-size="14" font-weight="600" fill="#444" text-anchor="middle">pH 7.4</text>
+<rect x="660.0" y="128.0" width="440" height="64" rx="10" fill="#e0f2fe" stroke="#111" stroke-width="2.5"/><text x="880" y="155.2" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">FETAL PLASMA</text>
+<text x="880" y="178.8" font-size="14" font-weight="600" fill="#444" text-anchor="middle">pH 7.3 (lower)</text>
+<rect x="590" y="250" width="60" height="510" rx="8" fill="#fbcfe8" stroke="#9d174d" stroke-width="3"/>
+<g transform="rotate(-90 620 450)"><text x="620" y="457.0" font-size="18" font-weight="bold" fill="#9d174d" text-anchor="middle">PLACENTA (lipid membrane)</text></g>
+<rect x="350.0" y="268.0" width="140" height="64" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5"/><text x="420" y="294.2" font-size="24" font-weight="bold" fill="#111" text-anchor="middle">B</text>
+<text x="420" y="322.6" font-size="14" font-weight="600" fill="#444" text-anchor="middle">1.0</text>
+<rect x="750.0" y="268.0" width="140" height="64" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5"/><text x="820" y="294.2" font-size="24" font-weight="bold" fill="#111" text-anchor="middle">B</text>
+<text x="820" y="322.6" font-size="14" font-weight="600" fill="#444" text-anchor="middle">1.0</text>
+<path d="M492,290 L748,290" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M748,312 L492,312" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="620" y="232.0" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">Unionised B crosses freely: equal on both sides at equilibrium</text>
+<rect x="360" y="510.0" width="120" height="230.0" rx="0" fill="#fecaca" stroke="#111" stroke-width="2"/>
+<text x="420" y="625.0" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">BH⁺</text>
+<text x="420" y="651.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">5.0</text>
+<path d="M420,334 L420,504" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#ars)"/>
+<path d="M430,504 L430,334" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#ars)"/>
+<rect x="760" y="450.2" width="120" height="289.8" rx="0" fill="#bae6fd" stroke="#111" stroke-width="2"/>
+<text x="820" y="595.1" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">BH⁺</text>
+<text x="820" y="621.1" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">6.3</text>
+<path d="M820,334 L820,444" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#ars)"/>
+<path d="M830,444 L830,334" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#ars)"/>
+<line x1="560.0" y1="640.0" x2="680.0" y2="600.0" stroke="#b91c1c" stroke-width="0" stroke-linecap="round"/>
+<path d="M482,680 L575,680" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M758,680 L665,680" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="620" y="695.0" font-size="40" font-weight="bold" fill="#b91c1c" text-anchor="middle">✕</text>
+<text x="620" y="790.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Ionised BH⁺ cannot cross</text>
+<text x="420" y="790.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Total 6.0</text>
+<text x="820" y="790.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Total 7.3</text>
+<rect x="280.0" y="828.0" width="680" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="620" y="855.2" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Fetal : maternal ratio ≈ 1.2</text>
+<text x="620" y="878.8" font-size="14" font-weight="600" fill="#444" text-anchor="middle">drug accumulates on the more acidic side</text>
+<rect x="280" y="912" width="680" height="72" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="620" y="940.0" font-size="17" font-weight="bold" fill="#b91c1c" text-anchor="middle">Fetal acidosis (pH 7.1): BH⁺ = 10, total 11, ratio ≈ 1.8</text>
+<text x="620" y="966.0" font-size="15" font-weight="600" fill="#7f1d1d" text-anchor="middle">More drug is trapped in the distressed fetus</text>
+<rect x="1110" y="210" width="470" height="420" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="1130" y="246.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Henderson–Hasselbalch (base)</text>
+<text x="1130" y="282.0" font-size="19" font-weight="bold" fill="#111" text-anchor="start">pKa − pH = log [BH⁺] / [B]</text>
+<text x="1130" y="318.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Maternal: 8.1 − 7.4 = 0.7 → ratio 10⁰·⁷ = 5.0</text>
+<text x="1130" y="340.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Fetal: 8.1 − 7.3 = 0.8 → ratio 10⁰·⁸ = 6.3</text>
+<text x="1130" y="392.0" font-size="18" font-weight="bold" fill="#2b3fd6" text-anchor="start">Same principle elsewhere</text>
+<text x="1130" y="420.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Weak bases (opioids, LAs) trap in acidic</text>
+<text x="1130" y="442.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">fetal blood, gastric juice and breast milk.</text>
+<text x="1130" y="464.0" font-size="15" font-weight="600" fill="#333" text-anchor="start"></text>
+<text x="1130" y="486.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Weak acids (aspirin, barbiturates) trap</text>
+<text x="1130" y="508.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">in alkaline fluid: urinary alkalinisation</text>
+<text x="1130" y="530.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">speeds salicylate excretion.</text>
+<text x="1130" y="552.0" font-size="15" font-weight="600" fill="#333" text-anchor="start"></text>
+<text x="1130" y="574.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Highly ionised drugs (NMBAs, glycopyrronium)</text>
+<text x="1130" y="596.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">barely cross the placenta at all.</text>
+</svg>

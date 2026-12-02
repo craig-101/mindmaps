@@ -115,12 +115,12 @@ def pathd(d, col="#111", w=3, fill="none", dash=None, marker=None, extra=""):
     ds = f' stroke-dasharray="{dash}"' if dash else ""
     mk = f' marker-end="url(#{marker})"' if marker else ""
     return (f'<path d="{d}" fill="{fill}" stroke="{col}" stroke-width="{w}" stroke-linejoin="round" '
-            f'stroke-linecap="round"{ds}{mk}{extra}/>')
+            f'stroke-linecap="round"{ds}{mk} {extra}/>')
 
 
 def rect(x, y, w, h, fill="#fff", stroke="#111", sw=2.5, rx=0, extra=""):
     return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" '
-            f'stroke-width="{sw}"{extra}/>')
+            f'stroke-width="{sw}" {extra}/>')
 
 
 def circle(cx, cy, r, fill="#fff", stroke="#111", sw=2.5):
@@ -128,7 +128,7 @@ def circle(cx, cy, r, fill="#fff", stroke="#111", sw=2.5):
 
 
 def ellipse(cx, cy, rx, ry, fill="#fff", stroke="#111", sw=2.5, extra=""):
-    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{extra}/>'
+    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" {extra}/>'
 
 
 def poly(pts, fill="#fff", stroke="#111", sw=2.5, close=True):

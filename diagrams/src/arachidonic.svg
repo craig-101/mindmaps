@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1080" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">THE ARACHIDONIC ACID PATHWAY</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Eicosanoid synthesis and where anti-inflammatory drugs act (red)</text>
+<rect x="620.0" y="138.0" width="360" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="800" y="177.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Membrane phospholipids</text>
+<rect x="650.0" y="298.0" width="300" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="800" y="337.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Arachidonic acid</text>
+<path d="M800,202 L800,296" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="820" y="258.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Phospholipase A₂</text>
+<rect x="982.0" y="236" width="316.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1140" y="258.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Corticosteroids (via lipocortin)</text>
+<rect x="285.0" y="435.0" width="330" height="70" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="450" y="465.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Cyclo-oxygenase</text>
+<text x="450" y="486.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">COX-1 constitutive, COX-2 inducible</text>
+<rect x="1000.0" y="435.0" width="300" height="70" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5"/><text x="1150" y="465.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">5-Lipoxygenase</text>
+<text x="1150" y="486.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">leukocytes, mast cells</text>
+<path d="M650,350 L450,350 L450,433" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M950,350 L1150,350 L1150,433" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="242.5" y="532" width="415.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="450" y="554.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">NSAIDs (reversible); aspirin (irreversible)</text>
+<rect x="278.5" y="574" width="343.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="450" y="596.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Coxibs: COX-2; paracetamol: central</text>
+<rect x="1100.0" y="532" width="100.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1150" y="554.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Zileuton</text>
+<rect x="1050.0" y="652.0" width="200" height="56" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5"/><text x="1150" y="686.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">LTA₄</text>
+<path d="M1150,507 L1150,531" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1150,565 L1150,650" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="320.0" y="652.0" width="260" height="56" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="450" y="686.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">PGG₂ → PGH₂</text>
+<path d="M450,507 L450,529" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,610 L450,650" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="20.0" y="795.0" width="220" height="150" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="130" y="845.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Prostacyclin (PGI₂)</text>
+<text x="130" y="865.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Endothelium</text>
+<text x="130" y="886.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Vasodilation</text>
+<text x="130" y="906.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">↓ platelet aggregation</text>
+<path d="M450,708 L130,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="255.0" y="795.0" width="220" height="150" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="365" y="845.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Thromboxane A₂</text>
+<text x="365" y="865.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Platelets</text>
+<text x="365" y="886.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Vasoconstriction</text>
+<text x="365" y="906.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">↑ platelet aggregation</text>
+<path d="M450,708 L365,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="490.0" y="795.0" width="220" height="150" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="600" y="835.8" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">PGE₂</text>
+<text x="600" y="855.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Fever, pain, inflammation</text>
+<text x="600" y="876.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Gastric mucosal protection</text>
+<text x="600" y="896.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Renal blood flow;</text>
+<text x="600" y="916.1" font-size="14" font-weight="600" fill="#444" text-anchor="middle">keeps ductus open</text>
+<path d="M450,708 L600,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="725.0" y="795.0" width="220" height="150" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="835" y="855.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">PGF₂α / PGD₂</text>
+<text x="835" y="876.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Uterine contraction</text>
+<text x="835" y="896.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Bronchoconstriction</text>
+<path d="M450,708 L835,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="980.0" y="795.0" width="230" height="150" rx="10" fill="#f0fdf4" stroke="#111" stroke-width="2.5"/><text x="1095" y="865.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">LTB₄</text>
+<text x="1095" y="886.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Neutrophil chemotaxis</text>
+<path d="M1150,708 L1095,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="1235.0" y="795.0" width="230" height="150" rx="10" fill="#f0fdf4" stroke="#111" stroke-width="2.5"/><text x="1350" y="835.8" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">LTC₄, LTD₄, LTE₄</text>
+<text x="1350" y="855.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Cysteinyl leukotrienes</text>
+<text x="1350" y="876.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">Bronchoconstriction</text>
+<text x="1350" y="896.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">↑ vascular permeability</text>
+<text x="1350" y="916.1" font-size="14" font-weight="600" fill="#444" text-anchor="middle">(old 'SRS-A')</text>
+<path d="M1150,708 L1350,793" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="1205.5" y="959" width="289.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1350" y="981.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Montelukast (CysLT₁ receptor)</text>
+<rect x="60" y="1000" width="1480" height="64" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+<text x="80" y="1027.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Aspirin-exacerbated respiratory disease: COX blockade shunts arachidonic acid down the lipoxygenase path → bronchospasm.</text>
+<text x="80" y="1049.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Low-dose aspirin: irreversible platelet COX-1 (no nucleus, 7–10 day lifespan) → ↓ TXA₂, while endothelium remakes PGI₂.</text>
+</svg>

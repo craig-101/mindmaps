@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1040" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">BODY FLUID COMPARTMENTS</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">70 kg adult man: total body water ≈ 60% of body weight (≈ 42 L)</text>
+<rect x="140" y="180" width="600.0" height="520" rx="0" fill="#dbeafe" stroke="#111" stroke-width="3"/>
+<rect x="740.0" y="180" width="224.99999999999997" height="520" rx="0" fill="#dcfce7" stroke="#111" stroke-width="3"/>
+<rect x="965.0" y="180" width="75.0" height="520" rx="0" fill="#fecaca" stroke="#111" stroke-width="3"/>
+<text x="440.0" y="410.0" font-size="28" font-weight="bold" fill="#1e3a8a" text-anchor="middle">INTRACELLULAR</text>
+<text x="440.0" y="450.0" font-size="19" font-weight="bold" fill="#1e3a8a" text-anchor="middle">28 L  (⅔ of TBW, 40% body weight)</text>
+<text x="852.5" y="410.0" font-size="17" font-weight="bold" fill="#166534" text-anchor="middle">INTERSTITIAL</text>
+<text x="852.5" y="440.0" font-size="19" font-weight="bold" fill="#166534" text-anchor="middle">10.5 L</text>
+<g transform="rotate(-90 1002.5 440)"><text x="1002.5" y="446.0" font-size="17" font-weight="bold" fill="#7f1d1d" text-anchor="middle">PLASMA 3.5 L</text></g>
+<line x1="740.0" y1="140.0" x2="1040.0" y2="140.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<text x="890.0" y="128.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">EXTRACELLULAR 14 L (⅓ of TBW)</text>
+<line x1="965.0" y1="172.0" x2="965.0" y2="708.0" stroke="#b91c1c" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 6"/>
+<text x="965.0" y="734.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Capillary wall</text>
+<line x1="740.0" y1="172.0" x2="740.0" y2="708.0" stroke="#1e3a8a" stroke-width="6" stroke-linecap="round"/>
+<text x="740.0" y="734.0" font-size="15" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Cell membrane</text>
+<text x="1110" y="200.0" font-size="18" font-weight="bold" fill="#2b3fd6" text-anchor="start">Typical composition (mmol/L)</text>
+<text x="1110" y="240.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start"></text>
+<text x="1240" y="240.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">ICF</text>
+<text x="1340" y="240.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">ISF</text>
+<text x="1440" y="240.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Plasma</text>
+<text x="1110" y="274.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Na⁺</text>
+<text x="1240" y="274.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">10</text>
+<text x="1340" y="274.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">140</text>
+<text x="1440" y="274.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">140</text>
+<text x="1110" y="308.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">K⁺</text>
+<text x="1240" y="308.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">150</text>
+<text x="1340" y="308.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">4</text>
+<text x="1440" y="308.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">4</text>
+<text x="1110" y="342.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Cl⁻</text>
+<text x="1240" y="342.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">5</text>
+<text x="1340" y="342.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">115</text>
+<text x="1440" y="342.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">105</text>
+<text x="1110" y="376.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">HCO₃⁻</text>
+<text x="1240" y="376.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">10</text>
+<text x="1340" y="376.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">28</text>
+<text x="1440" y="376.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">24</text>
+<text x="1110" y="410.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Protein</text>
+<text x="1240" y="410.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">high</text>
+<text x="1340" y="410.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">low</text>
+<text x="1440" y="410.0" font-size="17" font-weight="600" fill="#111" text-anchor="start">≈ 70 g/L</text>
+<text x="1110" y="470.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">Blood volume ≈ 70 ml/kg (≈ 5 L):</text>
+<text x="1110" y="490.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">plasma + red cells.</text>
+<text x="1110" y="510.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">Transcellular fluid ≈ 1 L</text>
+<text x="1110" y="530.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">(CSF, pleural, GI).</text>
+<text x="140" y="800.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">WHERE 1 LITRE OF INFUSED FLUID ENDS UP (at equilibrium)</text>
+<text x="140" y="858.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">5% glucose</text>
+<rect x="430" y="836" width="333.5" height="34" rx="0" fill="#dbeafe" stroke="#111" stroke-width="1.5"/>
+<text x="596.75" y="859.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">667 ml</text>
+<rect x="763.5" y="836" width="125.0" height="34" rx="0" fill="#dcfce7" stroke="#111" stroke-width="1.5"/>
+<text x="826.0" y="859.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">250 ml</text>
+<rect x="888.5" y="836" width="41.5" height="34" rx="0" fill="#fecaca" stroke="#111" stroke-width="1.5"/>
+<text x="946.0" y="859.0" font-size="15" font-weight="600" fill="#444" text-anchor="start">Distributes through total body water</text>
+<text x="140" y="924.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">0.9% saline / Hartmann's</text>
+<rect x="430" y="902" width="375.0" height="34" rx="0" fill="#dcfce7" stroke="#111" stroke-width="1.5"/>
+<text x="617.5" y="925.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">750 ml</text>
+<rect x="805.0" y="902" width="125.0" height="34" rx="0" fill="#fecaca" stroke="#111" stroke-width="1.5"/>
+<text x="867.5" y="925.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">250 ml</text>
+<text x="946.0" y="925.0" font-size="15" font-weight="600" fill="#444" text-anchor="start">Distributes through the ECF</text>
+<text x="140" y="990.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Colloid (e.g. albumin 5%)</text>
+<rect x="430" y="968" width="500.0" height="34" rx="0" fill="#fecaca" stroke="#111" stroke-width="1.5"/>
+<text x="680.0" y="991.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">1000 ml</text>
+<text x="946.0" y="991.0" font-size="15" font-weight="600" fill="#444" text-anchor="start">Largely stays intravascular (if endothelium intact)</text>
+</svg>

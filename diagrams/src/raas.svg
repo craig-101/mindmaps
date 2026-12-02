@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1100" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">THE RENIN–ANGIOTENSIN–ALDOSTERONE SYSTEM</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Defends blood pressure and circulating volume; drug targets in red</text>
+<rect x="70.0" y="118.0" width="520" height="104" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="330" y="144.4" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">TRIGGERS</text>
+<text x="330" y="165.7" font-size="15" font-weight="600" fill="#111" text-anchor="middle">↓ renal perfusion pressure (afferent baroreceptor)</text>
+<text x="330" y="186.9" font-size="15" font-weight="600" fill="#111" text-anchor="middle">↓ NaCl at macula densa</text>
+<text x="330" y="208.2" font-size="15" font-weight="600" fill="#111" text-anchor="middle">β₁ sympathetic stimulation</text>
+<rect x="150.0" y="288.0" width="360" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="330" y="315.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Renin</text>
+<text x="330" y="336.9" font-size="14" font-weight="600" fill="#111" text-anchor="middle">from juxtaglomerular (granular) cells</text>
+<rect x="650.0" y="288.0" width="300" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="800" y="315.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Angiotensinogen</text>
+<text x="800" y="336.9" font-size="14" font-weight="600" fill="#111" text-anchor="middle">from liver</text>
+<rect x="650.0" y="430.0" width="300" height="60" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="800" y="466.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Angiotensin I</text>
+<rect x="650.0" y="578.0" width="300" height="64" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="800" y="605.2" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Angiotensin II</text>
+<text x="800" y="628.8" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Octapeptide; AT₁ receptors</text>
+<rect x="1110.0" y="428.0" width="260" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="1240" y="455.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">ACE</text>
+<text x="1240" y="476.9" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Lung endothelium</text>
+<rect x="1110.0" y="288.0" width="260" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="1240" y="315.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Bradykinin</text>
+<text x="1240" y="336.9" font-size="14" font-weight="600" fill="#111" text-anchor="middle">→ inactive peptides</text>
+<path d="M330,222 L330,286" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M510,320 L648,320" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M800,352 L800,428" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M800,490 L800,576" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M1110,470 L814,533" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#ars)"/>
+<path d="M1240,428 L1240,354" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#ars)"/>
+<text x="560" y="300.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">cleaves</text>
+<rect x="40.0" y="753.0" width="280" height="74" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="180" y="786.2" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Arteriolar vasoconstriction</text>
+<text x="180" y="805.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">↑ SVR</text>
+<path d="M800,642 L180,750" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="340.0" y="753.0" width="280" height="74" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="480" y="786.2" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Aldosterone (adrenal cortex)</text>
+<text x="480" y="805.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Na⁺ and water retention, K⁺ and H⁺ loss</text>
+<path d="M800,642 L480,750" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="660.0" y="753.0" width="280" height="74" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="800" y="786.2" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">ADH release + thirst</text>
+<text x="800" y="805.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Water retention and intake</text>
+<path d="M800,642 L800,750" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="980.0" y="753.0" width="280" height="74" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="1120" y="786.2" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Efferent arteriole constriction</text>
+<text x="1120" y="805.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Maintains GFR</text>
+<path d="M800,642 L1120,750" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="1280.0" y="753.0" width="280" height="74" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="1420" y="786.2" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">↑ Sympathetic activity</text>
+<text x="1420" y="805.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Noradrenaline release</text>
+<path d="M800,642 L1420,750" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="540.0" y="907.0" width="520" height="66" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5"/><text x="800" y="935.4" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">↑ Blood pressure and ↑ circulating volume</text>
+<text x="800" y="957.9" font-size="15" font-weight="600" fill="#111" text-anchor="middle">Negative feedback: ↓ renin</text>
+<line x1="180.0" y1="828.0" x2="180.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="480.0" y1="828.0" x2="480.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="800.0" y1="828.0" x2="800.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1120.0" y1="828.0" x2="1120.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1420.0" y1="828.0" x2="1420.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="180.0" y1="870.0" x2="1420.0" y2="870.0" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M800,870 L800,905" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M540,940 L60,940 L60,170 L68,170" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#ars)"/>
+<text x="72" y="560.0" font-size="15" font-weight="bold" fill="#16a34a" text-anchor="start">inhibits</text>
+<rect x="180.5" y="384" width="299.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="330" y="406.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">β-blockers ↓ renin release</text>
+<rect x="499.75" y="384" width="120.5" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="560" y="406.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Aliskiren</text>
+<rect x="1011.75" y="514" width="456.5" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1240" y="536.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">ACE inhibitors (also ↑ bradykinin: cough)</text>
+<rect x="972.25" y="594" width="225.5" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1085" y="616.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">ARBs (AT₁ blockers)</text>
+<rect x="180.5" y="889" width="299.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="330" y="911.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Spironolactone, eplerenone</text>
+<text x="800" y="1040.0" font-size="16" font-weight="600" fill="#555" text-anchor="middle">ANP and BNP (stretched atria and ventricles) oppose the system: natriuresis and vasodilation.</text>
+</svg>

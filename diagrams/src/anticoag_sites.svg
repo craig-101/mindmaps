@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1160" viewBox="0 0 1720 1160" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1720" height="1160" fill="#fff"/>
+<text x="860.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">WHERE ANTICOAGULANT AND ANTIPLATELET DRUGS ACT</text>
+<text x="860.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Classical cascade, fibrinolysis and the platelet; drugs in red, vitamin K-dependent factors marked K</text>
+<text x="180" y="160.0" font-size="17" font-weight="bold" fill="#2b3fd6" text-anchor="middle">INTRINSIC (contact)</text>
+<text x="760" y="160.0" font-size="17" font-weight="bold" fill="#2b3fd6" text-anchor="middle">EXTRINSIC (tissue factor)</text>
+<rect x="105.0" y="183.0" width="150" height="54" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="180" y="216.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">XII → XIIa</text>
+<rect x="105.0" y="293.0" width="150" height="54" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="180" y="326.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">XI → XIa</text>
+<rect x="85.0" y="398.0" width="190" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="180" y="425.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">IX → IXa</text>
+<text x="180" y="446.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">+ VIIIa (tenase)</text>
+<circle cx="268" cy="412" r="14" fill="#fde047" stroke="#a16207" stroke-width="2"/><text x="268" y="417.0" font-size="14" font-weight="bold" fill="#713f12" text-anchor="middle">K</text>
+<rect x="635.0" y="398.0" width="250" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="760" y="425.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Tissue factor + VIIa</text>
+<text x="760" y="446.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">vessel injury: main trigger</text>
+<circle cx="878" cy="410" r="14" fill="#fde047" stroke="#a16207" stroke-width="2"/><text x="878" y="415.0" font-size="14" font-weight="bold" fill="#713f12" text-anchor="middle">K</text>
+<path d="M180,237 L180,293" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M180,347 L180,398" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<rect x="340.0" y="538.0" width="260" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="470" y="565.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">X → Xa</text>
+<text x="470" y="586.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">+ Va (prothrombinase)</text>
+<circle cx="592" cy="550" r="14" fill="#fde047" stroke="#a16207" stroke-width="2"/><text x="592" y="555.0" font-size="14" font-weight="bold" fill="#713f12" text-anchor="middle">K</text>
+<path d="M180,462 L180,570 L340,570" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M760,462 L760,570 L600,570" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M640,445 L300,445" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#ars)"/>
+<text x="470" y="436.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">VIIa also activates IX</text>
+<rect x="105.0" y="690.0" width="230" height="60" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="220" y="726.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Prothrombin (II)</text>
+<circle cx="326" cy="700" r="14" fill="#fde047" stroke="#a16207" stroke-width="2"/><text x="326" y="705.0" font-size="14" font-weight="bold" fill="#713f12" text-anchor="middle">K</text>
+<rect x="585.0" y="690.0" width="230" height="60" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="700" y="727.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Thrombin (IIa)</text>
+<path d="M335,720 L585,720" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M470,602 L470,712" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#ars)"/>
+<rect x="105.0" y="840.0" width="230" height="60" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="220" y="876.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Fibrinogen (I)</text>
+<rect x="585.0" y="840.0" width="230" height="60" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5"/><text x="700" y="876.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Fibrin monomer</text>
+<rect x="915.0" y="840.0" width="230" height="60" rx="10" fill="#fde68a" stroke="#111" stroke-width="2.5"/><text x="1030" y="865.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Cross-linked fibrin</text>
+<text x="1030" y="886.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">XIIIa</text>
+<path d="M335,870 L585,870" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M815,870 L915,870" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M700,750 L470,862" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#ars)"/>
+<path d="M815,700 L870,640 L900,520 L860,470" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6" marker-end="url(#ars)"/>
+<text x="905" y="600.0" font-size="14" font-weight="600" fill="#555" text-anchor="start">Thrombin amplifies:</text>
+<text x="905" y="618.0" font-size="14" font-weight="600" fill="#555" text-anchor="start">V, VIII, XI, platelets</text>
+<rect x="105.0" y="990.0" width="230" height="60" rx="10" fill="#ecfccb" stroke="#111" stroke-width="2.5"/><text x="220" y="1026.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Plasminogen</text>
+<rect x="585.0" y="990.0" width="230" height="60" rx="10" fill="#ecfccb" stroke="#111" stroke-width="2.5"/><text x="700" y="1026.3" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Plasmin</text>
+<path d="M335,1020 L585,1020" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M815,1020 L1030,1020 L1030,902" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1045" y="980.0" font-size="15" font-weight="600" fill="#059669" text-anchor="start">→ FDPs, D-dimer</text>
+<text x="460" y="1004.0" font-size="14" font-weight="600" fill="#059669" text-anchor="middle">tPA, urokinase</text>
+<rect x="262.5" y="650" width="415.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="470" y="672.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Rivaroxaban, apixaban, edoxaban (direct Xa)</text>
+<rect x="330.0" y="612" width="280.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="470" y="634.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">LMWH, fondaparinux (AT → Xa)</text>
+<rect x="770.0" y="762" width="460.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1000" y="784.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Dabigatran, bivalirudin, argatroban (direct IIa)</text>
+<rect x="891.5" y="798" width="217.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1000" y="820.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">UFH (AT → IIa and Xa)</text>
+<rect x="347.0" y="1046" width="226.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="460" y="1068.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Tranexamic acid blocks</text>
+<rect x="378.5" y="944" width="163.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="460" y="966.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Alteplase (tPA)</text>
+<rect x="40" y="1080" width="0" height="0" rx="0" fill="none" stroke="none" stroke-width="0"/>
+<circle cx="70" cy="1122" r="14" fill="#fde047" stroke="#a16207" stroke-width="2"/><text x="70" y="1127.0" font-size="14" font-weight="bold" fill="#713f12" text-anchor="middle">K</text>
+<text x="92" y="1127.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="start">Warfarin: VKORC1 block → ↓ II, VII, IX, X (and proteins C, S)</text>
+<text x="1440" y="190.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">PLATELET</text>
+<text x="1440" y="250.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">P2Y₁₂ (ADP receptor)</text>
+<rect x="1273.0" y="266" width="334.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1440" y="288.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Clopidogrel, prasugrel, ticagrelor</text>
+<circle cx="1440" cy="560" r="160" fill="#fce7f3" stroke="#9d174d" stroke-width="4"/>
+<rect x="1418" y="386" width="44" height="28" rx="6" fill="#a855f7" stroke="#581c87" stroke-width="2"/>
+<path d="M1440,300 L1440,384" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1440" y="494.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">AA → COX-1 → TXA₂</text>
+<rect x="1327.0" y="510" width="226.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1440" y="532.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Aspirin (irreversible)</text>
+<text x="1440" y="590.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">PDE: ↓ cAMP</text>
+<rect x="1372.0" y="606" width="136.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1440" y="628.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Dipyridamole</text>
+<rect x="1410" y="706" width="60" height="28" rx="6" fill="#f97316" stroke="#7c2d12" stroke-width="2"/>
+<text x="1440" y="768.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">GPIIb/IIIa (cross-links via fibrinogen)</text>
+<rect x="1273.0" y="784" width="334.0" height="30" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="1440" y="806.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="middle">Abciximab, eptifibatide, tirofiban</text>
+<rect x="1266" y="620" width="28" height="44" rx="6" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<text x="1258" y="690.0" font-size="15" font-weight="bold" fill="#166534" text-anchor="end">PAR-1</text>
+<path d="M815,712 L1100,700 L1266,640" fill="none" stroke="#166534" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1100" y="690.0" font-size="14" font-weight="600" fill="#166534" text-anchor="middle">thrombin</text>
+<text x="1220" y="900.0" font-size="15" font-weight="600" fill="#555" text-anchor="start">Aspirin's effect lasts the platelet's</text>
+<text x="1220" y="918.8" font-size="15" font-weight="600" fill="#555" text-anchor="start">lifespan (7–10 days). Check current</text>
+<text x="1220" y="937.5" font-size="15" font-weight="600" fill="#555" text-anchor="start">neuraxial guidance for stop times.</text>
+</svg>

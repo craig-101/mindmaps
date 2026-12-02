@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1120" viewBox="0 0 1640 1120" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1640" height="1120" fill="#fff"/>
+<text x="820.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">THE FETAL CIRCULATION</text>
+<text x="820.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Three shunts divert oxygenated placental blood past the liver and the lungs</text>
+<rect x="475.0" y="135.0" width="330" height="70" rx="10" fill="#e0f2fe" stroke="#111" stroke-width="2.5"/><text x="640" y="165.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">LUNGS</text>
+<text x="640" y="186.9" font-size="15" font-weight="600" fill="#111" text-anchor="middle">High PVR: ≈ 10% of output</text>
+<rect x="355.0" y="298.0" width="170" height="64" rx="10" fill="#ede9fe" stroke="#111" stroke-width="2.5"/><text x="440" y="335.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Pulmonary artery</text>
+<rect x="785.0" y="298.0" width="150" height="64" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="860" y="335.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Aortic arch</text>
+<rect x="995.0" y="168.0" width="230" height="64" rx="10" fill="#fff1f2" stroke="#111" stroke-width="2.5"/><text x="1110" y="195.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Head, brain, arms</text>
+<text x="1110" y="216.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Pre-ductal: best-oxygenated</text>
+<rect x="175.0" y="438.0" width="150" height="64" rx="10" fill="#dbeafe" stroke="#111" stroke-width="2.5"/><text x="250" y="465.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">SVC</text>
+<text x="250" y="486.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">from head</text>
+<rect x="380.0" y="525.0" width="120" height="70" rx="10" fill="#ede9fe" stroke="#111" stroke-width="2.5"/><text x="440" y="567.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">RA</text>
+<rect x="380.0" y="685.0" width="120" height="70" rx="10" fill="#ede9fe" stroke="#111" stroke-width="2.5"/><text x="440" y="727.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">RV</text>
+<rect x="800.0" y="525.0" width="120" height="70" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="860" y="567.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">LA</text>
+<rect x="800.0" y="685.0" width="120" height="70" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="860" y="727.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">LV</text>
+<rect x="995.0" y="568.0" width="230" height="64" rx="10" fill="#f3e8ff" stroke="#111" stroke-width="2.5"/><text x="1110" y="595.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Descending aorta</text>
+<text x="1110" y="616.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">Post-ductal: lower O₂</text>
+<rect x="995.0" y="728.0" width="230" height="64" rx="10" fill="#f3e8ff" stroke="#111" stroke-width="2.5"/><text x="1110" y="766.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Lower body</text>
+<rect x="150.0" y="840.0" width="200" height="80" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="250" y="875.4" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">LIVER</text>
+<text x="250" y="897.9" font-size="14" font-weight="600" fill="#111" text-anchor="middle">mostly bypassed</text>
+<rect x="490.0" y="985.0" width="300" height="70" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5"/><text x="640" y="1015.2" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">PLACENTA</text>
+<text x="640" y="1038.8" font-size="15" font-weight="600" fill="#111" text-anchor="middle">Gas exchange</text>
+<path d="M490,1020 L250,1020 L250,925" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="370" y="1006.0" font-size="16" font-weight="bold" fill="#dc2626" text-anchor="middle">Umbilical vein</text>
+<text x="370" y="1048.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">PO₂ ≈ 4 kPa, SO₂ ≈ 80%</text>
+<path d="M250,838 L250,700 L380,600" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="240" y="760.0" font-size="17" font-weight="bold" fill="#dc2626" text-anchor="end">IVC</text>
+<path d="M250,505 L250,540 L378,555" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M500,560 L798,560" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="650" y="545.0" font-size="17" font-weight="bold" fill="#dc2626" text-anchor="middle">FORAMEN OVALE</text>
+<text x="650" y="590.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">RA → LA (IVC stream)</text>
+<path d="M440,597 L440,683" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M380,720 L330,720 L330,330 L353,330" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M440,298 L440,250 L520,210" fill="none" stroke="#9333ea" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" marker-end="url(#ars)"/>
+<path d="M525,330 L783,330" fill="none" stroke="#9333ea" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="655" y="315.0" font-size="17" font-weight="bold" fill="#9333ea" text-anchor="middle">DUCTUS ARTERIOSUS</text>
+<text x="655" y="360.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">PA → aorta</text>
+<path d="M860,597 L860,683" fill="none" stroke="#dc2626" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M920,720 L960,720 L960,380 L905,362" fill="none" stroke="#dc2626" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M935,310 L990,230" fill="none" stroke="#dc2626" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M935,345 L1030,420 L1110,568" fill="none" stroke="#9333ea" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M1110,632 L1110,728" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M1110,792 L1110,1020 L790,1020" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1120" y="900.0" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="start">Umbilical arteries</text>
+<text x="1120" y="920.0" font-size="14" font-weight="600" fill="#555" text-anchor="start">(from internal iliacs)</text>
+<text x="262" y="800.0" font-size="16" font-weight="bold" fill="#dc2626" text-anchor="start">DUCTUS VENOSUS</text>
+<text x="262" y="820.0" font-size="14" font-weight="600" fill="#555" text-anchor="start">(liver bypass)</text>
+<line x1="60.0" y1="150.0" x2="110.0" y2="150.0" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+<text x="120" y="156.0" font-size="16" font-weight="bold" fill="#dc2626" text-anchor="start">Best oxygenated</text>
+<line x1="60.0" y1="180.0" x2="110.0" y2="180.0" stroke="#9333ea" stroke-width="6" stroke-linecap="round"/>
+<text x="120" y="186.0" font-size="16" font-weight="bold" fill="#9333ea" text-anchor="start">Mixed</text>
+<line x1="60.0" y1="210.0" x2="110.0" y2="210.0" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<text x="120" y="216.0" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="start">Deoxygenated</text>
+<rect x="1290" y="300" width="330" height="470" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="1455" y="336.0" font-size="21" font-weight="bold" fill="#2b3fd6" text-anchor="middle">AT BIRTH</text>
+<text x="1310" y="376.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Lungs expand</text>
+<text x="1310" y="396.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">↓ PVR, ↑ pulmonary flow</text>
+<text x="1310" y="426.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Cord clamped</text>
+<text x="1310" y="446.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">↑ SVR; placenta removed</text>
+<text x="1310" y="476.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Foramen ovale</text>
+<text x="1310" y="496.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">Closes as LAP &gt; RAP</text>
+<text x="1310" y="514.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">(functional at once;</text>
+<text x="1310" y="532.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">patent in ≈ 25% of adults)</text>
+<text x="1310" y="562.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Ductus arteriosus</text>
+<text x="1310" y="582.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">Closes in hours–days:</text>
+<text x="1310" y="600.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">↑ PaO₂, ↓ prostaglandin E₂</text>
+<text x="1310" y="618.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">→ ligamentum arteriosum</text>
+<text x="1310" y="648.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Ductus venosus</text>
+<text x="1310" y="668.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">→ ligamentum venosum</text>
+<text x="1310" y="698.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Umbilical vessels</text>
+<text x="1310" y="718.0" font-size="14" font-weight="600" fill="#444" text-anchor="start">Vein → ligamentum teres</text>
+<text x="1290" y="810.0" font-size="15" font-weight="600" fill="#555" text-anchor="start">Hypoxia, acidosis and cold keep</text>
+<text x="1290" y="828.8" font-size="15" font-weight="600" fill="#555" text-anchor="start">PVR high: persistent pulmonary</text>
+<text x="1290" y="847.5" font-size="15" font-weight="600" fill="#555" text-anchor="start">hypertension (reverts to fetal flow).</text>
+</svg>

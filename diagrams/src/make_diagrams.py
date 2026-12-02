@@ -8,10 +8,10 @@ import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import render, svg_doc  # noqa: E402
-import anatomy, physiology, pharmacology, physics  # noqa: E402,E401
+import anatomy, physiology, pharmacology, physics, physio2, pharm2, physics2, anatomy2  # noqa: E402,E401
 
 DIAGRAMS = {}
-for mod in (anatomy, physiology, pharmacology, physics):
+for mod in (anatomy, physiology, pharmacology, physics, physio2, pharm2, physics2, anatomy2):
     DIAGRAMS.update(mod.DIAGRAMS)
 
 if __name__ == "__main__":

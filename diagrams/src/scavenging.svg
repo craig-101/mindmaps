@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="980" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">ACTIVE SCAVENGING (AGSS)</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Collecting, transferring, receiving and disposing of waste anaesthetic gas</text>
+<rect x="85.0" y="360.0" width="230" height="120" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5" /><text x="200" y="405.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Breathing system</text>
+<text x="200" y="425.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">APL valve / ventilator</text>
+<text x="200" y="446.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">exhaust port</text>
+<text x="200" y="330.0" font-size="16" font-weight="bold" fill="#2b3fd6" text-anchor="middle">COLLECTING</text>
+<path d="M315,420 L560,420" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M330,420 L550,420" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="440" y="330.0" font-size="16" font-weight="bold" fill="#2b3fd6" text-anchor="middle">TRANSFER</text>
+<text x="440" y="460.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">30 mm tubing</text>
+<text x="440" y="480.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">(cannot fit 22/15 mm)</text>
+<text x="680" y="310.0" font-size="16" font-weight="bold" fill="#2b3fd6" text-anchor="middle">RECEIVING</text>
+<rect x="600" y="360" width="160" height="300" rx="12" fill="#f8fafc" stroke="#111" stroke-width="3" />
+<text x="680" y="690.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Open reservoir</text>
+<text x="680" y="709.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">with air break</text>
+<rect x="612" y="600" width="14" height="8" rx="0" fill="#fff" stroke="#111" stroke-width="1.5" />
+<rect x="612" y="586" width="14" height="8" rx="0" fill="#fff" stroke="#111" stroke-width="1.5" />
+<rect x="612" y="572" width="14" height="8" rx="0" fill="#fff" stroke="#111" stroke-width="1.5" />
+<rect x="612" y="558" width="14" height="8" rx="0" fill="#fff" stroke="#111" stroke-width="1.5" />
+<path d="M560,570 L610,570" fill="none" stroke="#0891b2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="555" y="560.0" font-size="13" font-weight="600" fill="#0891b2" text-anchor="end">room air</text>
+<rect x="705" y="380" width="30" height="120" rx="6" fill="#fff" stroke="#111" stroke-width="2" />
+<rect x="710" y="420" width="20" height="14" rx="0" fill="#16a34a" stroke="#111" stroke-width="1" />
+<text x="720" y="352.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Flow indicator</text>
+<path d="M760,420 L1000,420" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M770,420 L990,420" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1080" y="330.0" font-size="16" font-weight="bold" fill="#2b3fd6" text-anchor="middle">DISPOSAL</text>
+<circle cx="1080" cy="420" r="70" fill="#fef3c7" stroke="#111" stroke-width="3"/>
+<ellipse cx="1110.0" cy="420.0" rx="28" ry="12" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" transform="rotate(0 1110 420)"/>
+<ellipse cx="1080.0" cy="450.0" rx="28" ry="12" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" transform="rotate(90 1080 450)"/>
+<ellipse cx="1050.0" cy="420.0" rx="28" ry="12" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" transform="rotate(180 1050 420)"/>
+<ellipse cx="1080.0" cy="390.0" rx="28" ry="12" fill="#f59e0b" stroke="#92400e" stroke-width="1.5" transform="rotate(270 1080 390)"/>
+<text x="1080" y="520.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Fan / pump</text>
+<text x="1080" y="539.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">high flow, low pressure</text>
+<path d="M1150,420 L1300,420 L1300,200 L1420,200" fill="none" stroke="#94a3b8" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1160,420 L1300,420 L1300,200 L1430,200" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1440" y="190.0" font-size="17" font-weight="bold" fill="#111" text-anchor="start">Outside</text>
+<text x="1440" y="212.0" font-size="13" font-weight="600" fill="#555" text-anchor="start">away from windows</text>
+<text x="1440" y="228.0" font-size="13" font-weight="600" fill="#555" text-anchor="start">and air intakes</text>
+<rect x="60" y="760" width="720" height="200" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" /><text x="80" y="794.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Design points</text><text x="80" y="824.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Air break stops the pump applying suction to the patient</text>
+<text x="80" y="852.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Positive and negative pressure relief in closed receivers</text>
+<text x="80" y="880.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Flow ≈ 80 L/min (high-flow) to cope with peak expiration</text>
+<text x="80" y="908.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Passive systems rely on patient's breath; charcoal absorbers miss N₂O</text>
+<rect x="800" y="760" width="740" height="200" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" /><text x="820" y="794.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">UK occupational limits (8-hour TWA)</text><text x="820" y="824.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Nitrous oxide 100 ppm; isoflurane 50 ppm</text>
+<text x="820" y="852.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Enflurane 50 ppm; halothane 10 ppm</text>
+<text x="820" y="880.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">(COSHH; no UK limit set for sevoflurane or desflurane)</text>
+<text x="820" y="908.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Risks of exposure: B₁₂ inactivation (N₂O), possible fertility effects</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">THE TEC 6 DESFLURANE VAPORISER</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Heated, pressurised dual-circuit design: vapour is metered into the fresh gas</text>
+<path d="M70,300 L480,300" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="285.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="start">Fresh gas in</text>
+<rect x="480.0" y="268.0" width="160" height="64" rx="10" fill="#dbeafe" stroke="#111" stroke-width="2.5"/><text x="560" y="296.4" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Fixed</text>
+<text x="560" y="314.1" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">restrictor (R1)</text>
+<path d="M640,300 L1080,300" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1060" y="285.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="end">To CGO</text>
+<rect x="230" y="620" width="320" height="220" rx="14" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="233" y="730" width="314" height="107" rx="10" fill="#e9d5ff" stroke="none" stroke-width="0"/>
+<text x="390" y="660.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Desflurane sump</text>
+<text x="390" y="684.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">heated to 39 °C, ≈ 2 atm (194 kPa)</text>
+<path d="M250,860 L270,872 L290,860 L310,872 L330,860 L350,872 L370,860 L390,872 L410,860 L430,872 L450,860 L470,872 L490,860 L510,872 L530,860" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390" y="895.0" font-size="14" font-weight="bold" fill="#dc2626" text-anchor="middle">Electric heater (mains power needed)</text>
+<path d="M390,620 L390,560" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="315.0" y="510.0" width="150" height="50" rx="10" fill="#f3e8ff" stroke="#111" stroke-width="2.5"/><text x="390" y="539.9" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Shut-off valve</text>
+<path d="M390,510 L390,480 L560,480" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="560.0" y="448.0" width="180" height="64" rx="10" fill="#f3e8ff" stroke="#111" stroke-width="2.5"/><text x="650" y="476.6" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Pressure-regulating</text>
+<text x="650" y="493.2" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">valve</text>
+<path d="M740,480 L810,480" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810.0" y="448.0" width="180" height="64" rx="10" fill="#f3e8ff" stroke="#111" stroke-width="2.5"/><text x="900" y="476.6" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Concentration</text>
+<text x="900" y="493.2" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">control (dial) R2</text>
+<path d="M900,448 L900,306" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="912" y="400.0" font-size="15" font-weight="bold" fill="#9333ea" text-anchor="start">vapour joins</text>
+<rect x="550.0" y="365.0" width="200" height="50" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="650" y="386.9" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">Differential pressure</text>
+<text x="650" y="402.2" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">transducer</text>
+<line x1="450.0" y1="300.0" x2="550.0" y2="390.0" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="775.0" y1="480.0" x2="750.0" y2="390.0" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M650,415 L650,446" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#ars)"/>
+<text x="420" y="360.0" font-size="13" font-weight="600" fill="#b45309" text-anchor="end">senses FGF back-pressure</text>
+<rect x="1120" y="160" width="460" height="310" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="1140" y="194.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Why desflurane is different</text><text x="1140" y="224.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">SVP 89 kPa at 20 °C; boils at 22.8 °C</text>
+<text x="1140" y="248.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Low potency (MAC ≈ 6%): needs up to 18%</text>
+<text x="1140" y="272.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">A variable-bypass vaporiser would be</text>
+<text x="1140" y="296.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">unstable with room temperature</text>
+<text x="1140" y="320.0" font-size="15" font-weight="600" fill="#333" text-anchor="start"></text>
+<text x="1140" y="344.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Principle</text>
+<text x="1140" y="368.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">R1 creates a back-pressure proportional</text>
+<text x="1140" y="392.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">to fresh gas flow. The transducer sets the</text>
+<text x="1140" y="416.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">vapour pressure to match it, so vapour</text>
+<text x="1140" y="440.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">flow rises with FGF: constant output %.</text>
+<rect x="1120" y="490" width="460" height="200" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="1140" y="524.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Clinical points</text><text x="1140" y="554.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Delivers constant volume %, not partial</text>
+<text x="1140" y="578.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">pressure: turn the dial up at altitude</text>
+<text x="1140" y="602.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">(setting × 101 / ambient kPa)</text>
+<text x="1140" y="626.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Alarms: no power, tilt, low level</text>
+<text x="1140" y="650.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Filled with Saf-T-Fill bottle adaptor</text>
+</svg>
