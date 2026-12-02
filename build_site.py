@@ -216,6 +216,9 @@ section.sec{margin-bottom:2.6rem}
 .rel ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem}
 .rel a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 .rel a:hover{border-color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.08)}.rel b{display:block;font-weight:650;line-height:1.3;font-size:.93rem}
+.rdg a{cursor:zoom-in}
+#dgp{position:fixed;z-index:50;width:min(640px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 44px rgba(8,12,20,.28);padding:.6rem;pointer-events:none}
+#dgp img{display:block;width:100%;max-height:70vh;object-fit:contain}
 .rdg img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:6px;margin-bottom:.5rem}
 .rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
 .page.wide{max-width:1320px}
@@ -700,8 +703,8 @@ def build_map_pages(maps):
                 for r in rel[m["slug"]]) + "</ul></section>")
         if rdg.get(m["slug"]):
             rl = ('<section class="rel rdg"><h2>Related diagrams</h2><ul>' + "".join(
-                f'<li><a href="../diagrams.html#d-{i}"><img src="../diagrams/{i}.png" alt="" loading="lazy" decoding="async">'
-                f'<b>{e(t)}</b></a></li>' for i, t in rdg[m["slug"]]) + "</ul></section>") + rl
+                f'<li><a href="../diagrams/{i}.png" data-t="{e(t)}"><img src="../diagrams/{i}.png" alt="" loading="lazy" decoding="async">'
+                f'<b>{e(t)}</b></a></li>' for i, t in rdg[m["slug"]]) + "</ul></section>" + DG_VIEWER) + rl
         centre = d.get("centre", [m["title"], ""])
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
                     "../", f"m/{m['slug']}.html") + f"""
@@ -742,6 +745,18 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
+
+DG_VIEWER = """<div id="dgp" hidden><img alt=""></div>
+<dialog id="lb" aria-label="Diagram viewer"><button class="x" type="button" aria-label="Close">×</button>
+<figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script>(()=>{const r=document.querySelector('.rdg'),lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption'),
+pv=document.getElementById('dgp'),pi=pv.querySelector('img'),hov=matchMedia('(hover:hover) and (pointer:fine)').matches;
+function place(a){const b=a.getBoundingClientRect(),w=pv.offsetWidth,x=Math.max(16,Math.min(b.left+b.width/2-w/2,innerWidth-w-16));
+pv.style.left=x+'px';if(b.top>innerHeight/2){pv.style.top='';pv.style.bottom=(innerHeight-b.top+12)+'px'}else{pv.style.bottom='';pv.style.top=(b.bottom+12)+'px'}}
+r.querySelectorAll('a').forEach(a=>{
+a.addEventListener('click',e=>{e.preventDefault();pv.hidden=true;li.src=a.getAttribute('href');li.alt=a.dataset.t;lc.textContent=a.dataset.t;lb.showModal()});
+if(hov){a.addEventListener('mouseenter',()=>{pi.src=a.getAttribute('href');pv.hidden=false;place(a)});a.addEventListener('mouseleave',()=>{pv.hidden=true})}});
+lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()})})()</script>"""
 
 DIAG_JS = r"""
 (()=>{const figs=[...document.querySelectorAll('.dg')],q=document.getElementById('dq'),chips=[...document.querySelectorAll('.chips button')],cnt=document.getElementById('dcount');
