@@ -348,9 +348,9 @@ READ_P = (f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong
 NOTICE = f'<div class="notice">{WARN_P}{READ_P}</div>'
 
 MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="mission-h">About this project</h2>'
-           f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site has been rebuilt '
-           f'with the help of AI. The original content has been refactored into a consistent one-page format, and hundreds of '
-           f'new mindmaps have been added from BJA Education articles, the National Audit Projects and MBRRACE-UK.</p>'
+           f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site brings the original '
+           f'content together in a consistent one-page format, and adds hundreds of new mindmaps from BJA Education articles, '
+           f'the National Audit Projects and MBRRACE-UK.</p>'
            f'<p>The aim is unchanged: to make the breadth of the FRCA syllabus quicker to understand and revise, and to keep it '
            f'free for every trainee.</p>'
            f'<p>A confession: like most anaesthetists, I run on coffee. If you find the site useful, a '
