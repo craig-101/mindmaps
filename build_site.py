@@ -235,6 +235,13 @@ section.sec{margin-bottom:2.6rem}
 .dg{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
 .dg:hover{box-shadow:0 8px 20px rgba(20,33,61,.12);transform:translateY(-2px)}
 .dg a{display:block;background:#fff;aspect-ratio:4/3;padding:.6rem;cursor:zoom-in;overflow:hidden}
+.dg{position:relative}.dg .pick{position:absolute;top:.45rem;left:.45rem;z-index:2;width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.dg .pick input{width:18px;height:18px;margin:0;cursor:pointer;accent-color:var(--teal)}
+.dg.sel{outline:3px solid var(--teal);outline-offset:-1px}
+#selbar{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:50;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(20,33,61,.22);padding:.6rem .8rem;max-width:calc(100vw - 1.5rem)}
+#selbar[hidden]{display:none}#selbar b{margin-right:.3rem}
+#selbar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.4rem .85rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
+#selbar button.pri{background:var(--pri-bg);color:var(--pri-fg);border-color:var(--pri-bg)}#selbar button:disabled{opacity:.6;cursor:progress}
 .dg img{display:block;width:100%;height:100%;object-fit:contain}
 @media (max-width:560px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.dg a{padding:.35rem}.dg figcaption{font-size:.8rem;padding:.45rem .55rem .55rem}.dg figcaption small{font-size:.66rem}}
 .dg figcaption{padding:.6rem .8rem .7rem;font-weight:600;font-size:.9rem;line-height:1.35;border-top:1px solid var(--line)}
@@ -781,6 +788,34 @@ lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.querySelector
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null});
+const SK='dgSel',bar=document.getElementById('selbar'),seln=document.getElementById('seln');
+let sel=new Set();try{sel=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
+function chosen(){return figs.filter(f=>sel.has(f.dataset.id))}
+function sync(){figs.forEach(f=>{const on=sel.has(f.dataset.id);f.querySelector('.pick input').checked=on;f.classList.toggle('sel',on)});
+ const n=chosen().length;bar.hidden=!n;seln.textContent=n+' selected';try{localStorage.setItem(SK,JSON.stringify([...sel]))}catch(_){}}
+figs.forEach(f=>f.querySelector('.pick input').addEventListener('change',ev=>{ev.target.checked?sel.add(f.dataset.id):sel.delete(f.dataset.id);sync()}));
+document.getElementById('selall').addEventListener('click',()=>{vis().forEach(f=>sel.add(f.dataset.id));sync()});
+document.getElementById('selclr').addEventListener('click',()=>{sel.clear();sync()});
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(b){let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function zip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+ for(const f of files){const nm=enc.encode(f.name),d=f.data,c=crc32(d),h=new DataView(new ArrayBuffer(30));
+  h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(8,0,true);h.setUint32(14,c,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
+  parts.push(h,nm,d);const g=new DataView(new ArrayBuffer(46));g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint32(16,c,true);
+  g.setUint32(20,d.length,true);g.setUint32(24,d.length,true);g.setUint16(28,nm.length,true);g.setUint32(42,off,true);cen.push(g,nm);off+=30+nm.length+d.length}
+ let cl=0;cen.forEach(x=>cl+=x.byteLength);const z=new DataView(new ArrayBuffer(22));z.setUint32(0,0x06054b50,true);z.setUint16(8,files.length,true);z.setUint16(10,files.length,true);
+ z.setUint32(12,cl,true);z.setUint32(16,off,true);return new Blob([...parts,...cen,z],{type:'application/zip'})}
+document.getElementById('selzip').addEventListener('click',async ev=>{const b=ev.currentTarget,c=chosen();if(!c.length)return;b.disabled=true;const lab=b.textContent;
+ try{const files=[];let k=0;for(const f of c){b.textContent='Fetching '+(++k)+'/'+c.length+'…';const r=await fetch('diagrams/'+f.dataset.id+'.png');files.push({name:String(k).padStart(2,'0')+'-'+f.dataset.id+'.png',data:new Uint8Array(await r.arrayBuffer())})}
+  const u=URL.createObjectURL(zip(files)),a=document.createElement('a');a.href=u;a.download='frca-diagrams-'+c.length+'.zip';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  if(window.gcEvent)gcEvent('diagrams/zip','Selected diagrams ZIP')}catch(err){alert('Sorry, the download failed: '+err.message)}finally{b.disabled=false;b.textContent=lab}});
+document.getElementById('selpdf').addEventListener('click',()=>{const c=chosen();if(!c.length)return;const w=window.open('','_blank');if(!w){alert('Please allow pop-ups to print the selected diagrams.');return}
+ const base=location.href.replace(/[^/]*$/,''),esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+ w.document.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>FRCA diagrams ('+c.length+')</title><style>@page{size:A4;margin:12mm}body{margin:0;font-family:system-ui,sans-serif}.p{height:270mm;display:flex;flex-direction:column;align-items:center;justify-content:center;break-after:page}.p:last-child{break-after:auto}img{max-width:100%;max-height:255mm;object-fit:contain}p{font-size:10pt;color:#555;margin:4mm 0 0}.hint{padding:1rem;text-align:center;color:#555}@media print{.hint{display:none}}</style></head><body><div class="hint">Use your browser\'s print dialog and choose “Save as PDF”.</div>'
+  +c.map(f=>'<div class="p"><img src="'+base+'diagrams/'+f.dataset.id+'.png" alt=""><p>'+esc(f.dataset.t)+'</p></div>').join('')+'</body></html>');
+ w.document.close();const imgs=[...w.document.images];let left=imgs.length;const go=()=>{if(--left<=0)setTimeout(()=>w.print(),200)};
+ imgs.forEach(i=>i.complete?go():(i.onload=i.onerror=go));if(window.gcEvent)gcEvent('diagrams/print','Selected diagrams print')});
+sync();
 filt();
 const h=decodeURIComponent(location.hash.slice(1)),hf=h&&document.getElementById(h);if(hf&&hf.classList.contains('dg')){hf.scrollIntoView({block:'center'});show(hf)}})();
 """
@@ -813,6 +848,7 @@ def build_diagrams_page():
                     f'{"" if c == "All" else f" <span>{sum(1 for x in items if x[2] == c)}</span>"}</button>' for c in cats)
     figs = "".join(
         f'<figure class="dg" id="d-{i}" data-id="{i}" data-c="{e(c)}" data-t="{e(t)}" data-q="{e((t + " " + c).lower())}">'
+        f'<label class="pick" title="Select for download"><input type="checkbox" aria-label="Select {e(t)}"></label>'
         f'<a href="diagrams/{i}.png"><img src="diagrams/{i}.png" alt="{e(t)}" loading="lazy" decoding="async"></a>'
         f'<figcaption>{e(t)} <small>{e(c)}</small></figcaption></figure>'
         for i, t, c in sorted(items, key=lambda x: (x[2], x[1].lower())))
@@ -829,13 +865,16 @@ def build_diagrams_page():
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
 </div></div>
 <main class="page wide"><div class="intro"><h1>Must-know diagrams</h1>
-<p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them.</p>
+<p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them. Tick the box on any diagrams you want, then download just those as a ZIP or a PDF.</p>
 <div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a>
 <a href="downloads/frca-equations.pdf" download>{DL_ICON}Key FRCA equations (PDF) · {eq_mb}</a></div></div>
 <div class="dtools"><div class="chips" role="group" aria-label="Filter by subject">{chips}</div>
 <label class="search">{search_icon}<input id="dq" type="search" aria-label="Search diagrams" placeholder="Search diagrams…" autocomplete="off"></label>
 <span id="dcount" class="dcount" aria-live="polite"></span></div>
 <div class="dgrid">{figs}</div></main>
+<div id="selbar" hidden role="region" aria-label="Selected diagrams"><b id="seln">0 selected</b>
+<button type="button" id="selall">Select all shown</button><button type="button" id="selclr">Clear</button>
+<button type="button" class="pri" id="selzip">Download ZIP</button><button type="button" id="selpdf">Print / save as PDF</button></div>
 <dialog id="lb" aria-label="Diagram viewer"><button class="x" type="button" aria-label="Close">×</button>
 <button class="pv" type="button" aria-label="Previous diagram">‹</button><button class="nx" type="button" aria-label="Next diagram">›</button>
 <figure><img alt=""><figcaption></figcaption></figure><a class="full" href="#" target="_blank" rel="noopener">Open full size ↗</a></dialog>

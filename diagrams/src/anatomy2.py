@@ -357,10 +357,91 @@ def neck_cvc():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------------------ bronchopulmonary segments
+def bronchopulmonary_segments():
+    W, H = 1600, 1080
+    o = [title(W, "BRONCHOPULMONARY SEGMENTS", "Anterior view: patient's right on the left of the page; numbers match the key")]
+    UL, ML, LL = "#2563eb", "#16a34a", "#ea580c"
+    o.append(pathd("M765,200 C700,185 560,235 505,400 C455,560 470,770 525,905 C600,925 700,915 765,895 C785,700 780,420 765,200 Z",
+                   "#94a3b8", 3, fill="#f1f5f9"))
+    o.append(pathd("M835,200 C900,185 1040,235 1095,400 C1145,560 1130,770 1075,905 C1000,925 900,915 835,895 "
+                   "C860,820 900,760 880,690 C850,640 840,560 835,200 Z", "#94a3b8", 3, fill="#f1f5f9"))
+    segs, nodes = [], []
+
+    def br(pts, w):
+        segs.append(("M" + " L".join("%.0f,%.0f" % q for q in pts), w))
+
+    def seg(hub, end, n, col):
+        br([hub, end], 10)
+        nodes.append((end, n, col))
+    br([(800, 140), (800, 380)], 44)
+    # right
+    br([(792, 378), (740, 450), (722, 560), (712, 740)], 28)
+    br([(752, 430), (660, 400)], 18)
+    seg((660, 400), (650, 270), "1", UL)
+    seg((660, 400), (560, 330), "2", UL)
+    seg((660, 400), (590, 440), "3", UL)
+    br([(728, 520), (655, 560)], 14)
+    seg((655, 560), (575, 560), "4", ML)
+    seg((655, 560), (640, 625), "5", ML)
+    seg((716, 640), (590, 700), "6", LL)
+    for end, n in (((760, 825), "7"), ((700, 860), "8"), ((630, 845), "9"), ((575, 780), "10")):
+        seg((712, 740), end, n, LL)
+    # left
+    br([(808, 378), (900, 470), (908, 620), (915, 740)], 24)
+    br([(880, 450), (960, 420)], 16)
+    seg((960, 420), (990, 280), "1+2", UL)
+    seg((960, 420), (1060, 410), "3", UL)
+    br([(960, 420), (985, 500)], 12)
+    seg((985, 500), (1062, 505), "4", ML)
+    seg((985, 500), (1030, 585), "5", ML)
+    seg((908, 620), (1010, 665), "6", LL)
+    for end, n in (((852, 840), "7+8"), ((935, 862), "9"), ((1012, 800), "10")):
+        seg((915, 740), end, n, LL)
+    for d, w in segs:
+        o.append(pathd(d, "#9d174d", w + 5))
+    for d, w in segs:
+        o.append(pathd(d, "#fbcfe8", w))
+    for (x, y), n, col in nodes:
+        r = 21 if "+" in n else 17
+        o.append(circle(x, y, r, fill=col, stroke="#fff", sw=2.5))
+        o.append(text(x, y + 5, n, size=13 if "+" in n else 15, fill="#fff", anchor="middle"))
+
+    def key(x, head, groups):
+        r = [rect(x, 150, 400, 480, fill="#f8fafc", stroke="#94a3b8", sw=2, rx=12), text(x + 20, 186, head, size=20, fill=TITLE)]
+        y = 226
+        for lobe, col, items in groups:
+            r.append(text(x + 20, y, lobe, size=17, fill=col))
+            y += 28
+            for n, nm in items:
+                r.append(circle(x + 42, y - 6, 15 if "+" in n else 13, fill=col, stroke="#fff", sw=1.5))
+                r.append(text(x + 42, y - 1, n, size=11 if "+" in n else 13, fill="#fff", anchor="middle"))
+                r.append(text(x + 68, y, nm, size=16, weight="600", fill="#333"))
+                y += 30
+            y += 14
+        return "\n".join(r)
+    o.append(key(40, "Right lung (10)", (
+        ("Upper lobe", UL, (("1", "Apical"), ("2", "Posterior"), ("3", "Anterior"))),
+        ("Middle lobe", ML, (("4", "Lateral"), ("5", "Medial"))),
+        ("Lower lobe", LL, (("6", "Superior (apical)"), ("7", "Medial basal"), ("8", "Anterior basal"),
+                            ("9", "Lateral basal"), ("10", "Posterior basal"))))))
+    o.append(key(1160, "Left lung (8)", (
+        ("Upper lobe", UL, (("1+2", "Apicoposterior"), ("3", "Anterior"))),
+        ("Lingula (upper lobe)", ML, (("4", "Superior lingular"), ("5", "Inferior lingular"))),
+        ("Lower lobe", LL, (("6", "Superior (apical)"), ("7+8", "Anteromedial basal"), ("9", "Lateral basal"),
+                            ("10", "Posterior basal"))))))
+    o.append(text(770, 170, "Trachea", size=15, fill="#9d174d", anchor="end"))
+    o.append(panel(40, 940, 1520, 120, "Aspiration: where it goes", [
+        "Supine: posterior segment of the right upper lobe (2) and superior segment of the right lower lobe (6).",
+        "Upright: basal segments of the right lower lobe. The right main bronchus is wider, shorter and more vertical."], size=15, lh=24))
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "dermatomes": dermatomes,
     "epidural_space": epidural_space,
     "cord_blood_supply": cord_blood_supply,
     "bronchial_tree_dlt": bronchial_tree_dlt,
     "neck_cvc": neck_cvc,
+    "bronchopulmonary_segments": bronchopulmonary_segments,
 }
