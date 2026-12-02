@@ -1,0 +1,100 @@
+{
+ "title": "Vaporisers and humidity",
+ "tagline": "SVP, latent heat, vaporiser design and humidification",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Vaporisers and",
+  "humidity"
+ ],
+ "leftHeading": "Vaporisers",
+ "rightHeading": "Humidity",
+ "left": [
+  {
+   "h": "Principles",
+   "items": [
+    "Volatile SVP at 20 °C: sevoflurane 21 kPa, isoflurane 32 kPa, desflurane 88 kPa",
+    "Latent heat of vaporisation cools the liquid → SVP falls",
+    "Splitting ratio: fresh gas through vaporising chamber vs bypass"
+   ]
+  },
+  {
+   "h": "Plenum vaporiser (Tec)",
+   "items": [
+    "Variable bypass; agent-specific",
+    "Wicks increase surface area for saturation",
+    "Temperature compensation: bimetallic strip",
+    "High thermal mass and conductivity",
+    "Outside the breathing circle; for use with positive pressure gas flow"
+   ]
+  },
+  {
+   "h": "Desflurane (Tec 6)",
+   "items": [
+    "Boils at ≈ 23 °C, so heated to 39 °C at 2 atm",
+    "Dual-circuit: gas–vapour blender",
+    "Needs power"
+   ]
+  },
+  {
+   "h": "Draw-over vaporisers",
+   "items": [
+    "Low resistance; used in field or low-resource settings",
+    "Inside the breathing system (EMO, OMV)"
+   ]
+  },
+  {
+   "h": "Errors",
+   "items": [
+    "Pumping effect: back pressure with IPPV",
+    "Tipping, wrong agent filling (keyed fillers)",
+    "Altitude: dial setting gives same partial pressure"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Definitions",
+   "items": [
+    "Absolute humidity: mass of water per volume (g/m³)",
+    "Relative humidity: actual / saturated at that temperature (%)",
+    "Dew point: temperature at which water condenses",
+    "Fully saturated at 37 °C ≈ 44 g/m³"
+   ]
+  },
+  {
+   "h": "Why humidify",
+   "items": [
+    "Dry gas damages cilia, thickens secretions, causes atelectasis",
+    "Heat loss via evaporation from airways"
+   ]
+  },
+  {
+   "h": "Measurement",
+   "items": [
+    "Hair hygrometer, wet and dry bulb, Regnault's hygrometer (dew point)",
+    "Transducers (capacitance, resistance)"
+   ]
+  },
+  {
+   "h": "Humidifiers",
+   "items": [
+    "HME: passive, ≈ 60–70% efficiency; dead space and resistance",
+    "Hot water bath: active; risk of burns, infection, water overload",
+    "Nebulisers: Venturi, spinning disc, ultrasonic (can over-humidify)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Latent heat cooling lowers SVP: vaporisers must compensate",
+  "Tec vaporisers are variable-bypass, agent-specific",
+  "Desflurane needs a heated, pressurised vaporiser",
+  "HMEs are passive and add dead space"
+ ],
+ "tips": [
+  "Know SVP and boiling point of each agent",
+  "Filling the wrong agent gives wrong output: keyed fillers prevent it",
+  "Ultrasonic nebulisers create very small droplets",
+  "Isothermic saturation boundary is just below the carina"
+ ]
+}

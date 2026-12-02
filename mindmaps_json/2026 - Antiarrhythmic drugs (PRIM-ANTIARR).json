@@ -1,0 +1,100 @@
+{
+ "title": "Antiarrhythmic drugs",
+ "tagline": "Vaughan Williams classification and key agents",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Antiarrhythmic",
+  "drugs"
+ ],
+ "leftHeading": "Classification",
+ "rightHeading": "Key drugs",
+ "left": [
+  {
+   "h": "Class I: Na⁺ channel blockers",
+   "items": [
+    "Ia: quinidine, procainamide (↑ AP duration)",
+    "Ib: lidocaine (↓ AP duration; ischaemic tissue, ventricular)",
+    "Ic: flecainide (no change in AP duration; avoid in structural disease)"
+   ]
+  },
+  {
+   "h": "Class II: β-blockers",
+   "items": [
+    "↓ SA and AV node activity",
+    "Esmolol (short-acting, red-cell esterases), metoprolol"
+   ]
+  },
+  {
+   "h": "Class III: K⁺ channel blockers",
+   "items": [
+    "Prolong repolarisation and refractoriness",
+    "Amiodarone, sotalol (also class II)"
+   ]
+  },
+  {
+   "h": "Class IV: Ca²⁺ channel blockers",
+   "items": [
+    "Verapamil, diltiazem: slow AV node"
+   ]
+  },
+  {
+   "h": "Unclassified",
+   "items": [
+    "Adenosine: A₁ receptor → transient AV block (half-life < 10 s)",
+    "Digoxin: Na⁺/K⁺-ATPase inhibitor + vagal effect",
+    "Magnesium: torsades de pointes",
+    "Atropine: bradycardia"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Amiodarone",
+   "items": [
+    "Broad spectrum: classes I–IV actions",
+    "300 mg IV in arrest; 5 mg/kg loading over 20–60 min",
+    "Long half-life (weeks); large Vd",
+    "Thyroid, lung fibrosis, liver, corneal deposits, photosensitivity",
+    "Inhibits warfarin and digoxin metabolism"
+   ]
+  },
+  {
+   "h": "Adenosine",
+   "items": [
+    "Terminates AV re-entrant SVT; unmasks atrial flutter",
+    "6 mg, then 12 mg, rapid bolus",
+    "Bronchospasm; enhanced by dipyridamole, reduced by theophylline"
+   ]
+  },
+  {
+   "h": "Digoxin",
+   "items": [
+    "Rate control in AF; positive inotrope",
+    "Narrow therapeutic index; toxicity worse with ↓K⁺",
+    "Yellow vision, arrhythmias, nausea"
+   ]
+  },
+  {
+   "h": "Choosing therapy",
+   "items": [
+    "Unstable: synchronised DC cardioversion",
+    "Narrow complex: vagal, adenosine, rate control",
+    "Broad complex stable: amiodarone",
+    "Torsades: magnesium, correct K⁺, pace"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Vaughan Williams: Na⁺, β, K⁺, Ca²⁺ blockers",
+  "Adenosine causes transient AV block",
+  "Amiodarone acts on all classes and has many side effects",
+  "Hypokalaemia increases digoxin toxicity"
+ ],
+ "tips": [
+  "Know the ALS tachycardia and bradycardia algorithms",
+  "Avoid verapamil in broad complex tachycardia",
+  "Many antiarrhythmics are also proarrhythmic",
+  "Magnesium treats torsades de pointes"
+ ]
+}

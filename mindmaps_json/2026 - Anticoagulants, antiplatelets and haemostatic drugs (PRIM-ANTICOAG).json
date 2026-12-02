@@ -1,0 +1,94 @@
+{
+ "title": "Anticoagulants, antiplatelets and haemostatic drugs",
+ "tagline": "Mechanisms, monitoring, reversal and neuraxial timing",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Anticoagulant",
+  "drugs"
+ ],
+ "leftHeading": "Anticoagulants",
+ "rightHeading": "Antiplatelets and others",
+ "left": [
+  {
+   "h": "Heparin (unfractionated)",
+   "items": [
+    "Potentiates antithrombin: inhibits thrombin and Xa",
+    "Monitor APTT or ACT",
+    "Reversed by protamine (1 mg per 100 units)",
+    "Heparin-induced thrombocytopenia (type II, immune, thrombotic)"
+   ]
+  },
+  {
+   "h": "LMWH",
+   "items": [
+    "Enoxaparin, dalteparin: mainly anti-Xa",
+    "Renal excretion; anti-Xa levels if needed",
+    "Partial reversal with protamine"
+   ]
+  },
+  {
+   "h": "Warfarin",
+   "items": [
+    "Inhibits vitamin K epoxide reductase → ↓ II, VII, IX, X",
+    "Monitor INR; many interactions",
+    "Reverse: vitamin K, prothrombin complex concentrate"
+   ]
+  },
+  {
+   "h": "DOACs",
+   "items": [
+    "Rivaroxaban, apixaban, edoxaban: direct Xa inhibitors (andexanet alfa)",
+    "Dabigatran: direct thrombin inhibitor (idarucizumab)",
+    "Renal function affects timing, especially dabigatran"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Antiplatelets",
+   "items": [
+    "Aspirin: irreversible COX-1 inhibition (platelet lifespan ≈ 7–10 days)",
+    "Clopidogrel, prasugrel, ticagrelor: P2Y₁₂ ADP receptor blockers",
+    "GP IIb/IIIa inhibitors: tirofiban, eptifibatide, abciximab",
+    "Dipyridamole: PDE inhibitor"
+   ]
+  },
+  {
+   "h": "Fibrinolytics",
+   "items": [
+    "Alteplase, tenecteplase: activate plasminogen",
+    "MI, stroke, PE"
+   ]
+  },
+  {
+   "h": "Haemostatic drugs",
+   "items": [
+    "Tranexamic acid: antifibrinolytic (CRASH-2, WOMAN)",
+    "Desmopressin: ↑ vWF and VIII release",
+    "Fibrinogen concentrate, PCC, recombinant VIIa"
+   ]
+  },
+  {
+   "h": "Neuraxial timing (examples)",
+   "items": [
+    "Prophylactic LMWH: wait 12 h before block",
+    "Treatment LMWH: 24 h",
+    "Clopidogrel: stop 7 days; aspirin alone usually fine",
+    "Follow current ASRA / joint UK guidance"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Heparin works through antithrombin",
+  "Warfarin blocks vitamin K-dependent factor synthesis",
+  "DOACs directly inhibit Xa or thrombin and have specific reversal agents",
+  "Antiplatelet effects last the platelet lifespan"
+ ],
+ "tips": [
+  "Know the neuraxial timing table well",
+  "Protamine can cause hypotension and anaphylaxis",
+  "HIT causes thrombosis, not bleeding",
+  "Tranexamic acid works best given early (within 3 h)"
+ ]
+}

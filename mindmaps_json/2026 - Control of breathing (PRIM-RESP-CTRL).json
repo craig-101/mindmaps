@@ -1,0 +1,97 @@
+{
+ "title": "Control of breathing",
+ "tagline": "Central and peripheral chemoreceptors, respiratory centres and drug effects",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Control of",
+  "breathing"
+ ],
+ "leftHeading": "Controllers and sensors",
+ "rightHeading": "Responses and modifiers",
+ "left": [
+  {
+   "h": "Respiratory centres",
+   "items": [
+    "Medulla: dorsal group (inspiration), ventral group (active expiration); pre-Bötzinger complex sets rhythm",
+    "Pons: pneumotaxic centre limits inspiration; apneustic centre prolongs it",
+    "Cortex: voluntary override (breath-holding, speech)"
+   ]
+  },
+  {
+   "h": "Central chemoreceptors",
+   "items": [
+    "Ventral surface of medulla",
+    "Respond to H⁺ in CSF (CO₂ crosses BBB; HCO₃⁻ does not)",
+    "≈ 80% of the CO₂ response",
+    "Adapt over 24–48 h as CSF HCO₃⁻ is corrected"
+   ]
+  },
+  {
+   "h": "Peripheral chemoreceptors",
+   "items": [
+    "Carotid bodies (glossopharyngeal nerve) > aortic bodies (vagus)",
+    "Very high flow per gram tissue: sense PaO₂ not content",
+    "Respond to ↓PaO₂ (< 8 kPa sharply), ↑PaCO₂, ↑H⁺",
+    "Only route for the hypoxic drive; fast response"
+   ]
+  },
+  {
+   "h": "Other receptors",
+   "items": [
+    "Pulmonary stretch receptors: Hering–Breuer reflex (strong in neonates)",
+    "Irritant receptors: cough, bronchoconstriction",
+    "J receptors: pulmonary congestion → rapid shallow breathing",
+    "Muscle spindles, joint receptors (exercise)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "CO₂ response",
+   "items": [
+    "Ventilation rises linearly ≈ 15–20 L/min per kPa PaCO₂ rise",
+    "Hypoxia steepens the slope (synergy)",
+    "Apnoeic threshold: PaCO₂ below which breathing stops",
+    "Opioids shift the curve right and flatten it"
+   ]
+  },
+  {
+   "h": "Hypoxic response",
+   "items": [
+    "Hyperbolic: little change until PaO₂ < 8 kPa",
+    "Abolished by low-dose volatiles (≈ 0.1 MAC) and carotid surgery",
+    "Hypoxic ventilatory decline after a few minutes"
+   ]
+  },
+  {
+   "h": "Drugs and states",
+   "items": [
+    "Opioids: ↓ rate more than tidal volume; ↓ CO₂ response",
+    "Volatiles: ↑ rate, ↓ tidal volume, ↓ CO₂ and hypoxic responses",
+    "Benzodiazepines, propofol: depress both",
+    "Doxapram stimulates carotid bodies",
+    "Sleep: ↓ responses; COPD retainers rely more on hypoxic drive"
+   ]
+  },
+  {
+   "h": "Periodic breathing",
+   "items": [
+    "Cheyne–Stokes: heart failure, stroke, altitude (delayed feedback)",
+    "Central sleep apnoea vs obstructive sleep apnoea"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Central chemoreceptors sense CSF H⁺ and give most of the CO₂ drive",
+  "Carotid bodies give the only hypoxic drive",
+  "Hypoxia and hypercapnia act synergistically",
+  "Low-dose volatile abolishes the hypoxic response"
+ ],
+ "tips": [
+  "Draw the CO₂ response curve with opioid and hypoxia shifts",
+  "The hypoxic curve is flat until PaO₂ falls below ≈ 8 kPa",
+  "Residual volatile in recovery blunts the response to hypoxia",
+  "Bilateral carotid endarterectomy can remove the hypoxic drive"
+ ]
+}

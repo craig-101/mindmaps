@@ -1,0 +1,88 @@
+{
+ "title": "Opioids",
+ "tagline": "Receptors, individual drugs, side effects and antagonists",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Opioid",
+  "analgesics"
+ ],
+ "leftHeading": "Receptors and effects",
+ "rightHeading": "Drugs",
+ "left": [
+  {
+   "h": "Receptors (all Gi-coupled)",
+   "items": [
+    "MOP (μ): analgesia, respiratory depression, euphoria, constipation",
+    "KOP (κ): spinal analgesia, dysphoria, diuresis",
+    "DOP (δ): analgesia, modulates MOP",
+    "NOP: nociceptin"
+   ]
+  },
+  {
+   "h": "Mechanism",
+   "items": [
+    "↓ cAMP; open K⁺ channels (hyperpolarise); close Ca²⁺ channels (↓ release)",
+    "Act in brain, dorsal horn and periphery"
+   ]
+  },
+  {
+   "h": "Side effects",
+   "items": [
+    "Respiratory depression: ↓ rate, ↓ CO₂ response",
+    "Nausea and vomiting (CTZ), constipation, urinary retention",
+    "Pruritus (especially neuraxial), miosis, sedation",
+    "Chest wall rigidity (high-dose fentanyl group)",
+    "Tolerance, dependence, opioid-induced hyperalgesia"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Morphine",
+   "items": [
+    "Reference opioid; pKa 8.0; low lipid solubility",
+    "Glucuronidated: M6G (active) accumulates in renal failure",
+    "Histamine release"
+   ]
+  },
+  {
+   "h": "Fentanyl group",
+   "items": [
+    "Fentanyl: ≈ 100 × morphine; lipid-soluble; context-sensitive half-time rises",
+    "Alfentanil: low pKa (6.5) → mostly unionised → fastest onset",
+    "Remifentanil: ester, plasma esterases, CSHT ≈ 3–4 min",
+    "Sufentanil: most potent in use"
+   ]
+  },
+  {
+   "h": "Others",
+   "items": [
+    "Codeine and tramadol: prodrug / CYP2D6; tramadol also 5-HT and NA reuptake inhibition",
+    "Oxycodone: oral, good bioavailability",
+    "Pethidine: norpethidine (seizures), serotonin syndrome with MAOIs",
+    "Methadone: long half-life, NMDA antagonism",
+    "Buprenorphine: partial agonist, high affinity"
+   ]
+  },
+  {
+   "h": "Antagonist",
+   "items": [
+    "Naloxone: competitive, short-acting (shorter than many opioids)",
+    "Re-dose or infuse to avoid renarcotisation"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "All opioid receptors are Gi-coupled",
+  "MOP mediates analgesia and respiratory depression",
+  "Lipid solubility and pKa govern onset",
+  "Naloxone may wear off before the opioid"
+ ],
+ "tips": [
+  "Alfentanil's low pKa explains its rapid onset",
+  "Avoid morphine and pethidine in renal failure",
+  "Remifentanil needs a plan for postoperative analgesia",
+  "Know equianalgesic doses (oral morphine 10 mg ≈ oxycodone 5 mg)"
+ ]
+}

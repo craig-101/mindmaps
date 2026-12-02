@@ -1,0 +1,94 @@
+{
+ "title": "Flow, resistance and fluid dynamics",
+ "tagline": "Laminar and turbulent flow, Bernoulli, Venturi and flowmeters",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Flow and",
+  "resistance"
+ ],
+ "leftHeading": "Laminar and turbulent flow",
+ "rightHeading": "Applications",
+ "left": [
+  {
+   "h": "Laminar flow",
+   "items": [
+    "Smooth, parallel layers; fastest in the centre",
+    "Hagen–Poiseuille: Q = πPr⁴ / 8ηl",
+    "Flow depends on viscosity",
+    "Halving the radius cuts flow 16-fold"
+   ]
+  },
+  {
+   "h": "Turbulent flow",
+   "items": [
+    "Eddies, irregular",
+    "Flow proportional to √P; depends on density",
+    "Occurs at high flow, constrictions, bends, rough surfaces"
+   ]
+  },
+  {
+   "h": "Reynolds number",
+   "items": [
+    "Re = ρvd / η",
+    "< 2000 laminar; > 4000 turbulent (≈ 2000 commonly used as the switch)"
+   ]
+  },
+  {
+   "h": "Critical flow",
+   "items": [
+    "Flow above which laminar becomes turbulent",
+    "Heliox: low density lowers Re and resistance to turbulent flow"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Bernoulli and Venturi",
+   "items": [
+    "Speed rises at a constriction; pressure falls",
+    "Venturi entrains air: fixed-performance O₂ masks",
+    "Coanda effect: flow attaches to a curved surface",
+    "Nebulisers and suction use the same principle"
+   ]
+  },
+  {
+   "h": "Rotameters",
+   "items": [
+    "Tapered tube with bobbin: variable orifice, constant pressure",
+    "Low flow: laminar → viscosity matters",
+    "High flow: turbulent (orifice) → density matters",
+    "Errors: static, dirt, tube not vertical, wrong gas",
+    "O₂ rotameter last (downstream) in the bank"
+   ]
+  },
+  {
+   "h": "Clinical relevance",
+   "items": [
+    "Cannula flow: short wide cannulas flow fastest",
+    "Airway resistance in small tubes, bronchospasm",
+    "Viscosity of blood rises with haematocrit and cold"
+   ]
+  },
+  {
+   "h": "Other flow measurement",
+   "items": [
+    "Pneumotachograph: pressure drop across a laminar resistor",
+    "Wright respirometer: vane anemometer (over-reads high, under-reads low)",
+    "Hot-wire anemometer"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Laminar flow depends on viscosity and r⁴",
+  "Turbulent flow depends on density",
+  "Reynolds number predicts the flow type",
+  "Bernoulli: faster flow means lower pressure"
+ ],
+ "tips": [
+  "Learn Hagen–Poiseuille and its terms",
+  "Rotameters are calibrated for one gas",
+  "Venturi masks deliver a fixed FiO₂ with high total flow",
+  "Heliox helps in upper airway obstruction"
+ ]
+}

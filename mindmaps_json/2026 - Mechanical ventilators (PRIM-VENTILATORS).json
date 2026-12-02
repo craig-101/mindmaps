@@ -1,0 +1,100 @@
+{
+ "title": "Mechanical ventilators",
+ "tagline": "Classification, modes, ventilator physics and ventilation strategies",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Mechanical",
+  "ventilation"
+ ],
+ "leftHeading": "Ventilator principles",
+ "rightHeading": "Physiology and protection",
+ "left": [
+  {
+   "h": "Classification",
+   "items": [
+    "Power source: pneumatic, electric",
+    "Pressure or flow generator",
+    "Cycling: time, volume, pressure, flow",
+    "Bag-in-bottle (anaesthetic) vs piston ventilators"
+   ]
+  },
+  {
+   "h": "Flow and pressure generators",
+   "items": [
+    "Flow generator: set volume delivered despite compliance change; pressure varies",
+    "Pressure generator: constant pressure; volume varies with compliance and resistance"
+   ]
+  },
+  {
+   "h": "Modes",
+   "items": [
+    "Volume control (VCV): set VT; airway pressure varies",
+    "Pressure control (PCV): set pressure; VT varies; decelerating flow",
+    "PRVC: pressure-regulated volume control",
+    "SIMV, pressure support, CPAP"
+   ]
+  },
+  {
+   "h": "Settings",
+   "items": [
+    "VT 6–8 ml/kg predicted body weight",
+    "Rate 10–15/min; I:E 1:2",
+    "PEEP 5+ cmH₂O; FiO₂ to target SpO₂"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Effects of IPPV",
+   "items": [
+    "↑ intrathoracic pressure → ↓ venous return, ↓ CO",
+    "↑ RV afterload; ↓ LV afterload",
+    "V/Q mismatch: ventilation to non-dependent lung",
+    "↓ renal and hepatic blood flow, ↑ ADH"
+   ]
+  },
+  {
+   "h": "Ventilator-induced lung injury",
+   "items": [
+    "Volutrauma, barotrauma, atelectrauma, biotrauma",
+    "Low VT and plateau pressure < 30 cmH₂O",
+    "Driving pressure (plateau − PEEP) < 15 cmH₂O"
+   ]
+  },
+  {
+   "h": "Monitoring",
+   "items": [
+    "Peak vs plateau pressure: peak rises with resistance, plateau with compliance",
+    "Flow and pressure waveforms",
+    "Disconnection and high-pressure alarms"
+   ]
+  },
+  {
+   "h": "Weaning",
+   "items": [
+    "Spontaneous breathing trials",
+    "Rapid shallow breathing index (f/VT < 105)"
+   ]
+  },
+  {
+   "h": "Special situations",
+   "items": [
+    "Obstructive disease: long expiratory time, watch auto-PEEP",
+    "ARDS: low VT, high PEEP, prone positioning"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Flow generators guarantee volume; pressure generators guarantee pressure",
+  "IPPV reduces venous return and cardiac output",
+  "Lung protection: low tidal volume, limited plateau and driving pressure",
+  "Peak–plateau gap reflects airway resistance"
+ ],
+ "tips": [
+  "Use predicted body weight for tidal volume",
+  "Disconnect and bag to find the cause of high pressure",
+  "Know how anaesthetic bellows work",
+  "Auto-PEEP causes hypotension in obstructive disease"
+ ]
+}

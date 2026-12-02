@@ -1,0 +1,90 @@
+{
+ "title": "Nerve physiology and synaptic transmission",
+ "tagline": "Membrane potential, action potentials, conduction and synapses",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Nerve",
+  "physiology"
+ ],
+ "leftHeading": "Membrane and action potential",
+ "rightHeading": "Conduction and synapses",
+ "left": [
+  {
+   "h": "Resting membrane potential",
+   "items": [
+    "≈ −70 mV in neurones",
+    "Set mainly by K⁺ permeability through leak channels",
+    "Nernst: E = (RT/zF) ln([out]/[in]); EK ≈ −90, ENa ≈ +60 mV",
+    "Goldman equation combines ions by permeability",
+    "Na⁺/K⁺-ATPase: 3 Na⁺ out, 2 K⁺ in (electrogenic)"
+   ]
+  },
+  {
+   "h": "Action potential",
+   "items": [
+    "Threshold ≈ −55 mV",
+    "Fast Na⁺ channel opening → depolarisation to ≈ +30 mV",
+    "Na⁺ inactivation + K⁺ efflux → repolarisation",
+    "Hyperpolarisation, then reset",
+    "All-or-none"
+   ]
+  },
+  {
+   "h": "Refractory periods",
+   "items": [
+    "Absolute: Na⁺ channels inactivated, no stimulus works",
+    "Relative: a stronger stimulus can fire",
+    "Limits firing rate and ensures one-way conduction"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Conduction",
+   "items": [
+    "Myelinated fibres: saltatory conduction between nodes of Ranvier",
+    "Velocity ≈ 6 × diameter (m/s, myelinated)",
+    "Fibre types: Aα (motor), Aβ (touch), Aγ (spindle), Aδ (fast pain), B (preganglionic), C (slow pain, postganglionic)",
+    "LA sensitivity: small myelinated (B, Aδ) blocked first"
+   ]
+  },
+  {
+   "h": "Synaptic transmission",
+   "items": [
+    "AP → Ca²⁺ entry → vesicle fusion → transmitter release",
+    "Postsynaptic receptor: ligand-gated (fast) or G-protein (slow)",
+    "EPSP and IPSP summate (temporal and spatial)"
+   ]
+  },
+  {
+   "h": "Key transmitters",
+   "items": [
+    "Glutamate: main excitatory (AMPA, NMDA)",
+    "GABA: main inhibitory brain (GABA-A Cl⁻ channel)",
+    "Glycine: inhibitory in spinal cord",
+    "Acetylcholine, noradrenaline, dopamine, 5-HT, substance P"
+   ]
+  },
+  {
+   "h": "Anaesthetic targets",
+   "items": [
+    "GABA-A: propofol, thiopental, etomidate, benzodiazepines, volatiles",
+    "NMDA antagonists: ketamine, N₂O, xenon",
+    "Two-pore K⁺ channels: volatiles"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Resting potential is set mainly by K⁺",
+  "Na⁺ influx causes depolarisation; K⁺ efflux repolarises",
+  "Myelination makes conduction fast and saltatory",
+  "Most anaesthetics enhance GABA-A or block NMDA receptors"
+ ],
+ "tips": [
+  "Be able to use the Nernst equation",
+  "Hyperkalaemia depolarises cells, inactivating Na⁺ channels",
+  "Draw an action potential with ion fluxes labelled",
+  "Fibre classification explains the order of LA block"
+ ]
+}

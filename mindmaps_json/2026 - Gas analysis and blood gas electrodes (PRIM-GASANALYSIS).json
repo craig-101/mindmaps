@@ -1,0 +1,98 @@
+{
+ "title": "Gas analysis and blood gas electrodes",
+ "tagline": "Infrared, paramagnetic, mass spectrometry and the pH, PCO₂ and PO₂ electrodes",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Gas",
+  "analysis"
+ ],
+ "leftHeading": "Gas analysers",
+ "rightHeading": "Blood gas electrodes",
+ "left": [
+  {
+   "h": "Infrared spectroscopy",
+   "items": [
+    "Molecules with ≥ 2 different atoms absorb IR (CO₂, N₂O, volatiles)",
+    "Specific wavelengths; filter wheel or photoacoustic",
+    "O₂, N₂, He, Xe do not absorb IR"
+   ]
+  },
+  {
+   "h": "Paramagnetic O₂ analyser",
+   "items": [
+    "O₂ is attracted into a magnetic field (unpaired electrons)",
+    "Switched field creates pressure differences: fast breath-by-breath",
+    "Older: dumbbell with nitrogen spheres"
+   ]
+  },
+  {
+   "h": "Fuel cell (galvanic)",
+   "items": [
+    "Lead anode, gold cathode, KOH electrolyte",
+    "Generates current proportional to PO₂; slow; finite life"
+   ]
+  },
+  {
+   "h": "Other methods",
+   "items": [
+    "Mass spectrometry: separates by mass/charge",
+    "Raman scattering",
+    "Piezoelectric quartz crystal (volatiles in oil coating)",
+    "Refractometry (calibration of vaporisers)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "pH electrode",
+   "items": [
+    "Glass electrode sensitive to H⁺; reference calomel or Ag/AgCl electrode",
+    "Potential difference ≈ 61 mV per pH unit at 37 °C",
+    "Kept at 37 °C"
+   ]
+  },
+  {
+   "h": "Severinghaus (PCO₂) electrode",
+   "items": [
+    "CO₂ diffuses through membrane into bicarbonate solution",
+    "Changes pH, measured by a glass electrode",
+    "Slow response (minutes)"
+   ]
+  },
+  {
+   "h": "Clark (PO₂) electrode",
+   "items": [
+    "Platinum cathode, Ag/AgCl anode, polarising voltage ≈ 0.6 V",
+    "O₂ reduced at cathode: current proportional to PO₂",
+    "Membrane-covered; consumes O₂"
+   ]
+  },
+  {
+   "h": "Derived values",
+   "items": [
+    "HCO₃⁻ and base excess calculated from pH and PCO₂",
+    "Co-oximetry measures Hb species by multiple wavelengths"
+   ]
+  },
+  {
+   "h": "Temperature correction",
+   "items": [
+    "Alpha-stat: uncorrected, measured at 37 °C (adults on bypass)",
+    "pH-stat: corrected to patient temperature (adds CO₂; paediatric bypass)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "IR absorbs CO₂, N₂O and volatiles, not O₂",
+  "Paramagnetic analysers measure O₂",
+  "Severinghaus measures PCO₂ via pH change",
+  "Clark electrode current is proportional to PO₂"
+ ],
+ "tips": [
+  "Draw the Clark and Severinghaus electrodes",
+  "N₂O collision broadening affects IR CO₂ readings",
+  "Fuel cells have a limited lifespan",
+  "Know alpha-stat vs pH-stat"
+ ]
+}

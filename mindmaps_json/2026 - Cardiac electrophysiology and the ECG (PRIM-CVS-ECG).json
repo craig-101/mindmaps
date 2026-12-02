@@ -1,0 +1,93 @@
+{
+ "title": "Cardiac electrophysiology and the ECG",
+ "tagline": "Action potentials, conduction, ECG waves and electrolyte effects",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Cardiac electro-",
+  "physiology"
+ ],
+ "leftHeading": "Action potentials",
+ "rightHeading": "The ECG",
+ "left": [
+  {
+   "h": "Ventricular myocyte",
+   "items": [
+    "Phase 0: fast Na⁺ influx",
+    "Phase 1: early repolarisation (transient K⁺ out)",
+    "Phase 2: plateau: L-type Ca²⁺ in balances K⁺ out",
+    "Phase 3: repolarisation (delayed rectifier K⁺)",
+    "Phase 4: resting ≈ −90 mV (IK1)"
+   ]
+  },
+  {
+   "h": "Pacemaker cells (SA node)",
+   "items": [
+    "No stable resting potential: phase 4 slow depolarisation (If, 'funny' current)",
+    "Upstroke by Ca²⁺ (not Na⁺)",
+    "Sympathetic steepens phase 4; vagal flattens and hyperpolarises"
+   ]
+  },
+  {
+   "h": "Refractoriness",
+   "items": [
+    "Long plateau prevents tetany",
+    "Absolute then relative refractory period"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Waves and intervals",
+   "items": [
+    "P: atrial depolarisation; PR 0.12–0.2 s",
+    "QRS: ventricular depolarisation < 0.12 s",
+    "T: ventricular repolarisation",
+    "QTc ≈ < 0.44 s (men), < 0.46 s (women)"
+   ]
+  },
+  {
+   "h": "Leads",
+   "items": [
+    "Limb leads: frontal plane; chest leads: horizontal",
+    "Inferior II, III, aVF (RCA); lateral I, aVL, V5–6 (circumflex); anterior V1–4 (LAD)",
+    "CM5 configuration best detects LV ischaemia under anaesthesia"
+   ]
+  },
+  {
+   "h": "Axis",
+   "items": [
+    "Normal −30° to +90°",
+    "Left axis deviation: LAFB, LVH; right: RVH, PE"
+   ]
+  },
+  {
+   "h": "Electrolyte effects",
+   "items": [
+    "Hyperkalaemia: peaked T, wide QRS, loss of P, sine wave",
+    "Hypokalaemia: flat T, U waves, ST depression",
+    "Hypocalcaemia: long QT; hypercalcaemia: short QT"
+   ]
+  },
+  {
+   "h": "Heart block",
+   "items": [
+    "First degree: long PR",
+    "Mobitz I (Wenckebach), Mobitz II (dropped beats: risk of complete block)",
+    "Third degree: AV dissociation"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Myocyte depolarisation is Na⁺-driven; nodal depolarisation is Ca²⁺-driven",
+  "The plateau phase prevents tetany",
+  "Know normal intervals and lead territories",
+  "Potassium changes produce classic ECG patterns"
+ ],
+ "tips": [
+  "Draw nodal and ventricular action potentials side by side",
+  "CM5 monitors the lateral wall well in theatre",
+  "Mobitz II and complete heart block need pacing plans",
+  "Many drugs prolong the QT: check before giving ondansetron and droperidol"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "title": "Muscle physiology and the neuromuscular junction",
+ "tagline": "Skeletal, smooth and cardiac muscle and NMJ transmission",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Muscle and",
+  "the NMJ"
+ ],
+ "leftHeading": "The neuromuscular junction",
+ "rightHeading": "Muscle contraction",
+ "left": [
+  {
+   "h": "Structure",
+   "items": [
+    "Motor nerve terminal, synaptic cleft (≈ 50 nm), motor end plate",
+    "Junctional folds hold nicotinic receptors at crests",
+    "Acetylcholinesterase in the cleft basement membrane"
+   ]
+  },
+  {
+   "h": "Transmission",
+   "items": [
+    "AP → voltage-gated Ca²⁺ entry → ACh vesicle release",
+    "Each vesicle (quantum) ≈ 5,000–10,000 ACh molecules",
+    "ACh binds both α subunits of the nicotinic receptor",
+    "Na⁺ influx → end-plate potential → muscle AP",
+    "Large safety margin: ≈ 75% of receptors must be blocked before twitch falls"
+   ]
+  },
+  {
+   "h": "Nicotinic receptor",
+   "items": [
+    "Pentamer: 2α, β, δ, ε (adult) or γ (fetal / extrajunctional)",
+    "Extrajunctional receptors proliferate after denervation, burns, immobility",
+    "Presynaptic receptors: positive feedback on release (fade)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Skeletal muscle",
+   "items": [
+    "AP → T-tubules → DHP receptor → RyR1 → Ca²⁺ from SR",
+    "Ca²⁺ binds troponin C → tropomyosin moves → cross-bridge cycling",
+    "Relaxation: SERCA pumps Ca²⁺ back (ATP-dependent)",
+    "Malignant hyperthermia: RyR1 mutation, uncontrolled Ca²⁺ release"
+   ]
+  },
+  {
+   "h": "Sliding filament",
+   "items": [
+    "Actin (thin) slides over myosin (thick)",
+    "Sarcomere Z line to Z line; A band constant",
+    "Length–tension relationship: optimal overlap"
+   ]
+  },
+  {
+   "h": "Smooth muscle",
+   "items": [
+    "No troponin: Ca²⁺–calmodulin activates myosin light chain kinase",
+    "Latch state: sustained tone with little ATP",
+    "Single-unit (gut, uterus) vs multi-unit (iris, large arteries)"
+   ]
+  },
+  {
+   "h": "Cardiac muscle",
+   "items": [
+    "Calcium-induced calcium release (RyR2)",
+    "Long plateau: no tetany",
+    "Gap junctions: functional syncytium"
+   ]
+  },
+  {
+   "h": "Fibre types",
+   "items": [
+    "Type I: slow, oxidative, fatigue-resistant (posture)",
+    "Type II: fast, glycolytic, fatigue quickly"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "ACh release is Ca²⁺-dependent and quantal",
+  "The NMJ has a large safety margin",
+  "Skeletal muscle uses troponin; smooth muscle uses calmodulin",
+  "Extrajunctional receptors explain suxamethonium hyperkalaemia"
+ ],
+ "tips": [
+  "Draw the nicotinic receptor and label its subunits",
+  "Hypermagnesaemia reduces ACh release (blocks Ca²⁺ entry)",
+  "Dantrolene blocks RyR1 in malignant hyperthermia",
+  "Fade on train-of-four reflects presynaptic receptor block"
+ ]
+}

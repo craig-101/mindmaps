@@ -1,0 +1,98 @@
+{
+ "title": "Drug metabolism, interactions and pharmacogenetics",
+ "tagline": "Phase I and II reactions, enzyme induction and inherited variation",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Drug",
+  "metabolism"
+ ],
+ "leftHeading": "Metabolism",
+ "rightHeading": "Interactions and genetics",
+ "left": [
+  {
+   "h": "Purpose",
+   "items": [
+    "Make drugs more water-soluble for excretion",
+    "Usually inactivates; sometimes activates (prodrugs) or makes toxic metabolites"
+   ]
+  },
+  {
+   "h": "Phase I",
+   "items": [
+    "Oxidation, reduction, hydrolysis",
+    "Cytochrome P450 (mainly CYP3A4, 2D6, 2C9, 2C19, 1A2)",
+    "Esterases: suxamethonium, remifentanil, esmolol, atracurium"
+   ]
+  },
+  {
+   "h": "Phase II",
+   "items": [
+    "Conjugation: glucuronidation, sulfation, acetylation, methylation",
+    "Morphine → M3G (inactive) and M6G (active, renally excreted)"
+   ]
+  },
+  {
+   "h": "Extrahepatic metabolism",
+   "items": [
+    "Plasma: cholinesterase, non-specific esterases",
+    "Hofmann degradation: atracurium, cisatracurium (pH and temperature)",
+    "Lung, kidney, gut wall"
+   ]
+  },
+  {
+   "h": "Prodrugs",
+   "items": [
+    "Codeine → morphine (CYP2D6)",
+    "Tramadol, clopidogrel, enalapril, parecoxib"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Enzyme induction",
+   "items": [
+    "Rifampicin, carbamazepine, phenytoin, alcohol (chronic), smoking (CYP1A2), St John's wort",
+    "↓ effect of warfarin, contraceptives, steroids"
+   ]
+  },
+  {
+   "h": "Enzyme inhibition",
+   "items": [
+    "Erythromycin/clarithromycin, azoles, grapefruit, amiodarone, cimetidine, acute alcohol",
+    "↑ effect of warfarin, midazolam, fentanyl"
+   ]
+  },
+  {
+   "h": "Other interactions",
+   "items": [
+    "Pharmaceutical: precipitation (thiopental with acidic drugs)",
+    "Pharmacokinetic: protein binding displacement",
+    "Pharmacodynamic: synergy (propofol + opioid), serotonin syndrome"
+   ]
+  },
+  {
+   "h": "Pharmacogenetics",
+   "items": [
+    "Plasma cholinesterase variants: prolonged suxamethonium apnoea",
+    "CYP2D6 poor / ultra-rapid metabolisers: codeine",
+    "Malignant hyperthermia (RYR1)",
+    "Acute porphyria: triggered by thiopental, etomidate",
+    "Glucose-6-phosphate dehydrogenase deficiency",
+    "Slow acetylators: hydralazine, isoniazid"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Phase I alters structure; phase II conjugates",
+  "CYP3A4 handles most anaesthetic drugs",
+  "Inducers lower and inhibitors raise drug levels",
+  "Several inherited conditions change anaesthetic drug response"
+ ],
+ "tips": [
+  "Codeine is unreliable: CYP2D6 variation",
+  "Know the drugs safe in porphyria",
+  "Dibucaine number identifies cholinesterase variants",
+  "Remifentanil esterase metabolism is organ-independent"
+ ]
+}

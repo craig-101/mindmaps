@@ -1,0 +1,91 @@
+{
+ "title": "Data and descriptive statistics",
+ "tagline": "Types of data, averages, spread and distributions",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Descriptive",
+  "statistics"
+ ],
+ "leftHeading": "Data",
+ "rightHeading": "Distributions",
+ "left": [
+  {
+   "h": "Types of data",
+   "items": [
+    "Qualitative (categorical): nominal (blood group), ordinal (ASA grade, pain score)",
+    "Quantitative (numerical): discrete (number of children), continuous (weight)",
+    "Interval vs ratio (true zero: Kelvin, weight)"
+   ]
+  },
+  {
+   "h": "Central tendency",
+   "items": [
+    "Mean: sum / n; sensitive to outliers",
+    "Median: middle value; robust to skew",
+    "Mode: most frequent; nominal data"
+   ]
+  },
+  {
+   "h": "Spread",
+   "items": [
+    "Range; interquartile range (with median)",
+    "Variance = Σ(x − mean)² / (n − 1)",
+    "Standard deviation = √variance",
+    "Standard error of the mean = SD / √n (precision of the mean)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Normal distribution",
+   "items": [
+    "Symmetrical; mean = median = mode",
+    "±1 SD ≈ 68%; ±1.96 SD ≈ 95%; ±2.58 SD ≈ 99%",
+    "Many biological variables approximately normal"
+   ]
+  },
+  {
+   "h": "Skewed distributions",
+   "items": [
+    "Positive skew: tail to the right; mean > median (e.g. hospital stay)",
+    "Negative skew: tail to the left; mean < median",
+    "Log transformation may normalise"
+   ]
+  },
+  {
+   "h": "Other distributions",
+   "items": [
+    "Binomial: yes/no outcomes",
+    "Poisson: counts of rare events"
+   ]
+  },
+  {
+   "h": "Confidence intervals",
+   "items": [
+    "95% CI = mean ± 1.96 × SEM",
+    "Range likely to contain the true population value",
+    "Narrower with larger samples"
+   ]
+  },
+  {
+   "h": "Presenting data",
+   "items": [
+    "Normal: mean and SD; skewed: median and IQR",
+    "Graphs: histograms, box-and-whisker, scatter plots"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Choose mean or median by the shape of the data",
+  "SD describes spread; SEM describes precision of the mean",
+  "95% of normal data lie within 1.96 SD of the mean",
+  "Pain scores are ordinal, not continuous"
+ ],
+ "tips": [
+  "Know how to calculate SEM and a 95% CI",
+  "Skew: mean is pulled towards the tail",
+  "Use median and IQR for skewed or ordinal data",
+  "Be able to sketch normal and skewed curves"
+ ]
+}

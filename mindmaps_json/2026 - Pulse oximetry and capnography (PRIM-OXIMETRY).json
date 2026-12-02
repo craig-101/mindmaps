@@ -1,0 +1,92 @@
+{
+ "title": "Pulse oximetry and capnography",
+ "tagline": "Principles, waveforms, limitations and errors",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Oximetry and",
+  "capnography"
+ ],
+ "leftHeading": "Pulse oximetry",
+ "rightHeading": "Capnography",
+ "left": [
+  {
+   "h": "Principle",
+   "items": [
+    "Beer–Lambert law: absorbance depends on concentration and path length",
+    "Red 660 nm (deoxyHb absorbs more) and infrared 940 nm (oxyHb more)",
+    "Isobestic points ≈ 590 and 805 nm",
+    "Pulsatile (AC) signal isolates arterial blood",
+    "Ratio of ratios → SpO₂ via calibration from volunteers (to ≈ 70–80%)"
+   ]
+  },
+  {
+   "h": "Errors and limits",
+   "items": [
+    "COHb reads as oxyHb: over-reads",
+    "MetHb: reads towards 85%",
+    "Dyes (methylene blue) falsely low",
+    "Poor perfusion, movement, ambient light, nail varnish",
+    "Lag time; less accurate below 80%",
+    "Darker skin: may over-read (occult hypoxaemia)"
+   ]
+  },
+  {
+   "h": "What it doesn't tell you",
+   "items": [
+    "Not ventilation (normal SpO₂ with high CO₂ on O₂)",
+    "Not oxygen content or delivery"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Principle",
+   "items": [
+    "Infrared absorption by CO₂ at 4.3 µm",
+    "Side-stream (sampling ≈ 150–200 ml/min) or main-stream",
+    "Collision broadening by N₂O"
+   ]
+  },
+  {
+   "h": "Normal trace",
+   "items": [
+    "Phase I: dead space (zero)",
+    "Phase II: rapid rise (mixed)",
+    "Phase III: alveolar plateau; ETCO₂ at end",
+    "Phase 0: inspiratory downstroke",
+    "ETCO₂–PaCO₂ gap ≈ 0.5 kPa"
+   ]
+  },
+  {
+   "h": "Abnormal traces",
+   "items": [
+    "Sloping plateau: bronchospasm, COPD",
+    "Raised baseline: rebreathing, exhausted absorbent",
+    "Sudden loss: disconnection, oesophageal intubation, arrest",
+    "Curare cleft: spontaneous effort",
+    "Gradual fall: hyperventilation, falling CO, PE"
+   ]
+  },
+  {
+   "h": "Uses",
+   "items": [
+    "Confirms tracheal intubation (sustained trace)",
+    "CPR quality and ROSC",
+    "Ventilation, metabolism, circulation monitor"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Pulse oximetry uses two wavelengths and the pulsatile signal",
+  "CO poisoning gives a falsely normal SpO₂",
+  "Capnography uses infrared absorption by CO₂",
+  "No trace = wrong tube until proven otherwise"
+ ],
+ "tips": [
+  "Draw the four phases of the capnogram",
+  "'No trace = wrong place', even in cardiac arrest",
+  "SpO₂ is a late sign of hypoventilation on oxygen",
+  "Know the isobestic points"
+ ]
+}

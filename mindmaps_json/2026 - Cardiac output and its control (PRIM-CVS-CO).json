@@ -1,0 +1,95 @@
+{
+ "title": "Cardiac output and its control",
+ "tagline": "Preload, afterload, contractility, heart rate and how output is measured",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Cardiac",
+  "output"
+ ],
+ "leftHeading": "Determinants",
+ "rightHeading": "Control and measurement",
+ "left": [
+  {
+   "h": "Basics",
+   "items": [
+    "CO = HR × SV ≈ 5 L/min; cardiac index ≈ 2.5–4 L/min/m²",
+    "SV depends on preload, afterload and contractility",
+    "Venous return must equal cardiac output at steady state"
+   ]
+  },
+  {
+   "h": "Preload",
+   "items": [
+    "End-diastolic fibre length (approximated by EDV)",
+    "Frank–Starling: ↑ stretch → ↑ force, up to a limit",
+    "Optimal sarcomere length ≈ 2.2 µm",
+    "Depends on venous return, atrial kick, compliance, intrathoracic pressure"
+   ]
+  },
+  {
+   "h": "Afterload",
+   "items": [
+    "Wall stress during ejection: Laplace σ = P × r / 2h",
+    "Approximated clinically by SVR",
+    "↑ afterload → ↓ SV (especially failing heart)"
+   ]
+  },
+  {
+   "h": "Contractility",
+   "items": [
+    "Intrinsic force independent of load",
+    "↑: sympathetic stimulation, catecholamines, Ca²⁺, PDE inhibitors",
+    "↓: hypoxia, acidosis, ischaemia, β-blockers, Ca²⁺ blockers, volatiles",
+    "Bowditch (treppe) effect: ↑ HR → ↑ contractility",
+    "Anrep effect: ↑ afterload → delayed ↑ contractility"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Heart rate",
+   "items": [
+    "SA node intrinsic ≈ 100 bpm; vagal tone slows it at rest",
+    "Sympathetic: ↑ rate, conduction, contractility (β₁)",
+    "Too fast: filling falls, so CO falls"
+   ]
+  },
+  {
+   "h": "Venous return (Guyton)",
+   "items": [
+    "VR = (MSFP − RAP) / resistance to venous return",
+    "MSFP ≈ 7 mmHg; ↑ by volume and venoconstriction",
+    "Cardiac output and venous return curves intersect at the operating point"
+   ]
+  },
+  {
+   "h": "Measurement",
+   "items": [
+    "Fick principle: CO = VO₂ / (CaO₂ − CvO₂)",
+    "Thermodilution (PA catheter): Stewart–Hamilton",
+    "Pulse contour analysis, oesophageal Doppler, echocardiography",
+    "Dilution methods: indicator, lithium"
+   ]
+  },
+  {
+   "h": "Distribution at rest",
+   "items": [
+    "Liver/gut ≈ 25%; kidneys ≈ 20%; muscle ≈ 20%",
+    "Brain ≈ 15%; heart ≈ 5%; skin ≈ 5–10%"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "CO = HR × SV; SV depends on preload, afterload and contractility",
+  "Frank–Starling links stretch to force",
+  "Guyton: venous return is driven by MSFP − RAP",
+  "The Fick principle underlies many measurement methods"
+ ],
+ "tips": [
+  "Draw a family of Starling curves with inotropes and failure",
+  "Kidneys get 20% of CO for 0.5% of body mass",
+  "Positive-pressure ventilation lowers venous return by raising RAP",
+  "Know the Stewart–Hamilton equation for thermodilution"
+ ]
+}

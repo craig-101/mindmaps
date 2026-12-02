@@ -1,0 +1,92 @@
+{
+ "title": "Ventilation, perfusion, dead space and shunt",
+ "tagline": "V/Q relationships, West zones, dead space and venous admixture",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Ventilation",
+  "and perfusion"
+ ],
+ "leftHeading": "Ventilation and perfusion",
+ "rightHeading": "Dead space and shunt",
+ "left": [
+  {
+   "h": "Distribution",
+   "items": [
+    "Both ventilation and perfusion increase towards the lung base (upright)",
+    "Perfusion increases more steeply, so V/Q is high at apex (≈ 3), low at base (≈ 0.6)",
+    "Overall V/Q ≈ 0.8 (alveolar ventilation 4 L/min, cardiac output 5 L/min)",
+    "Base is better ventilated: lower on the compliance curve"
+   ]
+  },
+  {
+   "h": "West zones",
+   "items": [
+    "Zone 1: PA > Pa > Pv: no flow, alveolar dead space (not normally present)",
+    "Zone 2: Pa > PA > Pv: flow set by Pa − PA (waterfall)",
+    "Zone 3: Pa > Pv > PA: flow set by Pa − Pv",
+    "Zone 1 appears with hypotension or high airway pressure (PEEP)"
+   ]
+  },
+  {
+   "h": "V/Q mismatch",
+   "items": [
+    "Low V/Q units: hypoxaemia that responds to ↑ FiO₂",
+    "High V/Q units: wasted ventilation, little effect on PaO₂",
+    "Sigmoid O₂ curve means high V/Q areas can't compensate for low",
+    "CO₂ is less affected: linear content curve, and hyperventilation compensates"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Dead space",
+   "items": [
+    "Anatomical ≈ 2 ml/kg (≈ 150 ml): measured by Fowler's method",
+    "Alveolar: ventilated but unperfused alveoli",
+    "Physiological = anatomical + alveolar: Bohr equation",
+    "VD/VT = (PaCO₂ − PECO₂) / PaCO₂ ≈ 0.3",
+    "↑ by PE, low cardiac output, high PEEP, age, apparatus dead space"
+   ]
+  },
+  {
+   "h": "Shunt",
+   "items": [
+    "Blood reaching arterial side without passing ventilated alveoli",
+    "Normal ≈ 2–5%: bronchial and Thebesian veins",
+    "Pathological: atelectasis, pneumonia, ARDS, intracardiac R→L",
+    "Qs/Qt = (CcO₂ − CaO₂) / (CcO₂ − CvO₂)",
+    "Iso-shunt diagram: > 30% shunt barely responds to ↑ FiO₂"
+   ]
+  },
+  {
+   "h": "Hypoxic pulmonary vasoconstriction",
+   "items": [
+    "Alveolar hypoxia → pulmonary arteriolar constriction",
+    "Diverts blood to better-ventilated lung, improving V/Q",
+    "Inhibited by volatile agents (> 1 MAC), vasodilators, sepsis",
+    "Important in one-lung ventilation"
+   ]
+  },
+  {
+   "h": "Under anaesthesia",
+   "items": [
+    "Atelectasis within minutes in dependent lung (↑ with high FiO₂)",
+    "Shunt ≈ 10%; V/Q scatter increases",
+    "Recruitment and PEEP reduce it"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Normal V/Q ≈ 0.8 overall, higher at the apex",
+  "Shunt responds poorly to oxygen; V/Q mismatch responds well",
+  "Physiological dead space is calculated by the Bohr equation",
+  "HPV improves V/Q matching and is blunted by volatiles"
+ ],
+ "tips": [
+  "Know the West zone pressure relationships cold",
+  "A–a gradient helps separate hypoventilation from V/Q mismatch or shunt",
+  "Rising ETCO₂–PaCO₂ gap suggests increased alveolar dead space",
+  "Fowler's method uses a single-breath N₂ (or CO₂) trace"
+ ]
+}

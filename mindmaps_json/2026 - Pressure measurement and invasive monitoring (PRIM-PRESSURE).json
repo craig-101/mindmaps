@@ -1,0 +1,94 @@
+{
+ "title": "Pressure measurement and invasive monitoring",
+ "tagline": "Units, manometers, NIBP, arterial lines, damping and resonance",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Pressure",
+  "measurement"
+ ],
+ "leftHeading": "Principles",
+ "rightHeading": "Invasive arterial pressure",
+ "left": [
+  {
+   "h": "Units",
+   "items": [
+    "1 kPa = 7.5 mmHg ≈ 10.2 cmH₂O",
+    "1 atm = 101.3 kPa = 760 mmHg = 1.013 bar",
+    "Gauge pressure = absolute − atmospheric"
+   ]
+  },
+  {
+   "h": "Simple devices",
+   "items": [
+    "Manometers (liquid column): P = ρgh",
+    "Bourdon gauge: coiled tube straightens (cylinders)",
+    "Aneroid gauge: bellows or capsule"
+   ]
+  },
+  {
+   "h": "Non-invasive BP",
+   "items": [
+    "Oscillometric: max oscillation = MAP; SBP and DBP calculated",
+    "Cuff width ≈ 40% of arm circumference (≈ 120% of diameter)",
+    "Small cuff over-reads; large cuff under-reads",
+    "Errors in arrhythmia, movement, extremes of BP"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "System",
+   "items": [
+    "Cannula, saline-filled stiff tubing, transducer, flush (3 ml/h)",
+    "Strain gauge in Wheatstone bridge",
+    "Zero to atmosphere; level at right atrium (phlebostatic axis)"
+   ]
+  },
+  {
+   "h": "Resonance and natural frequency",
+   "items": [
+    "System must have natural frequency > 10 × fundamental (≈ 8–10th harmonic)",
+    "Short, stiff, wide tubing raises natural frequency",
+    "Fourier analysis: waveform = sum of sine waves"
+   ]
+  },
+  {
+   "h": "Damping",
+   "items": [
+    "Optimal damping ≈ 0.64: fast response, little overshoot",
+    "Underdamped: overshoot, SBP over-reads",
+    "Overdamped: slurred trace, SBP under-reads (bubbles, clots, kinks)",
+    "MAP stays accurate in both",
+    "Square-wave flush test assesses damping"
+   ]
+  },
+  {
+   "h": "Waveform information",
+   "items": [
+    "Contractility (upstroke), SV (area), SVR (dicrotic notch position)",
+    "Pulse pressure variation predicts fluid responsiveness",
+    "Distal pulse amplification: higher SBP peripherally"
+   ]
+  },
+  {
+   "h": "CVP",
+   "items": [
+    "Normal 0–8 mmHg; poor guide to volume",
+    "Waveform (a, c, x, v, y) helps diagnose valve and rhythm problems"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "1 kPa = 7.5 mmHg",
+  "Oscillometry measures MAP directly",
+  "Natural frequency must far exceed the heart rate",
+  "Damping distorts systolic but not mean pressure"
+ ],
+ "tips": [
+  "Do a flush test on every arterial line",
+  "Transducer height error: ≈ 7.5 mmHg per 10 cm",
+  "Know the effects of cuff size",
+  "Draw under-, over- and optimally damped traces"
+ ]
+}

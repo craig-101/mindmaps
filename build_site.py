@@ -30,7 +30,8 @@ JSON_DIR, PDF_DIR, OUT = (os.path.join(ROOT, d) for d in ("mindmaps_json", "mind
 
 # Sections follow the RCoA syllabus: basic sciences first, then the clinical domains and specialty units.
 SECTIONS = [
-    ("PRI", "Primary FRCA Core Topics", "Syllabus-based summaries of core basic-science topics for the Primary FRCA.", {}),
+    ("PRI", "Primary FRCA Core Topics", "Syllabus-based summaries of the Primary FRCA basic sciences: physiology, pharmacology, physics, anatomy and statistics.",
+     {"P": "Physiology", "D": "Pharmacology", "M": "Physics, clinical measurement & equipment", "A": "Anatomy", "S": "Statistics & evidence"}),
     ("PHY", "Physiology & Anatomy", "Applied basic sciences: respiratory, cardiovascular, acid–base, muscle and more.", {}),
     ("PH", "Pharmacology", "Drug actions, pharmacokinetics and key anaesthetic drug groups.", {}),
     ("EQ", "Physics, Clinical Measurement & Equipment", "Physics, electrical safety, monitoring, vascular access and imaging.", {}),
@@ -345,7 +346,7 @@ REPORT_EMAIL = "c_johnstone@hotmail.co.uk"
 BJAED_URL = "https://www.bjaed.org"
 DISCLAIMER = ("An independent revision resource. Not affiliated with or endorsed by the Royal College of Anaesthetists "
               "or BJA Education. The content has not been verified and may contain errors. Each mindmap summarises a "
-              "published article or national report; always check the original source and current guidance before applying "
+              "published article, national report or core syllabus topic; always check the original source and current guidance before applying "
               "anything in clinical practice.")
 MAIL_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.3 18.4 7H5.6Z"/></svg>'
 MAILTO = (f'<a class="mail" href="mailto:{REPORT_EMAIL}?subject=Mindmaps%20for%20the%20FRCA%20-%20issue">'
@@ -556,7 +557,7 @@ def build_maps_page(maps):
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -840,7 +841,7 @@ def build_landing(n_maps, n_secs, years):
 <body class="landing">{THEME_BTN}<main class="hero">
 {HERO_LOGO}
 <h1>Mindmaps <em>for the</em> FRCA</h1>
-<p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
+<p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a></p>

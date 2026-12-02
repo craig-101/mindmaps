@@ -1,0 +1,98 @@
+{
+ "title": "Acid–base physiology",
+ "tagline": "Buffers, respiratory and renal control, and interpreting blood gases",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Acid–base",
+  "physiology"
+ ],
+ "leftHeading": "Principles and buffers",
+ "rightHeading": "Disorders and interpretation",
+ "left": [
+  {
+   "h": "Definitions",
+   "items": [
+    "pH = −log₁₀[H⁺]; normal 7.35–7.45 ([H⁺] 35–45 nmol/L)",
+    "Acid = proton donor; base = proton acceptor",
+    "Henderson–Hasselbalch: pH = 6.1 + log(HCO₃⁻ / 0.23 × PaCO₂)"
+   ]
+  },
+  {
+   "h": "Buffers",
+   "items": [
+    "Bicarbonate: main ECF buffer (open system: CO₂ exhaled)",
+    "Haemoglobin: main non-bicarbonate blood buffer (histidine)",
+    "Proteins and phosphate: intracellular",
+    "Bone: chronic buffer"
+   ]
+  },
+  {
+   "h": "Respiratory control",
+   "items": [
+    "Changes PaCO₂ within minutes",
+    "Compensates metabolic disturbances (incompletely)"
+   ]
+  },
+  {
+   "h": "Renal control",
+   "items": [
+    "Reabsorbs filtered HCO₃⁻ (mainly proximal)",
+    "Generates new HCO₃⁻ by excreting H⁺ as titratable acid and NH₄⁺",
+    "Ammonia production rises over days in acidosis"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Metabolic acidosis",
+   "items": [
+    "Raised anion gap: lactate, ketones, renal failure, toxins",
+    "Normal anion gap: diarrhoea, RTA, saline (hyperchloraemia)",
+    "Winter's: expected PaCO₂ (mmHg) = 1.5 × HCO₃⁻ + 8 ± 2"
+   ]
+  },
+  {
+   "h": "Metabolic alkalosis",
+   "items": [
+    "Vomiting, diuretics, hypokalaemia, mineralocorticoid excess",
+    "Chloride-responsive vs chloride-resistant"
+   ]
+  },
+  {
+   "h": "Respiratory disorders",
+   "items": [
+    "Acidosis: hypoventilation (opioids, COPD, neuromuscular)",
+    "Alkalosis: hyperventilation (pain, anxiety, hypoxia, PE)",
+    "Acute vs chronic compensation: HCO₃⁻ rises more when chronic"
+   ]
+  },
+  {
+   "h": "Stewart approach",
+   "items": [
+    "Independent variables: SID, PaCO₂, total weak acids (albumin, phosphate)",
+    "↓ SID → acidosis (e.g. hyperchloraemia)",
+    "Hypoalbuminaemia → alkalosis"
+   ]
+  },
+  {
+   "h": "Systematic gas interpretation",
+   "items": [
+    "Oxygenation, pH, PaCO₂, HCO₃⁻ / base excess",
+    "Anion gap, compensation, other clues (lactate, glucose, Cl⁻)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Bicarbonate is the main ECF buffer",
+  "Lungs act in minutes, kidneys over days",
+  "Anion gap separates causes of metabolic acidosis",
+  "Stewart: SID, PaCO₂ and weak acids determine pH"
+ ],
+ "tips": [
+  "Use a fixed system for every blood gas",
+  "Correct the anion gap for low albumin",
+  "Large volumes of 0.9% saline cause hyperchloraemic acidosis",
+  "Compensation never overcorrects pH"
+ ]
+}

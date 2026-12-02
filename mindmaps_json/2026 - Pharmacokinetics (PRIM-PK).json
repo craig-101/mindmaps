@@ -1,0 +1,94 @@
+{
+ "title": "Pharmacokinetics",
+ "tagline": "Absorption, distribution, metabolism, elimination and compartment models",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Pharmaco-",
+  "kinetics"
+ ],
+ "leftHeading": "Absorption and distribution",
+ "rightHeading": "Elimination and models",
+ "left": [
+  {
+   "h": "Absorption",
+   "items": [
+    "Bioavailability F = AUC oral / AUC IV",
+    "First-pass metabolism in gut wall and liver",
+    "Routes that avoid first pass: sublingual, rectal (partly), transdermal, IV",
+    "Lipid solubility, ionisation (pKa) and formulation affect uptake"
+   ]
+  },
+  {
+   "h": "Distribution",
+   "items": [
+    "Volume of distribution Vd = dose / C₀",
+    "Large Vd: lipid-soluble or tissue-bound (fentanyl, propofol)",
+    "Small Vd: water-soluble or protein-bound (NMBAs, warfarin)",
+    "Protein binding: acidic drugs to albumin; basic to α₁-acid glycoprotein"
+   ]
+  },
+  {
+   "h": "Ionisation",
+   "items": [
+    "Henderson–Hasselbalch: unionised fraction crosses membranes",
+    "Bases more ionised below their pKa; acids above",
+    "Ion trapping: fetal acidosis traps LA and opioids"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Clearance",
+   "items": [
+    "CL = rate of elimination / plasma concentration",
+    "Hepatic CL = Q × ER; renal CL = (U × V) / P",
+    "Clearance determines maintenance dosing"
+   ]
+  },
+  {
+   "h": "Elimination kinetics",
+   "items": [
+    "First-order: constant fraction per unit time (most drugs)",
+    "Zero-order: constant amount (saturated): ethanol, phenytoin, high-dose thiopental",
+    "t½ = 0.693 × Vd / CL",
+    "Steady state reached after ≈ 4–5 half-lives"
+   ]
+  },
+  {
+   "h": "Compartment models",
+   "items": [
+    "One compartment: single exponential decline",
+    "Two and three compartments: distribution then elimination phases",
+    "Rate constants k10, k12, k21 etc.",
+    "Underpin target-controlled infusions (Marsh, Schnider, Minto, Eleveld)"
+   ]
+  },
+  {
+   "h": "Context-sensitive half-time",
+   "items": [
+    "Time for plasma level to halve after stopping an infusion of given duration",
+    "Rises with duration for fentanyl, much less for remifentanil and propofol"
+   ]
+  },
+  {
+   "h": "Dosing",
+   "items": [
+    "Loading dose = Vd × target C",
+    "Maintenance rate = CL × target C"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Vd relates dose to concentration; clearance relates concentration to elimination",
+  "Half-life depends on both Vd and clearance",
+  "Most drugs follow first-order kinetics",
+  "Multi-compartment models explain redistribution and TCI"
+ ],
+ "tips": [
+  "Draw a semi-log plot of a two-compartment decline",
+  "Context-sensitive half-time beats elimination half-life for infusions",
+  "Know which drugs show zero-order kinetics",
+  "Ion trapping explains drug accumulation in the fetus"
+ ]
+}

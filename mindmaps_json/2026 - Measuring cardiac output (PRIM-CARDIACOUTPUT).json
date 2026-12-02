@@ -1,0 +1,92 @@
+{
+ "title": "Measuring cardiac output",
+ "tagline": "Fick, dilution, Doppler, pulse contour and bioimpedance methods",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Cardiac output",
+  "measurement"
+ ],
+ "leftHeading": "Fick and dilution",
+ "rightHeading": "Doppler and others",
+ "left": [
+  {
+   "h": "Fick principle",
+   "items": [
+    "CO = VO₂ / (CaO₂ − CvO₂)",
+    "Direct Fick: gold standard; needs mixed venous sample and VO₂",
+    "Indirect (CO₂) Fick: partial rebreathing (NICO)"
+   ]
+  },
+  {
+   "h": "Indicator dilution",
+   "items": [
+    "Stewart–Hamilton: CO = amount of indicator / ∫ concentration dt",
+    "Dye (indocyanine green): recirculation hump",
+    "Lithium dilution (LiDCO calibration)"
+   ]
+  },
+  {
+   "h": "Thermodilution",
+   "items": [
+    "Cold saline into RA; thermistor in PA",
+    "Area under temperature–time curve",
+    "Errors: tricuspid regurgitation, shunts, injection technique",
+    "Continuous: heating filament on PA catheter",
+    "Transpulmonary (PiCCO): central venous injection, femoral arterial thermistor"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Doppler",
+   "items": [
+    "Frequency shift: Δf = 2 f v cos θ / c",
+    "Angle should be < 20°; cos 90° = 0",
+    "Oesophageal Doppler: descending aorta flow × cross-sectional area",
+    "Corrected flow time (FTc): preload; peak velocity: contractility"
+   ]
+  },
+  {
+   "h": "Echocardiography",
+   "items": [
+    "Velocity–time integral × LVOT area = SV",
+    "Also gives structure, function, filling"
+   ]
+  },
+  {
+   "h": "Pulse contour analysis",
+   "items": [
+    "Arterial waveform area relates to stroke volume",
+    "Calibrated (PiCCO, LiDCO) or uncalibrated (FloTrac)",
+    "Needs good trace, regular rhythm"
+   ]
+  },
+  {
+   "h": "Bioimpedance and bioreactance",
+   "items": [
+    "Thoracic impedance changes with blood volume",
+    "Non-invasive but less accurate"
+   ]
+  },
+  {
+   "h": "Choosing a method",
+   "items": [
+    "Accuracy vs invasiveness",
+    "Trend tracking often more useful than absolute values"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Fick principle underlies thermodilution and others",
+  "Stewart–Hamilton uses area under the dilution curve",
+  "Doppler accuracy depends on the beam angle",
+  "Pulse contour devices need a good arterial trace"
+ ],
+ "tips": [
+  "Know the Doppler equation and why angle matters",
+  "TR and shunts invalidate PA thermodilution",
+  "Oesophageal Doppler is used for goal-directed fluids",
+  "Draw a thermodilution curve and its recirculation"
+ ]
+}

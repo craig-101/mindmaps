@@ -1,0 +1,92 @@
+{
+ "title": "The anaesthetic machine",
+ "tagline": "Gas supply, flow control, safety features and the machine check",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Anaesthetic",
+  "machine"
+ ],
+ "leftHeading": "High and intermediate pressure",
+ "rightHeading": "Low pressure and checks",
+ "left": [
+  {
+   "h": "Gas supply",
+   "items": [
+    "Pipelines (≈ 4 bar) and reserve cylinders on yoke with pin index",
+    "Bourdon gauges show pipeline and cylinder pressure",
+    "Non-return valves prevent backflow"
+   ]
+  },
+  {
+   "h": "Pressure regulators",
+   "items": [
+    "Reduce cylinder pressure to ≈ 4 bar",
+    "Second-stage regulators smooth flow at flowmeters"
+   ]
+  },
+  {
+   "h": "Safety features",
+   "items": [
+    "O₂ failure alarm (Ritchie whistle): powered by O₂, sounds when supply falls",
+    "Hypoxic guard: mechanical or electronic link prevents < 25% O₂ with N₂O",
+    "O₂ flowmeter downstream in the bank",
+    "O₂ flush: ≈ 35–75 L/min unmetered, bypasses vaporisers"
+   ]
+  },
+  {
+   "h": "Flowmeters",
+   "items": [
+    "Rotameters or electronic flow sensors",
+    "Fine control knobs, colour-coded; O₂ knob larger, ridged"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Back bar",
+   "items": [
+    "Vaporiser mounting with interlock (one on at a time)",
+    "Pressure relief valve ≈ 35–40 kPa to protect machine",
+    "Common gas outlet: 22 mm male / 15 mm female"
+   ]
+  },
+  {
+   "h": "Breathing system and ventilator",
+   "items": [
+    "Circle with absorber, APL valve, bag",
+    "Ventilator with bag/ventilator switch",
+    "Scavenging connection 30 mm"
+   ]
+  },
+  {
+   "h": "Monitoring (minimum standards)",
+   "items": [
+    "O₂ analyser, capnography, agent monitoring",
+    "Airway pressure and disconnection alarms",
+    "Plus SpO₂, ECG, NIBP and others (AAGBI)"
+   ]
+  },
+  {
+   "h": "Machine check (AAGBI)",
+   "items": [
+    "Daily full check and before every case",
+    "Power, gas supplies, O₂ analyser, vaporisers, breathing system, ventilator, scavenging, suction",
+    "Two-bag test for the breathing system",
+    "Self-inflating bag and alternative O₂ always available"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "The machine reduces high-pressure gases to safe, controlled flows",
+  "Hypoxic guard and O₂ failure alarm prevent hypoxic mixtures",
+  "O₂ flush bypasses flowmeters and vaporisers",
+  "The AAGBI check is done daily and before each case"
+ ],
+ "tips": [
+  "Know every safety feature and what it guards against",
+  "O₂ flush during IPPV can cause barotrauma and awareness",
+  "The two-bag test checks the circle and valves",
+  "Always have a self-inflating bag available"
+ ]
+}

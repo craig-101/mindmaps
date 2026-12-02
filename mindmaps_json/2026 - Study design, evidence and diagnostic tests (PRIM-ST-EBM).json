@@ -1,0 +1,99 @@
+{
+ "title": "Study design, evidence and diagnostic tests",
+ "tagline": "Study types, bias, evidence hierarchy, risk measures and screening tests",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Evidence-based",
+  "medicine"
+ ],
+ "leftHeading": "Studies and bias",
+ "rightHeading": "Risks and tests",
+ "left": [
+  {
+   "h": "Study designs",
+   "items": [
+    "Case report and series; cross-sectional",
+    "Case–control: retrospective, rare diseases, odds ratio",
+    "Cohort: prospective or retrospective, relative risk",
+    "Randomised controlled trial: best for interventions",
+    "Systematic review and meta-analysis (forest plot)"
+   ]
+  },
+  {
+   "h": "Bias",
+   "items": [
+    "Selection, allocation, performance, detection, attrition, reporting",
+    "Randomisation, concealment and blinding reduce bias",
+    "Confounding: third factor linked to both exposure and outcome"
+   ]
+  },
+  {
+   "h": "Trial analysis",
+   "items": [
+    "Intention-to-treat preserves randomisation",
+    "Per-protocol may overestimate benefit"
+   ]
+  },
+  {
+   "h": "Hierarchy of evidence",
+   "items": [
+    "Meta-analysis of RCTs → RCT → cohort → case–control → series → opinion",
+    "GRADE rates certainty of evidence"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Measures of effect",
+   "items": [
+    "Absolute risk reduction (ARR) = control risk − treatment risk",
+    "Relative risk = treatment risk / control risk",
+    "NNT = 1 / ARR",
+    "Odds ratio approximates RR when outcome is rare"
+   ]
+  },
+  {
+   "h": "Diagnostic tests (2×2 table)",
+   "items": [
+    "Sensitivity = TP / (TP + FN): rules out when negative (SnNout)",
+    "Specificity = TN / (TN + FP): rules in when positive (SpPin)",
+    "PPV = TP / (TP + FP); NPV = TN / (TN + FN)",
+    "Predictive values depend on prevalence"
+   ]
+  },
+  {
+   "h": "Likelihood ratios",
+   "items": [
+    "LR+ = sensitivity / (1 − specificity)",
+    "Converts pre-test to post-test odds (Bayes)"
+   ]
+  },
+  {
+   "h": "ROC curves",
+   "items": [
+    "Sensitivity vs 1 − specificity across thresholds",
+    "Area under curve: 0.5 useless, 1.0 perfect"
+   ]
+  },
+  {
+   "h": "Meta-analysis",
+   "items": [
+    "Forest plot: square = study, diamond = pooled",
+    "Heterogeneity (I²); funnel plot for publication bias"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "RCTs are best for testing interventions",
+  "NNT = 1 / ARR",
+  "Sensitivity and specificity are test properties; predictive values depend on prevalence",
+  "Intention-to-treat analysis preserves randomisation"
+ ],
+ "tips": [
+  "Draw and fill a 2×2 table quickly",
+  "Know SnNout and SpPin",
+  "Relative risk reductions can sound larger than absolute ones",
+  "Know how to read a forest plot"
+ ]
+}

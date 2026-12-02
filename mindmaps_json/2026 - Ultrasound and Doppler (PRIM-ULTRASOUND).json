@@ -1,0 +1,93 @@
+{
+ "title": "Ultrasound and Doppler",
+ "tagline": "Physics of ultrasound, image formation and artefacts",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Ultra-",
+  "sound"
+ ],
+ "leftHeading": "Physics",
+ "rightHeading": "Imaging and Doppler",
+ "left": [
+  {
+   "h": "Sound waves",
+   "items": [
+    "Ultrasound > 20 kHz; clinical 2–15 MHz",
+    "Speed in soft tissue ≈ 1540 m/s",
+    "v = f × λ"
+   ]
+  },
+  {
+   "h": "Piezoelectric effect",
+   "items": [
+    "Crystal (lead zirconate titanate) deforms with voltage and vice versa",
+    "Same probe transmits and receives"
+   ]
+  },
+  {
+   "h": "Resolution vs penetration",
+   "items": [
+    "High frequency: better resolution, poor penetration (superficial blocks)",
+    "Low frequency: deep structures (abdomen, heart)",
+    "Axial resolution depends on pulse length"
+   ]
+  },
+  {
+   "h": "Interactions with tissue",
+   "items": [
+    "Reflection at interfaces with different acoustic impedance",
+    "Attenuation increases with frequency",
+    "Gel removes air (very high impedance mismatch)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Modes",
+   "items": [
+    "A-mode: amplitude; B-mode: brightness (2D)",
+    "M-mode: motion over time",
+    "Doppler: colour, pulsed-wave, continuous-wave"
+   ]
+  },
+  {
+   "h": "Doppler",
+   "items": [
+    "Frequency shift with moving blood",
+    "Colour: BART (blue away, red towards)",
+    "Pulsed wave: localised but aliasing at high velocity (Nyquist limit)",
+    "Continuous wave: high velocities but no depth information"
+   ]
+  },
+  {
+   "h": "Artefacts",
+   "items": [
+    "Acoustic shadowing (bone, calculi)",
+    "Enhancement behind fluid",
+    "Reverberation (A-lines in lung)",
+    "Mirror image, anisotropy (nerves, tendons)"
+   ]
+  },
+  {
+   "h": "Clinical uses",
+   "items": [
+    "Vascular access, regional blocks",
+    "Focused echo, lung ultrasound (B-lines, sliding)",
+    "Gastric volume assessment"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Speed in soft tissue ≈ 1540 m/s",
+  "Higher frequency means better resolution but less depth",
+  "Doppler measures velocity from frequency shift",
+  "Artefacts can help or mislead"
+ ],
+ "tips": [
+  "Choose a linear high-frequency probe for superficial structures",
+  "Anisotropy changes nerve appearance with angle",
+  "Aliasing limits pulsed-wave velocities",
+  "Lung sliding excludes pneumothorax at that spot"
+ ]
+}

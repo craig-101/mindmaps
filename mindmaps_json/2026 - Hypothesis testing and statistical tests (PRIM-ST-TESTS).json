@@ -1,0 +1,105 @@
+{
+ "title": "Hypothesis testing and statistical tests",
+ "tagline": "Null hypothesis, errors, power and choosing the right test",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Hypothesis",
+  "testing"
+ ],
+ "leftHeading": "Principles",
+ "rightHeading": "Choosing a test",
+ "left": [
+  {
+   "h": "Null hypothesis",
+   "items": [
+    "H₀: no difference between groups",
+    "P value: probability of a result at least this extreme if H₀ true",
+    "p < 0.05 conventional significance level (α)"
+   ]
+  },
+  {
+   "h": "Errors",
+   "items": [
+    "Type I (α): false positive: rejecting a true H₀",
+    "Type II (β): false negative: missing a real difference",
+    "Power = 1 − β (usually 80–90%)"
+   ]
+  },
+  {
+   "h": "Sample size",
+   "items": [
+    "Depends on α, power, effect size and variability",
+    "Calculated before the study",
+    "Underpowered studies risk type II errors"
+   ]
+  },
+  {
+   "h": "Multiple comparisons",
+   "items": [
+    "More tests → more chance of false positives",
+    "Bonferroni correction: α / number of tests"
+   ]
+  },
+  {
+   "h": "Clinical vs statistical significance",
+   "items": [
+    "Large studies find tiny, unimportant differences",
+    "Look at effect size and confidence interval"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Parametric (normal data)",
+   "items": [
+    "Two groups, unpaired: Student's t-test",
+    "Two groups, paired: paired t-test",
+    "More than two groups: ANOVA"
+   ]
+  },
+  {
+   "h": "Non-parametric",
+   "items": [
+    "Unpaired: Mann–Whitney U",
+    "Paired: Wilcoxon signed-rank",
+    "More than two groups: Kruskal–Wallis"
+   ]
+  },
+  {
+   "h": "Categorical data",
+   "items": [
+    "Chi-squared test",
+    "Fisher's exact test (small expected counts < 5)",
+    "McNemar (paired categories)"
+   ]
+  },
+  {
+   "h": "Correlation and regression",
+   "items": [
+    "Pearson (parametric), Spearman (rank)",
+    "Correlation ≠ causation",
+    "Linear, logistic and multiple regression"
+   ]
+  },
+  {
+   "h": "Agreement",
+   "items": [
+    "Bland–Altman plot: comparing measurement methods",
+    "Kappa: agreement between observers"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "P value is the chance of the data if H₀ is true",
+  "Type I = false positive; type II = false negative",
+  "Power is usually set at 80–90%",
+  "Test choice depends on data type, distribution and pairing"
+ ],
+ "tips": [
+  "Learn the test-selection flowchart",
+  "Bland–Altman, not correlation, compares two methods",
+  "Statistical significance isn't clinical importance",
+  "State the null hypothesis before choosing a test"
+ ]
+}

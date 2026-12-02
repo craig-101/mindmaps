@@ -1,0 +1,102 @@
+{
+ "title": "Gas laws and medical gas supply",
+ "tagline": "Gas laws, critical temperature, cylinders and piped gases",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Gases and",
+  "gas supply"
+ ],
+ "leftHeading": "Physics of gases",
+ "rightHeading": "Cylinders and pipelines",
+ "left": [
+  {
+   "h": "Gas laws",
+   "items": [
+    "Boyle: PV constant (constant T)",
+    "Charles: V/T constant (constant P)",
+    "Gay-Lussac: P/T constant (constant V)",
+    "Ideal gas: PV = nRT; 1 mole occupies 22.4 L at STP",
+    "Dalton: total pressure = sum of partial pressures",
+    "Avogadro: equal volumes contain equal molecules (same T, P)"
+   ]
+  },
+  {
+   "h": "Critical temperature",
+   "items": [
+    "Above it a gas cannot be liquefied however great the pressure",
+    "O₂ −118 °C (gas in cylinder); N₂O 36.5 °C (liquid + vapour)",
+    "Entonox pseudo-critical temperature ≈ −5.5 °C: separates if cold"
+   ]
+  },
+  {
+   "h": "Vapour vs gas",
+   "items": [
+    "Vapour: below its critical temperature",
+    "SVP depends only on temperature; boiling when SVP = ambient pressure"
+   ]
+  },
+  {
+   "h": "Adiabatic changes",
+   "items": [
+    "Rapid compression heats gas; rapid expansion cools it",
+    "Cylinder valves can ice (N₂O, CO₂); fire risk with oil and grease"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Cylinders",
+   "items": [
+    "Molybdenum steel or aluminium; tested hydraulically",
+    "O₂ full ≈ 137 bar (gauge falls with contents)",
+    "N₂O ≈ 44 bar at room temperature (SVP); contents by weight",
+    "Colour coding: shoulder (white O₂, blue N₂O, blue/white Entonox)",
+    "Pin index system prevents wrong connection"
+   ]
+  },
+  {
+   "h": "Filling ratio",
+   "items": [
+    "Mass of gas / mass of water the cylinder could hold",
+    "N₂O: 0.75 (temperate), 0.67 (tropics)"
+   ]
+  },
+  {
+   "h": "Piped medical gases",
+   "items": [
+    "O₂ from vacuum-insulated evaporator (VIE) or concentrators",
+    "Pipeline pressure ≈ 4 bar; air for tools 7 bar",
+    "Schrader valves: non-interchangeable connectors",
+    "Colour-coded hoses (NIST connectors to machine)"
+   ]
+  },
+  {
+   "h": "Vacuum-insulated evaporator",
+   "items": [
+    "Liquid O₂ at ≈ −160 °C, ≈ 10 bar",
+    "Heat leak evaporates liquid; superheater warms gas",
+    "Back-up cylinder manifold"
+   ]
+  },
+  {
+   "h": "Oxygen concentrators",
+   "items": [
+    "Zeolite molecular sieve adsorbs N₂ (pressure swing)",
+    "Up to ≈ 95% O₂; argon concentrates"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Critical temperature decides gas vs liquid in a cylinder",
+  "O₂ gauge shows contents; N₂O gauge does not",
+  "Pin index and Schrader systems prevent misconnection",
+  "Pipeline pressure is about 4 bar"
+ ],
+ "tips": [
+  "Know the N₂O isotherms and filling ratio",
+  "Entonox separates below −5.5 °C: invert and warm before use",
+  "Never use grease on cylinder valves",
+  "VIE holds liquid oxygen below its critical temperature"
+ ]
+}

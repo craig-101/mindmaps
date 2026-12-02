@@ -1,0 +1,89 @@
+{
+ "title": "Neuromuscular blocking drugs and reversal",
+ "tagline": "Depolarising and non-depolarising blockers, monitoring and reversal",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Neuromuscular",
+  "blockers"
+ ],
+ "leftHeading": "Blockers",
+ "rightHeading": "Monitoring and reversal",
+ "left": [
+  {
+   "h": "Suxamethonium",
+   "items": [
+    "Two joined ACh molecules; depolarising",
+    "1–1.5 mg/kg; onset < 60 s; offset ≈ 5–10 min (plasma cholinesterase)",
+    "Phase I block: no fade; phase II after large doses: fade",
+    "Side effects: hyperkalaemia (≈ 0.5 mmol/L; more in burns, denervation)",
+    "Myalgia, bradycardia (second dose), ↑ IOP, ICP, gastric pressure",
+    "MH trigger; anaphylaxis"
+   ]
+  },
+  {
+   "h": "Aminosteroids",
+   "items": [
+    "Rocuronium: 0.6 mg/kg (1.2 for RSI), fast onset, liver excretion",
+    "Vecuronium: stable CVS, active metabolite",
+    "Pancuronium: long-acting, vagolytic"
+   ]
+  },
+  {
+   "h": "Benzylisoquinoliniums",
+   "items": [
+    "Atracurium: Hofmann degradation and ester hydrolysis; laudanosine; histamine",
+    "Cisatracurium: mainly Hofmann; no histamine; organ-independent",
+    "Mivacurium: plasma cholinesterase, short-acting"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Monitoring",
+   "items": [
+    "Train-of-four: 4 stimuli at 2 Hz",
+    "TOF ratio ≥ 0.9 for safe extubation (quantitative)",
+    "Post-tetanic count for deep block",
+    "Double burst stimulation easier to judge by feel",
+    "Adductor pollicis (ulnar) vs corrugator (facial)"
+   ]
+  },
+  {
+   "h": "Neostigmine",
+   "items": [
+    "Anticholinesterase: ↑ ACh at NMJ",
+    "Ceiling effect: needs some recovery (TOF ≥ 2, ideally ≥ 4)",
+    "Muscarinic effects: give glycopyrronium or atropine"
+   ]
+  },
+  {
+   "h": "Sugammadex",
+   "items": [
+    "γ-cyclodextrin encapsulates rocuronium (and vecuronium)",
+    "2 mg/kg (TOF 2), 4 mg/kg (PTC 1–2), 16 mg/kg (immediate)",
+    "No muscarinic effects; renal excretion of complex",
+    "Interacts with hormonal contraceptives"
+   ]
+  },
+  {
+   "h": "Potentiation of block",
+   "items": [
+    "Volatiles, aminoglycosides, Mg²⁺, hypothermia, acidosis, hypokalaemia",
+    "Myasthenia gravis: sensitive to non-depolarisers"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Suxamethonium is fast and short but has many side effects",
+  "Non-depolarisers are competitive antagonists at nicotinic receptors",
+  "TOF ratio ≥ 0.9 is the target before extubation",
+  "Sugammadex reverses rocuronium from any depth"
+ ],
+ "tips": [
+  "Know the structure of each class",
+  "Prolonged sux apnoea: cholinesterase variants or deficiency",
+  "Cisatracurium suits renal and hepatic failure",
+  "Residual block increases postoperative pulmonary complications"
+ ]
+}

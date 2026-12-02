@@ -1,0 +1,90 @@
+{
+ "title": "Temperature measurement",
+ "tagline": "Scales, thermometers and measurement sites",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Temperature",
+  "measurement"
+ ],
+ "leftHeading": "Scales and principles",
+ "rightHeading": "Electrical thermometers and sites",
+ "left": [
+  {
+   "h": "Scales",
+   "items": [
+    "Kelvin: SI unit; 0 K absolute zero",
+    "Triple point of water 273.16 K",
+    "°C = K − 273.15"
+   ]
+  },
+  {
+   "h": "Heat and temperature",
+   "items": [
+    "Heat = energy; temperature = tendency to transfer it",
+    "Specific heat capacity: energy to raise 1 kg by 1 K",
+    "Latent heat: energy to change state without temperature change"
+   ]
+  },
+  {
+   "h": "Non-electrical thermometers",
+   "items": [
+    "Liquid expansion: mercury, alcohol",
+    "Bimetallic strip (vaporiser compensation)",
+    "Chemical (dot) thermometers"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Thermistor",
+   "items": [
+    "Semiconductor; resistance falls with temperature (non-linear)",
+    "Small, fast, cheap; used in PA catheters"
+   ]
+  },
+  {
+   "h": "Thermocouple",
+   "items": [
+    "Seebeck effect: two dissimilar metals (copper, constantan)",
+    "Voltage proportional to temperature difference",
+    "Needs reference junction"
+   ]
+  },
+  {
+   "h": "Resistance thermometer",
+   "items": [
+    "Platinum wire: resistance rises linearly with temperature",
+    "Accurate but slower and bulkier"
+   ]
+  },
+  {
+   "h": "Infrared",
+   "items": [
+    "Tympanic: detects IR from eardrum",
+    "Rapid; technique-dependent"
+   ]
+  },
+  {
+   "h": "Measurement sites",
+   "items": [
+    "Pulmonary artery: gold-standard core",
+    "Distal oesophagus: good core",
+    "Nasopharynx, bladder, rectum (slow lag)",
+    "Tympanic, temporal artery, skin"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Thermistor resistance falls as temperature rises",
+  "Thermocouples use the Seebeck effect",
+  "Platinum resistance thermometers are linear",
+  "Pulmonary artery temperature is the core reference"
+ ],
+ "tips": [
+  "Know the shape of each device's resistance or voltage curve",
+  "Rectal temperature lags during rapid change",
+  "Oesophageal probe in the lower third is close to core",
+  "Latent heat explains vaporiser cooling and sweat loss"
+ ]
+}

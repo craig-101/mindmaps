@@ -1,0 +1,89 @@
+{
+ "title": "Pharmacodynamics and receptors",
+ "tagline": "Receptor types, agonists, antagonists and dose–response relationships",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Pharmaco-",
+  "dynamics"
+ ],
+ "leftHeading": "Receptors and signalling",
+ "rightHeading": "Dose–response",
+ "left": [
+  {
+   "h": "Receptor types",
+   "items": [
+    "Ligand-gated ion channels: nicotinic, GABA-A, NMDA, 5-HT₃",
+    "G-protein coupled: adrenergic, muscarinic, opioid",
+    "Tyrosine kinase-linked: insulin",
+    "Intracellular (nuclear): steroids, thyroid hormone"
+   ]
+  },
+  {
+   "h": "G proteins",
+   "items": [
+    "Gs: ↑ cAMP (β-adrenoceptors)",
+    "Gi: ↓ cAMP (α₂, M₂, opioid)",
+    "Gq: ↑ IP₃, DAG, Ca²⁺ (α₁, M₃)"
+   ]
+  },
+  {
+   "h": "Non-receptor targets",
+   "items": [
+    "Enzymes (NSAIDs, anticholinesterases)",
+    "Ion channels directly (local anaesthetics)",
+    "Transporters (SSRIs, digoxin on Na⁺/K⁺-ATPase)",
+    "Physicochemical (antacids, chelators, sugammadex)"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Agonists",
+   "items": [
+    "Affinity: ability to bind",
+    "Efficacy (intrinsic activity): response once bound",
+    "Full agonist; partial agonist (buprenorphine); inverse agonist",
+    "Potency: dose needed (EC₅₀)"
+   ]
+  },
+  {
+   "h": "Antagonists",
+   "items": [
+    "Competitive reversible: parallel right shift, same max (NMBAs, naloxone)",
+    "Non-competitive / irreversible: lowered max (phenoxybenzamine)",
+    "Physiological antagonists act at different receptors"
+   ]
+  },
+  {
+   "h": "Dose–response curves",
+   "items": [
+    "Log dose–response is sigmoid",
+    "Quantal curves: proportion of population responding (ED₅₀, LD₅₀)",
+    "Therapeutic index = LD₅₀ / ED₅₀",
+    "Hill equation describes steepness"
+   ]
+  },
+  {
+   "h": "Receptor changes",
+   "items": [
+    "Tachyphylaxis: rapid loss of response",
+    "Tolerance: slower, needs higher dose",
+    "Up-regulation (after denervation, β-blocker withdrawal)",
+    "Down-regulation (chronic agonist)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Affinity and efficacy are different properties",
+  "Competitive antagonists shift the curve right, same maximum",
+  "G-protein type predicts second messenger",
+  "Therapeutic index measures margin of safety"
+ ],
+ "tips": [
+  "Draw log dose–response curves with competitive and non-competitive antagonists",
+  "Partial agonists can act as antagonists to full agonists",
+  "Sugammadex is a chemical (encapsulating) antagonist",
+  "Know examples of each receptor class"
+ ]
+}

@@ -1925,9 +1925,331 @@
 "C"
 ],
 "PRIM-O2": [
-"PRI"
+"PRI",
+"P"
 ],
 "PRIM-INH": [
-"PRI"
+"PRI",
+"D"
+],
+"PRIM-RESP-MECH": [
+"PRI",
+"P"
+],
+"PRIM-RESP-VQ": [
+"PRI",
+"P"
+],
+"PRIM-RESP-CTRL": [
+"PRI",
+"P"
+],
+"PRIM-RESP-CO2": [
+"PRI",
+"P"
+],
+"PRIM-RESP-PULMCIRC": [
+"PRI",
+"P"
+],
+"PRIM-CVS-CYCLE": [
+"PRI",
+"P"
+],
+"PRIM-CVS-CO": [
+"PRI",
+"P"
+],
+"PRIM-CVS-BP": [
+"PRI",
+"P"
+],
+"PRIM-CVS-MICRO": [
+"PRI",
+"P"
+],
+"PRIM-CVS-CORONARY": [
+"PRI",
+"P"
+],
+"PRIM-NEURO-CBF": [
+"PRI",
+"P"
+],
+"PRIM-NEURO-NERVE": [
+"PRI",
+"P"
+],
+"PRIM-NEURO-PAIN": [
+"PRI",
+"P"
+],
+"PRIM-NEURO-ANS": [
+"PRI",
+"P"
+],
+"PRIM-NEURO-MUSCLE": [
+"PRI",
+"P"
+],
+"PRIM-RENAL": [
+"PRI",
+"P"
+],
+"PRIM-FLUIDS": [
+"PRI",
+"P"
+],
+"PRIM-ACIDBASE": [
+"PRI",
+"P"
+],
+"PRIM-LIVER": [
+"PRI",
+"P"
+],
+"PRIM-GI": [
+"PRI",
+"P"
+],
+"PRIM-ENDO": [
+"PRI",
+"P"
+],
+"PRIM-STRESS": [
+"PRI",
+"P"
+],
+"PRIM-HAEM": [
+"PRI",
+"P"
+],
+"PRIM-TRANSFUSION": [
+"PRI",
+"P"
+],
+"PRIM-IMMUNE": [
+"PRI",
+"P"
+],
+"PRIM-TEMP": [
+"PRI",
+"P"
+],
+"PRIM-PREG": [
+"PRI",
+"P"
+],
+"PRIM-NEONATE": [
+"PRI",
+"P"
+],
+"PRIM-AGEING": [
+"PRI",
+"P"
+],
+"PRIM-OBESITY": [
+"PRI",
+"P"
+],
+"PRIM-ALTITUDE": [
+"PRI",
+"P"
+],
+"PRIM-EXERCISE": [
+"PRI",
+"P"
+],
+"PRIM-PK": [
+"PRI",
+"D"
+],
+"PRIM-PD": [
+"PRI",
+"D"
+],
+"PRIM-DRUGMETAB": [
+"PRI",
+"D"
+],
+"PRIM-IVAGENTS": [
+"PRI",
+"D"
+],
+"PRIM-OPIOIDS": [
+"PRI",
+"D"
+],
+"PRIM-NMBA": [
+"PRI",
+"D"
+],
+"PRIM-LA": [
+"PRI",
+"D"
+],
+"PRIM-ANALG": [
+"PRI",
+"D"
+],
+"PRIM-INOTROPES": [
+"PRI",
+"D"
+],
+"PRIM-ANTIHTN": [
+"PRI",
+"D"
+],
+"PRIM-ANTIARR": [
+"PRI",
+"D"
+],
+"PRIM-ANTICOAG": [
+"PRI",
+"D"
+],
+"PRIM-SEDATIVES": [
+"PRI",
+"D"
+],
+"PRIM-ANTIEMETIC": [
+"PRI",
+"D"
+],
+"PRIM-ANTIMICROB": [
+"PRI",
+"D"
+],
+"PRIM-IVFLUIDS": [
+"PRI",
+"D"
+],
+"PRIM-RESPDRUGS": [
+"PRI",
+"D"
+],
+"PRIM-ENDODRUGS": [
+"PRI",
+"D"
+],
+"PRIM-GASES": [
+"PRI",
+"M"
+],
+"PRIM-FLOW": [
+"PRI",
+"M"
+],
+"PRIM-VAPORISERS": [
+"PRI",
+"M"
+],
+"PRIM-CIRCUITS": [
+"PRI",
+"M"
+],
+"PRIM-VENTILATORS": [
+"PRI",
+"M"
+],
+"PRIM-PRESSURE": [
+"PRI",
+"M"
+],
+"PRIM-OXIMETRY": [
+"PRI",
+"M"
+],
+"PRIM-GASANALYSIS": [
+"PRI",
+"M"
+],
+"PRIM-TEMPMEAS": [
+"PRI",
+"M"
+],
+"PRIM-ELEC": [
+"PRI",
+"M"
+],
+"PRIM-CARDIACOUTPUT": [
+"PRI",
+"M"
+],
+"PRIM-ULTRASOUND": [
+"PRI",
+"M"
+],
+"PRIM-LASERFIRE": [
+"PRI",
+"M"
+],
+"PRIM-DEPTH": [
+"PRI",
+"M"
+],
+"PRIM-POLLUTION": [
+"PRI",
+"M"
+],
+"PRIM-AN-AIRWAY": [
+"PRI",
+"A"
+],
+"PRIM-AN-SPINE": [
+"PRI",
+"A"
+],
+"PRIM-AN-PLEXUS": [
+"PRI",
+"A"
+],
+"PRIM-AN-HEART": [
+"PRI",
+"A"
+],
+"PRIM-AN-NEURO": [
+"PRI",
+"A"
+],
+"PRIM-AN-ABDO": [
+"PRI",
+"A"
+],
+"PRIM-ST-DESC": [
+"PRI",
+"S"
+],
+"PRIM-ST-TESTS": [
+"PRI",
+"S"
+],
+"PRIM-ST-EBM": [
+"PRI",
+"S"
+],
+"PRIM-CVS-ECG": [
+"PRI",
+"P"
+],
+"PRIM-MACHINE": [
+"PRI",
+"M"
+],
+"PRIM-O2DELIVERY": [
+"PRI",
+"M"
+],
+"PRIM-AIRWAYEQUIP": [
+"PRI",
+"M"
+],
+"PRIM-DIURETICS": [
+"PRI",
+"D"
+],
+"PRIM-CHEM": [
+"PRI",
+"D"
 ]
 }

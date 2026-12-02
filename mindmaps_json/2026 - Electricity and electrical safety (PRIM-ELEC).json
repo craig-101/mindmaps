@@ -1,0 +1,104 @@
+{
+ "title": "Electricity and electrical safety",
+ "tagline": "Basic electricity, shocks, safety classes, diathermy and defibrillation",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Electricity and",
+  "safety"
+ ],
+ "leftHeading": "Basics and safety",
+ "rightHeading": "Diathermy and defibrillation",
+ "left": [
+  {
+   "h": "Basics",
+   "items": [
+    "Ohm's law: V = IR",
+    "Impedance: opposition to AC; capacitors pass high-frequency current",
+    "Power = VI = I²R",
+    "UK mains: 230 V, 50 Hz"
+   ]
+  },
+  {
+   "h": "Effects of current (hand to hand, 50 Hz)",
+   "items": [
+    "1 mA: tingle; 5 mA: pain",
+    "15 mA: tetany ('can't let go')",
+    "50 mA: respiratory muscle paralysis",
+    "100 mA: VF",
+    "Microshock: ≈ 100 µA direct to the heart (via catheters) can cause VF"
+   ]
+  },
+  {
+   "h": "Protection classes",
+   "items": [
+    "Class I: earthed casing, fuses",
+    "Class II: double insulated",
+    "Class III: safety extra-low voltage (< 24 V)"
+   ]
+  },
+  {
+   "h": "Equipment types",
+   "items": [
+    "B: body; BF: floating (isolated) patient part; CF: cardiac",
+    "CF leakage < 10 µA (normal); BF < 100 µA"
+   ]
+  },
+  {
+   "h": "Other safety measures",
+   "items": [
+    "Isolating transformer; equipotential earthing",
+    "Residual current device (circuit breaker)",
+    "Line isolation monitor"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Diathermy",
+   "items": [
+    "High-frequency current (≈ 0.5–1 MHz): no stimulation of nerves or muscle",
+    "Heat from high current density at a small electrode",
+    "Monopolar: return plate (large area, good contact)",
+    "Bipolar: current only between forceps tips: safer with pacemakers",
+    "Cutting (continuous) vs coagulation (pulsed) waveforms"
+   ]
+  },
+  {
+   "h": "Burns and hazards",
+   "items": [
+    "Poor plate contact: burns at plate",
+    "Alternative earth paths (ECG electrodes, metal)",
+    "Pacemaker interference; fires with alcohol prep"
+   ]
+  },
+  {
+   "h": "Defibrillation",
+   "items": [
+    "Capacitor stores charge: E = ½CV²",
+    "Inductor shapes and prolongs the pulse",
+    "Biphasic: lower energy, more effective",
+    "Transthoracic impedance ≈ 50–150 Ω; pads lower it"
+   ]
+  },
+  {
+   "h": "Pacing",
+   "items": [
+    "Temporary: transvenous, transcutaneous",
+    "Generic pacemaker code (e.g. DDD)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Microshock: 100 µA at the heart can cause VF",
+  "Class I earthed, II double insulated, III low voltage",
+  "CF equipment has the lowest leakage limit",
+  "Diathermy uses high frequency to avoid stimulating tissue"
+ ],
+ "tips": [
+  "Know the current thresholds and effects",
+  "Bipolar diathermy is safer with implanted devices",
+  "Defibrillator energy E = ½CV²",
+  "Diathermy plate over well-perfused muscle, away from metal"
+ ]
+}

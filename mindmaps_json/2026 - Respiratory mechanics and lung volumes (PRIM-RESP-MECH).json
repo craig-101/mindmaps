@@ -1,0 +1,100 @@
+{
+ "title": "Respiratory mechanics and lung volumes",
+ "tagline": "Lung volumes, compliance, resistance, work of breathing and closing capacity",
+ "citation": "Primary FRCA syllabus summary. Not derived from a single article.",
+ "source": "Primary FRCA summary",
+ "centre": [
+  "Respiratory",
+  "mechanics"
+ ],
+ "leftHeading": "Volumes and compliance",
+ "rightHeading": "Resistance and work",
+ "left": [
+  {
+   "h": "Lung volumes (70 kg adult)",
+   "items": [
+    "Tidal volume ≈ 500 ml (7 ml/kg)",
+    "FRC ≈ 2.5–3 L = ERV + RV",
+    "Residual volume ≈ 1.2 L; vital capacity ≈ 4.5 L; TLC ≈ 6 L",
+    "FRC falls ≈ 20% supine and further under GA",
+    "FRC measured by helium dilution, N₂ washout or body plethysmography (spirometry cannot measure RV)"
+   ]
+  },
+  {
+   "h": "Compliance",
+   "items": [
+    "C = ΔV / ΔP; lung ≈ chest wall ≈ 200 ml/cmH₂O; total ≈ 100",
+    "Static: measured with no flow (plateau); dynamic includes resistance",
+    "↓ by fibrosis, oedema, ARDS, extremes of lung volume",
+    "↑ by emphysema and age",
+    "Specific compliance = C / FRC (corrects for lung size)"
+   ]
+  },
+  {
+   "h": "Surfactant and surface tension",
+   "items": [
+    "Laplace: P = 2T / r",
+    "Surfactant (DPPC) from type II pneumocytes lowers T more in small alveoli",
+    "Stabilises alveoli, ↑ compliance, reduces hysteresis, keeps alveoli dry",
+    "Deficiency: neonatal RDS"
+   ]
+  },
+  {
+   "h": "Pressure–volume curve",
+   "items": [
+    "Hysteresis: inflation and deflation limbs differ",
+    "Steepest (most compliant) in the mid-range near FRC",
+    "Lower inflection point: recruitment; upper: over-distension"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Airway resistance",
+   "items": [
+    "Normal ≈ 1–2 cmH₂O/L/s; mostly in medium-sized bronchi",
+    "Laminar flow: R proportional to 1/r⁴ (Hagen–Poiseuille)",
+    "↑ at low lung volume (airways narrower)",
+    "Measured by body plethysmography"
+   ]
+  },
+  {
+   "h": "Work of breathing",
+   "items": [
+    "Elastic work (stored, recovered in expiration) + resistive work",
+    "Rapid shallow breathing ↑ resistive work; slow deep ↑ elastic work",
+    "Normal rate minimises total work",
+    "O₂ cost of breathing < 5% of VO₂ at rest; up to 30% in disease"
+   ]
+  },
+  {
+   "h": "Closing capacity",
+   "items": [
+    "Volume at which small airways begin to close",
+    "Rises with age: exceeds FRC supine at ≈ 44 y, standing at ≈ 66 y",
+    "CC > FRC → airway closure in tidal breathing → shunt, hypoxaemia",
+    "Measured by single-breath N₂ washout (phase IV)"
+   ]
+  },
+  {
+   "h": "Spirometry",
+   "items": [
+    "FEV₁/FVC < 0.7 = obstruction; reduced FVC with normal ratio = restriction",
+    "Flow–volume loops: fixed vs variable upper-airway obstruction",
+    "PEFR is effort-dependent; later expiration effort-independent"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "FRC is the oxygen store and falls under anaesthesia",
+  "Compliance = ΔV/ΔP; resistance proportional to 1/r⁴ for laminar flow",
+  "Surfactant stabilises small alveoli by lowering surface tension",
+  "Closing capacity rises with age and can exceed FRC"
+ ],
+ "tips": [
+  "Draw and label a spirometer trace: a classic viva opener",
+  "Know which volumes cannot be measured by simple spirometry (RV, FRC, TLC)",
+  "PEEP restores FRC and moves ventilation onto the steep part of the P–V curve",
+  "Time constant τ = R × C: slow units fill and empty slowly"
+ ]
+}
