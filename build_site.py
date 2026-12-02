@@ -216,6 +216,7 @@ section.sec{margin-bottom:2.6rem}
 .rel ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem}
 .rel a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 .rel a:hover{border-color:var(--teal);box-shadow:0 6px 16px rgba(20,33,61,.08)}.rel b{display:block;font-weight:650;line-height:1.3;font-size:.93rem}
+.rdg img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:6px;margin-bottom:.5rem}
 .rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
 .page.wide{max-width:1320px}
 .intro a{color:var(--ink);font-weight:600}
@@ -626,6 +627,33 @@ def related(maps, k=5):
     return out
 
 
+def related_diagrams(maps, items, k=4):
+    """Diagrams whose titles best match each map's content (TF-IDF over the maps). Returns {slug: [(id, title), ...]}."""
+    import math
+    bags = [terms(m["data"]) for m in maps]
+    df = {}
+    for b in bags:
+        for t in b:
+            df[t] = df.get(t, 0) + 1
+    n = len(maps)
+
+    def vec(b):
+        v = {t: (1 + math.log(w)) * math.log(n / df[t]) for t, w in b.items() if t in df and df[t] < n * 0.25}
+        norm = math.sqrt(sum(x * x for x in v.values())) or 1
+        return {t: x / norm for t, x in v.items()}
+    generic = {"acid", "synthesi", "curve", "normal", "structure", "classification", "mechanism", "phase", "change"}
+    dvecs = [vec(terms({"title": t})) for _i, t, _c in items]
+    out = {}
+    for m, b in zip(maps, bags):
+        v = vec(b)
+        # need two shared terms, at least one specific, so generic words ("acid synthesis") can't make a match
+        sc = sorted(((sum(x * d.get(t, 0) for t, x in v.items()), j) for j, d in enumerate(dvecs)
+                     if sum(1 for t in d if t in v) >= 2 and any(t in v for t in d if t not in generic)), reverse=True)[:k]
+        best = sc[0][0] if sc else 0
+        out[m["slug"]] = [(items[j][0], items[j][1]) for s, j in sc if s >= 0.1 and s >= 0.4 * best]
+    return out
+
+
 def ordered(maps):
     """Maps in the same order as the master page (section, sub-section, title)."""
     sidx = {c: i for i, (c, *_rest) in enumerate(SECTIONS)}
@@ -647,6 +675,7 @@ def build_map_pages(maps):
     secinfo["OT"] = ("Other", {}, "s-other")
     seq, keep = ordered(maps), set()
     rel = related(seq)
+    rdg = related_diagrams(seq, json.load(open(os.path.join(ROOT, "site_diagrams.json"))))
     for i, m in enumerate(seq):
         d = m["data"]
         sname, subs, sid = secinfo.get(m["sec"], secinfo["OT"])
@@ -669,6 +698,10 @@ def build_map_pages(maps):
             rl = ('<section class="rel"><h2>Related mindmaps</h2><ul>' + "".join(
                 f'<li><a href="{r["slug"]}.html"><b>{e(r["title"])}</b> <small>{e(secinfo.get(r["sec"], secinfo["OT"])[0])}</small></a></li>'
                 for r in rel[m["slug"]]) + "</ul></section>")
+        if rdg.get(m["slug"]):
+            rl = ('<section class="rel rdg"><h2>Related diagrams</h2><ul>' + "".join(
+                f'<li><a href="../diagrams.html#d-{i}"><img src="../diagrams/{i}.png" alt="" loading="lazy" decoding="async">'
+                f'<b>{e(t)}</b></a></li>' for i, t in rdg[m["slug"]]) + "</ul></section>") + rl
         centre = d.get("centre", [m["title"], ""])
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
                     "../", f"m/{m['slug']}.html") + f"""
@@ -727,7 +760,8 @@ lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.querySelector
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null});
-filt()})();
+filt();
+const h=decodeURIComponent(location.hash.slice(1)),hf=h&&document.getElementById(h);if(hf&&hf.classList.contains('dg')){hf.scrollIntoView({block:'center'});show(hf)}})();
 """
 
 
@@ -757,7 +791,7 @@ def build_diagrams_page():
     chips = "".join(f'<button type="button" data-c="{e(c)}" aria-pressed="{str(c == "All").lower()}">{e(c)}'
                     f'{"" if c == "All" else f" <span>{sum(1 for x in items if x[2] == c)}</span>"}</button>' for c in cats)
     figs = "".join(
-        f'<figure class="dg" data-id="{i}" data-c="{e(c)}" data-t="{e(t)}" data-q="{e((t + " " + c).lower())}">'
+        f'<figure class="dg" id="d-{i}" data-id="{i}" data-c="{e(c)}" data-t="{e(t)}" data-q="{e((t + " " + c).lower())}">'
         f'<a href="diagrams/{i}.png"><img src="diagrams/{i}.png" alt="{e(t)}" loading="lazy" decoding="async"></a>'
         f'<figcaption>{e(t)} <small>{e(c)}</small></figcaption></figure>'
         for i, t, c in sorted(items, key=lambda x: (x[2], x[1].lower())))
