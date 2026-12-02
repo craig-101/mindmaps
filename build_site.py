@@ -82,6 +82,12 @@ LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role
 <circle cx="60" cy="60" r="29" fill="#14213d" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
 <path d="M39 69 H46 L49.5 52.5 Q50.5 50.5 52.5 50.4 L66 48.8 Q68.3 48.6 68.8 51 L71 69 H81" fill="none" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>"""
+HERO_LOGO = (LOGO_SVG.replace('<svg ','<svg class="logo" ',1)
+  .replace('<g fill="none"','<g class="br" fill="none"',1)
+  .replace('<g stroke-width="2.5">','<g class="bx" stroke-width="2.5">',1)
+  .replace('<path d="M39 69','<path class="capno" pathLength="1" d="M39 69',1))
+HERO_LOGO = HERO_LOGO.replace('<path d=','<path pathLength="1" d=')  # branch paths
+
 
 KOFI_CUP = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 5h13a1 1 0 0 1 1 1v1h1.5A3.5 3.5 0 0 1 23 10.5v.5a4 4 0 0 1-4 4h-1.1A6 6 0 0 1 12 19H9a6 6 0 0 1-6-6V6a1 1 0 0 1 1-1Zm14 4v4h1a2 2 0 0 0 2-2v-.5A1.5 1.5 0 0 0 19.5 9H18Zm-7.6.6c-.9-.9-2.4-.9-3.2 0-.9.9-.9 2.3 0 3.2l3.3 3.2 3.3-3.2c.9-.9.9-2.3 0-3.2-.9-.9-2.3-.9-3.2 0l-.1.1-.1-.1Z"/></svg>'
 
@@ -112,9 +118,17 @@ a{color:inherit}
 background:radial-gradient(circle at 15% 20%,rgba(42,157,143,.10),transparent 40%),radial-gradient(circle at 85% 80%,rgba(196,86,43,.10),transparent 42%),
 radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
 .hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3rem 1.5rem 2rem;max-width:760px;margin:0 auto}
-.hero .logo{width:150px;height:150px;filter:drop-shadow(0 10px 20px rgba(20,33,61,.15));animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){.hero .logo{animation:none}.btn:hover{transform:none}}
+.hero .logo{width:150px;height:150px;filter:drop-shadow(0 10px 20px rgba(20,33,61,.15));overflow:visible}
+@media (prefers-reduced-motion:no-preference){
+.hero .logo .br path{stroke-dasharray:1;stroke-dashoffset:1;animation:lgdraw .7s ease-out .2s forwards}
+.hero .logo .bx rect{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4);animation:lgpop .4s ease-out forwards}
+.hero .logo .bx rect:nth-child(1){animation-delay:.8s}.hero .logo .bx rect:nth-child(2){animation-delay:.9s}.hero .logo .bx rect:nth-child(3){animation-delay:1s}
+.hero .logo .bx rect:nth-child(4){animation-delay:.85s}.hero .logo .bx rect:nth-child(5){animation-delay:.95s}.hero .logo .bx rect:nth-child(6){animation-delay:1.05s}
+.hero .logo .capno{stroke-dasharray:1;stroke-dashoffset:1;animation:lgcapno 4s linear 1.2s infinite backwards}
+}
+@keyframes lgdraw{to{stroke-dashoffset:0}}@keyframes lgpop{to{opacity:1;transform:scale(1)}}
+@keyframes lgcapno{0%{stroke-dashoffset:1;opacity:1}60%{stroke-dashoffset:0}90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}}
 .hero h1{font-family:var(--serif);font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;margin:1.4rem 0 .4rem;letter-spacing:-.5px}
 .hero h1 em{font-style:italic;font-weight:400;color:var(--accent);font-size:.62em;display:block;margin:.25rem 0}
 .lede{font-size:1.2rem;color:var(--muted);max-width:560px;margin:.8rem auto 2rem}
@@ -817,7 +831,7 @@ def build_links_page():
 def build_landing(n_maps, n_secs, years):
     return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.") + f"""
 <body class="landing">{THEME_BTN}<main class="hero">
-<img class="logo" src="assets/logo.svg" alt="{SITE_TITLE} logo">
+{HERO_LOGO}
 <h1>Mindmaps <em>for the</em> FRCA</h1>
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
