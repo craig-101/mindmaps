@@ -453,6 +453,107 @@ def autonomic():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------ liver sinusoid
+def liver_sinusoid():
+    W, H = 1600, 1080
+
+    def lab(x, y, name, contents, target, colour, below=True):
+        """Name + coloured lines; leader leaves from under the text (labels above) or above it (labels below)."""
+        lines = [name] + [(c, {"size": 17, "weight": "600", "fill": colour}) for c in contents]
+        t = text(x, y, lines, size=21, lh=21)
+        sy = y + 21 * len(contents) + 10 if below else y - 24
+        return t + "\n" + arrow(x + 30, sy, target[0], target[1])
+    o = [title(W, "THE LIVER SINUSOID AND ACINUS", "Blood flows from the portal triad to the central vein; bile flows the opposite way")]
+    o.append('<defs><linearGradient id="o2g" x1="0" x2="1" y1="0" y2="0">'
+             '<stop offset="0" stop-color="#f9a8a8"/><stop offset="1" stop-color="#c7b8f5"/></linearGradient></defs>')
+    X1, X2 = 320, 1280                      # sinusoid extent
+    ST, SB = 420, 510                       # sinusoid lumen top / bottom
+    # space of Disse
+    o.append(rect(X1, ST - 28, X2 - X1, 28, fill="#fef3c7", stroke="none", sw=0))
+    o.append(rect(X1, SB, X2 - X1, 28, fill="#fef3c7", stroke="none", sw=0))
+    # lumen with O2 gradient
+    o.append(rect(X1, ST, X2 - X1, SB - ST, fill="url(#o2g)", stroke="none", sw=0))
+    # fenestrated endothelium (gaps)
+    for y in (ST, SB):
+        o.append(line(X1, y, X2, y, col=PURPLE, w=5, dash="34 10", cap="butt"))
+    # hepatocyte plates: two rows each side, bile canaliculus between rows
+    n = 9
+    cw = (X2 - X1) / n
+    bile = []
+    for top, rows in ((True, (ST - 28 - 80, ST - 28 - 162)), (False, (SB + 28, SB + 28 + 82))):
+        for r, y in enumerate(rows):
+            for k in range(n):
+                x = X1 + k * cw
+                o.append(rect(x + 2, y, cw - 4, 80, fill="#fde2c8", stroke="#9a5b2c", sw=2, rx=8))
+                o.append(circle(x + cw / 2, y + 40, 13, fill="#c08457", stroke="#7c3f14", sw=1.5))
+        # microvilli into Disse
+        edge = ST - 28 if top else SB + 28
+        for k in range(n * 6):
+            x = X1 + 8 + k * cw / 6
+            o.append(line(x, edge, x, edge + (10 if top else -10), col="#9a5b2c", w=1.6))
+        cy = (rows[0] + rows[1] + 80) / 2 if top else rows[1] - 1
+        cy = ST - 28 - 81 if top else SB + 28 + 81
+        bd = "M%d,%d L%d,%d C%d,%d 262,%d 252,%d" % (X2, cy, X1, cy, X1 - 30, cy, cy, 515 if top else 557)
+        bile.append(pathd(bd, GREEN, 5, marker="ars"))
+    # Kupffer cells (in lumen, on the wall) and stellate cells (in Disse)
+    for cx, cy in ((560, SB - 16), (1030, ST + 16)):
+        o.append(ellipse(cx, cy, 46, 16, fill="#a78bfa", stroke="#4c1d95", sw=2))
+        o.append(circle(cx - 12, cy, 6, fill="#4c1d95", stroke="none", sw=0))
+    for cx, cy in ((800, ST - 14), (1150, SB + 14)):
+        o.append(ellipse(cx, cy, 40, 11, fill="#facc15", stroke="#854d0e", sw=2))
+        for d in (-18, -4, 10):
+            o.append(circle(cx + d, cy, 3.5, fill="#fff", stroke="#854d0e", sw=1))
+    # red cells and flow arrow
+    for k, (dx, dy) in enumerate(((380, 445), (450, 482), (660, 440), (740, 480), (880, 450), (1110, 485), (1200, 440))):
+        o.append(ellipse(dx, dy, 13, 7, fill="#dc2626", stroke="#7f1d1d", sw=1))
+    o.append(line(600, 465, 960, 465, col="#111", w=5, marker="ars"))
+    o.append(text(780, 455, "BLOOD", size=18, anchor="middle"))
+
+    # portal triad
+    o.append(ellipse(190, 465, 120, 150, fill="#e5e7eb", stroke="#6b7280", sw=2))
+    o.append(circle(190, 430, 50, fill="#a5b4fc", stroke="#1e3a8a", sw=3))
+    o.append(text(190, 437, "PV", size=22, anchor="middle"))
+    o.append(circle(140, 535, 24, fill="#f87171", stroke="#7f1d1d", sw=3))
+    o.append(text(140, 541, "HA", size=16, anchor="middle"))
+    o.append(circle(240, 535, 22, fill="#86efac", stroke="#166534", sw=3))
+    o.append(text(240, 541, "BD", size=16, anchor="middle"))
+    o.append(pathd("M238,425 C280,430 300,455 320,455", "#1e3a8a", 8))
+    o.append(pathd("M160,530 C230,500 280,480 320,475", "#b91c1c", 5))
+    o += bile
+    o.append(text(190, 655, "PORTAL TRIAD", size=20, anchor="middle"))
+    o.append(note(190, 680, ["Portal vein ≈ 75% of flow", "Hepatic artery ≈ 25%", "Each gives ≈ half the O₂"],
+                  size=15, anchor="middle"))
+    # central vein
+    o.append(circle(1400, 465, 82, fill="#c7d2fe", stroke="#312e81", sw=3))
+    o.append(text(1400, 458, "CENTRAL", size=18, anchor="middle"))
+    o.append(text(1400, 480, "VEIN", size=18, anchor="middle"))
+    o.append(line(X2, 465, 1318, 465, col="#312e81", w=8))
+    o.append(note(1400, 580, ["Terminal hepatic venule", "→ hepatic veins → IVC"], size=15, anchor="middle"))
+
+    # labels above
+    o.append(lab(340, 135, "Hepatocyte plates", ["One to two cells thick"], (420, 250), "#9a5b2c"))
+    o.append(lab(680, 135, "Bile canaliculus", ["Between hepatocytes; bile", "flows towards the bile duct"], (640, ST - 113), GREEN))
+    o.append(lab(1080, 135, "Space of Disse", ["Plasma meets hepatocyte", "microvilli: exchange site"], (920, ST - 12), "#a16207"))
+    # labels below
+    o.append(lab(440, 740, "Kupffer cell", ["Resident macrophage:", "clears gut bacteria, endotoxin"], (545, SB - 10), PURPLE, below=False))
+    o.append(lab(790, 740, "Fenestrated endothelium", ["No basement membrane:", "plasma reaches hepatocytes"], (870, SB + 2), PURPLE, below=False))
+    o.append(lab(1130, 740, "Stellate (Ito) cell", ["Stores vitamin A;", "drives fibrosis"], (1150, SB + 24), "#a16207", below=False))
+
+    # acinar zones
+    zy = 860
+    zones = (("ZONE 1 · periportal", "#fca5a5", ["Highest O₂ and nutrients", "Gluconeogenesis, β-oxidation,", "urea cycle, bile acid uptake"]),
+             ("ZONE 2 · midzonal", "#f5c4d8", ["Intermediate", "Yellow fever damage"]),
+             ("ZONE 3 · centrilobular", "#c4b5fd", ["Lowest O₂; most CYP450", "Glycolysis, lipogenesis", "Damaged first by hypoxia,", "paracetamol, halothane hepatitis"]))
+    zw = (X2 - X1) / 3
+    for k, (nm, col, lines) in enumerate(zones):
+        x = X1 + k * zw
+        o.append(rect(x + 3, zy, zw - 6, 44, fill=col, stroke="#111", sw=2, rx=8))
+        o.append(text(x + zw / 2, zy + 29, nm, size=19, anchor="middle"))
+        o.append(note(x + zw / 2, zy + 76, lines, size=16, anchor="middle", col="#333"))
+    o.append(text(X1 - 20, zy + 29, "Acinus", size=19, anchor="end"))
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "skull_base": skull_base,
     "larynx": larynx,
@@ -460,4 +561,5 @@ DIAGRAMS = {
     "intercostal_space": intercostal,
     "femoral_triangle": femoral_triangle,
     "autonomic_pathways": autonomic,
+    "liver_sinusoid": liver_sinusoid,
 }
