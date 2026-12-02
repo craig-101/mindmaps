@@ -74,7 +74,8 @@ section.sec{margin-bottom:2.6rem}
 .card a.map{padding-right:1.9rem;text-decoration:none;font-weight:650;line-height:1.3;display:block}
 .card a.map::after{content:"";position:absolute;inset:0}
 .card .tag{display:block;color:var(--muted);font-size:.86rem;margin-top:.3rem;line-height:1.35}
-.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
+.card .meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem .7rem;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
+.card .meta .links{margin-left:auto}
 .card .meta>span:first-child{white-space:nowrap}.card .links a{white-space:nowrap}
 .card .links{position:relative;z-index:1;display:flex;align-items:center;gap:.7rem}
 .card .links a{color:var(--muted);text-decoration:none;border-bottom:1px dotted}.card .links a:hover{color:var(--accent)}
@@ -82,6 +83,9 @@ section.sec{margin-bottom:2.6rem}
 .card .rv{position:absolute;top:.65rem;right:.65rem;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--ring);background:var(--card);color:transparent;cursor:pointer;padding:0}
 .card .rv:hover{border-color:var(--teal);color:var(--teal)}.card .rv:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .card.done .rv{background:var(--teal);border-color:var(--teal);color:#fff}
+.card .pk{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--muted);white-space:nowrap}
+.card .pk input{width:15px;height:15px;margin:0;border-radius:3px;accent-color:var(--accent);cursor:pointer}
+.card .pk:hover{color:var(--accent)}.card.pick{outline:2px dashed var(--accent);outline-offset:2px}.card.pick .pk{color:var(--accent);font-weight:600}
 .card.done{background:var(--donebg)}.card.done a.map{color:var(--doneink)}
 .sec .rvn{color:var(--teal);font-size:.85rem;font-weight:600;white-space:nowrap;margin-left:auto}.sec .rvn:not([hidden])+.count{margin-left:0}
 .prog{margin:1rem 0 0;max-width:640px}.prog .pt{display:flex;align-items:center;gap:.4rem;font-size:.93rem;color:var(--muted)}.prog b{color:var(--teal);font-size:1.05rem}

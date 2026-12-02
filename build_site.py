@@ -170,7 +170,8 @@ section.sec{margin-bottom:2.6rem}
 .card a.map{padding-right:1.9rem;text-decoration:none;font-weight:650;line-height:1.3;display:block}
 .card a.map::after{content:"";position:absolute;inset:0}
 .card .tag{display:block;color:var(--muted);font-size:.86rem;margin-top:.3rem;line-height:1.35}
-.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
+.card .meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem .7rem;margin-top:.55rem;font-size:.78rem;color:var(--muted)}
+.card .meta .links{margin-left:auto}
 .card .meta>span:first-child{white-space:nowrap}.card .links a{white-space:nowrap}
 .card .links{position:relative;z-index:1;display:flex;align-items:center;gap:.7rem}
 .card .links a{color:var(--muted);text-decoration:none;border-bottom:1px dotted}.card .links a:hover{color:var(--accent)}
@@ -178,6 +179,9 @@ section.sec{margin-bottom:2.6rem}
 .card .rv{position:absolute;top:.65rem;right:.65rem;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--ring);background:var(--card);color:transparent;cursor:pointer;padding:0}
 .card .rv:hover{border-color:var(--teal);color:var(--teal)}.card .rv:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .card.done .rv{background:var(--teal);border-color:var(--teal);color:#fff}
+.card .pk{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--muted);white-space:nowrap}
+.card .pk input{width:15px;height:15px;margin:0;border-radius:3px;accent-color:var(--accent);cursor:pointer}
+.card .pk:hover{color:var(--accent)}.card.pick{outline:2px dashed var(--accent);outline-offset:2px}.card.pick .pk{color:var(--accent);font-weight:600}
 .card.done{background:var(--donebg)}.card.done a.map{color:var(--doneink)}
 .sec .rvn{color:var(--teal);font-size:.85rem;font-weight:600;white-space:nowrap;margin-left:auto}.sec .rvn:not([hidden])+.count{margin-left:0}
 .prog{margin:1rem 0 0;max-width:640px}.prog .pt{display:flex;align-items:center;gap:.4rem;font-size:.93rem;color:var(--muted)}.prog b{color:var(--teal);font-size:1.05rem}
@@ -470,6 +474,7 @@ def card(m):
             f'<a class="map" href="m/{m["slug"]}.html">'
             f'{e(m["title"])}</a> <span class="tag">{e(m["tagline"])}</span> '
             f'<div class="meta"><span>{e(m["source"])} · {m["year"]}</span><span class="links">'
+            f'<label class="pk" title="Select for download"><input type="checkbox" aria-label="Select {e(m["title"])} for download"><span>Select</span></label>'
             f'<a href="maps/{m["slug"]}.pdf" target="_blank" rel="noopener" title="Open the A4 PDF">PDF</a>{src}'
             f'<a class="rep" href="{e(report_href(m))}" title="Report an issue with this map" aria-label="Report an issue with {e(m["title"])}">{MAIL_ICON}</a>'
             f'</span></div></li>')
@@ -569,7 +574,7 @@ def build_maps_page(maps):
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -577,7 +582,10 @@ def build_maps_page(maps):
 <div class="mm-hint">Click a branch to expand · drag to pan · pinch or ⌘/Ctrl + scroll to zoom</div>
 <div class="mm-ctrl"><button data-act="expand">Expand all</button><button data-act="collapse">Collapse all</button><button data-act="fit">Fit</button><button data-act="out" aria-label="Zoom out">−</button><button data-act="in" aria-label="Zoom in">+</button></div></div>
 <script type="application/json" id="mmdata">{mmjson}</script>
-<script>{JS}</script>{THEME_JS}<script src="assets/mindmap.js"></script></body></html>"""
+<div id="selbar" hidden role="region" aria-label="Selected mindmaps"><b id="seln">0 selected</b>
+<button type="button" id="selall">Select all shown</button><button type="button" id="selclr">Clear</button>
+<button type="button" class="pri" id="selone">Download as one PDF</button><button type="button" id="selzip">Download ZIP</button></div>
+<script>{JS}</script><script>{ZIP_JS}</script><script>{MAPSEL_JS}</script>{THEME_JS}<script src="assets/mindmap.js"></script></body></html>"""
     return page, sum(1 for s in secs if any(m["sec"] == s[0] for m in maps))
 
 
@@ -771,6 +779,45 @@ if(!pv.classList.contains('on')){place();pv.classList.add('on')}});a.addEventLis
 addEventListener('scroll',()=>{clearTimeout(t);pv.classList.remove('on')},{passive:true});
 lb.querySelector('.x').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()})})()</script>"""
 
+MAPSEL_JS = r"""
+(()=>{const SK='frca-dl-sel',cards=[...document.querySelectorAll('.card')],bar=document.getElementById('selbar'),seln=document.getElementById('seln');
+let sel=new Set();try{sel=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}
+const chosen=()=>cards.filter(c=>sel.has(c.dataset.s));
+function sync(){cards.forEach(c=>{const on=sel.has(c.dataset.s);c.querySelector('.pk input').checked=on;c.classList.toggle('pick',on)});
+ const n=chosen().length;bar.hidden=!n;seln.textContent=n+(n===1?' map selected':' maps selected');try{localStorage.setItem(SK,JSON.stringify([...sel]))}catch(_){}}
+cards.forEach(c=>c.querySelector('.pk input').addEventListener('change',ev=>{ev.target.checked?sel.add(c.dataset.s):sel.delete(c.dataset.s);sync()}));
+document.getElementById('selall').addEventListener('click',()=>{cards.filter(c=>!c.classList.contains('hidden')&&c.offsetParent!==null).forEach(c=>sel.add(c.dataset.s));sync()});
+document.getElementById('selclr').addEventListener('click',()=>{sel.clear();sync()});
+async function grab(b,c){const out=[];let k=0;for(const x of c){b.textContent='Fetching '+(++k)+' of '+c.length+'…';
+ const r=await fetch('maps/'+x.dataset.s+'.pdf');if(!r.ok)throw new Error('could not fetch '+x.dataset.s);out.push({s:x.dataset.s,data:new Uint8Array(await r.arrayBuffer())})}return out}
+function save(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+function run(id,fn){document.getElementById(id).addEventListener('click',async ev=>{const b=ev.currentTarget,c=chosen();if(!c.length)return;const lab=b.textContent;
+ bar.querySelectorAll('button').forEach(x=>x.disabled=true);try{await fn(b,c)}catch(err){alert('Sorry, the download failed: '+err.message)}
+ finally{bar.querySelectorAll('button').forEach(x=>x.disabled=false);b.textContent=lab}})}
+run('selzip',async(b,c)=>{const f=await grab(b,c);b.textContent='Zipping…';
+ save(frcaZip(f.map((x,i)=>({name:String(i+1).padStart(3,'0')+'-'+x.s+'.pdf',data:x.data}))),'frca-mindmaps-'+c.length+'.zip');if(window.gcEvent)gcEvent('maps/zip-selected','Selected maps ZIP')});
+let libP=null;const lib=()=>libP||(libP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='assets/pdf-lib.min.js';s.onload=()=>ok(window.PDFLib);s.onerror=()=>{libP=null;no(new Error('could not load the PDF tool'))};document.head.appendChild(s)}));
+run('selone',async(b,c)=>{b.textContent='Loading…';const L=await lib(),f=await grab(b,c),doc=await L.PDFDocument.create();let k=0;
+ for(const x of f){b.textContent='Combining '+(++k)+' of '+f.length+'…';const d=await L.PDFDocument.load(x.data,{ignoreEncryption:true});
+  (await doc.copyPages(d,d.getPageIndices())).forEach(p=>doc.addPage(p))}
+ doc.setTitle('Mindmaps for the FRCA: '+c.length+' maps');b.textContent='Saving…';
+ save(new Blob([await doc.save()],{type:'application/pdf'}),'frca-mindmaps-'+c.length+'.pdf');if(window.gcEvent)gcEvent('maps/pdf-selected','Selected maps combined PDF')});
+sync();window.addEventListener('pageshow',()=>{try{sel=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(_){}sync()})})();
+"""
+
+
+ZIP_JS = r"""
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(b){let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function frcaZip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+ for(const f of files){const nm=enc.encode(f.name),d=f.data,c=crc32(d),h=new DataView(new ArrayBuffer(30));
+  h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(8,0,true);h.setUint32(14,c,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
+  parts.push(h,nm,d);const g=new DataView(new ArrayBuffer(46));g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint32(16,c,true);
+  g.setUint32(20,d.length,true);g.setUint32(24,d.length,true);g.setUint16(28,nm.length,true);g.setUint32(42,off,true);cen.push(g,nm);off+=30+nm.length+d.length}
+ let cl=0;cen.forEach(x=>cl+=x.byteLength);const z=new DataView(new ArrayBuffer(22));z.setUint32(0,0x06054b50,true);z.setUint16(8,files.length,true);z.setUint16(10,files.length,true);
+ z.setUint32(12,cl,true);z.setUint32(16,off,true);return new Blob([...parts,...cen,z],{type:'application/zip'})}
+"""
+
 DIAG_JS = r"""
 (()=>{const figs=[...document.querySelectorAll('.dg')],q=document.getElementById('dq'),chips=[...document.querySelectorAll('.chips button')],cnt=document.getElementById('dcount');
 let cat='All';
@@ -796,18 +843,9 @@ function sync(){figs.forEach(f=>{const on=sel.has(f.dataset.id);f.querySelector(
 figs.forEach(f=>f.querySelector('.pick input').addEventListener('change',ev=>{ev.target.checked?sel.add(f.dataset.id):sel.delete(f.dataset.id);sync()}));
 document.getElementById('selall').addEventListener('click',()=>{vis().forEach(f=>sel.add(f.dataset.id));sync()});
 document.getElementById('selclr').addEventListener('click',()=>{sel.clear();sync()});
-const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
-function crc32(b){let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
-function zip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
- for(const f of files){const nm=enc.encode(f.name),d=f.data,c=crc32(d),h=new DataView(new ArrayBuffer(30));
-  h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(8,0,true);h.setUint32(14,c,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
-  parts.push(h,nm,d);const g=new DataView(new ArrayBuffer(46));g.setUint32(0,0x02014b50,true);g.setUint16(4,20,true);g.setUint16(6,20,true);g.setUint32(16,c,true);
-  g.setUint32(20,d.length,true);g.setUint32(24,d.length,true);g.setUint16(28,nm.length,true);g.setUint32(42,off,true);cen.push(g,nm);off+=30+nm.length+d.length}
- let cl=0;cen.forEach(x=>cl+=x.byteLength);const z=new DataView(new ArrayBuffer(22));z.setUint32(0,0x06054b50,true);z.setUint16(8,files.length,true);z.setUint16(10,files.length,true);
- z.setUint32(12,cl,true);z.setUint32(16,off,true);return new Blob([...parts,...cen,z],{type:'application/zip'})}
 document.getElementById('selzip').addEventListener('click',async ev=>{const b=ev.currentTarget,c=chosen();if(!c.length)return;b.disabled=true;const lab=b.textContent;
  try{const files=[];let k=0;for(const f of c){b.textContent='Fetching '+(++k)+'/'+c.length+'…';const r=await fetch('diagrams/'+f.dataset.id+'.png');files.push({name:String(k).padStart(2,'0')+'-'+f.dataset.id+'.png',data:new Uint8Array(await r.arrayBuffer())})}
-  const u=URL.createObjectURL(zip(files)),a=document.createElement('a');a.href=u;a.download='frca-diagrams-'+c.length+'.zip';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  const u=URL.createObjectURL(frcaZip(files)),a=document.createElement('a');a.href=u;a.download='frca-diagrams-'+c.length+'.zip';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
   if(window.gcEvent)gcEvent('diagrams/zip','Selected diagrams ZIP')}catch(err){alert('Sorry, the download failed: '+err.message)}finally{b.disabled=false;b.textContent=lab}});
 document.getElementById('selpdf').addEventListener('click',()=>{const c=chosen();if(!c.length)return;const w=window.open('','_blank');if(!w){alert('Please allow pop-ups to print the selected diagrams.');return}
  const base=location.href.replace(/[^/]*$/,''),esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -878,7 +916,7 @@ def build_diagrams_page():
 <dialog id="lb" aria-label="Diagram viewer"><button class="x" type="button" aria-label="Close">×</button>
 <button class="pv" type="button" aria-label="Previous diagram">‹</button><button class="nx" type="button" aria-label="Next diagram">›</button>
 <figure><img alt=""><figcaption></figcaption></figure><a class="full" href="#" target="_blank" rel="noopener">Open full size ↗</a></dialog>
-<footer class="site">{FOOTER}</footer><script>{DIAG_JS}</script>{THEME_JS}</body></html>"""
+<footer class="site">{FOOTER}</footer><script>{ZIP_JS}</script><script>{DIAG_JS}</script>{THEME_JS}</body></html>"""
 
 
 LINK_ORDER = ["Colleges & official bodies", "National audits & reports", "Journals", "Exam prep & learning",
@@ -950,6 +988,7 @@ def main():
     open(os.path.join(OUT, "assets", "logo.svg"), "w").write(LOGO_SVG)
     open(os.path.join(OUT, "assets", "style.css"), "w").write(CSS.strip() + "\n")
     shutil.copy(os.path.join(ROOT, "site_mindmap.js"), os.path.join(OUT, "assets", "mindmap.js"))
+    shutil.copy(os.path.join(ROOT, "vendor", "pdf-lib.min.js"), os.path.join(OUT, "assets", "pdf-lib.min.js"))  # MIT, see vendor/pdf-lib-LICENSE.md
     copy_pdfs(maps)
     page, n_secs = build_maps_page(maps)
     build_map_pages(maps)
