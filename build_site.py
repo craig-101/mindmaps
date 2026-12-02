@@ -747,6 +747,10 @@ def build_diagrams_page():
     pdf_dst = os.path.join(OUT, "downloads", "must-know-diagrams.pdf")
     if not os.path.exists(pdf_dst) or os.path.getmtime(pdf_dst) < os.path.getmtime(pdf_src):
         shutil.copy2(pdf_src, pdf_dst)
+    eq_src = os.path.join(ROOT, "equations", "frca-equations.pdf")
+    eq_dst = os.path.join(OUT, "downloads", "frca-equations.pdf")
+    if not os.path.exists(eq_dst) or os.path.getmtime(eq_dst) < os.path.getmtime(eq_src):
+        shutil.copy2(eq_src, eq_dst)
     cats = ["All"] + sorted({c for _i, _t, c in items})
     chips = "".join(f'<button type="button" data-c="{e(c)}" aria-pressed="{str(c == "All").lower()}">{e(c)}'
                     f'{"" if c == "All" else f" <span>{sum(1 for x in items if x[2] == c)}</span>"}</button>' for c in cats)
@@ -758,6 +762,7 @@ def build_diagrams_page():
     search_icon = ('<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" '
                    'd="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>')
     pdf_mb = mb(os.path.getsize(pdf_dst))
+    eq_mb = mb(os.path.getsize(eq_dst))
     return head(f"Must-know diagrams · {SITE_TITLE}",
                 f"{len(items)} must-know FRCA diagrams and graphs: anatomy, physiology, pharmacology, physics and clinical measurement.",
                 "", "diagrams.html") + f"""
@@ -768,7 +773,8 @@ def build_diagrams_page():
 </div></div>
 <main class="page wide"><div class="intro"><h1>Must-know diagrams</h1>
 <p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them.</p>
-<div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a></div></div>
+<div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a>
+<a href="downloads/frca-equations.pdf" download>{DL_ICON}Key FRCA equations (PDF) · {eq_mb}</a></div></div>
 <div class="dtools"><div class="chips" role="group" aria-label="Filter by subject">{chips}</div>
 <label class="search">{search_icon}<input id="dq" type="search" aria-label="Search diagrams" placeholder="Search diagrams…" autocomplete="off"></label>
 <span id="dcount" class="dcount" aria-live="polite"></span></div>
@@ -836,7 +842,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="links.html">find useful anaesthesia websites →</a></p>
+<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
