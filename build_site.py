@@ -30,6 +30,7 @@ JSON_DIR, PDF_DIR, OUT = (os.path.join(ROOT, d) for d in ("mindmaps_json", "mind
 
 # Sections follow the RCoA syllabus: basic sciences first, then the clinical domains and specialty units.
 SECTIONS = [
+    ("PRI", "Primary FRCA Core Topics", "Syllabus-based summaries of core basic-science topics for the Primary FRCA.", {}),
     ("PHY", "Physiology & Anatomy", "Applied basic sciences: respiratory, cardiovascular, acid–base, muscle and more.", {}),
     ("PH", "Pharmacology", "Drug actions, pharmacokinetics and key anaesthetic drug groups.", {}),
     ("EQ", "Physics, Clinical Measurement & Equipment", "Physics, electrical safety, monitoring, vascular access and imaging.", {}),

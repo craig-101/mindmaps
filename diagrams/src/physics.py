@@ -415,6 +415,127 @@ def pneumotach():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------ Nitrous oxide isotherms
+def _vdw(v, T):
+    """Reduced van der Waals equation: P/Pc as a function of V/Vc and T/Tc."""
+    return 8 * T / (3 * v - 1) - 3 / v ** 2
+
+
+def _vdw_sat(T):
+    """Maxwell equal-area construction: (Psat, v_liquid, v_vapour) in reduced units."""
+    grid = [0.34 + 0.0005 * i for i in range(3320)]
+    while grid[-1] < 300:
+        grid.append(grid[-1] * 1.002)
+
+    def roots(P):
+        r, prev = [], _vdw(grid[0], T) - P
+        for v in grid[1:]:
+            cur = _vdw(v, T) - P
+            if prev * cur < 0:
+                r.append(v)
+            prev = cur
+        return r
+    lo, hi = 1e-4, 1.0
+    for _ in range(40):
+        P = (lo + hi) / 2
+        r = roots(P)
+        if len(r) < 3:
+            if r and r[0] < 1:
+                hi = P
+            else:
+                lo = P
+            continue
+        a, b = r[0], r[-1]
+        n = 2000
+        h = (b - a) / n
+        area = sum((_vdw(a + h * (i + .5), T) - P) * h for i in range(n))
+        lo, hi = (P, hi) if area > 0 else (lo, P)
+    return P, r[0], r[-1]
+
+
+def n2o_isotherms():
+    W, H = 1400, 960
+    PC = 72.5                       # critical pressure, bar
+    T20 = 0.922                     # reduced temperature whose van der Waals SVP is 52 bar (schematic 20 °C)
+    XMIN, XMAX, YMAX = 0.36, 4.6, 110
+    g = Graph(150, 780, 930, 620, (XMIN, XMAX), (0, YMAX))
+    o = [title(W, "NITROUS OXIDE ISOTHERMS", "Critical temperature 36.5 °C  ·  critical pressure 72.5 bar")]
+
+    def iso(T):
+        """Isotherm points (V, bar), with the flat Maxwell line below Tc, clipped to the plot."""
+        flat = _vdw_sat(T) if T < 1 else None
+        pts = []
+        for i in range(900):
+            v = XMIN + 0.01 + (XMAX - XMIN - 0.01) * i / 899
+            P = flat[0] if flat and flat[1] < v < flat[2] else _vdw(v, T)
+            if P * PC <= YMAX:
+                pts.append((v, P * PC))
+        return pts
+
+    # saturation dome (stop the vapour side where it leaves the plot)
+    temps = sorted({0.5 + 0.4999 * (i / 70) ** 0.5 for i in range(71)} | {T20})
+    sat = [_vdw_sat(T) for T in temps]
+    left = [(vl, P * PC) for P, vl, vv in sat]
+    right = [(vv, P * PC) for P, vl, vv in sat if vv <= XMAX]
+    crit = (1.0, PC)
+    dome = left + [crit] + right[::-1]
+    tc = iso(1.0)
+
+    # regions: vapour is the background; then liquid, gas and the two-phase dome
+    o.append(g.pts([(XMIN, 0), (XMAX, 0), (XMAX, YMAX), (XMIN, YMAX)], col="none", w=0, fill="#fdf3c4", close=True))
+    liq = [(XMIN, 0), (left[0][0], 0)] + left + [crit] + [q for q in tc if q[0] <= 1.0][::-1] + [(tc[0][0], YMAX), (XMIN, YMAX)]
+    o.append(g.pts(liq, col="none", w=0, fill="#cfe0ff", close=True))
+    o.append(g.pts([(tc[0][0], YMAX)] + tc + [(XMAX, YMAX)], col="none", w=0, fill="#e6e6ea", close=True))
+    o.append(g.pts([(left[0][0], 0)] + dome + [(XMAX, right[0][1]), (XMAX, 0)], col="none", w=0, fill="#d4f0d0", close=True))
+    o.append(g.pts([(left[0][0], 0)] + dome, col="#555", w=3, dash="10 7"))
+
+    # isotherms
+    iso_set = ((1.044, "50 °C: gas, never liquefies", RED), (1.0, "36.5 °C: critical isotherm", ORANGE),
+               (T20, "20 °C: liquid + vapour (cylinder)", BLUE))
+    for T, _lab, col in iso_set:
+        o.append(g.pts(iso(T), col=col, w=5))
+
+    # critical point and 20 °C SVP
+    P20, vl20, vv20 = _vdw_sat(T20)
+    o.append(g.hline(PC, XMIN, 1.0, col="#111", w=2))
+    o.append(g.hline(P20 * PC, XMIN, vl20, col="#111", w=2))
+    o.append(g.dot(*crit, col=ORANGE, r=9))
+    o.append(g.dot(vl20, P20 * PC, col=BLUE, r=7))
+    o.append(g.dot(vv20, P20 * PC, col=BLUE, r=7))
+    o.append(g.label(XMIN, PC, "72.5", size=17, anchor="end", dx=-14, dy=6))
+    o.append(g.label(XMIN, P20 * PC, "52", size=17, anchor="end", dx=-14, dy=6))
+
+    # region names
+    o.append(g.label(2.75, 101, "GAS", size=30, anchor="middle"))
+    o.append(g.label(2.75, 94, "above the critical temperature: cannot be liquefied by pressure", size=17,
+                     weight="600", anchor="middle", col="#444"))
+    o.append(g.label(0.7, 47, ["Flat line = SVP: liquid and vapour in", "equilibrium, so pressure is set by", "temperature, not by volume"],
+                     size=16, weight="700", anchor="start", col=BLUE, lh=19))
+    X, Y = g.px(0.45, 30)
+    o.append(f'<g transform="rotate(-90 {X:.1f} {Y:.1f})">' + text(X, Y + 9, "LIQUID", size=26, anchor="middle") + "</g>")
+    o.append(g.label(2.0, 14, ["LIQUID + VAPOUR"], size=26, anchor="middle"))
+    o.append(g.label(2.95, 48, "VAPOUR", size=22, anchor="middle"))
+
+    # legend (right margin)
+    lx, ly = 1130, 170
+    o.append(text(lx, ly, "Isotherms", size=21))
+    for i, (_T, lab, col) in enumerate(iso_set):
+        y = ly + 34 + i * 34
+        o.append(line(lx, y - 7, lx + 40, y - 7, col=col, w=5))
+        o.append(text(lx + 52, y, lab.split(":")[0] + (" (critical)" if col == ORANGE else ""), size=19, fill=col))
+
+    # callouts
+    o.append(label(1130, 330, "Critical point", ["Liquid and vapour", "become identical"],
+                   g.px(*crit), "R", ORANGE, curve=0.04))
+
+    o.append(g.axes("Volume", "Pressure (bar)", yticks=[0, 20, 40, 60, 80, 100], arrows=True))
+    o.append(note(150, 872, [
+        "A N₂O cylinder at room temperature is below 36.5 °C, so it holds liquid + vapour: the gauge reads SVP (≈ 52 bar at 20 °C), not contents.",
+        "Pressure stays constant until the liquid is used up, so contents are judged by weight. Filling ratio 0.75 (0.67 in hot climates).",
+        "O₂ (critical temperature −118 °C) is a gas in its cylinder, so its pressure falls in proportion to the contents."], size=17))
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "capnography": capnography,
     "damping": damping,
@@ -426,4 +547,5 @@ DIAGRAMS = {
     "severinghaus_electrode": severinghaus,
     "infrared_analyser": infrared,
     "pneumotachograph": pneumotach,
+    "n2o_isotherms": n2o_isotherms,
 }

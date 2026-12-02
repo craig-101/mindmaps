@@ -1,0 +1,104 @@
+{
+ "title": "Oxygen transport",
+ "tagline": "From inspired gas to the mitochondrion: the oxygen cascade, haemoglobin and delivery",
+ "citation": "Primary FRCA syllabus summary (physiology). Not derived from a single article.",
+ "centre": [
+  "Oxygen",
+  "transport"
+ ],
+ "leftHeading": "Loading and carriage",
+ "rightHeading": "Delivery and failure",
+ "left": [
+  {
+   "h": "Oxygen cascade (air, sea level)",
+   "items": [
+    "Dry air 21 kPa → humidified inspired 19.8 kPa (SVP water 6.3 kPa)",
+    "Alveolar ≈ 13.5 kPa (alveolar gas equation)",
+    "Arterial ≈ 12–13 kPa (A–a gradient < 2 kPa: shunt, V/Q mismatch)",
+    "Capillary ≈ 6 kPa → mitochondria ≈ 1–1.5 kPa",
+    "Pasteur point ≈ 0.13 kPa: below this, aerobic metabolism fails"
+   ]
+  },
+  {
+   "h": "Haemoglobin",
+   "items": [
+    "Adult HbA: 2α + 2β chains, each with a haem (Fe²⁺)",
+    "Binds 1.34 ml O₂ per g (Hüfner constant; theoretical 1.39)",
+    "Cooperative binding: T (tense) → R (relaxed) state → sigmoid curve",
+    "HbF (2α 2γ): binds 2,3-DPG poorly → left-shifted (P50 ≈ 2.5 kPa)",
+    "Methaemoglobin (Fe³⁺) cannot carry O₂"
+   ]
+  },
+  {
+   "h": "Oxygen content",
+   "items": [
+    "CaO₂ = (1.34 × Hb × SaO₂) + (0.023 × PaO₂ kPa)",
+    "Normal ≈ 200 ml/L arterial, 150 ml/L mixed venous",
+    "Dissolved O₂ is small: ≈ 3 ml/L at PaO₂ 13 kPa",
+    "Hyperbaric O₂ raises dissolved O₂ enough to sustain tissues"
+   ]
+  },
+  {
+   "h": "Dissociation curve",
+   "items": [
+    "P50 ≈ 3.5 kPa (normal adult)",
+    "Right shift (↑P50, unloading): ↑CO₂, ↑H⁺, ↑temperature, ↑2,3-DPG, exercise",
+    "Left shift: the opposite, plus HbF, CO, MetHb, stored blood (↓2,3-DPG)",
+    "Bohr effect: CO₂/H⁺ shift the curve (favours unloading in tissues)",
+    "Haldane effect: deoxygenated Hb carries more CO₂"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Delivery and consumption",
+   "items": [
+    "DO₂ = CO × CaO₂ ≈ 1000 ml/min",
+    "VO₂ ≈ 250 ml/min (≈ 3.5 ml/kg/min); extraction ratio ≈ 25%",
+    "Fick: VO₂ = CO × (CaO₂ − CvO₂)",
+    "Critical DO₂: below this, VO₂ becomes supply-dependent",
+    "Heart extracts ≈ 70% at rest: ↑demand needs ↑coronary flow"
+   ]
+  },
+  {
+   "h": "Oxygen stores",
+   "items": [
+    "Lungs (FRC) are the main usable store: ≈ 450 ml on air, ≈ 3000 ml after preoxygenation",
+    "Blood ≈ 850 ml (mostly bound to Hb); tissues and myoglobin are small",
+    "Preoxygenation: end-tidal O₂ > 0.9; extends safe apnoea time",
+    "Apnoea time falls with ↓FRC (obesity, pregnancy, children) and ↑VO₂"
+   ]
+  },
+  {
+   "h": "Causes of hypoxia",
+   "items": [
+    "Hypoxaemic: low FiO₂, hypoventilation, V/Q mismatch, shunt, diffusion defect",
+    "Anaemic: low or abnormal Hb (CO, MetHb)",
+    "Stagnant: low cardiac output or regional flow",
+    "Histotoxic: cyanide blocks cytochrome oxidase"
+   ]
+  },
+  {
+   "h": "Measurement",
+   "items": [
+    "Pulse oximetry: 660 nm and 940 nm absorbance ratio",
+    "Over-reads with COHb; reads ≈ 85% with MetHb",
+    "Clark electrode measures PO₂ (polarographic)",
+    "Co-oximetry measures each Hb species directly"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Almost all oxygen is carried bound to haemoglobin; dissolved O₂ is minor",
+  "Delivery = cardiac output × arterial O₂ content",
+  "The dissociation curve's shape protects saturation and aids tissue unloading",
+  "FRC is the oxygen reservoir that preoxygenation fills"
+ ],
+ "tips": [
+  "SpO₂ 90% ≈ PaO₂ 8 kPa: the shoulder of the curve",
+  "CO poisoning: normal SpO₂ and PaO₂, but low content",
+  "Anaemia lowers content but not PaO₂ or SaO₂",
+  "Shunt responds poorly to added FiO₂; V/Q mismatch responds well"
+ ],
+ "source": "Primary FRCA summary"
+}

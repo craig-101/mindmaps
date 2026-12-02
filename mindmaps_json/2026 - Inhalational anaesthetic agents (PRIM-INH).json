@@ -1,0 +1,114 @@
+{
+ "title": "Inhalational anaesthetic agents",
+ "tagline": "Uptake, potency and the pharmacology of the volatile agents and nitrous oxide",
+ "citation": "Primary FRCA syllabus summary (pharmacology). Not derived from a single article.",
+ "centre": [
+  "Inhalational",
+  "agents"
+ ],
+ "leftHeading": "Principles",
+ "rightHeading": "The agents",
+ "left": [
+  {
+   "h": "Ideal agent",
+   "items": [
+    "Low blood:gas solubility (fast onset and offset)",
+    "Potent (low MAC) so high FiO₂ can be given",
+    "Not irritant, pleasant to breathe",
+    "Minimal metabolism; no organ toxicity",
+    "Stable, non-flammable, cheap, low environmental impact"
+   ]
+  },
+  {
+   "h": "Uptake and distribution",
+   "items": [
+    "Speed of rise of FA/FI governs induction speed",
+    "Low blood:gas coefficient → faster rise (N₂O, desflurane)",
+    "↑ alveolar ventilation → faster; ↑ cardiac output → slower",
+    "Concentration effect and second gas effect (N₂O)",
+    "Vessel-rich group equilibrates first, then muscle, then fat"
+   ]
+  },
+  {
+   "h": "MAC",
+   "items": [
+    "Alveolar concentration that stops movement to a surgical incision in 50% of patients",
+    "Measured at 1 atm, at steady state",
+    "MAC values are roughly additive",
+    "MAC-awake ≈ 0.3–0.5 MAC; MAC-BAR ≈ 1.5–2 MAC",
+    "Meyer–Overton: potency correlates with oil:gas solubility"
+   ]
+  },
+  {
+   "h": "Factors affecting MAC",
+   "items": [
+    "↓MAC: age (≈ 6% per decade over 40), hypothermia, pregnancy, opioids, α₂-agonists, acute alcohol",
+    "↑MAC: infants (peak at about 6 months), hyperthermia, chronic alcohol, sympathomimetics",
+    "Unaffected: sex, duration, thyroid status, K⁺"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Sevoflurane",
+   "items": [
+    "B:G 0.65, MAC ≈ 2.0%",
+    "Non-irritant: agent of choice for inhalational induction",
+    "≈ 3.5% metabolised → fluoride ions",
+    "Compound A with dry soda lime (renal toxicity in rats)"
+   ]
+  },
+  {
+   "h": "Desflurane",
+   "items": [
+    "B:G 0.42, MAC ≈ 6%",
+    "Fastest offset; useful in obesity and long cases",
+    "Pungent: coughing, laryngospasm; ↑HR at high concentrations",
+    "SVP 88 kPa (boils at 23 °C): heated, pressurised Tec 6 vaporiser",
+    "High global warming potential; CO with dry absorbent"
+   ]
+  },
+  {
+   "h": "Isoflurane",
+   "items": [
+    "B:G 1.4, MAC ≈ 1.17%",
+    "Pungent; ≈ 0.2% metabolised",
+    "Coronary vasodilator: theoretical 'coronary steal'",
+    "Cheap; used for long cases and ICU sedation"
+   ]
+  },
+  {
+   "h": "Nitrous oxide",
+   "items": [
+    "B:G 0.47, MAC ≈ 104% (can't be used alone)",
+    "Analgesic, NMDA antagonist",
+    "Expands air spaces (35× more soluble than N₂)",
+    "Diffusion hypoxia at emergence; PONV",
+    "Oxidises vitamin B12 → inhibits methionine synthase"
+   ]
+  },
+  {
+   "h": "Shared effects",
+   "items": [
+    "Dose-dependent ↓SVR and ↓BP; ↑RR, ↓tidal volume",
+    "Bronchodilation; ↓hypoxic pulmonary vasoconstriction",
+    "↑CBF, ↓CMRO₂ (vasodilate > 1 MAC)",
+    "Uterine relaxation; potentiate NMBAs",
+    "Trigger malignant hyperthermia (not N₂O)"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Blood:gas solubility sets the speed of onset and offset",
+  "Oil:gas solubility sets potency (Meyer–Overton)",
+  "MAC is the ED50 for preventing movement",
+  "All volatiles trigger malignant hyperthermia"
+ ],
+ "tips": [
+  "A right-to-left shunt slows inhalational induction, most for insoluble agents",
+  "MAC is about 'not moving', not awareness: use MAC-awake for that",
+  "Avoid N₂O with pneumothorax, bowel obstruction or middle-ear surgery",
+  "Desflurane's environmental impact is far higher than sevoflurane's"
+ ],
+ "source": "Primary FRCA summary"
+}
