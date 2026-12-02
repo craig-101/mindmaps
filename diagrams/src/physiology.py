@@ -485,6 +485,102 @@ def ecg():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------ loop of Henle
+def loop_of_henle():
+    W, H = 1620, 1120
+    o = [title(W, "LOOP OF HENLE: THE COUNTERCURRENT MULTIPLIER", "Numbers are osmolality (mOsm/kg) of tubular fluid (white) and interstitium (grey)")]
+    o.append('<defs><linearGradient id="medg" x1="0" x2="0" y1="0" y2="1">'
+             '<stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f6ad6b"/></linearGradient></defs>')
+    XL, XR = 200, 1050                      # tissue extent
+    CT, OM, IM, BOT = 150, 330, 620, 980    # cortex top, outer-medulla top, inner-medulla top, bottom
+    o.append(rect(XL, CT, XR - XL, OM - CT, fill="#fffaf0", stroke="none", sw=0))
+    o.append(rect(XL, OM, XR - XL, BOT - OM, fill="url(#medg)", stroke="none", sw=0))
+    for y in (OM, IM):
+        o.append(line(XL, y, XR, y, col="#9a6b3c", w=2, dash="10 8"))
+    for y, nm in (((CT + OM) / 2, "CORTEX"), ((OM + IM) / 2, "OUTER MEDULLA"), ((IM + BOT) / 2, "INNER MEDULLA")):
+        o.append(f'<g transform="rotate(-90 {XL - 22} {y})">' + text(XL - 22, y, nm, size=17, fill="#9a6b3c", anchor="middle") + "</g>")
+    # osmolality scale bar
+    o.append(rect(70, OM, 34, BOT - OM, fill="url(#medg)", stroke="#9a6b3c", sw=2))
+    o.append(rect(70, CT, 34, OM - CT, fill="#fffaf0", stroke="#9a6b3c", sw=2))
+    for y, v in zip((CT + 80, OM + 110, IM + 30, BOT - 80), (300, 600, 900, 1200)):
+        o.append(line(104, y, 114, y, w=2))
+        o.append(text(62, y + 6, str(v), size=16, anchor="end"))
+    o.append(text(87, CT - 14, "mOsm/kg", size=15, anchor="middle"))
+
+    levels = (CT + 80, OM + 110, IM + 30, BOT - 80)   # rows where values are shown
+
+    def tube(d, col, w):
+        return pathd(d, "#333", w + 6) + pathd(d, col, w)
+
+    # vasa recta
+    o.append(tube("M260,%d L260,%d C260,%d 330,%d 330,%d L330,%d" % (CT + 20, BOT - 60, BOT - 10, BOT - 10, BOT - 60, CT + 20), "#fca5a5", 14))
+    o.append(line(260, CT + 60, 260, CT + 110, col="#b91c1c", w=3, marker="ars"))
+    o.append(line(330, CT + 110, 330, CT + 60, col="#1d4ed8", w=3, marker="ars"))
+    # loop: descending (x 560) and ascending (thin below IM, thick above) at x 700
+    D, A, CDX = 560, 700, 960
+    o.append(tube("M%d,%d L%d,%d C%d,%d %d,%d %d,%d L%d,%d" % (D, CT + 10, D, BOT - 70, D, BOT - 5, A, BOT - 5, A, BOT - 70, A, IM),
+                  "#fff", 26))
+    o.append(tube("M%d,%d L%d,%d" % (A, IM + 2, A, CT + 60), "#fde68a", 40))           # thick ascending limb
+    o.append(tube("M%d,%d C%d,%d %d,%d %d,%d L%d,%d" % (A, CT + 62, A, CT + 20, A + 40, CT + 10, A + 90, CT + 10, CDX - 40, CT + 10),
+                  "#fff", 24))                                                         # DCT
+    o.append(tube("M%d,%d C%d,%d %d,%d %d,%d L%d,%d" % (CDX - 42, CT + 10, CDX - 10, CT + 10, CDX, CT + 20, CDX, CT + 50, CDX, BOT + 30),
+                  "#e0f2fe", 30))                                                      # collecting duct
+    # flow arrows inside tubes
+    for x, y1, y2 in ((D, CT + 30, CT + 70), (A, CT + 260, CT + 220), (CDX, BOT - 40, BOT + 10)):
+        o.append(line(x, y1, x, y2, col="#111", w=3, marker="ars"))
+
+    def badge(x, y, v, grey=False):
+        return rect(x - 30, y - 15, 60, 28, fill="#d4d4d8" if grey else "#fff", stroke="#111", sw=1.5, rx=6) + \
+            text(x, y + 6, str(v), size=16, anchor="middle")
+    for y, iv, dv, av, cv in zip(levels, (300, 600, 900, 1200), (300, 600, 900, 1200), (100, 400, 700, 1000), (300, 600, 900, 1200)):
+        o.append(badge(430, y, iv, True))
+        o.append(badge(D, y, dv))
+        o.append(badge(A, y, av))
+        o.append(badge(CDX, y, cv))
+    o.append(text(430, CT - 10, "Interstitium", size=15, anchor="middle"))
+    o.append(text(D, CT - 10, "from PCT", size=15, anchor="middle"))
+
+    # movements
+    for y in (levels[0] + 75, levels[1] + 75, levels[2] + 75):
+        o.append(line(D - 22, y, D - 78, y, col=BLUE, w=4, marker="ars"))
+        o.append(text(D - 82, y - 8, "H₂O", size=15, fill=BLUE, anchor="end"))
+    for y in (levels[0] + 70, levels[1] + 70):
+        o.append(line(A + 26, y, A + 96, y, col=RED, w=4, marker="ars"))
+        o.append(text(A + 100, y + 6, "Na⁺ K⁺ 2Cl⁻", size=15, fill=RED))
+    o.append(line(A + 18, levels[2] + 75, A + 80, levels[2] + 75, col=RED, w=3, dash="6 5", marker="ars"))
+    o.append(text(A + 86, levels[2] + 81, "NaCl (passive)", size=15, fill=RED))
+    for y in (levels[0] + 135, levels[1] + 135, levels[2] + 135):
+        o.append(line(CDX - 20, y, CDX - 70, y, col=BLUE, w=4, marker="ars"))
+        o.append(text(CDX - 74, y - 8, "H₂O (ADH)", size=15, fill=BLUE, anchor="end"))
+    o.append(line(CDX - 20, levels[3] + 36, CDX - 70, levels[3] + 36, col=PURPLE, w=4, marker="ars"))
+    o.append(text(CDX - 74, levels[3] + 42, "Urea", size=15, fill=PURPLE, anchor="end"))
+    o.append(text(CDX, BOT + 60, "Urine: up to 1200 (ADH) or ≈ 50 (no ADH)", size=16, anchor="middle"))
+
+    # numbered markers
+    marks = ((1, D - 50, IM + 160), (2, A + 50, BOT - 120), (3, A - 52, OM + 30), (4, CDX + 48, IM + 160), (5, 295, IM + 200))
+    for nmb, x, y in marks:
+        o.append(circle(x, y, 17, fill="#111", stroke="#111", sw=1))
+        o.append(text(x, y + 7, str(nmb), size=19, fill="#fff", anchor="middle"))
+
+    # key
+    key = ((1, "Thin descending limb", ["Permeable to water, not solute", "Fluid concentrates as water", "leaves into the hypertonic medulla"]),
+           (2, "Thin ascending limb", ["Impermeable to water", "NaCl leaves passively"]),
+           (3, "Thick ascending limb", ["NKCC2 pumps Na⁺ K⁺ 2Cl⁻ out (active)", "Impermeable to water: 'diluting segment'",
+                                        "≈ 200 mOsm/kg gradient at each level", "Loop diuretics block NKCC2"]),
+           (4, "Collecting duct", ["ADH inserts aquaporin-2: water leaves", "Inner medulla: urea leaves (UT-A),",
+                                   "adding to the gradient (urea recycling)"]),
+           (5, "Vasa recta", ["Countercurrent exchanger: slow flow", "removes water and solute without", "washing out the gradient"]))
+    ky = 180
+    for nmb, nm, lines in key:
+        o.append(circle(1110, ky - 7, 15, fill="#111", stroke="#111", sw=1))
+        o.append(text(1110, ky - 1, str(nmb), size=17, fill="#fff", anchor="middle"))
+        o.append(text(1136, ky, nm, size=20))
+        o.append(text(1136, ky + 24, lines, size=16, weight="600", fill="#444", lh=20))
+        ky += 50 + 20 * len(lines) + 14
+    o.append(note(1100, ky + 10, ["Longer loops (desert mammals) build", "steeper gradients and more concentrated urine."], size=15))
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "frank_starling": frank_starling,
     "guyton_curves": guyton,
@@ -498,4 +594,5 @@ DIAGRAMS = {
     "respiratory_pv_curves": respiratory_pv,
     "temperature_under_ga": temp_ga,
     "ecg_complex": ecg,
+    "loop_of_henle": loop_of_henle,
 }
