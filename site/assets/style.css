@@ -52,7 +52,7 @@ radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
 .search svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted)}
 .layout{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:270px 1fr;gap:2rem;padding:1.5rem 1.25rem 4rem}
 .layout>*{min-width:0}
-.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:.92rem}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;scrollbar-gutter:stable;padding-right:.5rem;font-size:.92rem}
 .toc h2{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.2rem 0 .6rem}
 .toc ol{list-style:none;padding:0;margin:0}
 .toc a{display:flex;justify-content:space-between;gap:.5rem;padding:.38rem .6rem;border-radius:8px;text-decoration:none}
