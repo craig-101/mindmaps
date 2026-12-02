@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1200" height="1030" fill="#fff"/>
+<text x="600.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">ROTAMETER (VARIABLE-ORIFICE FLOWMETER)</text>
+<text x="600.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Constant pressure drop, variable orifice</text>
+<path d="M390.0,800.0 L450.0,800.0 L482.0,150.0 L358.0,150.0 Z" fill="#f0f9ff" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="490.0" y1="760.0" x2="510.0" y2="760.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="766.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">0</text>
+<line x1="490.0" y1="702.0" x2="510.0" y2="702.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="708.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">1</text>
+<line x1="490.0" y1="644.0" x2="510.0" y2="644.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="650.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">2</text>
+<line x1="490.0" y1="586.0" x2="510.0" y2="586.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="592.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">3</text>
+<line x1="490.0" y1="528.0" x2="510.0" y2="528.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="534.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">4</text>
+<line x1="490.0" y1="470.0" x2="510.0" y2="470.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="476.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">5</text>
+<line x1="490.0" y1="412.0" x2="510.0" y2="412.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="418.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">6</text>
+<line x1="490.0" y1="354.0" x2="510.0" y2="354.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="360.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">7</text>
+<line x1="490.0" y1="296.0" x2="510.0" y2="296.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="302.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">8</text>
+<line x1="490.0" y1="238.0" x2="510.0" y2="238.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="244.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">9</text>
+<line x1="490.0" y1="180.0" x2="510.0" y2="180.0" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="186.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">10</text>
+<text x="550" y="140.0" font-size="16" font-weight="600" fill="#111" text-anchor="start">L/min</text>
+<path d="M380.0,470.0 L460.0,470.0 L436.0,520.0 L404.0,520.0 Z" fill="#fbbf24" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="398.0" y1="472.0" x2="390.0" y2="484.0" stroke="#7c5a00" stroke-width="2" stroke-linecap="round"/>
+<line x1="414.0" y1="472.0" x2="406.0" y2="484.0" stroke="#7c5a00" stroke-width="2" stroke-linecap="round"/>
+<line x1="430.0" y1="472.0" x2="422.0" y2="484.0" stroke="#7c5a00" stroke-width="2" stroke-linecap="round"/>
+<line x1="446.0" y1="472.0" x2="438.0" y2="484.0" stroke="#7c5a00" stroke-width="2" stroke-linecap="round"/>
+<circle cx="420" cy="492" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<line x1="300.0" y1="470.0" x2="375.0" y2="470.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="295" y="476.0" font-size="17" font-weight="bold" fill="#dc2626" text-anchor="end">Read at top of bobbin</text>
+<text x="295" y="498.0" font-size="15" font-weight="600" fill="#dc2626" text-anchor="end">(ball: read at centre)</text>
+<line x1="420.0" y1="760.0" x2="420.0" y2="720.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="420.0" y1="640.0" x2="420.0" y2="600.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="370.0" y1="420.0" x2="364.0" y2="330.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="470.0" y1="420.0" x2="476.0" y2="330.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="370" y="800" width="100" height="60" rx="0" fill="#e5e7eb" stroke="#111" stroke-width="3"/>
+<line x1="260.0" y1="830.0" x2="370.0" y2="830.0" stroke="#555" stroke-width="8" stroke-linecap="round"/>
+<circle cx="245" cy="830" r="26" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="245" y="900.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Needle valve</text>
+<line x1="420.0" y1="940.0" x2="420.0" y2="864.0" stroke="#2563eb" stroke-width="5" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="434" y="940.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="start">Gas from regulator</text>
+<text x="820" y="170.0" font-size="21" font-weight="bold" fill="#111" text-anchor="start">Tapered glass tube</text>
+<text x="820" y="191.0" font-size="17" font-weight="600" fill="#333" text-anchor="start">Wider at the top: the annular gap</text>
+<text x="820" y="212.0" font-size="17" font-weight="600" fill="#333" text-anchor="start">(orifice) grows as bobbin rises</text>
+<path d="M812,163 L480,207" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="820" y="460.0" font-size="21" font-weight="bold" fill="#111" text-anchor="start">Bobbin (rotating)</text>
+<text x="820" y="481.0" font-size="17" font-weight="600" fill="#333" text-anchor="start">Flutes make it spin: shows it</text>
+<text x="820" y="502.0" font-size="17" font-weight="600" fill="#333" text-anchor="start">is not sticking; stays central</text>
+<path d="M812,453 L460,478" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="820" y="700.0" font-size="21" font-weight="bold" fill="#111" text-anchor="start">LOW flow</text>
+<text x="820" y="721.0" font-size="17" font-weight="600" fill="#2563eb" text-anchor="start">Gap long and narrow (tube-like)</text>
+<text x="820" y="742.0" font-size="17" font-weight="600" fill="#2563eb" text-anchor="start">→ laminar → depends on VISCOSITY</text>
+<path d="M812,693 L452,740" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="820" y="300.0" font-size="21" font-weight="bold" fill="#111" text-anchor="start">HIGH flow</text>
+<text x="820" y="321.0" font-size="17" font-weight="600" fill="#dc2626" text-anchor="start">Gap short and wide (orifice)</text>
+<text x="820" y="342.0" font-size="17" font-weight="600" fill="#dc2626" text-anchor="start">→ turbulent → depends on DENSITY</text>
+<path d="M812,293 L477,270" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="60" y="985.0" font-size="15" font-weight="600" fill="#555" text-anchor="start">Pressure across the bobbin is constant (= bobbin weight / area). Calibrated for one gas at 20 °C and 101.3 kPa.</text>
+<text x="60" y="1003.8" font-size="15" font-weight="600" fill="#555" text-anchor="start">Errors: static, dirt, tube not vertical. O₂ enters last (downstream) on the manifold.</text>
+</svg>

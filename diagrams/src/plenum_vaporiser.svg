@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="900" viewBox="0 0 1300 900" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1300" height="900" fill="#fff"/>
+<text x="650.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">PLENUM VAPORISER</text>
+<text x="650.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Variable-bypass, temperature-compensated (e.g. Tec 5)</text>
+<rect x="200" y="170" width="900" height="560" rx="16" fill="#f8fafc" stroke="#111" stroke-width="4"/>
+<line x1="60.0" y1="260.0" x2="200.0" y2="260.0" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="60" y="240.0" font-size="19" font-weight="bold" fill="#111" text-anchor="start">Fresh gas in</text>
+<line x1="1100.0" y1="260.0" x2="1250.0" y2="260.0" stroke="#9333ea" stroke-width="6" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="1110" y="240.0" font-size="19" font-weight="bold" fill="#111" text-anchor="start">Gas + vapour out</text>
+<path d="M200,260 L420,260" fill="none" stroke="#2563eb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420,260 L1100,260" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="245.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">Bypass channel (most of the gas)</text>
+<rect x="860" y="230" width="70" height="60" rx="0" fill="#fde68a" stroke="#111" stroke-width="2"/>
+<text x="895" y="320.0" font-size="14.5" font-weight="600" fill="#7c5a00" text-anchor="middle">Bimetallic strip /</text>
+<text x="895" y="338.1" font-size="14.5" font-weight="600" fill="#7c5a00" text-anchor="middle">expansion valve</text>
+<rect x="300" y="380" width="700" height="300" rx="8" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="303" y="560" width="694" height="117" rx="6" fill="#bfdbfe" stroke="none" stroke-width="0"/>
+<text x="650" y="650.0" font-size="19" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Liquid anaesthetic agent</text>
+<rect x="360" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="430" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="500" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="570" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="640" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="710" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="780" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="850" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="920" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<rect x="990" y="466" width="14" height="160" rx="0" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<text x="650" y="435.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Wicks: large surface area → fully saturated vapour (SVP)</text>
+<rect x="305" y="470" width="690" height="60" rx="0" fill="#f5d0fe" stroke="none" stroke-width="0"/>
+<text x="650" y="508.0" font-size="19" font-weight="bold" fill="#9333ea" text-anchor="middle">Saturated vapour</text>
+<path d="M420,260 L420,376" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="410" y="335.0" font-size="16" font-weight="bold" fill="#111" text-anchor="end">Splitting valve</text>
+<path d="M1060,300 L1060,268" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)"/>
+<path d="M980,420 L1060,420 L1060,380" fill="none" stroke="#9333ea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1060" cy="330" r="28" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="1060" y="338.0" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">%</text>
+<text x="1110" y="360.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Control dial:</text>
+<text x="1110" y="378.8" font-size="15" font-weight="600" fill="#333" text-anchor="start">variable orifice</text>
+<text x="1110" y="397.5" font-size="15" font-weight="600" fill="#333" text-anchor="start">sets splitting ratio</text>
+<text x="200" y="770.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">Output concentration depends on the splitting ratio and the agent's SVP (agent-specific calibration).</text>
+<text x="200" y="790.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">Temperature compensation: as the agent cools (latent heat of vaporisation), the bimetallic strip narrows the bypass</text>
+<text x="200" y="810.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">so more gas passes through the chamber. Heat sink (copper/metal mass) limits cooling. Out-of-circuit, high resistance.</text>
+<text x="200" y="830.0" font-size="16" font-weight="600" fill="#555" text-anchor="start">Desflurane (SVP 89 kPa, boils at 22.8 °C) needs a heated, pressurised vaporiser (Tec 6) instead.</text>
+</svg>

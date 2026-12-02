@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="860" viewBox="0 0 1300 860" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1300" height="860" fill="#fff"/>
+<text x="650.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">BERNOULLI PRINCIPLE AND THE VENTURI EFFECT</text>
+<text x="650.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">P + ½ρv² = constant along a streamline</text>
+<path d="M100,360 L470,360 C560,360 580,440 650,440 C720,440 760,360 860,360 L1200,360 L1200,620 L860,620 C760,620 720,540 650,540 C580,540 560,620 470,620 L100,620 Z" fill="#e0f2fe" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100,360 L470,360 C560,360 580,440 650,440 C720,440 760,360 860,360 L1200,360" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100,620 L470,620 C560,620 580,540 650,540 C720,540 760,620 860,620 L1200,620" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.0" y1="490.0" x2="220.0" y2="490.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="300.0" y1="490.0" x2="370.0" y2="490.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="590.0" y1="490.0" x2="720.0" y2="490.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="950.0" y1="490.0" x2="1040.0" y2="490.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="1080.0" y1="490.0" x2="1150.0" y2="490.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="220" y="470.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">Low velocity</text>
+<text x="655" y="470.0" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">High velocity</text>
+<rect x="246" y="130" width="28" height="230" rx="0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="248" y="170" width="24" height="190" rx="0" fill="#60a5fa" stroke="none" stroke-width="0"/>
+<text x="260" y="115.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">High P</text>
+<rect x="636" y="210" width="28" height="230" rx="0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="638" y="380" width="24" height="60" rx="0" fill="#60a5fa" stroke="none" stroke-width="0"/>
+<text x="650" y="195.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Low P</text>
+<rect x="1016" y="130" width="28" height="230" rx="0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1018" y="200" width="24" height="160" rx="0" fill="#60a5fa" stroke="none" stroke-width="0"/>
+<text x="1030" y="115.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">P recovers</text>
+<path d="M630,540 L630,720 M670,540 L670,720" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="633" y="540" width="34" height="182" rx="0" fill="#e0f2fe" stroke="none" stroke-width="0"/>
+<line x1="590.0" y1="790.0" x2="635.0" y2="680.0" stroke="#059669" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="650.0" y1="790.0" x2="650.0" y2="680.0" stroke="#059669" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ars)"/>
+<line x1="710.0" y1="790.0" x2="665.0" y2="680.0" stroke="#059669" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ars)"/>
+<text x="650" y="815.0" font-size="18" font-weight="bold" fill="#059669" text-anchor="middle">Entrained gas (e.g. room air)</text>
+<text x="60" y="690.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">At the constriction, velocity rises</text>
+<text x="60" y="710.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">so pressure falls (energy conserved):</text>
+<text x="60" y="730.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">gas is drawn in through</text>
+<text x="60" y="750.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">a side port.</text>
+<text x="900" y="690.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">Uses: fixed-performance (Venturi) O₂</text>
+<text x="900" y="710.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">masks, nebulisers, suction,</text>
+<text x="900" y="730.0" font-size="16" font-weight="600" fill="#333" text-anchor="start">Sanders jet injector.</text>
+</svg>

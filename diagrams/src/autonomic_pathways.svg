@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1400" height="1040" fill="#fff"/>
+<text x="700.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">AUTONOMIC AND SOMATIC EFFERENT PATHWAYS</text>
+<text x="700.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Neurotransmitters and receptors at each synapse</text>
+<text x="40" y="197.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">Somatic</text>
+<rect x="355.0" y="160.0" width="70" height="60" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="390" y="195.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">CNS</text>
+<line x1="425.0" y1="190.0" x2="1110.0" y2="190.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<text x="770.0" y="162.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="770.0" y="220.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Nicotinic (Nm)</text>
+<text x="770.0" y="242.0" font-size="15" font-weight="600" fill="#888" text-anchor="middle">(no ganglion: single myelinated α motor neuron)</text>
+<rect x="1115.0" y="160.0" width="150" height="60" rx="10" fill="#fee2e2" stroke="#111" stroke-width="2.5"/><text x="1190" y="195.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Skeletal muscle</text>
+<text x="40" y="347.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">Parasympathetic</text>
+<rect x="355.0" y="310.0" width="70" height="60" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="390" y="345.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">CNS</text>
+<line x1="425.0" y1="340.0" x2="898.0" y2="340.0" stroke="#9333ea" stroke-width="4" stroke-linecap="round"/>
+<circle cx="924.0" cy="340" r="24" fill="#fef9c3" stroke="#111" stroke-width="2.5"/>
+<line x1="950.0" y1="340.0" x2="1110.0" y2="340.0" stroke="#9333ea" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 7"/>
+<text x="1022.0" y="324.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="1022.0" y="370.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Muscarinic</text>
+<text x="672.0" y="324.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="672.0" y="370.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Nicotinic (Nn)</text>
+<text x="924.0" y="392.0" font-size="14.5" font-weight="600" fill="#888" text-anchor="middle">Ganglion near / in the organ</text>
+<rect x="1115.0" y="310.0" width="150" height="60" rx="10" fill="#ede9fe" stroke="#111" stroke-width="2.5"/><text x="1190" y="345.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Effector organ</text>
+<text x="40" y="497.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">Sympathetic</text>
+<rect x="355.0" y="460.0" width="70" height="60" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="390" y="495.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">CNS</text>
+<line x1="425.0" y1="490.0" x2="618.0" y2="490.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<circle cx="644.0" cy="490" r="24" fill="#fef9c3" stroke="#111" stroke-width="2.5"/>
+<line x1="670.0" y1="490.0" x2="1110.0" y2="490.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 7"/>
+<text x="882.0" y="474.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">Noradrenaline</text>
+<text x="882.0" y="520.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">α / β adrenergic</text>
+<text x="532.0" y="474.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="532.0" y="520.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Nicotinic (Nn)</text>
+<text x="644.0" y="542.0" font-size="14.5" font-weight="600" fill="#888" text-anchor="middle">Paravertebral chain / prevertebral ganglia</text>
+<rect x="1115.0" y="460.0" width="150" height="60" rx="10" fill="#fee2e2" stroke="#111" stroke-width="2.5"/><text x="1190" y="495.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Effector organ</text>
+<text x="40" y="647.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">Sympathetic: sweat glands</text>
+<rect x="355.0" y="610.0" width="70" height="60" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="390" y="646.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">CNS</text>
+<line x1="425.0" y1="640.0" x2="618.0" y2="640.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<circle cx="644.0" cy="640" r="24" fill="#fef9c3" stroke="#111" stroke-width="2.5"/>
+<line x1="670.0" y1="640.0" x2="1110.0" y2="640.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 7"/>
+<text x="882.0" y="624.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="882.0" y="670.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Muscarinic</text>
+<text x="532.0" y="624.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="532.0" y="670.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Nicotinic (Nn)</text>
+<rect x="1115.0" y="610.0" width="150" height="60" rx="10" fill="#fee2e2" stroke="#111" stroke-width="2.5"/><text x="1190" y="645.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Sweat gland</text>
+<text x="40" y="797.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="start">Sympathetic: adrenal medulla</text>
+<rect x="355.0" y="760.0" width="70" height="60" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5"/><text x="390" y="796.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">CNS</text>
+<line x1="425.0" y1="790.0" x2="779.0" y2="790.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<rect x="745.0" y="760.0" width="120" height="60" rx="10" fill="#fde68a" stroke="#111" stroke-width="2.5"/><text x="805.0" y="796.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Adrenal</text>
+<line x1="865.0" y1="790.0" x2="1110.0" y2="790.0" stroke="#ea580c" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 7"/>
+<text x="992.5" y="774.0" font-size="16" font-weight="600" fill="#ea580c" text-anchor="middle">Blood-borne</text>
+<text x="612.5" y="774.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">ACh</text>
+<text x="612.5" y="820.0" font-size="17" font-weight="600" fill="#555" text-anchor="middle">Nicotinic (Nn)</text>
+<text x="805.0" y="842.0" font-size="14.5" font-weight="600" fill="#888" text-anchor="middle">Chromaffin cells = modified ganglion</text>
+<rect x="1115.0" y="760.0" width="150" height="60" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5"/><text x="1190" y="795.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Adrenaline</text>
+<text x="1190" y="840.0" font-size="14" font-weight="600" fill="#888" text-anchor="middle">(80% adrenaline, 20% NA)</text>
+<text x="40" y="900.0" font-size="16.5" font-weight="600" fill="#333" text-anchor="start">Solid line = preganglionic (myelinated B fibres); dashed = postganglionic (unmyelinated C fibres).</text>
+<text x="40" y="920.6" font-size="16.5" font-weight="600" fill="#333" text-anchor="start">Sympathetic: THORACOLUMBAR outflow (T1–L2), short preganglionic, long postganglionic fibres.</text>
+<text x="40" y="941.2" font-size="16.5" font-weight="600" fill="#333" text-anchor="start">Parasympathetic: CRANIOSACRAL outflow (CN III, VII, IX, X; S2–S4), long preganglionic, short postganglionic fibres.</text>
+<text x="40" y="961.9" font-size="16.5" font-weight="600" fill="#333" text-anchor="start">Ganglion blockers (trimetaphan) act at Nn; neuromuscular blockers at Nm; atropine/glycopyrronium at muscarinic receptors.</text>
+</svg>

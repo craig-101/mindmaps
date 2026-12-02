@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="820" viewBox="0 0 1300 820" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1300" height="820" fill="#fff"/>
+<text x="650.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">INFRARED GAS ANALYSER</text>
+<text x="650.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">CO₂ absorbs infrared light at 4.26 μm (Beer–Lambert law)</text>
+<rect x="70" y="320" width="120" height="120" rx="10" fill="#fee2e2" stroke="#111" stroke-width="3"/>
+<text x="130" y="386.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">IR source</text>
+<text x="130" y="470.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">Heated</text>
+<text x="130" y="488.8" font-size="15" font-weight="600" fill="#555" text-anchor="middle">filament</text>
+<circle cx="290" cy="380" r="75" fill="#e5e7eb" stroke="#111" stroke-width="3"/>
+<path d="M290,380 L365.0,380.0 A75,75 0 0,1 343.0,433.0 Z" fill="#6b7280" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,380 L290.0,455.0 A75,75 0 0,1 237.0,433.0 Z" fill="#6b7280" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,380 L215.0,380.0 A75,75 0 0,1 237.0,327.0 Z" fill="#6b7280" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,380 L290.0,305.0 A75,75 0 0,1 343.0,327.0 Z" fill="#6b7280" stroke="#111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290" y="485.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Chopper wheel</text>
+<rect x="420" y="250" width="360" height="100" rx="8" fill="#fef9c3" stroke="#111" stroke-width="3"/>
+<text x="600" y="308.0" font-size="19" font-weight="bold" fill="#111" text-anchor="middle">Sample chamber</text>
+<rect x="420" y="410" width="360" height="100" rx="8" fill="#f1f5f9" stroke="#111" stroke-width="3"/>
+<text x="600" y="468.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Reference chamber (CO₂-free)</text>
+<line x1="470.0" y1="190.0" x2="470.0" y2="245.0" stroke="#059669" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="730.0" y1="245.0" x2="730.0" y2="190.0" stroke="#059669" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="600" y="212.0" font-size="17" font-weight="bold" fill="#059669" text-anchor="middle">Sampled gas in → out</text>
+<line x1="190.0" y1="380.0" x2="400.0" y2="300.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>
+<line x1="780.0" y1="300.0" x2="900.0" y2="380.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>
+<line x1="190.0" y1="380.0" x2="400.0" y2="460.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>
+<line x1="780.0" y1="460.0" x2="900.0" y2="380.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>
+<rect x="900" y="310" width="24" height="140" rx="0" fill="#c4b5fd" stroke="#111" stroke-width="2"/>
+<text x="912" y="480.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">4.26 μm</text>
+<text x="912" y="498.8" font-size="15" font-weight="600" fill="#555" text-anchor="middle">filter</text>
+<rect x="950" y="320" width="120" height="120" rx="10" fill="#dcfce7" stroke="#111" stroke-width="3"/>
+<text x="1010" y="386.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Detector</text>
+<text x="1010" y="470.0" font-size="15" font-weight="600" fill="#555" text-anchor="middle">Photodetector</text>
+<text x="1010" y="488.8" font-size="15" font-weight="600" fill="#555" text-anchor="middle">(lead selenide)</text>
+<line x1="1070.0" y1="380.0" x2="1140.0" y2="380.0" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<rect x="1145" y="340" width="110" height="80" rx="8" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="1200" y="386.0" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Display</text>
+<text x="70" y="640.0" font-size="15.5" font-weight="600" fill="#555" text-anchor="start">More CO₂ in the sample → more IR absorbed → less reaches the detector. The chopper alternates sample, reference</text>
+<text x="70" y="659.4" font-size="15.5" font-weight="600" fill="#555" text-anchor="start">and dark signals so drift can be corrected. Response time &lt; 100 ms (main-stream) to ~200 ms plus transit (side-stream).</text>
+<text x="70" y="678.8" font-size="15.5" font-weight="600" fill="#555" text-anchor="start">Collision broadening: N₂O and O₂ widen CO₂'s absorption band, so the reading needs correction.</text>
+<text x="70" y="698.1" font-size="15.5" font-weight="600" fill="#555" text-anchor="start">Side-stream: ~150–200 ml/min sampled (return to circuit or scavenge). Main-stream: sensor at the airway, heavier, no delay.</text>
+<text x="70" y="717.5" font-size="15.5" font-weight="600" fill="#555" text-anchor="start">Other agents absorb at different wavelengths (volatiles ~3.3 or 8–12 μm, N₂O 3.9 μm); O₂ does not absorb IR.</text>
+</svg>
