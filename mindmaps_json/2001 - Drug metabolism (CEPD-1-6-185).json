@@ -1,0 +1,138 @@
+{
+ "title": "Drug metabolism",
+ "source": "BJA CEPD Reviews",
+ "citation": "Park GR. BJA CEPD Reviews 2001;1(6):185–188.",
+ "doi": "10.1093/bjacepd/1.6.185",
+ "tagline": "Phase I and II pathways, cytochrome P450, and why drug metabolism changes in the critically ill",
+ "centre": [
+  "Drug",
+  "Metabolism"
+ ],
+ "leftHeading": "Pathways & enzymes",
+ "rightHeading": "What changes metabolism",
+ "left": [
+  {
+   "h": "Purpose",
+   "items": [
+    "Active → inactive",
+    "Lipid-soluble → water-soluble",
+    "Excreted in bile and urine",
+    "Drugs are just xenobiotics"
+   ]
+  },
+  {
+   "h": "Phase I",
+   "items": [
+    "Oxidation, reduction, hydroxylation",
+    "Mainly cytochrome P450 (ER)",
+    "Intermediates may be toxic",
+    "Paracetamol → NAPQI"
+   ]
+  },
+  {
+   "h": "Phase II",
+   "items": [
+    "Conjugation: glucuronide, sulphate, glutathione",
+    "Mostly cytoplasmic, plentiful",
+    "Morphine, lorazepam: phase II only",
+    "Glutathione exhausted in paracetamol overdose"
+   ]
+  },
+  {
+   "h": "Cytochrome P450",
+   "items": [
+    "~20 human enzymes",
+    "Family 40%, subfamily 55% homology",
+    "CYP3A4: ~60% of common drugs",
+    "Midazolam, alfentanil, fentanyl, lidocaine"
+   ]
+  },
+  {
+   "h": "Extrahepatic",
+   "items": [
+    "Enzymes in nose, adrenal, blood",
+    "Plasma cholinesterase: sux",
+    "Non-specific esterases: remifentanil",
+    "Independent of liver disease"
+   ]
+  },
+  {
+   "h": "Genetics",
+   "items": [
+    "CYP2D6: >13 variants (debrisoquine)",
+    "Cholinesterase: atypical, fluoride, silent",
+    "Gilbert's: poor bilirubin conjugation",
+    "Explains variable responses"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Patient factors",
+   "items": [
+    "Neonates: immature glucuronidation",
+    "Metabolism falls in old age",
+    "Hormones affect CYP3A4",
+    "Starvation reduces CYPs"
+   ]
+  },
+  {
+   "h": "Critical illness",
+   "items": [
+    "Liver hypoxia reduces CYP3A",
+    "Cytokines (IL-1, IL-6, TNF) suppress enzymes",
+    "Fever from pyrogens slows metabolism",
+    "Changes day to day with illness"
+   ]
+  },
+  {
+   "h": "Inhibition",
+   "items": [
+    "Immediate",
+    "Erythromycin + midazolam: prolonged coma",
+    "Synercid inhibits CYP3A4",
+    "Grapefruit juice: 9 CYPs"
+   ]
+  },
+  {
+   "h": "Induction",
+   "items": [
+    "Takes 24–48 h",
+    "Rifampicin, barbiturates, steroids",
+    "Lowers drug levels and effect",
+    "Some drugs inhibit and induce"
+   ]
+  },
+  {
+   "h": "Protein binding",
+   "items": [
+    "Albumin falls in stress: acidic drugs",
+    "α1-AGP rises: basic drugs",
+    "Displacement: brief rise in effect",
+    "Pathway switching in illness"
+   ]
+  },
+  {
+   "h": "Active metabolites and solvents",
+   "items": [
+    "M6G active; M3G antianalgesic, seizures",
+    "Midazolam, diazepam, vecuronium, pethidine",
+    "Propylene glycol: acidosis, renal failure",
+    "Lipid solvent: propofol infusion syndrome"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "A patient's ability to metabolise drugs can change quickly",
+  "Many theatre and ICU drugs inhibit or induce enzymes",
+  "IV drug solvents can accumulate and cause toxicity",
+  "Intermediate metabolites may be toxic",
+  "Genetic enzyme variants cause variable activity"
+ ],
+ "tips": [
+  "Volunteer pharmacokinetics may not apply on ICU",
+  "Watch midazolam with erythromycin or azoles",
+  "Rifampicin halves many drug levels after 1–2 days",
+  "Measure free levels where possible"
+ ]
+}
