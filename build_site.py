@@ -20,8 +20,9 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 if(/\\.pdf$/.test(h))gcEvent('pdf/'+f.replace(/\\.pdf$/,''),'PDF download');
 else if(/\\.zip$/.test(h))gcEvent('zip/'+f.replace(/\\.zip$/,''),'Section ZIP download');
 else if(h.indexOf('ko-fi.com')>-1)gcEvent('kofi','Ko-fi click');
-else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+(cd?cd.dataset.s:(location.pathname.split('/').pop().replace(/\\.html$/,'')||'home')),'Report an issue')};
+else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+(cd?cd.dataset.s:(location.pathname.split('/').pop().replace(/\\.html$/,'')||'home')),'Report an issue')}
 else if(/doi\\.org|npeu\\.ox\\.ac\\.uk/.test(h))gcEvent('source/'+h.replace(/^https?:\\/\\//,'').slice(0,80),'Original source');
+else if(a.closest('.lk'))gcEvent('link/'+a.hostname.replace(/^www\\./,''),'Useful link')
 else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</script>""")
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -227,6 +228,18 @@ section.sec{margin-bottom:2.6rem}
 #lb .x{top:1rem;right:1rem}#lb .pv{left:1rem;top:50%;transform:translateY(-50%)}#lb .nx{right:1rem;top:50%;transform:translateY(-50%)}
 #lb a.full{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);color:#cfd6e4;font-size:.88rem}
 @media (max-width:760px){#lb figure{padding:3.5rem .6rem 4rem}#lb .pv,#lb .nx{top:auto;bottom:.8rem;transform:none}.dtools{top:56px}.dcount{width:100%;margin-left:0}}
+.ljump{display:flex;flex-wrap:wrap;gap:.4rem}
+.ljump a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.86rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.ljump a:hover{border-color:var(--ink)}.ljump span{color:var(--muted);font-weight:500;margin-left:.1rem}
+.lsec{margin:0 0 2rem;scroll-margin-top:150px}.lsec h2{font-family:var(--serif);font-size:1.5rem;margin:0 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+.lgrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.7rem}
+.lk a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem;text-decoration:none;transition:box-shadow .15s,transform .15s}
+.lk:nth-child(3n+2) a{border-left-color:var(--accent)}.lk:nth-child(3n) a{border-left-color:var(--gold)}
+.lk a:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}
+.lk b{display:block;font-weight:650;line-height:1.3}.lk b span{color:var(--muted);font-weight:500;font-size:.85em}
+.lk .d{display:block;color:var(--muted);font-size:.87rem;margin-top:.25rem;line-height:1.4}
+.lk small{display:block;color:var(--teal);font-size:.78rem;margin-top:.4rem}
+@media (max-width:760px){.ljump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;width:100%}.lsec{scroll-margin-top:200px}}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pn a{text-decoration:none;max-width:48%}.pn a:hover b{text-decoration:underline}.pn small{display:block;color:var(--muted)}.pn .nx{text-align:right;margin-left:auto}
 @media (max-width:760px){.halves,.boxes{grid-template-columns:1fr}.topbar .nav>a.all span{display:none}}
@@ -529,7 +542,7 @@ def build_maps_page(maps):
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles and national reports, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -675,7 +688,7 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    urls = ["", "maps.html", "diagrams.html"] + [f"m/{m['slug']}.html" for m in seq]
+    urls = ["", "maps.html", "diagrams.html", "links.html"] + [f"m/{m['slug']}.html" for m in seq]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
@@ -753,6 +766,55 @@ def build_diagrams_page():
 <footer class="site">{FOOTER}</footer><script>{DIAG_JS}</script>{THEME_JS}</body></html>"""
 
 
+LINK_ORDER = ["Colleges & official bodies", "National audits & reports", "Journals", "Exam prep & learning",
+              "FOAMed, blogs & podcasts", "Specialist societies", "Regional & ultrasound", "Clinical tools & references",
+              "Global health", "Wellbeing & careers"]
+LINKS_JS = r"""
+(()=>{const q=document.getElementById('lq'),cards=[...document.querySelectorAll('.lk')],secs=[...document.querySelectorAll('.lsec')],cnt=document.getElementById('lcount');
+function f(){const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+ cards.forEach(c=>{const ok=t.every(w=>c.dataset.q.includes(w));c.hidden=!ok;n+=ok});
+ secs.forEach(s=>{s.hidden=!s.querySelector('.lk:not([hidden])')});cnt.textContent=n+(n===1?' site':' sites')}
+q.addEventListener('input',f);f()})();
+"""
+
+
+def build_links_page():
+    import csv
+    from urllib.parse import urlparse
+    rows = [r for r in csv.DictReader(open(os.path.join(ROOT, "link_candidates.csv")))
+            if not r["Link check (2 Dec 2026)"].startswith("Check")]
+    cats = [c for c in LINK_ORDER if any(r["Category"] == c for r in rows)]
+    cats += sorted({r["Category"] for r in rows} - set(cats))
+    chips, body = [], []
+    for c in cats:
+        items = sorted([r for r in rows if r["Category"] == c], key=lambda r: r["Site"].lower())
+        sid = "l-" + re.sub(r"[^a-z0-9]+", "-", c.lower()).strip("-")
+        chips.append(f'<a href="#{sid}">{e(c)} <span>{len(items)}</span></a>')
+        cards = "".join(
+            f'<li class="lk" data-q="{e((r["Site"] + " " + r["What it is"] + " " + c + " " + urlparse(r["URL"]).netloc).lower())}">'
+            f'<a href="{e(r["URL"])}" target="_blank" rel="noopener"><b>{e(r["Site"])} <span aria-hidden="true">↗</span></b> '
+            f'<span class="d">{e(r["What it is"])}</span> <small>{e(urlparse(r["URL"]).netloc.removeprefix("www."))}</small></a></li>'
+            for r in items)
+        body.append(f'<section class="lsec" id="{sid}"><h2>{e(c)}</h2><ul class="lgrid">{cards}</ul></section>')
+    search_icon = ('<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" '
+                   'd="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>')
+    return head(f"Useful links · {SITE_TITLE}",
+                f"{len(rows)} hand-picked websites for FRCA revision and anaesthesia: colleges, guidelines, journals, exam prep and FOAMed.",
+                "", "links.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div class="intro"><h1>Useful links</h1>
+<p>{len(rows)} websites worth knowing for the FRCA and beyond: colleges and guidelines, national audits, journals, exam preparation, FOAMed, specialist societies and clinical tools. All open in a new tab. Inclusion is not an endorsement, and some sites need a login or subscription. Know a good one that is missing, or found a broken link? Email {MAILTO}.</p></div>
+<div class="dtools"><nav class="ljump" aria-label="Jump to category">{"".join(chips)}</nav>
+<label class="search">{search_icon}<input id="lq" type="search" aria-label="Search links" placeholder="Search links…" autocomplete="off"></label>
+<span id="lcount" class="dcount" aria-live="polite"></span></div>
+{"".join(body)}</main>
+<footer class="site">{FOOTER}</footer><script>{LINKS_JS}</script>{THEME_JS}</body></html>""", len(rows)
+
+
 def build_landing(n_maps, n_secs, years):
     return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.") + f"""
 <body class="landing">{THEME_BTN}<main class="hero">
@@ -761,7 +823,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs and MBRRACE, arranged by the RCoA syllabus. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a></p>
+<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="links.html">find useful anaesthesia websites →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
@@ -777,6 +839,7 @@ def main():
     page, n_secs = build_maps_page(maps)
     build_map_pages(maps)
     open(os.path.join(OUT, "diagrams.html"), "w").write(build_diagrams_page())
+    open(os.path.join(OUT, "links.html"), "w").write(build_links_page()[0])
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "maps.html"), "w").write(page)

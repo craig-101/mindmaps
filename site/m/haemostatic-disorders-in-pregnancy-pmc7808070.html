@@ -9,8 +9,9 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 if(/\.pdf$/.test(h))gcEvent('pdf/'+f.replace(/\.pdf$/,''),'PDF download');
 else if(/\.zip$/.test(h))gcEvent('zip/'+f.replace(/\.zip$/,''),'Section ZIP download');
 else if(h.indexOf('ko-fi.com')>-1)gcEvent('kofi','Ko-fi click');
-else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+(cd?cd.dataset.s:(location.pathname.split('/').pop().replace(/\.html$/,'')||'home')),'Report an issue')};
+else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+(cd?cd.dataset.s:(location.pathname.split('/').pop().replace(/\.html$/,'')||'home')),'Report an issue')}
 else if(/doi\.org|npeu\.ox\.ac\.uk/.test(h))gcEvent('source/'+h.replace(/^https?:\/\//,'').slice(0,80),'Original source');
+else if(a.closest('.lk'))gcEvent('link/'+a.hostname.replace(/^www\./,''),'Useful link')
 else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</script>
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/style.css"></head>
 <body><div class="topbar"><div class="in">
