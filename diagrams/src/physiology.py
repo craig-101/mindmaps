@@ -581,6 +581,85 @@ def loop_of_henle():
     return W, H, "\n".join(o)
 
 
+# ------------------------------------------------------ nephron
+def nephron():
+    W, H = 1640, 1100
+    o = [title(W, "THE NEPHRON", "Segment functions, share of filtered Na⁺ reabsorbed, and where diuretics act")]
+    XL, XR, CT, CM, BOT = 140, 1080, 130, 500, 990
+    o.append(rect(XL, CT, XR - XL, CM - CT, fill="#fffaf0", stroke="none", sw=0))
+    o.append(rect(XL, CM, XR - XL, BOT - CM, fill="#fde7cf", stroke="none", sw=0))
+    o.append(line(XL, CM, XR, CM, col="#9a6b3c", w=2, dash="10 8"))
+    o.append(text(430, CM - 14, "CORTEX", size=17, fill="#9a6b3c"))
+    o.append(text(430, CM + 28, "MEDULLA", size=17, fill="#9a6b3c"))
+
+    def tube(d, col, w=24):
+        return pathd(d, "#333", w + 6) + pathd(d, col, w)
+    PCT, THIN, TAL, DCT, CD = "#bbf7d0", "#ffffff", "#fde68a", "#fbcfe8", "#bae6fd"
+    # arterioles (drawn first, glomerulus on top)
+    o.append(tube("M840,170 C760,190 700,220 640,248", "#f87171", 18))
+    o.append(tube("M640,292 C700,310 760,330 860,330 L920,330", "#b91c1c", 14))
+    o.append(text(712, 160, "Afferent arteriole", size=16, fill="#b91c1c", anchor="middle"))
+    o.append(text(780, 302, "Efferent arteriole", size=16, fill="#7f1d1d", anchor="middle"))
+    # loop and PCT
+    pct = ("M492,275 C440,240 420,320 380,290 S320,230 300,290 S240,340 260,270 S200,240 210,320 L210,%d" % 560)
+    o.append(tube(pct, PCT, 26))
+    o.append(tube("M210,558 L210,880 C210,950 330,950 330,880 L330,740", THIN, 20))
+    o.append(tube("M330,742 L330,420 C330,380 360,370 420,372 L560,372 C610,372 630,350 640,318", TAL, 30))
+    # macula densa
+    for k in range(6):
+        o.append(circle(600 + k * 7, 366 - k * 7, 4, fill="#7c2d12", stroke="none", sw=0))
+    # DCT to collecting duct
+    o.append(tube("M640,318 C700,380 720,430 760,410 S820,360 840,420 S900,470 920,410 S980,360 1000,300", DCT, 24))
+    o.append(tube("M1000,140 L1000,1040", CD, 34))
+    o.append(line(1000, 950, 1000, 1010, col="#111", w=3, marker="ars"))
+    o.append(text(1000, 1088, "to renal pelvis", size=15, anchor="middle"))
+    # glomerulus: Bowman's capsule + capillary tuft
+    o.append(circle(565, 270, 78, fill="#e5e7eb", stroke="#333", sw=4))
+    o.append(circle(575, 270, 58, fill="#fff", stroke="#9ca3af", sw=1.5))
+    for dx, dy in ((-20, -22), (8, -30), (32, -10), (26, 18), (-2, 30), (-30, 10), (2, 0), (-12, -4), (18, 4)):
+        o.append(circle(580 + dx, 270 + dy, 15, fill="#fca5a5", stroke="#b91c1c", sw=2))
+    # flow arrows
+    o.append(line(210, 600, 210, 660, col="#111", w=3, marker="ars"))
+    o.append(line(330, 660, 330, 600, col="#111", w=3, marker="ars"))
+
+    # numbered markers
+    marks = ((1, 565, 182), (2, 160, 300), (3, 170, 760), (4, 375, 560), (5, 572, 410), (6, 700, 455), (7, 1050, 700))
+    for nmb, x, y in marks:
+        o.append(circle(x, y, 17, fill="#111", stroke="#111", sw=1))
+        o.append(text(x, y + 7, str(nmb), size=19, fill="#fff", anchor="middle"))
+
+    # diuretic tags
+    def tag(x, y, s, col):
+        w = 11 * len(s) + 24
+        return rect(x - w / 2, y - 17, w, 32, fill=col, stroke="#111", sw=2, rx=16) + text(x, y + 6, s, size=16, anchor="middle")
+    o.append(tag(330, 170, "Acetazolamide · mannitol", "#dcfce7"))
+    o.append(tag(500, 640, "Loop diuretics", "#fef3c7"))
+    o.append(tag(790, 520, "Thiazides", "#fce7f3"))
+    o.append(tag(830, 820, "Amiloride · spironolactone", "#e0f2fe"))
+
+    # key
+    key = ((1, "Glomerulus", "#e5e7eb", ["GFR ≈ 125 ml/min (180 L/day)", "Filtrate = plasma minus protein",
+                                         "Afferent dilation / efferent", "constriction ↑ GFR"]),
+           (2, "Proximal tubule", PCT, ["≈ 65% of Na⁺ and water (iso-osmotic)", "All glucose and amino acids",
+                                         "≈ 80–90% of HCO₃⁻; secretes drugs"]),
+           (3, "Thin descending limb", THIN, ["Water out; impermeable to solute"]),
+           (4, "Thick ascending limb", TAL, ["≈ 25% of Na⁺ via NKCC2", "Ca²⁺ and Mg²⁺ paracellular",
+                                              "Impermeable to water"]),
+           (5, "Macula densa (JGA)", "#fed7aa", ["Senses NaCl: tubuloglomerular", "feedback; renin from granular cells"]),
+           (6, "Distal convoluted tubule", DCT, ["≈ 5–8% of Na⁺ via NCC", "Ca²⁺ reabsorption (PTH)"]),
+           (7, "Collecting duct", CD, ["≈ 2–5% of Na⁺ via ENaC (aldosterone)", "K⁺ and H⁺ secretion",
+                                         "Water via aquaporin-2 (ADH)"]))
+    ky = 140
+    for nmb, nm, col, lines in key:
+        o.append(rect(1112, ky - 26, 500, 30 + 20 * len(lines) + 12, fill=col, stroke="#999", sw=1.5, rx=10))
+        o.append(circle(1136, ky - 8, 14, fill="#111", stroke="#111", sw=1))
+        o.append(text(1136, ky - 2, str(nmb), size=16, fill="#fff", anchor="middle"))
+        o.append(text(1160, ky, nm, size=19))
+        o.append(text(1160, ky + 23, lines, size=15, weight="600", fill="#333", lh=20))
+        ky += 30 + 20 * len(lines) + 26
+    return W, H, "\n".join(o)
+
+
 DIAGRAMS = {
     "frank_starling": frank_starling,
     "guyton_curves": guyton,
@@ -595,4 +674,5 @@ DIAGRAMS = {
     "temperature_under_ga": temp_ga,
     "ecg_complex": ecg,
     "loop_of_henle": loop_of_henle,
+    "nephron": nephron,
 }
