@@ -262,6 +262,7 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inline-block;vertical-align:-.2em;margin:0 .3em 0 .1em}
 .notice a.mail svg{margin-top:0}
 .mission{margin:2.4rem auto 0;max-width:640px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.5rem}
+.mission .sig{font-family:var(--serif);font-style:italic;font-size:1.1rem;text-align:right;padding-top:.5rem}
 .mission h2{font-family:var(--serif);font-size:1.35rem;margin:0 0 .6rem}.mission p{margin:0 0 .7rem;line-height:1.6}.mission p:last-child{margin:0}.mission a{color:var(--ink);font-weight:600}
 .alt{margin:1.2rem 0 0;color:var(--muted)}.alt a{color:var(--ink);font-weight:600}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
@@ -342,7 +343,8 @@ MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="missio
            f'the site useful, I would be very grateful for any donation via <a href="{KOFI_URL}" target="_blank" rel="noopener">Ko-fi</a>.</p>'
            f'<p>AI has made this scale possible, but it also means I have not been able to verify every mindmap for accuracy. '
            f'Please use them as a revision aid and a route into the original sources, not as a definitive reference. If you '
-           f'spot an error, email {MAILTO} and I will put it right.</p></section>')
+           f'spot an error, email {MAILTO} and I will put it right.</p>'
+           f'<p class="sig">— Dr Craig Johnstone</p></section>')
 
 e = lambda s: html.escape(str(s), quote=True)
 
