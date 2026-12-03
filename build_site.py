@@ -151,9 +151,9 @@ radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
 .toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;scrollbar-gutter:stable;padding-right:.5rem;font-size:.92rem}
 .toc h2{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.2rem 0 .6rem}
 .toc ol{list-style:none;padding:0;margin:0}
-.toc a{display:flex;justify-content:space-between;gap:.5rem;padding:.38rem .6rem;border-radius:8px;text-decoration:none}
+.toc a{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.38rem .6rem;border-radius:8px;text-decoration:none}
 .toc a:hover,.toc a.active{background:var(--card);box-shadow:0 1px 3px rgba(20,33,61,.08)}
-.toc .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.toc .n{color:var(--muted);font-variant-numeric:tabular-nums;flex:0 0 auto;min-width:1.6em;text-align:right}
 .intro{margin:0 0 1.5rem;color:var(--muted)}
 .intro h1{font-family:var(--serif);color:var(--ink);font-size:2rem;margin:0 0 .3rem}
 section.sec{margin-bottom:2.6rem}
