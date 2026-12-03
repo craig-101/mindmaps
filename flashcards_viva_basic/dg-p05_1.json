@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain a normal arterial pressure waveform from an invasive arterial line.",
+    "questions": [
+      "Draw the arterial waveform with labelled axes and key pressures.",
+      "Label the phases of the waveform and the dicrotic notch.",
+      "What information can you derive from the shape of the waveform?",
+      "How does the waveform change with vasoconstriction and vasodilatation?"
+    ],
+    "answer": [
+      {"h": "1. Axes and pressures", "points": [
+        "**Pressure (mmHg)** on the y-axis against **time (s)** on the x-axis; two beats are drawn over about 1.3 s.",
+        "The trough is the **diastolic pressure (DBP, about 80 mmHg)** and the peak the **systolic pressure (SBP, about 135 mmHg)**.",
+        "The vertical distance between them is the **pulse pressure**.",
+        "Mean arterial pressure is the area under the curve divided by the cycle time, approximated as DBP + one third of pulse pressure."
+      ]},
+      {"h": "2. Phases and dicrotic notch", "points": [
+        "**Systole** runs from the start of the upstroke to the dicrotic notch; **diastole** runs from the notch to the start of the next upstroke.",
+        "The **upstroke** reflects rapid ejection of blood from the left ventricle into the aorta.",
+        "The **dicrotic notch** marks **aortic valve closure**, followed by a small rebound wave.",
+        "Pressure then decays through diastole as blood runs off into the peripheral circulation."
+      ]},
+      {"h": "3. Information from the shape", "points": [
+        "**Upstroke gradient (dP/dt) reflects contractility**: a steep upstroke suggests good myocardial contractility.",
+        "The **area under the systolic portion** relates to stroke volume, the basis of pulse contour cardiac output monitors.",
+        "**Swing in systolic pressure** with ventilation suggests hypovolaemia and fluid responsiveness.",
+        "The beat-to-beat trace also shows rhythm, e.g. irregular beats in AF."
+      ]},
+      {"h": "4. Vascular tone", "points": [
+        "The **position of the dicrotic notch reflects the degree of vasodilatation**.",
+        "A **vasoconstricted** patient has a **high** dicrotic notch on the downstroke because the high resistance keeps pressure up.",
+        "A **vasodilated** patient (e.g. sepsis) has a **low** dicrotic notch and a steeper diastolic run-off.",
+        "Remember the waveform also changes with measurement site: further from the heart the systolic peak is higher and the notch less distinct."
+      ]}
+    ],
+    "followup": "What is an overdamped trace, how does it look, and how does it alter the systolic, diastolic and mean pressures?"
+  }
+]

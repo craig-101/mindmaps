@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are ventilating a patient with acute severe asthma, and the examiner asks you about the time constant of a lung unit.",
+    "questions": [
+      "What is a time constant, and what is the equation for a lung unit?",
+      "Define the terms and show that the units give time.",
+      "How much filling or emptying happens after one, two and three time constants?",
+      "What is the clinical relevance in asthma and in lungs with uneven disease?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "A time constant (τ) is **the time it would take for an exponential process to finish if it continued at its initial rate**.",
+        "For a lung unit, **τ = R × C**: airway resistance multiplied by compliance.",
+        "Lung filling and emptying under a step change in pressure are wash-in and wash-out exponentials described by τ."
+      ]},
+      {"h": "2. Terms and units", "points": [
+        "R = airway resistance (pressure / flow, e.g. cmH₂O·l⁻¹·s).",
+        "C = compliance (volume / pressure, e.g. l·cmH₂O⁻¹).",
+        "R × C = (pressure × s / volume) × (volume / pressure) = **seconds**."
+      ]},
+      {"h": "3. Exponential behaviour", "points": [
+        "After 1τ the process is **about 63% complete** (37% remains).",
+        "After 2τ about 86%, after 3τ about 95%; effectively complete after 5τ (>99%).",
+        "So a unit with a long time constant needs a long time to fill fully in inspiration and to empty fully in expiration."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Slow units (high R or high C) fill and empty slowly**; fast units (low R or low C, e.g. stiff lung) fill quickly.",
+        "In asthma and COPD, high resistance gives long time constants; if expiratory time is too short, gas is trapped, causing **dynamic hyperinflation and intrinsic PEEP**, with hypotension and barotrauma risk.",
+        "Management: low respiratory rate, longer expiratory time (e.g. I:E 1:3 or longer), modest tidal volumes.",
+        "When units have different time constants, ventilation is uneven and gas can move between them (pendelluft), worsening V/Q mismatch."
+      ]}
+    ],
+    "followup": "During a breath-hold at end inspiration, why might a fast unit and a slow unit exchange gas with each other?"
+  }
+]

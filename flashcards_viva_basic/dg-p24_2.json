@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a table of medical gas cylinders and asks you to fill in their colour coding and pin index positions, then explain the safety features.",
+    "questions": [
+      "Give the shoulder and body colours and pin index positions for the common medical gas cylinders.",
+      "What is the pin index safety system and how does it work?",
+      "What other safety features are built into cylinders and their connections?",
+      "What hazards remain despite these systems?"
+    ],
+    "answer": [
+      {"h": "1. Colours and pin index", "points": [
+        "**Oxygen**: white shoulder, black body, pins **2, 5**. **Air**: black and white quartered shoulder, black body, pins **1, 5**.",
+        "**Nitrous oxide**: blue shoulder and body, pins **3, 5**. **Entonox**: blue and white quartered shoulder, blue body, single central pin **7**.",
+        "**Carbon dioxide**: grey shoulder and body, pins **1, 6**. **Heliox**: brown and white quartered shoulder, black body, pins **2, 4**.",
+        "**Helium**: brown shoulder and body, with **no pin index**, as pure helium should not be connected directly to an anaesthetic machine (it is hypoxic). Under the European standard UK cylinders are moving to white bodies, so the **shoulder colour** is the key identifier."
+      ]},
+      {"h": "2. Pin index safety system", "points": [
+        "Each small cylinder has **holes in its valve block** in positions specific to the gas; the yoke on the anaesthetic machine has matching **pins**.",
+        "There are six positions on an arc below the gas outlet, plus a central position 7 used only by Entonox.",
+        "A cylinder can only be mounted on the yoke for the correct gas, **preventing connection of the wrong gas**.",
+        "The equivalent system for pipelines is the **non-interchangeable screw thread (NIST)** at the machine and gas-specific Schrader probes at the wall outlet."
+      ]},
+      {"h": "3. Other safety features", "points": [
+        "A **label** naming the gas, with its chemical symbol, hazard information and batch details; colour coding is supportive, not definitive.",
+        "A **Bodok seal** (non-combustible washer with a metal rim) between the cylinder valve and yoke ensures a gas-tight seal.",
+        "Cylinders are made of molybdenum steel (or lighter composites) and are periodically pressure-tested; the valve has a safety mechanism to vent excess pressure.",
+        "Pressure regulators on the machine reduce cylinder pressure to a safe working pressure, and oxygen failure alarms detect loss of supply."
+      ]},
+      {"h": "4. Remaining hazards", "points": [
+        "Pins can be **removed or damaged**, or extra washers used, defeating the system.",
+        "**Fire and explosion**: oil or grease must never be used on cylinder valves, especially with oxygen and nitrous oxide, which support combustion.",
+        "Misreading of labels and colours, particularly during the transition to white-bodied cylinders.",
+        "Entonox can **separate** (the pointing effect) below its pseudocritical temperature, delivering a hypoxic mixture at the end of use."
+      ]}
+    ],
+    "followup": "Why can you not use the pressure gauge to judge how full a nitrous oxide cylinder is, and how would you check instead?"
+  }
+]

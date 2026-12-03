@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the respiratory quotient, and how it is used in the alveolar gas equation.",
+    "questions": [
+      "Define the respiratory quotient and give the equation.",
+      "What are its values for different fuels, and why do they differ?",
+      "What is the respiratory exchange ratio, and when might it differ from the RQ?",
+      "Why does the RQ matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "The **respiratory quotient** is the ratio of CO₂ produced to O₂ consumed by the tissues: RQ = V̇CO₂ ÷ V̇O₂.",
+        "It has no units, as both are volumes per minute.",
+        "Typical resting values are V̇O₂ about 250 ml/min and V̇CO₂ about 200 ml/min, giving an RQ of **0.8**.",
+        "It reflects the **mix of fuels** being metabolised at cell level."
+      ]},
+      {"h": "2. Values for different fuels", "points": [
+        "**Carbohydrate 1.0**: for glucose, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, so one CO₂ is made for each O₂ used.",
+        "**Fat 0.7**: fats contain relatively little oxygen, so more O₂ is needed to oxidise them for each CO₂ produced.",
+        "**Protein about 0.8**.",
+        "A **mixed diet gives about 0.8**; **lipogenesis** (making fat from excess carbohydrate) can push the RQ above 1."
+      ]},
+      {"h": "3. Respiratory exchange ratio", "points": [
+        "The **respiratory exchange ratio (RER)** is the same ratio measured at the mouth from expired gas.",
+        "In a **steady state** the RER equals the RQ.",
+        "Out of steady state they differ: **hyperventilation** blows off stored CO₂ and raises the RER; during recovery CO₂ is retained and the RER falls.",
+        "In heavy exercise, buffering of lactic acid by bicarbonate releases extra CO₂, so the RER can rise above 1."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "The RQ appears in the **alveolar gas equation**: PAO₂ = PiO₂ − PaCO₂/RQ (in its simplified form), usually taking RQ as 0.8.",
+        "Feeding with a **high carbohydrate load** raises CO₂ production, which can make weaning from ventilation harder in patients with poor respiratory reserve.",
+        "Starvation and ketosis lower the RQ towards 0.7 as fat becomes the main fuel.",
+        "Indirect calorimetry uses measured V̇O₂ and V̇CO₂ to estimate energy expenditure and the fuel mix in ICU patients."
+      ]}
+    ],
+    "followup": "Using the simplified alveolar gas equation, how would a fall in RQ from 0.8 to 0.7 change the calculated PAO₂ at a given PaCO₂?"
+  }
+]

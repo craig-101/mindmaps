@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about dead space and how it can be measured using the Bohr equation.",
+    "questions": [
+      "Define dead space and its components.",
+      "State the Bohr equation, including the Enghoff modification, and explain its derivation.",
+      "What is the difference between what the original Bohr and the Enghoff versions measure?",
+      "What increases physiological dead space, and how would you calculate it from a worked example?"
+    ],
+    "answer": [
+      {"h": "1. Dead space", "points": [
+        "Dead space is the part of each tidal volume that **does not take part in gas exchange**.",
+        "**Anatomical dead space**: the conducting airways down to the terminal bronchioles, about 2 ml/kg (≈150 ml in an adult).",
+        "**Alveolar dead space**: alveoli that are ventilated but not perfused.",
+        "**Physiological dead space = anatomical + alveolar**; the normal V_D/V_T ratio is **about 0.3**."
+      ]},
+      {"h": "2. The equation", "points": [
+        "**V_D/V_T = (P_aCO₂ − P_ĒCO₂) / P_aCO₂**, where P_ĒCO₂ is the CO₂ partial pressure of **mixed expired gas**.",
+        "Derivation: all expired CO₂ comes from the alveolar gas; dead space contributes none (inspired CO₂ ≈ 0).",
+        "So V_T × F_ĒCO₂ = V_A × F_ACO₂, and since V_A = V_T − V_D, rearranging gives the Bohr equation.",
+        "Mixed expired CO₂ is collected in a **Douglas bag**, or derived from volumetric capnography."
+      ]},
+      {"h": "3. Bohr vs Enghoff", "points": [
+        "Bohr's original equation uses **alveolar P_ACO₂** (end-tidal), which measures **anatomical dead space** only.",
+        "Enghoff substituted **arterial P_aCO₂**, on the assumption that arterial CO₂ equals ideal alveolar CO₂.",
+        "Alveoli with no perfusion dilute expired CO₂ but do not affect arterial CO₂, so Enghoff's version gives **physiological dead space**.",
+        "Shunt also raises P_aCO₂ slightly, so the Enghoff calculation overestimates true dead space when shunt is large."
+      ]},
+      {"h": "4. Causes and worked example", "points": [
+        "Increased by **pulmonary embolism, low cardiac output, hypovolaemia, PEEP/high airway pressures, COPD, age**, and by apparatus dead space (HME, catheter mount).",
+        "Worked example: P_aCO₂ 5.0 kPa, mixed expired P_ĒCO₂ 3.5 kPa.",
+        "V_D/V_T = (5.0 − 3.5) / 5.0 = **0.3**; with V_T 500 ml, V_D = 150 ml.",
+        "A widened **arterial–end-tidal CO₂ gradient** is the bedside sign of increased alveolar dead space."
+      ]}
+    ],
+    "followup": "How does Fowler's method measure anatomical dead space, and why does it give a different answer from the Enghoff calculation?"
+  }
+]

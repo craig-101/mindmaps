@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the renin–angiotensin–aldosterone system and show where drugs act on it.",
+    "questions": [
+      "Draw the system from its triggers to its effects.",
+      "What are the actions of angiotensin II?",
+      "Where do drugs act on the system, and what side effects follow from this?",
+      "What is the relevance of these drugs to anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "**Triggers** for renin release: **reduced renal perfusion pressure** (afferent arteriolar baroreceptor), **reduced NaCl at the macula densa**, and **β₁ sympathetic stimulation**.",
+        "**Renin** from the **juxtaglomerular (granular) cells** cleaves **angiotensinogen** (from the liver) to **angiotensin I**.",
+        "**ACE**, mainly in **lung endothelium**, converts angiotensin I to **angiotensin II**, an octapeptide acting on **AT₁ receptors**.",
+        "ACE also breaks down **bradykinin** to inactive peptides."
+      ]},
+      {"h": "2. Actions of angiotensin II", "points": [
+        "**Arteriolar vasoconstriction**, increasing SVR.",
+        "**Aldosterone release** from the adrenal cortex: Na⁺ and water retention with K⁺ and H⁺ loss.",
+        "**ADH release and thirst**, increasing water retention and intake; **efferent arteriolar constriction**, maintaining GFR; increased **sympathetic activity** (noradrenaline release).",
+        "Net effect: **↑ blood pressure and circulating volume**, which **feeds back negatively to reduce renin**; ANP and BNP oppose the system."
+      ]},
+      {"h": "3. Drug targets", "points": [
+        "**β-blockers** reduce renin release; **aliskiren** directly inhibits renin.",
+        "**ACE inhibitors** block conversion to angiotensin II and also **increase bradykinin**, causing **cough** (and angioedema).",
+        "**ARBs** block AT₁ receptors, without the bradykinin effect.",
+        "**Spironolactone and eplerenone** antagonise aldosterone; all of these can cause **hyperkalaemia**, especially in renal impairment."
+      ]},
+      {"h": "4. Anaesthetic relevance", "points": [
+        "Patients on ACE inhibitors or ARBs may develop **refractory hypotension after induction**, because the RAAS is a key defence against the vasodilating effects of anaesthesia.",
+        "Many anaesthetists therefore **omit these drugs on the morning of surgery**, balancing this against perioperative hypertension.",
+        "Hypotension may respond poorly to standard vasopressors; **vasopressin** may be effective.",
+        "Check **potassium and renal function** preoperatively, and remember that these drugs remove efferent arteriolar support of GFR in hypovolaemia, risking AKI."
+      ]}
+    ],
+    "followup": "Why might vasopressin be more effective than phenylephrine for hypotension in a patient taking an ACE inhibitor?"
+  }
+]

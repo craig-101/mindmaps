@@ -1,0 +1,35 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are using ultrasound to guide a nerve block. The examiner asks you about the wave equation and how it applies to the choice of probe.",
+    "questions": [
+      "State the wave equation and define its terms with units.",
+      "What is the speed of sound in soft tissue, and why does the ultrasound machine need to assume it?",
+      "How does frequency affect resolution and penetration?",
+      "Work out the wavelength of a 5 MHz probe in soft tissue."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**c = f × λ**: the speed of a wave equals its frequency multiplied by its wavelength.",
+        "**c = speed** of propagation in m/s.",
+        "**f = frequency** in hertz (Hz), the number of cycles per second.",
+        "**λ = wavelength** in metres, the distance between two corresponding points on successive cycles."
+      ]},
+      {"h": "2. Speed of sound", "points": [
+        "Sound travels at about **1540 m/s in soft tissue**, faster in bone and slower in air.",
+        "The speed is a **property of the medium**, so for a given medium a higher frequency must mean a shorter wavelength.",
+        "The machine calculates depth from the time taken for an echo to return (distance = speed × time / 2), assuming 1540 m/s, so tissues with a different speed cause **depth and position artefacts**."
+      ]},
+      {"h": "3. Frequency, resolution and penetration", "points": [
+        "Higher frequency gives a **shorter wavelength and better axial resolution**, because resolution is limited by the pulse length.",
+        "But higher frequency is **attenuated more rapidly**, so penetration is poorer.",
+        "Hence **high-frequency linear probes** for superficial structures (e.g. interscalene block, vascular access) and **low-frequency curvilinear probes** for deep structures (e.g. abdomen, deep blocks)."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "λ = c / f = 1540 m/s ÷ 5 000 000 Hz = **0.000308 m ≈ 0.3 mm**.",
+        "Doubling frequency to 10 MHz halves wavelength to about 0.15 mm, improving resolution but reducing depth of penetration."
+      ]}
+    ],
+    "followup": "How does the Doppler effect use changes in frequency to measure blood flow velocity?"
+  }
+]

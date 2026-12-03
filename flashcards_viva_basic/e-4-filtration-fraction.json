@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about renal blood flow and filtration, starting with the filtration fraction.",
+    "questions": [
+      "Define filtration fraction and state its normal value.",
+      "How are GFR, renal plasma flow and renal blood flow measured or related?",
+      "What changes the filtration fraction?",
+      "Work through an example calculation."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Filtration fraction (FF) = GFR/RPF**: the proportion of plasma reaching the glomeruli that is filtered.",
+        "Normal value is about **0.2** (20%).",
+        "The remaining 80% of plasma leaves via the efferent arteriole into the peritubular capillaries.",
+        "Filtering plasma but not protein raises the oncotic pressure in efferent blood, which then favours tubular reabsorption."
+      ]},
+      {"h": "2. GFR, RPF and RBF", "points": [
+        "**GFR** is measured by clearance of a substance freely filtered and neither reabsorbed nor secreted, e.g. inulin; creatinine clearance is a clinical estimate.",
+        "**RPF** is estimated by PAH clearance, because PAH is almost completely removed in one pass by filtration plus secretion.",
+        "**RBF = RPF/(1 − Hct)**, as plasma is only the non-cellular fraction of blood.",
+        "Normal values are about 125 ml/min for GFR and about 1.1–1.2 l/min for RBF (around 20% of cardiac output)."
+      ]},
+      {"h": "3. What changes it", "points": [
+        "**Efferent arteriolar constriction** (e.g. angiotensin II) raises glomerular capillary pressure and GFR while reducing RPF, so **FF rises**.",
+        "This helps preserve GFR in hypovolaemia; ACE inhibitors remove this support, which is why they can precipitate AKI in renal artery stenosis.",
+        "Afferent constriction (e.g. sympathetic activity, NSAID-related loss of prostaglandin dilation) reduces both GFR and RPF.",
+        "Raised plasma oncotic pressure or Bowman's capsule pressure (obstruction) reduces GFR and FF."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "GFR 125 ml/min and RPF 625 ml/min give FF = 125/625 = **0.2**.",
+        "With haematocrit 0.45: RBF = 625/(1 − 0.45) = 625/0.55 ≈ **1140 ml/min**.",
+        "If angiotensin II reduces RPF to 500 ml/min with GFR held at 125 ml/min, FF = 125/500 = 0.25.",
+        "So a rising FF signals that GFR is being defended by efferent tone in the face of reduced renal perfusion."
+      ]}
+    ],
+    "followup": "Why is creatinine clearance an overestimate of true GFR?"
+  }
+]

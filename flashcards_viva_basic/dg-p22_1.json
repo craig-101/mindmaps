@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the carbon dioxide dissociation curve and use it to explain the Haldane effect.",
+    "questions": [
+      "Draw and label the CO₂ dissociation curve for oxygenated and deoxygenated blood, including dissolved CO₂.",
+      "How is CO₂ carried in the blood?",
+      "What is the Haldane effect and what is its mechanism?",
+      "Why is it physiologically important, and how does the curve differ from the oxyhaemoglobin dissociation curve?"
+    ],
+    "answer": [
+      {"h": "1. The curves", "points": [
+        "**x-axis: PCO₂ in kPa** (0 to 10); **y-axis: CO₂ content in ml/100 ml blood** (0 to about 70).",
+        "Two curves: **deoxygenated blood lies above oxygenated blood** at every PCO₂, both rising steeply and then flattening gradually at higher PCO₂.",
+        "A **dissolved CO₂ line** runs straight from the origin, low on the graph (about 5 ml/100 ml at 10 kPa): dissolved CO₂ obeys Henry's law and is a small fraction of the total.",
+        "Arterial blood (about 5.3 kPa) sits on the oxygenated curve and venous blood (about 6.1 kPa) on the deoxygenated curve; the true in vivo 'physiological' curve runs between them."
+      ]},
+      {"h": "2. Carriage of CO₂", "points": [
+        "**As bicarbonate (about 90% of arterial content)**: CO₂ enters red cells and carbonic anhydrase converts it to H₂CO₃, which dissociates to H⁺ and HCO₃⁻.",
+        "HCO₃⁻ leaves the cell in exchange for Cl⁻ (the **chloride shift**, Hamburger effect) and H⁺ is buffered by haemoglobin.",
+        "**As carbamino compounds** (about 5%): CO₂ binds the terminal amine groups of globin chains.",
+        "**Dissolved** (about 5%): CO₂ is about 20 times more soluble than O₂. Of the arteriovenous difference, carbamino compounds and dissolved CO₂ contribute proportionally much more than their share of total content."
+      ]},
+      {"h": "3. The Haldane effect", "points": [
+        "**Deoxygenated blood can carry more CO₂ than oxygenated blood at the same PCO₂**; this is the vertical gap between the two curves.",
+        "**Deoxyhaemoglobin is a better buffer of H⁺** (a weaker acid) than oxyhaemoglobin, so more H₂CO₃ dissociates and more bicarbonate forms.",
+        "**Deoxyhaemoglobin forms carbamino compounds more readily** than oxyhaemoglobin.",
+        "Conversely, oxygenation of haemoglobin in the lungs drives CO₂ off the blood."
+      ]},
+      {"h": "4. Importance and comparison", "points": [
+        "In the tissues, unloading O₂ helps **load CO₂**; in the lungs, oxygenation helps **unload CO₂**; this accounts for a substantial part of normal CO₂ exchange.",
+        "It is the counterpart of the **Bohr effect**, where CO₂ and H⁺ shift the O₂ curve to the right to aid O₂ release.",
+        "Unlike the sigmoid O₂ curve, the CO₂ curve is **steeper and more linear** over the physiological range and has no true plateau, so content rises almost proportionally with PCO₂.",
+        "Hence hypoventilation raises arterial CO₂ content readily, and hyperventilation of healthy lung units can partly compensate for others (unlike oxygen)."
+      ]}
+    ],
+    "followup": "Why can giving high-flow oxygen to some patients with chronic type 2 respiratory failure raise their PaCO₂, and what part does the Haldane effect play?"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how pulmonary vascular resistance changes with lung volume and to explain its shape.",
+    "questions": [
+      "Draw the graph with labelled axes.",
+      "Why is PVR high at low lung volumes?",
+      "Why is PVR high at high lung volumes?",
+      "What is the clinical relevance, for example during mechanical ventilation?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **lung volume**; y-axis: **pulmonary vascular resistance**.",
+        "A **U-shaped curve**: PVR is high at low volumes, falls to a **minimum at around FRC**, then rises steeply at high volumes.",
+        "Total PVR is the sum of two vessel populations acting in series: extra-alveolar and alveolar vessels."
+      ]},
+      {"h": "2. Low lung volumes", "points": [
+        "**Extra-alveolar vessels** (larger arteries and veins in the lung parenchyma) are held open by radial traction from surrounding lung tissue.",
+        "At low volumes this traction is lost, so these vessels narrow: **reduced extra-alveolar vessel calibre** increases resistance.",
+        "In addition, at low volumes alveolar hypoxia from small airway closure causes **hypoxic pulmonary vasoconstriction**, further raising PVR."
+      ]},
+      {"h": "3. High lung volumes", "points": [
+        "**Alveolar vessels** (capillaries in the alveolar walls) are exposed to alveolar pressure.",
+        "As the lungs inflate, the alveolar walls are **stretched**, and the capillaries are stretched and compressed, narrowing them.",
+        "So resistance rises steeply at high lung volumes."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "PVR is lowest when ventilating at around FRC, so the aim is to avoid both atelectasis and overdistension.",
+        "**High PEEP or large tidal volumes** increase PVR, raising RV afterload; this can precipitate RV failure in susceptible patients.",
+        "Low lung volumes (atelectasis, after induction) also increase PVR via loss of traction and hypoxic vasoconstriction.",
+        "Optimising PEEP to restore FRC can therefore reduce PVR and improve oxygenation."
+      ]}
+    ],
+    "followup": "Apart from lung volume, what other factors increase or decrease pulmonary vascular resistance?"
+  }
+]

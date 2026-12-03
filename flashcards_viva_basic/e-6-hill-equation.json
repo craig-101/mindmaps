@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe the relationship between drug concentration and effect, using the Hill equation.",
+    "questions": [
+      "Write the Hill equation and define each term.",
+      "Draw the concentration–effect curve on linear and log axes.",
+      "What does the Hill coefficient tell you?",
+      "What is the effect when the concentration equals EC₅₀?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**E = Emax × Cⁿ / (EC₅₀ⁿ + Cⁿ)**.",
+        "**E** is the effect at concentration C; **Emax** is the maximum possible effect (reflecting **efficacy**).",
+        "**EC₅₀** is the concentration producing 50% of the maximum effect (a measure of **potency**).",
+        "**n** is the **Hill coefficient**, which determines the steepness of the curve."
+      ]},
+      {"h": "2. The curves", "points": [
+        "On **linear axes** the curve is a rectangular hyperbola (when n = 1), rising steeply then plateauing at Emax.",
+        "On a **log-concentration axis** it becomes **sigmoid**, roughly linear between about 20% and 80% of maximal effect.",
+        "The log plot makes it easy to compare potency (horizontal shift) and efficacy (height of plateau) of different drugs."
+      ]},
+      {"h": "3. Hill coefficient", "points": [
+        "When **n = 1** the equation reduces to the simple Emax model, as for a single drug molecule binding one receptor.",
+        "**n > 1** gives a steeper curve, so a small change in concentration moves the effect from minimal to near maximal; this suggests **cooperativity** or several binding steps.",
+        "Steep curves are typical of many anaesthetic drugs, which is why the margin between too little and too much can be narrow.",
+        "The same form describes the **oxygen–haemoglobin dissociation curve**, with a Hill coefficient of about 2.7 reflecting cooperative binding."
+      ]},
+      {"h": "4. Effect at EC₅₀", "points": [
+        "When C = EC₅₀, Cⁿ = EC₅₀ⁿ, so E = Emax × EC₅₀ⁿ / (2 × EC₅₀ⁿ) = **Emax / 2**.",
+        "This is true **whatever the value of n**, which is why EC₅₀ is a fixed reference point for potency."
+      ]}
+    ],
+    "followup": "How does a competitive antagonist change the log concentration–effect curve compared with a non-competitive antagonist?"
+  }
+]

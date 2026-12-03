@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a left ventricular pressure–volume loop, then show what happens when contractility increases.",
+    "questions": [
+      "Draw a normal LV pressure–volume loop, labelling the axes and the four valve events.",
+      "Describe the four phases of the cardiac cycle on the loop.",
+      "Add the end-systolic pressure–volume relationship. What happens when contractility increases?",
+      "Calculate the stroke volume and ejection fraction for both loops."
+    ],
+    "answer": [
+      {"h": "1. Axes and valve events", "points": [
+        "**LV volume (ml)** on the x-axis and **LV pressure (mmHg)** on the y-axis; the loop runs **anticlockwise**.",
+        "**A = mitral valve opens** (bottom left, about 70 ml).",
+        "**B = mitral valve closes** at end-diastole (bottom right, about 140 ml).",
+        "**C = aortic valve opens** (top right, about 80 mmHg); **D = aortic valve closes** at end-systole (top left)."
+      ]},
+      {"h": "2. The phases", "points": [
+        "**A→B: ventricular filling** along the end-diastolic pressure–volume curve; pressure rises only slightly because the ventricle is compliant.",
+        "**B→C: isovolumetric contraction**: both valves closed, pressure rises steeply at constant volume.",
+        "**C→D: ejection**: the aortic valve opens and volume falls as pressure rises then falls.",
+        "**D→A: isovolumetric relaxation**: both valves closed, pressure falls at constant volume.",
+        "The area within the loop represents the **stroke work** of the ventricle."
+      ]},
+      {"h": "3. ESPVR and increased contractility", "points": [
+        "The **end-systolic pressure–volume line (ESPVR)** joins the end-systolic points (D) of loops at different loading conditions; its slope (end-systolic elastance) is a **load-independent index of contractility**.",
+        "**Increased contractility** (e.g. inotropes, sympathetic stimulation) makes the ESPVR **steeper** (shifted up and left), while it still meets the volume axis at the same point.",
+        "With unchanged preload (same end-diastolic volume) and afterload, the ventricle ejects to a **smaller end-systolic volume** at a **higher end-systolic pressure** (D′), and peak pressure is higher.",
+        "The loop therefore widens leftwards, giving a **larger stroke volume** and greater stroke work."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "Loop 1: EDV 140 ml, ESV 70 ml → **SV = 70 ml**, EF = 70/140 = **50%**.",
+        "Loop 2 (increased contractility): EDV 140 ml, ESV 60 ml → **SV = 80 ml**, EF = 80/140 ≈ **57%**.",
+        "The rise in stroke volume comes from a fall in end-systolic volume, not from more filling."
+      ]}
+    ],
+    "followup": "How would the loop change instead with an increase in afterload, and with an increase in preload?"
+  }
+]

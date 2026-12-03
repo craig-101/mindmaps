@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A woman in labour has an epidural running with bupivacaine, and the CTG now suggests fetal distress. The examiner hands you a blank sheet and asks you to draw and explain ion trapping across the placenta.",
+    "questions": [
+      "Draw the diagram showing maternal and fetal plasma separated by the placenta, with the ionised and unionised forms of the drug.",
+      "Use the Henderson–Hasselbalch equation to work out the ratio of ionised to unionised drug on each side.",
+      "What happens if the fetus becomes acidotic?",
+      "Where else does the same principle apply?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "**Maternal plasma (pH 7.4)** on one side and **fetal plasma (pH 7.3, lower)** on the other, separated by the **placenta**, which acts as a **lipid membrane**.",
+        "Bupivacaine is a **weak base (pKa 8.1)**, present as the **unionised form B** and the **ionised form BH⁺**.",
+        "Only **unionised B** is lipid soluble and **crosses freely**, so at equilibrium its concentration is **equal on both sides** (shown as 1.0).",
+        "**Ionised BH⁺ cannot cross**, so it builds up on the side where more drug is ionised."
+      ]},
+      {"h": "2. Henderson–Hasselbalch calculation", "points": [
+        "For a base: **pKa − pH = log ([BH⁺] ÷ [B])**.",
+        "**Maternal**: 8.1 − 7.4 = 0.7, so [BH⁺]/[B] = 10^0.7 ≈ **5.0**; total = 1.0 + 5.0 = **6.0**.",
+        "**Fetal**: 8.1 − 7.3 = 0.8, so [BH⁺]/[B] = 10^0.8 ≈ **6.3**; total = 1.0 + 6.3 = **7.3**.",
+        "So the **fetal : maternal ratio is about 7.3 ÷ 6.0 ≈ 1.2**: a weak base accumulates on the **more acidic** side."
+      ]},
+      {"h": "3. Fetal acidosis", "points": [
+        "If the fetus becomes acidotic, for example **pH 7.1**: 8.1 − 7.1 = 1.0, so [BH⁺]/[B] = 10, and the total is **11**.",
+        "The fetal : maternal ratio rises to about 11 ÷ 6 ≈ **1.8**: **more drug is trapped in the distressed fetus**.",
+        "This raises the risk of **local anaesthetic toxicity** in the fetus or neonate, and of opioid effects such as respiratory depression at birth.",
+        "In practice, transfer also depends on **protein binding**, lipid solubility, placental blood flow and the size of the dose; highly protein-bound bupivacaine crosses less than lidocaine."
+      ]},
+      {"h": "4. Same principle elsewhere", "points": [
+        "**Weak bases** (opioids, local anaesthetics) are trapped in acidic fluids: **fetal blood, gastric juice and breast milk**.",
+        "**Weak acids** (aspirin, barbiturates) are trapped in **alkaline fluid**: **urinary alkalinisation** speeds excretion of salicylate in overdose.",
+        "**Highly ionised drugs** (neuromuscular blocking agents, glycopyrronium) are permanently charged and **barely cross the placenta**.",
+        "This is why glycopyrronium, unlike atropine, does not cause fetal tachycardia."
+      ]}
+    ],
+    "followup": "Why does a local anaesthetic with a pKa close to physiological pH have a faster onset of action?"
+  }
+]

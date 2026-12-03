@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient has received several litres of 0.9% saline during a long laparotomy and now has a metabolic acidosis with a normal lactate. The examiner asks you to explain this using the Stewart approach.",
+    "questions": [
+      "What is a strong ion, and how is the apparent strong ion difference calculated?",
+      "What are the independent variables in the Stewart approach?",
+      "Why does large-volume 0.9% saline cause an acidosis?",
+      "Calculate the SID for a simple set of results and interpret it."
+    ],
+    "answer": [
+      {"h": "1. Definition and equation", "points": [
+        "A **strong ion** is one that is fully dissociated in solution at physiological pH, e.g. Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻ and lactate.",
+        "**SIDa = ([Na⁺] + [K⁺] + [Ca²⁺] + [Mg²⁺]) − ([Cl⁻] + [lactate])**, in mEq/l.",
+        "The normal value is about **40–42 mEq/l**.",
+        "To maintain electroneutrality, this positive gap is balanced mainly by HCO₃⁻ and weak acids (albumin and phosphate)."
+      ]},
+      {"h": "2. Stewart's independent variables", "points": [
+        "Stewart proposed that [H⁺] and [HCO₃⁻] are **dependent** variables, determined by three independent ones.",
+        "**SID**: a fall in SID causes acidosis; a rise causes alkalosis.",
+        "**PaCO₂**: the respiratory component.",
+        "**Total weak acids (A_TOT)**, mainly albumin and phosphate: hypoalbuminaemia causes an alkalosis that can mask an acidosis."
+      ]},
+      {"h": "3. Saline and hyperchloraemia", "points": [
+        "0.9% saline contains **154 mmol/l of both Na⁺ and Cl⁻**, so its own SID is zero.",
+        "Infusing large volumes dilutes the plasma SID towards zero, mainly by raising [Cl⁻] relative to [Na⁺].",
+        "The lower SID means more water dissociates to H⁺ to maintain electroneutrality: a **hyperchloraemic metabolic acidosis**.",
+        "Balanced crystalloids (e.g. Hartmann's) contain metabolisable anions such as lactate; once metabolised, the effective SID is closer to plasma and the acidosis is avoided."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "Na⁺ 140, K⁺ 4, Cl⁻ 102, lactate 1 mmol/l (ignoring the small Ca²⁺ and Mg²⁺ contribution).",
+        "SIDa ≈ 140 + 4 − 102 − 1 = **41 mEq/l**: normal.",
+        "After saline: Na⁺ 140, K⁺ 4, Cl⁻ 114, lactate 1 → SIDa ≈ 29 mEq/l: a low SID, consistent with hyperchloraemic acidosis.",
+        "A low SID with a normal lactate points to chloride excess; a gap between SIDa and the effective SID suggests unmeasured anions (e.g. ketones)."
+      ]}
+    ],
+    "followup": "How does hypoalbuminaemia affect the acid–base status of a critically ill patient in the Stewart model?"
+  }
+]

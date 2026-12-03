@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about respiratory compliance and how it changes in a ventilated patient on ICU.",
+    "questions": [
+      "Define compliance and give the equation, with units.",
+      "How do lung and chest wall compliance combine to give total respiratory compliance? Give normal values.",
+      "What is the difference between static and dynamic compliance, and what is specific compliance?",
+      "What factors reduce compliance, and why does this matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Compliance is the **change in volume per unit change in pressure**: **C = ΔV/ΔP**.",
+        "Units are ml/cmH₂O (or l/kPa).",
+        "It is the slope of the pressure–volume curve; its reciprocal is elastance (stiffness).",
+        "Lung compliance uses transpulmonary pressure (alveolar − intrapleural); chest wall uses intrapleural − atmospheric."
+      ]},
+      {"h": "2. Lung and chest wall in series", "points": [
+        "Lung and chest wall are **in series**, so their reciprocals add: **1/C_total = 1/C_lung + 1/C_chest wall** (elastances add).",
+        "Lung and chest wall compliance are each about **200 ml/cmH₂O**.",
+        "So 1/C_total = 1/200 + 1/200 = 2/200, giving C_total ≈ **100 ml/cmH₂O**.",
+        "Total compliance is therefore always lower than either component alone."
+      ]},
+      {"h": "3. Static, dynamic and specific", "points": [
+        "**Static compliance** is measured with no gas flow (e.g. inspiratory pause, plateau pressure), so it reflects elastic properties only.",
+        "**Dynamic compliance** is measured during flow (peak pressure), so it also includes airway resistance and is lower, especially at high respiratory rates.",
+        "**Specific compliance = C/FRC**, which corrects for lung size — so a child or a single lung has the same specific compliance as a normal adult lung.",
+        "Compliance is lowest at very low and very high lung volumes, where the P–V curve flattens."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Reduced lung compliance: **pulmonary oedema, ARDS, fibrosis, atelectasis, overdistension**.",
+        "Reduced chest wall compliance: **obesity, kyphoscoliosis, circumferential burns, abdominal distension, prone or Trendelenburg position**.",
+        "Low compliance means higher pressure for a given tidal volume, increasing work of breathing and barotrauma risk.",
+        "In ventilated patients, a fall in static compliance (rising plateau pressure) suggests lung or chest wall pathology; a rise in peak with unchanged plateau suggests increased airway resistance."
+      ]}
+    ],
+    "followup": "Why is compliance higher in an emphysematous lung, and why does that not make breathing easier?"
+  }
+]

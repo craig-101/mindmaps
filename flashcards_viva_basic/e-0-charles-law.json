@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the gas laws, starting with Charles' law.",
+    "questions": [
+      "State Charles' law and the conditions under which it applies.",
+      "Why must temperature be expressed in kelvin?",
+      "Explain the law in terms of the kinetic theory of gases.",
+      "Give a simple worked example and a clinical relevance."
+    ],
+    "answer": [
+      {"h": "1. Statement", "points": [
+        "**At constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature**: V ∝ T, or V/T = constant.",
+        "It is one of the three 'perfect gas laws', alongside Boyle's law (PV = constant at constant temperature) and the third gas law / Gay-Lussac's law (P ∝ T at constant volume).",
+        "Combined, they give the ideal gas equation PV = nRT.",
+        "It strictly applies to an **ideal gas**; real gases deviate near their boiling point and at high pressure."
+      ]},
+      {"h": "2. Why kelvin", "points": [
+        "Proportionality only holds from **absolute zero (0 K = −273.15 °C)**, where an ideal gas would in theory have zero volume.",
+        "Using Celsius gives nonsense: doubling from 10 °C to 20 °C does not double the volume.",
+        "Convert by adding 273 (more precisely 273.15) to the Celsius value."
+      ]},
+      {"h": "3. Kinetic theory", "points": [
+        "Temperature reflects the **mean kinetic energy of the gas molecules**.",
+        "Heating makes molecules move faster and strike the container walls harder and more often.",
+        "If pressure is to stay constant, the container must expand so that the collision rate per unit area of wall is unchanged; hence volume rises with temperature."
+      ]},
+      {"h": "4. Example and relevance", "points": [
+        "1 litre of gas at 273 K (0 °C) warmed to 310 K (37 °C) at constant pressure: V₂ = 1 × 310/273 ≈ **1.14 litres**.",
+        "Gas volumes are quoted at stated conditions (e.g. STPD, BTPS); converting a measured volume between these conditions uses Charles' and Boyle's laws, together with a correction for water vapour.",
+        "Cold, dry gas delivered to the lungs expands as it is warmed to body temperature, so tidal volumes measured at ambient conditions differ slightly from those at BTPS."
+      ]}
+    ],
+    "followup": "What are the conditions defined by STPD and BTPS, and why do respiratory physiologists need both?"
+  }
+]

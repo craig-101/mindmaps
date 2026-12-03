@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to define volume of distribution and explain why some drugs have a volume far larger than the body itself.",
+    "questions": [
+      "Define volume of distribution and state how it is calculated.",
+      "How is C₀ obtained from a plasma concentration–time curve?",
+      "What factors determine a drug's volume of distribution?",
+      "How is V_d used clinically? Give a worked loading-dose example."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "V_d is the **apparent volume into which a drug would have to distribute to give the observed plasma concentration**, assuming uniform concentration throughout.",
+        "**V_d = dose / C₀**, where C₀ is the plasma concentration at time zero; units are litres or L/kg.",
+        "It is a **theoretical** volume, not an anatomical space.",
+        "It can be much larger than total body water (≈42 L in a 70 kg adult) when a drug is concentrated in tissues."
+      ]},
+      {"h": "2. Finding C₀", "points": [
+        "After an IV bolus, plasma concentration is plotted on a **log scale against time**.",
+        "The terminal elimination phase is a straight line on a semi-log plot.",
+        "This line is **back-extrapolated to the y-axis** to give C₀, avoiding the early mixing and distribution phase.",
+        "For multicompartment drugs, different volumes (V₁, V_ss) are defined depending on which phase is used."
+      ]},
+      {"h": "3. Determinants", "points": [
+        "**Lipid solubility**: lipophilic drugs (e.g. fentanyl, propofol) enter tissues and have a large V_d.",
+        "**Plasma protein binding**: highly bound drugs stay in plasma and have a small V_d (e.g. warfarin); **tissue binding** increases it (e.g. digoxin, amiodarone).",
+        "**Ionisation**: ionised, polar drugs such as neuromuscular blockers stay mostly in extracellular fluid (small V_d).",
+        "Patient factors: **neonates (more body water), obesity, pregnancy, fluid overload and hypoalbuminaemia** all alter V_d."
+      ]},
+      {"h": "4. Clinical use and example", "points": [
+        "**Loading dose = target concentration × V_d**: V_d determines how much drug is needed to reach a concentration quickly.",
+        "Example: target 10 mg/L, V_d 0.5 L/kg in a 70 kg patient → V_d = 35 L, loading dose = 10 × 35 = **350 mg**.",
+        "V_d also affects half-life: **t½ = 0.693 × V_d / Cl**, so a large V_d prolongs elimination.",
+        "Drugs with a very large V_d are **poorly removed by haemodialysis** because little is in plasma."
+      ]}
+    ],
+    "followup": "Why does a neonate need a larger dose per kilogram of suxamethonium than an adult?"
+  }
+]

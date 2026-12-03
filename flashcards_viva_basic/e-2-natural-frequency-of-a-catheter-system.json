@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You have just set up an invasive arterial line and the trace looks spiky, with a very high systolic peak. The examiner asks you about the natural frequency of the catheter–transducer system.",
+    "questions": [
+      "What is natural frequency, and what factors determine it in a catheter–transducer system?",
+      "Why does the natural frequency of the system matter for the arterial waveform?",
+      "What is damping, and what is the optimal damping?",
+      "How would you test the system at the bedside, and how would you improve it?"
+    ],
+    "answer": [
+      {"h": "1. Natural frequency and its determinants", "points": [
+        "The **natural (resonant) frequency** is the frequency at which a system oscillates most freely once disturbed; if driven at this frequency it resonates and the signal is amplified.",
+        "For a fluid-filled catheter, f_n is **directly proportional to the radius** of the tubing and **inversely proportional to the square root of its length, its compliance and the density of the fluid**.",
+        "So **short, wide, stiff (non-compliant)** tubing gives a high natural frequency.",
+        "**Air bubbles** add compliance and lower the natural frequency; clots and kinks also degrade the system."
+      ]},
+      {"h": "2. Why it matters", "points": [
+        "The arterial pressure wave is a sum of a **fundamental frequency** (the heart rate) and several harmonics; about the first 8–10 harmonics are needed to reproduce it faithfully.",
+        "If the natural frequency of the system is close to any of these harmonics, those parts of the signal are **amplified by resonance**, distorting the trace.",
+        "The natural frequency should therefore be **well above** the highest important harmonic; this is harder at fast heart rates.",
+        "Resonance gives an exaggerated, spiky systolic peak: **systolic is overestimated and diastolic underestimated**, while mean pressure is relatively preserved."
+      ]},
+      {"h": "3. Damping", "points": [
+        "**Damping** is the tendency of a system to resist oscillation, caused by friction and other energy loss.",
+        "The damping coefficient D describes it: D = 1 is **critical damping**, where the system returns to baseline as fast as possible without overshoot.",
+        "**Optimal damping is D = 0.64**: there is a small overshoot, but it gives the fastest response with the least error over the range of frequencies in the arterial wave (amplitude accurate to within about 2%).",
+        "**Over-damping** (clots, air bubbles, kinks, narrow tubing) gives a flattened, slurred trace that underestimates systolic and overestimates diastolic."
+      ]},
+      {"h": "4. Testing and improving", "points": [
+        "The **fast flush (square wave) test**: flushing the line briefly and releasing it gives a square wave followed by oscillations.",
+        "An optimally damped system shows **one or two** oscillations before settling; many oscillations means under-damping, and none means over-damping.",
+        "The distance between oscillation peaks gives the natural frequency, and the ratio of successive peak heights gives the damping.",
+        "To improve: use short, wide, stiff, non-compliant tubing; remove air bubbles and clots; avoid extra taps and connections."
+      ]}
+    ],
+    "followup": "Why is the mean arterial pressure less affected than systolic and diastolic pressure when the system is badly damped?"
+  }
+]

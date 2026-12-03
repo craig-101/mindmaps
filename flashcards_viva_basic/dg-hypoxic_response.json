@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how minute ventilation changes as arterial PO₂ falls, and to explain the curve.",
+    "questions": [
+      "Draw the hypoxic ventilatory response, labelling the axes and key values.",
+      "Which receptors mediate this response and how do they sense hypoxia?",
+      "How does a raised PaCO₂ change the curve, and why?",
+      "What factors relevant to anaesthesia depress this response?"
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "Axes: **minute ventilation (L/min)** on the y-axis, **PaO₂ (kPa)** on the x-axis.",
+        "The curve is **roughly hyperbolic**: almost flat from high PaO₂ down past the normal value of about **13 kPa**, with **little response until PaO₂ falls below about 8 kPa**, after which ventilation rises steeply.",
+        "Plotted against **SpO₂** rather than PaO₂, the response is approximately **linear**.",
+        "The flat portion means mild hypoxaemia produces little drive to breathe."
+      ]},
+      {"h": "2. Peripheral chemoreceptors", "points": [
+        "Mediated by the **peripheral chemoreceptors**: mainly the **carotid bodies** at the carotid bifurcation (via the glossopharyngeal nerve), with a lesser role for the aortic bodies (via the vagus).",
+        "The carotid bodies have a very high blood flow relative to their size, so they sense **arterial PO₂ (not O₂ content)**; anaemia and carbon monoxide poisoning therefore cause little stimulation.",
+        "**Glomus (type I) cells**: hypoxia closes **O₂-sensitive K⁺ channels**, depolarising the cell, opening voltage-gated Ca²⁺ channels; Ca²⁺ entry triggers neurotransmitter release onto afferent nerve endings.",
+        "The central chemoreceptors do not respond to hypoxia; severe hypoxia directly depresses the respiratory centre."
+      ]},
+      {"h": "3. Effect of PaCO₂", "points": [
+        "A **raised PaCO₂ shifts the curve upwards** and makes it steeper: ventilation is higher at every PaO₂ and the hypoxic response is amplified.",
+        "This is **synergy**: the combined effect of hypoxia and hypercapnia is greater than the sum of the two separately.",
+        "The carotid bodies also respond to raised PaCO₂ and H⁺, contributing to the interaction.",
+        "Conversely, hypocapnia (e.g. at altitude) blunts the initial hypoxic response until renal compensation occurs."
+      ]},
+      {"h": "4. Factors depressing the response", "points": [
+        "**Volatile anaesthetic agents** depress the hypoxic response even at **sub-anaesthetic concentrations (about 0.1 MAC)**, so residual agent in recovery can impair the response to hypoxaemia.",
+        "**Opioids, benzodiazepines** and other sedatives also depress it.",
+        "**Bilateral carotid endarterectomy** can abolish the response because the carotid bodies are damaged or denervated.",
+        "Chronic hypoxaemia (e.g. some patients with COPD) and long-term high-altitude residence blunt the response."
+      ]}
+    ],
+    "followup": "Why can giving high-concentration oxygen to some patients with chronic hypercapnic respiratory failure cause a rise in PaCO₂?"
+  }
+]

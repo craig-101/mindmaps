@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the isotherms for nitrous oxide and explain the critical point.",
+    "questions": [
+      "Draw and label the pressure–volume isotherms for nitrous oxide at 20 °C, at the critical temperature and at 50 °C.",
+      "Explain the shape of each isotherm and the regions of the graph.",
+      "Define critical temperature, critical pressure and the difference between a gas and a vapour.",
+      "What are the practical implications for nitrous oxide and oxygen cylinders?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "y-axis: **pressure (bar)**; x-axis: **volume**. Each line is an **isotherm**: pressure against volume at a constant temperature.",
+        "A dashed **bell-shaped curve** encloses the **liquid + vapour** region; to its left is liquid, to its right vapour, and above the critical isotherm gas.",
+        "The **20 °C isotherm** has a **flat horizontal section at about 52 bar** inside the bell.",
+        "The **36.5 °C (critical) isotherm** just touches the top of the bell at the **critical point (72.5 bar)**; the **50 °C isotherm** is a smooth hyperbola-like curve, like Boyle's law."
+      ]},
+      {"h": "2. Shape of the isotherms", "points": [
+        "At 20 °C, compressing the vapour from the right raises pressure until the bell is reached; **liquid then starts to form**.",
+        "Along the flat section, further compression only converts vapour to liquid, so **pressure stays at the saturated vapour pressure**, which is set by temperature, not by volume.",
+        "Once all is liquid (left of the bell), the line rises almost vertically because **liquids are nearly incompressible**.",
+        "At 50 °C, no liquid forms at any pressure: the gas follows the gas laws approximately."
+      ]},
+      {"h": "3. Definitions", "points": [
+        "**Critical temperature**: the temperature above which a substance **cannot be liquefied by pressure alone**; for N₂O it is **36.5 °C**.",
+        "**Critical pressure**: the vapour pressure at the critical temperature (the pressure needed to liquefy it there); for N₂O **72.5 bar**.",
+        "At the critical point, **liquid and vapour become identical** (same density).",
+        "A **gas** is above its critical temperature; a **vapour** is below it and can be liquefied by pressure."
+      ]},
+      {"h": "4. Practical implications", "points": [
+        "At room temperature an N₂O cylinder is below 36.5 °C, so it contains **liquid and vapour**; the gauge reads the **SVP (≈52 bar at 20 °C)**, not the contents.",
+        "Pressure stays constant until the liquid is used up, so **contents are judged by weight**; the **filling ratio is 0.75 (0.67 in hot climates)** to leave room for expansion.",
+        "**O₂ (critical temperature −118 °C)** is a gas in its cylinder, so its **pressure falls in proportion to the contents**.",
+        "**Pseudo-critical temperature** applies to mixtures such as Entonox (about −7 °C), below which the N₂O may separate out."
+      ]}
+    ],
+    "followup": "On a hot day in a hot climate a nitrous oxide cylinder may exceed 36.5 °C. What does it then contain, and why is the filling ratio reduced?"
+  }
+]

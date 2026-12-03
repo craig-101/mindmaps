@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how core temperature changes during a long general anaesthetic without active warming, and to explain each phase.",
+    "questions": [
+      "Draw the graph of core temperature against time from induction and label its three phases.",
+      "Explain the mechanism of each phase, particularly the first.",
+      "How is heat lost from the anaesthetised patient, and how does anaesthesia impair thermoregulation?",
+      "Why does inadvertent hypothermia matter, and how do you prevent it?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "y-axis: **core temperature (°C)**, from about 37 down to 34.5; x-axis: **time from induction (hours)**.",
+        "**Phase 1 (first hour)**: a rapid fall of about **1–1.5 °C**.",
+        "**Phase 2 (about 1–3 hours)**: a slower, roughly **linear decline**.",
+        "**Phase 3 (from about 3 hours)**: a **plateau** at around 34.5–35 °C."
+      ]},
+      {"h": "2. Mechanism of the phases", "points": [
+        "**Phase 1: redistribution.** Anaesthetic drugs cause vasodilatation and inhibit tonic vasoconstriction, so heat moves from the warm **core to the cooler periphery**; total body heat changes little.",
+        "**Phase 2: heat loss exceeds production.** Metabolic heat production falls by roughly 20–30% under anaesthesia while losses to the cold theatre continue.",
+        "**Phase 3: plateau.** Either core temperature falls to the lowered threshold and **thermoregulatory vasoconstriction** traps heat in the core, or heat loss comes to equal production (e.g. with good warming or small operations).",
+        "Neuraxial anaesthesia also causes redistribution and impairs vasoconstriction below the block, and the patient may not feel cold."
+      ]},
+      {"h": "3. Heat loss and thermoregulation", "points": [
+        "**Radiation about 40%**, **convection about 30%**, **evaporation about 15–25%** (skin prep, open body cavities, respiratory tract) and **conduction about 5%**.",
+        "Normally the **interthreshold range** between sweating and vasoconstriction is only about 0.2 °C.",
+        "General anaesthesia **widens it to about 4 °C**, mostly by lowering the vasoconstriction and shivering thresholds, so the body tolerates a fall without responding.",
+        "Neonates and the elderly are at particular risk: large surface area to mass ratio in infants, reduced thermoregulatory reserve in the elderly."
+      ]},
+      {"h": "4. Consequences and prevention", "points": [
+        "Hypothermia (**core temperature below 36 °C**) increases **wound infection**, **bleeding** (platelet and clotting factor dysfunction), **cardiac events**, and **delays drug clearance** and recovery; shivering increases O₂ consumption.",
+        "**Prewarming** before induction reduces the core–peripheral gradient and therefore phase 1 redistribution, which is the largest single fall.",
+        "**Forced-air warming**, warmed IV and irrigation fluids, and a warm theatre help with phases 2 and 3.",
+        "Measure core temperature before induction and at least every 30 minutes, and don't start anaesthesia (except emergencies) if it is below 36 °C, as in NICE guidance."
+      ]}
+    ],
+    "followup": "Why is active warming during the first hour of anaesthesia relatively ineffective at stopping the initial fall in core temperature?"
+  }
+]

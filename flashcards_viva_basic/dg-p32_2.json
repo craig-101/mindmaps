@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a graph showing how absolute humidity varies with temperature, and to use it to explain why we humidify inspired gases.",
+    "questions": [
+      "Define absolute and relative humidity.",
+      "Draw the graph of absolute humidity against temperature, with lines for 100% and 50% relative humidity.",
+      "Use the graph to explain what happens when air is warmed or cooled.",
+      "Why does this matter in anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Absolute humidity**: the mass of water vapour present in a given volume of gas, in **g/m³** (or mg/L).",
+        "**Relative humidity**: the mass of water vapour present divided by the mass needed to saturate that volume at the same temperature, as a percentage.",
+        "Relative humidity can also be expressed as the ratio of actual to saturated vapour pressure."
+      ]},
+      {"h": "2. The graph", "points": [
+        "x-axis: **temperature (°C)**; y-axis: **absolute humidity (g/m³)**.",
+        "The **100% relative humidity** curve rises exponentially: warm gas can hold much more water.",
+        "Key points: fully saturated gas holds about **17 g/m³ at 20°C** and about **44 g/m³ at 37°C**.",
+        "The **50% relative humidity** curve lies below it, reaching 44 g/m³ only at a much higher temperature (just above 50°C on this graph)."
+      ]},
+      {"h": "3. Warming and cooling", "points": [
+        "If saturated gas is **warmed**, absolute humidity is unchanged but relative humidity falls: e.g. air saturated at 20°C (17 g/m³) warmed to 37°C has a relative humidity of 17/44 ≈ **39%**.",
+        "If saturated gas is **cooled**, it can hold less water, so the excess **condenses** (rain-out in breathing circuits).",
+        "The temperature at which a gas becomes saturated on cooling is the **dew point**."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Gas reaching the alveoli is normally at 37°C and fully saturated (44 g/m³); the upper airway normally provides the heat and moisture.",
+        "Dry medical gases delivered via a tracheal tube bypass the nose, causing **drying of mucosa**, impaired ciliary function, thick secretions, tube blockage and heat loss (latent heat of vaporisation).",
+        "Hence the use of **heat and moisture exchangers** and heated humidifiers.",
+        "Overheated humidifiers risk airway burns, and excessive condensation risks water in the circuit."
+      ]}
+    ],
+    "followup": "How does a hygroscopic heat and moisture exchanger work, and what are its limitations?"
+  }
+]

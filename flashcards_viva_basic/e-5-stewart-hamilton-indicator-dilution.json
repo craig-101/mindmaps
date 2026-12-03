@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient in ICU has a pulmonary artery catheter in place. The examiner asks how cardiac output is measured using indicator dilution.",
+    "questions": [
+      "State the Stewart–Hamilton equation and explain its principle.",
+      "Draw and describe the concentration–time curve. What is the problem of recirculation, and how is it dealt with?",
+      "How is the equation adapted for thermodilution?",
+      "What are the sources of error?"
+    ],
+    "answer": [
+      {"h": "1. The equation and principle", "points": [
+        "**CO = amount of indicator injected ÷ ∫C dt**, where ∫C dt is the area under the concentration–time curve measured downstream.",
+        "It is based on **conservation of mass**: all the indicator injected must pass the sampling point, carried by the blood flow.",
+        "The higher the flow, the more the indicator is diluted and the faster it passes, so the **area under the curve is smaller**: cardiac output is inversely proportional to the area.",
+        "Indicators used include dyes (indocyanine green), lithium and cold (thermodilution)."
+      ]},
+      {"h": "2. The curve and recirculation", "points": [
+        "After injection the concentration rises steeply to a peak, then falls away **exponentially**.",
+        "Before it reaches zero, a second hump appears as indicator that has gone round the circulation **recirculates** past the sampling point.",
+        "To exclude this, the falling limb is plotted on a **semi-logarithmic** scale, where it becomes a straight line, and is extrapolated to zero.",
+        "The area is then calculated from the first-pass curve only."
+      ]},
+      {"h": "3. Thermodilution", "points": [
+        "A known volume of cold fluid is injected into the right atrium through the proximal port of a PA catheter, and a **thermistor** near the tip measures the temperature change in the pulmonary artery.",
+        "**CO = V(T_b − T_i)K ÷ ∫ΔT_b dt**, where V is the injectate volume, T_b blood temperature, T_i injectate temperature, K a constant (density and specific heat of blood and injectate), and ∫ΔT_b dt the area under the temperature–time curve.",
+        "Cold is quickly lost to the tissues, so **recirculation is negligible**, and repeated measurements can be made.",
+        "Continuous methods use a heating filament on the catheter instead of a cold injection."
+      ]},
+      {"h": "4. Sources of error", "points": [
+        "**Intracardiac shunts** and **tricuspid regurgitation** cause the indicator to recirculate or mix poorly, giving wrong results.",
+        "Errors in injectate **volume or temperature**, or slow injection, change the curve; the injectate warms in the syringe if handled.",
+        "Cardiac output varies with the respiratory cycle, so several readings are averaged, ideally injected at the same point in the cycle.",
+        "Rapid infusions of other fluids or arrhythmias during measurement distort the curve."
+      ]}
+    ],
+    "followup": "Why is the result falsely high if less injectate is given than the computer has been told?"
+  }
+]

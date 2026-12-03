@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and label the circle of Willis.",
+    "questions": [
+      "Draw the circle of Willis and name the vessels that supply it.",
+      "Label the branches and segments of the circle.",
+      "Which branches arise from the vertebrobasilar system below the circle?",
+      "What is the functional significance of the circle for the anaesthetist?"
+    ],
+    "answer": [
+      {"h": "1. Supply", "points": [
+        "The circle is an arterial anastomosis at the base of the brain supplied by **two internal carotid arteries (ICAs)** anteriorly and the **basilar artery** posteriorly.",
+        "The basilar artery is formed by the union of the **two vertebral arteries** at the lower border of the pons.",
+        "The carotid system supplies most of the anterior brain; the vertebrobasilar system supplies the brainstem, cerebellum and occipital lobes."
+      ]},
+      {"h": "2. Components", "points": [
+        "Each ICA gives the **anterior cerebral artery** (A1 segment before the anterior communicating artery, A2 beyond it) and continues as the **middle cerebral artery**.",
+        "The two anterior cerebral arteries are joined by the **anterior communicating artery**.",
+        "The basilar artery divides into the two **posterior cerebral arteries** (P1 segment before, P2 beyond the posterior communicating artery).",
+        "The **posterior communicating arteries** join each ICA to the posterior cerebral artery, completing the ring."
+      ]},
+      {"h": "3. Vertebrobasilar branches", "points": [
+        "From each vertebral artery: the **posterior inferior cerebellar artery** and a contribution to the **anterior spinal artery**.",
+        "From the basilar artery: the **anterior inferior cerebellar artery**, **pontine branches** and the **superior cerebellar artery** just below its termination.",
+        "The anterior spinal artery supplies the anterior two thirds of the spinal cord."
+      ]},
+      {"h": "4. Clinical significance", "points": [
+        "The circle provides **collateral flow** if one supply vessel is occluded, e.g. during carotid endarterectomy cross-clamping.",
+        "It is **complete in only a minority of people**, so collateral flow cannot be relied on, which is why cerebral perfusion is monitored during carotid surgery (awake patient under regional, stump pressure or near-infrared spectroscopy).",
+        "The junctions of the circle, especially around the anterior communicating artery, are common sites of **berry aneurysms** causing subarachnoid haemorrhage.",
+        "Maintaining cerebral perfusion pressure depends on blood pressure management when autoregulation is impaired."
+      ]}
+    ],
+    "followup": "During carotid endarterectomy under general anaesthesia, how would you detect and manage cerebral ischaemia on cross-clamping?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with breathlessness listed for lung resection has pulmonary function tests showing a reduced transfer factor. The examiner asks you how diffusing capacity is measured and what it means.",
+    "questions": [
+      "What is diffusing capacity and how is it expressed for carbon monoxide?",
+      "Why is carbon monoxide used to measure it?",
+      "How is the test performed?",
+      "What increases and decreases DLCO, and why does it matter before lung resection?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Diffusing capacity (transfer factor) is the volume of gas transferred across the alveolar–capillary membrane per minute per unit of partial pressure gradient**.",
+        "For CO: DLCO = V̇CO/PACO, the CO uptake (ml/min) divided by alveolar CO partial pressure.",
+        "Units are ml/min/mmHg (or mmol/min/kPa in UK reports).",
+        "From Fick's law, it rises with membrane area and falls with membrane thickness."
+      ]},
+      {"h": "2. Why carbon monoxide", "points": [
+        "CO binds haemoglobin with **about 240 times the affinity of oxygen**, so it is taken up as fast as it arrives.",
+        "Capillary partial pressure of CO therefore stays close to zero, and the capillary pressure term can be ignored in the equation.",
+        "Its uptake is **diffusion-limited** rather than perfusion-limited, so it reflects the properties of the membrane and the blood's capacity to take it up."
+      ]},
+      {"h": "3. The test (single-breath method)", "points": [
+        "The patient exhales to residual volume, then inhales a vital capacity breath of a mixture containing a low concentration of CO and an inert tracer gas such as helium.",
+        "They hold their breath for about **10 seconds**, then exhale; an alveolar sample is analysed.",
+        "Dilution of the tracer gives the alveolar volume (VA) and the starting alveolar CO; the fall in CO over the breath hold gives the uptake.",
+        "KCO = DLCO/VA corrects for lung volume, helping separate loss of lung units from membrane disease."
+      ]},
+      {"h": "4. What changes it and why it matters", "points": [
+        "**Reduced**: fibrosis (thick membrane), emphysema (lost surface area), pulmonary embolism or pulmonary hypertension (lost capillary bed), anaemia (less Hb to bind CO), pneumonectomy.",
+        "**Increased**: polycythaemia, alveolar haemorrhage (extra Hb in the alveoli), exercise and supine position (more capillary recruitment).",
+        "Results should be corrected for haemoglobin.",
+        "Before lung resection, predicted postoperative DLCO is used with FEV₁ to estimate risk; a low predicted value indicates higher risk of complications and need for further testing such as CPET."
+      ]}
+    ],
+    "followup": "Why is oxygen transfer normally perfusion-limited at rest, and in what situations can it become diffusion-limited?"
+  }
+]

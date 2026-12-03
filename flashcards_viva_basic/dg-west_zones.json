@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the distribution of pulmonary blood flow in the upright lung and explain the West zones.",
+    "questions": [
+      "Draw the upright lung divided into West zones, with a graph of blood flow against height.",
+      "Define each zone in terms of alveolar, arterial and venous pressures.",
+      "Why does blood flow vary with height, and what is zone 4?",
+      "What clinical factors change the size of the zones?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "An outline of the upright lung divided horizontally into **zone 1 (apex)**, **zone 2 (middle)** and **zone 3 (base)**.",
+        "Beside it, a graph with **height up the lung** on the y-axis and **blood flow** on the x-axis.",
+        "Flow is **zero in zone 1**, **increases steeply down zone 2**, continues to increase more gradually in zone 3, then **falls slightly at the extreme base (zone 4)**.",
+        "Label the pressure relationships for each zone alongside."
+      ]},
+      {"h": "2. Pressure relationships", "points": [
+        "**Zone 1: PA > Pa > Pv**. Alveolar pressure exceeds arterial pressure, so capillaries collapse and there is **no flow**: alveolar dead space. It is not present in normal upright lungs.",
+        "**Zone 2: Pa > PA > Pv**. Flow is determined by **Pa − PA**, not by venous pressure: the **Starling resistor or waterfall** effect. Flow increases down the zone as Pa rises.",
+        "**Zone 3: Pa > Pv > PA**. Capillaries are fully open and flow is determined by the usual **Pa − Pv** gradient; flow is greatest here.",
+        "PA = alveolar pressure, Pa = pulmonary arterial pressure, Pv = pulmonary venous pressure."
+      ]},
+      {"h": "3. Why flow varies", "points": [
+        "The pulmonary circulation is a **low-pressure** system, so **gravity** (hydrostatic pressure) has a large effect: arterial and venous pressures rise down the lung.",
+        "Alveolar pressure is about the same throughout the lung, so the relationship between vascular and alveolar pressure changes with height.",
+        "Lower down, higher transmural pressure **distends and recruits** capillaries, lowering resistance and increasing flow.",
+        "**Zone 4**: at the extreme base, at low lung volumes, **interstitial pressure compresses extra-alveolar vessels**, so flow falls again."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Haemorrhage or hypovolaemia** lowers Pa, enlarging zone 1 and increasing dead space (a widened arterial–end-tidal CO₂ gradient).",
+        "**Positive pressure ventilation and PEEP** raise PA, which can also create zone 1 conditions.",
+        "Zones are defined by pressures, not anatomy: in the supine or lateral position they reorganise according to the new vertical axis, relevant to one-lung ventilation.",
+        "A pulmonary artery catheter tip should lie in **zone 3**, so that the wedge pressure reflects left atrial pressure rather than alveolar pressure."
+      ]}
+    ],
+    "followup": "How does ventilation vary from apex to base in the upright lung, and what does this mean for V/Q ratios?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a rotameter on the anaesthetic machine and explain how it measures flow.",
+    "questions": [
+      "Draw and label a rotameter.",
+      "Why is it called a constant-pressure, variable-orifice flowmeter?",
+      "How do the physical properties of the gas affect the reading at low and high flows?",
+      "What are the sources of error and the safety features of the rotameter bank?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "Gas from the regulator passes a **needle valve** at the base, then flows up a **tapered glass tube, wider at the top**, calibrated in L/min.",
+        "A **bobbin** floats in the gas stream; it has **flutes** cut into its rim that make it spin, showing it is not sticking and keeping it central.",
+        "A bobbin is **read at its top**; a ball float is read at its centre.",
+        "The tube is calibrated for **one specific gas** at 20 °C and 101.3 kPa."
+      ]},
+      {"h": "2. Constant pressure, variable orifice", "points": [
+        "The bobbin is supported by the pressure difference across it, which **always equals bobbin weight / its cross-sectional area**, so the pressure drop is constant.",
+        "As flow increases, the bobbin rises to a wider part of the tube, so the **annular gap (orifice) around it increases**.",
+        "The bobbin settles where the gap allows the set flow through at that fixed pressure drop.",
+        "Contrast a **fixed-orifice, variable-pressure** device such as a pneumotachograph."
+      ]},
+      {"h": "3. Gas properties", "points": [
+        "At **low flow** the gap is **long and narrow (tube-like)**, so flow is **laminar** and depends on **viscosity** (Hagen–Poiseuille).",
+        "At **high flow** the gap is **short and wide (orifice-like)**, so flow is **turbulent** and depends on **density**.",
+        "This is why each tube is calibrated only for its own gas, and why tubes are not interchangeable.",
+        "At **altitude**, reduced density means the rotameter **under-reads at high flows**; low-flow readings are little affected as viscosity does not change with pressure."
+      ]},
+      {"h": "4. Errors and safety", "points": [
+        "Errors: **static electricity** (bobbin sticks; tubes have an antistatic coating), **dirt**, and the **tube not being vertical** (bobbin touches the wall).",
+        "**O₂ enters the manifold last (downstream)**, so a leak from a cracked upstream tube loses another gas rather than O₂ and avoids a hypoxic mixture.",
+        "The O₂ control knob is **larger, ridged and colour-coded white**; a **mechanical or pneumatic link (e.g. N₂O/O₂ proportioning)** prevents an FiO₂ below about 0.25.",
+        "Many modern machines use **electronic flow sensors** with a virtual flowmeter display."
+      ]}
+    ],
+    "followup": "If a crack develops in the nitrous oxide rotameter tube, why does placing oxygen downstream protect the patient from a hypoxic mixture?"
+  }
+]

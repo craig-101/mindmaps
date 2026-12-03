@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the cell-based model of coagulation.",
+    "questions": [
+      "Why was the classical intrinsic/extrinsic cascade replaced by the cell-based model?",
+      "Draw the initiation phase and explain what happens.",
+      "Draw the amplification and propagation phases on the platelet surface, ending in stable fibrin.",
+      "Use the model to explain haemophilia and the sites of action of common anticoagulants."
+    ],
+    "answer": [
+      {"h": "1. Why a cell-based model", "points": [
+        "The classical cascade describes laboratory tests (PT, APTT) well but **does not explain bleeding in vivo**: it cannot explain why haemophiliacs bleed when the extrinsic pathway is intact.",
+        "The cell-based model emphasises that coagulation happens **on cell surfaces**: tissue factor-bearing cells and activated platelets.",
+        "It is described in overlapping phases: **initiation, amplification and propagation**."
+      ]},
+      {"h": "2. Initiation", "points": [
+        "Vessel injury exposes **tissue factor** on subendothelial cells, which binds and activates **factor VIIa**.",
+        "The TF–VIIa complex activates **X → Xa** and **IX → IXa**.",
+        "On the TF-bearing cell, **Xa with Va converts a small amount of prothrombin (II) to thrombin (IIa)**.",
+        "This small amount of thrombin is not enough for a clot but acts as the trigger; IXa diffuses across to the platelet surface."
+      ]},
+      {"h": "3. Amplification and propagation", "points": [
+        "**Amplification**: the trace thrombin activates platelets and cofactors V → Va and VIII → VIIIa (and activates XI).",
+        "**Propagation**: on the activated platelet surface, **VIIIa–IXa (tenase)** generates large amounts of Xa, and **Xa–Va (prothrombinase)** produces a **thrombin burst**.",
+        "Thrombin converts **fibrinogen → fibrin** and activates **XIII → XIIIa**, which cross-links fibrin into **stable fibrin**.",
+        "Platelet surface localisation keeps the reaction at the site of injury."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "**Haemophilia A and B** (lack of VIII or IX): initiation is normal, but platelet-surface tenase fails, so there is no thrombin burst and clots are weak.",
+        "Warfarin reduces vitamin K-dependent factors II, VII, IX and X; heparin enhances antithrombin to inhibit mainly thrombin and Xa.",
+        "Direct oral anticoagulants inhibit **Xa** (rivaroxaban, apixaban) or **thrombin** (dabigatran).",
+        "Recombinant VIIa is used to bypass inhibitors in haemophilia; tranexamic acid acts on fibrinolysis, not this pathway."
+      ]}
+    ],
+    "followup": "Which natural anticoagulant mechanisms stop the coagulation process spreading beyond the site of injury?"
+  }
+]

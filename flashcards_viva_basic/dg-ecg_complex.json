@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a normal ECG complex and explain its waves and intervals.",
+    "questions": [
+      "Draw a normal ECG complex on standard paper, labelling the waves.",
+      "What does each wave represent electrically?",
+      "Label the PR interval, QRS duration, ST segment and QT interval, giving normal values.",
+      "How do you calculate heart rate and corrected QT, and what are common abnormalities of the intervals?"
+    ],
+    "answer": [
+      {"h": "1. The complex and paper", "points": [
+        "Waves in order: **P, QRS (Q, R, S), T and sometimes U**, returning to the isoelectric baseline between them.",
+        "Standard paper speed **25 mm/s**: one small square = **0.04 s** and **0.1 mV**; one large square (5 small) = 0.2 s.",
+        "Standard calibration is 10 mm per mV."
+      ]},
+      {"h": "2. Electrical meaning", "points": [
+        "**P wave**: atrial depolarisation.",
+        "**QRS**: ventricular depolarisation; atrial repolarisation is hidden within it.",
+        "**T wave**: ventricular repolarisation.",
+        "**U wave**: late repolarisation (e.g. of Purkinje fibres); more prominent in hypokalaemia."
+      ]},
+      {"h": "3. Intervals", "points": [
+        "**PR interval: 0.12–0.20 s**, from the start of P to the start of QRS; reflects conduction through the atria and AV node.",
+        "**QRS duration < 0.12 s**.",
+        "**ST segment**: from end of QRS (J point) to start of T, normally isoelectric; the ventricles are fully depolarised.",
+        "**QT interval**: start of QRS to end of T; corrected **QTc < 0.44 s in men, < 0.46 s in women**."
+      ]},
+      {"h": "4. Calculation and abnormalities", "points": [
+        "**Rate = 300 / number of large squares between R waves** (regular rhythm); e.g. 4 large squares → 75 bpm.",
+        "**Bazett: QTc = QT / √RR** (seconds).",
+        "Long PR: first-degree heart block; short PR: pre-excitation (e.g. Wolff–Parkinson–White).",
+        "Wide QRS: bundle branch block, ventricular rhythm, hyperkalaemia, or sodium channel blockade (e.g. tricyclic or local anaesthetic toxicity); ST elevation or depression suggests ischaemia; long QT predisposes to torsades de pointes."
+      ]}
+    ],
+    "followup": "Which ECG changes would you expect as plasma potassium rises progressively?"
+  }
+]

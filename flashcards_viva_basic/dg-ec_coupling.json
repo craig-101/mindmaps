@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain how an action potential in a skeletal muscle fibre leads to contraction.",
+    "questions": [
+      "Draw the triad (T-tubule and sarcoplasmic reticulum) and label the key proteins.",
+      "Describe the sequence of events from action potential to contraction and relaxation.",
+      "How does excitation–contraction coupling differ in cardiac and smooth muscle?",
+      "Explain the relevance of this mechanism to malignant hyperthermia and its treatment."
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "The **sarcolemma** with a **T-tubule** invaginating into the fibre, flanked on each side by an **SR terminal cisterna**: together these form the **triad**.",
+        "In the T-tubule membrane, the **dihydropyridine (DHP) receptor**, a voltage-sensing L-type Ca²⁺ channel; facing it in the SR membrane, the **ryanodine receptor (RyR1)**, a Ca²⁺ release channel.",
+        "Ca²⁺ is stored in the SR, **bound to calsequestrin**; **SERCA** pumps return Ca²⁺ to the SR using ATP.",
+        "Below, the myofilaments: **thin actin filaments with troponin–tropomyosin** and **thick myosin filaments** with cross-bridge heads."
+      ]},
+      {"h": "2. Sequence of events", "points": [
+        "The muscle action potential spreads along the sarcolemma and **down the T-tubule**; the **DHP receptor senses the voltage change**.",
+        "In skeletal muscle the DHP receptor is **mechanically linked to RyR1**, opening it so that **Ca²⁺ floods from the SR into the cytoplasm** (about a 100-fold rise). Extracellular Ca²⁺ entry is not needed.",
+        "Ca²⁺ binds **troponin C**, shifting tropomyosin and exposing myosin-binding sites on actin; **myosin heads bind actin and cross-bridge cycling** occurs, using ATP.",
+        "**Relaxation**: SERCA pumps Ca²⁺ back into the SR (an active, ATP-requiring process), Ca²⁺ leaves troponin and tropomyosin blocks the binding sites again."
+      ]},
+      {"h": "3. Cardiac and smooth muscle", "points": [
+        "**Cardiac**: there is no direct mechanical link. Ca²⁺ entering through L-type channels during the plateau triggers **RyR2** to release more Ca²⁺ from the SR: **calcium-induced calcium release**.",
+        "Cardiac contraction therefore depends on extracellular Ca²⁺, and its force can be graded by the amount of Ca²⁺ entry.",
+        "**Smooth muscle** has **no troponin**: Ca²⁺ binds **calmodulin**, which activates **myosin light-chain kinase**, phosphorylating myosin to allow cross-bridge formation.",
+        "Smooth muscle Ca²⁺ comes from both extracellular entry and the SR (e.g. via IP₃ receptors)."
+      ]},
+      {"h": "4. Malignant hyperthermia", "points": [
+        "Caused by a mutation of **RyR1** (or less commonly the DHP receptor gene, **CACNA1S**), inherited in an autosomal dominant pattern.",
+        "Triggered by **volatile anaesthetic agents and suxamethonium**, which cause **uncontrolled Ca²⁺ release** from the SR.",
+        "Sustained contraction and ATP use for Ca²⁺ pumping cause a hypermetabolic state: rising end-tidal CO₂, tachycardia, rigidity, hyperthermia, acidosis, hyperkalaemia and rhabdomyolysis.",
+        "Treatment: stop triggers, hyperventilate with 100% O₂, give **dantrolene**, which **blocks RyR1** and reduces Ca²⁺ release, and treat complications; refer for testing."
+      ]}
+    ],
+    "followup": "Why does dantrolene cause relatively little cardiac depression even though it reduces Ca²⁺ release in skeletal muscle?"
+  }
+]

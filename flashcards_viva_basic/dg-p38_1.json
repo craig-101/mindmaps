@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a left ventricular pressure–volume loop, then show what happens when afterload is acutely increased.",
+    "questions": [
+      "Draw a normal LV pressure–volume loop with labelled axes, and mark the valve events and phases.",
+      "What is the end-systolic pressure–volume relationship, and what does its slope represent?",
+      "Draw the effect of an acute increase in afterload and explain the changes.",
+      "Calculate stroke volume and ejection fraction for both loops."
+    ],
+    "answer": [
+      {"h": "1. The normal loop", "points": [
+        "x-axis: **LV volume (ml)**; y-axis: **LV pressure (mmHg)**. The loop runs anticlockwise.",
+        "**A → B**: diastolic filling after the mitral valve opens at A (about 70 ml), rising along the end-diastolic pressure–volume curve to B (end-diastolic volume about 140 ml). The mitral valve closes at B.",
+        "**B → C**: isovolumetric contraction, a vertical line; the aortic valve opens at C (about 80 mmHg).",
+        "**C → D**: ejection, volume falls as pressure rises then falls; the aortic valve closes at D (end-systole). **D → A**: isovolumetric relaxation, a vertical line down."
+      ]},
+      {"h": "2. ESPVR", "points": [
+        "The **end-systolic pressure–volume line** joins the end-systolic points of loops at different loads, with an x-intercept (V₀) at a small positive volume.",
+        "Its slope, **end-systolic elastance (Ees)**, is a **load-independent index of contractility**.",
+        "Positive inotropes make the line steeper and shift it left; negative inotropes flatten it.",
+        "A line drawn from end-diastolic volume on the x-axis to the end-systolic point has a slope equal to **arterial elastance (Ea)**, an index of afterload."
+      ]},
+      {"h": "3. Increased afterload", "points": [
+        "With contractility and preload unchanged, the ventricle must generate a **higher pressure** before the aortic valve opens (C′ is higher than C).",
+        "Ejection ends when the loop meets the **same ESPVR line** at a higher pressure, so end-systolic point D′ lies up and to the right of D.",
+        "**End-systolic volume rises and stroke volume falls**; the arterial elastance line is steeper.",
+        "In the intact heart, the increased end-systolic volume raises preload for later beats, which partly restores stroke volume (Frank–Starling); a failing heart cannot compensate as well."
+      ]},
+      {"h": "4. Worked calculation", "points": [
+        "Loop 1: EDV 140 ml, ESV 70 ml → **SV = 70 ml**, EF = 70 / 140 = **50%**.",
+        "Loop 2 (high afterload): EDV 140 ml, ESV 85 ml → **SV = 55 ml**, EF = 55 / 140 ≈ **39%**.",
+        "The area inside the loop represents **stroke work**; the higher pressures increase myocardial O₂ demand even though less blood is ejected.",
+        "This explains why afterload reduction improves stroke volume in heart failure."
+      ]}
+    ],
+    "followup": "How would the loop change with an increase in preload alone, and how would that differ from an increase in contractility?"
+  }
+]

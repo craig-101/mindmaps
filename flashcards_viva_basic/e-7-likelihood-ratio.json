@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A new bedside test for difficult laryngoscopy has a sensitivity of 90% and a specificity of 80%. The examiner asks you how useful it is.",
+    "questions": [
+      "Define sensitivity and specificity.",
+      "Write the equations for the positive and negative likelihood ratios.",
+      "Calculate them for this test.",
+      "How do you interpret likelihood ratios, and why are they useful?"
+    ],
+    "answer": [
+      {"h": "1. Sensitivity and specificity", "points": [
+        "**Sensitivity** = true positives / all with the condition: the proportion of patients with the condition who test positive.",
+        "**Specificity** = true negatives / all without the condition: the proportion without the condition who test negative.",
+        "Both are properties of the test and **do not depend on prevalence**."
+      ]},
+      {"h": "2. Likelihood ratios", "points": [
+        "**LR+ = sensitivity / (1 − specificity)**: how much more likely a positive result is in someone with the condition than without it.",
+        "**LR− = (1 − sensitivity) / specificity**: how likely a negative result is in someone with the condition compared with someone without it.",
+        "Like sensitivity and specificity, they are independent of prevalence."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "LR+ = 0.9 / (1 − 0.8) = 0.9 / 0.2 = **4.5**.",
+        "LR− = (1 − 0.9) / 0.8 = 0.1 / 0.8 = **0.125**.",
+        "So a positive result moderately increases, and a negative result substantially reduces, the probability of difficult laryngoscopy."
+      ]},
+      {"h": "4. Interpretation", "points": [
+        "LR of 1 means the test adds nothing.",
+        "As a rule of thumb, **LR+ above 10** or **LR− below 0.1** produce large, often conclusive, changes in probability.",
+        "They convert pre-test to post-test probability: **post-test odds = pre-test odds × LR**.",
+        "This lets clinicians apply the test to their own population's prevalence, unlike positive and negative predictive values, which change with prevalence."
+      ]}
+    ],
+    "followup": "If the pre-test probability of difficult laryngoscopy is 10%, what is the post-test probability after a positive result with this test?"
+  }
+]

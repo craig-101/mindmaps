@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how acetylcholinesterase hydrolyses acetylcholine at the neuromuscular junction.",
+    "questions": [
+      "Draw acetylcholine and the active site of acetylcholinesterase, and label it.",
+      "Describe the steps of hydrolysis shown in your diagram.",
+      "How do edrophonium, neostigmine and organophosphates interact with this enzyme?",
+      "What is the clinical relevance of this mechanism to the anaesthetist?"
+    ],
+    "answer": [
+      {"h": "1. Structures", "points": [
+        "**Acetylcholine** is an ester: an acetyl group (CH₃–C=O) joined via an ester oxygen to choline (–CH₂–CH₂–N⁺(CH₃)₃), carrying a positively charged **quaternary ammonium** group.",
+        "The enzyme's active site has two parts: an **esteratic site** with a hydroxyl (OH) group (from a serine residue) and an **anionic site**.",
+        "The anionic site binds the positively charged quaternary nitrogen, positioning the ester bond over the esteratic site.",
+        "The diagram shows three stages: enzyme with substrate, acetylated enzyme releasing choline, and regenerated free enzyme releasing acetate."
+      ]},
+      {"h": "2. Steps of hydrolysis", "points": [
+        "ACh binds: quaternary N⁺ at the anionic site, carbonyl carbon at the esteratic site.",
+        "The serine OH attacks the ester bond, the acetyl group is transferred to the enzyme and **choline is released**, giving **acetylated acetylcholinesterase**.",
+        "The acetylated enzyme is rapidly hydrolysed by water, releasing **acetate** and regenerating the free OH at the esteratic site.",
+        "The whole cycle is **extremely fast**, so ACh action at the junction lasts only milliseconds; choline is taken back up into the nerve terminal to make new ACh."
+      ]},
+      {"h": "3. Anticholinesterases", "points": [
+        "**Edrophonium**: binds the anionic site by reversible electrostatic attraction (and hydrogen bonds at the esteratic site) without forming a covalent bond, so its action is short.",
+        "**Neostigmine** (and pyridostigmine): a carbamate that **carbamylates** the esteratic site; the carbamylated enzyme is hydrolysed much more slowly than the acetylated one, inhibiting the enzyme for longer.",
+        "**Organophosphates**: **phosphorylate** the esteratic site, forming a very stable bond; with time the complex 'ages' and becomes effectively irreversible, so recovery needs new enzyme synthesis.",
+        "Oximes such as pralidoxime can reactivate the phosphorylated enzyme if given before ageing occurs."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Neostigmine increases ACh at the junction to **reverse non-depolarising neuromuscular block** by competition at the nicotinic receptor.",
+        "Muscarinic side effects (bradycardia, salivation, bronchospasm, gut activity) need an antimuscarinic such as glycopyrronium.",
+        "Neostigmine cannot reverse profound block and may worsen a depolarising (suxamethonium) block.",
+        "Organophosphate poisoning causes a cholinergic crisis treated with atropine, oximes and supportive care; plasma cholinesterase (a different enzyme) is also inhibited, prolonging suxamethonium."
+      ]}
+    ],
+    "followup": "How does acetylcholinesterase differ from plasma (butyryl) cholinesterase in its location and substrates?"
+  }
+]

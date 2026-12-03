@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the renal corpuscle and explain how the glomerular filtrate is formed.",
+    "questions": [
+      "Draw and label the glomerulus and Bowman's capsule.",
+      "Describe the three layers of the filtration barrier and what each one excludes.",
+      "Draw the pressures along the glomerular capillary and calculate net filtration pressure.",
+      "How is GFR kept constant, and what is the filtration fraction?"
+    ],
+    "answer": [
+      {"h": "1. The renal corpuscle", "points": [
+        "A tuft of about **50 parallel glomerular capillary loops** lies between the **afferent arteriole** (wider) and the **efferent arteriole** (narrower).",
+        "It is enclosed by **Bowman's capsule**: the parietal epithelium outside, **Bowman's space** receiving filtrate, and **podocytes** (visceral epithelium) whose foot processes wrap the capillaries.",
+        "**Mesangial cells** support the loops, phagocytose and can contract to alter filtration surface area.",
+        "At the vascular pole, **juxtaglomerular (granular) cells** in the afferent arteriole secrete **renin** and the **macula densa** senses distal tubular NaCl; the **proximal tubule** leaves at the urinary pole."
+      ]},
+      {"h": "2. The filtration barrier", "points": [
+        "**Fenestrated endothelium**: pores of about 70–100 nm stop **cells**.",
+        "**Basement membrane**: **negatively charged** (heparan sulfate), so it repels anionic proteins such as albumin.",
+        "**Podocyte slit diaphragms** (containing nephrin): the final **size barrier**.",
+        "Molecules under about 7 kDa are freely filtered; **albumin (69 kDa, anionic) is barely filtered**; cations pass more easily than anions of the same size."
+      ]},
+      {"h": "3. Pressures and net filtration", "points": [
+        "**Net filtration pressure = P(GC) − P(BS) − π(GC)** (oncotic pressure in Bowman's space is negligible).",
+        "**Glomerular capillary hydrostatic pressure stays high (about 55 mmHg)** along the capillary because the efferent arteriole is downstream.",
+        "**Bowman's space pressure is about 15 mmHg**; **oncotic pressure rises from about 25 to 35 mmHg** as protein-free fluid is filtered off.",
+        "Afferent end: 55 − 15 − 25 = **15 mmHg**; efferent end: about 55 − 15 − 35 = **5 mmHg**, falling towards about 3 mmHg as P(GC) dips slightly, so filtration continues along most of the capillary."
+      ]},
+      {"h": "4. Control and filtration fraction", "points": [
+        "GFR is about **125 ml/min**; the **filtration fraction (GFR / renal plasma flow) is about 0.2**.",
+        "**Autoregulation** keeps GFR fairly constant over a wide range of blood pressure by the **myogenic response** of the afferent arteriole and **tubuloglomerular feedback** via the macula densa.",
+        "**Efferent arteriolar constriction** (angiotensin II) maintains P(GC) and GFR when perfusion falls; this is why ACE inhibitors can reduce GFR in renal artery stenosis or hypovolaemia.",
+        "Afferent constriction (e.g. sympathetic activity, NSAIDs blocking vasodilator prostaglandins) reduces GFR."
+      ]}
+    ],
+    "followup": "Why might a patient on an ACE inhibitor and an NSAID develop acute kidney injury when they become hypovolaemic perioperatively?"
+  }
+]

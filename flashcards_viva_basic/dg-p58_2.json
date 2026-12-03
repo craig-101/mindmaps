@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structure of suxamethonium and explain how its structure relates to its actions.",
+    "questions": [
+      "Draw the chemical structure of suxamethonium and describe its key features.",
+      "Explain its mechanism of action at the neuromuscular junction.",
+      "How is it metabolised, and what happens in plasma cholinesterase deficiency?",
+      "What are its main side effects and contraindications?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "Suxamethonium (succinylcholine) is **two acetylcholine molecules joined back to back** through their acetyl groups, forming a succinic acid diester.",
+        "Each end has a **quaternary ammonium group** (N⁺ with three methyl groups), linked by CH₂CH₂ to an ester bond; the central portion is the succinyl (CH₂CH₂) chain between two carbonyls.",
+        "The permanently charged quaternary ammonium groups make it **highly water soluble and ionised**, so it has a small volume of distribution and does not cross the blood–brain barrier or placenta to a significant extent.",
+        "The two **ester bonds** are the sites of hydrolysis by plasma cholinesterase."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "It is a **depolarising neuromuscular blocker**: it binds to the α subunits of the nicotinic acetylcholine receptor and opens the channel, like acetylcholine.",
+        "This produces depolarisation seen as **fasciculations**, then flaccid paralysis.",
+        "Because it is not broken down by acetylcholinesterase at the junction, depolarisation persists; the perijunctional Na⁺ channels become inactivated and the muscle cannot respond (**phase I block**).",
+        "Phase I block shows no fade on train-of-four, no post-tetanic potentiation and is potentiated by anticholinesterases; repeated or large doses can cause a **phase II block** resembling non-depolarising block."
+      ]},
+      {"h": "3. Metabolism", "points": [
+        "Rapidly hydrolysed by **plasma cholinesterase (butyrylcholinesterase)** in plasma, first to succinylmonocholine and choline, then more slowly to succinic acid and choline.",
+        "Most of an IV dose is hydrolysed before reaching the junction, and its action ends as it diffuses away from the junction into plasma; duration is typically a few minutes.",
+        "**Inherited deficiency** (abnormal genes on chromosome 3) or **acquired** reductions (pregnancy, liver disease, malnutrition, drugs such as neostigmine) prolong its action.",
+        "Homozygous atypical patients may be paralysed for hours: management is **continued sedation and ventilation** until recovery, then testing of the patient and family."
+      ]},
+      {"h": "4. Side effects and contraindications", "points": [
+        "**Hyperkalaemia** (normally a rise of about 0.5 mmol/l), exaggerated in burns, denervation, spinal injury and prolonged immobility because of extrajunctional receptor proliferation.",
+        "**Bradycardia**, particularly with a second dose or in children (muscarinic stimulation at the sinoatrial node).",
+        "Myalgia, raised intraocular, intragastric and intracranial pressure, and **anaphylaxis**.",
+        "It is a **trigger for malignant hyperthermia**, and is contraindicated in MH susceptibility, hyperkalaemia and certain myopathies."
+      ]}
+    ],
+    "followup": "Why are fasciculations followed by myalgia, and how can the incidence of myalgia be reduced?"
+  }
+]

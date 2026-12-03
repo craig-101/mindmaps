@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient taking oral morphine is nil by mouth after surgery and needs the equivalent intravenous dose. The examiner asks you about bioavailability.",
+    "questions": [
+      "Define bioavailability and state the equation.",
+      "How would you measure it? Draw the plasma concentration–time curves you would use.",
+      "What factors reduce oral bioavailability?",
+      "Work through a simple calculation and explain its clinical relevance."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Bioavailability (F) is **the fraction of an administered dose that reaches the systemic circulation unchanged**.",
+        "**F = AUC_oral / AUC_IV**, using the area under the plasma concentration–time curve for each route, corrected for dose.",
+        "**IV bioavailability is 1 by definition**, as the whole dose enters the circulation."
+      ]},
+      {"h": "2. Measurement", "points": [
+        "Give the drug IV and orally (on separate occasions) and measure plasma concentrations over time.",
+        "The IV curve starts at its peak and falls; the oral curve rises to a later, lower peak and then falls.",
+        "Compare the areas under the two curves; if doses differ, F = (AUC_oral × Dose_IV) / (AUC_IV × Dose_oral)."
+      ]},
+      {"h": "3. Factors reducing oral F", "points": [
+        "**Drug factors**: poor solubility, ionisation, large molecular size, formulation, instability in gastric acid.",
+        "**Patient factors**: vomiting, gut transit time, gut wall metabolism and P-glycoprotein efflux, reduced absorptive area or gut perfusion.",
+        "**Hepatic first-pass metabolism**: drug absorbed into the portal circulation is metabolised before reaching the systemic circulation (e.g. morphine, GTN, propranolol).",
+        "Routes that avoid the portal system (sublingual, rectal in part, transdermal) avoid much first-pass metabolism."
+      ]},
+      {"h": "4. Calculation and relevance", "points": [
+        "If a 10 mg dose gives an oral AUC of 30 units and an IV AUC of 60 units for the same dose, **F = 30 / 60 = 0.5**.",
+        "To give the same systemic exposure, the IV dose is F × oral dose, so an oral dose of 20 mg corresponds to about 10 mg IV.",
+        "Morphine has low oral bioavailability from first-pass metabolism, which is why oral doses are higher than IV doses.",
+        "Liver disease or portosystemic shunting may increase oral bioavailability of high-extraction drugs."
+      ]}
+    ],
+    "followup": "What is the difference between bioavailability and bioequivalence?"
+  }
+]

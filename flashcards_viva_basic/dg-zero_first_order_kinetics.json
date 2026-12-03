@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw plasma concentration against time for drugs eliminated by first-order and zero-order kinetics, and to relate these to the Michaelis–Menten curve.",
+    "questions": [
+      "Draw concentration–time curves for first-order and zero-order elimination on the same axes.",
+      "Draw the rate of elimination against plasma concentration and mark V_max and K_m.",
+      "Explain how one curve explains both types of kinetics.",
+      "Give examples of drugs showing zero-order kinetics and the clinical consequences, with a simple numerical example."
+    ],
+    "answer": [
+      {"h": "1. Concentration–time curves", "points": [
+        "Axes: **plasma concentration** (y) against **time** (x).",
+        "**First order**: an **exponential decay** curve: a **constant fraction** is eliminated per unit time, so the rate falls as concentration falls and the half-life is constant.",
+        "**Zero order**: a **straight line** with constant downward slope: a **constant amount** is eliminated per unit time, regardless of concentration.",
+        "On a semi-logarithmic plot (log concentration), first-order elimination becomes a straight line with slope −k, while zero order becomes a curve."
+      ]},
+      {"h": "2. Rate against concentration", "points": [
+        "Axes: **rate of elimination** (y) against **plasma concentration** (x).",
+        "A **rectangular hyperbola** rising steeply at first, then levelling off towards a plateau at **V_max** (drawn as a horizontal dashed line).",
+        "**K_m** is the concentration at which the rate is **V_max/2**.",
+        "Described by **rate = V_max × C / (K_m + C)**."
+      ]},
+      {"h": "3. One curve, two kinetics", "points": [
+        "When **C ≪ K_m**, rate ≈ (V_max/K_m) × C, i.e. **proportional to concentration**: the steep initial part of the curve, **first-order kinetics**.",
+        "When **C ≫ K_m**, the enzymes are **saturated** and rate ≈ V_max, a constant: the plateau, **zero-order kinetics**.",
+        "Most drugs are used at concentrations well below K_m and behave as first order.",
+        "Drugs with a K_m in the therapeutic range switch from first to zero order as the dose rises."
+      ]},
+      {"h": "4. Examples and consequences", "points": [
+        "**Ethanol, phenytoin, high-dose aspirin, thiopental at high doses** and heparin show saturation (zero-order) kinetics.",
+        "Once saturated, **small dose increases cause large rises in plasma concentration**, and half-life is not constant, so toxicity and slow recovery occur.",
+        "Example: starting at 80 mg/L, a first-order drug with t½ of 2 h falls to 40, 20, then **10 mg/L after 6 h**; a zero-order drug eliminated at 10 mg/L per hour falls to 20 mg/L at 6 h and reaches zero at **8 h**.",
+        "These drugs need therapeutic drug monitoring and cautious dosing; prolonged thiopental infusion leads to very slow waking."
+      ]}
+    ],
+    "followup": "Why is it impossible to define a fixed half-life for a drug being eliminated by zero-order kinetics?"
+  }
+]

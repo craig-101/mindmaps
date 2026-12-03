@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about electrical power, and how surgical diathermy uses the heating effect of a current.",
+    "questions": [
+      "Define electrical power and state the equations that relate it to voltage, current and resistance.",
+      "Work through a simple example.",
+      "How does diathermy use this to cut and coagulate tissue?",
+      "Why do diathermy burns happen at the patient plate, and how are they prevented?"
+    ],
+    "answer": [
+      {"h": "1. Definition and equations", "points": [
+        "Power is the **rate of doing work**, or energy used per unit time; the unit is the **watt** (1 W = 1 J/s).",
+        "In a circuit, **P = V × I**, where V is voltage in volts and I is current in amps.",
+        "Using Ohm's law (V = IR), this becomes **P = I²R**, or P = V²/R.",
+        "Because power rises with the **square of the current**, doubling the current through the same resistance gives four times the heat."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "A current of 2 A flows through a resistance of 50 Ω.",
+        "P = I²R = 2² × 50 = **200 W**.",
+        "The voltage needed is V = IR = 2 × 50 = 100 V, and P = V × I = 100 × 2 = 200 W, which gives the same answer.",
+        "If the current is doubled to 4 A, the power becomes 16 × 50 = 800 W, four times as much."
+      ]},
+      {"h": "3. Diathermy", "points": [
+        "Diathermy passes a **high-frequency** alternating current (hundreds of kHz to MHz) through tissue; at these frequencies the current does not stimulate nerves or muscle or cause ventricular fibrillation.",
+        "The heating effect depends on **current density** (current per unit area): at the small tip of the active electrode the density is very high, so a lot of heat is produced in a small area.",
+        "**Cutting** uses a continuous waveform that boils cell water and splits tissue; **coagulation** uses a pulsed (interrupted) waveform that dries and seals vessels.",
+        "**Bipolar** diathermy passes current only between the two tips of the forceps, so it needs less power and no patient plate."
+      ]},
+      {"h": "4. Patient plate burns", "points": [
+        "In **monopolar** diathermy the current returns through a large patient plate, so the current density there is low and little heat is made.",
+        "If the plate is **partly detached**, or placed over a poor contact area, the contact area falls, current density rises and the same current causes a burn.",
+        "Current can also take another path to earth (for example through ECG electrodes or metal on the table) and burn at a small contact point.",
+        "Prevention: a large plate with good contact on well-perfused skin near the operating site, away from bony areas and metal implants, and modern **isolated (floating) outputs** with plate-contact monitoring alarms."
+      ]}
+    ],
+    "followup": "Why does a high-frequency current not cause ventricular fibrillation, when a 50 Hz mains current of the same size would?"
+  }
+]

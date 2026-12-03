@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a defibrillator circuit containing a capacitor and an inductor and asks you what the inductor is for, beginning with inductive reactance.",
+    "questions": [
+      "What is an inductor and what is inductive reactance?",
+      "State the equation for inductive reactance and define its terms and units.",
+      "How does reactance vary with frequency, and how does this compare with a capacitor?",
+      "Why is an inductor included in a defibrillator? Calculate the reactance of a 0.1 H inductor at 50 Hz."
+    ],
+    "answer": [
+      {"h": "1. Inductors and reactance", "points": [
+        "An inductor is a **coil of wire in which a changing current induces a magnetic field and a back-EMF that opposes the change** (Faraday's and Lenz's laws).",
+        "Reactance is the opposition of an inductor or capacitor to alternating current; it is measured in ohms, like resistance.",
+        "Unlike resistance, reactance **depends on frequency** and does not dissipate energy as heat; energy is stored in the field and returned.",
+        "Impedance is the total opposition to AC, combining resistance and reactance."
+      ]},
+      {"h": "2. The equation", "points": [
+        "**X_L = 2πfL**.",
+        "X_L = inductive reactance (Ω); f = frequency of the current (Hz); L = inductance (henry, H).",
+        "One henry is the inductance that produces a back-EMF of 1 volt when current changes at 1 ampere per second."
+      ]},
+      {"h": "3. Frequency dependence", "points": [
+        "X_L is **proportional to frequency**: an inductor passes DC and low frequencies easily but opposes rapidly changing (high-frequency) current.",
+        "A capacitor does the opposite: X_C = 1/(2πfC), so it blocks DC and passes high frequencies.",
+        "This frequency dependence lets inductors and capacitors be combined as filters in monitoring equipment, e.g. to reject mains or diathermy interference."
+      ]},
+      {"h": "4. Defibrillator and worked example", "points": [
+        "The capacitor stores the charge; without an inductor it would discharge in a very brief, high-peak spike.",
+        "The inductor **opposes the rapid rise in current, prolonging and smoothing the pulse** into a damped waveform over a few milliseconds.",
+        "This lowers peak current, improves the effectiveness of the shock and reduces myocardial damage.",
+        "Worked example: X_L = 2 × π × 50 × 0.1 ≈ **31.4 Ω**."
+      ]}
+    ],
+    "followup": "Why is the stored energy of a defibrillator greater than the energy actually delivered to the patient?"
+  }
+]

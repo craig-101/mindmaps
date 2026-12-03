@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the oxygen cascade from room air to the mitochondria.",
+    "questions": [
+      "Draw the oxygen cascade, labelling each step with its approximate PO₂.",
+      "Explain what causes the fall in PO₂ at each step.",
+      "What causes the small gap between alveolar and arterial PO₂?",
+      "How would hypoventilation, shunt or anaemia affect the cascade?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "y-axis: **PO₂ (kPa)**; x-axis: successive stages of the cascade, drawn as a **descending staircase**.",
+        "**Dry air 21 kPa** → **trachea (saturated) about 19.9 kPa** → **alveolar gas about 13.6 kPa** → **arterial blood about 13 kPa**.",
+        "**End-capillary (venous) blood about 5.3 kPa** → **mitochondria under 3 kPa**.",
+        "Each step has an equation: air PO₂ = FiO₂ × PB; tracheal PO₂ = FiO₂(PB − PH₂O); alveolar PO₂ = FiO₂(PB − PH₂O) − PACO₂/R."
+      ]},
+      {"h": "2. Causes of each fall", "points": [
+        "**Humidification** in the upper airway adds water vapour (6.3 kPa at 37 °C), diluting oxygen: 0.21 × (101.3 − 6.3) ≈ 19.9 kPa.",
+        "In the alveoli, oxygen is continuously **taken up into blood while CO₂ is added**, and fresh gas mixes with the FRC — the alveolar gas equation describes this.",
+        "From capillary blood to tissues, oxygen diffuses down its gradient and is consumed, so venous PO₂ falls to about 5.3 kPa.",
+        "Mitochondrial PO₂ is very low; oxidative phosphorylation continues until PO₂ falls to a critical level (the **Pasteur point**), below which metabolism becomes anaerobic."
+      ]},
+      {"h": "3. Alveolar–arterial gradient", "points": [
+        "The small A–a gradient is **due to venous admixture**.",
+        "Contributors are **true shunt** (bronchial and Thebesian veins draining into the left heart) and **V/Q mismatch**, especially low V/Q areas.",
+        "Diffusion limitation contributes little in health.",
+        "The gradient widens with age, lung disease and in the supine, anaesthetised patient (atelectasis)."
+      ]},
+      {"h": "4. Disturbances", "points": [
+        "**Hypoventilation** raises PACO₂ and so lowers alveolar PO₂, with a normal A–a gradient; it is corrected by supplemental oxygen.",
+        "**Shunt** widens the A–a gradient; a large shunt responds poorly to increased FiO₂ because shunted blood never meets alveolar gas.",
+        "**Anaemia** leaves PaO₂ normal but reduces oxygen content and delivery, so tissue and venous PO₂ fall further.",
+        "Increased FiO₂ or hyperbaric oxygen raises the top of the cascade and the gradient driving oxygen to the tissues."
+      ]}
+    ],
+    "followup": "Why does a shunt of more than about 30% respond poorly to increasing the inspired oxygen concentration?"
+  }
+]

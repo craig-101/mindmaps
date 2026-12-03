@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the neuromuscular junction and describe the sequence of events in neuromuscular transmission.",
+    "questions": [
+      "Draw and label the neuromuscular junction.",
+      "Describe the sequence of events from the nerve action potential to muscle depolarisation.",
+      "What is the structure of the postjunctional receptor, and what is the margin of safety?",
+      "Where do neuromuscular blocking drugs and their reversal agents act, and what are extrajunctional receptors?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "**Presynaptic nerve terminal** containing **mitochondria** and **synaptic vesicles** of acetylcholine (ACh); **voltage-gated Ca²⁺ channels** and **prejunctional nicotinic receptors** sit on the terminal membrane.",
+        "The **synaptic cleft (about 50 nm)** contains **acetylcholinesterase** in the basement membrane.",
+        "The **postjunctional membrane** of the muscle fibre is thrown into **junctional folds**: **nicotinic ACh receptors on the crests** and **voltage-gated Na⁺ channels (Nav1.4) in the troughs**."
+      ]},
+      {"h": "2. Sequence of events", "points": [
+        "ACh is synthesised from **choline and acetyl-CoA by choline acetyltransferase** and packaged into vesicles; **one quantum (one vesicle) contains about 5000–10 000 ACh molecules**.",
+        "The **nerve action potential** opens **P/Q-type voltage-gated Ca²⁺ channels**; Ca²⁺ entry triggers vesicle fusion via **SNARE proteins** and ACh release.",
+        "ACh diffuses across the cleft and binds postjunctional receptors, opening their channels (**Na⁺ in, K⁺ out**), producing an **end-plate potential**.",
+        "If threshold is reached, Na⁺ channels generate a **muscle action potential** that spreads along the sarcolemma.",
+        "**Acetylcholinesterase** rapidly hydrolyses ACh to **choline and acetate**; choline is taken back up into the nerve terminal."
+      ]},
+      {"h": "3. Receptor and margin of safety", "points": [
+        "The adult receptor is a **pentamer of α₂βδε** subunits around a central ion channel.",
+        "**Both α subunits must bind ACh** for the channel to open.",
+        "There is a large **margin of safety**: twitch height only starts to fall at about **70–75% receptor occupancy**, and about **92% occupancy** is needed for complete block.",
+        "This is why clinical tests of reversal can appear normal while many receptors are still occupied."
+      ]},
+      {"h": "4. Drugs and extrajunctional receptors", "points": [
+        "**Non-depolarising agents** competitively block the α subunits; **suxamethonium** binds and depolarises, causing a sustained depolarisation block.",
+        "Block of the **prejunctional α3β2 receptors**, which provide positive feedback on ACh release, causes **train-of-four fade** with non-depolarising agents.",
+        "**Anticholinesterases** (neostigmine) raise ACh in the cleft to overcome competitive block; **sugammadex** encapsulates rocuronium or vecuronium.",
+        "After **denervation, burns or immobility**, **extrajunctional receptors** (fetal γ subunit instead of ε) spread across the muscle membrane, causing **resistance to non-depolarising agents** and **hyperkalaemia with suxamethonium**."
+      ]}
+    ],
+    "followup": "Why does myasthenia gravis increase sensitivity to non-depolarising neuromuscular blockers but cause resistance to suxamethonium?"
+  }
+]

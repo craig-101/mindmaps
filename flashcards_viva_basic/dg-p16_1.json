@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relationship between cerebral blood flow and mean arterial pressure, and to show how it changes in chronic hypertension.",
+    "questions": [
+      "Draw and label the autoregulation curve, including the axes, units and normal values.",
+      "What mechanisms underlie cerebral autoregulation?",
+      "How and why does the curve change in chronic hypertension?",
+      "What are the clinical implications for anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "x-axis: **MAP (mmHg)**; y-axis: **cerebral blood flow (ml/100 g/min)**.",
+        "Normal CBF is **about 50 ml/100 g/min** (roughly 750 ml/min, about 15% of cardiac output).",
+        "The curve is **flat between a MAP of about 50 and 150 mmHg**: the autoregulation range, where CBF stays constant.",
+        "Below the lower limit flow falls steeply towards zero (pressure-passive); above the upper limit flow rises steeply with pressure (breakthrough)."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Myogenic**: arteriolar smooth muscle contracts when stretched by a rise in pressure and relaxes when pressure falls.",
+        "**Metabolic**: local metabolites (H⁺, adenosine, K⁺) dilate vessels when flow is inadequate.",
+        "Neurogenic and endothelial (NO) mechanisms contribute.",
+        "Autoregulation takes several seconds to minutes and is **impaired by head injury, volatile agents at high concentration, hypercapnia and hypoxia**."
+      ]},
+      {"h": "3. Chronic hypertension", "points": [
+        "The whole plateau is **shifted to the right**: both the lower and upper limits occur at higher MAP.",
+        "This reflects **structural adaptation**: hypertrophy and remodelling of the arteriolar walls.",
+        "So a MAP that is normal for most people may fall **below the lower limit** for a hypertensive patient, giving cerebral ischaemia.",
+        "The curve shown also illustrates that **flow falls to zero at a higher MAP** in chronic hypertension."
+      ]},
+      {"h": "4. Clinical implications", "points": [
+        "In hypertensive patients, keep MAP **within about 20% of the usual baseline** rather than aiming for a fixed number.",
+        "Beware **post-induction hypotension, beach-chair positioning and deliberate hypotension**, which may push CBF below the plateau.",
+        "With treatment the curve can shift partly back towards normal over weeks to months.",
+        "Remember CBF also depends on PaCO₂ (roughly linear between about 3 and 10 kPa) and is increased by hypoxia below a PaO₂ of about 8 kPa."
+      ]}
+    ],
+    "followup": "How would you draw the effect of PaCO₂ on cerebral blood flow, and how does hyperventilation interact with the autoregulation curve?"
+  }
+]

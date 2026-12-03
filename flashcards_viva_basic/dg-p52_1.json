@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the chemical structure of propofol and relate it to the drug's properties.",
+    "questions": [
+      "Draw and name the structure of propofol, numbering the ring.",
+      "How does the structure explain its physicochemical properties and why it is presented as an emulsion?",
+      "Describe its mechanism of action and pharmacokinetics.",
+      "How does its metabolism relate to the structure, and what are its important adverse effects?"
+    ],
+    "answer": [
+      {"h": "1. The structure", "points": [
+        "A **benzene ring with a hydroxyl (OH) group at carbon 1**, which makes it a **phenol**.",
+        "Two **isopropyl groups (–CH(CH₃)₂)** at carbons **2 and 6**, either side of the OH.",
+        "Chemical name: **2,6-diisopropylphenol**.",
+        "It is a small, simple molecule with no chiral centre, so there are no stereoisomers."
+      ]},
+      {"h": "2. Physicochemical properties", "points": [
+        "The bulky hydrocarbon groups make it **highly lipid-soluble and almost insoluble in water**, so it is formulated as an **oil-in-water emulsion**.",
+        "The 1% formulation contains **soya bean oil, egg lecithin (purified egg phosphatide) and glycerol**, with an additive (e.g. disodium edetate) to limit bacterial growth.",
+        "The phenolic OH is a very weak acid (pKa about 11), so propofol is **almost entirely unionised** at physiological pH, aiding rapid entry into the brain.",
+        "It is highly protein-bound; the lipid emulsion supports bacterial growth, so strict asepsis is needed."
+      ]},
+      {"h": "3. Mechanism and pharmacokinetics", "points": [
+        "Acts mainly as a **positive allosteric modulator of the GABA_A receptor**, increasing chloride conductance and hyperpolarising neurons.",
+        "Rapid onset in one arm–brain circulation; recovery after a bolus is due to **redistribution**, not metabolism.",
+        "Large volume of distribution and **high clearance**, which exceeds hepatic blood flow, indicating **extrahepatic metabolism** (lungs, kidneys).",
+        "A relatively short context-sensitive half-time makes it well suited to infusion (TIVA, target-controlled infusion)."
+      ]},
+      {"h": "4. Metabolism and adverse effects", "points": [
+        "Metabolised mainly by **glucuronidation of the OH group** to inactive propofol glucuronide.",
+        "Also **hydroxylated at carbon 4** (the free position opposite the OH) to a quinol, which is then conjugated; these metabolites can occasionally turn urine **green**.",
+        "Adverse effects: **hypotension** (vasodilatation and reduced sympathetic tone), apnoea, **pain on injection**, and involuntary movements.",
+        "**Propofol infusion syndrome** with prolonged high-dose infusion: metabolic acidosis, rhabdomyolysis, hyperkalaemia, lipaemia and cardiac failure."
+      ]}
+    ],
+    "followup": "Why is propofol safe in patients with egg allergy in most cases, and why does it not cause problems in porphyria?"
+  }
+]

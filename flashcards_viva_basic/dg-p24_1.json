@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the venous drainage of the heart, viewed from the front.",
+    "questions": [
+      "Draw the heart from the front and label the main cardiac veins.",
+      "Describe the course of each vein and the arteries it accompanies.",
+      "Where does the coronary sinus open, and which veins bypass it?",
+      "What is the clinical relevance of the cardiac venous system?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "Outline the heart with the **SVC, aorta and pulmonary trunk** emerging superiorly.",
+        "Label the **great, middle and small cardiac veins**, the **oblique vein** of the left atrium and the **anterior cardiac veins**, all draining towards the **coronary sinus** except the anterior veins.",
+        "The coronary sinus lies posteriorly in the atrioventricular (coronary) groove, so it and the posterior veins are drawn dashed on an anterior view.",
+        "The anterior cardiac veins are drawn crossing the right ventricle towards the right atrium."
+      ]},
+      {"h": "2. Course of the veins", "points": [
+        "**Great cardiac vein**: begins at the apex, ascends in the **anterior interventricular groove with the LAD**, then curves left in the AV groove to become the coronary sinus.",
+        "**Middle cardiac vein**: runs in the **posterior interventricular groove with the posterior descending artery** to the coronary sinus.",
+        "**Small cardiac vein**: runs along the inferior (acute) margin and right AV groove with the **right marginal artery**, joining the coronary sinus.",
+        "**Oblique vein of the left atrium** (of Marshall): a small vein on the back of the left atrium, a remnant of the embryonic left SVC, draining into the coronary sinus."
+      ]},
+      {"h": "3. Coronary sinus and bypassing veins", "points": [
+        "The **coronary sinus opens into the right atrium** between the IVC orifice and the tricuspid valve, guarded by a small valve (of Thebesius).",
+        "It drains the majority of the venous blood of the heart, mainly from the left ventricle.",
+        "The **anterior cardiac veins** drain the anterior right ventricle **directly into the right atrium**.",
+        "The **Thebesian veins (venae cordis minimae)** drain directly into the cardiac chambers, including the left side, contributing to the normal physiological shunt."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "The heart extracts a very high proportion of delivered oxygen, so **coronary sinus blood has a very low O₂ saturation**; increased demand must be met by increased coronary flow.",
+        "**Retrograde cardioplegia** in cardiac surgery is delivered through a cannula in the coronary sinus.",
+        "**Cardiac resynchronisation therapy** places a left ventricular pacing lead via the coronary sinus into a lateral cardiac vein.",
+        "A **persistent left SVC** drains into the coronary sinus, which may be seen as a dilated sinus and can affect left-sided central line placement."
+      ]}
+    ],
+    "followup": "Why do the Thebesian veins draining into the left ventricle contribute to the alveolar–arterial oxygen difference?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the loop of Henle and explain how the kidney produces a concentrated urine.",
+    "questions": [
+      "Draw the loop of Henle, collecting duct and vasa recta, marking the osmolality of tubular fluid and interstitium from cortex to inner medulla.",
+      "Describe the transport properties of each limb of the loop.",
+      "Explain how the countercurrent multiplier creates the medullary gradient, and the roles of urea and the vasa recta.",
+      "What is the clinical relevance, for example of loop diuretics?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "A hairpin loop running from the **cortex (300 mOsm/kg)** through the outer medulla to the **inner medulla (up to about 1200 mOsm/kg)**, with an osmolality scale beside it.",
+        "Fluid enters from the proximal tubule at **300 mOsm/kg**, concentrates down the descending limb to about 1200 at the tip, and is diluted in the ascending limb to about **100 mOsm/kg** at the top.",
+        "The **collecting duct** runs back down through the medulla alongside, and the **vasa recta** form a parallel hairpin loop of capillaries.",
+        "Urine osmolality ranges from **about 1200 mOsm/kg with ADH** to **about 50 mOsm/kg without ADH**."
+      ]},
+      {"h": "2. Transport in each segment", "points": [
+        "**Thin descending limb**: **permeable to water, not to solute**; water leaves into the hypertonic medulla, so tubular fluid becomes concentrated.",
+        "**Thin ascending limb**: **impermeable to water**; NaCl leaves passively down its concentration gradient.",
+        "**Thick ascending limb**: **actively pumps Na⁺, K⁺ and 2Cl⁻ out via NKCC2** and is impermeable to water, so it is the **diluting segment**; it can create a gradient of about 200 mOsm/kg at each horizontal level.",
+        "**Collecting duct**: water permeability is controlled by **ADH**, which inserts aquaporin-2 channels; in the inner medulla urea leaves via urea transporters."
+      ]},
+      {"h": "3. Countercurrent multiplication", "points": [
+        "The thick ascending limb's active pumping creates a horizontal gradient between the ascending limb and the interstitium.",
+        "Because flow in the two limbs runs in **opposite directions**, this small gradient at each level is **multiplied along the length of the loop** into a large vertical gradient from 300 to 1200 mOsm/kg.",
+        "**Urea recycling**: urea leaving the inner medullary collecting duct contributes to the interstitial osmolality.",
+        "The **vasa recta** act as a **countercurrent exchanger**: slow flow and their hairpin shape remove reabsorbed water and solute **without washing out the gradient**. Longer loops (e.g. in desert mammals) generate steeper gradients."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Loop diuretics** (furosemide) block NKCC2 in the thick ascending limb, abolishing the medullary gradient, so large volumes of dilute urine are produced.",
+        "They cause hypokalaemia, hypomagnesaemia and hypocalcaemia because the thick ascending limb is also an important site of K⁺, Mg²⁺ and Ca²⁺ reabsorption.",
+        "**Diabetes insipidus** (lack of ADH or renal unresponsiveness) produces large volumes of dilute urine despite an intact gradient.",
+        "Increased medullary blood flow (e.g. osmotic diuresis) can wash out the gradient and reduce concentrating ability."
+      ]}
+    ],
+    "followup": "Why is urine osmolality useful in distinguishing pre-renal acute kidney injury from acute tubular necrosis?"
+  }
+]

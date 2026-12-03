@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a graph showing how cerebral blood flow changes with arterial PCO₂, and to explain it.",
+    "questions": [
+      "Draw and label the graph of cerebral blood flow against PaCO₂.",
+      "Describe the shape of the curve and the key values on it.",
+      "What is the mechanism by which CO₂ changes cerebral blood flow?",
+      "How is this relationship used, and misused, in neuroanaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The axes", "points": [
+        "**x-axis: PaCO₂ in kPa** (0 to about 12); **y-axis: cerebral blood flow in ml/100 g/min** (0 to 100).",
+        "Plot a **sigmoid curve**, flattening at very low and very high PaCO₂.",
+        "Mark the normal point: at a PaCO₂ of about 5.3 kPa, CBF is about **50 ml/100 g/min**.",
+        "This is in contrast to the flat plateau of the CBF–MAP autoregulation curve; CBF is highly sensitive to CO₂."
+      ]},
+      {"h": "2. Shape of the curve", "points": [
+        "Over the **clinically relevant range the relationship is roughly linear and steep**: CBF changes by roughly 15 ml/100 g/min for each kPa change in PaCO₂, so it roughly doubles from 5.3 to about 10 kPa.",
+        "At **low PaCO₂** the curve flattens (to about 20 ml/100 g/min on this graph) because maximal vasoconstriction is reached and tissue hypoxia then causes vasodilatation.",
+        "At **high PaCO₂** it plateaus because the cerebral vessels are maximally dilated.",
+        "The response is **attenuated** by hypotension and lost in severely injured or ischaemic brain."
+      ]},
+      {"h": "3. Mechanism", "points": [
+        "CO₂ diffuses freely across the blood–brain barrier, whereas H⁺ does not.",
+        "Within the brain, CO₂ alters the **pH of the extracellular fluid** around the arteriolar smooth muscle.",
+        "**A fall in pH causes vasodilatation**, a rise causes vasoconstriction, mediated partly by nitric oxide and prostaglandins.",
+        "The effect is **temporary**: over about 24 hours CSF bicarbonate adjusts, pH normalises and CBF returns toward baseline despite continued hypocapnia."
+      ]},
+      {"h": "4. Clinical use", "points": [
+        "Because the brain sits in a rigid skull, raising CBF raises cerebral blood volume and **ICP**; hypercapnia must therefore be avoided in raised ICP.",
+        "**Brief hyperventilation** reduces CBF and ICP and can be used as a rescue for impending herniation.",
+        "Prolonged or aggressive hyperventilation risks **cerebral ischaemia**, so the usual target in brain injury is normocapnia (PaCO₂ about 4.5–5 kPa).",
+        "Volatile agents are cerebral vasodilators, but CO₂ reactivity is broadly preserved under anaesthesia, so ventilation remains a useful lever."
+      ]}
+    ],
+    "followup": "What is the 'inverse steal' (Robin Hood) phenomenon, and why might it occur with hyperventilation?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a ventricular and an SA node action potential, and show where the Vaughan Williams classes of antiarrhythmic act.",
+    "questions": [
+      "Draw the ventricular myocyte action potential, labelling the phases, ion movements and axes.",
+      "Draw the SA node action potential and explain how it differs.",
+      "Mark where each Vaughan Williams class acts and describe its effect, with examples.",
+      "Which important antiarrhythmics fall outside the classification?"
+    ],
+    "answer": [
+      {"h": "1. Ventricular action potential", "points": [
+        "Axes: **membrane potential (mV)** against **time (ms)**; resting potential about −90 mV, duration about 300 ms.",
+        "**Phase 0**: rapid upstroke from **fast Na⁺ influx**; **phase 1**: early partial repolarisation.",
+        "**Phase 2**: plateau, a balance of **Ca²⁺ influx and K⁺ efflux**; **phase 3**: repolarisation by **K⁺ efflux**.",
+        "**Phase 4**: stable resting potential; the long plateau gives a long refractory period that prevents tetany."
+      ]},
+      {"h": "2. SA node action potential", "points": [
+        "No stable resting potential: **phase 4 is a slow spontaneous depolarisation** (pacemaker potential, from about −60 mV) towards threshold (about −40 mV).",
+        "**Phase 0** upstroke is slower and due to **Ca²⁺ influx** through L-type channels, not fast Na⁺ channels.",
+        "**Phase 3** repolarisation is by K⁺ efflux; there is no distinct phase 1 or 2.",
+        "The **slope of phase 4** determines heart rate: sympathetic stimulation steepens it, vagal stimulation flattens it."
+      ]},
+      {"h": "3. The classes", "points": [
+        "**Class I (Na⁺ channel block)** slows phase 0: **Ia** (intermediate, also K⁺ block, ↑ APD: procainamide, disopyramide, quinidine); **Ib** (fast on–off, ↓ APD: lidocaine, mexiletine); **Ic** (slow on–off, APD unchanged: flecainide, propafenone).",
+        "**Class II (β-blockers)** reduce the **phase 4 slope** in the SA node, slowing firing and AV conduction: esmolol, metoprolol, bisoprolol.",
+        "**Class III (K⁺ channel block)** **prolong APD and the refractory period** (phase 3 delayed): amiodarone, sotalol.",
+        "**Class IV (L-type Ca²⁺ channel block)** slow the nodal Ca²⁺ upstroke and **AV nodal conduction**: verapamil, diltiazem."
+      ]},
+      {"h": "4. Outside the scheme", "points": [
+        "**Adenosine**: acts on A₁ receptors to cause transient AV block — useful to terminate re-entrant SVT.",
+        "**Digoxin**: inhibits Na⁺/K⁺-ATPase and increases vagal tone, slowing AV conduction in AF.",
+        "**Magnesium**: used for torsades de pointes and some arrhythmias.",
+        "**Amiodarone has actions of all four classes**, which is why the classification is an imperfect, though useful, framework."
+      ]}
+    ],
+    "followup": "Why are class III drugs such as sotalol associated with torsades de pointes?"
+  }
+]

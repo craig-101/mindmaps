@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about cardiac output: what it is, what determines it and how you would measure it in a sick patient.",
+    "questions": [
+      "Define cardiac output and give the basic equation.",
+      "What is cardiac index and why is it used? Work out the cardiac index for a patient with HR 70/min, SV 70 ml and body surface area 1.8 m².",
+      "What are the determinants of stroke volume?",
+      "How can cardiac output be measured?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Cardiac output is the volume of blood ejected by each ventricle per minute**: CO = HR × SV.",
+        "In a resting adult it is around 5 L/min.",
+        "Left and right outputs are equal over time, apart from small bronchial and Thebesian shunts.",
+        "It is also linked to pressure: MAP = CO × SVR (plus CVP), so blood pressure alone does not tell you the output."
+      ]},
+      {"h": "2. Cardiac index", "points": [
+        "**Cardiac index = CO divided by body surface area**, which normalises output to body size.",
+        "Normal range is about 2.5–4 L/min/m².",
+        "Worked example: CO = 70 × 70 = 4900 ml/min = 4.9 L/min; CI = 4.9/1.8 ≈ **2.7 L/min/m²**, within the normal range.",
+        "This lets values be compared between a small and a large patient."
+      ]},
+      {"h": "3. Determinants of stroke volume", "points": [
+        "**Preload**: end-diastolic stretch; by the Frank–Starling mechanism more stretch gives a stronger contraction, up to a point.",
+        "**Contractility**: the intrinsic force of contraction at a given preload, increased by sympathetic stimulation and inotropes.",
+        "**Afterload**: the wall tension the ventricle must generate to eject, raised by high SVR or aortic stenosis; higher afterload lowers SV.",
+        "Heart rate interacts: very high rates shorten diastolic filling time, so SV and eventually CO fall."
+      ]},
+      {"h": "4. Measurement", "points": [
+        "**Fick principle**: CO = O₂ consumption/(arterial − mixed venous O₂ content); the reference method.",
+        "Indicator dilution, e.g. thermodilution with a pulmonary artery catheter (Stewart–Hamilton equation).",
+        "Pulse contour analysis of the arterial waveform, oesophageal Doppler (aortic velocity × cross-sectional area), and echocardiography.",
+        "Each has limitations, e.g. pulse contour methods are affected by arrhythmias and changes in vascular tone."
+      ]}
+    ],
+    "followup": "Why does cardiac output fall at very high heart rates even though the equation suggests it should rise?"
+  }
+]

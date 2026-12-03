@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A confused patient is admitted with a metabolic acidosis. The examiner asks you how to calculate plasma osmolality and what the osmolar gap can tell you.",
+    "questions": [
+      "Write the formula for calculated osmolality and give its units.",
+      "Why is sodium doubled, and what is the difference between osmolality and osmolarity?",
+      "What is the osmolar gap and what causes it to rise?",
+      "Work out the calculated osmolality for Na⁺ 140, glucose 5 and urea 5 mmol/l."
+    ],
+    "answer": [
+      {"h": "1. The formula", "points": [
+        "**Calculated osmolality = 2[Na⁺] + [glucose] + [urea]**, with all concentrations in mmol/l.",
+        "The result is in **mOsm/kg**.",
+        "Normal plasma osmolality is roughly 285–295 mOsm/kg."
+      ]},
+      {"h": "2. Doubling sodium; osmolality vs osmolarity", "points": [
+        "Sodium is doubled to account for its **accompanying anions** (mainly chloride and bicarbonate), which are osmotically active too.",
+        "Glucose and urea are uncharged and each molecule counts once.",
+        "**Osmolality** is osmoles per kilogram of solvent; **osmolarity** is osmoles per litre of solution.",
+        "Osmolality is measured in the laboratory by **freezing point depression** and is not affected by temperature or by the volume taken up by solutes."
+      ]},
+      {"h": "3. Osmolar gap", "points": [
+        "**Osmolar gap = measured − calculated osmolality**; normally **less than 10**.",
+        "A raised gap means there are **unmeasured osmotically active substances** in the plasma.",
+        "Causes include **alcohols** (ethanol, methanol, ethylene glycol) and **mannitol**.",
+        "In a patient with a high anion gap metabolic acidosis, a raised osmolar gap points towards **toxic alcohol ingestion**."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "2 × 140 + 5 + 5 = 280 + 10 = **290 mOsm/kg**.",
+        "If the measured osmolality were 320 mOsm/kg, the gap would be 320 − 290 = **30**, clearly raised and prompting a search for an alcohol."
+      ]}
+    ],
+    "followup": "What is the difference between osmolality and tonicity, and why does urea not cause water to shift between cells and plasma?"
+  }
+]

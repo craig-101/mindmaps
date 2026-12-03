@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a Wheatstone bridge and explain how it is used in an invasive arterial pressure transducer.",
+    "questions": [
+      "Draw and label the Wheatstone bridge circuit.",
+      "State the balance condition and work out an unknown resistance.",
+      "How is the bridge used in a pressure transducer?",
+      "Why might four active strain gauges be used, and what is the role of zeroing?"
+    ],
+    "answer": [
+      {"h": "1. The circuit", "points": [
+        "Four resistors arranged in a diamond: **R1 and R2** on the upper arms, **R3 and Rx** on the lower arms, where **Rx is the unknown or sensing resistor** (e.g. a strain gauge or thermistor).",
+        "A **DC power supply** is connected across one diagonal (the left and right corners).",
+        "A **galvanometer (G)** is connected across the other diagonal (top to bottom) to detect current.",
+        "It is used to **measure an unknown resistance** very sensitively."
+      ]},
+      {"h": "2. Balance condition", "points": [
+        "The bridge is **balanced (galvanometer reads zero) when R1 / R2 = R3 / Rx**, because the two sides then divide the voltage in the same ratio and the galvanometer's two ends sit at the same potential.",
+        "Example: R1 = 100 Ω, R2 = 200 Ω, R3 = 150 Ω → Rx = R3 × R2 / R1 = 150 × 200 / 100 = **300 Ω**.",
+        "Any change in Rx unbalances the bridge, producing a current or voltage across the galvanometer that is proportional to the change."
+      ]},
+      {"h": "3. Pressure transducer", "points": [
+        "Arterial pressure is transmitted via a fluid-filled line to a **diaphragm**.",
+        "Movement of the diaphragm **stretches strain gauges**, changing their length and cross-sectional area and therefore their **resistance**.",
+        "The resulting **bridge imbalance is proportional to pressure**; it is amplified and displayed as a waveform."
+      ]},
+      {"h": "4. Four gauges and zeroing", "points": [
+        "Using **four active gauges** (two stretched, two compressed) **increases sensitivity** and **compensates for temperature**, since temperature changes affect all arms equally.",
+        "**Zeroing**: the transducer is opened to atmosphere and the bridge balanced so that atmospheric pressure reads zero; this removes offset (drift).",
+        "**Levelling** the transducer at the phlebostatic axis (or the circle of Willis for cerebral perfusion) is separate from zeroing; each 10 cm height error gives an error of about 7.4 mmHg.",
+        "Thermistors in a Wheatstone bridge are similarly used for temperature measurement."
+      ]}
+    ],
+    "followup": "What are damping and natural frequency in an arterial line system, and how would you recognise an under-damped trace?"
+  }
+]

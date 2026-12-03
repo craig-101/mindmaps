@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how cerebrospinal fluid is produced and circulates.",
+    "questions": [
+      "Draw a midline view of the ventricular system and label the pathway of CSF flow.",
+      "Where and how is CSF produced and absorbed?",
+      "What are the normal volume, production rate, pressure and composition of CSF?",
+      "What are the functions of CSF, and what is the clinical relevance of this pathway?"
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "**Lateral ventricles (×2)** → **foramina of Monro** (interventricular) → **third ventricle**.",
+        "→ **aqueduct of Sylvius** (the narrowest point) → **fourth ventricle**.",
+        "→ **foramina of Magendie (median, one) and Luschka (lateral, two)** → **subarachnoid space and cisterns** around the brain and spinal cord.",
+        "→ **arachnoid granulations** → **superior sagittal sinus** (venous blood). The **spinal subarachnoid space** extends down to S2, and lumbar puncture is done below L1–L2."
+      ]},
+      {"h": "2. Production and absorption", "points": [
+        "Produced mainly by the **choroid plexus** in all four ventricles, with **most made in the lateral ventricles**.",
+        "Secretion is an active process: **Na⁺ is actively transported** into the ventricles and water follows, with carbonic anhydrase involved (hence acetazolamide reduces production).",
+        "Absorbed through the **arachnoid granulations** into the venous sinuses; absorption is **pressure-dependent**, increasing as CSF pressure rises above venous pressure.",
+        "Production is relatively constant and largely independent of ICP."
+      ]},
+      {"h": "3. Normal values", "points": [
+        "Production **about 500 ml/day (0.35 ml/min)**.",
+        "Volume **about 150 ml**, so it is **turned over about 3 times a day**.",
+        "Pressure **5–15 cmH₂O** lying down.",
+        "**Glucose about 60% of plasma**, very little protein, slightly lower pH and higher Cl⁻ than plasma; little buffering capacity."
+      ]},
+      {"h": "4. Functions and clinical relevance", "points": [
+        "Functions: **buoyancy** (reduces effective brain weight), **mechanical protection**, removal of metabolites, and acting as a **chemical environment for central chemoreceptors**.",
+        "CSF is part of the **Monro–Kellie** compensation: it is displaced into the spinal space when intracranial volume rises.",
+        "A **block at the aqueduct** causes **obstructive (non-communicating) hydrocephalus** with dilated lateral and third ventricles; impaired absorption causes communicating hydrocephalus.",
+        "Low CSF pressure after dural puncture causes **post-dural puncture headache**."
+      ]}
+    ],
+    "followup": "Why does a tumour in the posterior fossa cause hydrocephalus, and which ventricles would you expect to be dilated on a CT scan?"
+  }
+]

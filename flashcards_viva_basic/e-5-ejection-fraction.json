@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A preoperative echocardiogram report states 'LV ejection fraction 35%'. The examiner asks you what this means.",
+    "questions": [
+      "Define ejection fraction and write the equation.",
+      "Calculate the EF from an EDV of 120 ml and an ESV of 50 ml.",
+      "What factors alter ejection fraction?",
+      "What are the limitations of EF as a measure of cardiac function?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Ejection fraction is the proportion of the end-diastolic volume ejected with each beat**.",
+        "**EF = SV / EDV = (EDV − ESV) / EDV**, expressed as a percentage.",
+        "**Normal LV EF is greater than 55%**.",
+        "It is a commonly used index of global systolic function."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "SV = EDV − ESV = 120 − 50 = **70 ml**.",
+        "EF = 70 / 120 ≈ **0.58, i.e. 58%**, which is normal.",
+        "If ESV rose to 80 ml with the same EDV, SV would be 40 ml and EF 33%, i.e. significantly impaired."
+      ]},
+      {"h": "3. Determinants", "points": [
+        "**Contractility**: increased by sympathetic stimulation and inotropes, raising EF; reduced by ischaemia, cardiomyopathy and negative inotropes.",
+        "**Afterload**: a higher afterload raises ESV and lowers EF.",
+        "**Preload**: increasing EDV increases SV via the Frank–Starling mechanism, though the effect on EF is less marked.",
+        "Heart rate and rhythm (e.g. loss of atrial kick in AF) also affect filling and ejection."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "EF is **load-dependent**, so it is not a pure measure of contractility.",
+        "In **mitral regurgitation** part of the SV goes backwards into the atrium, so EF overestimates forward function.",
+        "Patients may have heart failure with **preserved EF** (diastolic dysfunction).",
+        "Echo measurement is operator-dependent and relies on geometric assumptions."
+      ]}
+    ],
+    "followup": "Why can a patient with severe mitral regurgitation have a 'normal' EF yet poor forward cardiac output?"
+  }
+]

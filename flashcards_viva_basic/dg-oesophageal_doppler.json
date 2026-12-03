@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are using an oesophageal Doppler monitor to guide fluids during major bowel surgery. The examiner hands you a blank sheet and asks you to draw and explain the waveform.",
+    "questions": [
+      "How does the oesophageal Doppler measure blood velocity?",
+      "Draw the velocity–time waveform for one beat and label the measured variables.",
+      "How are stroke volume and cardiac output derived?",
+      "How does the waveform change with hypovolaemia, LV failure and increased afterload?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "A probe in the **mid-oesophagus (about 35–40 cm from the teeth)** is directed at the **descending aorta**.",
+        "Ultrasound reflected from moving red cells undergoes a **Doppler frequency shift**: **Δf = 2·f₀·v·cos θ / c**, where f₀ is the transmitted frequency, v blood velocity, θ the angle of insonation and c the speed of sound in tissue.",
+        "Rearranging gives velocity; accuracy depends on a small, known angle (cos θ close to 1) and a good signal."
+      ]},
+      {"h": "2. The waveform", "points": [
+        "**Velocity (cm/s)** on the y-axis against **time (ms)** on the x-axis, a roughly triangular systolic waveform.",
+        "**Peak velocity** (the top of the curve) and **mean acceleration** (slope of the upstroke) reflect **contractility**; peak velocity falls with age (about 90–120 cm/s at 20 years, 50–80 cm/s at 70 years).",
+        "**Flow time** is the base of the waveform; corrected to a heart rate of 60 (**FTc = FT / √cycle time**) it is normally about **330–360 ms** and reflects **preload and afterload**.",
+        "The **area under the curve is the stroke distance**: how far a column of blood moves along the aorta in one beat."
+      ]},
+      {"h": "3. Stroke volume and cardiac output", "points": [
+        "**Stroke volume = stroke distance × aortic cross-sectional area**, the area being estimated from a nomogram (age, height, weight).",
+        "**Cardiac output = stroke volume × heart rate**.",
+        "Example: stroke distance 15 cm × area 4 cm² = **60 ml**; at 70 beats/min, CO = **4.2 l/min**.",
+        "It measures only **descending aortic flow (about 70% of output)**, so **trends and responses to fluid boluses** matter more than absolute values."
+      ]},
+      {"h": "4. Waveform patterns", "points": [
+        "**Hypovolaemia**: **narrow base (short FTc)** with normal peak velocity; a fluid bolus that increases stroke volume by more than about 10% suggests fluid responsiveness.",
+        "**LV failure**: **reduced peak velocity**, rounded waveform with a **slow upstroke**.",
+        "**Increased afterload**: **reduced peak velocity and reduced FTc**.",
+        "Because a short FTc occurs with both hypovolaemia and high afterload, it must be interpreted alongside peak velocity and the clinical picture."
+      ]}
+    ],
+    "followup": "What are the limitations and contraindications of oesophageal Doppler monitoring?"
+  }
+]

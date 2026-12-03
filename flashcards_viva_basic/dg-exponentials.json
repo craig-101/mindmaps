@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw exponential wash-out and wash-in curves, and to explain the time constant using preoxygenation as an example.",
+    "questions": [
+      "Draw an exponential wash-out (decay) and a wash-in (rise) curve and write their equations.",
+      "Define the time constant and mark it on your curves. How does it relate to the half-life?",
+      "What determines the time constant of a container being washed out, such as the lungs during preoxygenation? Work through an example.",
+      "Give other examples of exponential processes in anaesthesia."
+    ],
+    "answer": [
+      {"h": "1. The curves", "points": [
+        "**Wash-out**: y = y₀·e^(−t/τ). Starts at 100% and falls steeply, then ever more slowly, approaching but never reaching zero.",
+        "**Wash-in**: y = y∞·(1 − e^(−t/τ)). Starts at zero and rises steeply, then ever more slowly towards 100%.",
+        "In both, **the rate of change is proportional to the amount remaining** (or the gap still to close), which is the defining property of an exponential.",
+        "x-axis: time in time constants (τ); y-axis: % of change."
+      ]},
+      {"h": "2. The time constant", "points": [
+        "**τ is the time the process would take to finish if it continued at its initial rate**: shown by the tangent to the curve at time zero, which hits the axis (or 100%) at 1τ.",
+        "After **1τ the process is 63% complete** (37% remains on wash-out); after **2τ, 86.5%** (13.5% remains); after **3τ, 95%** (5% remains); after 5τ, more than 99%.",
+        "**τ = 1/k**, where k is the rate constant.",
+        "**Half-life = 0.693 × τ** (ln 2 × τ), so a time constant is always longer than a half-life."
+      ]},
+      {"h": "3. Preoxygenation example", "points": [
+        "For a container washed out by a flow, **τ = volume / flow**.",
+        "In preoxygenation the volume is the **FRC** and the flow is **alveolar ventilation**: nitrogen is washed out and oxygen washed in.",
+        "Example: FRC 2.5 L, alveolar ventilation 4 L/min → τ = 2.5 / 4 ≈ **0.6 min**; 95% complete (3τ) in about **1.9 min**, which is why about 3 minutes of tidal breathing with a tight-fitting mask is enough.",
+        "A reduced FRC (obesity, pregnancy) shortens τ, so preoxygenation is faster, but the oxygen store is smaller, so desaturation during apnoea is also faster."
+      ]},
+      {"h": "4. Other examples", "points": [
+        "**First-order drug elimination**: plasma concentration falls exponentially; τ = V_d / clearance.",
+        "**Capacitor discharge**: τ = RC, relevant to defibrillators and nerve stimulators.",
+        "**Volatile wash-in to a breathing system**: τ = system volume / fresh gas flow, so low flows slow changes in delivered concentration.",
+        "Lung emptying in passive expiration: τ = compliance × resistance, which is why patients with high airway resistance need longer expiratory times."
+      ]}
+    ],
+    "followup": "Why does increasing the fresh gas flow speed up a change in vaporiser setting in a circle system, and how many time constants would you wait for the change to be essentially complete?"
+  }
+]

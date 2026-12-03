@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are using an oesophageal Doppler probe to guide fluid therapy. The examiner asks you to explain the Doppler equation behind it.",
+    "questions": [
+      "What is the Doppler effect, and what is the Doppler equation?",
+      "Define each term in the equation.",
+      "Why does the angle of insonation matter so much?",
+      "How does the oesophageal Doppler turn a frequency shift into a stroke volume?"
+    ],
+    "answer": [
+      {"h": "1. The Doppler effect", "points": [
+        "**The frequency of a wave changes when the source and the reflector are moving relative to each other.**",
+        "Ultrasound reflected from red cells moving towards the probe returns at a higher frequency; moving away, at a lower frequency.",
+        "Doppler equation: **Δf = 2f₀v cos θ / c**.",
+        "The factor 2 appears because the shift occurs twice: once as the moving cells receive the sound and again as they re-emit it."
+      ]},
+      {"h": "2. Terms", "points": [
+        "Δf = frequency shift (Hz); f₀ = transmitted frequency (Hz).",
+        "v = velocity of the blood (m/s).",
+        "θ = angle between the ultrasound beam and the direction of flow.",
+        "c = speed of sound in tissue, **about 1540 m/s**.",
+        "Rearranged: v = Δf·c / (2f₀ cos θ)."
+      ]},
+      {"h": "3. Angle of insonation", "points": [
+        "cos 0° = 1, so the measured shift is greatest when the beam is parallel to flow.",
+        "As θ increases, cos θ falls, and **accuracy falls as θ approaches 90°**: at 90°, cos θ = 0 and no shift is detected.",
+        "Small errors in the assumed angle cause large velocity errors at wide angles, so the beam should be kept as close to parallel as possible (ideally under about 20°)."
+      ]},
+      {"h": "4. Oesophageal Doppler", "points": [
+        "The probe lies in the oesophagus, almost parallel to the descending aorta, with a fixed assumed angle.",
+        "It measures velocity against time; the **area under the velocity–time curve (stroke distance)** is calculated.",
+        "Stroke volume = stroke distance × aortic cross-sectional area (from a nomogram of age, height and weight).",
+        "It measures descending aortic flow only, so a correction is applied for flow to the head and arms; corrected flow time and peak velocity give clues to preload and contractility."
+      ]}
+    ],
+    "followup": "What sources of error affect cardiac output estimated by oesophageal Doppler?"
+  }
+]

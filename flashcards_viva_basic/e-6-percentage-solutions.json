@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A surgeon asks for 30 ml of 1% lidocaine with 1:200 000 adrenaline for infiltration in a 70 kg patient. The examiner asks you to check the doses.",
+    "questions": [
+      "What does a percentage solution mean? Convert 1% into mg/ml.",
+      "How are ratio concentrations such as 1:1000 expressed in mg/ml?",
+      "How much lidocaine and adrenaline are in the surgeon's 30 ml, and is this a safe lidocaine dose?",
+      "Why do drug errors with concentrations occur and how can they be prevented?"
+    ],
+    "answer": [
+      {"h": "1. Percentage solutions", "points": [
+        "A percentage (w/v) solution is **grams of solute per 100 ml** of solution.",
+        "**1% = 1 g/100 ml = 1000 mg/100 ml = 10 mg/ml**.",
+        "So multiply the percentage by 10 to get mg/ml: 0.5% bupivacaine = 5 mg/ml; 2% lidocaine = 20 mg/ml.",
+        "This simple rule avoids most calculation errors."
+      ]},
+      {"h": "2. Ratio concentrations", "points": [
+        "A ratio is **grams per ml**: 1:1000 = 1 g in 1000 ml = **1 mg/ml**.",
+        "**1:10 000 = 100 µg/ml** (so 10 ml of 1:10 000 adrenaline contains 1 mg, as used in cardiac arrest).",
+        "**1:200 000 = 5 µg/ml**, the usual concentration of adrenaline in local anaesthetic solutions.",
+        "Each tenfold change in the ratio is a tenfold change in concentration, so a misplaced zero is a tenfold error."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "30 ml of 1% lidocaine = 30 × 10 mg = **300 mg lidocaine**.",
+        "30 ml of 1:200 000 adrenaline = 30 × 5 µg = **150 µg adrenaline**.",
+        "Commonly quoted maximum lidocaine doses are about 3 mg/kg plain and **7 mg/kg with adrenaline**: 7 × 70 = 490 mg, so 300 mg is within limits.",
+        "Without adrenaline the limit would be about 3 × 70 = 210 mg, so 30 ml of plain 1% would exceed it; adrenaline slows absorption by vasoconstriction."
+      ]},
+      {"h": "4. Preventing errors", "points": [
+        "Errors arise from **confusing percentage, ratio and mg/ml labels** and from decimal point slips.",
+        "Always convert to **mg (or µg) per ml and then to total dose in mg/kg**.",
+        "Use standardised concentrations, clear labelling, double-checking and dose calculators.",
+        "Remember toxicity is additive when more than one local anaesthetic is used, and also depends on site of injection."
+      ]}
+    ],
+    "followup": "Why does the site of injection affect the peak plasma concentration of local anaesthetic?"
+  }
+]

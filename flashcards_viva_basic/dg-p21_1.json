@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the Clark electrode used to measure oxygen tension in a blood gas analyser.",
+    "questions": [
+      "Draw the electrode and label its parts.",
+      "Explain the chemical reactions and how the current relates to PO₂.",
+      "Why is a polarising voltage of about 0.6 V used?",
+      "What are the sources of error, and how are they minimised?"
+    ],
+    "answer": [
+      {"h": "1. The parts", "points": [
+        "A **platinum cathode** and a **silver/silver chloride anode** sit in a **potassium chloride (KCl) electrolyte** solution.",
+        "An external circuit links them through a **battery of about 0.6 V** and an **ammeter** (galvanometer), which measures the current flowing.",
+        "The electrolyte is separated from the blood sample by an **oxygen-permeable membrane** (for example polypropylene or Teflon), which lets O₂ through but keeps out proteins and other substances.",
+        "O₂ diffuses from the sample across the membrane into the electrolyte and reaches the cathode."
+      ]},
+      {"h": "2. Reactions and current", "points": [
+        "At the **cathode**, oxygen is reduced: O₂ + 4e⁻ + 2H₂O → 4OH⁻.",
+        "At the **anode**, silver is oxidised: Ag → Ag⁺ + e⁻, and Ag⁺ combines with Cl⁻ to form silver chloride.",
+        "Electrons flow round the external circuit from anode to cathode, so **four electrons are used for each O₂ molecule** reduced.",
+        "The current is therefore **directly proportional to the PO₂** of the sample: it is a **polarographic** (amperometric) electrode."
+      ]},
+      {"h": "3. Polarising voltage", "points": [
+        "If current is plotted against applied voltage, there is a **plateau** between about 0.5 and 0.8 V where the current depends only on PO₂, not on small changes in voltage.",
+        "Working on this plateau means all O₂ reaching the cathode is reduced at once, so the current is limited by how fast O₂ can diffuse to it.",
+        "Below the plateau, not all O₂ is reduced; above it, other substances (such as water) start to react and add extra current.",
+        "So **0.6 V** gives a stable, linear reading."
+      ]},
+      {"h": "4. Errors and how they are avoided", "points": [
+        "**Temperature**: gas solubility and membrane diffusion change with temperature, so the electrode is kept at **37 °C**.",
+        "**Electrode consumption of O₂**: the cathode uses O₂, so a very small cathode is used and the sample is in contact with it for only a short time.",
+        "**Membrane damage or protein deposits** slow O₂ diffusion and lower the reading; the electrode needs regular cleaning and **two-point calibration** with known gases.",
+        "**Air bubbles** in the sample add oxygen, and delay before analysis allows white cells to consume O₂; samples should be bubble-free and analysed promptly or kept on ice."
+      ]}
+    ],
+    "followup": "How does the Clark electrode differ from the fuel cell oxygen analyser used in an anaesthetic machine?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You need to give fluid rapidly to a bleeding patient and have a choice of cannulae. The examiner asks you to explain, using the Hagen–Poiseuille equation, which you would choose and why.",
+    "questions": [
+      "State the Hagen–Poiseuille equation and define each term.",
+      "What conditions must be met for it to apply?",
+      "Which variable has the greatest effect on flow, and what happens if you halve it?",
+      "How does this guide your choice of cannula and fluid in resuscitation?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Q = πPr⁴ / 8ηl**, where Q is flow, P the pressure difference along the tube, r the radius, η the viscosity of the fluid and l the length of the tube.",
+        "Flow is proportional to the pressure gradient and the **fourth power of the radius**, and inversely proportional to viscosity and length.",
+        "Rearranged, resistance R = 8ηl / πr⁴, so the equation is the fluid equivalent of Ohm's law (Q = P / R)."
+      ]},
+      {"h": "2. Conditions", "points": [
+        "It applies only to **laminar flow**: smooth, parallel layers with the fastest flow in the centre (about twice the mean) and zero at the wall.",
+        "The fluid must be **Newtonian** (constant viscosity) and the tube rigid, straight and of uniform cross-section.",
+        "Once flow becomes **turbulent** (Reynolds number above about 2000, e.g. at high flows, sharp bends or constrictions), flow becomes proportional to √P and depends on density rather than viscosity.",
+        "Blood is not strictly Newtonian and vessels are not rigid, so in vivo it is an approximation."
+      ]},
+      {"h": "3. The power of the radius", "points": [
+        "Because flow depends on **r⁴**, radius dominates: halving the radius cuts flow **16-fold** (2⁴ = 16).",
+        "Conversely, doubling the radius increases flow 16 times for the same pressure.",
+        "Length and viscosity are only linear terms: doubling length halves flow.",
+        "The same principle explains why small changes in arteriolar or airway calibre have such large effects on vascular and airway resistance."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "Choose a **short, wide-bore** peripheral cannula (e.g. 14 G) rather than a long, narrow central line lumen for rapid volume replacement.",
+        "Increase the driving pressure with a **pressure bag** or rapid infuser, and use wide giving sets.",
+        "Viscosity matters: crystalloid flows faster than packed red cells, which is why warming blood (lowering its viscosity) helps.",
+        "A rapid infusion catheter or large-bore introducer sheath gives the highest flows because it maximises radius and minimises length."
+      ]}
+    ],
+    "followup": "Why does flow through a 14 G cannula fall short of what the Hagen–Poiseuille equation predicts at very high flow rates?"
+  }
+]

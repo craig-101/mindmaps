@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You need to achieve a therapeutic plasma concentration of a drug quickly in a patient on ICU. The examiner asks you how you would calculate the loading dose.",
+    "questions": [
+      "What is a loading dose and what equation is used to calculate it?",
+      "Define volume of distribution and explain what determines it.",
+      "Why is a loading dose needed for some drugs, and how does oral administration change the calculation?",
+      "Work through an example."
+    ],
+    "answer": [
+      {"h": "1. Loading dose", "points": [
+        "A loading dose is an initial dose given to **reach the target plasma concentration rapidly**.",
+        "**LD = Vd × C_target**.",
+        "If not given IV, divide by bioavailability: **LD = (Vd × C_target)/F**.",
+        "The loading dose depends on volume of distribution, whereas the maintenance dose rate depends on **clearance**."
+      ]},
+      {"h": "2. Volume of distribution", "points": [
+        "Vd is the **apparent volume** into which a drug would have to distribute to give the observed plasma concentration: Vd = dose/C₀.",
+        "It is a theoretical volume and can exceed total body water.",
+        "**Lipid-soluble, tissue-bound drugs** have a large Vd (low plasma concentration); highly protein-bound or ionised, water-soluble drugs have a small Vd.",
+        "Vd changes with age, obesity, fluid status, pregnancy and protein binding."
+      ]},
+      {"h": "3. Why a loading dose", "points": [
+        "With a constant infusion or regular dosing, steady state takes about **4–5 half-lives** to reach.",
+        "For drugs with a long half-life this delay is clinically unacceptable, so a loading dose fills the volume of distribution first.",
+        "Oral bioavailability (F) is reduced by incomplete absorption and **first-pass metabolism**, so a larger oral dose is needed.",
+        "Loading doses may need to be split or given slowly if the peak concentration risks toxicity."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "Drug Vd 0.5 l/kg in a 70 kg patient: Vd = 0.5 × 70 = 35 l.",
+        "Target concentration 15 mg/l: LD = 35 × 15 = **525 mg IV**.",
+        "If given orally with F = 0.5: LD = 525/0.5 = **1050 mg**.",
+        "In a hypovolaemic or hypoalbuminaemic patient Vd may differ, so monitoring levels and clinical effect is still required."
+      ]}
+    ],
+    "followup": "How would you calculate the maintenance infusion rate needed to keep the concentration at the target?"
+  }
+]

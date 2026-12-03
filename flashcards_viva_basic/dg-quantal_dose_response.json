@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a quantal dose–response curve and use it to explain the therapeutic index.",
+    "questions": [
+      "Draw quantal dose–response curves for a therapeutic effect and for toxicity, with labelled axes.",
+      "How does a quantal curve differ from a graded dose–response curve?",
+      "Define the therapeutic index and the certain safety factor, and calculate a simple example.",
+      "What is the clinical relevance of a narrow therapeutic index?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **log dose**; y-axis: **% of the population responding**, from 0 to 100.",
+        "Two **sigmoid curves**: the therapeutic effect curve on the left, and the toxicity (death) curve to its right.",
+        "Mark the **ED50** (dose producing the therapeutic effect in 50% of the population) and the **LD50** (dose lethal to 50%) where each curve crosses 50%.",
+        "The horizontal distance between the curves on the log scale indicates the margin of safety."
+      ]},
+      {"h": "2. Quantal versus graded", "points": [
+        "A **graded** curve plots the size of response against dose in **one individual or tissue**, giving potency (EC50) and efficacy (Emax).",
+        "A **quantal** curve describes an **all-or-none** response (e.g. sleep, no movement to incision, death) across a **population**.",
+        "The sigmoid shape reflects the **normal distribution of sensitivity** within the population: plotted as a frequency distribution it would be bell-shaped, and its cumulative form is sigmoid.",
+        "**MAC** is an example of a quantal measure: the alveolar concentration preventing movement to surgical incision in 50% of patients."
+      ]},
+      {"h": "3. Therapeutic index and safety factor", "points": [
+        "**Therapeutic index = LD50 / ED50** (TD50 / ED50 is used in humans, with toxic rather than lethal endpoints).",
+        "A **larger TI means a wider margin of safety**.",
+        "TI ignores the slopes of the curves, so the tails may overlap; the **certain safety factor = LD1 / ED99** compares the dose effective in nearly everyone with the dose lethal to very few.",
+        "Example: ED50 = 2 mg/kg and LD50 = 20 mg/kg → TI = 20 / 2 = **10**."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Drugs with a **narrow therapeutic index** (e.g. digoxin, lithium, phenytoin, theophylline, aminoglycosides) need careful dosing and often **therapeutic drug monitoring**.",
+        "Small changes in clearance, protein binding or drug interactions can tip these drugs into toxicity.",
+        "Local anaesthetics have maximum recommended doses partly for this reason: systemic toxicity occurs at doses not far above those used clinically.",
+        "Two drugs with the same TI can differ in safety if their curves have different slopes."
+      ]}
+    ],
+    "followup": "How would a shallow slope on the therapeutic effect curve affect how you dose that drug in practice?"
+  }
+]

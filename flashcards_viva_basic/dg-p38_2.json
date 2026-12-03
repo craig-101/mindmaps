@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a left ventricular pressure–volume loop for a single cardiac cycle and explain it.",
+    "questions": [
+      "Draw and label the loop, including the axes and valve events.",
+      "Describe each phase of the cycle around the loop.",
+      "What information can you derive from the loop?",
+      "How does the loop change with increased preload, increased afterload and increased contractility?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **LV volume (ml)**; y-axis: **LV pressure (mmHg)**; the loop runs **anticlockwise**.",
+        "**A**: mitral valve opens (bottom left, at LVESV, about 70 ml).",
+        "**B**: mitral valve closes (bottom right, at LVEDV, about 140 ml).",
+        "**C**: aortic valve opens (about 80 mmHg); **D**: aortic valve closes (about 100 mmHg)."
+      ]},
+      {"h": "2. Phases", "points": [
+        "**A → B, ventricular filling**: volume rises from ESV to EDV with only a small rise in pressure, reflecting LV compliance.",
+        "**B → C, isovolumetric contraction**: both valves closed; pressure rises steeply at constant volume until it exceeds aortic pressure.",
+        "**C → D, ventricular ejection**: the aortic valve opens and volume falls as blood is ejected; pressure peaks (about 110–120 mmHg) then falls.",
+        "**D → A, isovolumetric relaxation**: both valves closed; pressure falls at constant volume until it is below left atrial pressure and the mitral valve opens."
+      ]},
+      {"h": "3. Derived information", "points": [
+        "**Stroke volume** = width of the loop = EDV − ESV = 140 − 70 = **70 ml** here.",
+        "**Ejection fraction** = SV/EDV = 70/140 = **50%** in this example.",
+        "The **area inside the loop is the stroke work** done by the ventricle.",
+        "The slope of the filling line reflects diastolic compliance; the end-systolic pressure–volume relationship (ESPVR) line through point D reflects contractility."
+      ]},
+      {"h": "4. Changes in the loop", "points": [
+        "**Increased preload**: point B moves to the right, so the loop is wider and SV increases (Frank–Starling).",
+        "**Increased afterload**: the aortic valve opens at a higher pressure, ejection ends at a larger ESV, so the loop becomes taller and narrower with a reduced SV.",
+        "**Increased contractility**: the ESPVR becomes steeper, so ESV falls and SV rises.",
+        "**Reduced compliance** (e.g. LV hypertrophy): the filling line becomes steeper, with higher end-diastolic pressure for the same volume."
+      ]}
+    ],
+    "followup": "How would the loop look in a patient with aortic stenosis compared with mitral regurgitation?"
+  }
+]

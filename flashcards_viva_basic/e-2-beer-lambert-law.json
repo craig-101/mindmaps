@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner points to the pulse oximeter on the anaesthetic machine and asks you which physical laws underpin how it works.",
+    "questions": [
+      "State the Beer–Lambert law and define the terms.",
+      "What are Beer's law and Lambert's law individually?",
+      "How is the law applied in pulse oximetry and infrared gas analysis?",
+      "What are the limitations of applying it in a real patient?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**A = ε × c × d**, or equivalently I = I₀e^(−εcd).",
+        "A = absorbance; I₀ = incident light intensity; I = transmitted intensity.",
+        "ε = extinction (absorption) coefficient, specific to the substance and the wavelength; c = concentration; d = path length.",
+        "Absorbance is a logarithmic measure: transmitted intensity falls exponentially as concentration or path length increases."
+      ]},
+      {"h": "2. The two components", "points": [
+        "**Beer's law**: absorbance is proportional to the **concentration** of the absorbing substance (path length constant).",
+        "**Lambert's law**: absorbance is proportional to the **path length** (distance the light travels) through the substance (concentration constant).",
+        "Combined, they allow an unknown concentration to be calculated if ε and d are known and absorbance is measured.",
+        "They assume monochromatic light, a homogeneous solution and no scattering."
+      ]},
+      {"h": "3. Applications", "points": [
+        "**Pulse oximetry**: light at 660 nm (red) and 940 nm (infrared) is passed through tissue; oxyhaemoglobin and deoxyhaemoglobin absorb the two wavelengths differently.",
+        "Only the pulsatile (AC) component is used, to isolate arterial blood from tissue, venous blood and bone; the ratio of ratios is compared with a calibration curve derived from volunteers.",
+        "**Infrared gas analysis**: CO₂, N₂O and volatile agents absorb infrared light at characteristic wavelengths; absorbance in a chamber of fixed path length is proportional to concentration.",
+        "The same principle underlies laboratory co-oximetry, which uses multiple wavelengths to measure carboxy- and methaemoglobin."
+      ]},
+      {"h": "4. Limitations in practice", "points": [
+        "Tissue scatters light and the path length is not truly fixed, so pulse oximeters rely on **empirical calibration** rather than pure Beer–Lambert calculation.",
+        "Calibration data from volunteers are unreliable at low saturations (below about 70–80%).",
+        "Dyshaemoglobins (carboxyhaemoglobin, methaemoglobin), dyes such as methylene blue, poor perfusion, motion and ambient light all introduce error.",
+        "In gas analysis, collision broadening (e.g. N₂O affecting CO₂ readings) and water vapour can interfere."
+      ]}
+    ],
+    "followup": "Why does carbon monoxide poisoning give a falsely high SpO₂ reading?"
+  }
+]

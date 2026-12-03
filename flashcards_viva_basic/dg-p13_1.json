@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw cerebral blood flow against mean arterial pressure, for a normal brain and for an injured brain.",
+    "questions": [
+      "Draw the curve, labelling the axes and key values.",
+      "Explain the mechanisms of cerebral autoregulation.",
+      "How does the curve change after traumatic brain injury, and in chronic hypertension?",
+      "What are the implications for managing blood pressure in head injury?"
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "x-axis: **MAP (mmHg)**, 0–200; y-axis: **CBF (ml/100 g/min)**.",
+        "Normal curve: CBF rises steeply at low MAP, then forms a **plateau at about 50 ml/100 g/min between MAP of about 50 and 150 mmHg**.",
+        "Above the upper limit, flow rises steeply (pressure-passive, risking hyperaemia and oedema); below the lower limit flow falls and ischaemia follows.",
+        "Injured brain is drawn as a **straight line**: CBF rises linearly with MAP across the whole range (pressure-passive)."
+      ]},
+      {"h": "2. Mechanisms of autoregulation", "points": [
+        "Autoregulation keeps CBF constant by **changing cerebrovascular resistance** as perfusion pressure varies.",
+        "**Myogenic**: arteriolar smooth muscle constricts in response to stretch from increased pressure and relaxes when pressure falls.",
+        "**Metabolic**: local accumulation of metabolites (H⁺, adenosine, CO₂, K⁺) dilates vessels when flow is inadequate.",
+        "Neurogenic contribution and endothelial mediators (e.g. nitric oxide) also play a role; the response takes seconds to develop."
+      ]},
+      {"h": "3. Shifts in the curve", "points": [
+        "After **traumatic brain injury**, autoregulation may be impaired or lost, so CBF becomes **pressure-passive**: hypotension causes ischaemia, hypertension causes hyperaemia and raised ICP.",
+        "Autoregulation can also be abolished by **high concentrations of volatile anaesthetics**, severe hypercapnia or hypoxia.",
+        "In **chronic hypertension**, the plateau is **shifted to the right**, so a 'normal' MAP may cause ischaemia in these patients.",
+        "Autoregulation is a property of pressure; CO₂ independently changes CBF across the plateau."
+      ]},
+      {"h": "4. Clinical implications", "points": [
+        "Cerebral perfusion pressure **CPP = MAP − ICP** (or CVP if higher).",
+        "In head injury, **avoid hypotension**, because with impaired autoregulation even brief falls cause secondary ischaemic injury.",
+        "Targets typically aim for an adequate CPP (around 60–70 mmHg in guidelines), using fluids and vasopressors as needed.",
+        "Equally avoid excessive hypertension, which increases cerebral blood volume, oedema and ICP in the pressure-passive brain."
+      ]}
+    ],
+    "followup": "How does PaCO₂ affect cerebral blood flow, and why is hyperventilation used only cautiously in head injury?"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structures of diazepam and midazolam and explain how they differ.",
+    "questions": [
+      "Draw the basic benzodiazepine structure and identify its rings.",
+      "How does midazolam's structure differ from diazepam's?",
+      "Explain midazolam's pH-dependent ring opening and why it matters.",
+      "How do these structural differences translate into clinical differences?"
+    ],
+    "answer": [
+      {"h": "1. Basic structure", "points": [
+        "A **benzene ring fused to a seven-membered diazepine ring** (containing two nitrogen atoms), with a second phenyl ring attached via a C=N bond.",
+        "Both drugs carry a **chlorine** on the fused benzene ring, which enhances activity.",
+        "**Diazepam** has an N-methyl group and a carbonyl (C=O) in the diazepine ring."
+      ]},
+      {"h": "2. Midazolam's differences", "points": [
+        "Midazolam has an **imidazole ring** fused to the diazepine ring (an imidazobenzodiazepine), carrying a methyl group.",
+        "It has a **fluorine** on the pendant phenyl ring.",
+        "The basic nitrogen of the imidazole ring allows it to be made as a **water-soluble hydrochloride salt**."
+      ]},
+      {"h": "3. Ring opening", "points": [
+        "In the acidic ampoule (pH about 3.5) the diazepine ring is **open**, making midazolam **ionised and water soluble**, so no solvent is needed.",
+        "At physiological pH the **ring closes**, making it unionised and highly **lipid soluble**, so it crosses the blood–brain barrier quickly.",
+        "This is a form of **dynamic isomerism (tautomerism)**.",
+        "Diazepam is insoluble in water and needs an organic solvent (e.g. propylene glycol) or a lipid emulsion."
+      ]},
+      {"h": "4. Clinical consequences", "points": [
+        "Midazolam: little pain on injection and less thrombophlebitis; diazepam in propylene glycol is painful on IV injection.",
+        "Midazolam has a **shorter elimination half-life**; it is hydroxylated by CYP3A4 to α-hydroxymidazolam, which is only weakly active.",
+        "Diazepam has a long half-life and **active metabolites** (e.g. desmethyldiazepam), causing prolonged sedation, especially in the elderly.",
+        "Both act at the GABA-A receptor benzodiazepine site, increasing the frequency of chloride channel opening; both are reversed by flumazenil."
+      ]}
+    ],
+    "followup": "Why might midazolam's sedation be prolonged in a critically ill patient receiving an infusion?"
+  }
+]

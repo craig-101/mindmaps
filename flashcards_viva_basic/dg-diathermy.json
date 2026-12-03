@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the circuits for monopolar and bipolar surgical diathermy and explain how diathermy cuts and coagulates without electrocuting the patient.",
+    "questions": [
+      "Draw and label the monopolar and bipolar circuits.",
+      "Why does heating occur at the active electrode but not at the return plate?",
+      "Why is a high-frequency current used, and how do the cutting and coagulation waveforms differ?",
+      "What are the hazards of diathermy and how are they prevented?"
+    ],
+    "answer": [
+      {"h": "1. The circuits", "points": [
+        "**Monopolar**: a generator with an **isolated output** sends current to a small **active electrode**, through the patient, to a large **return (neutral) plate** (at least about 70 cm²) and back to the generator.",
+        "**Bipolar**: a lower-power generator is connected to the two tips of a pair of forceps; **current flows only through the tissue between the tips**.",
+        "Bipolar needs **no plate**, so it is safer near pacemakers and in extremities (e.g. digits, penis) where current density in a narrow pedicle could cause burns."
+      ]},
+      {"h": "2. Current density", "points": [
+        "Heating depends on **current density** (current per unit area): power dissipated is proportional to I²R.",
+        "At the active electrode the contact area is tiny, so current density is **high → heat**.",
+        "At the return plate the same current is spread over a large area, so density is **low → no significant heating**.",
+        "If the plate contact area is reduced (poor contact, dried gel, hair), density rises and a **plate burn** can occur."
+      ]},
+      {"h": "3. Frequency and waveforms", "points": [
+        "Diathermy uses high-frequency current of **0.3–3 MHz**.",
+        "At high frequencies nerve and muscle membranes cannot depolarise, so there is **no stimulation of muscle or nerves**; the **risk of VF is greatest at 50–60 Hz mains frequency**.",
+        "**Cutting**: a **continuous sine wave**, which heats rapidly enough to vaporise cells.",
+        "**Coagulation**: **interrupted bursts** at a higher peak voltage, which heat more slowly, causing desiccation and sealing of vessels."
+      ]},
+      {"h": "4. Hazards and prevention", "points": [
+        "**Plate burns**: correct plate size and position on well-perfused muscle, away from bony prominences; modern plates monitor contact.",
+        "**Alternative current paths**: ECG electrodes and metal on the table; isolated generator outputs and avoiding contact with earthed metal reduce this.",
+        "**Pacemakers and ICDs**: interference or reprogramming; use bipolar where possible, keep the plate so the current path avoids the device, and deactivate ICDs.",
+        "**Fire** from alcohol skin preparation or an oxygen-rich environment in airway surgery; **capacitive coupling** in laparoscopy causing burns away from the operative field."
+      ]}
+    ],
+    "followup": "What is capacitive coupling, and why is it a particular hazard in laparoscopic surgery?"
+  }
+]

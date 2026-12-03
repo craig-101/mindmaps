@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the action potential of a sinoatrial node pacemaker cell and explain how the autonomic nervous system changes heart rate.",
+    "questions": [
+      "Draw and label the SA node action potential, including the voltage axis, threshold and phases.",
+      "Describe the ionic basis of each phase.",
+      "How does it differ from a ventricular myocyte action potential?",
+      "How do sympathetic and parasympathetic stimulation alter the heart rate, and which drugs act on these mechanisms?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "y-axis: **membrane potential in mV** (about −80 to +20); x-axis: time.",
+        "Start at the **maximum diastolic potential of about −60 mV** (labelled maximal diastolic depolarisation on the diagram), with a **slow upward drift (phase 4)** towards a **threshold of about −40 mV**.",
+        "A relatively **slow upstroke (phase 0)** peaks only a little above 0 mV (about +20 mV here).",
+        "**Repolarisation (phase 3)** returns the membrane to −60 mV, and the cycle repeats. There are **no phases 1 or 2**."
+      ]},
+      {"h": "2. Ionic basis", "points": [
+        "**Phase 4 (pacemaker potential)**: the **'funny' current (I_f)** through HCN channels, an inward mainly Na⁺ current activated by hyperpolarisation; plus declining K⁺ efflux and, late on, **T-type Ca²⁺** channels opening.",
+        "**Phase 0**: opening of **L-type Ca²⁺ channels**; the slow upstroke reflects the absence of fast Na⁺ channels, which are inactivated at this resting potential.",
+        "**Phase 3**: L-type channels close and **K⁺ efflux** through delayed rectifier channels repolarises the cell.",
+        "The SA node is the dominant pacemaker because its phase 4 slope is the **steepest**, so it reaches threshold first and overdrives slower pacemakers."
+      ]},
+      {"h": "3. Comparison with ventricular muscle", "points": [
+        "Ventricular cells have a **stable resting potential of about −90 mV** (no spontaneous depolarisation).",
+        "Their **phase 0 is fast**, carried by voltage-gated Na⁺ channels, with an overshoot to about +20 to +30 mV.",
+        "They have a **phase 1** (brief repolarisation, transient K⁺ outflow) and a long **phase 2 plateau** (L-type Ca²⁺ influx balancing K⁺ efflux).",
+        "The plateau gives a long refractory period, preventing tetany."
+      ]},
+      {"h": "4. Autonomic control", "points": [
+        "**Sympathetic** (noradrenaline at β₁ receptors): raises cAMP, **increasing I_f and Ca²⁺ currents**, so the **phase 4 slope steepens** and threshold is reached sooner: heart rate rises (the red curve).",
+        "**Parasympathetic** (vagal ACh at M₂ receptors): opens ACh-activated K⁺ channels and lowers cAMP, so the cell **hyperpolarises and the phase 4 slope flattens**: heart rate falls (the blue curve).",
+        "Drugs: β-blockers and atropine (blocks M₂, so heart rate rises); **ivabradine** blocks I_f directly, slowing the rate without reducing contractility.",
+        "Resting heart rate (about 70/min) is below the SA node's intrinsic rate (about 100/min) because of **dominant vagal tone**, as seen after cardiac transplant denervation."
+      ]}
+    ],
+    "followup": "Why does a transplanted heart respond to exercise more slowly than a normal heart, and which drugs would be ineffective at raising its rate?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how atmospheric pressure changes with altitude, and to explain the consequences for oxygenation.",
+    "questions": [
+      "Draw and label the graph of atmospheric pressure against altitude.",
+      "Why does pressure fall in this way, and what happens to the fraction of oxygen?",
+      "How does altitude affect inspired and alveolar PO₂? Work through the calculation.",
+      "What are the physiological responses to altitude, and the implications for anaesthetic equipment?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "x-axis: **atmospheric pressure (kPa)**; y-axis: **altitude (m)** from sea level to 10,000 m.",
+        "At sea level pressure is **about 101 kPa** (drawn as 100 kPa); it falls in a **curved, roughly exponential** way with height.",
+        "Pressure is **about half at roughly 5500 m**, and about a quarter by 10,000 m (≈25 kPa in this figure).",
+        "The curve is steepest near sea level: the fall in pressure per metre is greatest where the air is densest."
+      ]},
+      {"h": "2. Why it falls", "points": [
+        "Atmospheric pressure is the **weight of the column of air above**; as you climb, there is less air above you.",
+        "Air is compressible, so lower layers are denser, giving an **exponential** rather than linear decline.",
+        "The **fraction of O₂ stays at 0.21** at all altitudes; only the partial pressure falls.",
+        "Temperature also falls with altitude, which affects the exact shape."
+      ]},
+      {"h": "3. Inspired and alveolar PO₂", "points": [
+        "**P_IO₂ = FiO₂ × (P_B − P_H₂O)**, where saturated water vapour pressure at 37 °C is **6.3 kPa** regardless of altitude.",
+        "At sea level: 0.21 × (101 − 6.3) ≈ **19.9 kPa**.",
+        "At 5500 m (P_B ≈ 50 kPa): 0.21 × (50 − 6.3) ≈ **9.2 kPa** inspired.",
+        "The alveolar gas equation then subtracts P_ACO₂/RQ, so hyperventilation (lower P_ACO₂) helps preserve alveolar PO₂."
+      ]},
+      {"h": "4. Responses and equipment", "points": [
+        "Acute: **hypoxic ventilatory response** via the carotid bodies, causing respiratory alkalosis; tachycardia.",
+        "Over days: **renal HCO₃⁻ excretion**, increased 2,3-DPG; over weeks: **erythropoietin-driven polycythaemia**; hypoxic pulmonary vasoconstriction may cause pulmonary hypertension.",
+        "**Variable bypass vaporisers** deliver a constant partial pressure (not percentage) of volatile, so their clinical effect is largely unchanged, though the dial % is not the true %.",
+        "**Rotameters** read low at altitude because the lower gas density lets more gas through for a given bobbin position (turbulent flow depends on density)."
+      ]}
+    ],
+    "followup": "Why does a desflurane vaporiser (Tec 6) need its setting adjusted at altitude when a variable bypass vaporiser does not?"
+  }
+]

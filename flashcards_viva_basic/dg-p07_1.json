@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the brachial plexus.",
+    "questions": [
+      "Draw the brachial plexus from roots to terminal branches.",
+      "Name the trunks, divisions and cords, and where each part lies anatomically.",
+      "Which terminal branches arise from each cord, and what are their root values?",
+      "How does this anatomy guide the choice of brachial plexus block?"
+    ],
+    "answer": [
+      {"h": "1. Overall layout", "points": [
+        "Draw five columns: **Roots, Trunks, Divisions, Cords, Branches** (mnemonic 'Read The Damn Cadaver Book').",
+        "Roots are the anterior rami of **C5–T1**: C5 and C6 join, C7 continues alone, C8 and T1 join.",
+        "Each trunk splits into an anterior and a posterior division, which recombine into three cords, ending in five main terminal branches.",
+        "The **long thoracic nerve** arises directly from the roots (C5–7) and supplies serratus anterior."
+      ]},
+      {"h": "2. Trunks, divisions, cords and location", "points": [
+        "**Trunks: upper (C5–6), middle (C7), lower (C8–T1)**; they lie in the **posterior triangle of the neck**, between scalenus anterior and medius.",
+        "**Divisions** (anterior and posterior) form behind the clavicle at the level of the **first rib**.",
+        "**Cords**, named by their relation to the axillary artery in the axilla: **lateral** (anterior divisions of upper and middle trunks), **medial** (anterior division of lower trunk), **posterior** (all three posterior divisions).",
+        "Anterior divisions supply flexor compartments; posterior divisions supply extensors."
+      ]},
+      {"h": "3. Terminal branches", "points": [
+        "**Lateral cord → musculocutaneous (C5–7)** and the lateral root of the median nerve.",
+        "**Medial cord → ulnar** (shown here as C7–T1; classically C8–T1 with a variable C7 contribution) and the medial root of the median nerve.",
+        "**Median nerve (C5–T1)** is formed from both lateral and medial cords, which is why the diagram shows it as a 'V'.",
+        "**Posterior cord → axillary (C5–6) and radial (C5–T1)**."
+      ]},
+      {"h": "4. Clinical relevance to blocks", "points": [
+        "**Interscalene** block targets roots/trunks: good for shoulder surgery, but tends to spare C8–T1 (ulnar territory) and almost always blocks the phrenic nerve.",
+        "**Supraclavicular** block targets trunks/divisions where the plexus is compact: dense block of the whole arm, but pneumothorax risk near the first rib and pleura.",
+        "**Infraclavicular** block targets cords around the axillary artery; **axillary** block targets terminal branches, and often misses musculocutaneous, which leaves the plexus high and must be blocked separately in coracobrachialis.",
+        "Knowing the root value of each nerve explains patterns of missed blocks and nerve injury."
+      ]}
+    ],
+    "followup": "Why is an interscalene block relatively contraindicated in a patient with severe respiratory disease?"
+  }
+]

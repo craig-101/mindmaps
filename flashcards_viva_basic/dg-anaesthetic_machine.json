@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the gas pathway of an anaesthetic machine from the supply to the common gas outlet, and explain its safety features.",
+    "questions": [
+      "Draw the gas supplies and pathway through to the common gas outlet.",
+      "Describe the high-, intermediate- and low-pressure parts of the machine, with typical pressures.",
+      "What safety features prevent delivery of a hypoxic mixture?",
+      "Describe the emergency oxygen flush and its hazards."
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "Supplies: **O₂, N₂O and air pipelines** at 400 kPa, plus **O₂ and N₂O cylinders** whose pressure is reduced by **regulators** to about 400 kPa.",
+        "Each gas passes to its **flowmeter (needle valve and rotameter)**, then the gases mix and pass to the **vaporiser** on the Selectatec back bar.",
+        "Then a **non-return and pressure relief valve (about 35 kPa)** before the **common gas outlet** (22 mm female / 15 mm male taper).",
+        "The **O₂ failure alarm** and the **emergency O₂ flush** branch off the oxygen supply before the flowmeters."
+      ]},
+      {"h": "2. Pressure zones", "points": [
+        "**High pressure**: cylinders: O₂ up to about 13 700 kPa (as gas); N₂O about 4 400 kPa (as liquid, so pressure stays constant until the liquid is used up).",
+        "**Intermediate pressure**: pipelines and gas after the regulators, about **400 kPa (4 bar)**.",
+        "**Low pressure**: after the flowmeters, just above atmospheric.",
+        "Regulators protect the machine from high and fluctuating cylinder pressures and provide a constant supply pressure to the flowmeters."
+      ]},
+      {"h": "3. Hypoxic mixture safety", "points": [
+        "**Pipelines**: gas-specific Schrader probes at the wall, NIST connections at the machine, and a tug test; **cylinders**: pin index system and colour coding (UK: white shoulder for O₂, blue for N₂O, black/white for air).",
+        "**O₂ failure alarm**: pressure-driven, sounds when O₂ supply pressure falls and **cuts off N₂O**.",
+        "**Hypoxic guard**: a mechanical link between N₂O and O₂ controls keeps **O₂ ≥ 25%**; the O₂ knob is largest and ridged.",
+        "**O₂ enters the mixing area last (downstream)**, so a cracked flowmeter tube leaks other gases rather than O₂; an **O₂ analyser** in the circuit is the final check, together with the machine check before every list."
+      ]},
+      {"h": "4. Emergency O₂ flush", "points": [
+        "Delivers **35–75 L/min at about 400 kPa** directly to the common gas outlet, **bypassing the flowmeters and vaporiser**.",
+        "Hazards: **barotrauma**, especially if used during inspiration or with a jet or low-compliance system.",
+        "It **dilutes the volatile agent**, risking awareness if used repeatedly.",
+        "A sticking flush valve can also cause unintended high flows."
+      ]}
+    ],
+    "followup": "Explain the physics of a rotameter, including why flow is dependent on viscosity at low flows and density at high flows."
+  }
+]

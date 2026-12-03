@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the changes in arterial pressure and heart rate during a Valsalva manoeuvre.",
+    "questions": [
+      "What is the Valsalva manoeuvre and how is it performed?",
+      "Draw the arterial pressure and heart rate traces, labelling the four phases.",
+      "Explain the mechanism of each phase.",
+      "How are the responses altered in autonomic neuropathy and heart failure, and why is this useful clinically?"
+    ],
+    "answer": [
+      {"h": "1. The manoeuvre", "points": [
+        "**Forced expiration against a closed glottis**, typically generating about **40 mmHg for 15 s**.",
+        "It raises intrathoracic pressure, which impedes venous return.",
+        "It is a bedside test of the **baroreceptor reflex** and autonomic function."
+      ]},
+      {"h": "2. The traces", "points": [
+        "Two traces against **time (s)**: **arterial pressure (mmHg)** above and **heart rate** below, with the strain period shaded.",
+        "**Phase I**: brief rise in BP at the start of strain, with little heart rate change.",
+        "**Phase II**: BP falls, then partly recovers late in the strain; heart rate rises progressively.",
+        "**Phase III**: on release, a brief further dip in BP. **Phase IV**: BP **overshoots** above baseline with a **reflex bradycardia**, then both return to normal."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "**I**: raised intrathoracic pressure **squeezes the aorta**, adding to arterial pressure.",
+        "**II**: **venous return falls** → stroke volume and BP fall → baroreceptors trigger **tachycardia** and vasoconstriction, causing late partial recovery of BP.",
+        "**III**: release of intrathoracic pressure removes the external pressure on the aorta and pulmonary vessels refill → brief BP dip.",
+        "**IV**: venous return is restored and cardiac output pumps into a still **vasoconstricted** circulation → BP overshoots → baroreceptor-mediated **bradycardia**."
+      ]},
+      {"h": "4. Abnormal responses", "points": [
+        "**Autonomic neuropathy** (e.g. diabetes): BP falls throughout phase II without recovery, **no overshoot** in phase IV and **no heart rate change**.",
+        "**Heart failure**: a **'square wave'** response, in which BP stays up during strain and there is no overshoot, because the congested, high-filling-pressure heart is insensitive to the drop in venous return.",
+        "Clinical use: predicts **cardiovascular instability under anaesthesia** in autonomic neuropathy; vagal effects can terminate SVT.",
+        "Similar haemodynamics occur with positive pressure ventilation, coughing and straining at extubation."
+      ]}
+    ],
+    "followup": "How would a patient taking a β-blocker respond during phases II and IV, and why?"
+  }
+]

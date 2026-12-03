@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the aortic pressure and the left and right coronary artery blood flow through one cardiac cycle, and explain the differences.",
+    "questions": [
+      "Draw the three traces against time, marking systole and diastole.",
+      "Explain the shape of the left coronary flow trace.",
+      "Why does right coronary flow differ?",
+      "What determines coronary perfusion pressure, and what are the anaesthetic implications?"
+    ],
+    "answer": [
+      {"h": "1. The traces", "points": [
+        "Three stacked traces sharing a **time axis**, with systole and diastole marked by vertical lines.",
+        "Top: **arterial pressure (mmHg)**, rising in systole to a peak, a dicrotic notch at aortic valve closure, then falling through diastole.",
+        "Middle: **left coronary flow (ml/min)**, which falls sharply, to near zero, at the start of systole, partially recovers in mid-systole, then **peaks in early diastole** and declines slowly.",
+        "Bottom: **right coronary flow**, much smaller in absolute terms, which **rises in systole** following aortic pressure and is maintained through diastole."
+      ]},
+      {"h": "2. Left coronary flow", "points": [
+        "During **isovolumetric contraction**, the left ventricle generates pressure above aortic pressure within its wall, compressing intramyocardial vessels, so flow falls almost to zero (it may briefly reverse).",
+        "Flow partly recovers as aortic pressure rises during ejection.",
+        "When the ventricle relaxes in early diastole, the compression is released and flow **surges to its maximum**.",
+        "So **most left ventricular perfusion occurs in diastole**, and the subendocardium, where compression is greatest, is most vulnerable."
+      ]},
+      {"h": "3. Right coronary flow", "points": [
+        "Right ventricular pressure is much lower than aortic pressure even in systole.",
+        "So the RV wall does not compress its vessels enough to stop flow, and the **driving pressure (aortic) is highest in systole**.",
+        "RV perfusion therefore occurs throughout the cycle; this changes in RV hypertrophy or pulmonary hypertension, where RV perfusion becomes more diastolic."
+      ]},
+      {"h": "4. Perfusion pressure and implications", "points": [
+        "**LV coronary perfusion pressure = aortic diastolic pressure − LV end-diastolic pressure**.",
+        "**Tachycardia** shortens diastole disproportionately, reducing LV perfusion time while increasing O₂ demand.",
+        "Hypotension (especially diastolic) and raised LVEDP (heart failure, fluid overload) both reduce perfusion pressure.",
+        "The myocardium already extracts most of the delivered oxygen at rest, so increased demand must be met by increased flow; in coronary disease avoid tachycardia and maintain diastolic pressure."
+      ]}
+    ],
+    "followup": "Why is the subendocardium more susceptible to ischaemia than the subepicardium?"
+  }
+]

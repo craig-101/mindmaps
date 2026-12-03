@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A paper reports that in 100 patients the mean systolic pressure after induction was 120 mmHg with a standard deviation of 20 mmHg. The examiner asks you about the standard error of the mean.",
+    "questions": [
+      "What is the difference between standard deviation and standard error of the mean?",
+      "Give the equation for SEM and calculate it for this study.",
+      "Calculate and interpret the 95% confidence interval for the mean.",
+      "How does sample size affect SEM, and why might SEM be misused in papers?"
+    ],
+    "answer": [
+      {"h": "1. SD vs SEM", "points": [
+        "**SD describes the spread of individual values in the sample** around the sample mean.",
+        "**SEM describes the precision of the sample mean as an estimate of the true population mean**: it is the standard deviation of the distribution of means you would get from repeated samples.",
+        "SD stays roughly the same as the sample grows; SEM gets smaller."
+      ]},
+      {"h": "2. The equation", "points": [
+        "**SEM = SD/√n**, where n is the sample size.",
+        "Worked example: SEM = 20/√100 = 20/10 = **2 mmHg**.",
+        "SEM has the same units as the measurement."
+      ]},
+      {"h": "3. 95% confidence interval", "points": [
+        "**95% CI = mean ± 1.96 × SEM**, using the normal distribution.",
+        "Here: 120 ± (1.96 × 2) = 120 ± 3.92, so about **116.1 to 123.9 mmHg**.",
+        "Interpretation: if the study were repeated many times, 95% of intervals calculated this way would contain the true population mean.",
+        "If a 95% CI for a difference between groups excludes zero, the difference is statistically significant at p < 0.05."
+      ]},
+      {"h": "4. Sample size and misuse", "points": [
+        "Because n is under a square root, **quadrupling the sample size only halves the SEM**, which is why precision is costly to buy.",
+        "SEM is always smaller than SD (for n > 1), so authors sometimes report it to make data look less variable.",
+        "To describe variability between patients, SD should be used; SEM or a CI should be used to describe precision of the estimate.",
+        "For small samples, the t distribution replaces 1.96 with a larger multiplier."
+      ]}
+    ],
+    "followup": "How large would the sample need to be to halve this confidence interval, assuming the SD stayed the same?"
+  }
+]

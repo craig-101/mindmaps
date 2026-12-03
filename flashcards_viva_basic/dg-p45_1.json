@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the isotherms for nitrous oxide and explain what is meant by its critical temperature.",
+    "questions": [
+      "Draw the pressure–volume isotherms for nitrous oxide at three temperatures, labelling the phases.",
+      "Define critical temperature and critical pressure, and give the values for nitrous oxide.",
+      "Explain the shape of the isotherm below the critical temperature.",
+      "What are the practical implications for nitrous oxide cylinders?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **volume**; y-axis: **pressure (bar)**, up to about 100 bar.",
+        "Three isotherms: **20 °C** (below the critical temperature), **36.5 °C** (the critical isotherm) and **40 °C** (above it).",
+        "A dome-shaped region under the curves represents **liquid and vapour in equilibrium**; to its left is liquid, to its right vapour, and above the critical isotherm gas.",
+        "The 40 °C isotherm is a smooth hyperbola approaching Boyle's law behaviour; the critical isotherm touches the top of the dome at the critical point."
+      ]},
+      {"h": "2. Critical temperature and pressure", "points": [
+        "**Critical temperature is the temperature above which a substance cannot be liquefied, however much pressure is applied.**",
+        "**Critical pressure** is the vapour pressure at the critical temperature: the pressure needed to liquefy it at that temperature.",
+        "For nitrous oxide: critical temperature **36.5 °C**, critical pressure about **72 bar**.",
+        "A substance above its critical temperature is a **gas**; below it, a **vapour**. Oxygen (critical temperature about −119 °C) is a gas at room temperature; nitrous oxide is a vapour."
+      ]},
+      {"h": "3. The 20 °C isotherm", "points": [
+        "Starting at large volume, compressing the vapour raises its pressure.",
+        "When the **saturated vapour pressure** (about 52 bar at 20 °C) is reached, further compression liquefies vapour **without any rise in pressure**: the horizontal plateau across the dome.",
+        "Once all the vapour has become liquid, the curve rises almost vertically because liquids are nearly incompressible.",
+        "The plateau shortens as temperature rises and disappears at the critical temperature."
+      ]},
+      {"h": "4. Cylinder implications", "points": [
+        "At room temperature N₂O is stored as **liquid and vapour**, so the gauge shows the **saturated vapour pressure**, which stays constant until almost all the liquid has gone.",
+        "The gauge therefore **does not reflect contents**; the cylinder must be **weighed** and the tare weight subtracted.",
+        "Cylinders are only partly filled with liquid (the **filling ratio**, 0.75 in temperate climates and lower in hot climates) to leave room for expansion and avoid explosion if warmed.",
+        "During use, latent heat of vaporisation cools the cylinder, lowering vapour pressure and sometimes causing ice to form on the outside."
+      ]}
+    ],
+    "followup": "Explain the term pseudocritical temperature in relation to Entonox and why it matters for storage."
+  }
+]

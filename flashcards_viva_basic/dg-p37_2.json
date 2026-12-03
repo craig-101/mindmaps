@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a spirometer trace showing the lung volumes and capacities of a healthy adult.",
+    "questions": [
+      "Draw the trace, label the axes and mark the four volumes and four capacities with typical values.",
+      "Which of these cannot be measured by simple spirometry, and how would you measure them?",
+      "Why is the functional residual capacity so important to the anaesthetist?",
+      "What factors reduce FRC, and what is its relationship with closing capacity?"
+    ],
+    "answer": [
+      {"h": "1. The trace", "points": [
+        "Axes: **volume (L)** on the y-axis, time on the x-axis. Quiet tidal breaths, then a maximal inspiration to TLC and a maximal expiration to RV.",
+        "**Four volumes** (typical 70 kg adult): **tidal volume ≈ 0.5 L, inspiratory reserve volume ≈ 3 L, expiratory reserve volume ≈ 1 L, residual volume ≈ 1.5 L**.",
+        "**Four capacities** are sums of volumes: **inspiratory capacity** (TV + IRV ≈ 3.5 L), **FRC** (ERV + RV ≈ 2.5 L), **vital capacity** (IRV + TV + ERV ≈ 4.5 L), **total lung capacity** (all four ≈ 6 L).",
+        "FRC is the volume remaining at the end of a normal quiet expiration, where the inward recoil of the lung balances the outward recoil of the chest wall."
+      ]},
+      {"h": "2. Measuring RV and FRC", "points": [
+        "Spirometry cannot measure **RV**, so it cannot measure **FRC or TLC**, which contain it.",
+        "**Helium dilution**: the subject breathes from a spirometer of known volume and helium concentration starting at FRC; at equilibrium C₁V₁ = C₂(V₁ + FRC). Example: 10% He in 5 L, FRC 2.5 L → final concentration 0.5/7.5 ≈ 6.7%.",
+        "**Nitrogen washout**: breathing 100% O₂ and measuring the total N₂ exhaled, knowing the lung started with about 79% N₂.",
+        "**Body plethysmography** (Boyle's law) measures all intrathoracic gas, including gas trapped behind closed airways, so it reads higher than dilution methods in obstructive disease."
+      ]},
+      {"h": "3. Importance of FRC", "points": [
+        "FRC is the **main oxygen store** during apnoea; preoxygenation replaces its nitrogen with oxygen, greatly extending the safe apnoea time.",
+        "It keeps alveoli open between breaths and minimises fluctuations in alveolar gas tensions.",
+        "Lung compliance is greatest and pulmonary vascular resistance lowest near FRC, so the work of breathing is minimised.",
+        "A small FRC (pregnancy, obesity, infants) means rapid desaturation at induction."
+      ]},
+      {"h": "4. Reduced FRC and closing capacity", "points": [
+        "FRC falls in the **supine position**, under **general anaesthesia** (loss of muscle tone, cephalad diaphragm), and with obesity, pregnancy, abdominal distension and restrictive lung disease.",
+        "**Closing capacity** is the lung volume at which small airways in dependent regions begin to close; it rises with age, smoking and lung disease.",
+        "When **closing capacity exceeds FRC**, airways close during normal tidal breathing, causing V/Q mismatch, shunt and hypoxaemia.",
+        "Closing capacity equals FRC at about 44 years supine and about 66 years upright; PEEP, CPAP and head-up positioning help restore FRC."
+      ]}
+    ],
+    "followup": "Why does body plethysmography give a larger FRC than helium dilution in a patient with severe COPD?"
+  }
+]

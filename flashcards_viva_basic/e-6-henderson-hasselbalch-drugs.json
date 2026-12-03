@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks why lidocaine works faster than bupivacaine and why local anaesthetics work poorly in infected tissue.",
+    "questions": [
+      "State the Henderson–Hasselbalch equation for a weak acid and a weak base.",
+      "What is pK_a, and what proportion of a drug is ionised when pH equals pK_a?",
+      "Why does ionisation matter for local anaesthetic onset?",
+      "Give other clinical examples where pH and pK_a affect drug behaviour."
+    ],
+    "answer": [
+      {"h": "1. The equations", "points": [
+        "**Weak acid: pK_a − pH = log ([HA]/[A⁻])**, where HA is un-ionised and A⁻ is ionised.",
+        "**Weak base: pK_a − pH = log ([BH⁺]/[B])**, where BH⁺ is ionised and B is un-ionised.",
+        "Mnemonic: the protonated form is always on top of the fraction.",
+        "So **acids are more ionised in alkaline conditions; bases are more ionised in acidic conditions**."
+      ]},
+      {"h": "2. pK_a", "points": [
+        "pK_a is the **pH at which a drug is 50% ionised and 50% un-ionised**.",
+        "It is a fixed property of the drug, not a statement of whether it is an acid or a base.",
+        "Each unit of difference between pH and pK_a changes the ratio tenfold: a base with pK_a 8.4 at pH 7.4 is **10 : 1 ionised : un-ionised** (about 91% ionised).",
+        "Only the **un-ionised, lipid-soluble form** crosses membranes."
+      ]},
+      {"h": "3. Local anaesthetics", "points": [
+        "Local anaesthetics are **weak bases**; they cross the nerve membrane un-ionised, then the ionised form blocks the Na⁺ channel from inside.",
+        "The closer the pK_a is to 7.4, the more drug is un-ionised at body pH, so **onset is faster**: lidocaine (pK_a 7.9) is faster than bupivacaine (pK_a 8.1).",
+        "In **infected, acidic tissue** more drug is ionised and trapped outside the nerve, so the block is poor.",
+        "**Adding bicarbonate** raises pH and increases the un-ionised fraction, speeding onset."
+      ]},
+      {"h": "4. Other examples", "points": [
+        "**Ion trapping in the fetus**: the fetus is slightly more acidic, so basic drugs (local anaesthetics, opioids) cross the placenta and become trapped, especially with fetal acidosis.",
+        "**Gastric absorption**: weak acids such as aspirin are un-ionised in acidic stomach contents.",
+        "**Urinary alkalinisation** increases ionisation of weak acids (e.g. salicylates), trapping them in urine to aid elimination.",
+        "Thiopental (a weak acid, pK_a 7.6) is less ionised in acidosis, so more un-ionised drug is available to act."
+      ]}
+    ],
+    "followup": "Why does chloroprocaine have a rapid onset despite having a high pK_a?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the change in partial pressure of nitrous oxide, oxygen and carbon monoxide in blood as it travels along a pulmonary capillary, and explain diffusion and perfusion limitation.",
+    "questions": [
+      "Draw the axes and plot the curves for N₂O, O₂ (normal and with diffusion impairment) and CO.",
+      "Explain why N₂O transfer is perfusion-limited and CO transfer is diffusion-limited.",
+      "Why is O₂ transfer normally perfusion-limited, and when can it become diffusion-limited?",
+      "What is the clinical relevance?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "Y axis: **partial pressure in capillary blood**, from the start of the capillary up to the alveolar value; x axis: **time in the capillary**, from 0 to about **0.75 s** (resting transit time).",
+        "**N₂O**: rises extremely steeply and reaches alveolar partial pressure almost immediately.",
+        "**O₂ normal**: starts at the mixed venous value and reaches alveolar PO₂ by about **0.25 s**, a third of the way along.",
+        "**O₂ abnormal** (thickened membrane): rises slowly and only just reaches, or fails to reach, alveolar PO₂ by the end of the capillary; **CO**: barely rises at all."
+      ]},
+      {"h": "2. N₂O and CO", "points": [
+        "N₂O does not combine with haemoglobin, so the small amount that dissolves **raises blood partial pressure very quickly**; equilibrium occurs early and more uptake can only come from more blood flow: **perfusion-limited**.",
+        "CO binds haemoglobin avidly, so although much CO crosses, almost none stays dissolved and **capillary partial pressure stays near zero**.",
+        "The gradient is therefore maintained along the whole capillary and uptake is set by the membrane's diffusing properties: **diffusion-limited**.",
+        "This is why CO is used to measure diffusing capacity."
+      ]},
+      {"h": "3. Oxygen", "points": [
+        "O₂ binds haemoglobin, so partial pressure rises more slowly than for N₂O, but at rest it still equilibrates in about a third of the transit time.",
+        "There is a **large safety reserve**, so normally O₂ transfer is **perfusion-limited**.",
+        "It can become diffusion-limited if the membrane is thickened (fibrosis), transit time is shortened (**exercise** reduces it substantially), or alveolar PO₂ is low (**altitude**), which reduces the driving gradient.",
+        "These factors combined explain exercise-induced desaturation in interstitial lung disease."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Uptake of anaesthetic agents is perfusion-limited, so it depends on **cardiac output** and blood solubility rather than membrane properties.",
+        "Diffusion impairment rarely causes hypoxaemia at rest but shows on exertion; supplemental O₂ corrects it by raising the gradient.",
+        "DLCO testing identifies membrane disease and loss of capillary bed, relevant in preoperative assessment for lung resection."
+      ]}
+    ],
+    "followup": "Why does increasing cardiac output increase the uptake of nitrous oxide but not of carbon monoxide?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You give a bolus of an opioid and notice the peak effect lags behind the peak plasma concentration. The examiner asks you to explain this using the concept of the effect site.",
+    "questions": [
+      "What is the effect site, and write the equation describing equilibration between plasma and effect site.",
+      "What is k_e0 and how is t½k_e0 calculated?",
+      "Why do different drugs have different times to peak effect?",
+      "How is k_e0 used in target-controlled infusions?"
+    ],
+    "answer": [
+      {"h": "1. The effect site and equation", "points": [
+        "The **effect site** is a hypothetical compartment representing where the drug acts (e.g. the brain); it has negligible volume, so it does not alter plasma pharmacokinetics.",
+        "**dCe/dt = k_e0 (Cp − Ce)**, where Cp is plasma concentration and Ce is effect-site concentration.",
+        "The rate of change of effect-site concentration is proportional to the concentration gradient between plasma and effect site.",
+        "This explains **hysteresis**: effect lags behind plasma concentration after a bolus."
+      ]},
+      {"h": "2. k_e0 and t½k_e0", "points": [
+        "k_e0 is the first-order rate constant for drug movement out of the effect site, and by convention describes equilibration between plasma and effect site (units time⁻¹).",
+        "**t½k_e0 = 0.693 / k_e0**: the time for the effect-site concentration to reach 50% of a constant plasma concentration.",
+        "A large k_e0 (short t½k_e0) means rapid equilibration and fast onset.",
+        "Example: if k_e0 = 0.693 min⁻¹, t½k_e0 = 0.693 / 0.693 = 1 minute."
+      ]},
+      {"h": "3. Why drugs differ", "points": [
+        "Equilibration depends on **blood flow to the effect site**, **lipid solubility** and the **fraction unionised** at physiological pH, which govern how readily the drug crosses the blood–brain barrier.",
+        "Alfentanil and remifentanil have a fast onset (short t½k_e0) partly because a high fraction is unionised at pH 7.4.",
+        "Morphine is poorly lipid soluble and equilibrates slowly, so its peak effect occurs long after an IV bolus.",
+        "Time to peak effect after a bolus reflects both k_e0 and how quickly the plasma concentration falls."
+      ]},
+      {"h": "4. Use in TCI", "points": [
+        "TCI pumps can be run in **effect-site targeting** mode, using k_e0 to estimate Ce.",
+        "To reach the target Ce quickly, the pump deliberately overshoots the plasma concentration, then pauses until plasma and effect site equilibrate.",
+        "The k_e0 used must match the pharmacokinetic model (e.g. the Marsh and Schnider propofol models use different values), or predicted Ce will be wrong.",
+        "Effect-site targeting gives a faster onset but a larger initial plasma peak, which may cause more haemodynamic instability in frail patients."
+      ]}
+    ],
+    "followup": "Why might plasma-site targeting be preferred to effect-site targeting for propofol induction in an elderly, haemodynamically fragile patient?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are setting up an invasive arterial line. The examiner asks how the transducer converts pressure into an electrical signal, and introduces the Wheatstone bridge.",
+    "questions": [
+      "Draw a Wheatstone bridge and state the condition for balance.",
+      "How is it used to measure an unknown resistance?",
+      "How does a strain-gauge pressure transducer use this circuit?",
+      "Where else is a Wheatstone bridge used in anaesthetic measurement?"
+    ],
+    "answer": [
+      {"h": "1. The circuit and balance", "points": [
+        "Four resistors are arranged in a diamond, with a voltage source across one diagonal and a **galvanometer** (sensitive voltmeter) across the other.",
+        "The bridge is **balanced when no current flows through the galvanometer**, i.e. the potentials at its two ends are equal.",
+        "At balance the ratios of resistances on each side are equal: **R₁/R₂ = R₃/R₄**.",
+        "Balance is independent of the supply voltage, which makes it a very sensitive and stable null-detection method."
+      ]},
+      {"h": "2. Measuring an unknown resistance", "points": [
+        "One arm is the unknown resistance, one is a **variable resistor** and the other two are fixed and known.",
+        "The variable resistor is adjusted until the galvanometer reads zero.",
+        "The unknown is then calculated from the balance equation, e.g. R₄ = R₃ × R₂/R₁.",
+        "Alternatively the bridge is left unbalanced and the galvanometer voltage is used as a signal proportional to the change in resistance, which is how transducers work in practice."
+      ]},
+      {"h": "3. Strain-gauge pressure transducer", "points": [
+        "Pressure from the fluid column moves a **diaphragm**, which stretches or compresses attached strain-gauge wires or semiconductors.",
+        "Stretching a wire makes it longer and thinner, so its **resistance increases**; compression reduces it.",
+        "The strain gauges form the arms of a Wheatstone bridge; the change in resistance unbalances the bridge and produces a voltage proportional to pressure.",
+        "Using **four active gauges** (two stretched, two compressed) increases sensitivity and compensates for temperature changes; **zeroing** the transducer to atmosphere balances the bridge at the reference pressure."
+      ]},
+      {"h": "4. Other uses", "points": [
+        "**Thermistors**: temperature-dependent resistance in a bridge circuit gives accurate temperature measurement.",
+        "Platinum **resistance thermometers** work in the same way.",
+        "**Hot-wire anemometers** (flow measurement): gas flow cools a heated wire, changing its resistance.",
+        "Older katharometers (thermal conductivity gas analysis) also used a bridge arrangement."
+      ]}
+    ],
+    "followup": "Why must the transducer be zeroed and levelled, and what error results if it is placed below the level of the heart?"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with diabetic ketoacidosis has a bicarbonate of 12 mmol/l and a PaCO₂ of 5.3 kPa. The examiner asks whether their breathing is appropriate.",
+    "questions": [
+      "State Winter's formula and what it is used for.",
+      "What is the physiological basis of respiratory compensation in metabolic acidosis?",
+      "Apply the formula to this patient.",
+      "How would you interpret a PaCO₂ outside the predicted range?"
+    ],
+    "answer": [
+      {"h": "1. Winter's formula", "points": [
+        "**Expected PaCO₂ = 1.5 × [HCO₃⁻] + 8 ± 2**, with PaCO₂ in **mmHg**.",
+        "It predicts the expected respiratory compensation for a **metabolic acidosis**.",
+        "It is used to check whether there is an additional, coexisting respiratory disorder."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "A fall in pH stimulates the **peripheral chemoreceptors** (mainly the carotid bodies), increasing ventilation.",
+        "The rise in alveolar ventilation lowers PaCO₂, which moves pH back towards normal (Henderson–Hasselbalch).",
+        "Compensation starts within minutes but takes **12–24 hours** to become maximal; it never fully corrects the pH."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "Expected PaCO₂ = 1.5 × 12 + 8 = **26 mmHg (range 24–28 mmHg)**.",
+        "Converting: 26 ÷ 7.5 ≈ **3.5 kPa** (range about 3.2–3.7 kPa).",
+        "The measured PaCO₂ of 5.3 kPa (about 40 mmHg) is **much higher than expected**."
+      ]},
+      {"h": "4. Interpretation", "points": [
+        "PaCO₂ **higher** than predicted → a **coexisting respiratory acidosis** (inadequate compensation): e.g. exhaustion, reduced conscious level, opioids, chest pathology.",
+        "PaCO₂ **lower** than predicted → a **coexisting respiratory alkalosis**: e.g. sepsis, salicylate poisoning, pain or anxiety.",
+        "In this DKA patient a 'normal' PaCO₂ is a warning sign of impending respiratory failure and may need urgent airway and ventilatory support."
+      ]}
+    ],
+    "followup": "If this patient needs intubation, how would you set the ventilator, and why is it dangerous to use 'normal' settings?"
+  }
+]

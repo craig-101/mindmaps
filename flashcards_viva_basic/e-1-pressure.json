@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a 20 ml syringe and a 2 ml syringe and asks you to explain pressure, starting from its definition.",
+    "questions": [
+      "Define pressure and give its SI unit.",
+      "Convert between the units of pressure used in anaesthesia.",
+      "Why is it easier to generate a high pressure with a small syringe?",
+      "Where else is the relationship P = F/A clinically important?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Pressure is force per unit area**: P = F/A.",
+        "SI unit is the **pascal** (Pa) = 1 newton per square metre (N/m²).",
+        "The pascal is tiny, so in clinical practice we use kPa, mmHg and cmH₂O."
+      ]},
+      {"h": "2. Units", "points": [
+        "**1 atm = 101.325 kPa = 760 mmHg = 1033 cmH₂O**.",
+        "**1 kPa = 7.5 mmHg = 10.2 cmH₂O**.",
+        "Gas cylinder pressures are often in bar: 1 bar = 100 kPa, close to 1 atm.",
+        "Gauge pressure is measured relative to atmospheric; absolute pressure = gauge + atmospheric."
+      ]},
+      {"h": "3. Small versus large syringes", "points": [
+        "For the same thumb force, pressure is inversely proportional to the plunger's cross-sectional area.",
+        "A smaller plunger area therefore produces a **much higher pressure** in the barrel.",
+        "This is why small syringes can generate dangerous pressures, e.g. when testing an epidural with loss of resistance or injecting around nerves (risk of intrafascicular injection).",
+        "Conversely, a large syringe is easier to push but the operator senses resistance less well when pressures are low."
+      ]},
+      {"h": "4. Other clinical examples", "points": [
+        "**Pressure areas**: the same body weight over a smaller area (bony prominences) gives higher tissue pressure, causing pressure sores and nerve injury.",
+        "**Tourniquets**: a wide cuff spreads the force, so lower pressure is needed to occlude flow.",
+        "**Cylinders and regulators** use diaphragms of different areas to reduce high pressures to working pressures.",
+        "Tracheal tube cuff pressure is kept around 20–30 cmH₂O to avoid mucosal ischaemia."
+      ]}
+    ],
+    "followup": "How does a pressure regulator use the relationship between force and area to reduce cylinder pressure?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the electrode in a blood gas analyser that measures PCO₂, and explain how it works.",
+    "questions": [
+      "Draw and label the Severinghaus CO₂ electrode.",
+      "Explain the chemistry by which it measures PCO₂.",
+      "Why is the response slow, and how is the electrode calibrated and maintained?",
+      "What are the sources of error in the measurement?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "A **pH-sensitive glass electrode** with a glass bulb at its tip, and an **Ag/AgCl reference electrode**, both immersed in a **sodium bicarbonate (NaHCO₃) electrolyte** solution.",
+        "At the base, a **CO₂-permeable membrane** (PTFE/Teflon or silicone) separates the electrolyte from the **blood sample**.",
+        "A **nylon spacer** holds a thin film of electrolyte between the membrane and the glass bulb.",
+        "The whole chamber is kept at **37 °C** by a water jacket."
+      ]},
+      {"h": "2. Principle", "points": [
+        "**It is essentially a modified pH electrode that measures the pH change CO₂ causes in a bicarbonate solution.**",
+        "CO₂ diffuses from the blood across the membrane into the electrolyte film; **H⁺ and HCO₃⁻ cannot cross the membrane**, so blood pH does not interfere.",
+        "In the film, CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, so H⁺ concentration rises in proportion to PCO₂.",
+        "The glass electrode senses the change in H⁺; the **change in pH is proportional to log PCO₂**, so a tenfold increase in PCO₂ lowers the electrolyte pH by about one unit."
+      ]},
+      {"h": "3. Response time, calibration and maintenance", "points": [
+        "The response is **slow (2–3 minutes)** because CO₂ must diffuse across the membrane and the hydration of CO₂ is a slow reaction; carbonic anhydrase can be added to the electrolyte to speed this up.",
+        "The thin electrolyte film created by the spacer minimises the volume that must equilibrate.",
+        "It is **calibrated with two gas mixtures of known CO₂ concentration**, giving two points to define the line.",
+        "The membrane must be kept intact and clean, and the electrolyte replaced, as protein deposits slow diffusion."
+      ]},
+      {"h": "4. Sources of error", "points": [
+        "**Temperature**: gas solubility and the electrode response change with temperature, so the chamber must be kept at 37 °C; results can be corrected to the patient's temperature.",
+        "**Sample handling**: air bubbles lower PCO₂ towards atmospheric values; delayed analysis allows ongoing cell metabolism to raise PCO₂.",
+        "Damaged or protein-coated membranes and drift between calibrations.",
+        "Excess heparin dilutes the sample and can lower the measured PCO₂."
+      ]}
+    ],
+    "followup": "How does the Clark oxygen electrode differ in principle from the Severinghaus electrode?"
+  }
+]

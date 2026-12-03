@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you how oxygen consumption can be calculated using the Fick method, and what it tells you about the balance of oxygen supply and demand.",
+    "questions": [
+      "Write the equation for oxygen consumption using the Fick principle and define the terms.",
+      "Why is there a factor of 10 in the equation?",
+      "What is the normal oxygen consumption and the normal extraction ratio?",
+      "Work through an example and explain what happens to mixed venous saturation if oxygen delivery falls."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**V̇O₂ = CO × (CaO₂ − Cv̄O₂) × 10**: oxygen consumption equals cardiac output multiplied by the arteriovenous oxygen content difference.",
+        "**CO** is cardiac output in l/min.",
+        "**CaO₂** and **Cv̄O₂** are arterial and mixed venous oxygen contents in ml O₂ per 100 ml (dl) blood.",
+        "It is an application of conservation of mass: what the body takes out of the blood must equal what it consumes."
+      ]},
+      {"h": "2. The factor of 10", "points": [
+        "Oxygen content is expressed **per 100 ml of blood**, but cardiac output is in **litres** per minute.",
+        "There are 10 lots of 100 ml in a litre, so multiplying by 10 converts the result to **ml O₂ per minute**."
+      ]},
+      {"h": "3. Normal values", "points": [
+        "Normal V̇O₂ is about **250 ml/min (3.5 ml/kg/min)** in an adult at rest.",
+        "The **extraction ratio = V̇O₂ / DO₂ ≈ 25%**, so mixed venous blood normally returns about 75% saturated.",
+        "This large reserve allows extraction to increase when delivery falls or demand rises."
+      ]},
+      {"h": "4. Worked example and clinical relevance", "points": [
+        "CO 5 l/min, CaO₂ 20 ml/dl, Cv̄O₂ 15 ml/dl: V̇O₂ = 5 × (20 − 15) × 10 = **250 ml/min**.",
+        "If cardiac output falls but consumption stays the same, the tissues extract more, so the **arteriovenous difference widens and Sv̄O₂ falls**.",
+        "A low Sv̄O₂ is therefore a warning that **delivery is inadequate for demand** (low CO, anaemia, hypoxaemia or increased consumption such as fever or shivering).",
+        "Once delivery falls below a critical level, consumption becomes supply-dependent and anaerobic metabolism and lactate follow."
+      ]}
+    ],
+    "followup": "Why might mixed venous saturation be normal or high in septic shock despite tissue hypoxia?"
+  }
+]

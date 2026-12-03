@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a nephron, show how sodium is handled along it, and mark where the diuretics act.",
+    "questions": [
+      "Draw and label the segments of the nephron, showing the cortex and medulla.",
+      "What proportion of filtered sodium is reabsorbed in each segment, and by which transporter?",
+      "Where and how do the main classes of diuretic act?",
+      "Explain the side effects of loop diuretics in terms of their site of action."
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "**Glomerulus** in the cortex, with afferent and efferent arterioles; GFR about **125 ml/min (180 L/day)**; filtrate is plasma minus protein.",
+        "**Proximal convoluted tubule** → **thin descending limb** and **thick ascending limb** of the loop of Henle dipping into the medulla.",
+        "The thick ascending limb returns to its own glomerulus at the **macula densa** (juxtaglomerular apparatus), then continues as the **distal convoluted tubule**.",
+        "This drains into the **collecting duct**, which runs down through the medulla to the renal pelvis."
+      ]},
+      {"h": "2. Sodium handling", "points": [
+        "**Proximal tubule**: about **65%** of Na⁺ and water (iso-osmotic), all glucose and amino acids, about 80–90% of HCO₃⁻; also secretes drugs.",
+        "**Thin descending limb**: water leaves; impermeable to solute. **Thick ascending limb**: about **25%** of Na⁺ via **NKCC2**; Ca²⁺ and Mg²⁺ reabsorbed paracellularly; impermeable to water.",
+        "**Distal convoluted tubule**: about **5–8%** via **NCC**; Ca²⁺ reabsorption under PTH control.",
+        "**Collecting duct**: about **2–5%** via **ENaC** under aldosterone, with K⁺ and H⁺ secretion; water via **aquaporin-2** under ADH."
+      ]},
+      {"h": "3. Diuretic sites", "points": [
+        "**Acetazolamide** (carbonic anhydrase inhibitor) and **mannitol** (osmotic): proximal tubule.",
+        "**Loop diuretics** (furosemide): block NKCC2 in the thick ascending limb; the most potent, because a large share of Na⁺ is reabsorbed there.",
+        "**Thiazides**: block NCC in the distal convoluted tubule.",
+        "**Amiloride** (blocks ENaC) and **spironolactone** (aldosterone antagonist): collecting duct; potassium-sparing."
+      ]},
+      {"h": "4. Loop diuretic side effects", "points": [
+        "Blocking NKCC2 delivers more Na⁺ to the collecting duct, where it is exchanged for K⁺ and H⁺: **hypokalaemia and metabolic alkalosis**.",
+        "Loss of the positive lumen potential reduces paracellular reabsorption: **hypocalcaemia and hypomagnesaemia** (contrast thiazides, which increase Ca²⁺ reabsorption).",
+        "Loss of the medullary concentration gradient impairs urine concentration; hypovolaemia and hyponatraemia can follow.",
+        "Ototoxicity at high doses (NKCC is also present in the inner ear)."
+      ]}
+    ],
+    "followup": "What is tubuloglomerular feedback, and how does the macula densa regulate GFR?"
+  }
+]

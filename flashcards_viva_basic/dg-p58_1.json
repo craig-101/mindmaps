@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a cross-section of the spinal cord showing the main ascending and descending tracts.",
+    "questions": [
+      "Draw a transverse section of the cord and label the main ascending and descending tracts.",
+      "What modalities do the dorsal columns and spinothalamic tracts carry, and where do they cross?",
+      "Describe the blood supply of the spinal cord.",
+      "Use your diagram to explain anterior spinal artery syndrome and Brown-Séquard syndrome."
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "Central **butterfly-shaped grey matter** around the central canal, surrounded by white matter; ascending tracts drawn on one side, descending on the other for clarity.",
+        "**Ascending**: dorsal columns (**fasciculus gracilis** medially, **fasciculus cuneatus** laterally), **lateral and anterior spinothalamic**, **posterior and anterior spinocerebellar** (at the periphery of the lateral column) and spinotectal.",
+        "**Descending**: **lateral corticospinal** in the lateral column, **anterior corticospinal** next to the anterior median fissure, plus rubrospinal, tectospinal and vestibulospinal tracts.",
+        "Fasciculus gracilis carries fibres from the lower body; cuneatus is added above T6 for the upper limb."
+      ]},
+      {"h": "2. Modalities and decussation", "points": [
+        "**Dorsal columns**: fine touch, vibration and proprioception; ascend **ipsilaterally** and cross in the **medulla** (after synapsing in the gracile and cuneate nuclei) to form the medial lemniscus.",
+        "**Lateral spinothalamic**: pain and temperature; **anterior spinothalamic**: crude touch and pressure. Fibres cross within one or two segments of entry, in the anterior white commissure, and ascend **contralaterally**.",
+        "**Corticospinal**: voluntary motor; most fibres cross at the **pyramidal decussation** in the medulla to form the lateral tract, while the anterior tract crosses at segmental level.",
+        "**Spinocerebellar** tracts carry unconscious proprioception to the cerebellum."
+      ]},
+      {"h": "3. Blood supply", "points": [
+        "One **anterior spinal artery** (from the vertebral arteries) supplies roughly the **anterior two-thirds** of the cord.",
+        "Two **posterior spinal arteries** supply the posterior third, including the dorsal columns.",
+        "These are reinforced by **segmental (radicular) arteries**; the largest, the **artery of Adamkiewicz**, usually arises on the left in the lower thoracic region and supplies much of the lower cord.",
+        "The mid-thoracic cord is a **watershed** zone with relatively poor collateral supply."
+      ]},
+      {"h": "4. Clinical syndromes", "points": [
+        "**Anterior spinal artery syndrome** (e.g. after aortic surgery or prolonged hypotension): loss of **motor power** (corticospinal) and **pain and temperature** (spinothalamic) below the lesion, with **preserved vibration and proprioception** (dorsal columns).",
+        "**Brown-Séquard syndrome** (hemisection): **ipsilateral** loss of motor power and dorsal column sensation, with **contralateral** loss of pain and temperature a few segments below.",
+        "The difference is explained by where each tract crosses.",
+        "Neuraxial block similarly affects modalities differently: thin pain and temperature fibres are blocked before proprioception and motor fibres."
+      ]}
+    ],
+    "followup": "Why is maintaining blood pressure particularly important during thoracoabdominal aortic aneurysm repair, and what other measures protect the cord?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about Dalton's law of partial pressures and how it applies to the gases you deliver and the alveolar gas you depend on.",
+    "questions": [
+      "State Dalton's law and define partial pressure.",
+      "How do you calculate the partial pressure of a gas in a mixture? Give a worked example.",
+      "Why does water vapour matter when applying Dalton's law in the airway?",
+      "Give some clinical applications of Dalton's law in anaesthesia."
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "**In a mixture of gases, the total pressure equals the sum of the partial pressures of the individual gases**: P_total = P₁ + P₂ + … + Pₙ.",
+        "The **partial pressure** of a gas is the pressure it would exert if it alone occupied the whole volume of the container at the same temperature.",
+        "It holds because, for ideal gases, the molecules behave independently: each gas contributes to the total pressure in proportion to the number of its molecules present.",
+        "It applies strictly to ideal gases that do not react with each other; respiratory gases at body conditions behave close enough to ideal for clinical use."
+      ]},
+      {"h": "2. Calculating partial pressure", "points": [
+        "**Partial pressure = fractional concentration × total pressure.**",
+        "Dry air at sea level (101.3 kPa) contains 21% oxygen, so PO₂ = 0.21 × 101.3 ≈ 21.3 kPa.",
+        "Fractional concentration is by volume (equivalent to mole fraction, by Avogadro's hypothesis), so a 2% sevoflurane mixture at 101.3 kPa has a partial pressure of about 2 kPa.",
+        "If total pressure changes (altitude, hyperbaric chamber) the fraction stays the same but the partial pressure changes in proportion."
+      ]},
+      {"h": "3. Water vapour", "points": [
+        "Inspired gas is fully saturated with water vapour by the time it reaches the alveoli; at 37 °C the saturated vapour pressure of water is **6.3 kPa (47 mmHg)**.",
+        "Water vapour takes up part of the total pressure, so the pressure available for the other gases is (P_B − 6.3) kPa.",
+        "Humidified inspired PO₂ at sea level = 0.21 × (101.3 − 6.3) ≈ 0.21 × 95 ≈ 20 kPa.",
+        "This is the first step of the alveolar gas equation; at altitude the fixed 6.3 kPa becomes a much bigger proportion of a lower barometric pressure."
+      ]},
+      {"h": "4. Clinical applications", "points": [
+        "**Alveolar gas equation**: PAO₂ = PIO₂ − PACO₂/R relies on summing partial pressures within the alveolus.",
+        "**Altitude**: FiO₂ is still 0.21 but barometric pressure falls, so PIO₂ falls and hypoxaemia results.",
+        "**Hyperbaric oxygen**: raising total pressure increases PO₂ and therefore dissolved oxygen (Henry's law).",
+        "**Entonox** (50% O₂/50% N₂O): each gas exerts half the total cylinder or delivered pressure; anaesthetic agent potency (MAC) is ultimately a partial pressure, which is why vaporiser output in kPa matters at altitude."
+      ]}
+    ],
+    "followup": "A patient breathes 100% oxygen at sea level. Why is the alveolar PO₂ not 101 kPa?"
+  }
+]

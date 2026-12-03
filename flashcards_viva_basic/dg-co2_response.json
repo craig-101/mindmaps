@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the ventilatory response to carbon dioxide and show how drugs and hypoxia alter it.",
+    "questions": [
+      "Draw and label the CO₂ response curve, including the axes, slope and resting point.",
+      "Which receptors detect CO₂, and how?",
+      "How do hypoxia, metabolic acidosis, opioids and volatile agents change the curve?",
+      "What is the apnoeic threshold, and why does it matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "x-axis: **PaCO₂ (kPa)**; y-axis: **minute ventilation (L/min)**.",
+        "Over the physiological range the response is roughly **linear**; the normal slope is about **15 L/min per kPa**.",
+        "The **resting point** is at a PaCO₂ of about 5.3 kPa and minute ventilation of about 6 L/min.",
+        "Extrapolating the line to zero ventilation gives the **apnoeic threshold**, just below the resting PaCO₂; at very high PaCO₂ (above about 12 kPa) ventilation is depressed (**CO₂ narcosis**)."
+      ]},
+      {"h": "2. Receptors", "points": [
+        "**Central chemoreceptors** on the ventral surface of the medulla provide about 80% of the response.",
+        "They respond to **[H⁺] in the CSF**: CO₂ crosses the blood–brain barrier freely and is hydrated to H⁺ and HCO₃⁻; H⁺ itself crosses poorly.",
+        "CSF has little protein buffering, so a small rise in CO₂ causes a relatively large rise in CSF H⁺.",
+        "**Peripheral chemoreceptors** (carotid bodies) respond quickly to PaCO₂, H⁺ and especially low PaO₂, providing the remainder."
+      ]},
+      {"h": "3. Shifts in the curve", "points": [
+        "**Hypoxia and metabolic acidosis**: the curve becomes **steeper and shifts left** — hypoxia and CO₂ act synergistically at the peripheral chemoreceptors.",
+        "**Opioids, volatile agents, sleep** (and other sedatives): the curve becomes **flatter and shifts right**, so a higher PaCO₂ is needed for the same ventilation.",
+        "Chronic CO₂ retention (e.g. severe COPD) also flattens the response as CSF HCO₃⁻ rises and buffers the change in H⁺.",
+        "The **slope** measures sensitivity to CO₂; the position (intercept) reflects the set point."
+      ]},
+      {"h": "4. Apnoeic threshold", "points": [
+        "The PaCO₂ below which spontaneous breathing stops.",
+        "After **hyperventilation under anaesthesia**, PaCO₂ may be below the threshold, delaying return of spontaneous breathing.",
+        "Opioids and volatiles raise the threshold, so the patient needs a higher PaCO₂ to breathe at emergence.",
+        "Allow PaCO₂ to rise (reduce ventilation) rather than giving more drugs or reversal when breathing is slow to return."
+      ]}
+    ],
+    "followup": "How would you measure the CO₂ response curve in a volunteer, and why is a rebreathing method used?"
+  }
+]

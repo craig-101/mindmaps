@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw what happens to the pressure in a nitrous oxide cylinder when it is emptied quickly.",
+    "questions": [
+      "Draw the pressure–time graph for a nitrous oxide cylinder emptied quickly, with the contents remaining on the same axes.",
+      "Explain the shape of the pressure curve.",
+      "How does this differ from a cylinder emptied slowly, and from an oxygen cylinder?",
+      "How do you determine the contents of an N₂O cylinder, and what is the filling ratio?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "y-axis: **pressure (bar)**; x-axis: **time**.",
+        "The pressure starts at about **44–50 bar** (the saturated vapour pressure of N₂O at room temperature), shown here starting at about 50 bar.",
+        "The **pressure falls in a curve** while liquid remains, then **falls linearly to zero** once the liquid is used up.",
+        "The **number of molecules remaining falls linearly** with time at a constant flow (the shaded triangle), so pressure does not track contents."
+      ]},
+      {"h": "2. Explaining the shape", "points": [
+        "N₂O is stored **below its critical temperature (36.5 °C)** as a liquid with vapour above it; the pressure is the **saturated vapour pressure**, which depends only on temperature.",
+        "Rapid use draws heat from the liquid as **latent heat of vaporisation**, so the liquid **cools and its SVP falls** — the curved early fall.",
+        "When the **last liquid has vaporised**, the cylinder contains only gas, which then obeys Boyle's law: pressure falls linearly with the amount left.",
+        "Ice may form on the outside of the cylinder during heavy use."
+      ]},
+      {"h": "3. Comparison", "points": [
+        "**Emptied slowly**: heat is gained from the room, temperature stays constant, so pressure **stays flat until the liquid runs out**, then falls rapidly.",
+        "In both cases the gauge reading gives **no warning** until the cylinder is about to empty (roughly the last quarter).",
+        "**Oxygen** is stored above its critical temperature as a gas, so **pressure falls linearly with contents** throughout and the gauge reflects contents.",
+        "If the cylinder warms up again after rapid use, pressure recovers towards the SVP."
+      ]},
+      {"h": "4. Contents and filling ratio", "points": [
+        "Contents are determined by **weighing** the cylinder and subtracting the tare weight stamped on it.",
+        "The **filling ratio** is the mass of gas in the cylinder divided by the mass of water it could hold.",
+        "In the UK it is **0.75 in temperate climates (0.67 in the tropics)**.",
+        "Under-filling leaves room for the liquid to expand on warming; over-filling risks **cylinder rupture** as liquid expansion has no gas space to compress."
+      ]}
+    ],
+    "followup": "What happens to an Entonox cylinder if it is stored below −7 °C, and how would you correct it?"
+  }
+]

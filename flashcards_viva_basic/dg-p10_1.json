@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the cardiac cycle for the left side of the heart, showing pressures and the ECG against time.",
+    "questions": [
+      "Draw the Wiggers diagram with labelled axes, the aortic, left ventricular and atrial pressure traces, and the ECG.",
+      "Mark the valve events and the phases of the cycle.",
+      "Label the waves of the atrial pressure trace and explain each.",
+      "How does tachycardia affect the cycle, and why does this matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **time (s)**, one cycle lasting about 1 s at 60 beats/min; y-axis: **pressure (mmHg)** from 0 to 120.",
+        "**Aortic pressure** oscillates between about 80 and 120 mmHg; **LV pressure** rises from near 0 to just above aortic pressure in systole then falls steeply; **atrial pressure** stays low with small waves.",
+        "The **ECG** runs beneath: P wave precedes atrial systole, QRS precedes ventricular contraction, T wave occurs during late ejection.",
+        "Phases across the top: **atrial systole**, **ventricular systole**, **ventricular filling** (diastole)."
+      ]},
+      {"h": "2. Valve events and phases", "points": [
+        "**Mitral valve closes** when LV pressure exceeds atrial pressure, just after the QRS: start of **isovolumetric contraction** (all valves closed, pressure rises, volume constant).",
+        "**Aortic valve opens** when LV pressure exceeds aortic pressure: ejection begins.",
+        "**Aortic valve closes** when LV pressure falls below aortic pressure, producing the **dicrotic notch** (incisura) on the aortic trace: start of **isovolumetric relaxation**.",
+        "**Mitral valve opens** when LV pressure falls below atrial pressure: rapid ventricular filling, then slower filling, then atrial systole completes filling."
+      ]},
+      {"h": "3. Atrial pressure waves", "points": [
+        "**a wave**: atrial contraction, following the P wave.",
+        "**c wave**: bulging of the mitral valve back into the atrium during isovolumetric contraction.",
+        "**x descent**: atrial relaxation and downward movement of the valve ring during ejection.",
+        "**v wave**: atrial filling against a closed mitral valve; **y descent**: fall in atrial pressure as the mitral valve opens and blood empties into the ventricle."
+      ]},
+      {"h": "4. Effect of tachycardia", "points": [
+        "As heart rate increases, **diastole shortens much more than systole**.",
+        "Ventricular filling time falls, so the atrial contribution becomes relatively more important (loss of it in AF is poorly tolerated).",
+        "**Left ventricular coronary perfusion occurs mainly in diastole**, so tachycardia reduces myocardial O₂ supply while increasing demand.",
+        "This is why rate control is critical in aortic and mitral stenosis and in ischaemic heart disease."
+      ]}
+    ],
+    "followup": "How would the jugular venous waveform change in tricuspid regurgitation and in complete heart block?"
+  }
+]

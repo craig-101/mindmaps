@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on phenytoin develops toxicity after a small dose increase. The examiner asks you about zero-order elimination.",
+    "questions": [
+      "Write the equation for zero-order elimination and define the terms.",
+      "Draw the concentration–time graph and contrast it with first-order elimination.",
+      "Why does zero-order kinetics occur, and which drugs show it?",
+      "What are the clinical consequences?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**C = C₀ − kt**: concentration falls linearly with time.",
+        "**C** is the concentration at time t, **C₀** the initial concentration.",
+        "**k** is the zero-order rate constant, with units of **concentration per unit time** (e.g. mg/l/h).",
+        "A **constant amount** of drug is eliminated per unit time, whatever the concentration."
+      ]},
+      {"h": "2. The graph", "points": [
+        "On a linear concentration vs time plot, zero-order elimination is a **straight line sloping downwards** with gradient −k.",
+        "First-order elimination is an **exponential decay** on linear axes, becoming a straight line on a log-concentration plot.",
+        "In first order a **constant proportion** is removed per unit time, giving a constant half-life; in zero order there is **no constant half-life**."
+      ]},
+      {"h": "3. Mechanism and examples", "points": [
+        "Zero-order kinetics occurs when the **eliminating enzymes are saturated**, so the rate is at its maximum (Vmax) and cannot rise further.",
+        "In Michaelis–Menten terms, this happens when concentration is well above the Km.",
+        "Classic examples are **ethanol and phenytoin**; others (e.g. thiopental, salicylates) can become zero order at high doses."
+      ]},
+      {"h": "4. Clinical consequences", "points": [
+        "A **small dose increase can cause a disproportionately large rise** in plasma concentration and toxicity.",
+        "There is no predictable time to steady state, and time to eliminate a drug depends on how much is present.",
+        "This is why **phenytoin levels need monitoring** and dose changes should be small.",
+        "As the concentration falls below saturating levels, elimination becomes first order again."
+      ]}
+    ],
+    "followup": "Why does a large thiopental infusion lead to prolonged recovery?"
+  }
+]

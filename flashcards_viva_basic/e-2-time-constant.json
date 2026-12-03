@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws an exponential wash-out curve and asks you to explain the time constant and where it appears in anaesthesia.",
+    "questions": [
+      "What is an exponential process, and what is the time constant?",
+      "How is the time constant calculated in electrical, respiratory and pharmacokinetic systems?",
+      "How does the time constant relate to the half-life?",
+      "Give a worked clinical example, such as preoxygenation."
+    ],
+    "answer": [
+      {"h": "1. Exponential processes", "points": [
+        "In an exponential process **the rate of change is proportional to the amount present**: x = x₀e^(−t/τ).",
+        "The **time constant τ is the time it would take to finish if the initial rate continued** unchanged.",
+        "Because the rate slows as the process goes on, after 1τ the process is **63% complete** (37% remains).",
+        "After **3τ it is 95% complete, and after 5τ more than 99%**, which is taken as effectively complete."
+      ]},
+      {"h": "2. Calculating τ", "points": [
+        "**Electrical**: τ = R × C (resistance × capacitance) for a charging or discharging capacitor.",
+        "**Respiratory**: τ = compliance × resistance for lung filling; for wash-in/wash-out of a gas, **τ = volume / flow** (e.g. FRC / alveolar ventilation).",
+        "**Pharmacokinetic**: τ = 1/k, where k is the elimination rate constant (k = Cl/V_d).",
+        "In every case the units come out as **time**."
+      ]},
+      {"h": "3. Time constant and half-life", "points": [
+        "Half-life is the time for the quantity to fall to 50%.",
+        "**t½ = 0.693 τ** (0.693 = ln 2), so the half-life is always shorter than the time constant.",
+        "Equivalently, t½ = 0.693 × V_d / Cl for a drug.",
+        "After about 5 half-lives a drug is ≈97% eliminated, or reaches ≈97% of steady state with an infusion."
+      ]},
+      {"h": "4. Worked example: preoxygenation", "points": [
+        "Wash-out of nitrogen from the FRC: τ = FRC / alveolar ventilation.",
+        "With an FRC of 2.5 L and alveolar ventilation of 5 L/min, **τ = 2.5 / 5 = 0.5 min (30 s)**.",
+        "3τ = 1.5 min gives about 95% replacement of N₂ by O₂, which is why around **3 minutes of tidal breathing** with a tight-fitting mask is adequate.",
+        "A **reduced FRC (obesity, pregnancy) shortens τ**, so preoxygenation is faster but desaturation on apnoea is also faster."
+      ]}
+    ],
+    "followup": "Why does a lung unit with a long time constant (high resistance, high compliance) fill incompletely at high respiratory rates?"
+  }
+]

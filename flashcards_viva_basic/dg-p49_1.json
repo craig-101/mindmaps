@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relationship between pH and hydrogen ion concentration, and to explain what it means for interpreting a blood gas.",
+    "questions": [
+      "Define pH and draw a graph of [H⁺] against pH, labelling the normal point.",
+      "Why is the line straight on this graph, and what would it look like on linear axes?",
+      "What is the [H⁺] at pH 7.4, 7.1 and 7.7? What happens to [H⁺] when pH falls by 0.3?",
+      "Why is the logarithmic nature of pH clinically important?"
+    ],
+    "answer": [
+      {"h": "1. Definition and graph", "points": [
+        "**pH = −log₁₀[H⁺]**, with [H⁺] in mol/L.",
+        "x-axis: pH (0 to 12); y-axis: **[H⁺] in nmol/L on a logarithmic scale** (from 10⁹ down to 10⁻³).",
+        "The plot is a **straight line sloping downwards**: each unit rise in pH is a tenfold fall in [H⁺].",
+        "Mark the normal point: **pH 7.4 corresponds to [H⁺] of 40 nmol/L** (the normal range 7.35–7.45 is about 35–45 nmol/L)."
+      ]},
+      {"h": "2. Shape of the relationship", "points": [
+        "It is straight only because the [H⁺] axis is **logarithmic**; the relationship is exponential, not linear.",
+        "On linear axes it would be a **curve**, steep at low pH and flattening at high pH.",
+        "So an equal change in pH does **not** represent an equal change in [H⁺]: a fall of 0.1 from 7.1 means a larger absolute rise in [H⁺] than a fall of 0.1 from 7.4.",
+        "Over the narrow range around 7.2–7.5 the relationship is close to linear, giving the rule of thumb that [H⁺] ≈ 80 minus the two digits after the decimal point (e.g. pH 7.30 → about 50 nmol/L)."
+      ]},
+      {"h": "3. Worked values", "points": [
+        "pH 7.4 → 10⁻⁷·⁴ mol/L ≈ **40 nmol/L**.",
+        "pH 7.1 → about **80 nmol/L**; pH 7.7 → about **20 nmol/L**.",
+        "Because log₁₀2 ≈ 0.3, a **fall of 0.3 pH units doubles [H⁺]** and a rise of 0.3 halves it.",
+        "pH 7.0 → exactly 100 nmol/L."
+      ]},
+      {"h": "4. Clinical importance", "points": [
+        "[H⁺] is kept in the **nanomolar** range, around a million times lower than Na⁺ (mmol/L), yet small changes profoundly affect protein charge, enzyme and channel function.",
+        "The log scale **compresses** large changes in [H⁺]: a pH of 6.8 represents roughly four times the normal [H⁺].",
+        "The Henderson–Hasselbalch equation is logarithmic for the same reason, linking pH to the ratio of HCO₃⁻ to dissolved CO₂.",
+        "Some clinicians and laboratories report [H⁺] directly, which makes the scale of a disturbance more intuitive."
+      ]}
+    ],
+    "followup": "Why does pH change with temperature, and what is the difference between the alpha-stat and pH-stat approaches to blood gas management?"
+  }
+]

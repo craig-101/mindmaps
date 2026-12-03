@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain how Fowler's method measures anatomical dead space.",
+    "questions": [
+      "Describe how the measurement is performed.",
+      "Draw the trace obtained, labelling the axes and the phases.",
+      "How is anatomical dead space read from the graph?",
+      "What factors change anatomical dead space, and how does this method differ from the Bohr method?"
+    ],
+    "answer": [
+      {"h": "1. Method", "points": [
+        "The subject takes a **single breath of 100% oxygen** and then exhales steadily.",
+        "**Expired nitrogen concentration** is measured continuously (with a rapid N₂ analyser) and plotted against **expired volume**.",
+        "The first gas exhaled comes from the conducting airways and contains only the inspired oxygen, with no nitrogen; later gas comes from the alveoli, where nitrogen has been diluted but not removed."
+      ]},
+      {"h": "2. The trace", "points": [
+        "**x-axis: expired volume (litres)**; **y-axis: expired N₂ (%)**.",
+        "Phase I: N₂ near zero (pure dead space gas). Phase II: an S-shaped rise as mixed dead space and alveolar gas is exhaled.",
+        "Phase III: an **alveolar plateau** (about 40% on this sketch).",
+        "Phase IV: a terminal sharp rise near the end of expiration, reflecting closure of basal airways (closing volume)."
+      ]},
+      {"h": "3. Reading dead space", "points": [
+        "Draw a **vertical line through the rising phase so that area A (under the curve, left of the line) equals area B (above the curve, right of the line, below the plateau)**.",
+        "The volume from zero to this line is the **anatomical dead space** (about 0.18 l on this sketch).",
+        "This corrects for the fact that the boundary between airway and alveolar gas is blurred by mixing rather than sharp."
+      ]},
+      {"h": "4. Influences and comparison", "points": [
+        "Normal value about **2 ml/kg** (around 150 ml in an adult).",
+        "Increased by larger body size, standing (vs supine), neck extension, deep inspiration (larger lung volumes stretch airways) and bronchodilators; decreased by neck flexion, tracheal intubation or tracheostomy (bypassing the upper airway).",
+        "**Fowler's method measures anatomical dead space** (the volume of the conducting airways).",
+        "The **Bohr method** uses mixed expired and arterial (or alveolar) CO₂ to measure **physiological dead space** (anatomical plus alveolar), the volume of lung that does not eliminate CO₂."
+      ]}
+    ],
+    "followup": "In a patient with a large pulmonary embolus, how would Fowler and Bohr dead space measurements differ, and why?"
+  }
+]

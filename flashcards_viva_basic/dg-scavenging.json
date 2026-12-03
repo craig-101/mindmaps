@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw an active anaesthetic gas scavenging system and explain its components and safety features.",
+    "questions": [
+      "Draw an active scavenging system and label its four components.",
+      "Explain the safety features of each part, particularly the receiving system.",
+      "Compare active scavenging with passive systems and charcoal absorbers.",
+      "Why is scavenging necessary, and what are the UK occupational exposure limits?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "**Collecting system**: the APL valve or ventilator exhaust port of the breathing system.",
+        "**Transfer system**: wide-bore **30 mm tubing**, carrying waste gas to the receiving system.",
+        "**Receiving system**: an **open reservoir with an air break** to room air and a **flow indicator**.",
+        "**Disposal system**: a **fan or pump** (high flow, low pressure) venting gas **outside, away from windows and air intakes**."
+      ]},
+      {"h": "2. Safety features", "points": [
+        "The 30 mm connectors are deliberately **incompatible with 22/15 mm breathing system connectors**, so the scavenging cannot be misconnected to the patient circuit.",
+        "The **air break** in the open reservoir means the pump draws in room air rather than applying **suction to the patient's breathing system**, and allows excess gas to escape if flow is inadequate.",
+        "Closed receiving systems need **positive and negative pressure relief valves** instead, to protect the patient from barotrauma or lung collapse.",
+        "The flow indicator confirms the system is working; flows of about **80 l/min** are used so that peak expiratory flows are captured."
+      ]},
+      {"h": "3. Active, passive and absorbers", "points": [
+        "**Active** systems use a powered fan or pump and are the standard in UK theatres; they are effective and independent of patient effort.",
+        "**Passive** systems rely on the patient's expiratory effort to push gas through tubing to the outside; they are affected by wind and tube length and may increase resistance to breathing.",
+        "**Charcoal (activated carbon) absorbers** adsorb volatile agents but **do not remove nitrous oxide**, and become saturated, so they are weighed and replaced.",
+        "Other measures include low-flow anaesthesia, avoiding spillage when filling vaporisers, good theatre ventilation and avoiding leaks around masks and airways."
+      ]},
+      {"h": "4. Why scavenge and exposure limits", "points": [
+        "Chronic exposure to waste anaesthetic gases is a potential health hazard to theatre staff; **nitrous oxide inactivates vitamin B₁₂** (by oxidising its cobalt), and there are concerns about fertility effects.",
+        "UK COSHH limits (8-hour time-weighted average): **nitrous oxide 100 ppm**, **isoflurane 50 ppm**, **enflurane 50 ppm**, **halothane 10 ppm**.",
+        "There is **no UK limit** set for sevoflurane or desflurane.",
+        "Scavenging also matters environmentally, but it only moves gases outside: desflurane and nitrous oxide remain potent greenhouse gases."
+      ]}
+    ],
+    "followup": "What would happen to the patient if the scavenging system were connected to the APL valve without an air break and the pump flow was high?"
+  }
+]

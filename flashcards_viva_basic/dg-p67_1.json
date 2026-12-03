@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the chemical structures of the volatile anaesthetic agents and explain how structure relates to their properties.",
+    "questions": [
+      "Draw the structures of halothane, enflurane, isoflurane, desflurane and sevoflurane.",
+      "How do they differ chemically, and which are isomers?",
+      "How does halogenation affect their physical properties?",
+      "Link structure to metabolism and toxicity."
+    ],
+    "answer": [
+      {"h": "1. Structures", "points": [
+        "**Halothane**: CF₃–CHBrCl, a two-carbon halogenated **alkane**.",
+        "**Enflurane**: CHF₂–O–CF₂–CHFCl; **isoflurane**: CHF₂–O–CHCl–CF₃.",
+        "**Desflurane**: CHF₂–O–CHF–CF₃, identical to isoflurane except that **fluorine replaces chlorine**.",
+        "**Sevoflurane**: CH₂F–O–CH(CF₃)₂, a methyl isopropyl ether."
+      ]},
+      {"h": "2. Chemical classes", "points": [
+        "**Halothane is an alkane; the others are ethers** (contain an –O– linkage).",
+        "Enflurane and isoflurane are **structural isomers** (same molecular formula, C₃H₂ClF₅O, different arrangement).",
+        "Halothane is the only one containing bromine and is unstable in light, so it is stored in amber bottles with **thymol** as a preservative."
+      ]},
+      {"h": "3. Effect of halogenation", "points": [
+        "Halogenation makes the agents **non-flammable** (unlike diethyl ether).",
+        "Heavier halogens (Cl, Br) increase lipid solubility and **potency**: halothane is the most potent.",
+        "Replacing Cl with F (isoflurane → desflurane) **reduces potency and blood solubility**, giving faster onset and offset, and raises SVP.",
+        "Fluorination increases molecular stability and resistance to metabolism."
+      ]},
+      {"h": "4. Metabolism and toxicity", "points": [
+        "**Halothane**: about 20% metabolised; oxidative metabolism forms trifluoroacetylated proteins, implicated in **halothane hepatitis**; the alkane structure sensitises the myocardium to catecholamines.",
+        "**Sevoflurane**: about 3–5% metabolised, releasing **fluoride ions** and hexafluoroisopropanol; it reacts with CO₂ absorbents to form **compound A**.",
+        "**Isoflurane** (about 0.2%) and **desflurane** (about 0.02%) are minimally metabolised.",
+        "Agents with a **difluoromethyl (CHF₂) group** (desflurane > enflurane > isoflurane) can produce **carbon monoxide** with desiccated absorbent."
+      ]}
+    ],
+    "followup": "Why does desflurane require a heated, pressurised vaporiser while isoflurane, which differs by only one atom, does not?"
+  }
+]

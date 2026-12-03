@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the relationship between pressure and flow through a tube as flow increases.",
+    "questions": [
+      "Draw the graph of pressure against flow, labelling the axes and the regions.",
+      "Explain the shape of the curve in each region.",
+      "What determines the point at which the curve changes shape?",
+      "Give clinical examples where this relationship matters."
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "**x-axis: flow; y-axis: pressure (driving pressure drop across the tube)**.",
+        "At low flows the line rises **gently and linearly** from the origin (laminar region).",
+        "Beyond a critical flow the curve **bends steeply upwards** (turbulent region), with pressure rising much faster than flow."
+      ]},
+      {"h": "2. Explaining the shape", "points": [
+        "**Laminar flow**: pressure is directly proportional to flow (P ∝ Q), from Hagen–Poiseuille; resistance is constant and depends on **viscosity**, length and radius⁴.",
+        "**Turbulent flow**: **pressure is proportional to flow squared (P ∝ Q²)**, i.e. flow ∝ √P; resistance rises as flow rises.",
+        "In turbulence, energy is lost in eddies, which depends on **density** rather than viscosity, so much more pressure is needed for each increment in flow."
+      ]},
+      {"h": "3. Transition", "points": [
+        "Predicted by the **Reynolds number** Re = ρvd/η (density × velocity × diameter / viscosity).",
+        "In a straight tube, flow is usually laminar below about 2000 and turbulent above about 4000.",
+        "Turbulence occurs at lower flows with bends, branches, sharp edges, constrictions and orifices; the **critical flow** is where flow switches from laminar to turbulent."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Upper airway obstruction or a narrow tracheal tube**: high inspiratory flows become turbulent, so work of breathing rises sharply; slow deep breathing reduces it.",
+        "**Heliox** reduces density and so the pressure needed for turbulent flow.",
+        "Narrow, long or kinked breathing system components and small tracheal tubes increase resistance and work of breathing, particularly in children.",
+        "Turbulent blood flow produces **murmurs and bruits**, e.g. across stenotic valves or in anaemia with high flow and low viscosity."
+      ]}
+    ],
+    "followup": "Why does doubling the flow through a tight upper airway obstruction roughly quadruple the pressure the patient must generate?"
+  }
+]

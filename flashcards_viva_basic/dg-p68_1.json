@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a pressure–volume loop for a spontaneous breath and use it to explain compliance and the work of breathing.",
+    "questions": [
+      "Draw the loop, labelling the axes and the inspiratory and expiratory limbs.",
+      "What is hysteresis and why does it occur?",
+      "Identify the elastic and resistive components of the work of breathing on the diagram.",
+      "Why is expiration normally passive, and how do lung diseases change the loop?"
+    ],
+    "answer": [
+      {"h": "1. The loop", "points": [
+        "**Lung volume** on the y-axis, starting at **FRC**, against **negative intrapleural pressure** on the x-axis.",
+        "**Inspiration** follows the lower curve (moving right and up, as intrapleural pressure becomes more negative and volume rises); **expiration** returns along the upper curve.",
+        "A straight **dashed line joins the end-expiratory and end-inspiratory points**; its slope is the **dynamic compliance** (ΔV/ΔP).",
+        "A steeper line means a more compliant lung."
+      ]},
+      {"h": "2. Hysteresis", "points": [
+        "**Hysteresis** means the inspiratory and expiratory curves do not follow the same path: for a given volume, more negative pressure is needed during inflation than during deflation.",
+        "It is due partly to **surfactant** behaviour (surface tension is lower during deflation as surfactant molecules are compressed together) and to recruitment of alveoli during inspiration.",
+        "**Airway and tissue resistance** add to the separation of the limbs in a dynamic breath.",
+        "The area enclosed by the loop represents energy lost (dissipated as heat) during each breath."
+      ]},
+      {"h": "3. Work of breathing", "points": [
+        "Work = pressure × volume, so **work is shown as area** on the diagram.",
+        "**Elastic work** is the triangle between the compliance line and the dashed box to its left: the work stored in stretching the lungs and chest wall.",
+        "**Area A**, between the compliance line and the inspiratory curve, is the **inspiratory resistive work** (overcoming airway and tissue resistance).",
+        "**Area B**, between the compliance line and the expiratory curve, is the **expiratory resistive work**.",
+        "Total inspiratory work = elastic work + area A."
+      ]},
+      {"h": "4. Passive expiration and disease", "points": [
+        "Expiration is **normally passive** because the expiratory resistive work (B) is less than the **elastic energy stored** during inspiration, so it lies within the elastic triangle.",
+        "In **obstructive disease** (asthma, COPD) the loop becomes **wider**; if area B exceeds the stored elastic work, **active expiration** using muscles is needed.",
+        "In **restrictive disease** (fibrosis, oedema) compliance falls, the line becomes **flatter** and elastic work increases.",
+        "Patients minimise work by breathing **slow and deep** in obstruction and **rapid and shallow** in restriction."
+      ]}
+    ],
+    "followup": "What is the difference between static and dynamic compliance, and how would you measure each in a ventilated patient?"
+  }
+]

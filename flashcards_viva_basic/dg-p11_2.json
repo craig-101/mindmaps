@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the curve obtained when cardiac output is measured by dye (indicator) dilution.",
+    "questions": [
+      "Draw the indicator dilution curve, labelling the axes.",
+      "Why is there a second peak, and how is it dealt with?",
+      "How is cardiac output calculated from the curve?",
+      "How do changes in cardiac output alter the shape of the curve?"
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "**Concentration of dye** on the y-axis against **time** on the x-axis.",
+        "After a bolus of indicator is injected into a central vein, arterial concentration rises steeply to a **peak**, then falls away.",
+        "Before reaching baseline, a **second, smaller peak** appears, then the curve tails off slowly."
+      ]},
+      {"h": "2. The recirculation peak", "points": [
+        "The **second peak is due to recirculation**: dye that has passed once around the systemic circulation returns to the sampling site.",
+        "It would cause an **overestimate of the area under the curve** and so an underestimate of cardiac output.",
+        "It is excluded by **extrapolating the initial exponential decay** (plotting concentration on a log scale gives a straight line that can be extended to baseline).",
+        "Thermodilution largely avoids this problem because the cold indicator is dissipated in the tissues rather than recirculating."
+      ]},
+      {"h": "3. Calculating cardiac output", "points": [
+        "This is the **Stewart–Hamilton** method, an application of the Fick principle.",
+        "**CO = amount of indicator injected / area under the concentration–time curve** (first pass only).",
+        "The area under the curve is the integral of concentration over time, giving units of concentration × time, so CO comes out as volume per unit time.",
+        "Indicators used include indocyanine green, lithium and cold saline (thermodilution)."
+      ]},
+      {"h": "4. Effect of cardiac output", "points": [
+        "**High cardiac output**: the indicator is carried past quickly, giving an early, high, narrow peak and a **small area**.",
+        "**Low cardiac output**: a later, lower, broader curve with a **large area**.",
+        "Because area is inversely related to output, errors in measuring area translate directly into errors in cardiac output."
+      ]}
+    ],
+    "followup": "What are the sources of error in thermodilution cardiac output measurement?"
+  }
+]

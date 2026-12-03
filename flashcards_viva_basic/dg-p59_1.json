@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how the saturated vapour pressure of a liquid varies with temperature, and to relate it to vaporiser design.",
+    "questions": [
+      "Define saturated vapour pressure and draw the relationship between SVP and temperature.",
+      "Explain the shape of the curve at a molecular level.",
+      "What is the relationship between SVP and boiling point?",
+      "Why does this matter for volatile anaesthetic vaporisers, particularly for desflurane?"
+    ],
+    "answer": [
+      {"h": "1. Definition and graph", "points": [
+        "**Saturated vapour pressure** is the pressure exerted by a vapour in equilibrium with its liquid phase in a closed container at a given temperature.",
+        "Plot **temperature (K)** against **SVP (kPa)**: the relationship is a smooth, **non-linear curve that becomes progressively steeper**, with SVP rising exponentially as temperature rises.",
+        "SVP depends only on the substance and the temperature, not on the volume of liquid or the ambient pressure."
+      ]},
+      {"h": "2. Molecular explanation", "points": [
+        "Molecules at the liquid surface escape into the vapour phase if they have enough kinetic energy to overcome intermolecular forces.",
+        "At equilibrium the rate of escape equals the rate of return to the liquid.",
+        "As temperature rises, a much greater proportion of molecules has enough energy to escape, so SVP rises disproportionately.",
+        "Evaporation removes the most energetic molecules, cooling the liquid (**latent heat of vaporisation**)."
+      ]},
+      {"h": "3. Boiling point", "points": [
+        "A liquid **boils when its SVP equals the ambient pressure**.",
+        "At sea level (101.3 kPa) water boils at 100°C; at altitude the ambient pressure is lower, so it boils at a lower temperature.",
+        "The SVP of water at 37°C is **6.3 kPa (47 mmHg)**, which is why alveolar gas contains water vapour at this partial pressure."
+      ]},
+      {"h": "4. Vaporisers", "points": [
+        "Vaporiser output depends on SVP, so **as the liquid cools during use, SVP and output fall**.",
+        "Plenum vaporisers compensate with **temperature compensation** (e.g. a bimetallic strip altering splitting ratio) and a heat sink of high thermal conductivity metal.",
+        "**Desflurane** has a high SVP (about 89 kPa at 20°C) and boils at about 23.5°C, close to room temperature, so small temperature changes cause large output changes.",
+        "It is therefore delivered from a **heated, pressurised vaporiser** (Tec 6) that keeps it at a constant temperature."
+      ]}
+    ],
+    "followup": "What would happen if desflurane were put into a conventional sevoflurane vaporiser?"
+  }
+]

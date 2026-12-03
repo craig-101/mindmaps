@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain a nerve action potential, marking the refractory periods.",
+    "questions": [
+      "Draw the action potential with labelled axes and key values.",
+      "Explain the ionic basis of each phase.",
+      "Define the absolute and relative refractory periods and explain why they occur.",
+      "What is the clinical relevance, for example to local anaesthetics?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "y-axis: **membrane potential (mV)**, from about −90 to +40; x-axis: **time (ms)**, the whole event lasting a few milliseconds.",
+        "Resting membrane potential about **−70 mV**; a stimulus depolarises it slowly to the **threshold at about −55 mV**.",
+        "A rapid upstroke follows to a peak (overshoot) of about **+35 mV**, then a rapid fall (repolarisation).",
+        "The potential briefly undershoots below resting (**after-hyperpolarisation**) before returning to −70 mV."
+      ]},
+      {"h": "2. Ionic basis", "points": [
+        "Resting potential is set mainly by K⁺ efflux through leak channels and maintained by the Na⁺/K⁺-ATPase (3 Na⁺ out, 2 K⁺ in).",
+        "At threshold, **voltage-gated Na⁺ channels** open, Na⁺ rushes in, and positive feedback produces the all-or-none upstroke towards the Na⁺ equilibrium potential.",
+        "Na⁺ channels then **inactivate**, and slower **voltage-gated K⁺ channels** open: K⁺ efflux repolarises the membrane.",
+        "The K⁺ channels close slowly, so K⁺ conductance stays high briefly, causing the after-hyperpolarisation towards the K⁺ equilibrium potential."
+      ]},
+      {"h": "3. Refractory periods", "points": [
+        "**Absolute refractory period**: from threshold through the upstroke and much of repolarisation; **no stimulus, however strong, can trigger another action potential** because Na⁺ channels are open or inactivated.",
+        "**Relative refractory period**: from the end of the absolute period until the membrane is back near threshold on repolarisation; a **stronger-than-normal stimulus** can trigger an action potential because some Na⁺ channels have recovered but K⁺ conductance is still high.",
+        "Refractoriness ensures **one-way propagation** along the axon and limits the maximum firing frequency.",
+        "It also prevents summation, keeping the action potential all-or-none."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Local anaesthetics** block voltage-gated Na⁺ channels from inside the cell, preventing the upstroke and so blocking conduction.",
+        "They bind preferentially to open and inactivated channels, so rapidly firing nerves are blocked more readily (**use-dependent block**).",
+        "Hyperkalaemia depolarises the resting membrane, initially increasing excitability but then inactivating Na⁺ channels.",
+        "Hypocalcaemia lowers the threshold for Na⁺ channel activation, increasing excitability (tetany)."
+      ]}
+    ],
+    "followup": "How does myelination increase the conduction velocity of an action potential?"
+  }
+]

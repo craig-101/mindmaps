@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are floating a pulmonary artery catheter through the right internal jugular vein. The examiner hands you a blank sheet and asks you to draw the pressure waveforms you would see as it advances.",
+    "questions": [
+      "Draw the pressure trace as the catheter passes from the right atrium to the wedged position, with normal pressures.",
+      "How do you know when the catheter has moved from one chamber to the next?",
+      "What does the pulmonary artery wedge pressure represent, and what assumptions does this rely on?",
+      "What are the complications of inserting a PA catheter?"
+    ],
+    "answer": [
+      {"h": "1. The trace", "points": [
+        "**x-axis: position (chamber) – RA, RV, PA, PAWP; y-axis: pressure (mmHg)**, from 0 to 30.",
+        "**Right atrium**: low pressure, **0–5 mmHg**, with small a, c and v waves.",
+        "**Right ventricle**: large swings, systolic about **25 mmHg** with diastolic falling to near the RA pressure (shown as 5–25 mmHg).",
+        "**Pulmonary artery**: same systolic peak but the **diastolic pressure is raised (10–25 mmHg)**; **wedge**: a low, damped atrial-type trace, **8–12 mmHg**."
+      ]},
+      {"h": "2. Recognising each step", "points": [
+        "RA → RV: a sudden increase in **systolic** pressure, with diastolic pressure still near zero.",
+        "RV → PA: the **diastolic pressure steps up** (the pulmonary valve now closes behind the catheter, holding pressure up in diastole), and a dicrotic notch may be seen.",
+        "PA → wedge: with the balloon inflated, the catheter floats into a branch and the trace falls to a **lower, flatter waveform** like the left atrial trace.",
+        "From the right internal jugular, typical distances are about 20 cm to the RA, 30 cm to the RV, 40 cm to the PA and 45–50 cm to wedge; the balloon is deflated when withdrawing."
+      ]},
+      {"h": "3. Wedge pressure", "points": [
+        "With the balloon wedged, there is a **continuous static column of blood** from the catheter tip through the pulmonary capillaries and veins to the **left atrium**.",
+        "So PAWP estimates **left atrial pressure**, which in turn estimates **left ventricular end-diastolic pressure**, and so LV preload.",
+        "This needs the tip to be in **West zone 3**, where pulmonary venous pressure exceeds alveolar pressure, so vessels stay open; high PEEP can break this link.",
+        "The link to LV end-diastolic **volume** also fails with **mitral valve disease**, a stiff (non-compliant) ventricle or raised intrathoracic pressure."
+      ]},
+      {"h": "4. Complications", "points": [
+        "From central venous access: arterial puncture, **pneumothorax**, haematoma, air embolism.",
+        "From passage through the heart: **arrhythmias** (especially as it crosses the RV), right bundle branch block (dangerous with existing left bundle branch block), valve damage and knotting.",
+        "From the catheter in the PA: **pulmonary artery rupture** (from balloon overinflation or wedging too long) and **pulmonary infarction**.",
+        "Longer term: infection, thrombosis and endocarditis."
+      ]}
+    ],
+    "followup": "Why does PAWP overestimate left ventricular end-diastolic pressure in mitral stenosis?"
+  }
+]

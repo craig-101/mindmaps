@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You have a pulmonary artery catheter in place in a patient on intensive care. The examiner asks you how you would calculate pulmonary vascular resistance from the readings.",
+    "questions": [
+      "Write the equation for pulmonary vascular resistance and define the terms.",
+      "Where does the factor of 80 come from, and what is a normal value?",
+      "Work through a calculation with normal values.",
+      "What factors increase and decrease PVR?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**PVR = (MPAP − PAOP) × 80 / CO**.",
+        "MPAP = mean pulmonary artery pressure (mmHg); PAOP = pulmonary artery occlusion (wedge) pressure, an estimate of left atrial pressure (mmHg); CO = cardiac output (l/min).",
+        "It is an application of **Ohm's law**: resistance = pressure drop across the circuit / flow.",
+        "MPAP − PAOP is the transpulmonary pressure gradient driving flow through the pulmonary circulation."
+      ]},
+      {"h": "2. The factor of 80 and normal values", "points": [
+        "Without the factor, the answer is in mmHg·min/l, known as **Wood units**.",
+        "Multiplying by 80 converts mmHg·min/l to **dyn·s·cm⁻⁵** (it combines the conversions of mmHg to dyn/cm² and l/min to cm³/s).",
+        "Normal PVR is **less than 250 dyn·s·cm⁻⁵**.",
+        "PVR is much lower than systemic vascular resistance because the pulmonary circulation is a low-pressure, high-compliance system."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "MPAP 15 mmHg, PAOP 8 mmHg, CO 5 l/min.",
+        "Pressure gradient = 15 − 8 = 7 mmHg.",
+        "PVR = 7 × 80 / 5 = **112 dyn·s·cm⁻⁵** (1.4 Wood units).",
+        "This lies within the normal range."
+      ]},
+      {"h": "4. What changes PVR", "points": [
+        "**Increased by**: hypoxia (hypoxic pulmonary vasoconstriction), hypercapnia, acidosis, extremes of lung volume, high airway pressures and PEEP, sympathetic stimulation, thromboembolism.",
+        "**Decreased by**: oxygen, alkalosis, hypocapnia, inhaled nitric oxide, prostacyclin, phosphodiesterase inhibitors.",
+        "PVR is lowest at FRC: at low volumes extra-alveolar vessels are narrowed, and at high volumes alveolar vessels are compressed.",
+        "During exercise PVR falls because of **recruitment** of previously closed vessels and **distension** of open ones."
+      ]}
+    ],
+    "followup": "Why is a raised PVR particularly dangerous during induction of anaesthesia in a patient with pulmonary hypertension?"
+  }
+]

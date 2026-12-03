@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the metabolic pathways of the benzodiazepines, starting with diazepam.",
+    "questions": [
+      "Draw the metabolic pathway of diazepam, naming the reactions and the metabolites.",
+      "Which of these metabolites are active, and what is the clinical importance of desmethyldiazepam?",
+      "How does the metabolism of midazolam and lorazepam differ from that of diazepam?",
+      "Which patients are most at risk of prolonged sedation, and which benzodiazepine would you choose for them?"
+    ],
+    "answer": [
+      {"h": "1. The diazepam pathway", "points": [
+        "Diazepam undergoes **phase I hepatic metabolism** by cytochrome P450 enzymes along two linked routes, drawn as a square.",
+        "**Demethylation** of the ring nitrogen gives **desmethyldiazepam** (nordiazepam); **hydroxylation** of the CH₂ in the diazepine ring gives **temazepam**.",
+        "Hydroxylation of desmethyldiazepam, or demethylation of temazepam, both converge on **oxazepam**.",
+        "These hydroxylated products then undergo **phase II glucuronidation** to inactive, water-soluble glucuronides excreted in the urine.",
+        "The diagram also shows chlordiazepoxide feeding into desmethyldiazepam, so it shares this long-acting metabolite."
+      ]},
+      {"h": "2. Active metabolites", "points": [
+        "Desmethyldiazepam, temazepam and oxazepam are **all pharmacologically active**; temazepam and oxazepam are prescribed drugs in their own right.",
+        "**Desmethyldiazepam has a half-life of about 48–96 hours**, longer than diazepam itself.",
+        "This explains why repeated diazepam doses **accumulate** and cause prolonged, hangover sedation lasting days.",
+        "Diazepam's own long half-life also reflects its high lipid solubility and large volume of distribution."
+      ]},
+      {"h": "3. Midazolam and lorazepam", "points": [
+        "**Midazolam** is hydroxylated by CYP3A4 to **short half-life metabolites** (mainly 1-hydroxymidazolam), which are then glucuronidated; so it is short acting after a single dose.",
+        "Because it depends on CYP3A4, its effect is prolonged by inhibitors such as erythromycin, diltiazem and azole antifungals.",
+        "**Lorazepam** bypasses phase I and is **directly conjugated to an inactive glucuronide**.",
+        "Phase II conjugation is relatively well preserved in liver disease and the elderly, so lorazepam (like oxazepam) behaves more predictably."
+      ]},
+      {"h": "4. Patients at risk", "points": [
+        "The **elderly**, and patients with **hepatic impairment**, have reduced phase I oxidative capacity and so accumulate diazepam and its active metabolites.",
+        "In **renal failure** glucuronides accumulate; the glucuronide of 1-hydroxymidazolam is active and can prolong sedation after midazolam infusions on ICU.",
+        "Critically ill patients on long midazolam infusions may take a long time to wake for this reason and because of CYP3A4 drug interactions.",
+        "For a patient with liver disease, a drug cleared by **glucuronidation alone (lorazepam or oxazepam)** is preferred."
+      ]}
+    ],
+    "followup": "How does flumazenil work, and why might sedation return after a single dose given to reverse a long-acting benzodiazepine?"
+  }
+]

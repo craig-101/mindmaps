@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on the ward breathing room air has a PaO₂ of 8 kPa. The examiner asks how the alveolar–arterial (A–a) oxygen gradient helps you work out why.",
+    "questions": [
+      "What is the A–a gradient and how do you calculate the alveolar PO₂?",
+      "What is a normal value, and why is there any gradient at all in health?",
+      "Which causes of hypoxaemia widen the gradient and which do not?",
+      "Calculate the A–a gradient for a patient breathing air at sea level with a PaCO₂ of 5.3 kPa and a PaO₂ of 12.5 kPa."
+    ],
+    "answer": [
+      {"h": "1. Definition and calculation", "points": [
+        "The A–a gradient is **P_AO₂ − P_aO₂**: the difference between the ideal alveolar PO₂ and the measured arterial PO₂.",
+        "P_AO₂ cannot be measured directly, so it is calculated from the **alveolar gas equation**: P_AO₂ = F_iO₂ × (P_B − P_H₂O) − P_aCO₂ / R.",
+        "P_B is barometric pressure, P_H₂O is saturated vapour pressure of water at 37 °C (6.3 kPa) and R is the respiratory quotient (usually taken as 0.8).",
+        "The arterial value comes from a blood gas taken at the same F_iO₂."
+      ]},
+      {"h": "2. Normal value", "points": [
+        "Normally **less than 2 kPa** in the young; it **rises with age** as V/Q matching deteriorates.",
+        "Even in health there is a small gradient because of a **physiological shunt** (bronchial and Thebesian veins draining into the left heart) and minor V/Q mismatch.",
+        "The gradient also widens as F_iO₂ rises, so it is best interpreted at a known F_iO₂, ideally air."
+      ]},
+      {"h": "3. Interpreting it", "points": [
+        "**Raised gradient**: V/Q mismatch (e.g. pneumonia, PE, COPD), true shunt (e.g. atelectasis, intracardiac right-to-left shunt) and diffusion impairment (e.g. fibrosis).",
+        "**Normal gradient** with hypoxaemia: **hypoventilation** (raised P_aCO₂ displaces alveolar oxygen, e.g. opioids, neuromuscular weakness) and **low inspired PO₂** (e.g. altitude).",
+        "So the gradient separates a problem with the lung itself from a problem with ventilation or inspired gas.",
+        "Supplemental oxygen corrects hypoventilation, V/Q mismatch and diffusion defects well, but corrects true shunt poorly."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "F_iO₂ × (P_B − P_H₂O) = 0.21 × (101.3 − 6.3) = 0.21 × 95 ≈ 20 kPa.",
+        "P_aCO₂ / R = 5.3 / 0.8 ≈ 6.6 kPa.",
+        "P_AO₂ ≈ 20 − 6.6 = **13.4 kPa**; A–a gradient ≈ 13.4 − 12.5 = **0.9 kPa**, which is normal."
+      ]}
+    ],
+    "followup": "Why does increasing the F_iO₂ do so little for the PaO₂ when the cause of hypoxaemia is a large shunt?"
+  }
+]

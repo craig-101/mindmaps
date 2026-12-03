@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with sepsis has received several litres of crystalloid and now has widespread oedema. The examiner asks you about the Starling equation.",
+    "questions": [
+      "State the Starling equation for fluid movement across a capillary.",
+      "Define each term, including the reflection coefficient.",
+      "Explain how the forces determine filtration, and what normally prevents oedema.",
+      "How does the equation explain oedema in sepsis and in other clinical states?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**J_v = K_f [(P_c − P_i) − σ(π_c − π_i)]**.",
+        "Net fluid flux is the hydrostatic pressure gradient out of the capillary minus the effective oncotic pressure gradient pulling fluid in, scaled by the permeability of the wall.",
+        "A positive J_v means net filtration out of the capillary."
+      ]},
+      {"h": "2. Terms", "points": [
+        "J_v = net fluid flux; K_f = filtration coefficient (reflecting the area and hydraulic permeability of the capillary wall).",
+        "P_c and P_i = capillary and interstitial hydrostatic pressures.",
+        "π_c and π_i = capillary and interstitial oncotic (colloid osmotic) pressures, mainly from plasma proteins such as albumin.",
+        "**σ = reflection coefficient (0–1)**: how well the wall stops protein passing. σ = 1 means impermeable to protein (full oncotic effect); σ = 0 means freely permeable (no oncotic effect)."
+      ]},
+      {"h": "3. Balance of forces", "points": [
+        "Hydrostatic pressure pushes fluid out; the oncotic gradient holds fluid in.",
+        "In most tissues there is **small net filtration** into the interstitium.",
+        "This filtered fluid is returned to the circulation by the **lymphatics**, which normally prevents oedema.",
+        "Modern understanding (the revised Starling principle) emphasises the endothelial glycocalyx, under which the relevant oncotic pressure is that just beneath the glycocalyx rather than the bulk interstitium."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Sepsis**: endothelial and glycocalyx damage increases K_f and lowers σ, so proteins leak and the oncotic gradient is lost; large-volume crystalloid then adds to oedema.",
+        "**Raised P_c**: heart failure or fluid overload → pulmonary or peripheral oedema.",
+        "**Low π_c**: hypoalbuminaemia in liver disease, nephrotic syndrome or malnutrition.",
+        "**Impaired lymphatic drainage**: lymphoedema, e.g. after node clearance."
+      ]}
+    ],
+    "followup": "Why do the lungs tolerate a rise in capillary pressure fairly well before alveolar oedema develops?"
+  }
+]

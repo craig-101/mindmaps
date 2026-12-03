@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about capacitors and capacitive reactance, and how they relate to electrical safety in theatre.",
+    "questions": [
+      "What is a capacitor, and what is capacitive reactance?",
+      "State the equation for capacitive reactance and define each term with its units.",
+      "How does reactance change with frequency, and why?",
+      "Give clinical examples of where this matters."
+    ],
+    "answer": [
+      {"h": "1. Capacitor and reactance", "points": [
+        "A capacitor is **two conducting plates separated by an insulator (dielectric)**; it stores charge, and its capacitance is measured in farads (coulombs per volt).",
+        "Direct current cannot flow through a capacitor once it is charged, but alternating current can pass because the plates repeatedly charge and discharge.",
+        "**Capacitive reactance** is the opposition a capacitor offers to alternating current; like resistance it is measured in **ohms**."
+      ]},
+      {"h": "2. The equation", "points": [
+        "**X_C = 1 / (2π f C)**.",
+        "X_C = capacitive reactance (Ω); f = frequency of the current (Hz); C = capacitance (F).",
+        "Impedance is the total opposition to AC, combining resistance and reactance."
+      ]},
+      {"h": "3. Effect of frequency", "points": [
+        "Reactance is **inversely proportional to frequency**: high-frequency current passes through capacitors easily; DC (f = 0) is blocked completely.",
+        "At high frequency the plates charge and discharge so rapidly that charge never builds up enough to oppose the flow.",
+        "Larger capacitance also lowers reactance, because more charge can be stored before the opposing voltage builds."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Diathermy** uses high-frequency current (hundreds of kHz to MHz), which passes easily through capacitive pathways; the high frequency also avoids stimulating nerves and muscle.",
+        "**Capacitive coupling**: the patient and nearby metal or leads can form a capacitor, so current can flow without direct contact, causing burns at unexpected sites.",
+        "Capacitors are used as **filters** in monitoring, e.g. to block DC or remove unwanted frequencies from the ECG.",
+        "Defibrillators store energy in a capacitor (E = ½CV²) and discharge it through the patient."
+      ]}
+    ],
+    "followup": "Why does the high frequency used in diathermy not cause ventricular fibrillation, whereas 50 Hz mains current at a much lower current can?"
+  }
+]

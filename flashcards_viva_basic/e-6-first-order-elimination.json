@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe how the plasma concentration of a drug falls after an IV bolus into a single compartment.",
+    "questions": [
+      "Write the equation for first-order elimination and define the terms.",
+      "Sketch the curve on linear and on semi-log axes.",
+      "How is the half-life related to the rate constant?",
+      "How does this differ from zero-order kinetics, and give a clinical example."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**C = C₀e⁻ᵏᵗ**.",
+        "C = concentration at time t; C₀ = initial concentration (at t = 0); k = elimination rate constant (units: time⁻¹); e = base of natural logarithms.",
+        "The rate of elimination is proportional to the concentration, so **a constant fraction is removed per unit time**."
+      ]},
+      {"h": "2. Shape of the curve", "points": [
+        "On **linear axes**: an exponential decay, steep at first and flattening, approaching zero but never reaching it.",
+        "Taking natural logs: ln C = ln C₀ − kt, so on a **semi-log plot it is a straight line** with slope −k.",
+        "The intercept on the y-axis gives C₀, from which the volume of distribution can be estimated (Vd = dose/C₀)."
+      ]},
+      {"h": "3. Half-life", "points": [
+        "When C = C₀/2: ½ = e⁻ᵏᵗ, so **t½ = ln 2 / k ≈ 0.693/k**.",
+        "Example: k = 0.1 h⁻¹ gives t½ ≈ 6.9 h.",
+        "After 1, 2, 3, 4 and 5 half-lives, 50%, 25%, 12.5%, 6.25% and about 3% remains; elimination is regarded as essentially complete after about 5 half-lives.",
+        "The time constant τ = 1/k is the time to fall to 37% of the starting value."
+      ]},
+      {"h": "4. Zero-order kinetics", "points": [
+        "In zero-order kinetics **a constant amount is removed per unit time**, because the elimination process is saturated.",
+        "The linear plot is a straight line and half-life is not constant.",
+        "Examples: **alcohol**, and **phenytoin**, aspirin and thiopental at high doses, where metabolising enzymes saturate.",
+        "Clinically, small dose increases can then cause disproportionate rises in plasma concentration and toxicity."
+      ]}
+    ],
+    "followup": "Why does the time to reach steady state during a constant infusion depend only on the half-life and not on the infusion rate?"
+  }
+]

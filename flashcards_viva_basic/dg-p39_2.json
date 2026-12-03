@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a left ventricular pressure–volume loop, and then show what happens when preload is increased, for example after a fluid bolus.",
+    "questions": [
+      "Draw a normal LV pressure–volume loop, labelling the axes and the key points.",
+      "Add a second loop showing an increase in preload. What changes?",
+      "What do the end-systolic pressure–volume line and the dotted diagonal lines represent?",
+      "Calculate the stroke volume and ejection fraction of each loop, and explain the physiology."
+    ],
+    "answer": [
+      {"h": "1. The normal loop", "points": [
+        "**x-axis: LV volume (ml); y-axis: LV pressure (mmHg)**. The loop runs anticlockwise.",
+        "**A**: mitral valve opens (about 70 ml); **A→B** is diastolic filling along the end-diastolic pressure–volume curve to **B**, mitral valve closure, at about 140 ml.",
+        "**B→C**: isovolumetric contraction to **C**, aortic valve opening at about 80 mmHg; **C→D**: ejection, with pressure peaking then falling to **D**, aortic valve closure, at about 100 mmHg and 70 ml.",
+        "**D→A**: isovolumetric relaxation back down to A."
+      ]},
+      {"h": "2. Increased preload", "points": [
+        "Filling continues further along the **end-diastolic pressure–volume curve**, so end-diastolic volume rises from 140 to **170 ml (B′)**, with a higher end-diastolic pressure (about 30 mmHg).",
+        "Isovolumetric contraction (B′→C′) reaches the aortic opening pressure, and ejection (C′→D′) reaches a **higher peak pressure** (about 140 mmHg).",
+        "Ejection ends at **D′** on the same end-systolic pressure–volume line, at a higher pressure (about 130 mmHg) and a larger end-systolic volume (about 85 ml).",
+        "The loop is **wider and taller**: stroke volume and stroke work (the area inside the loop) increase."
+      ]},
+      {"h": "3. The lines", "points": [
+        "The **end-systolic pressure–volume relationship (ESPVR)** is the blue line through the end-systolic points D and D′; its slope (end-systolic elastance) is a load-independent measure of **contractility**.",
+        "Contractility is unchanged here, so both loops end on the **same ESPVR**; it crosses the volume axis at about 20 ml (V₀).",
+        "The red dotted lines join end-diastolic volume on the x-axis to the end-systolic point; their slope is the **arterial elastance (Ea)**, a measure of **afterload**.",
+        "The two red lines are **parallel**, showing afterload is unchanged; only preload has changed."
+      ]},
+      {"h": "4. Calculations and physiology", "points": [
+        "Loop 1: SV = 140 − 70 = **70 ml**; EF = 70 ÷ 140 = **50%**.",
+        "Loop 2: SV = 170 − 85 = **85 ml**; EF = 85 ÷ 170 = **50%**.",
+        "Stroke volume rises because of the **Frank–Starling mechanism**: greater stretch of the myocardial fibres gives better actin–myosin overlap and greater force of contraction.",
+        "Ejection fraction is unchanged because contractility is unchanged; on the steep part of the diastolic curve, further filling raises end-diastolic pressure sharply and risks **pulmonary oedema**."
+      ]}
+    ],
+    "followup": "How would the loop change if afterload increased instead, with preload and contractility kept the same?"
+  }
+]

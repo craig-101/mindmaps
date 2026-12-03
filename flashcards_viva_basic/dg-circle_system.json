@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a circle breathing system and explain how it works.",
+    "questions": [
+      "Draw and label the circle system, showing the direction of gas flow.",
+      "Explain how CO₂ is removed, including the chemistry of soda lime.",
+      "What are the advantages of using low fresh gas flows?",
+      "What are the hazards and problems of the circle system?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "**Fresh gas flow** from the common gas outlet enters the circuit, passes the **inspiratory unidirectional valve** and travels down the **inspiratory limb** to the **Y-piece** and patient.",
+        "Expired gas returns along the **expiratory limb** through the **expiratory unidirectional valve**.",
+        "The **reservoir bag** and **APL valve** (to scavenging) are on the expiratory side, before the **CO₂ absorber**.",
+        "Gas then passes through the absorber and rejoins the fresh gas, so **flow is one way around the circle**."
+      ]},
+      {"h": "2. CO₂ absorption", "points": [
+        "**Soda lime**: about 80% Ca(OH)₂, about 3% NaOH (activator), 14–19% water, an indicator dye, and **4–8 mesh granules** (a balance between surface area and resistance).",
+        "CO₂ + H₂O → H₂CO₃; H₂CO₃ + 2NaOH → Na₂CO₃ + 2H₂O + **heat**; Na₂CO₃ + Ca(OH)₂ → CaCO₃ + 2NaOH.",
+        "The reaction is **exothermic** and produces water, so it **warms and humidifies** the gas.",
+        "Exhausted granules **change colour** (e.g. to violet) as the pH falls."
+      ]},
+      {"h": "3. Advantages of low flow", "points": [
+        "**Economy**: much less volatile agent is used.",
+        "**Warmth and humidity** of inspired gas are preserved.",
+        "**Less theatre and environmental pollution**.",
+        "At low flows **FiO₂ and agent concentration must be monitored**, because inspired concentrations differ from those set on the machine."
+      ]},
+      {"h": "4. Hazards", "points": [
+        "**Accumulation of gases**: N₂O and N₂ can accumulate (risk of a hypoxic mixture), as can methane, acetone, alcohol and CO in long cases.",
+        "**Sevoflurane** reacts with the absorbent to form **compound A**; **dry absorbent with desflurane** can produce **carbon monoxide**.",
+        "**Sticking unidirectional valves** cause **rebreathing**, recognised by a rising inspired CO₂ on capnography.",
+        "Many connections mean a risk of **leaks and misconnection**; slow changes in depth when the vaporiser setting is altered at low flow."
+      ]}
+    ],
+    "followup": "During a long case at low flow the inspired CO₂ starts to rise. What are the possible causes and how would you check them?"
+  }
+]

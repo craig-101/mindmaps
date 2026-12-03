@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A 70 kg patient on ICU is on a noradrenaline infusion of 4 mg in 50 ml running at 5 ml/h. The examiner asks you to convert this to a dose in µg/kg/min.",
+    "questions": [
+      "State the equation for converting an infusion rate in ml/h into µg/kg/min, with units.",
+      "Where do the factors of 1000 and 60 come from?",
+      "Calculate this patient's noradrenaline dose.",
+      "Rearrange the equation to find the pump rate for a remifentanil infusion: 2 mg in 40 ml, 0.1 µg/kg/min, 80 kg patient."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Dose (µg/kg/min) = rate × conc × 1000 / (60 × weight)**.",
+        "Rate in **ml/h**, concentration in **mg/ml**, weight in **kg**.",
+        "Rate × concentration gives the dose in mg/h; the remaining factors convert it to µg/kg/min.",
+        "Always check the concentration first: errors in making up or reading the syringe are a common cause of drug errors."
+      ]},
+      {"h": "2. The conversion factors", "points": [
+        "**× 1000** converts milligrams to micrograms.",
+        "**÷ 60** converts per hour to per minute.",
+        "**÷ weight** expresses the dose per kilogram.",
+        "Doing a quick sense check of the order of magnitude (e.g. typical noradrenaline doses are a fraction of 1 µg/kg/min) catches tenfold errors."
+      ]},
+      {"h": "3. Noradrenaline calculation", "points": [
+        "Concentration = 4 mg / 50 ml = **0.08 mg/ml**.",
+        "Dose = 5 × 0.08 × 1000 / (60 × 70) = 400 / 4200.",
+        "= **about 0.095 µg/kg/min** (roughly 0.1 µg/kg/min)."
+      ]},
+      {"h": "4. Rearranging for pump rate", "points": [
+        "**Rate (ml/h) = dose × 60 × weight / (conc × 1000)**.",
+        "Remifentanil concentration = 2 mg / 40 ml = **0.05 mg/ml** (50 µg/ml).",
+        "Rate = 0.1 × 60 × 80 / (0.05 × 1000) = 480 / 50 = **9.6 ml/h**.",
+        "Remifentanil is dosed on lean or adjusted body weight in obesity, so the weight used must be chosen thoughtfully."
+      ]}
+    ],
+    "followup": "How could a syringe driver deliver an unintended bolus of a vasopressor, and how would you prevent it?"
+  }
+]

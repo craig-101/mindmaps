@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the baroreceptor reflex arc and explain how it responds to a sudden rise in arterial pressure.",
+    "questions": [
+      "Draw the reflex arc, naming the receptors, afferent nerves, central connections and efferent pathways.",
+      "Describe what happens when arterial pressure rises, and what changes when it falls.",
+      "What are the characteristics and limitations of this reflex?",
+      "Which anaesthetic and clinical factors affect it?"
+    ],
+    "answer": [
+      {"h": "1. The arc", "points": [
+        "**Receptors**: stretch receptors in the **carotid sinus** (at the carotid bifurcation) and the **aortic arch**.",
+        "**Afferents**: carotid sinus via the **sinus nerve of Hering to the glossopharyngeal nerve (CN IX)**; aortic arch via the **vagus (CN X)**.",
+        "**Integration**: the **nucleus tractus solitarius** in the medulla.",
+        "**Efferents**: the NTS **excites the nucleus ambiguus / dorsal vagal nucleus** (vagal output to SA and AV nodes) and **inhibits the vasomotor centre** in the rostral ventrolateral medulla (sympathetic output)."
+      ]},
+      {"h": "2. Response to a rise in pressure", "points": [
+        "Increased arterial pressure **stretches the vessel walls**, so baroreceptor **firing increases**.",
+        "**Vagal tone rises**, slowing the SA node and AV conduction: **heart rate falls**.",
+        "**Sympathetic outflow falls**: reduced heart rate and contractility, reduced arteriolar tone (**SVR falls**) and reduced venous tone (**venous return falls**).",
+        "Together these return **BP towards its set point**. A fall in pressure produces the reverse: tachycardia, vasoconstriction and venoconstriction."
+      ]},
+      {"h": "3. Characteristics", "points": [
+        "It is **fast (seconds)** and provides **short-term**, beat-to-beat BP control only; long-term control is renal (renin–angiotensin–aldosterone, pressure natriuresis).",
+        "It is **most sensitive around normal MAP**, where the stimulus–response curve is steepest.",
+        "Receptors respond to both the absolute pressure and its **rate of change**, so pulsatile pressure is a strong stimulus.",
+        "It **resets** within days in chronic hypertension, so it defends the new, higher pressure."
+      ]},
+      {"h": "4. Factors affecting it", "points": [
+        "**Volatile anaesthetics** and many IV agents (notably propofol) **blunt** the reflex, so hypotension on induction is not compensated by tachycardia.",
+        "It is blunted by **age**, **diabetes** (autonomic neuropathy), and by β-blockers which limit the heart rate response.",
+        "**Carotid sinus massage** triggers a vagal response that can terminate SVT, and carotid sinus hypersensitivity can cause syncope.",
+        "**Carotid endarterectomy** can disrupt it, causing labile BP postoperatively; local anaesthetic infiltration of the sinus may be used to prevent bradycardia during surgery."
+      ]}
+    ],
+    "followup": "Describe the heart rate and blood pressure changes during the four phases of the Valsalva manoeuvre and explain how they test the baroreflex."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the circuit of a defibrillator and explain how it works.",
+    "questions": [
+      "Draw and label the circuit.",
+      "Explain what happens during charging and discharging.",
+      "What determines the energy stored, and can you calculate it?",
+      "What is the role of the inductor, and what are the modern developments in waveform?"
+    ],
+    "answer": [
+      {"h": "1. The circuit", "points": [
+        "A **DC power source of about 5000 V** (a step-up transformer and rectifier from mains or battery).",
+        "A **capacitor** that stores the charge.",
+        "A **switch** that connects the capacitor either to the charging circuit or to the patient circuit.",
+        "The patient circuit contains an **inductor** in series with the two **paddles/pads** placed across the heart, with switches that close only on discharge."
+      ]},
+      {"h": "2. Charging and discharging", "points": [
+        "**Charging**: the switch connects the capacitor to the high-voltage source, and charge builds up on the plates until the capacitor voltage matches the source.",
+        "**Discharging**: the switch moves to the patient circuit and the paddle switches close, so the capacitor discharges through the inductor and the patient's chest.",
+        "The current depolarises a critical mass of myocardium simultaneously, allowing the sinoatrial node to regain control."
+      ]},
+      {"h": "3. Energy stored", "points": [
+        "Charge stored: **Q = CV**.",
+        "Energy stored: **E = ½CV²** (joules), so energy rises with the **square of the voltage**.",
+        "Example: to store 200 J at 5000 V, C = 2E/V² = 400 / 25 000 000 = **16 µF**.",
+        "Not all the stored energy reaches the heart: some is lost in the circuit and most in the transthoracic impedance."
+      ]},
+      {"h": "4. Inductor and waveforms", "points": [
+        "Without the inductor, a capacitor discharges as a very rapid exponential spike, which is less effective and may burn the myocardium.",
+        "The **inductor opposes changes in current**, prolonging and smoothing the discharge into a damped (monophasic) waveform lasting several milliseconds.",
+        "Modern defibrillators use **biphasic** waveforms: current flows one way then reverses, achieving success at lower energies (e.g. 150–200 J) with less myocardial injury.",
+        "They also measure **transthoracic impedance** and compensate for it."
+      ]}
+    ],
+    "followup": "What factors affect transthoracic impedance, and how can you minimise it during defibrillation?"
+  }
+]

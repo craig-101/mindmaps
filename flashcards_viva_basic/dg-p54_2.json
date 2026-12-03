@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A diabetic patient on the ward has glucose in the urine. The examiner hands you a blank sheet and asks you to draw how the kidney handles glucose as plasma glucose rises.",
+    "questions": [
+      "Draw the graph of filtered, reabsorbed and excreted glucose against plasma glucose.",
+      "Explain the renal threshold, the transport maximum (Tmax) and the splay.",
+      "Where and how is glucose reabsorbed in the nephron?",
+      "What is the clinical relevance?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "**x-axis: plasma glucose (mmol/L); y-axis: glucose handled (mg/min)**.",
+        "**Filtered** glucose is a **straight line through the origin**: filtered load = GFR × plasma glucose, as glucose is freely filtered.",
+        "**Reabsorbed** glucose follows the filtered line at first, then curves and **plateaus at Tmax** (shown at about 300 mg/min).",
+        "**Excreted** glucose is zero until about **10 mmol/L**, then rises, curving at first and then running **parallel to the filtered line** (excreted = filtered − reabsorbed)."
+      ]},
+      {"h": "2. Threshold, Tmax and splay", "points": [
+        "The **renal threshold** is the plasma glucose at which glucose first appears in the urine, about **10 mmol/L** on the diagram.",
+        "**Tmax** is the maximum rate at which the tubules can reabsorb glucose, reached when all the **carrier proteins are saturated**.",
+        "The **splay** is the curved part between threshold and Tmax, where glucose appears in urine before Tmax is fully reached.",
+        "Splay happens because nephrons are **not all identical**: some have a lower Tmax relative to their GFR and saturate first; also carrier binding is not infinitely strong."
+      ]},
+      {"h": "3. Reabsorption in the nephron", "points": [
+        "Glucose is reabsorbed almost entirely in the **proximal convoluted tubule**.",
+        "It enters the cell from the lumen by **secondary active transport** with Na⁺ via **SGLT2** (most of it, early PCT) and **SGLT1** (later PCT).",
+        "The Na⁺ gradient that drives this is maintained by the **Na⁺/K⁺-ATPase** on the basolateral membrane.",
+        "Glucose leaves the cell into the blood by **facilitated diffusion** through GLUT2 (and GLUT1) transporters."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "In **diabetes mellitus**, plasma glucose exceeds the threshold, causing **glycosuria**, an **osmotic diuresis**, polyuria, thirst and dehydration.",
+        "**SGLT2 inhibitors** (for example dapagliflozin, empagliflozin) block reabsorption and cause glycosuria on purpose; perioperatively they carry a risk of **euglycaemic ketoacidosis**, so are usually stopped before surgery.",
+        "In **pregnancy** GFR rises, so filtered load rises and glycosuria can occur at normal plasma glucose.",
+        "Inherited defects of the transporter cause **renal glycosuria** with normal plasma glucose."
+      ]}
+    ],
+    "followup": "Why does the excreted glucose line run parallel to the filtered line once Tmax is reached?"
+  }
+]

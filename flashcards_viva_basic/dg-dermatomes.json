@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You have performed a spinal anaesthetic for a caesarean section. The examiner hands you a blank sheet and asks you to draw the key dermatomes you would use to test the block.",
+    "questions": [
+      "What is a dermatome? Draw the body outline and mark the key dermatomal landmarks.",
+      "What block height is needed for common operations, and why so high for caesarean section?",
+      "How would you test the block, and why do different modalities give different levels?",
+      "What do upper limb dermatomes tell you about a high block?"
+    ],
+    "answer": [
+      {"h": "1. Dermatomes and landmarks", "points": [
+        "A **dermatome** is the area of skin supplied by a single spinal nerve root.",
+        "Head and neck: **C2–C3** angle of jaw and neck (C2 back of head); **C4** over the clavicles ('cape').",
+        "Trunk: **T4 nipples, T6 xiphisternum, T10 umbilicus, L1 inguinal ligament**.",
+        "Lower limb: **L2** anterior thigh, **L3** medial knee, **L4** medial leg and medial malleolus, **L5** lateral leg, dorsum of foot and big toe, **S1** lateral foot, little toe and sole; **S2–S4** perineum ('saddle')."
+      ]},
+      {"h": "2. Block heights", "points": [
+        "**Caesarean section: T4 bilaterally to cold**, with sacral (S5) coverage below.",
+        "**Inguinal hernia repair: T10**; **TURP and vaginal surgery: T10**; **hip and lower limb: T12–L1**.",
+        "Caesarean section needs T4 because **peritoneal handling and uterine exteriorisation** stimulate visceral afferents entering the cord at higher levels than the skin incision.",
+        "Visceral innervation does not follow dermatomes, so blocks are set by the highest viscera handled, not by the incision."
+      ]},
+      {"h": "3. Testing the block", "points": [
+        "Test with **ethyl chloride (cold)** and **light touch**, comparing with an unblocked area and testing both sides.",
+        "Small fibres (pain and temperature) are blocked more readily than larger fibres, so the **cold block is usually 1–2 segments above touch**.",
+        "**Light touch to T5 or above** is a commonly used standard for caesarean section, as it best predicts a pain-free operation.",
+        "Motor block is lower still; sympathetic block extends highest, explaining hypotension."
+      ]},
+      {"h": "4. Upper limb and a high block", "points": [
+        "Upper limb landmarks: **C5** lateral upper arm, **C6** thumb and lateral forearm, **C7** middle finger, **C8** little finger and medial hand, **T1** medial forearm, **T2** medial upper arm and axilla.",
+        "**Hand tingling or weakness** indicates the block has spread to C6–C8, a warning of a **high or total spinal**.",
+        "Further spread to **C3–C5** threatens the **phrenic nerve** and diaphragmatic breathing.",
+        "Also check grip strength, speech and breathing; a block above T1–T4 abolishes the cardiac accelerator fibres, causing bradycardia."
+      ]}
+    ],
+    "followup": "Why can a patient with a T4 block to cold still feel discomfort during uterine exteriorisation?"
+  }
+]

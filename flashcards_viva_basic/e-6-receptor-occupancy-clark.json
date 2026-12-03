@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you how the concentration of a drug relates to the proportion of receptors it occupies, according to Clark's occupation theory.",
+    "questions": [
+      "Write the equation for fractional receptor occupancy and define K_D.",
+      "What assumptions underlie Clark's theory?",
+      "What occupancy is achieved at concentrations equal to K_D, 3 × K_D and 9 × K_D?",
+      "Draw the resulting dose–response curves and explain their shapes."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "Based on the law of mass action: D + R ⇌ DR.",
+        "**Occupancy = [D] / ([D] + K_D)**.",
+        "K_D is the **equilibrium dissociation constant**: the **concentration of drug that gives 50% receptor occupancy**.",
+        "A **lower K_D means higher affinity** for the receptor."
+      ]},
+      {"h": "2. Assumptions", "points": [
+        "Binding is **reversible** and at equilibrium.",
+        "All receptors are equivalent and independent; one drug molecule binds one receptor.",
+        "Drug concentration is not depleted by binding.",
+        "Response is **directly proportional to occupancy**, with maximum response at 100% occupancy: in reality spare receptors and signal amplification mean this is often untrue."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "[D] = K_D: occupancy = K_D / 2K_D = **50%**.",
+        "[D] = 3K_D: occupancy = 3/4 = **75%**.",
+        "[D] = 9K_D: occupancy = 9/10 = **90%**.",
+        "So the curve flattens: approaching full occupancy requires large increases in concentration."
+      ]},
+      {"h": "4. Curves", "points": [
+        "Occupancy against linear concentration is a **rectangular hyperbola** approaching 100%.",
+        "Against **log concentration** it becomes a **sigmoid** curve, roughly linear between 20% and 80%, centred on K_D.",
+        "A **competitive antagonist** shifts the log curve to the right in parallel without reducing the maximum.",
+        "A **non-competitive antagonist** reduces the maximum response."
+      ]}
+    ],
+    "followup": "How do spare receptors explain why neuromuscular block only becomes apparent once about 70–75% of receptors are occupied?"
+  }
+]

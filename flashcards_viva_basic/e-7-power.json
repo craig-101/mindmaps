@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A trial comparing two antiemetics found no significant difference and concluded the drugs are equivalent. The examiner asks you about statistical power and whether that conclusion is justified.",
+    "questions": [
+      "Define type I and type II errors, and give the equation for power.",
+      "What values are conventionally chosen for α and β, and why?",
+      "What factors determine the power of a study?",
+      "Was the authors' conclusion justified?"
+    ],
+    "answer": [
+      {"h": "1. Errors and power", "points": [
+        "**Type I error (α)**: rejecting the null hypothesis when it is true, i.e. a **false positive** (finding a difference that does not exist).",
+        "**Type II error (β)**: failing to reject the null hypothesis when it is false, i.e. a **false negative** (missing a real difference).",
+        "**Power = 1 − β**: the probability that the study will detect a true difference of a specified size if one exists."
+      ]},
+      {"h": "2. Conventional values", "points": [
+        "α is usually set at **0.05**, the threshold for p-value significance.",
+        "β is usually **0.1–0.2**, giving a power of **80–90%**.",
+        "α is set lower than β because a false positive (adopting an ineffective treatment) is generally regarded as more harmful than a false negative.",
+        "Reducing α for a fixed sample size increases β, so there is a trade-off unless the sample size increases."
+      ]},
+      {"h": "3. Determinants of power", "points": [
+        "**Sample size**: larger samples increase power; this is the main lever in study design.",
+        "**Effect size**: a larger minimum clinically important difference is easier to detect.",
+        "**Variability** of the outcome (standard deviation): less scatter increases power.",
+        "**Significance level**: a stricter α reduces power. These four quantities are used in the **a priori sample size calculation**."
+      ]},
+      {"h": "4. Interpreting a negative trial", "points": [
+        "**Absence of evidence is not evidence of absence**: a non-significant result in an underpowered study may simply be a type II error.",
+        "You should check whether a power calculation was performed and whether the planned sample size was achieved.",
+        "Look at the **confidence interval** of the difference: a wide interval including clinically important differences means equivalence is not shown.",
+        "Equivalence must be tested with a trial specifically designed and powered for **equivalence or non-inferiority**, with a pre-defined margin."
+      ]}
+    ],
+    "followup": "Why does testing many secondary outcomes in a trial increase the risk of a type I error, and how can this be corrected?"
+  }
+]

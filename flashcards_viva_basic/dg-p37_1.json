@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how the total cross-sectional area of the airways changes with airway generation.",
+    "questions": [
+      "Draw and label the graph of total cross-sectional area against airway generation.",
+      "Describe the conducting and respiratory zones and the structures in each.",
+      "What are the consequences of the large cross-sectional area for gas flow and resistance?",
+      "How does this explain where airway resistance mainly lies, and its clinical relevance?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "x-axis: **airway generation (number of divisions)** from 0 (trachea) to about 23; y-axis: **total cross-sectional area (cm²)**.",
+        "Area is small and almost flat through the first ten or so generations, then **rises exponentially** in the distal airways.",
+        "Although each airway gets narrower, the **number of airways doubles at each division**, so total area increases enormously.",
+        "The **terminal bronchioles** (around generation 16) mark the end of the conducting zone."
+      ]},
+      {"h": "2. Zones", "points": [
+        "**Conducting zone** (generations 0–16): trachea → bronchi → bronchioles → terminal bronchioles. No gas exchange: this is the **anatomical dead space** (about 150 ml).",
+        "**Respiratory zone** (generations 17–23): respiratory bronchioles → alveolar ducts → alveolar sacs, where gas exchange occurs.",
+        "Cartilage disappears at the bronchioles, so smaller airways depend on **radial traction** from surrounding lung to stay open.",
+        "The respiratory zone (acinus) holds most of the lung volume."
+      ]},
+      {"h": "3. Effects on gas flow", "points": [
+        "Flow is constant through each generation, so **velocity = flow / total area falls dramatically** as area rises.",
+        "By the respiratory bronchioles bulk flow is very slow and **diffusion** becomes the main mechanism of gas movement.",
+        "Fast flow in the large airways is turbulent or transitional; in small airways it is laminar.",
+        "Inhaled particles slow down and deposit (sedimentation) in the smaller airways."
+      ]},
+      {"h": "4. Site of resistance", "points": [
+        "Most airway resistance lies in the **medium-sized bronchi (around generation 4–8)**, not the small airways.",
+        "Although individual small airways are narrow, there are so many **in parallel** that their combined resistance is low.",
+        "So early **small airway disease** can be 'silent' on routine resistance measurements.",
+        "Resistance also falls as **lung volume increases** because radial traction widens the airways."
+      ]}
+    ],
+    "followup": "Why can significant disease in the small airways go undetected by measurements of total airway resistance?"
+  }
+]

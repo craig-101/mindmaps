@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A trial compares the number of patients with postoperative nausea and vomiting (PONV) after two anaesthetic techniques. The examiner asks how you would analyse the results.",
+    "questions": [
+      "What type of data is this, and which test is appropriate?",
+      "State the chi-squared formula and define the terms.",
+      "How are expected values and degrees of freedom worked out?",
+      "Work through a simple 2 × 2 example and state the test's limitations."
+    ],
+    "answer": [
+      {"h": "1. Data and test", "points": [
+        "PONV yes/no is **categorical (nominal) data**, arranged as counts in a contingency table.",
+        "The **chi-squared (χ²) test** compares observed frequencies with those expected if there were no association (the null hypothesis).",
+        "It is a non-parametric test and works on counts, not percentages or means."
+      ]},
+      {"h": "2. The formula", "points": [
+        "**χ² = Σ (O − E)² / E**, summed over every cell of the table.",
+        "O = observed frequency; E = expected frequency under the null hypothesis.",
+        "The larger the discrepancy between observed and expected, the larger χ² and the smaller the p value."
+      ]},
+      {"h": "3. Expected values and df", "points": [
+        "For each cell, **E = (row total × column total) / grand total**.",
+        "**Degrees of freedom = (rows − 1) × (columns − 1)**, so a 2 × 2 table has 1 df.",
+        "The calculated χ² is compared with the critical value for that df; for 1 df the critical value at p = 0.05 is 3.84."
+      ]},
+      {"h": "4. Example and limitations", "points": [
+        "50 patients per group: PONV in 30 with technique A and 20 with technique B (50 overall). Expected PONV = 25 in each group, and expected no PONV = 25 in each group.",
+        "χ² = (30−25)²/25 + (20−25)²/25 + (20−25)²/25 + (30−25)²/25 = 1 + 1 + 1 + 1 = **4**, which exceeds 3.84, so p < 0.05.",
+        "Limitations: unreliable when expected counts are small (commonly any E < 5), when **Fisher's exact test** is preferred; Yates' correction is sometimes applied to 2 × 2 tables.",
+        "It shows association, not the size of the effect; relative risk or odds ratio with confidence intervals should also be reported. Paired data need McNemar's test."
+      ]}
+    ],
+    "followup": "If the same patients received both techniques on separate occasions, why would the chi-squared test be inappropriate, and what would you use instead?"
+  }
+]

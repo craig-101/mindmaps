@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the body fluid compartments of a 70 kg man and show where 1 litre of different IV fluids ends up.",
+    "questions": [
+      "Draw the compartments with their volumes and the barriers between them.",
+      "How does the composition of each compartment differ?",
+      "Show where 1 litre of 5% glucose, 0.9% saline or Hartmann's, and 5% albumin distribute, and explain why.",
+      "How much 5% glucose would be needed to expand the plasma volume by about 250 ml, and what are the clinical implications?"
+    ],
+    "answer": [
+      {"h": "1. Compartments", "points": [
+        "**Total body water ≈ 60% of body weight ≈ 42 L** in a 70 kg man.",
+        "**Intracellular fluid ≈ 28 L (two-thirds of TBW, 40% body weight)**, separated from the ECF by the **cell membrane**.",
+        "**Extracellular fluid ≈ 14 L (one-third)**: **interstitial ≈ 10.5 L** and **plasma ≈ 3.5 L**, separated by the **capillary wall**.",
+        "Transcellular fluid (CSF, pleural, GI) is about 1 L; blood volume is about 70 ml/kg (≈ 5 L), plasma plus red cells."
+      ]},
+      {"h": "2. Composition", "points": [
+        "ICF is **high in K⁺ (≈ 150 mmol/L) and low in Na⁺ (≈ 10 mmol/L)**, maintained by the Na⁺/K⁺-ATPase, with high protein.",
+        "ECF is **high in Na⁺ (≈ 140 mmol/L) and Cl⁻**, with K⁺ about 4 mmol/L.",
+        "Plasma and interstitial fluid have similar electrolytes; the main difference is **protein**, about 70 g/L in plasma but low in the interstitium, because the capillary wall restricts protein.",
+        "Water moves freely across cell membranes, so osmolality is the same in all compartments."
+      ]},
+      {"h": "3. Where 1 litre goes", "points": [
+        "**5% glucose**: the glucose is metabolised, leaving free water that distributes through **total body water** in proportion: about **667 ml ICF, 250 ml interstitial, 83 ml plasma**.",
+        "**0.9% saline or Hartmann's**: Na⁺ stays extracellular, so the fluid distributes through the **ECF**: about **750 ml interstitial and 250 ml plasma**.",
+        "**Colloid (5% albumin)**: large molecules are retained by the capillary wall, so it **largely stays intravascular**, if the endothelium is intact.",
+        "In inflammation or sepsis the glycocalyx and endothelium leak, and colloid escapes too."
+      ]},
+      {"h": "4. Worked example and implications", "points": [
+        "Each litre of 5% glucose leaves about 83 ml in the plasma, so about **3 litres** would be needed to expand plasma by 250 ml.",
+        "5% glucose is therefore **useless for resuscitation** and risks hyponatraemia, particularly with ADH secretion after surgery.",
+        "Crystalloid resuscitation needs several times the volume lost, and the excess expands the interstitium, causing oedema.",
+        "Choose fluids by the compartment you are trying to replace: free water deficit versus ECF loss versus blood loss."
+      ]}
+    ],
+    "followup": "Using the Starling equation, explain why giving large volumes of crystalloid causes tissue oedema."
+  }
+]

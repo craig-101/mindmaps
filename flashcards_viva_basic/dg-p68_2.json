@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how ventilation, perfusion and the V/Q ratio change from the top to the bottom of the upright lung.",
+    "questions": [
+      "Draw the graph, labelling the axes and the three lines.",
+      "Why do ventilation and perfusion both increase down the lung, and why does perfusion increase more?",
+      "What are the effects of this on gas exchange at the apex and the base?",
+      "How do anaesthesia and posture alter V/Q matching?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "**x-axis: position in the lung, by rib number from top to bottom; y-axis: V/Q ratio**, with ventilation and perfusion shown as relative values on the same plot.",
+        "**Perfusion** (blue) is a steep line, rising from low at the apex to high at the base.",
+        "**Ventilation** (red) also rises towards the base, but **less steeply**.",
+        "The **V/Q ratio** (black curve) falls from about **3 at the apex** to about 0.5 at the base, crossing **1** where the two lines meet, about a third of the way down (around the third rib)."
+      ]},
+      {"h": "2. Why they change", "points": [
+        "**Perfusion**: blood is heavy, so **gravity** creates a hydrostatic pressure gradient down the low-pressure pulmonary circulation; vessels at the base are more distended and some at the apex may barely be perfused (**West zones**).",
+        "**Ventilation**: the weight of the lung makes intrapleural pressure **less negative at the base**; basal alveoli are smaller and sit on a **steeper part of the compliance curve**, so they expand more with each breath.",
+        "Apical alveoli are already well expanded, on the **flat** part of the compliance curve, so they ventilate less.",
+        "The density of blood is far greater than that of air-filled lung, so the gravitational gradient affects **perfusion more than ventilation**, which is why the V/Q ratio falls down the lung."
+      ]},
+      {"h": "3. Effects on gas exchange", "points": [
+        "At the **apex** (high V/Q), alveolar gas is closer to inspired gas: **high PAO₂ and low PACO₂**; it behaves partly like dead space.",
+        "At the **base** (low V/Q), alveolar gas is closer to mixed venous gas: **lower PAO₂ and higher PACO₂**; it behaves partly like shunt.",
+        "More blood flows through the base, so the low-V/Q regions have a bigger effect on the mixed arterial blood.",
+        "Because of the shape of the O₂ dissociation curve, high-V/Q units cannot make up for low-V/Q units, so V/Q mismatch causes a normal **alveolar–arterial O₂ gradient** and is a common cause of hypoxaemia."
+      ]},
+      {"h": "4. Anaesthesia and posture", "points": [
+        "Lying **supine** reduces the vertical height of the lung, so the gradients are smaller, but **FRC falls**.",
+        "Under general anaesthesia FRC falls further and dependent areas develop **atelectasis**, causing shunt; positive pressure ventilation sends more gas to non-dependent lung while perfusion stays dependent, worsening mismatch.",
+        "In the **lateral position** with one-lung ventilation, the dependent lung gets most of the blood; hypoxic pulmonary vasoconstriction helps redirect flow away from the collapsed lung.",
+        "PEEP, recruitment and avoiding excessive FiO₂ (absorption atelectasis) help maintain V/Q matching."
+      ]}
+    ],
+    "followup": "Why does tuberculosis classically affect the lung apex?"
+  }
+]

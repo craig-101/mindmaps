@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A trial reports that a new antiemetic reduces PONV from 20% to 15%. The examiner asks you how you would express the size of this benefit.",
+    "questions": [
+      "Define the control and experimental event rates, absolute risk reduction and relative risk reduction.",
+      "What is the number needed to treat and how is it calculated?",
+      "Calculate ARR, RRR and NNT for this trial.",
+      "Why might a drug company prefer to quote the relative risk reduction?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**CER** is the proportion of the control group who have the outcome; **EER** is the proportion of the treated group.",
+        "**ARR = CER − EER**: the actual difference in event rates.",
+        "**RRR = ARR/CER**: the reduction expressed as a proportion of the baseline risk.",
+        "Relative risk (RR) = EER/CER, so RRR = 1 − RR."
+      ]},
+      {"h": "2. Number needed to treat", "points": [
+        "NNT is the **number of patients who must be treated for one extra patient to benefit** compared with control.",
+        "**NNT = 1/ARR** (with ARR as a decimal), rounded up to the next whole number.",
+        "Lower NNT means a more effective treatment; the ideal is 1.",
+        "The equivalent for harm is the **number needed to harm (NNH)** = 1/absolute risk increase."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "CER = 0.20 and EER = 0.15.",
+        "ARR = 0.20 − 0.15 = **0.05 (5%)**.",
+        "RRR = 0.05/0.20 = **0.25 (25%)**.",
+        "NNT = 1/0.05 = **20**: 20 patients must receive the drug to prevent one episode of PONV."
+      ]},
+      {"h": "4. Relative versus absolute", "points": [
+        "RRR stays constant across risk groups, so it **sounds impressive even when baseline risk is low**.",
+        "ARR and NNT depend on baseline risk: the same 25% RRR in a population with 4% baseline risk gives ARR 1% and NNT 100.",
+        "So absolute measures are more useful clinically for deciding whether treatment is worthwhile, weighing cost and side effects.",
+        "Good practice is to report both, with confidence intervals."
+      ]}
+    ],
+    "followup": "How would the NNT for this antiemetic change in a high-risk patient with a baseline PONV risk of 60%, assuming the same relative risk reduction?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the classical clotting cascade.",
+    "questions": [
+      "Draw the classical cascade, showing the intrinsic, extrinsic and final common pathways.",
+      "What roles do calcium and the cofactors play?",
+      "Which laboratory tests assess each pathway, and where do common anticoagulants act?",
+      "What are the limitations of the classical model, and how does the cell-based model differ?"
+    ],
+    "answer": [
+      {"h": "1. The cascade", "points": [
+        "**Intrinsic pathway**: pre-kallikrein → kallikrein, which activates **XII → XIIa**; XIIa activates **XI → XIa**; XIa activates **IX → IXa**.",
+        "**Extrinsic pathway**: **tissue factor (TF)** binds and activates **VII → VIIa**; TF–VIIa activates X.",
+        "Both converge on **X → Xa**; IXa (with cofactor VIIIa) also activates X.",
+        "**Final common pathway**: Xa (with cofactor Va) converts **prothrombin (II) → thrombin (IIa)**; thrombin converts **fibrinogen → fibrin**, and activates **XIII → XIIIa**, which cross-links fibrin into **stable fibrin**."
+      ]},
+      {"h": "2. Calcium and cofactors", "points": [
+        "**Ca²⁺** is required at several steps (activation of XI, IX, X and II, and XIII), bridging the vitamin K-dependent factors to negatively charged phospholipid surfaces.",
+        "This is why **citrate or EDTA**, which chelate calcium, prevent clotting in blood sample tubes.",
+        "**VIIIa** is the cofactor for IXa (tenase complex) and **Va** the cofactor for Xa (prothrombinase complex); they markedly accelerate the reactions.",
+        "Factors II, VII, IX and X require **vitamin K** for γ-carboxylation to bind calcium."
+      ]},
+      {"h": "3. Tests and drugs", "points": [
+        "**PT** tests the extrinsic and common pathways (VII, X, V, II, fibrinogen); expressed as INR for warfarin monitoring.",
+        "**APTT** tests the intrinsic and common pathways (XII, XI, IX, VIII, X, V, II, fibrinogen); used for unfractionated heparin.",
+        "**Warfarin** blocks vitamin K-dependent factor synthesis; **heparin** potentiates antithrombin (inhibiting IIa and Xa); LMWH acts mainly on Xa.",
+        "Direct oral anticoagulants inhibit **Xa** (e.g. rivaroxaban, apixaban) or **thrombin** directly (dabigatran)."
+      ]},
+      {"h": "4. Limitations and cell-based model", "points": [
+        "The classical model explains laboratory tests but not bleeding in vivo: **factor XII deficiency does not cause bleeding**, whereas VIII or IX deficiency (haemophilia) does.",
+        "The **cell-based model** describes initiation, amplification and propagation on cell surfaces.",
+        "**Initiation**: TF–VIIa on TF-bearing cells generates small amounts of thrombin; **amplification**: this thrombin activates platelets and V, VIII and XI.",
+        "**Propagation**: tenase and prothrombinase on activated platelets produce a **thrombin burst**, forming stable fibrin; this explains why the intrinsic tenase (VIII/IX) is essential."
+      ]}
+    ],
+    "followup": "How does a viscoelastic test such as TEG or ROTEM give information that PT and APTT cannot?"
+  }
+]

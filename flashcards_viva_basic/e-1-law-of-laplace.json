@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to state the law of Laplace and use it to explain some physiological and pathological situations.",
+    "questions": [
+      "State the law of Laplace for a sphere and for a cylinder, defining the terms.",
+      "Use it to explain why surfactant is needed in the alveoli.",
+      "How does it explain the behaviour of a dilated heart?",
+      "Why does an aneurysm tend to expand and rupture?"
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "Laplace's law relates the pressure difference across the wall of a hollow structure to its **wall tension and radius**.",
+        "**Sphere: P = 2T/r**; **cylinder: P = T/r**, where P is the transmural pressure, T the wall tension and r the radius.",
+        "A sphere has curvature in two planes, so the tension contributes twice; a cylinder is curved in only one plane.",
+        "Rearranged, **T = Pr/2 (sphere)** or **T = Pr (cylinder)**: for a given pressure, a larger radius needs more wall tension. For thick-walled structures, wall stress = Pr/2h, where h is wall thickness."
+      ]},
+      {"h": "2. Alveoli and surfactant", "points": [
+        "If surface tension were constant, the pressure needed to keep an alveolus open would be **higher in a small alveolus** (P = 2T/r).",
+        "Small alveoli would therefore empty into larger ones and collapse, causing instability and atelectasis.",
+        "**Surfactant** (mainly dipalmitoyl phosphatidylcholine, from type II pneumocytes) lowers surface tension, and lowers it more as the alveolus shrinks because the molecules become more concentrated.",
+        "This keeps alveoli of different sizes stable, increases compliance and reduces the tendency to transudate fluid; lack of surfactant underlies neonatal respiratory distress syndrome."
+      ]},
+      {"h": "3. The dilated ventricle", "points": [
+        "Treating the ventricle as a sphere, **wall tension T = Pr/2**: a dilated ventricle must generate more wall tension to produce the same intraventricular pressure.",
+        "Greater wall tension means **higher myocardial oxygen demand**, so the failing dilated heart is energetically inefficient.",
+        "Ventricular hypertrophy increases wall thickness, which reduces wall stress (Pr/2h) as a compensation for pressure load.",
+        "This is part of the rationale for reducing preload and afterload in heart failure."
+      ]},
+      {"h": "4. Aneurysms", "points": [
+        "An aneurysm is a vessel (approximately a cylinder) with an increased radius, so **wall tension T = Pr rises for the same blood pressure**.",
+        "Higher tension stretches the wall further, which increases r further: a **vicious cycle** of expansion.",
+        "This explains why rupture risk rises with aneurysm diameter and why hypertension is controlled.",
+        "Clinically, avoiding surges in blood pressure (for example at laryngoscopy) is important in patients with known aneurysms."
+      ]}
+    ],
+    "followup": "Why do capillaries, despite having very thin walls, not burst at normal capillary pressures?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a schematic of the Tec 6 desflurane vaporiser and explain why desflurane needs a different design from sevoflurane.",
+    "questions": [
+      "Why can desflurane not be used in a standard variable-bypass vaporiser?",
+      "Draw the Tec 6 schematic and label its main components.",
+      "Explain how it keeps the output concentration constant as fresh gas flow changes.",
+      "What are the important clinical and safety points, including use at altitude?"
+    ],
+    "answer": [
+      {"h": "1. Why desflurane is different", "points": [
+        "Desflurane has a **saturated vapour pressure of about 89 kPa at 20 °C** and a **boiling point of 22.8 °C**, close to room temperature.",
+        "In a variable-bypass vaporiser, small changes in room temperature would cause **large, unpredictable changes in output**, and it could boil in the vaporising chamber.",
+        "Its **low potency (MAC about 6%)** means concentrations up to 18% are needed, requiring large amounts of vaporisation and therefore much heat (latent heat), which would cause marked cooling.",
+        "So it is handled as a **heated, pressurised gas** that is metered into the fresh gas."
+      ]},
+      {"h": "2. The schematic", "points": [
+        "A **desflurane sump** electrically **heated to 39 °C**, so the vapour is at about **2 atm (about 194 kPa)**, independent of room temperature; this requires mains power.",
+        "Vapour leaves through a **shut-off valve** and a **pressure-regulating valve**, then a variable restrictor, the **concentration control dial (R2)**.",
+        "Fresh gas passes through a separate circuit containing a **fixed restrictor (R1)**; the vapour joins the fresh gas downstream on its way to the common gas outlet.",
+        "A **differential pressure transducer** senses the pressure in the fresh gas circuit (before R1) and in the vapour circuit, and controls the pressure-regulating valve."
+      ]},
+      {"h": "3. How output stays constant", "points": [
+        "The fixed restrictor R1 creates a **back-pressure proportional to fresh gas flow**.",
+        "The transducer adjusts the pressure-regulating valve so that the **vapour pressure upstream of R2 matches the fresh gas back-pressure**.",
+        "So when fresh gas flow increases, vapour pressure and therefore **vapour flow rise in proportion**, giving a constant percentage.",
+        "The dial (R2) sets the resistance to vapour flow and therefore the ratio of vapour flow to fresh gas flow, i.e. the delivered concentration."
+      ]},
+      {"h": "4. Clinical and safety points", "points": [
+        "It delivers a **constant volume percentage, not a constant partial pressure**; anaesthetic effect depends on partial pressure, so at altitude the dial must be **turned up**: required setting = desired % × 101 / ambient pressure (kPa). E.g. for 6% at 75 kPa ambient: 6 × 101/75 ≈ **8%**.",
+        "This contrasts with variable-bypass vaporisers, which deliver approximately constant partial pressure at altitude.",
+        "**Alarms** warn of loss of power, tilt and low liquid level; a warm-up period is needed after switching on.",
+        "Filled with a **keyed bottle adaptor (Saf-T-Fill)** to prevent filling with the wrong agent or spillage of this highly volatile liquid."
+      ]}
+    ],
+    "followup": "What would happen if the Tec 6 vaporiser were accidentally filled with sevoflurane, or desflurane were placed in a sevoflurane vaporiser?"
+  }
+]

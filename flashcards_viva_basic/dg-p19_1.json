@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the steroid nucleus and relate it to cholesterol and to drugs you use in anaesthesia.",
+    "questions": [
+      "Draw the steroid nucleus and label its rings and carbon numbering.",
+      "How does cholesterol differ from the basic nucleus?",
+      "How are steroid hormones made from cholesterol?",
+      "Which anaesthetic drugs are based on the steroid nucleus, and why does the structure matter?"
+    ],
+    "answer": [
+      {"h": "1. The steroid nucleus", "points": [
+        "Four fused rings: three six-membered rings **A, B and C** and one five-membered ring **D** (a cyclopentanoperhydrophenanthrene structure).",
+        "Carbons are numbered 1–17 around the rings, starting in ring A, with C10 and C13 at the ring junctions carrying angular methyl groups numbered **C19 and C18**.",
+        "Drawn with the methyl groups this gives a **19-carbon** skeleton."
+      ]},
+      {"h": "2. Cholesterol", "points": [
+        "Cholesterol is a **27-carbon** molecule built on the steroid nucleus.",
+        "It has a **hydroxyl group at C3** (ring A), a **double bond between C5 and C6** (ring B), and a branched **8-carbon side chain at C17** (ring D).",
+        "The OH group makes one end slightly polar while the rest is very lipophilic, which is why cholesterol sits within cell membranes and modulates their fluidity."
+      ]},
+      {"h": "3. Steroid hormone synthesis", "points": [
+        "The rate-limiting step is **cleavage of the side chain** to form pregnenolone (21C) in the mitochondria, stimulated by ACTH in the adrenal cortex.",
+        "Pregnenolone is converted to **progestogens and corticosteroids (21C)**, **androgens (19C)** and **oestrogens (18C, aromatic ring A)**.",
+        "Different enzymes in the adrenal zones and gonads determine which hormones are produced."
+      ]},
+      {"h": "4. Anaesthetic relevance", "points": [
+        "**Aminosteroid neuromuscular blockers**: pancuronium, vecuronium and rocuronium have a steroid nucleus carrying quaternary ammonium groups that mimic acetylcholine.",
+        "The rigid steroid nucleus holds the charged nitrogens at a fixed distance, helping binding to the nicotinic receptor.",
+        "**Sugammadex** encapsulates the steroid nucleus of rocuronium (and vecuronium), so it does not reverse benzylisoquinoliniums.",
+        "Corticosteroids (hydrocortisone, dexamethasone) and the steroid anaesthetic agents (e.g. historical alfaxalone/alfadolone) share the nucleus."
+      ]}
+    ],
+    "followup": "Why is etomidate relevant to steroid synthesis, and which enzyme does it inhibit?"
+  }
+]

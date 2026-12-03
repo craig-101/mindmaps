@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the relationship between cerebral blood flow and arterial oxygen tension.",
+    "questions": [
+      "Draw the graph of cerebral blood flow against PaO₂, labelling axes and units.",
+      "Describe the shape of the curve and the key threshold.",
+      "Explain the mechanism of the response to hypoxia.",
+      "How does this compare with the effect of PaCO₂, and what is the clinical relevance?"
+    ],
+    "answer": [
+      {"h": "1. Axes and shape", "points": [
+        "**x-axis: PaO₂ (kPa)**, from 0 to about 25; **y-axis: CBF (ml/100 g/min)**, from 0 to 100.",
+        "Draw a **flat line at about 50 ml/100 g/min** across the normal and high PaO₂ range.",
+        "Below about **8 kPa** the curve turns sharply upwards, with CBF rising steeply as PaO₂ falls further (roughly doubling by around 5 kPa on this sketch)."
+      ]},
+      {"h": "2. Interpretation", "points": [
+        "Normal global CBF is about **50 ml/100 g/min** (around 15% of cardiac output).",
+        "Above about 8 kPa, oxygen content is well maintained because haemoglobin is still highly saturated, so **PaO₂ has little effect on CBF**.",
+        "8 kPa corresponds roughly to the shoulder of the oxyhaemoglobin dissociation curve; below it saturation and oxygen content fall quickly, so flow must rise to maintain oxygen delivery.",
+        "Hyperoxia causes at most a slight reduction in CBF."
+      ]},
+      {"h": "3. Mechanism", "points": [
+        "Hypoxia causes **cerebral arteriolar vasodilation**.",
+        "Mediators include adenosine, nitric oxide, opening of ATP-sensitive K⁺ channels in vascular smooth muscle, and local lactic acidosis.",
+        "This is a protective response to keep oxygen delivery matched to the brain's high, constant metabolic demand."
+      ]},
+      {"h": "4. Comparison and relevance", "points": [
+        "By contrast, CBF varies **almost linearly with PaCO₂** across the physiological range (about 3–10 kPa), so CO₂ is the more powerful moment-to-moment regulator.",
+        "Hypoxic vasodilation increases cerebral blood volume and so **intracranial pressure**; in head injury, hypoxia must be avoided to prevent secondary brain injury and raised ICP.",
+        "Target PaO₂ above about 13 kPa in brain-injured patients to keep well away from the steep part of the curve."
+      ]}
+    ],
+    "followup": "Draw on the same axes how cerebral blood flow varies with PaCO₂, and explain why hyperventilation is only a temporary measure for raised ICP."
+  }
+]

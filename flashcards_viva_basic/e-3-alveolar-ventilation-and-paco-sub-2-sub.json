@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient breathing spontaneously in recovery after an opioid has a respiratory rate of 6 breaths/min. The examiner asks you to explain what determines their PaCO₂.",
+    "questions": [
+      "What is the relationship between alveolar ventilation and PaCO₂?",
+      "Define alveolar ventilation and calculate it for a typical adult.",
+      "Why is the relationship a rectangular hyperbola, and what are its consequences?",
+      "Apply this to the patient: what happens to PaCO₂ if alveolar ventilation halves, and what else changes?"
+    ],
+    "answer": [
+      {"h": "1. The relationship", "points": [
+        "**PaCO₂ is proportional to CO₂ production divided by alveolar ventilation**: PaCO₂ ∝ V̇CO₂/V̇A.",
+        "With a constant correction factor it becomes the alveolar ventilation equation: PaCO₂ = (V̇CO₂ × 0.863)/V̇A, with PaCO₂ in mmHg, V̇CO₂ in ml/min (STPD) and V̇A in L/min (BTPS).",
+        "Because CO₂ in inspired gas is normally zero, all CO₂ in the alveoli comes from metabolism, and its concentration is set by how fast it is washed out.",
+        "CO₂ is very diffusible, so arterial and alveolar PCO₂ are normally almost the same."
+      ]},
+      {"h": "2. Alveolar ventilation", "points": [
+        "**V̇A = (tidal volume − dead space) × respiratory rate**: the fresh gas that actually reaches gas-exchanging alveoli each minute.",
+        "Typical adult: (500 − 150 ml) × 12/min = 4.2 L/min.",
+        "With V̇CO₂ of 200 ml/min: PaCO₂ = (200 × 0.863)/4.2 ≈ 41 mmHg (about 5.5 kPa), a normal value.",
+        "Shallow breathing raises the dead space fraction, so minute volume can look adequate while alveolar ventilation is poor."
+      ]},
+      {"h": "3. Shape of the curve", "points": [
+        "Plotting PaCO₂ against V̇A for a fixed V̇CO₂ gives a **rectangular hyperbola**.",
+        "At low ventilation the curve is steep: a small further fall in V̇A causes a large rise in PaCO₂.",
+        "At high ventilation it flattens: extra ventilation lowers PaCO₂ only a little.",
+        "Increased CO₂ production (fever, sepsis, malignant hyperthermia) shifts the whole curve upwards."
+      ]},
+      {"h": "4. Applying it", "points": [
+        "**Halving alveolar ventilation doubles PaCO₂**: about 5.3 kPa rises to about 10.6 kPa once a new steady state is reached.",
+        "From the alveolar gas equation, the rise in PACO₂ displaces oxygen, so PAO₂ and SpO₂ fall if breathing air; supplemental oxygen masks this.",
+        "The rise causes respiratory acidosis, and the patient may become drowsy, worsening hypoventilation.",
+        "Management: stimulate, airway support, consider naloxone, and do not rely on SpO₂ alone when on oxygen."
+      ]}
+    ],
+    "followup": "Why does PaCO₂ rise only slowly over several minutes after apnoea, rather than immediately reaching its new value?"
+  }
+]

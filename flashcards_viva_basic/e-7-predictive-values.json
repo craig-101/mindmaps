@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a 2 × 2 table for a new preoperative screening test and asks you how you would judge how useful a positive or negative result is for an individual patient.",
+    "questions": [
+      "Draw a 2 × 2 table and define positive and negative predictive values.",
+      "How do predictive values differ from sensitivity and specificity?",
+      "Work through an example showing the effect of prevalence.",
+      "What is the clinical relevance of this when applying screening tests?"
+    ],
+    "answer": [
+      {"h": "1. The table and definitions", "points": [
+        "Columns: disease present / absent. Rows: test positive / negative. Cells: true positives (TP), false positives (FP), false negatives (FN), true negatives (TN).",
+        "**PPV = TP / (TP + FP)**: the probability that a patient with a positive test actually has the disease.",
+        "**NPV = TN / (TN + FN)**: the probability that a patient with a negative test is truly disease-free.",
+        "Predictive values are read **across the rows** (by test result)."
+      ]},
+      {"h": "2. Versus sensitivity and specificity", "points": [
+        "Sensitivity = TP / (TP + FN) and specificity = TN / (TN + FP) are read **down the columns** (by disease status).",
+        "Sensitivity and specificity are properties of the test itself and **do not change with prevalence**.",
+        "**Predictive values depend on prevalence** in the population tested.",
+        "Predictive values answer the clinician's question: \"given this result, what is the chance my patient has the disease?\""
+      ]},
+      {"h": "3. Worked example", "points": [
+        "Test with 90% sensitivity and 90% specificity, 1000 patients, prevalence 10%: 100 diseased (TP 90, FN 10), 900 healthy (TN 810, FP 90).",
+        "PPV = 90 / (90 + 90) = **50%**; NPV = 810 / (810 + 10) ≈ **99%**.",
+        "Same test, prevalence 50%: 500 diseased (TP 450, FN 50), 500 healthy (TN 450, FP 50) → PPV = 450 / 500 = **90%**, NPV = 450 / 500 = 90%.",
+        "As prevalence rises, PPV rises and NPV falls."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Screening a **low-prevalence** population produces many false positives, so even a good test has a poor PPV.",
+        "Tests are therefore most useful when targeted at patients with a reasonable pre-test probability.",
+        "In low-prevalence settings a negative result is reassuring (high NPV), which is useful for ruling disease out.",
+        "Predictive values from a published study cannot be transferred directly to a population with a different prevalence."
+      ]}
+    ],
+    "followup": "What are likelihood ratios, and why are they more transferable between populations than predictive values?"
+  }
+]

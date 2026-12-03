@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the plasma concentration against time after an intravenous bolus of a drug such as propofol, and to explain it using a two-compartment model.",
+    "questions": [
+      "Draw the model and the curve. What equation describes it?",
+      "Define the terms in the equation.",
+      "How do you find α and β from the curve?",
+      "What is the clinical relevance of the two phases?"
+    ],
+    "answer": [
+      {"h": "1. The model and the curve", "points": [
+        "A **central compartment** (plasma and well-perfused organs) receives the drug and eliminates it; it exchanges drug with a **peripheral compartment** (less well-perfused tissues).",
+        "Plotted on a linear scale, the concentration falls steeply at first and then more slowly.",
+        "On a **semi-log plot** (log concentration against time) the curve shows two straight-line parts: a steep early phase and a shallower late phase.",
+        "The curve is described by the sum of two exponentials: **C = Ae^−αt + Be^−βt**."
+      ]},
+      {"h": "2. The terms", "points": [
+        "**α** is the rate constant of the fast, **distribution** phase, as drug moves from the central to the peripheral compartment.",
+        "**β** is the rate constant of the slow, **elimination** phase, once distribution is near equilibrium.",
+        "**A** and **B** are the intercepts on the concentration axis of the two straight-line parts when extrapolated back to time zero.",
+        "The rate constants have units of 1/time; the half-life of each phase is 0.693 ÷ rate constant."
+      ]},
+      {"h": "3. Finding α and β", "points": [
+        "On the semi-log plot, the **terminal straight line** has a slope of −β (allowing for the log base); extrapolating it back to the y-axis gives B.",
+        "Subtracting this line from the early data points leaves a residual line (**method of residuals**, or curve stripping).",
+        "The slope of the residual line gives −α and its intercept gives A.",
+        "Example: if β = 0.1 per hour, the elimination half-life is 0.693 ÷ 0.1 = **6.93 hours**."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "After a single bolus of propofol or thiopental, **waking is due to redistribution** (the α phase) away from the brain, not to elimination.",
+        "Repeated doses or infusions fill the peripheral compartment, so the drug returns to plasma when the infusion stops and recovery is slower: this is the idea behind the **context-sensitive half-time**.",
+        "Many drugs fit a **three-compartment** model better, with a rapid and a slow peripheral compartment; this is used in target-controlled infusion models.",
+        "Loading doses and infusion rates depend on the volumes and rate constants of the compartments."
+      ]}
+    ],
+    "followup": "Why can the context-sensitive half-time of a drug be very different from its elimination half-life?"
+  }
+]

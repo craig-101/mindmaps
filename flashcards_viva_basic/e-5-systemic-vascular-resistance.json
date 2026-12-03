@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on ICU with septic shock has a cardiac output monitor in place. The examiner asks how systemic vascular resistance is derived and what it tells you.",
+    "questions": [
+      "State the equation for systemic vascular resistance and its units.",
+      "Where does the equation come from, and what is the factor of 80?",
+      "Calculate SVR for MAP 85 mmHg, CVP 5 mmHg and cardiac output 6.4 L/min. What is normal?",
+      "What determines SVR physiologically, and how does it change in sepsis and cardiogenic shock?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**SVR = (MAP − CVP) × 80 / CO**.",
+        "MAP and CVP in mmHg, cardiac output in L/min.",
+        "Units are **dyn·s·cm⁻⁵**; normal is about **800–1200 dyn·s·cm⁻⁵**.",
+        "SVR is a **derived (calculated)** value, not directly measured."
+      ]},
+      {"h": "2. Origin and the factor of 80", "points": [
+        "It is the circulatory equivalent of **Ohm's law**: resistance = pressure difference / flow (R = V/I).",
+        "The driving pressure across the systemic circulation is from the aorta (MAP) to the right atrium (CVP).",
+        "(MAP − CVP)/CO gives resistance in **Wood units** (mmHg·min/L).",
+        "Multiplying by about **80** converts Wood units into dyn·s·cm⁻⁵ (1 mmHg ≈ 1333 dyn/cm², 1 L/min ≈ 16.7 cm³/s; 1333/16.7 ≈ 80)."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "SVR = (85 − 5) × 80 / 6.4 = 80 × 80 / 6.4 = 6400 / 6.4 = **1000 dyn·s·cm⁻⁵**, within the normal range.",
+        "Indexing to body surface area (using cardiac index) gives the **SVR index**, allowing comparison between patients of different sizes.",
+        "Because it is derived from CO, any error in measuring cardiac output is carried directly into SVR."
+      ]},
+      {"h": "4. Physiology and clinical change", "points": [
+        "SVR is mainly determined by the **radius of the arterioles** (Poiseuille: resistance ∝ 1/r⁴), plus blood viscosity and vessel length.",
+        "Arteriolar tone is controlled by sympathetic activity, circulating hormones (angiotensin II, vasopressin, catecholamines) and local metabolites.",
+        "**Septic (distributive) shock**: vasodilatation gives a **low SVR** with a normal or high CO, e.g. MAP 60, CVP 10, CO 8 → (50 × 80)/8 = 500 dyn·s·cm⁻⁵; this guides vasopressors such as noradrenaline.",
+        "**Cardiogenic or hypovolaemic shock**: CO falls and compensatory vasoconstriction gives a **high SVR**."
+      ]}
+    ],
+    "followup": "Why is the Ohm's law model an oversimplification when applied to the circulation?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structure of morphine and show how codeine, diamorphine and morphine-6-glucuronide differ from it.",
+    "questions": [
+      "Draw the basic morphine structure and describe its key features.",
+      "Mark the two positions that are substituted, and show the groups for morphine, codeine, diamorphine and morphine-6-glucuronide.",
+      "How do these substitutions change the pharmacology of each drug?",
+      "What is the clinical relevance of these differences?"
+    ],
+    "answer": [
+      {"h": "1. The structure", "points": [
+        "Morphine is a **phenanthrene alkaloid**: a rigid fused ring system including an aromatic (benzene) ring, an oxygen bridge and a double bond in the lower ring.",
+        "It has a **tertiary amine (N–CH₃)**, which is important for opioid receptor binding and makes morphine a weak base.",
+        "There are **two hydroxyl groups**: a phenolic –OH at position 3 (R1 on the aromatic ring) and an alcoholic –OH at position 6 (R2)."
+      ]},
+      {"h": "2. Substitutions", "points": [
+        "**Morphine**: R1 = H, R2 = H (free 3- and 6-hydroxyls).",
+        "**Codeine**: R1 = CH₃ (3-methylmorphine), R2 = H.",
+        "**Diamorphine**: R1 and R2 = acetyl (CH₃CO), i.e. 3,6-diacetylmorphine.",
+        "**Morphine-6-glucuronide**: R1 = H, R2 = glucuronic acid."
+      ]},
+      {"h": "3. Pharmacological consequences", "points": [
+        "**Diamorphine**: the two acetyl groups make it **much more lipid-soluble**, so it crosses the blood–brain barrier faster; it is a prodrug, rapidly deacetylated to 6-monoacetylmorphine and morphine.",
+        "**Codeine**: methylation of the phenolic –OH greatly reduces µ-receptor affinity; its analgesia depends largely on O-demethylation to morphine by **CYP2D6**, which converts only a small fraction.",
+        "**M6G**: although glucuronidation usually inactivates drugs, M6G is an **active µ agonist**, more potent than morphine, and is renally excreted.",
+        "The other main metabolite, morphine-3-glucuronide, has no analgesic activity."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Codeine is unpredictable: **poor metabolisers** get little analgesia and **ultra-rapid metabolisers** risk morphine toxicity, so it is avoided in children after tonsillectomy and in breastfeeding.",
+        "Diamorphine's lipid solubility gives faster onset and makes it useful intrathecally and in smaller volumes subcutaneously.",
+        "**M6G accumulates in renal failure**, causing prolonged sedation and respiratory depression, so morphine is used with caution or avoided.",
+        "Replacing the N-methyl with an allyl group gives antagonist properties, as in naloxone."
+      ]}
+    ],
+    "followup": "Why does intrathecal diamorphine spread less rostrally than intrathecal morphine?"
+  }
+]

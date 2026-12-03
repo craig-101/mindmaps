@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about Fick's law of diffusion and how it explains what happens when nitrous oxide is switched off at the end of an anaesthetic.",
+    "questions": [
+      "State Fick's law of diffusion.",
+      "Define each of the terms and explain why each one affects the rate of diffusion.",
+      "How does Fick's law explain diffusion hypoxia and the second gas effect?",
+      "Which factors in the lung alter diffusion clinically?"
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "Fick's law states that the **rate of diffusion of a gas across a membrane is proportional to the membrane area and the partial pressure gradient, and inversely proportional to membrane thickness**.",
+        "Written fully: V̇gas ∝ A × (P₁ − P₂) × solubility / (T × √MW).",
+        "The solubility/√MW term is the **diffusion coefficient** of the gas, combining Henry's law (solubility) with Graham's law (lighter molecules diffuse faster)."
+      ]},
+      {"h": "2. The terms", "points": [
+        "**A = area**: a larger surface offers more pathways for molecules to cross (the alveolar surface is very large).",
+        "**P₁ − P₂ = partial pressure gradient**: diffusion is net movement down a gradient, so the bigger the difference the faster the flux.",
+        "**T = thickness**: the further a molecule has to travel the slower net transfer occurs (the alveolar–capillary barrier is very thin).",
+        "**Solubility**: a more soluble gas has more molecules dissolved in the membrane to carry across, which is why CO₂ diffuses about 20 times faster than O₂ despite its higher molecular weight.",
+        "**√MW**: Graham's law; heavier molecules move more slowly."
+      ]},
+      {"h": "3. Diffusion hypoxia and second gas effect", "points": [
+        "**Diffusion hypoxia**: when N₂O is turned off, a large partial pressure gradient drives N₂O from blood into the alveoli; because N₂O is far more soluble than nitrogen, large volumes enter the alveolus and **dilute alveolar O₂ and CO₂**.",
+        "This is greatest in the first few minutes and is prevented by giving **100% oxygen** at the end of anaesthesia.",
+        "**Second gas effect**: at the start of anaesthesia the rapid uptake of a large volume of N₂O concentrates the remaining alveolar gases, so the alveolar concentration of a second agent (e.g. a volatile) and of O₂ rises faster.",
+        "Both effects depend on the large volume transfer of N₂O made possible by its high concentration gradient and solubility relative to nitrogen."
+      ]},
+      {"h": "4. Clinical factors", "points": [
+        "**Reduced area**: pneumonectomy, emphysema, V/Q mismatch.",
+        "**Increased thickness**: pulmonary oedema, interstitial fibrosis.",
+        "**Reduced gradient**: low inspired O₂ (altitude) or alveolar hypoventilation.",
+        "Diffusion capacity is measured clinically with **carbon monoxide (DLCO)** because its uptake is diffusion-limited rather than perfusion-limited."
+      ]}
+    ],
+    "followup": "Why is oxygen uptake in the lung normally perfusion-limited rather than diffusion-limited, and when might this change?"
+  }
+]

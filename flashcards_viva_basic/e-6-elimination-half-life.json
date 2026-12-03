@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the elimination half-life of a drug and how it relates to volume of distribution and clearance.",
+    "questions": [
+      "Define elimination half-life and write the equations linking it to the rate constant, volume of distribution and clearance.",
+      "Where does the number 0.693 come from?",
+      "Why does it take about 4–5 half-lives to reach steady state or to eliminate a drug?",
+      "Give a clinical example where a change in volume of distribution or clearance alters half-life."
+    ],
+    "answer": [
+      {"h": "1. Definition and equations", "points": [
+        "**Elimination half-life is the time taken for the plasma concentration to fall by half** during the elimination phase.",
+        "**t½ = 0.693 / k**, where k is the elimination rate constant (time⁻¹).",
+        "Because k = CL / Vd, **t½ = 0.693 × Vd / CL**.",
+        "This applies to first-order kinetics, where a constant fraction of drug is eliminated per unit time."
+      ]},
+      {"h": "2. Origin of 0.693", "points": [
+        "In first-order kinetics, C = C₀e^(−kt).",
+        "At one half-life, C = C₀/2, so e^(−kt½) = 0.5.",
+        "Taking natural logarithms: kt½ = ln 2 = **0.693**.",
+        "Hence t½ = 0.693 / k."
+      ]},
+      {"h": "3. Four to five half-lives", "points": [
+        "After each half-life, half of the remaining drug is eliminated: 50%, 75%, 87.5%, 93.75%, 96.9% after 1 to 5 half-lives.",
+        "So after 4–5 half-lives **more than 90–95%** of the drug has gone, which is clinically regarded as complete elimination.",
+        "The same arithmetic applies to the approach to steady state during a constant infusion or regular dosing.",
+        "This is why loading doses are used for drugs with long half-lives (e.g. digoxin, amiodarone): steady state would otherwise take too long."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Half-life is a **dependent** variable: it changes if either Vd or CL changes.",
+        "A larger Vd (e.g. lipophilic drugs in obesity, or in the elderly with more body fat) prolongs half-life even if clearance is unchanged.",
+        "Reduced clearance in renal or hepatic failure prolongs half-life and causes accumulation with repeated doses.",
+        "Context-sensitive half-time differs from elimination half-life: after an infusion it depends on duration and redistribution, not just elimination."
+      ]}
+    ],
+    "followup": "What happens to the concept of half-life when a drug follows zero-order kinetics, as with ethanol or high-dose phenytoin?"
+  }
+]

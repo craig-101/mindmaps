@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how closing capacity and FRC change with age, and to explain why older patients desaturate more readily under anaesthesia.",
+    "questions": [
+      "Define closing capacity and functional residual capacity.",
+      "Draw the graph of lung volume against age, showing closing capacity and FRC upright and supine.",
+      "Why does closing capacity rise with age, and what happens when it exceeds FRC?",
+      "What other factors bring closing capacity and FRC closer together, and how do you manage this clinically?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**FRC**: the volume of gas in the lungs at the end of a normal tidal expiration, where the inward recoil of the lung balances the outward recoil of the chest wall.",
+        "**Closing capacity**: the lung volume at which small airways in the dependent parts of the lung begin to close during expiration.",
+        "Closing capacity = closing volume + residual volume."
+      ]},
+      {"h": "2. The graph", "points": [
+        "x-axis: **age (years)**; y-axis: **lung volume (L)**.",
+        "FRC upright and FRC supine are almost flat lines, with **supine FRC lower** than upright FRC.",
+        "Closing capacity is a steeper rising line that crosses **supine FRC at about 44 years** and **upright FRC at about 66 years**.",
+        "Beyond each crossing point, airway closure occurs during normal tidal breathing in that posture."
+      ]},
+      {"h": "3. Why it matters", "points": [
+        "Closing capacity rises with age because of **loss of lung elastic recoil**, which reduces the radial traction holding small airways open.",
+        "When **CC exceeds FRC**, dependent airways close during tidal breathing.",
+        "Those alveoli remain perfused but poorly ventilated, causing **V/Q mismatch, shunt and a fall in PaO₂**.",
+        "This partly explains the normal decline in PaO₂ with age."
+      ]},
+      {"h": "4. Other factors and management", "points": [
+        "FRC falls by about **0.5–1 L on lying supine** and by a further **~20% under general anaesthesia**.",
+        "CC is also increased in **smokers** and in **obesity**; FRC is reduced by obesity, pregnancy and abdominal distension.",
+        "Management: preoxygenate (ideally head-up), use **PEEP/CPAP** and recruitment manoeuvres to keep the lung above closing capacity, and position head-up after surgery.",
+        "Older and obese patients therefore desaturate faster at induction and are more prone to postoperative hypoxaemia."
+      ]}
+    ],
+    "followup": "How would you measure closing capacity using a single-breath nitrogen washout test?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the fetal circulation and explain how it changes at birth.",
+    "questions": [
+      "Draw the fetal circulation, showing the three shunts and where the best-oxygenated blood goes.",
+      "Why is pulmonary blood flow so low in the fetus?",
+      "What changes happen at birth, and what do the shunts become?",
+      "What is persistent pulmonary hypertension of the newborn, and why does it matter to the anaesthetist?"
+    ],
+    "answer": [
+      {"h": "1. The circulation and its shunts", "points": [
+        "Oxygenated blood leaves the **placenta** in the **umbilical vein** (PO₂ about 4 kPa, SO₂ about 80%) and mostly **bypasses the liver** through the **ductus venosus** to the IVC.",
+        "In the RA, this well-oxygenated IVC stream is directed across the **foramen ovale** to the LA, LV and **aortic arch**, so the **head, brain and arms (pre-ductal)** get the best-oxygenated blood.",
+        "Deoxygenated **SVC** blood passes RA → RV → **pulmonary artery**, and most of it crosses the **ductus arteriosus** into the aorta beyond the arch, so the **descending aorta (post-ductal)** carries blood with lower O₂.",
+        "Blood returns to the placenta via the **umbilical arteries** (from the internal iliacs). The three shunts are the **ductus venosus, foramen ovale and ductus arteriosus**."
+      ]},
+      {"h": "2. Low pulmonary blood flow", "points": [
+        "The lungs are **fluid-filled and unexpanded**, and the low fetal PO₂ causes **hypoxic pulmonary vasoconstriction**.",
+        "So **pulmonary vascular resistance is high** and the lungs receive only about **10% of the output**.",
+        "Meanwhile the **placenta is a low-resistance circuit**, keeping systemic vascular resistance low.",
+        "As PVR exceeds SVR, right-sided pressures exceed left-sided pressures, which drives blood **right to left** through the foramen ovale and ductus arteriosus."
+      ]},
+      {"h": "3. Changes at birth", "points": [
+        "**Lungs expand** with the first breaths: PVR falls sharply and pulmonary blood flow rises, increasing return to the LA.",
+        "**Cord clamping** removes the low-resistance placenta, so **SVR rises**.",
+        "**Foramen ovale**: as LA pressure exceeds RA pressure, its flap closes functionally at once; it remains **anatomically patent in about 25% of adults**.",
+        "**Ductus arteriosus** closes over hours to days as **PaO₂ rises and prostaglandin E₂ falls**, becoming the **ligamentum arteriosum**; the ductus venosus becomes the **ligamentum venosum** and the umbilical vein the **ligamentum teres**."
+      ]},
+      {"h": "4. Persistent pulmonary hypertension", "points": [
+        "**Hypoxia, acidosis and cold** keep PVR high, so right-to-left flow through the foramen ovale and ductus continues: the circulation **reverts to the fetal pattern**.",
+        "This causes severe hypoxaemia, which itself raises PVR further, creating a vicious circle.",
+        "A difference between **pre-ductal (right arm) and post-ductal** saturations shows shunting across the ductus.",
+        "Anaesthetic aims in neonates: **avoid hypoxia, hypercapnia, acidosis and hypothermia**, and give adequate analgesia; treatments include high FiO₂, ventilation and inhaled nitric oxide."
+      ]}
+    ],
+    "followup": "Why might a neonate with a duct-dependent congenital heart lesion be given a prostaglandin E₁ infusion?"
+  }
+]

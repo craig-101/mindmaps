@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the wash-in curves (FA/FI against time) for the common inhalational agents and explain why they differ.",
+    "questions": [
+      "Draw and label the FA/FI curves for nitrous oxide, desflurane, sevoflurane, isoflurane and halothane.",
+      "What does FA/FI represent, and why is it relevant to speed of induction?",
+      "Why do the curves rise at different rates? Explain the role of the blood:gas partition coefficient.",
+      "What other factors speed up or slow down the rise in FA/FI?"
+    ],
+    "answer": [
+      {"h": "1. The curves", "points": [
+        "**x-axis: time (minutes)**; **y-axis: FA/FI ratio from 0 to 1**.",
+        "All curves start at the origin and rise in a **rapid initial phase followed by a slower approach** to a plateau.",
+        "From fastest to slowest: **nitrous oxide** (approaching 1), **desflurane**, **sevoflurane**, **isoflurane** and **halothane** (plateauing lowest, around 0.6 on this diagram).",
+        "The order follows the agents' **blood:gas solubility**, apart from nitrous oxide, which is helped by the concentration effect."
+      ]},
+      {"h": "2. Meaning of FA/FI", "points": [
+        "FA is the **alveolar (end-tidal) fraction** and FI the **inspired fraction** of the agent.",
+        "At equilibrium, alveolar partial pressure ≈ arterial ≈ **brain partial pressure**, and it is partial pressure, not content, that produces anaesthesia.",
+        "So the faster FA approaches FI, the **faster the onset** of anaesthesia (and, in reverse, the faster the emergence).",
+        "FA never quite reaches FI while uptake into blood and tissues continues."
+      ]},
+      {"h": "3. Blood:gas solubility", "points": [
+        "Uptake from the alveolus into blood **removes agent and holds FA down**; the more soluble the agent in blood, the greater the uptake.",
+        "A **low blood:gas partition coefficient** (desflurane about 0.45, nitrous oxide about 0.47, sevoflurane about 0.7) means little is needed to saturate blood, so partial pressure rises quickly.",
+        "A **high coefficient** (isoflurane about 1.4, halothane about 2.4) means blood acts as a large sink and FA/FI rises slowly.",
+        "Nitrous oxide rises fastest because it is given at **high concentrations**: its rapid uptake concentrates the remaining alveolar gas and draws in more fresh gas (the **concentration effect**)."
+      ]},
+      {"h": "4. Other factors", "points": [
+        "**Increased alveolar ventilation** speeds the rise (more agent delivered), with most effect for soluble agents.",
+        "**Increased cardiac output** slows the rise (more blood carries agent away); low cardiac output states speed induction.",
+        "**Higher inspired concentration** (overpressure) and high fresh gas flows speed it; a large-volume breathing system slows it.",
+        "A large **alveolar–venous partial pressure difference** (early, when tissues are absorbing agent) slows it; the **second gas effect** with nitrous oxide speeds uptake of a companion volatile."
+      ]}
+    ],
+    "followup": "Why does a right-to-left intracardiac shunt slow inhalational induction more with a poorly soluble agent than with a soluble one?"
+  }
+]

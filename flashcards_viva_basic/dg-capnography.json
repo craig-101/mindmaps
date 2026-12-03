@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a normal time capnogram, and then show some common abnormal traces you might see in theatre.",
+    "questions": [
+      "Draw a normal time capnogram and label its phases, angles and normal values.",
+      "What does each phase represent?",
+      "Draw and explain some abnormal traces.",
+      "Why is ETCO₂ usually lower than PaCO₂, and when does the gap widen?"
+    ],
+    "answer": [
+      {"h": "1. The normal trace", "points": [
+        "**x-axis: time (s); y-axis: PCO₂ (kPa)**. Each breath gives a near-rectangular shape.",
+        "**Phase I** is the flat baseline at zero, **phase II** the steep upstroke, **phase III** the gently rising alveolar plateau, and **phase 0** the steep downstroke.",
+        "The **end-tidal CO₂** is read at the end of phase III; normal **ETCO₂ is 4.5–5.5 kPa**.",
+        "The **α angle** (between phases II and III) is about **100–110°** and the **β angle** (between phase III and the downstroke) is about **90°**."
+      ]},
+      {"h": "2. Meaning of the phases", "points": [
+        "**Phase I**: early expiration of **dead-space gas**, which contains no CO₂.",
+        "**Phase II**: **mixing** of dead-space and alveolar gas as alveolar gas starts to reach the sampling point.",
+        "**Phase III**: **alveolar gas**; it slopes upwards slightly because alveoli with lower V/Q (higher CO₂) empty later.",
+        "**Phase 0**: **inspiration**, as fresh gas free of CO₂ washes past the sampling point."
+      ]},
+      {"h": "3. Abnormal traces", "points": [
+        "**Bronchospasm or COPD**: a **'shark fin'** shape with a slow upstroke and no clear plateau (a wider α angle), because alveoli empty unevenly.",
+        "**Rebreathing**: the **baseline does not return to zero**, for example from exhausted soda lime or a faulty unidirectional valve.",
+        "**Curare cleft**: a dip in the plateau caused by a **spontaneous breath** as neuromuscular block wears off.",
+        "**Oesophageal intubation**: small, decaying traces then none; **sudden fall in CO₂ delivery** (cardiac arrest, massive PE, profound hypotension): ETCO₂ falls breath by breath; **cardiogenic oscillations**: ripples at the end of expiration as the heartbeat moves gas."
+      ]},
+      {"h": "4. ETCO₂ versus PaCO₂", "points": [
+        "Normally **PaCO₂ – ETCO₂ is about 0.5 kPa**, because gas from **alveolar dead space** (ventilated but not perfused alveoli) dilutes the CO₂ in expired alveolar gas.",
+        "The gap **widens** when alveolar dead space increases: **low cardiac output**, pulmonary embolism, hypovolaemia, high airway pressures, lung disease and the lateral position.",
+        "In these situations ETCO₂ **underestimates** PaCO₂, so an arterial gas is needed to guide ventilation.",
+        "In pregnancy the gap is smaller, and ETCO₂ can be close to PaCO₂."
+      ]}
+    ],
+    "followup": "During CPR, what does a sudden rise in ETCO₂ suggest, and why?"
+  }
+]

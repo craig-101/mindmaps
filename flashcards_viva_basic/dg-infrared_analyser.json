@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw an infrared gas analyser as used in a capnograph, and to explain how it measures CO₂.",
+    "questions": [
+      "Draw and label the components of the analyser.",
+      "What physical principle does it rely on?",
+      "Why are the chopper wheel and the reference chamber needed, and what is collision broadening?",
+      "Compare side-stream and main-stream sampling."
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "**IR source** (a heated filament) → **chopper wheel** → light passes through a **sample chamber** (sampled gas in and out) and a **CO₂-free reference chamber**.",
+        "Light then passes a **4.26 µm filter** to a **photodetector** (lead selenide), which feeds the **display**.",
+        "The output is a continuous CO₂ reading and waveform (capnogram)."
+      ]},
+      {"h": "2. Principle", "points": [
+        "Gases with **two or more different atoms** in the molecule absorb infrared radiation; CO₂ absorbs strongly at **4.26 µm**.",
+        "The **Beer–Lambert law**: absorption depends on the concentration of the gas and the path length.",
+        "**More CO₂ in the sample → more IR absorbed → less reaches the detector**.",
+        "Other agents absorb at different wavelengths (N₂O at 3.9 µm, volatiles around 3.3 µm or 8–12 µm); **O₂ does not absorb IR**, being a molecule of two identical atoms."
+      ]},
+      {"h": "3. Chopper, reference and collision broadening", "points": [
+        "The **chopper wheel** alternately passes light through the sample, the reference and a blank (dark) signal, so the detector can compare them and **correct for drift** in source output and detector sensitivity.",
+        "The **reference chamber** provides a zero-CO₂ baseline.",
+        "**Collision broadening**: N₂O and O₂ in the sample collide with CO₂ molecules and widen CO₂'s absorption band, so the reading needs correction."
+      ]},
+      {"h": "4. Side-stream versus main-stream", "points": [
+        "**Side-stream**: gas is aspirated at about **150–200 ml/min** to a remote analyser; lightweight at the airway but has a transit delay, risk of water and secretion blockage, and sampled gas must be returned to the circuit or scavenged; can be problematic in small children with low fresh gas flows.",
+        "**Main-stream**: the sensor sits at the airway, giving a response time under about 100 ms with no transit delay, but it is heavier and heated (to avoid condensation) and adds dead space.",
+        "Side-stream response time is about 200 ms plus the transit time."
+      ]}
+    ],
+    "followup": "Draw a normal capnograph trace and explain each of its phases."
+  }
+]

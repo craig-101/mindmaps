@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A case–control study looks at whether a drug given at induction is linked to postoperative delirium. The examiner asks you to explain how the result is expressed as an odds ratio.",
+    "questions": [
+      "Draw the 2 × 2 table and give the equation for the odds ratio.",
+      "Work through an example and interpret it.",
+      "How does the odds ratio differ from the relative risk, and when are they similar?",
+      "How do you tell whether an odds ratio is statistically significant?"
+    ],
+    "answer": [
+      {"h": "1. The table and equation", "points": [
+        "Rows are **exposed** and **unexposed**; columns are **cases** (with the outcome) and **controls** (without).",
+        "a = exposed cases, b = exposed controls, c = unexposed cases, d = unexposed controls.",
+        "The odds of exposure among cases is a/c, and among controls is b/d.",
+        "**OR = (a/c) ÷ (b/d) = (a × d) ÷ (b × c)**, the cross-product ratio."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "100 cases and 100 controls: 30 cases and 20 controls were exposed, so a = 30, c = 70, b = 20, d = 80.",
+        "OR = (30 × 80) ÷ (20 × 70) = 2400 ÷ 1400 ≈ **1.7**.",
+        "The odds of exposure are about 1.7 times higher in those with delirium than in those without.",
+        "**OR = 1** means no association; above 1 suggests a harmful association; below 1 suggests a protective one. It shows association, not cause."
+      ]},
+      {"h": "3. Odds ratio versus relative risk", "points": [
+        "**Odds** are the number with an event divided by the number without; **risk** is the number with an event divided by the total.",
+        "In a **case–control** study the researcher chooses how many cases and controls to include, so the true risk (incidence) cannot be calculated: the **odds ratio** is used instead.",
+        "Relative risk is used in **cohort studies** and trials, where groups are followed forward and incidence is known.",
+        "When the outcome is **rare**, b and d are close to the totals, so the **OR approximates the RR**; when the outcome is common, the OR exaggerates the effect."
+      ]},
+      {"h": "4. Significance", "points": [
+        "The result is given with a **95% confidence interval**.",
+        "If the confidence interval **includes 1**, the association is not statistically significant at the 5% level.",
+        "A narrow confidence interval reflects a larger sample and a more precise estimate.",
+        "Case–control studies are prone to **recall and selection bias** and to confounding, so even a significant OR needs careful interpretation."
+      ]}
+    ],
+    "followup": "Why is a case–control design particularly suited to studying rare outcomes such as anaphylaxis?"
+  }
+]

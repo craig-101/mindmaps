@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the basic structure of a barbiturate and explain how changes to it alter the drug's properties.",
+    "questions": [
+      "Draw the barbiturate ring and label the positions that are changed.",
+      "How are barbiturates classified, using phenobarbitone, pentobarbitone and thiopentone as examples?",
+      "Why does replacing oxygen with sulphur shorten the duration of action?",
+      "What are the clinical consequences of thiopentone's chemistry?"
+    ],
+    "answer": [
+      {"h": "1. The structure", "points": [
+        "The core is a six-membered **barbituric acid ring**, formed from **urea and malonic acid**: two N–H groups, two C=O groups and a central carbon.",
+        "At **position 2** (between the two nitrogens) there is a double-bonded **R1**, which is either **oxygen** or **sulphur**.",
+        "At **position 5** (the central carbon opposite) there are two side chains: an **ethyl group (CH₂–CH₃)** and a second group, **R2**.",
+        "Barbituric acid itself has no hypnotic activity; the **substitutions at C5** are needed for activity."
+      ]},
+      {"h": "2. Classification", "points": [
+        "**Long acting – phenobarbitone**: R1 is oxygen and R2 is a **phenyl (benzene) ring**; used as an anticonvulsant.",
+        "**Intermediate acting – pentobarbitone**: R1 is oxygen and R2 is a **branched chain, –CH(CH₃)CH₂CH₂CH₃** (1-methylbutyl).",
+        "**Short acting – thiopentone**: R2 is the same branched chain as pentobarbitone, but R1 is **sulphur** (a thiobarbiturate).",
+        "Chemically they are grouped as **oxybarbiturates** and **thiobarbiturates**, each of which can also be methylated at a nitrogen (methohexitone is a methylated oxybarbiturate)."
+      ]},
+      {"h": "3. Effect of sulphur", "points": [
+        "Pentobarbitone and thiopentone differ **only at position 2**, so this comparison shows the effect of sulphur directly.",
+        "Sulphur makes the molecule much **more lipid soluble**, so it crosses the blood–brain barrier quickly: **fast onset**.",
+        "The high lipid solubility also gives rapid **redistribution** from brain to muscle and then fat, so a single dose has a **short duration of action**.",
+        "Longer or larger side chains at C5 also increase lipid solubility and potency."
+      ]},
+      {"h": "4. Clinical consequences for thiopentone", "points": [
+        "It is a weak acid, made up as the **sodium salt** with sodium carbonate, giving a strongly **alkaline** solution; it is stored under nitrogen to stop CO₂ from the air making it precipitate.",
+        "The alkaline solution can cause tissue damage if extravasated, and severe harm with **intra-arterial injection**, where crystals form.",
+        "It is metabolised slowly in the liver, so after repeated doses or an infusion it accumulates and recovery is prolonged (**zero-order** kinetics at high doses).",
+        "Barbiturates are contraindicated in **acute porphyria**, as they induce ALA synthase."
+      ]}
+    ],
+    "followup": "Why does recovery from a single dose of thiopentone depend on redistribution rather than metabolism?"
+  }
+]

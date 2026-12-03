@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with severe aortic stenosis becomes tachycardic and hypotensive after induction. The examiner asks you about coronary perfusion pressure.",
+    "questions": [
+      "State the equation for coronary perfusion pressure and explain each term.",
+      "Why is the left ventricle perfused mainly in diastole?",
+      "What factors reduce left ventricular myocardial oxygen supply?",
+      "Apply this to the patient: work through an example and outline your management."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**CoPP = aortic diastolic pressure − LVEDP**.",
+        "Aortic diastolic pressure is the driving pressure at the coronary ostia during diastole, when most LV flow occurs.",
+        "LVEDP represents the back-pressure opposing flow into the subendocardium (the compressive force on intramural vessels).",
+        "Coronary flow = CoPP/coronary vascular resistance."
+      ]},
+      {"h": "2. Diastolic perfusion of the LV", "points": [
+        "During systole, LV intramural pressure equals or exceeds aortic pressure, **compressing the intramyocardial vessels**.",
+        "So LV flow occurs **mainly in diastole**, and subendocardium is most vulnerable as compression is greatest there.",
+        "The RV generates lower pressures, so it is perfused in both systole and diastole.",
+        "**Tachycardia shortens diastole** disproportionately, reducing the time available for LV perfusion."
+      ]},
+      {"h": "3. Factors reducing supply", "points": [
+        "**Low diastolic pressure**: vasodilatation, hypovolaemia, aortic regurgitation.",
+        "**High LVEDP**: LV failure, hypertrophy, fluid overload.",
+        "**Tachycardia** (reduced diastolic time) and increased coronary resistance (atheroma, spasm).",
+        "Reduced arterial oxygen content (anaemia, hypoxaemia) lowers supply even with normal flow."
+      ]},
+      {"h": "4. Application", "points": [
+        "Example: aortic DBP 50 mmHg and LVEDP 25 mmHg give CoPP = **25 mmHg**, compared with, e.g., 80 − 10 = 70 mmHg normally.",
+        "In aortic stenosis the hypertrophied LV has a **high LVEDP and high oxygen demand**, so it relies on adequate diastolic pressure and time.",
+        "Treat promptly: restore diastolic pressure with an **alpha-agonist (e.g. phenylephrine or metaraminol)** and slow the heart rate.",
+        "Maintain sinus rhythm, preload and avoid further vasodilatation; hypotension → ischaemia → LV dysfunction → more hypotension is a vicious spiral."
+      ]}
+    ],
+    "followup": "Why is the subendocardium of the left ventricle more vulnerable to ischaemia than the subepicardium?"
+  }
+]

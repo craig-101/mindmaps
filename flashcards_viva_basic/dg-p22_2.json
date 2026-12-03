@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain context-sensitive half-times for commonly used anaesthetic drugs.",
+    "questions": [
+      "Define context-sensitive half-time.",
+      "Draw the curves for fentanyl, alfentanil, propofol and remifentanil, labelling the axes.",
+      "Explain why the curves have different shapes.",
+      "How does this influence your choice of drug for a long infusion?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Context-sensitive half-time is **the time taken for the plasma concentration to fall by 50% after stopping an infusion designed to maintain a constant plasma concentration**.",
+        "The 'context' is the **duration of the infusion**.",
+        "It differs from elimination half-life, which describes the terminal phase alone and does not reflect redistribution from peripheral compartments."
+      ]},
+      {"h": "2. The curves", "points": [
+        "**x-axis: context (infusion duration, min)**, e.g. 0–500; **y-axis: context-sensitive half-time (min)**, e.g. 0–200.",
+        "**Fentanyl** rises steeply and keeps rising, leaving the top of the graph within a few hours.",
+        "**Alfentanil** rises early and then plateaus (around 50 min on this sketch); **propofol** rises slowly and steadily.",
+        "**Remifentanil** stays short and essentially flat whatever the duration.",
+        "Note the curves cross: for very short infusions fentanyl's half-time is shorter than alfentanil's."
+      ]},
+      {"h": "3. Explanation", "points": [
+        "After stopping, plasma concentration falls by elimination and by redistribution to peripheral tissues; with long infusions, peripheral compartments fill and then **return drug to the plasma**, slowing the fall.",
+        "**Fentanyl** is highly lipid soluble with a large volume of distribution, so large peripheral stores build up.",
+        "**Alfentanil** has a smaller volume of distribution, so the peripheral compartments equilibrate early and the curve plateaus.",
+        "**Propofol** has a large peripheral store but very high clearance, so its half-time rises only slowly.",
+        "**Remifentanil** is broken down by non-specific plasma and tissue esterases with very high clearance and small volume, so accumulation does not occur."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "For long TIVA cases, **remifentanil** gives predictable, rapid offset regardless of duration; plan analgesia before stopping it, as offset is abrupt.",
+        "**Fentanyl infusions** accumulate and give prolonged sedation and respiratory depression after long use (e.g. in ICU).",
+        "Propofol remains suitable for long infusions, though recovery is slower after many hours.",
+        "Context-sensitive half-time is a 50% decrement; the time to waking may need a different decrement (e.g. 80%), so it is a guide rather than a direct recovery time."
+      ]}
+    ],
+    "followup": "Why is remifentanil's offset largely unaffected by hepatic or renal failure?"
+  }
+]

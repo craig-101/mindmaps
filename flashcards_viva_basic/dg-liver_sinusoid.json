@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the microscopic structure of a liver sinusoid, from the portal triad to the central vein, and to explain the acinar zones.",
+    "questions": [
+      "Draw a sinusoid between the portal triad and the central vein, labelling the cells and spaces.",
+      "Describe the dual blood supply of the liver and the direction of blood and bile flow.",
+      "What are the acinar zones and how do they differ in function?",
+      "Why does this zonation matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "On one side the **portal triad**: a branch of the **portal vein**, **hepatic artery** and **bile duct**; on the other the **central vein** (terminal hepatic venule).",
+        "Between them, the **sinusoid**, lined by **fenestrated endothelium with no basement membrane**, between **plates of hepatocytes one to two cells thick**.",
+        "The **space of Disse** lies between endothelium and hepatocytes: plasma reaches the hepatocyte microvilli here, the site of exchange; it contains **stellate (Ito) cells**, which store vitamin A and drive fibrosis.",
+        "**Kupffer cells** (resident macrophages) sit in the sinusoid, clearing gut bacteria and endotoxin; **bile canaliculi** run between adjacent hepatocytes."
+      ]},
+      {"h": "2. Blood supply and flow", "points": [
+        "The liver receives about a quarter of cardiac output: the **portal vein provides about 75% of the flow** and the **hepatic artery about 25%**, but **each supplies about half of the oxygen**.",
+        "Portal and arterial blood mix in the sinusoids and flow **from the portal triad towards the central vein**, then via hepatic veins to the IVC.",
+        "**Bile flows the opposite way**, from the canaliculi towards the bile duct in the portal triad.",
+        "The **hepatic arterial buffer response** increases arterial flow when portal flow falls, helping maintain total supply."
+      ]},
+      {"h": "3. Acinar zones", "points": [
+        "The **acinus** is the functional unit based on blood supply, divided into zones by distance from the portal triad.",
+        "**Zone 1 (periportal)**: highest O₂ and nutrients; gluconeogenesis, β-oxidation, the urea cycle and bile acid uptake.",
+        "**Zone 2 (midzonal)**: intermediate.",
+        "**Zone 3 (centrilobular)**: lowest O₂ and the **highest cytochrome P450 activity**; glycolysis and lipogenesis."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Zone 3 is **damaged first by hypoxia** (shock, heart failure, hepatic congestion), because it receives the least oxygen.",
+        "**Paracetamol overdose** injures zone 3 because its toxic metabolite (NAPQI) is formed by P450 enzymes concentrated there.",
+        "**Halothane hepatitis** also produces centrilobular necrosis.",
+        "Maintaining hepatic blood flow and oxygenation under anaesthesia (avoiding hypotension, excessive PEEP and hypocapnia) protects the vulnerable zone 3."
+      ]}
+    ],
+    "followup": "How does a fall in cardiac output under anaesthesia affect the clearance of a high-extraction drug such as lidocaine?"
+  }
+]

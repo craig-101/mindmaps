@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the anatomy of the cubital fossa, the commonest site you use for venous access.",
+    "questions": [
+      "Draw the cubital fossa and describe its boundaries, roof and floor.",
+      "Label the superficial veins and the deep contents.",
+      "Which structure protects the deep contents during venepuncture, and what are the risks of cannulation here?",
+      "How would you block the median nerve at the elbow?"
+    ],
+    "answer": [
+      {"h": "1. Boundaries", "points": [
+        "A **triangular space in front of the elbow**, drawn apex down.",
+        "Superior (base): an imaginary line between the **lateral and medial epicondyles** of the humerus.",
+        "Lateral border: **brachioradialis**; medial border: **pronator teres**; the apex is where they meet.",
+        "Floor: **brachialis** (with supinator laterally); roof: skin, superficial fascia and the **bicipital aponeurosis**."
+      ]},
+      {"h": "2. Contents", "points": [
+        "Superficial veins in the roof: **cephalic vein** laterally, **basilic vein** medially, joined by the **median cubital vein** running obliquely upwards and medially.",
+        "The **lateral cutaneous nerve of the forearm** (continuation of the musculocutaneous nerve) runs near the cephalic vein.",
+        "Deep contents from lateral to medial: biceps tendon, **brachial artery**, **median nerve** (the medial-most structure); the radial nerve lies at the lateral edge under brachioradialis.",
+        "The brachial artery divides into radial and ulnar arteries near the apex."
+      ]},
+      {"h": "3. Bicipital aponeurosis and risks", "points": [
+        "The **bicipital aponeurosis passes between the median cubital vein above and the brachial artery and median nerve below**, giving some protection during venepuncture.",
+        "Risks: inadvertent **intra-arterial injection** (especially with an aberrant superficial artery), causing pain, distal ischaemia and gangrene with drugs such as thiopental.",
+        "Median nerve injury from deep needling, and damage to cutaneous nerves causing painful paraesthesia.",
+        "Extravasation and thrombophlebitis; cannulae here kink with elbow flexion."
+      ]},
+      {"h": "4. Median nerve block", "points": [
+        "The median nerve lies **immediately medial to the brachial artery** in the fossa.",
+        "Palpate (or use ultrasound to find) the brachial artery at the elbow crease and insert the needle just medial to it.",
+        "Aspirate before injecting to avoid intravascular injection, and stop if there is pain or high resistance suggesting intraneural placement."
+      ]}
+    ],
+    "followup": "What would make you suspect you had cannulated an artery rather than a vein in the antecubital fossa, and what would you do?"
+  }
+]

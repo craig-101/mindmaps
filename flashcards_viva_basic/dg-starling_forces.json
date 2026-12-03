@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the Starling forces acting across a systemic capillary.",
+    "questions": [
+      "Write the Starling equation and define its terms.",
+      "Draw how the pressures change along the length of a capillary in the classic model.",
+      "Calculate the net filtration pressure at the arterial and venous ends.",
+      "How has the revised Starling principle changed this picture, and what are the clinical implications?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Jv = Kf [(Pc − Pi) − σ(πc − πi)]**: net fluid flux across the capillary wall.",
+        "**Pc and Pi** are capillary and interstitial **hydrostatic** pressures; **πc and πi** are capillary and interstitial **oncotic** pressures.",
+        "**Kf** is the filtration coefficient (reflecting wall permeability and surface area).",
+        "**σ** is the **reflection coefficient** for protein: 1 means the wall is completely impermeable to protein, 0 means freely permeable."
+      ]},
+      {"h": "2. The classic diagram", "points": [
+        "**Pressure (mmHg)** on the y-axis against **distance along the capillary** from arterial to venous end.",
+        "**Capillary hydrostatic pressure falls along the capillary, from about 35 to 15 mmHg**, drawn as a downward sloping line.",
+        "**Plasma oncotic pressure stays roughly constant at about 25 mmHg**, drawn as a horizontal line.",
+        "Where Pc exceeds πc there is **net filtration** (arterial end); where it falls below there is **net absorption** (venous end).",
+        "Interstitial values are low: Pi about 0 mmHg and πi about 3 mmHg in this model."
+      ]},
+      {"h": "3. Worked example (σ taken as 1)", "points": [
+        "Arterial end: (35 − 0) − (25 − 3) = 35 − 22 = **+13 mmHg, favouring filtration**.",
+        "Venous end: (15 − 0) − (25 − 3) = 15 − 22 = **−7 mmHg, favouring absorption**.",
+        "In the classic model the excess filtered fluid (about 2–4 l/day) is returned to the circulation by **lymph**."
+      ]},
+      {"h": "4. Revised Starling principle and clinical relevance", "points": [
+        "The **endothelial glycocalyx** is now thought to be the key barrier; the relevant oncotic gradient is between plasma and the **sub-glycocalyx space**, not the whole interstitium.",
+        "As a result most capillaries **filter along their whole length** with little venous reabsorption, and **lymph returns the filtrate**.",
+        "Oedema results from **raised Pc** (heart failure, fluid overload), **low πc** (hypoalbuminaemia), **increased permeability** (sepsis, damaged glycocalyx) or **impaired lymphatic drainage**.",
+        "The revised model explains why giving colloid to raise plasma oncotic pressure does not 'pull' oedema fluid back into the circulation as effectively as once thought."
+      ]}
+    ],
+    "followup": "How do the Starling forces differ in the glomerular and pulmonary capillaries?"
+  }
+]

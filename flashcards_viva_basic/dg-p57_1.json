@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a model of the lung with a shunt and derive the shunt equation.",
+    "questions": [
+      "Draw the two-compartment model of pulmonary blood flow and label the flows and O₂ contents.",
+      "Derive the shunt equation from your diagram.",
+      "Define each term and explain how each would be obtained in practice.",
+      "Work through an example, and explain why shunt responds poorly to added oxygen."
+    ],
+    "answer": [
+      {"h": "1. The model", "points": [
+        "Total cardiac output **Q_T** arrives with mixed venous O₂ content **C_v̄O₂**.",
+        "Part, **(Q_T − Q_S)**, flows past ventilated alveoli and leaves fully oxygenated with **end-capillary content C_c′O₂**.",
+        "The rest, the **shunt flow Q_S**, bypasses ventilated lung and stays at C_v̄O₂.",
+        "The two streams mix to give the arterial flow **Q_T with content C_aO₂**."
+      ]},
+      {"h": "2. Derivation", "points": [
+        "Mass balance for O₂: **Q_T·C_aO₂ = Q_S·C_v̄O₂ + (Q_T − Q_S)·C_c′O₂**.",
+        "Expanding: Q_T·C_aO₂ = Q_S·C_v̄O₂ + Q_T·C_c′O₂ − Q_S·C_c′O₂.",
+        "Collecting terms: Q_S(C_c′O₂ − C_v̄O₂) = Q_T(C_c′O₂ − C_aO₂).",
+        "So **Q_S/Q_T = (C_c′O₂ − C_aO₂) / (C_c′O₂ − C_v̄O₂)**."
+      ]},
+      {"h": "3. Obtaining the terms", "points": [
+        "**C_aO₂**: from an arterial sample, using O₂ content = (1.34 × Hb × SaO₂) + (0.023 × PaO₂ in kPa).",
+        "**C_v̄O₂**: from a **mixed venous sample from the pulmonary artery** (pulmonary artery catheter).",
+        "**C_c′O₂** cannot be sampled; it is **calculated assuming end-capillary PO₂ equals alveolar PO₂** from the alveolar gas equation, with saturation taken as 100%.",
+        "Measured on 100% O₂ it gives **true shunt**; on lower FiO₂ it gives **venous admixture**, which includes the effect of low V/Q units."
+      ]},
+      {"h": "4. Example and response to O₂", "points": [
+        "Example: C_c′O₂ = 20 ml/dl, C_aO₂ = 19 ml/dl, C_v̄O₂ = 15 ml/dl.",
+        "Q_S/Q_T = (20 − 19) / (20 − 15) = 1/5 = **0.2 (20%)**.",
+        "Shunted blood never meets the raised alveolar O₂, and blood leaving normal alveoli is **already almost fully saturated**, so it cannot carry much more O₂ to compensate.",
+        "So above a shunt of about **30%**, increasing FiO₂ produces little rise in PaO₂ (iso-shunt diagram); a normal person has a small physiological shunt from bronchial and Thebesian veins."
+      ]}
+    ],
+    "followup": "Why does a fall in cardiac output worsen arterial oxygenation in a patient with a fixed shunt?"
+  }
+]

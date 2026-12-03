@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how a local anaesthetic reaches its site of action on the sodium channel.",
+    "questions": [
+      "Draw the nerve membrane and voltage-gated Na⁺ channel and show the pathway taken by a local anaesthetic.",
+      "Why does the drug need to exist in both ionised and unionised forms?",
+      "Which physicochemical properties determine onset, potency and duration?",
+      "Calculate the proportion of lidocaine that is unionised at pH 7.4, and explain why local anaesthetics work poorly in infected tissue."
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "Local anaesthetics are **weak bases**, existing in equilibrium **BH⁺ ⇌ B + H⁺** in the extracellular fluid (pH 7.4).",
+        "The **unionised base (B) is lipid soluble** and diffuses across the axonal membrane.",
+        "In the slightly more acidic **axoplasm (pH about 7.1–7.2)** it **re-equilibrates**, becoming more ionised.",
+        "The **ionised cation (BH⁺) enters the open channel pore from inside** and binds a site in the pore (**domain IV, S6 segment**), blocking Na⁺ entry so no action potential is generated.",
+        "A **hydrophobic pathway** also exists, where B reaches the binding site through the membrane without the pore opening."
+      ]},
+      {"h": "2. Ionised and unionised forms", "points": [
+        "The **unionised** form is needed to **cross the membrane**.",
+        "The **ionised** form is the **active blocking species** at the receptor inside the channel.",
+        "**Use-dependent block**: open and inactivated channels bind BH⁺ more avidly, so **rapidly firing fibres are blocked first**."
+      ]},
+      {"h": "3. Physicochemical properties", "points": [
+        "**pKa → speed of onset**: the closer pKa is to 7.4, the more drug is unionised and the faster the onset (lidocaine 7.9 faster than bupivacaine 8.1).",
+        "**Lipid solubility → potency**: bupivacaine is more lipid soluble and more potent than lidocaine.",
+        "**Protein binding → duration**: bupivacaine about 95% bound, lidocaine about 65%, so bupivacaine lasts longer.",
+        "**Adding bicarbonate** raises pH, increasing the unionised fraction and speeding onset."
+      ]},
+      {"h": "4. Worked example and infected tissue", "points": [
+        "Henderson–Hasselbalch for a base: log([BH⁺]/[B]) = pKa − pH = 7.9 − 7.4 = 0.5, so [BH⁺]/[B] ≈ 3.2.",
+        "Unionised fraction = 1 / (1 + 3.2) ≈ **24%**; for bupivacaine (pKa 8.1) the ratio is about 5, giving about **17%** unionised, explaining its slower onset.",
+        "In **acidic tissue (abscess)** more drug is ionised outside the nerve, so less crosses the membrane and the **block is poor**.",
+        "Increased vascularity of inflamed tissue also removes drug faster."
+      ]}
+    ],
+    "followup": "Why does a differential block occur, with sympathetic and pain fibres blocked before motor fibres?"
+  }
+]

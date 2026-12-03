@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a cross-section of an intercostal space, showing the muscle layers and neurovascular bundle, and to relate it to chest drains and intercostal nerve blocks.",
+    "questions": [
+      "Draw a coronal section of an intercostal space from skin to lung, labelling each layer.",
+      "Where does the neurovascular bundle lie, and in what order are its components?",
+      "How does this anatomy guide safe chest drain or needle insertion?",
+      "Where would you perform an intercostal nerve block, and what are its particular risks?"
+    ],
+    "answer": [
+      {"h": "1. The layers", "points": [
+        "From outside in: **skin, subcutaneous fat**, then the three intercostal muscles between the upper and lower ribs.",
+        "**External intercostal** (fibres run down and forward, 'hands in pockets'), **internal intercostal** (fibres run down and back) and **innermost intercostal**.",
+        "Deep to the muscles: endothoracic fascia, the **parietal pleura**, the pleural space and the **visceral pleura** covering the lung.",
+        "The upper rib has a **costal groove** on its inferior inner surface."
+      ]},
+      {"h": "2. The neurovascular bundle", "points": [
+        "It runs in the **costal groove on the underside of the upper rib**, **between the internal and innermost intercostal** layers.",
+        "Order from top to bottom: **Vein, Artery, Nerve (VAN)**; the nerve is the least protected by the groove.",
+        "Smaller **collateral branches** run along the **upper border of the rib below**.",
+        "Posterior intercostal arteries arise mainly from the aorta; anterior intercostal arteries from the internal thoracic artery."
+      ]},
+      {"h": "3. Safe insertion", "points": [
+        "Insert needles and drains **just above the upper border of the rib below**, staying away from the main bundle.",
+        "This still risks the small collateral vessels, so keep close to the rib but avoid going excessively low into them.",
+        "For chest drains, use the **safe triangle**: anterior border of latissimus dorsi, lateral border of pectoralis major, a line above the 5th intercostal space (nipple level), apex below the axilla.",
+        "Injury to the intercostal artery can cause significant haemothorax, as the vessels arise from systemic arterial pressure."
+      ]},
+      {"h": "4. Intercostal nerve block", "points": [
+        "Performed at the **posterior angle of the rib**, where the rib is easily palpable and the nerve lies in the groove, proximal to its **lateral cutaneous branch** (given off around the mid-axillary line).",
+        "The needle is walked off the **lower border of the rib** and advanced a few millimetres to lie in the plane between the internal and innermost intercostals.",
+        "Risks: **pneumothorax**, and **high systemic absorption** of local anaesthetic, the highest of any common regional block, due to vascularity, so doses must be carefully calculated.",
+        "Each nerve also sends collateral branches, so adjacent levels are usually blocked to ensure complete cover."
+      ]}
+    ],
+    "followup": "Why does an intercostal nerve block at the mid-axillary line fail to fully anaesthetise the lateral chest wall?"
+  }
+]

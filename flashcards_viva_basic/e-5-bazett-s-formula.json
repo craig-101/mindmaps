@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on several QT-prolonging drugs is listed for surgery and you are planning to give ondansetron. The examiner asks you about the QT interval and Bazett's formula.",
+    "questions": [
+      "What does the QT interval represent and how is it measured?",
+      "Why does it need correcting, and what is Bazett's formula?",
+      "Work through an example and state the upper limits of normal.",
+      "What are the limitations of Bazett's formula and the clinical significance of a long QT?"
+    ],
+    "answer": [
+      {"h": "1. The QT interval", "points": [
+        "QT represents **ventricular depolarisation and repolarisation**.",
+        "It is measured from the **start of the QRS complex to the end of the T wave**, ideally in lead II or V5.",
+        "It shortens as heart rate rises, because the ventricular action potential shortens."
+      ]},
+      {"h": "2. Correction", "points": [
+        "Because QT varies with heart rate, it is corrected to a notional rate of 60 bpm to allow comparison.",
+        "**Bazett's formula: QTc = QT / √RR**, with QT and RR interval in seconds.",
+        "At a rate of 60 bpm the RR interval is 1 s, so QTc equals the measured QT."
+      ]},
+      {"h": "3. Example and normal values", "points": [
+        "Heart rate 100 bpm → RR = 0.6 s; √0.6 ≈ 0.775. If QT = 0.36 s, QTc = 0.36 / 0.775 ≈ **0.46 s**.",
+        "Prolonged QTc: **> 0.44 s in men, > 0.46 s in women**.",
+        "So a QT that looks normal at a fast rate may in fact be prolonged once corrected."
+      ]},
+      {"h": "4. Limitations and significance", "points": [
+        "Bazett's formula **over-corrects at high heart rates and under-corrects at low rates**; other formulae (e.g. Fridericia) are sometimes preferred.",
+        "A long QT predisposes to early afterdepolarisations and **torsades de pointes**, which can degenerate into VF.",
+        "Causes: congenital channelopathies, hypokalaemia, hypomagnesaemia, hypocalcaemia, and drugs (e.g. ondansetron, droperidol, some antiarrhythmics, antipsychotics, macrolides).",
+        "Anaesthetic implications: correct electrolytes, avoid combining QT-prolonging drugs, avoid sympathetic surges, and have magnesium and a defibrillator available."
+      ]}
+    ],
+    "followup": "How would you treat torsades de pointes in the anaesthetic room?"
+  }
+]

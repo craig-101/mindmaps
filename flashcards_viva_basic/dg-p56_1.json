@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the action potential of a sinoatrial node pacemaker cell.",
+    "questions": [
+      "Draw the pacemaker action potential with labelled axes, voltages and phases.",
+      "Describe the ion currents responsible for each phase.",
+      "How does it differ from a ventricular muscle action potential?",
+      "How do autonomic activity and drugs change heart rate through this curve?"
+    ],
+    "answer": [
+      {"h": "1. The trace", "points": [
+        "**y-axis: membrane potential (mV)**, about −80 to +20; **x-axis: time**.",
+        "Starts at a **maximal diastolic potential of about −60 mV**.",
+        "**Phase 4**: slow spontaneous depolarisation up to a **threshold of about −40 mV**.",
+        "**Phase 0**: a relatively slow upstroke to a peak of about +20 mV; **Phase 3**: repolarisation back to about −60 mV. There are no phases 1 or 2."
+      ]},
+      {"h": "2. Ion currents", "points": [
+        "**Phase 4**: the 'funny' current (**I_f**), a slow inward Na⁺ current through HCN channels opened by hyperpolarisation, plus declining K⁺ efflux and, later, T-type Ca²⁺ influx.",
+        "**Phase 0**: **Ca²⁺ influx through L-type channels**, not fast Na⁺ channels, which is why the upstroke is slow.",
+        "**Phase 3**: **K⁺ efflux** through delayed rectifier channels as Ca²⁺ channels close.",
+        "Ion gradients are restored by the Na⁺/K⁺-ATPase and Na⁺/Ca²⁺ exchange."
+      ]},
+      {"h": "3. Versus ventricular muscle", "points": [
+        "Ventricular cells have a **stable resting potential of about −90 mV**, with no spontaneous phase 4 depolarisation.",
+        "Their phase 0 is a **fast Na⁺ upstroke**, followed by phase 1 (early repolarisation) and a **phase 2 plateau** from L-type Ca²⁺ influx.",
+        "The SA node has the fastest phase 4 slope, so it sets the heart rate (**automaticity**), overriding slower pacemakers such as the AV node and Purkinje fibres."
+      ]},
+      {"h": "4. Modulation of rate", "points": [
+        "**Sympathetic (β₁, noradrenaline)**: raises cAMP, increasing I_f and Ca²⁺ currents, so **phase 4 is steeper** and threshold is reached sooner → tachycardia.",
+        "**Parasympathetic (vagal ACh, M₂)**: opens K⁺ channels (hyperpolarising the maximal diastolic potential) and reduces I_f, so phase 4 is flatter → bradycardia.",
+        "Rate can change by altering the **slope of phase 4, the maximal diastolic potential, or the threshold**.",
+        "Drugs: β-blockers and calcium channel blockers (e.g. verapamil) slow the rate; **ivabradine** blocks I_f directly, slowing rate without reducing contractility."
+      ]}
+    ],
+    "followup": "Why does atropine have a smaller effect on heart rate in a cardiac transplant recipient?"
+  }
+]

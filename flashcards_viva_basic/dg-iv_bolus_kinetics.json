@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the plasma concentration after an IV bolus of a drug, first on linear axes and then on a semi-log plot.",
+    "questions": [
+      "Draw the linear plot, mark the half-lives and give the equation describing it.",
+      "How are half-life, rate constant, clearance and volume of distribution related? Work out the half-life for a drug with clearance 7 L/h and Vd 70 L.",
+      "Draw the semi-log plot for a two-compartment drug and explain its two phases.",
+      "How do you derive the constants from the semi-log plot, and why do these concepts matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. Linear plot", "points": [
+        "Axes: **plasma concentration (% of initial) on y, time on x**; the curve falls steeply at first then flattens: an **exponential decay**.",
+        "**C = C₀·e^(−kt)**: first-order elimination, where a constant **fraction** (not amount) is removed per unit time.",
+        "Each half-life halves the concentration: 100 → 50 → 25 → 12.5%.",
+        "About **5 half-lives** are needed to eliminate about 97% of a dose, or to reach steady state on an infusion."
+      ]},
+      {"h": "2. The relationships", "points": [
+        "**t½ = 0.693/k**, where 0.693 is ln 2.",
+        "**k = CL/Vd**: elimination is faster with greater clearance and slower with a larger volume of distribution.",
+        "So t½ = 0.693 × Vd/CL.",
+        "Worked example: k = 7/70 = 0.1 per hour; t½ = 0.693/0.1 ≈ **6.9 h**."
+      ]},
+      {"h": "3. Semi-log plot", "points": [
+        "Plotting log concentration against time turns a single exponential into a **straight line**.",
+        "For a two-compartment drug the line is **biexponential**: an initial steep **distribution (α) phase** as drug moves from plasma into peripheral tissues, then a shallower **elimination (β) phase**.",
+        "**C = A·e^(−αt) + B·e^(−βt)**.",
+        "The terminal slope is −β, and the elimination half-life t½β = 0.693/β."
+      ]},
+      {"h": "4. Deriving constants and relevance", "points": [
+        "**Back-extrapolate the straight β line** to the y axis to obtain the intercept **B**.",
+        "Subtracting the back-extrapolated line from the actual curve gives **residuals** that form a steeper straight line, with intercept **A** and slope −α: the method of residuals.",
+        "Clinically, the end of a single bolus (e.g. propofol or thiopental) is due mainly to **redistribution (α)**, not elimination.",
+        "With repeated doses or infusions, peripheral compartments fill and offset increasingly depends on elimination, which is why context-sensitive half-time lengthens."
+      ]}
+    ],
+    "followup": "What happens to the shape of the linear plot if elimination becomes zero-order, and give a drug in which this occurs?"
+  }
+]

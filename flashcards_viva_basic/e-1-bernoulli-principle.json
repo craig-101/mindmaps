@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a Venturi oxygen mask and asks how it delivers a fixed oxygen concentration.",
+    "questions": [
+      "State the Bernoulli principle and explain each term.",
+      "What happens to pressure and velocity at a constriction in a tube, and why?",
+      "How does a Venturi device use this to entrain air?",
+      "Give other clinical examples of the Bernoulli principle."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**P + ½ρv² + ρgh = constant** along a streamline: the total energy per unit volume of a flowing fluid is conserved.",
+        "P is static pressure, **½ρv² is the kinetic energy term (dynamic pressure)**, and ρgh is the potential energy term due to height (ρ = density, v = velocity, g = gravitational acceleration).",
+        "It assumes an **ideal fluid**: incompressible, non-viscous, with steady laminar flow and no energy loss to friction.",
+        "In a horizontal tube ρgh is constant, so any rise in kinetic energy must be matched by a fall in pressure."
+      ]},
+      {"h": "2. Flow at a constriction", "points": [
+        "By conservation of mass (continuity), flow = area × velocity is constant, so at a **narrowing the velocity must rise**.",
+        "Kinetic energy rises, so by Bernoulli **the static pressure falls** at the constriction.",
+        "Beyond the constriction the tube widens, velocity falls and pressure largely recovers.",
+        "This drop in pressure at a constriction is the **Bernoulli effect**; the device exploiting it is a **Venturi**."
+      ]},
+      {"h": "3. Venturi entrainment", "points": [
+        "O₂ flows through a narrow jet; the high-velocity gas creates a **region of sub-atmospheric pressure** next to it.",
+        "Room air is **entrained through side ports** into this low-pressure region and mixes with the O₂.",
+        "The **entrainment ratio** (air entrained : driving gas) is fixed by the jet and port size, so each colour-coded valve gives a set FiO₂.",
+        "Because total flow is high (often above the patient's peak inspiratory flow), FiO₂ is **largely independent of the patient's breathing pattern**: a fixed-performance device."
+      ]},
+      {"h": "4. Other examples", "points": [
+        "**Nebulisers**: the low pressure at a gas jet draws liquid up a tube and breaks it into droplets.",
+        "**Injectors** for jet ventilation (Sanders) entrain room air.",
+        "**Suction devices** driven by a gas jet.",
+        "Echo: the simplified Bernoulli equation **ΔP = 4v²** estimates the pressure gradient across a stenosed valve from jet velocity."
+      ]}
+    ],
+    "followup": "If you increase the oxygen flow to a 40% Venturi valve above the flow printed on it, what happens to the FiO₂ and the total flow delivered?"
+  }
+]

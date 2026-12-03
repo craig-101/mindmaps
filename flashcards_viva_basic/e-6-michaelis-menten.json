@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient is admitted after a large phenytoin overdose and the levels fall far more slowly than expected. The examiner asks you to explain this using the Michaelis–Menten equation.",
+    "questions": [
+      "State the Michaelis–Menten equation and define each term.",
+      "Sketch the curve of reaction velocity against substrate concentration and describe its shape.",
+      "How does the equation explain first-order and zero-order kinetics?",
+      "Give examples of drugs that show saturable kinetics and explain the clinical consequences."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**V = V_max × [S] / (K_m + [S])**.",
+        "V = rate of reaction (velocity); V_max = maximum rate when the enzyme is fully saturated; [S] = substrate (drug) concentration.",
+        "**K_m (the Michaelis constant) is the substrate concentration at which V = ½V_max**; a low K_m indicates high enzyme affinity.",
+        "It assumes a single substrate binding reversibly to an enzyme to form a complex that then yields product."
+      ]},
+      {"h": "2. The curve", "points": [
+        "Axes: reaction velocity (y) against substrate concentration (x).",
+        "A **rectangular hyperbola**: almost linear at low [S], then curving to plateau at V_max.",
+        "K_m is read off the x-axis at the point where the curve reaches half of V_max.",
+        "Worked check: when [S] = K_m, V = V_max × K_m/2K_m = ½V_max; when [S] = 9K_m, V = 9/10 V_max, i.e. 90%."
+      ]},
+      {"h": "3. First and zero order", "points": [
+        "When **[S] ≪ K_m**, the denominator ≈ K_m, so V ≈ (V_max/K_m) × [S]: rate is proportional to concentration, which is **first-order kinetics** (a constant fraction eliminated per unit time, constant half-life).",
+        "When **[S] ≫ K_m**, the denominator ≈ [S], so V ≈ V_max: rate is constant regardless of concentration, which is **zero-order kinetics** (a constant amount eliminated per unit time).",
+        "Most drugs at clinical concentrations are well below K_m, so they follow first-order kinetics.",
+        "Drugs that operate near K_m switch from first to zero order as the dose increases."
+      ]},
+      {"h": "4. Clinical examples", "points": [
+        "**Phenytoin, ethanol, high-dose salicylate and thiopental** (after large or repeated doses) show saturable elimination.",
+        "Once enzymes are saturated, a small dose increase produces a **disproportionately large rise in plasma concentration**, so toxicity occurs easily.",
+        "Half-life is not constant: it lengthens as concentration rises, so recovery after overdose or prolonged infusion is slow.",
+        "These drugs need therapeutic drug monitoring and cautious dose adjustment."
+      ]}
+    ],
+    "followup": "How does a Lineweaver–Burk plot help, and how would a competitive inhibitor change K_m and V_max?"
+  }
+]

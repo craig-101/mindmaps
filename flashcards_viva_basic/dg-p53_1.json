@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the absorption spectra of oxyhaemoglobin and deoxyhaemoglobin and explain how a pulse oximeter uses them.",
+    "questions": [
+      "Draw the absorption spectra with labelled axes, marking the isobestic points and the wavelengths used by a pulse oximeter.",
+      "Why are 660 nm and 940 nm chosen?",
+      "How does the oximeter calculate saturation from the light absorbed?",
+      "What are the sources of error and limitations?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **wavelength (nm)**, about 550–1000; y-axis: **absorption**.",
+        "Two curves: **oxyhaemoglobin (HbO₂)** and **deoxyhaemoglobin (Hb)**. Deoxyhaemoglobin absorbs more in the red region; oxyhaemoglobin absorbs more in the infrared region.",
+        "**Isobestic points**, where the curves cross and absorption is independent of saturation, are at about **590 nm and 805 nm**.",
+        "Vertical lines mark the emitted wavelengths of **660 nm (red)** and **940 nm (infrared)**."
+      ]},
+      {"h": "2. Choice of wavelengths", "points": [
+        "At **660 nm** the difference is large: **deoxyhaemoglobin absorbs much more** than oxyhaemoglobin.",
+        "At **940 nm** the relationship reverses: **oxyhaemoglobin absorbs more**.",
+        "Using two wavelengths on opposite sides of the 805 nm isobestic point maximises the sensitivity of the ratio to changes in saturation.",
+        "Both lie on relatively flat parts of the curves, so small variations in LED wavelength cause little error; isobestic points are useful as reference wavelengths in other devices."
+      ]},
+      {"h": "3. Calculating saturation", "points": [
+        "Light-emitting diodes alternate red, infrared and off (to correct for ambient light) many times per second; a photodetector measures transmitted light.",
+        "Absorption has a constant **DC component** (tissue, venous blood, bone) and a pulsatile **AC component** from arterial blood.",
+        "The oximeter calculates the **ratio of ratios**: R = (AC₆₆₀/DC₆₆₀) / (AC₉₄₀/DC₉₄₀).",
+        "R is converted to SpO₂ using a **calibration curve derived from healthy volunteers**; an R of 1 corresponds to about 85%."
+      ]},
+      {"h": "4. Errors and limitations", "points": [
+        "**Carboxyhaemoglobin** absorbs like oxyhaemoglobin at 660 nm, giving a falsely high reading; **methaemoglobin** pushes the reading towards 85%.",
+        "Dyes (e.g. methylene blue), nail varnish, poor perfusion, motion artefact, venous pulsation and ambient light cause errors.",
+        "Accuracy is poor at low saturations, below the range of volunteer calibration data, and there is evidence of overestimation in patients with darker skin pigmentation.",
+        "It measures saturation, not oxygen content or ventilation: a patient on supplemental O₂ can be hypercapnic with a normal SpO₂, and there is a lag in detecting desaturation."
+      ]}
+    ],
+    "followup": "Why does a pulse oximeter read about 85% in significant methaemoglobinaemia, regardless of the true saturation?"
+  }
+]

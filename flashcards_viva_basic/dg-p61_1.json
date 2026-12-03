@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "At the end of a laparotomy you want to know if the patient is ready for reversal and extubation. The examiner hands you a blank sheet and asks you to draw the responses to nerve stimulation in normal muscle and in depolarising and non-depolarising block.",
+    "questions": [
+      "Describe the stimulation patterns used: single twitch, tetanus, post-tetanic twitch and train-of-four.",
+      "Draw the responses with normal muscle, total paralysis, depolarising block and non-depolarising block.",
+      "Explain the physiology of fade and post-tetanic potentiation.",
+      "How do you use these patterns clinically?"
+    ],
+    "answer": [
+      {"h": "1. Stimulation patterns", "points": [
+        "A **supramaximal** current is used (the diagram gives **60 mA**), with each pulse lasting **0.2 ms**, so every nerve fibre is stimulated and the response reflects only the degree of block.",
+        "**Single twitch**: single stimuli, usually at 1 Hz or slower.",
+        "**Tetanus**: **50 Hz for 5 seconds**; **post-tetanic twitch/count**: single twitches given shortly after a tetanus.",
+        "**Train-of-four (TOF)**: four stimuli **500 ms apart** (2 Hz); the ratio of the fourth to the first response is the **TOF ratio**."
+      ]},
+      {"h": "2. The responses", "points": [
+        "**Normal**: full, equal twitches; a sustained tetanic contraction; equal post-tetanic twitches; four equal TOF responses.",
+        "**Total paralysis**: no response (or only tiny marks) to any pattern.",
+        "**Depolarising block (phase I)**: all responses are **reduced but equal**; tetanus is weak but **sustained**; **no fade** and **no post-tetanic potentiation**.",
+        "**Non-depolarising block**: reduced twitches; tetanus **fades**; post-tetanic twitches are **larger than before** (potentiation) then decline; TOF shows **fade**, with each response smaller than the last."
+      ]},
+      {"h": "3. Physiology of fade and potentiation", "points": [
+        "Non-depolarising drugs block **presynaptic nicotinic receptors** as well as postsynaptic ones; the presynaptic receptors normally provide positive feedback to mobilise acetylcholine during repeated stimulation.",
+        "With them blocked, acetylcholine release falls with each successive stimulus, so the response **fades**.",
+        "During tetanus, acetylcholine synthesis and mobilisation increase and calcium builds up in the nerve terminal; for a short time afterwards more acetylcholine is released, giving **post-tetanic potentiation**.",
+        "Suxamethonium acts like acetylcholine on the postsynaptic receptor, so (in phase I) there is no fade; with large or repeated doses a **phase II block** develops, which looks like non-depolarising block."
+      ]},
+      {"h": "4. Clinical use", "points": [
+        "**TOF count** guides depth of block and reversal: neostigmine needs some recovery (ideally a TOF count of 4); deep block needs sugammadex (for rocuronium or vecuronium).",
+        "A **TOF ratio ≥ 0.9** (measured quantitatively) is needed before extubation to reduce the risk of residual block, aspiration and hypoxia.",
+        "When there is no TOF response, the **post-tetanic count** shows how deep the block is and how soon twitches will return.",
+        "Visual or tactile assessment of fade is unreliable above a TOF ratio of about 0.4, so **quantitative monitoring** (acceleromyography) is recommended."
+      ]}
+    ],
+    "followup": "Why should a tetanic stimulus not be repeated at the same site within a few minutes when using a post-tetanic count?"
+  }
+]

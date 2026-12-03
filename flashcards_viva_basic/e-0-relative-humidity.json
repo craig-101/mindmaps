@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about humidity, and why we humidify inspired gases for a patient who is intubated and ventilated.",
+    "questions": [
+      "Define absolute and relative humidity, and give the equation for relative humidity.",
+      "How does temperature affect relative humidity?",
+      "What is the normal water content of gas in the airway, and why does it matter for an intubated patient?",
+      "How can humidity be measured?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Absolute humidity** is the mass of water vapour in a given volume of gas, usually given in mg/L or g/m³.",
+        "**Relative humidity** is the amount of water vapour present compared with the amount needed to saturate the gas at the same temperature: RH = (water vapour present ÷ water vapour at saturation) × 100%.",
+        "It can also be written as the ratio of the actual vapour pressure to the saturated vapour pressure (SVP) at that temperature.",
+        "Fully saturated gas at 37 °C holds about **44 mg/L** of water, which gives an SVP of 6.3 kPa."
+      ]},
+      {"h": "2. Effect of temperature", "points": [
+        "The amount of water a gas can hold at saturation **rises with temperature**, so the denominator of the equation depends on temperature.",
+        "If saturated gas is **cooled**, it can no longer hold all its water, so the extra water condenses out as droplets (rain-out in breathing tubing).",
+        "If gas is **warmed** without adding water, its absolute humidity stays the same but its relative humidity falls.",
+        "This is why room air that feels moist gives a low relative humidity once it is warmed to body temperature."
+      ]},
+      {"h": "3. Clinical relevance", "points": [
+        "Normally the nose and upper airway warm and humidify inspired gas, so that by the **isothermic saturation boundary** (just below the carina) gas is at 37 °C and 100% RH.",
+        "Medical gases from cylinders and pipelines are **dry**, and an endotracheal tube bypasses the upper airway.",
+        "Breathing dry gas causes loss of water and heat, **impaired mucociliary clearance**, thick secretions, tube blockage, atelectasis and damage to the airway lining.",
+        "Humidification can be passive (heat and moisture exchanger) or active (heated water bath humidifier)."
+      ]},
+      {"h": "4. Measurement", "points": [
+        "**Hair hygrometer**: a hair lengthens as humidity rises; simple but only accurate in the middle of the range.",
+        "**Wet and dry bulb hygrometer**: evaporation cools the wet bulb, and the temperature difference is read against tables to give relative humidity.",
+        "**Regnault's hygrometer**: a silver tube is cooled until dew forms; the dew point gives the actual water vapour content.",
+        "Electronic sensors measure changes in capacitance or resistance as water is absorbed, and give a fast reading."
+      ]}
+    ],
+    "followup": "Why does gas leaving a heat and moisture exchanger never quite reach 100% relative humidity at 37 °C?"
+  }
+]

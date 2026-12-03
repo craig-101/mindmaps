@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "During volume-controlled ventilation of an asthmatic patient, the peak airway pressure suddenly rises. The examiner asks you about airway resistance and how you would measure it at the bedside.",
+    "questions": [
+      "Define airway resistance and give its equation, units and normal value.",
+      "Where in the respiratory tree is most of the resistance found, and why?",
+      "What factors increase airway resistance?",
+      "How can you estimate resistance on a ventilator? Work through an example."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Airway resistance is the **pressure difference needed to drive a unit flow of gas** through the airways: **R = ΔP / flow**.",
+        "ΔP is the pressure difference between the mouth and the alveoli; flow is in litres per second.",
+        "Units are **cmH₂O/L/s** (or kPa/L/s); normal is about **1–2 cmH₂O/L/s**.",
+        "It is analogous to Ohm's law; with laminar flow resistance follows Hagen–Poiseuille, so it is very sensitive to airway radius."
+      ]},
+      {"h": "2. Site of resistance", "points": [
+        "Most resistance lies in the **medium-sized bronchi**, not the smallest airways.",
+        "Although each small airway is narrow, there are so many in parallel that their **total cross-sectional area is huge**, so their combined resistance is low.",
+        "Flow in the large airways is fast and partly turbulent, adding resistance there; in the small airways flow is slow and laminar.",
+        "This is why early small-airways disease can be clinically silent on standard resistance measurements."
+      ]},
+      {"h": "3. Factors increasing resistance", "points": [
+        "**Bronchoconstriction** (asthma, anaphylaxis, parasympathetic stimulation), secretions and mucosal oedema reduce radius.",
+        "**Low lung volume**: airways are held open by radial traction from surrounding lung, so resistance rises as volume falls; it is lowest near TLC.",
+        "Dynamic compression of airways during forced expiration.",
+        "Equipment: a **narrow or kinked tracheal tube**, HME filters and high gas density (turbulent flow) all add resistance."
+      ]},
+      {"h": "4. Measurement on a ventilator", "points": [
+        "In volume control with constant inspiratory flow, add an **inspiratory pause**: peak pressure reflects resistance plus compliance; plateau pressure reflects compliance alone.",
+        "So **R ≈ (P_peak − P_plateau) / inspiratory flow**.",
+        "Example: P_peak 30 cmH₂O, P_plateau 20 cmH₂O, flow 60 L/min (1 L/s) → R = 10 / 1 = **10 cmH₂O/L/s**, well above normal and including the tube.",
+        "A rise in peak with an unchanged plateau points to a resistance problem (bronchospasm, kinked tube, secretions); a rise in both points to reduced compliance (e.g. pneumothorax)."
+      ]}
+    ],
+    "followup": "Why does heliox reduce the work of breathing through a narrowed upper airway but not in the small airways?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relaxation pressure–volume curves of the lung, the chest wall and the total respiratory system.",
+    "questions": [
+      "Draw the three curves, labelling the axes and key points.",
+      "Explain why FRC sits where it does.",
+      "How do the compliances of the lung and chest wall combine, and where is the total system most compliant?",
+      "How does general anaesthesia or obesity alter these curves and FRC?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **relaxation (transmural) pressure, cmH₂O**; y-axis: **lung volume as % vital capacity**.",
+        "**Lung curve**: lies entirely to the right of zero pressure — the lung always tends to recoil inwards, and needs positive transmural pressure to hold any volume.",
+        "**Chest wall curve**: crosses zero pressure at its **resting volume (about 70% VC)**; below this it tends to spring outwards, above it to recoil inwards.",
+        "**Total respiratory system curve**: the sum of the two pressures at each volume; it is **sigmoid** and crosses zero at **FRC (about 35–40% VC)**."
+      ]},
+      {"h": "2. Why FRC is there", "points": [
+        "At FRC the **inward elastic recoil of the lung exactly balances the outward recoil of the chest wall**, so total relaxation pressure is zero.",
+        "This is the resting end-expiratory volume, with respiratory muscles relaxed.",
+        "Because the two recoils oppose each other, intrapleural pressure is **sub-atmospheric** at FRC.",
+        "Above FRC the total system recoils inwards (expiration is passive); below FRC it springs outwards."
+      ]},
+      {"h": "3. Compliance", "points": [
+        "Compliance is the **slope of each curve (ΔV/ΔP)**.",
+        "Lung and chest wall are **in series**, so **1/C_total = 1/C_lung + 1/C_chest wall**; with each about 200 ml/cmH₂O, total is about 100 ml/cmH₂O.",
+        "The total curve is **steepest (most compliant) around FRC**, so normal tidal breathing occurs where least work is needed.",
+        "At very high and very low volumes the curves flatten, so more pressure is needed for each change in volume."
+      ]},
+      {"h": "4. Anaesthesia and obesity", "points": [
+        "General anaesthesia **reduces FRC** (loss of inspiratory muscle tone, diaphragm moving cephalad, supine position), shifting the balance point down.",
+        "**Obesity** reduces chest wall compliance (the chest wall curve shifts right), lowering FRC.",
+        "If FRC falls **below closing capacity**, small airways close during tidal breathing, causing **V/Q mismatch, atelectasis and hypoxaemia**.",
+        "PEEP, recruitment manoeuvres and head-up positioning help restore FRC."
+      ]}
+    ],
+    "followup": "What is closing capacity, and why does it rise with age?"
+  }
+]

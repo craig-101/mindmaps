@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a pneumotachograph and explain how it measures gas flow.",
+    "questions": [
+      "Draw and label a Fleisch pneumotachograph.",
+      "What physical principle does it rely on?",
+      "Why must flow through the resistance be laminar, and why is the device heated?",
+      "How is the signal used clinically, and what are the sources of error?"
+    ],
+    "answer": [
+      {"h": "1. The device", "points": [
+        "A tube through which **gas flows** across a **fixed, known resistance** made of **parallel fine tubes (or a mesh)**.",
+        "**Pressure ports (P1 and P2)** on either side of the resistance are connected to a **differential pressure transducer**.",
+        "The transducer measures the **pressure drop (ΔP)** across the resistance and the output is converted to flow."
+      ]},
+      {"h": "2. Principle", "points": [
+        "**Flow = ΔP / R**: the pressure drop across a fixed resistance is proportional to flow, an analogue of Ohm's law.",
+        "This only holds for **laminar flow**, described by the **Hagen–Poiseuille** equation, in which flow is directly proportional to pressure difference.",
+        "Because the resistance is fixed and known, measuring ΔP gives flow directly."
+      ]},
+      {"h": "3. Laminar flow and heating", "points": [
+        "Dividing the gas into **many small parallel channels** keeps the Reynolds number low so flow stays **laminar**.",
+        "In **turbulent flow** pressure drop is proportional to flow squared, so the linear relationship and the accuracy are lost at **high flows**.",
+        "The device is **heated to prevent condensation**: water droplets from expired gas would narrow the channels and **change the resistance**.",
+        "Laminar flow depends on **viscosity**, so the device is calibrated for the gas mixture in use; changes in gas composition introduce error."
+      ]},
+      {"h": "4. Clinical use and errors", "points": [
+        "**Integrating flow over time gives volume**, so it is used in spirometry and to produce flow–volume and pressure–volume loops on ventilators.",
+        "Errors: turbulent flow at high flow rates, condensation or secretions altering resistance, and changes in gas viscosity or temperature.",
+        "It measures flow in **both directions**, so inspiratory and expiratory volumes can be compared to detect leaks."
+      ]}
+    ],
+    "followup": "How does a variable-orifice flowmeter differ from a pneumotachograph, and why does a rotameter behave differently at low and high flows?"
+  }
+]

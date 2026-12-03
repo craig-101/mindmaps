@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the arachidonic acid pathway and show where anti-inflammatory drugs act.",
+    "questions": [
+      "Draw the pathway from membrane phospholipids to the prostanoids and leukotrienes.",
+      "What are the main actions of the products?",
+      "Where do corticosteroids, NSAIDs, aspirin, coxibs and leukotriene drugs act?",
+      "Use the pathway to explain the side effects of NSAIDs, aspirin-exacerbated respiratory disease and the antiplatelet effect of low-dose aspirin."
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "**Membrane phospholipids** → (**phospholipase A₂**) → **arachidonic acid**.",
+        "**Cyclo-oxygenase** route (COX-1 constitutive, COX-2 inducible): arachidonic acid → **PGG₂ → PGH₂** → prostacyclin (PGI₂), thromboxane A₂, PGE₂, PGF₂α/PGD₂.",
+        "**5-Lipoxygenase** route (leukocytes, mast cells): arachidonic acid → **LTA₄** → **LTB₄** and the cysteinyl leukotrienes **LTC₄, LTD₄, LTE₄**."
+      ]},
+      {"h": "2. Actions of the products", "points": [
+        "**Prostacyclin (PGI₂)**, from endothelium: vasodilation and ↓ platelet aggregation. **Thromboxane A₂**, from platelets: vasoconstriction and ↑ platelet aggregation.",
+        "**PGE₂**: fever, pain and inflammation; gastric mucosal protection; maintains renal blood flow; keeps the ductus arteriosus open.",
+        "**PGF₂α/PGD₂**: uterine contraction and bronchoconstriction.",
+        "**LTB₄**: neutrophil chemotaxis. **Cysteinyl leukotrienes**: bronchoconstriction and ↑ vascular permeability (the old 'SRS-A')."
+      ]},
+      {"h": "3. Drug sites", "points": [
+        "**Corticosteroids** inhibit phospholipase A₂ (via lipocortin), reducing both branches.",
+        "**NSAIDs** inhibit COX reversibly; **aspirin** inhibits it **irreversibly** (acetylation).",
+        "**Coxibs** selectively inhibit COX-2; **paracetamol** acts mainly centrally.",
+        "**Zileuton** inhibits 5-lipoxygenase; **montelukast** blocks the CysLT₁ receptor."
+      ]},
+      {"h": "4. Clinical consequences", "points": [
+        "Loss of protective PGE₂ and PGI₂: **gastric ulceration**, **reduced renal blood flow** (especially in hypovolaemia), and potential premature closure of the fetal ductus.",
+        "**Aspirin-exacerbated respiratory disease**: COX blockade shunts arachidonic acid down the lipoxygenase path, increasing leukotrienes and causing **bronchospasm**.",
+        "**Low-dose aspirin**: irreversibly blocks platelet COX-1; platelets have no nucleus and cannot make new enzyme for their **7–10 day lifespan**, so TXA₂ falls, while the endothelium can resynthesise COX and keep making PGI₂.",
+        "Coxibs spare platelet COX-1 and gastric protection but reduce endothelial PGI₂, shifting the balance towards thrombosis."
+      ]}
+    ],
+    "followup": "Why is NSAID use particularly risky in a hypovolaemic patient on an ACE inhibitor?"
+  }
+]

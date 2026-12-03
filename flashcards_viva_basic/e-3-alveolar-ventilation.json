@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with severe COPD is breathing rapidly and shallowly after an operation, and their PaCO₂ is rising despite a high minute volume. The examiner asks you about alveolar ventilation.",
+    "questions": [
+      "Define alveolar ventilation and state the equation.",
+      "What is dead space and what are its components?",
+      "How is alveolar ventilation related to PaCO₂?",
+      "Work through why rapid shallow breathing is inefficient."
+    ],
+    "answer": [
+      {"h": "1. Definition and equation", "points": [
+        "Alveolar ventilation is **the volume of fresh gas reaching the alveoli and taking part in gas exchange per minute**.",
+        "**V̇_A = (V_T − V_D) × RR**, where V_T is tidal volume, V_D dead space volume and RR respiratory rate.",
+        "Minute ventilation (V_T × RR) overestimates useful ventilation because part of each breath only ventilates dead space."
+      ]},
+      {"h": "2. Dead space", "points": [
+        "Dead space is the part of the tidal volume that **does not take part in gas exchange**.",
+        "**Anatomical dead space**: the conducting airways, about 2 ml/kg (≈150 ml in an adult), measured by Fowler's method.",
+        "**Alveolar dead space**: alveoli that are ventilated but not perfused (e.g. PE, low cardiac output, overdistension).",
+        "Physiological dead space = anatomical + alveolar, measured by the Bohr equation; apparatus dead space adds to it in anaesthetised patients."
+      ]},
+      {"h": "3. Relationship to PaCO₂", "points": [
+        "**PaCO₂ is inversely proportional to alveolar ventilation** at a given CO₂ production: PaCO₂ ∝ V̇CO₂ / V̇_A (the alveolar ventilation equation).",
+        "Halving alveolar ventilation roughly doubles PaCO₂; doubling it halves PaCO₂.",
+        "So rising PaCO₂ means alveolar ventilation is inadequate for CO₂ production, whatever the minute volume."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "Normal: V_T 500 ml, V_D 150 ml, RR 12 → minute ventilation 6.0 l/min, **V̇_A = 350 × 12 = 4.2 l/min**.",
+        "Rapid shallow: V_T 250 ml, V_D 150 ml, RR 24 → minute ventilation still 6.0 l/min, but **V̇_A = 100 × 24 = 2.4 l/min**.",
+        "Because dead space is a fixed volume per breath, small breaths waste a larger fraction on dead space; PaCO₂ rises even though minute ventilation is unchanged.",
+        "In COPD, increased alveolar dead space makes this worse."
+      ]}
+    ],
+    "followup": "How does the Bohr equation allow you to calculate physiological dead space, and what values do you need?"
+  }
+]

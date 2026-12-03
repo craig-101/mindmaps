@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the coronary arterial supply of the heart.",
+    "questions": [
+      "Draw the heart and label the main coronary arteries and their branches.",
+      "Which areas of the myocardium and conducting system does each artery supply?",
+      "What is meant by coronary dominance?",
+      "What is special about coronary blood flow, and why is this relevant to anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The arteries", "points": [
+        "Both coronary arteries arise from the **aortic sinuses** just above the aortic valve: right from the anterior sinus, left from the left posterior sinus.",
+        "The **right coronary artery** runs in the right atrioventricular groove, giving the **marginal branch** along the inferior border and usually the **posterior interventricular (descending) artery**.",
+        "The **left coronary artery** passes behind the pulmonary trunk and divides into the **anterior interventricular (LAD)** artery and the **circumflex** artery.",
+        "The circumflex runs in the left atrioventricular groove around to the back of the heart."
+      ]},
+      {"h": "2. Territories", "points": [
+        "**RCA**: right atrium, right ventricle, inferior part of the left ventricle and posterior third of the septum.",
+        "**LAD**: anterior left ventricle, apex and anterior two thirds of the septum, including much of the bundle branches.",
+        "**Circumflex**: lateral and posterior left ventricle and left atrium.",
+        "The **SA node** is supplied by the RCA in about 60% and the **AV node** by the RCA in about 80–90% of people, so inferior MI often causes bradycardia and heart block."
+      ]},
+      {"h": "3. Dominance", "points": [
+        "Dominance is defined by **which artery gives the posterior interventricular artery**.",
+        "**Right-dominant** in most people (about 70–85%); left-dominant (from the circumflex) in a minority; the rest are co-dominant.",
+        "In left dominance the left coronary supplies almost all of the left ventricle, so left main disease is more dangerous.",
+        "Venous drainage is mainly via the **coronary sinus** into the right atrium, with small anterior cardiac and Thebesian veins."
+      ]},
+      {"h": "4. Coronary flow and anaesthesia", "points": [
+        "Resting coronary flow is about **250 ml/min (≈5% of cardiac output)** and myocardial O₂ extraction is very high, so extra demand must be met by **increased flow**.",
+        "**Left ventricular perfusion occurs mainly in diastole**, because systolic compression of intramural vessels stops subendocardial flow.",
+        "Coronary perfusion pressure ≈ **aortic diastolic pressure − LVEDP**.",
+        "So in coronary disease, **avoid tachycardia** (shortens diastole), **hypotension** and **raised LVEDP**, and maintain O₂ content."
+      ]}
+    ],
+    "followup": "Why is the subendocardium of the left ventricle more vulnerable to ischaemia than the subepicardium?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structure of ketamine and then talk about the drug.",
+    "questions": [
+      "Draw the structure of ketamine and name its key chemical features.",
+      "What is its stereochemistry and why does that matter?",
+      "What is its mechanism of action?",
+      "What are its main clinical effects and uses?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "Ketamine is a **phencyclidine derivative**: a **chlorophenyl (benzene) ring** joined to a **cyclohexanone ring**.",
+        "The cyclohexanone carries a **ketone (C=O) group** and a **methylamino (NHCH₃) group**.",
+        "The chlorine is on the ortho position of the phenyl ring (2-chlorophenyl).",
+        "The carbon joining the two rings and bearing the methylamino group is a **chiral centre**."
+      ]},
+      {"h": "2. Stereochemistry", "points": [
+        "Because of the chiral centre ketamine exists as two **enantiomers**, R and S.",
+        "The standard preparation is a **racemic mixture**.",
+        "**S(+)-ketamine** is about **2–3 times more potent** than the R form, with faster recovery and fewer emergence phenomena.",
+        "This is an example of how enantiomers can differ in pharmacodynamics despite identical physicochemical properties."
+      ]},
+      {"h": "3. Mechanism", "points": [
+        "**Non-competitive NMDA receptor antagonist**, blocking the ion channel and reducing glutamate excitation.",
+        "This produces **dissociative anaesthesia**: a functional dissociation between the thalamocortical and limbic systems.",
+        "It also has actions at opioid, monoaminergic and muscarinic receptors."
+      ]},
+      {"h": "4. Clinical effects and uses", "points": [
+        "**Cardiovascular stimulation** via sympathetic activation (raised HR and BP), useful in shocked patients, although it is a direct myocardial depressant.",
+        "**Airway reflexes and respiratory drive are relatively preserved**, with bronchodilation (useful in asthma); salivation increases.",
+        "**Analgesia** at sub-anaesthetic doses; useful for opioid-sparing and in prehospital care.",
+        "Side effects include **emergence phenomena** (hallucinations, vivid dreams), raised intraocular pressure and nystagmus.",
+        "Can be given IV, IM, orally or intranasally; metabolised in the liver to the active metabolite **norketamine**."
+      ]}
+    ],
+    "followup": "Why might ketamine cause hypotension in a critically ill patient with exhausted catecholamine stores?"
+  }
+]

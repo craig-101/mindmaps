@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about heat, temperature and the energy needed to warm a patient or a bag of fluid in theatre.",
+    "questions": [
+      "What is the difference between heat and temperature? State the equation relating heat energy to a change in temperature.",
+      "Define specific heat capacity and latent heat, with their units.",
+      "Why does evaporation cool a patient so effectively?",
+      "How does this explain why cold IV fluids and open body cavities cause perioperative hypothermia?"
+    ],
+    "answer": [
+      {"h": "1. Heat versus temperature", "points": [
+        "**Heat is a form of energy** (joules); temperature is the thermodynamic state that determines the direction of heat flow (kelvin).",
+        "Heat flows spontaneously from a hotter to a colder body until temperatures are equal.",
+        "**Q = m × c × ΔT**: the heat needed equals mass × specific heat capacity × temperature change.",
+        "So a large mass with a high specific heat capacity needs a lot of energy to change its temperature."
+      ]},
+      {"h": "2. Specific heat capacity and latent heat", "points": [
+        "**Specific heat capacity (c)** is the energy needed to raise the temperature of 1 kg of a substance by 1 K (J/kg/K).",
+        "**Heat capacity** is the energy to raise a whole object by 1 K (J/K), i.e. m × c.",
+        "**Latent heat (L)** is the energy needed to change the state of 1 kg of a substance with no change in temperature (J/kg): **Q = m × L**.",
+        "Water has a high specific heat capacity (about 4.2 kJ/kg/K), so body tissue, being mostly water, buffers temperature change."
+      ]},
+      {"h": "3. Evaporation", "points": [
+        "When a liquid evaporates, the molecules leaving need **latent heat of vaporisation**, which is taken from the remaining liquid and its surroundings.",
+        "Water's latent heat of vaporisation is large, so small volumes of evaporated sweat, skin prep or water from open viscera remove a lot of heat.",
+        "The same principle cools a volatile agent in a vaporiser as it vaporises, lowering its SVP — hence temperature compensation and heat sinks in vaporisers.",
+        "Evaporation, alongside radiation (the largest loss), convection and conduction, makes up perioperative heat loss."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "Cold IV fluid must be warmed to body temperature by the patient: Q = m × c × ΔT, so **large volumes or big temperature differences cost a lot of heat**.",
+        "Example: warming 1 kg (about 1 l) of fluid from 20 °C to 37 °C with c ≈ 4.2 kJ/kg/K needs 1 × 4.2 × 17 ≈ 71 kJ, all drawn from the patient.",
+        "Open abdomen or chest increases evaporative and convective losses.",
+        "Hence **fluid warmers, forced-air warming, warmed humidified gases and covering exposed areas** reduce hypothermia and its effects (coagulopathy, infection, shivering, delayed drug metabolism)."
+      ]}
+    ],
+    "followup": "Why does a humidified heat and moisture exchanger reduce heat loss from the respiratory tract, and which form of heat loss does it mainly address?"
+  }
+]

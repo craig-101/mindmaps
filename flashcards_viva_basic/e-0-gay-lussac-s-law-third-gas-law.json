@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the third gas law and why a full oxygen cylinder left in a hot car or a fire is dangerous.",
+    "questions": [
+      "State Gay-Lussac's law and the conditions under which it applies.",
+      "Why must temperature be expressed in kelvin?",
+      "Explain the law in terms of the kinetic theory of gases.",
+      "Work through what happens to the pressure in a sealed cylinder heated from 27 °C to 327 °C, and give its clinical relevance."
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "**At constant volume, the pressure of a fixed mass of gas is directly proportional to its absolute temperature**: P/T = constant, or P₁/T₁ = P₂/T₂.",
+        "It is one of the three ideal gas laws, alongside Boyle's law (constant temperature) and Charles' law (constant pressure).",
+        "Together they combine into the ideal gas equation, PV = nRT.",
+        "It applies strictly to an ideal gas; real gases deviate near their critical temperature and at very high pressure."
+      ]},
+      {"h": "2. Why kelvin", "points": [
+        "The proportionality only holds on an **absolute scale whose zero is the point at which molecular motion (and so pressure) would theoretically cease**.",
+        "0 K = −273.15 °C, and a 1 K step is the same size as a 1 °C step.",
+        "Using Celsius gives nonsense: doubling from 10 °C to 20 °C does not double pressure, because 283 K → 293 K is only about a 3.5% rise."
+      ]},
+      {"h": "3. Kinetic theory", "points": [
+        "Gas pressure is produced by **molecules colliding with the container walls**.",
+        "Mean molecular kinetic energy is proportional to absolute temperature, so heating makes molecules move faster.",
+        "In a rigid container they cannot spread out, so they hit the walls more often and with more momentum, and pressure rises in proportion to T."
+      ]},
+      {"h": "4. Worked example and relevance", "points": [
+        "27 °C = 300 K and 327 °C = 600 K, so absolute temperature doubles and **pressure doubles**: a cylinder at 13 700 kPa would reach about 27 400 kPa.",
+        "This is why cylinders are stored away from heat and why they have bursting discs or fusible plugs as safety features.",
+        "Conversely, cooling a cylinder lowers its pressure; cylinders are filled and gauges read assuming ambient temperature.",
+        "Note it applies to a gas only: a N₂O cylinder contains liquid and vapour, so its pressure follows the saturated vapour pressure rather than this law."
+      ]}
+    ],
+    "followup": "Why does the gauge pressure of a nitrous oxide cylinder not fall steadily as it is used, unlike an oxygen cylinder?"
+  }
+]

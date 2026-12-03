@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw log dose–response curves for a full agonist and show how they change with a partial agonist, a competitive antagonist and a non-competitive antagonist.",
+    "questions": [
+      "Draw the log dose–response curve for a full agonist and label the axes, maximum effect and ED₅₀.",
+      "Add the curves for a partial agonist alone and for a full agonist in the presence of a partial agonist.",
+      "Add the effects of a competitive and a non-competitive antagonist, explaining the difference.",
+      "Give clinical examples of each."
+    ],
+    "answer": [
+      {"h": "1. Full agonist", "points": [
+        "Axes: **effect (as a fraction of maximum, 0–1) on y, log dose on x**; the log scale turns a hyperbola into a **sigmoid curve** with a near-linear middle portion.",
+        "A full agonist has **intrinsic activity (IA) = 1**: it can produce the maximum possible response.",
+        "**ED₅₀** is the dose producing 50% of the maximum effect and is a measure of **potency**; the height of the plateau reflects **efficacy**."
+      ]},
+      {"h": "2. Partial agonist", "points": [
+        "A partial agonist has **0 < IA < 1**: even at full receptor occupancy its curve **plateaus below the maximum**.",
+        "With a full agonist present, the combined curve starts at the partial agonist's own effect at low agonist doses.",
+        "As agonist dose rises, the partial agonist competes for receptors and **acts as an antagonist**, shifting the curve to the right, but enough agonist still reaches the full maximum.",
+        "Potency and efficacy are separate: a partial agonist can be highly potent but still have low efficacy."
+      ]},
+      {"h": "3. Antagonists", "points": [
+        "**Competitive (reversible) antagonist**: binds the same site without activating it; the curve shifts **in parallel to the right**, ED₅₀ rises, and the **maximum is unchanged** because enough agonist overcomes the block.",
+        "**Non-competitive antagonist**: binds irreversibly or at a different (allosteric) site, so extra agonist cannot overcome it; the **maximum response is reduced**.",
+        "Antagonists themselves have affinity but **no intrinsic activity** (IA = 0)."
+      ]},
+      {"h": "4. Clinical examples", "points": [
+        "Full agonists: morphine and fentanyl at µ-opioid receptors.",
+        "Partial agonist: **buprenorphine** at µ receptors, which can blunt the effect of full agonists given afterwards.",
+        "Competitive antagonists: **naloxone** at opioid receptors; non-depolarising neuromuscular blockers, overcome by raising ACh with neostigmine.",
+        "Non-competitive (irreversible): **phenoxybenzamine** at α-adrenoceptors, used before phaeochromocytoma surgery; recovery needs new receptor synthesis."
+      ]}
+    ],
+    "followup": "What is the difference between affinity, efficacy and potency, and which of them does ED₅₀ measure?"
+  }
+]

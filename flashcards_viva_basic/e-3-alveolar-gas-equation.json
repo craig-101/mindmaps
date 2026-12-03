@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient in recovery is hypoventilating after opioids. The examiner asks you how you would calculate their alveolar oxygen tension.",
+    "questions": [
+      "State the alveolar gas equation and define each term.",
+      "Why is it needed and what assumptions does it make?",
+      "Calculate the PAO₂ for a healthy adult breathing room air at sea level.",
+      "Use it to explain why hypoventilation causes hypoxaemia and how supplemental oxygen corrects this."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**PAO₂ = FiO₂(PB − PH₂O) − PaCO₂/RQ**.",
+        "FiO₂ is the inspired oxygen fraction; PB is barometric pressure; PH₂O is saturated water vapour pressure at 37 °C (6.3 kPa).",
+        "PaCO₂ is arterial CO₂ tension, used because it is measurable and approximates alveolar PCO₂.",
+        "RQ is the respiratory quotient (CO₂ produced/O₂ consumed), about **0.8** on a mixed diet."
+      ]},
+      {"h": "2. Why and assumptions", "points": [
+        "Alveolar PO₂ cannot be measured directly, so it is **derived** from measurable values.",
+        "Inspired gas is humidified in the airways, diluting oxygen; then oxygen is removed and CO₂ added in the alveoli.",
+        "Dividing PaCO₂ by RQ accounts for more O₂ being taken up than CO₂ is given out.",
+        "Assumes **PACO₂ = PaCO₂**, steady state, no CO₂ in inspired gas, and it is a simplified form (ignores a small correction factor)."
+      ]},
+      {"h": "3. Room air at sea level", "points": [
+        "PB − PH₂O = 101.3 − 6.3 ≈ 95 kPa.",
+        "Inspired humidified PO₂ = 0.21 × 95 ≈ 20 kPa.",
+        "PaCO₂/RQ = 5.3/0.8 ≈ 6.6 kPa.",
+        "PAO₂ ≈ 20 − 6.6 ≈ **13.3 kPa**; comparing with PaO₂ gives the **A–a gradient**, normally small in the young."
+      ]},
+      {"h": "4. Hypoventilation", "points": [
+        "Hypoventilation raises PaCO₂, and because of the PaCO₂/RQ term **PAO₂ falls as PaCO₂ rises**.",
+        "Example: PaCO₂ 10 kPa on air gives PAO₂ ≈ 20 − 12.5 ≈ 7.5 kPa — significant hypoxaemia with a normal A–a gradient.",
+        "Increasing FiO₂ to 0.3 raises the first term to 0.3 × 95 ≈ 28.5 kPa, so PAO₂ is restored even though CO₂ remains high.",
+        "So **supplemental oxygen masks hypoventilation on the pulse oximeter**; CO₂ retention must be assessed separately (capnography or blood gas)."
+      ]}
+    ],
+    "followup": "How does altitude affect the alveolar gas equation, and why does hyperventilation help at altitude?"
+  }
+]

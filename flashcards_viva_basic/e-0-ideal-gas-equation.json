@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the ideal gas equation and how it relates to the gases you use every day in theatre.",
+    "questions": [
+      "State the ideal gas equation and define each term with its units.",
+      "How do the individual gas laws (Boyle, Charles and the third gas law) fit into it?",
+      "What is an ideal gas, and when do real anaesthetic gases deviate from ideal behaviour?",
+      "How would you use it to estimate the contents of an oxygen cylinder?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**PV = nRT**: P is absolute pressure (Pa), V is volume (m³), n is the number of moles, T is absolute temperature (K).",
+        "R is the **universal gas constant, 8.314 J K⁻¹ mol⁻¹**; it is the same for every gas because it describes the gas per mole, not per gram.",
+        "Avogadro's hypothesis follows: equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, so **1 mole of any gas occupies 22.4 L at STP** (273 K, 101.3 kPa).",
+        "Temperature must be in kelvin and pressure must be absolute (not gauge), otherwise the proportionalities do not hold."
+      ]},
+      {"h": "2. The individual gas laws", "points": [
+        "**Boyle's law**: at constant temperature, PV = constant (pressure and volume are inversely proportional).",
+        "**Charles' law**: at constant pressure, V ∝ T.",
+        "**Gay-Lussac's (third) law**: at constant volume, P ∝ T.",
+        "Combining all three for a fixed mass of gas gives PV/T = constant; adding Avogadro's law (V ∝ n) gives PV = nRT."
+      ]},
+      {"h": "3. Ideal vs real gases", "points": [
+        "An ideal gas has **molecules of negligible volume with no intermolecular forces**, and collisions are perfectly elastic.",
+        "Real gases deviate at **high pressure** (molecular volume becomes significant) and **low temperature** (intermolecular attraction matters).",
+        "Deviation is greatest near the critical temperature, so gases stored as liquids, such as **N₂O and CO₂**, do not obey the gas laws in the cylinder.",
+        "O₂, N₂ and air at room temperature are well above their critical temperatures and behave close to ideally."
+      ]},
+      {"h": "4. Clinical use: cylinder contents", "points": [
+        "At constant temperature and with a fixed cylinder volume, **pressure is proportional to the amount of gas** (P ∝ n), so the gauge reading reflects the contents of an O₂ cylinder.",
+        "By Boyle's law, P₁V₁ = P₂V₂: a 10 L cylinder at about 13,700 kPa (137 bar) releases roughly 10 × 137 ≈ 1370 L at atmospheric pressure.",
+        "So a cylinder at half its full pressure is about half full.",
+        "This does **not** apply to N₂O: its gauge pressure stays constant while liquid remains, so contents are found by **weighing** the cylinder."
+      ]}
+    ],
+    "followup": "Why does the pressure gauge on a nitrous oxide cylinder stay constant until the cylinder is nearly empty, and why might it briefly fall during heavy use?"
+  }
+]

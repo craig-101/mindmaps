@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a pressure regulator (reducing valve) as found between an oxygen cylinder and the anaesthetic machine, and to explain how it works.",
+    "questions": [
+      "Why is a pressure regulator needed?",
+      "Draw the regulator and label its parts.",
+      "Explain how it keeps the outlet pressure constant, using the balance of forces.",
+      "What safety features are associated with it, and what is a second-stage regulator for?"
+    ],
+    "answer": [
+      {"h": "1. Why it is needed", "points": [
+        "A full oxygen cylinder is at up to **13 700 kPa**, and this pressure **falls as the cylinder empties**.",
+        "The machine and flowmeters are designed to work at a **steady, lower pressure of about 400 kPa** (similar to pipeline pressure).",
+        "Without a regulator, flows would keep changing as cylinder pressure fell, and the high pressure could **damage** the machine components.",
+        "A regulator also allows **fine control** of flow at the flowmeters."
+      ]},
+      {"h": "2. The parts", "points": [
+        "A **high-pressure chamber** receives gas from the cylinder; a **low-pressure chamber** delivers gas **to the machine at about 400 kPa**.",
+        "Between them is a **valve seat and poppet**, attached by a stem to a flexible **diaphragm** that forms the roof of the low-pressure chamber.",
+        "Above the diaphragm is a **spring**, whose tension is set by an **adjusting screw**; the spring **pushes the diaphragm down, opening the valve**.",
+        "The space above the diaphragm has a **vent to atmosphere**, so only the spring acts on its upper side."
+      ]},
+      {"h": "3. Balance of forces", "points": [
+        "Gas in the low-pressure chamber **pushes the diaphragm up**, which closes the valve.",
+        "At equilibrium: **outlet pressure × diaphragm area = spring force**. As an illustration, a spring force of 400 N acting on a diaphragm of 0.001 m² balances an outlet pressure of 400 N ÷ 0.001 m² = 400 000 Pa = **400 kPa**.",
+        "If more flow is drawn, outlet pressure falls, the **spring wins and opens the valve wider**; if outlet pressure rises, the **diaphragm lifts and closes** the valve.",
+        "So **outlet pressure stays constant while cylinder pressure falls**; tightening the adjusting screw raises the set pressure."
+      ]},
+      {"h": "4. Safety features and second-stage regulators", "points": [
+        "A **relief valve** vents gas at about **700 kPa** if the regulator fails, protecting the machine from high pressure.",
+        "Regulators are made for a **specific gas**, and connect to cylinders via the **pin index system** to prevent the wrong cylinder being fitted.",
+        "Materials in contact with high-pressure oxygen must be **free of oil and grease**, as rapid compression of oxygen can cause fire or explosion.",
+        "**Second-stage regulators** on the machine **smooth out fluctuations in pipeline pressure**, giving a constant flow at the flowmeters."
+      ]}
+    ],
+    "followup": "Why does the pressure gauge on a nitrous oxide cylinder not show how full the cylinder is, until it is nearly empty?"
+  }
+]

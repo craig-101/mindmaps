@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "An elderly hypertensive patient becomes hypotensive under anaesthesia and is oliguric afterwards. The examiner hands you a blank sheet and asks you to draw and explain renal autoregulation.",
+    "questions": [
+      "Draw renal blood flow and GFR against mean arterial pressure, with normal values.",
+      "What are the mechanisms of autoregulation?",
+      "What happens outside the autoregulatory range, and what shifts the curve?",
+      "What is the clinical relevance for anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "**x-axis: mean arterial pressure (mmHg); left y-axis: renal blood flow (ml/min); right y-axis: GFR (ml/min)**.",
+        "Both RBF and GFR rise with MAP from zero, then form a **near-flat plateau** across the **autoregulatory range, MAP about 75–160 mmHg**.",
+        "On the plateau, **RBF is about 1200 ml/min (about 20% of cardiac output)** and **GFR is about 125 ml/min**.",
+        "Above about 160 mmHg both rise steeply again as autoregulation is overcome."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Myogenic response** of the **afferent arteriole**: a rise in pressure stretches the smooth muscle, which opens stretch-activated channels, lets Ca²⁺ in and makes the vessel **constrict**, so flow stays constant.",
+        "**Tubuloglomerular feedback**: the **macula densa** in the distal tubule senses the NaCl delivered to it; if GFR rises, more NaCl arrives and signals (via adenosine) cause **afferent constriction**, bringing GFR back down.",
+        "Both act on the afferent arteriole, so RBF and GFR are protected **together**.",
+        "Autoregulation is an **intrinsic** property: it still works in a denervated (transplanted) kidney."
+      ]},
+      {"h": "3. Outside the range and shifts", "points": [
+        "**Below about 75 mmHg** the arterioles are maximally dilated and flow becomes **pressure dependent**: RBF and GFR fall with MAP.",
+        "Above the upper limit, flow rises with pressure and the glomeruli are exposed to damaging pressures.",
+        "**Chronic hypertension shifts the plateau to the right**, so a 'normal' MAP may be below the lower limit for that patient.",
+        "Sympathetic stimulation, angiotensin II and catecholamines can override autoregulation and reduce RBF (for example in haemorrhage)."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "In the case described, **hypotension below this patient's (right-shifted) lower limit** reduces RBF and GFR, contributing to oliguria and **acute kidney injury**.",
+        "The aim is to keep MAP **close to the patient's usual baseline**, not just above a fixed number.",
+        "**Volatile agents** largely preserve autoregulation at usual doses, but anaesthesia-induced hypotension and sympathetic activation reduce RBF.",
+        "Nephrotoxic drugs (NSAIDs, which block vasodilator prostaglandins, and ACE inhibitors, which reduce efferent tone) make the kidney more vulnerable during low perfusion."
+      ]}
+    ],
+    "followup": "Why can GFR be maintained despite a fall in renal blood flow when angiotensin II levels are high?"
+  }
+]

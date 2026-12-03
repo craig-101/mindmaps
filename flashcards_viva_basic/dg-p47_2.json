@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to perform a sub-Tenon's or peribulbar block for cataract surgery. The examiner hands you a blank sheet and asks you to draw the orbital apex and the bones of the orbit.",
+    "questions": [
+      "Which bones form the orbit?",
+      "Draw the orbital apex showing the common tendinous ring, the superior and inferior orbital fissures and the optic canal.",
+      "Which structures pass inside and outside the common tendinous ring?",
+      "Why does this anatomy matter for eye blocks?"
+    ],
+    "answer": [
+      {"h": "1. Bones of the orbit", "points": [
+        "The orbit is a pyramid formed by **seven bones**: frontal, sphenoid, zygomatic, maxilla, lacrimal, ethmoid and palatine.",
+        "**Roof**: mainly frontal; **lateral wall**: zygomatic and greater wing of sphenoid.",
+        "**Floor**: mainly maxilla; **medial wall**: maxilla, lacrimal, ethmoid and sphenoid.",
+        "The thin medial wall and floor are the weakest parts (blow-out fractures); the medial wall is at risk with deep medial needle placement."
+      ]},
+      {"h": "2. The orbital apex", "points": [
+        "The **common tendinous ring (annulus of Zinn)** is the origin of the four rectus muscles and encircles the optic canal and the central part of the superior orbital fissure.",
+        "The **optic canal** transmits the **optic nerve and ophthalmic artery**.",
+        "The **superior orbital fissure** lies between the greater and lesser wings of sphenoid, partly inside and partly outside the ring.",
+        "The **inferior orbital fissure** lies between the floor and lateral wall."
+      ]},
+      {"h": "3. Inside and outside the ring", "points": [
+        "**Outside the ring (superior orbital fissure, lateral part)**: lacrimal, frontal and **trochlear** nerves and the **superior ophthalmic vein** ('Live Frankly To See Absolutely No Insult' as a mnemonic for the fissure contents).",
+        "**Inside the ring**: superior and inferior divisions of the **oculomotor** nerve, the **nasociliary** nerve and the **abducens** nerve, along with the optic nerve and ophthalmic artery from the optic canal.",
+        "**Inferior orbital fissure**: the **infraorbital nerve and artery** (the infraorbital nerve is a branch of the maxillary nerve, V2) and the inferior ophthalmic vein."
+      ]},
+      {"h": "4. Relevance to eye blocks", "points": [
+        "The rectus muscles form a **muscle cone**; a **retrobulbar (intraconal)** block deposits local anaesthetic inside it, acting on the oculomotor, abducens, nasociliary and ciliary nerves.",
+        "The **trochlear nerve lies outside the cone**, so superior oblique movement may persist after an intraconal block.",
+        "**Peribulbar (extraconal)** blocks rely on spread into the cone and need larger volumes; **sub-Tenon's** blocks avoid sharp needles near the globe.",
+        "Complications include globe perforation, retrobulbar haemorrhage, optic nerve injury and **brainstem anaesthesia** from injection into the optic nerve sheath, which is continuous with the subarachnoid space.",
+        "Traction on the extraocular muscles can trigger the **oculocardiac reflex** (trigeminal afferent, vagal efferent) causing bradycardia."
+      ]}
+    ],
+    "followup": "How would you recognise and manage brainstem anaesthesia after a retrobulbar block?"
+  }
+]

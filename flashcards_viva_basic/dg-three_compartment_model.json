@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the three-compartment pharmacokinetic model that underlies target-controlled infusion of propofol.",
+    "questions": [
+      "Draw and label the three-compartment model, including the rate constants.",
+      "What does each compartment represent physiologically?",
+      "What is the effect site, and what is ke0?",
+      "How does the model explain context-sensitive half-time and the way a TCI pump works?"
+    ],
+    "answer": [
+      {"h": "1. The model", "points": [
+        "A **central compartment V1** receives the drug (bolus or infusion) and is the only site of **elimination (k10)**.",
+        "V1 exchanges drug with a **rapidly equilibrating compartment V2** (k12 out, k21 back) and a **slowly equilibrating compartment V3** (k13 out, k31 back).",
+        "**k_xy is the rate constant for transfer from compartment x to y**, in min⁻¹.",
+        "Clearance = **V1 × k10**; intercompartmental clearances are defined in the same way."
+      ]},
+      {"h": "2. Physiological meaning", "points": [
+        "**V1**: plasma plus highly perfused organs such as brain and heart; drug is given and removed here.",
+        "**V2**: vessel-rich tissue and muscle, which equilibrates quickly.",
+        "**V3**: vessel-poor tissue, mainly **fat**, which takes up drug slowly and releases it slowly.",
+        "The compartments are **mathematical constructs**, not real anatomical spaces."
+      ]},
+      {"h": "3. Effect site", "points": [
+        "The **effect site (Ce)** is a theoretical compartment of **negligible volume** linked to V1, representing where the drug acts (the brain).",
+        "**ke0** is the rate constant for equilibration between plasma and effect site; a larger ke0 means faster onset.",
+        "Because its volume is negligible, it does not alter the plasma concentrations.",
+        "It explains the **delay (hysteresis)** between peak plasma concentration and peak clinical effect."
+      ]},
+      {"h": "4. Context-sensitive half-time and TCI", "points": [
+        "Context-sensitive half-time is the time for plasma concentration to halve after stopping an infusion of a given duration.",
+        "It **lengthens as V2 and V3 fill**, because drug returns to V1 (k21, k31) after the infusion stops and opposes the fall in concentration.",
+        "A **TCI pump** uses the model to calculate a bolus to fill V1, then a declining infusion to replace drug lost to V2, V3 and elimination, to hold a target plasma (Cp) or effect-site (Ce) concentration.",
+        "Models differ in how they scale V1 and the rate constants: **Marsh (weight)**, **Schnider (age, height, lean body mass)**, **Eleveld (age, weight, height, sex)**."
+      ]}
+    ],
+    "followup": "Why does an effect-site targeted TCI give a larger initial bolus than a plasma-targeted one for the same target?"
+  }
+]

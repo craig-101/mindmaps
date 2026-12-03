@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the hypothalamus and pituitary gland, showing the blood supply and the hormones released by each lobe.",
+    "questions": [
+      "Draw the hypothalamus, anterior and posterior pituitary and their relationship to the optic chiasm.",
+      "Describe the blood supply, including the hypophyseal portal system.",
+      "Which hormones are released from each lobe, and how is their release controlled?",
+      "What are the anaesthetic implications of pituitary disease and pituitary surgery?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "The **hypothalamus** lies above, connected to the pituitary by the pituitary stalk; the **optic chiasm** lies just above and in front of the stalk.",
+        "The **anterior pituitary (adenohypophysis)** is glandular tissue; the **posterior pituitary (neurohypophysis)** is neural tissue, an extension of the hypothalamus.",
+        "Neurons of the **supraoptic and paraventricular nuclei** send axons down the stalk to end in the posterior pituitary.",
+        "In standard teaching the supraoptic nucleus produces mainly ADH and the paraventricular nucleus mainly oxytocin, although both make some of each."
+      ]},
+      {"h": "2. Blood supply", "points": [
+        "The **superior hypophyseal artery** (from the internal carotid) supplies a primary capillary plexus in the median eminence.",
+        "Hypothalamic releasing hormones are secreted into this plexus and carried by the **hypophyseal portal veins** to a second capillary bed in the anterior pituitary.",
+        "This **portal system** delivers releasing hormones in high concentration directly to the anterior pituitary cells.",
+        "The **inferior hypophyseal artery** supplies the posterior pituitary; both lobes drain via venous channels into the systemic circulation."
+      ]},
+      {"h": "3. Hormones and control", "points": [
+        "**Anterior**: prolactin, GH, ACTH, TSH, FSH and LH, controlled by hypothalamic releasing (and inhibiting, e.g. dopamine for prolactin) hormones via the portal system, with negative feedback from target organ hormones.",
+        "**Posterior**: **oxytocin and ADH**, made in hypothalamic cell bodies, transported down axons and released by nerve impulses directly into the blood.",
+        "ADH release is triggered mainly by raised plasma osmolality and by hypovolaemia; oxytocin by suckling and cervical stretch."
+      ]},
+      {"h": "4. Anaesthetic implications", "points": [
+        "Tumours compressing the optic chiasm cause a **bitemporal hemianopia**.",
+        "**Acromegaly** (excess GH): difficult airway (macroglossia, soft tissue thickening), sleep apnoea, cardiomyopathy and diabetes; **Cushing's disease**: hypertension, hyperglycaemia, obesity, fragile skin.",
+        "Perioperative steroid cover may be needed for ACTH deficiency, and thyroid status should be checked.",
+        "After surgery watch for **diabetes insipidus** (dilute polyuria, rising sodium) and less commonly SIADH."
+      ]}
+    ],
+    "followup": "How would you confirm and manage diabetes insipidus after transsphenoidal surgery?"
+  }
+]

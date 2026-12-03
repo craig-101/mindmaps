@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a defibrillator and asks how it stores and delivers the energy for a shock, starting with the equation for the energy stored in a capacitor.",
+    "questions": [
+      "What is a capacitor, and what is the equation for the energy it stores?",
+      "Define the terms and their units.",
+      "Work through an example: how much energy is stored in a 32 µF capacitor charged to 5000 V?",
+      "Why is the energy delivered to the patient less than the energy stored, and how is the current waveform shaped?"
+    ],
+    "answer": [
+      {"h": "1. The capacitor and the equation", "points": [
+        "A capacitor is **two conducting plates separated by an insulator (dielectric)**; it stores electrical charge, and therefore energy, in the electric field between the plates.",
+        "**E = ½CV²**: the stored energy is half the capacitance multiplied by the square of the voltage.",
+        "It can also be written E = ½QV, since charge Q = CV.",
+        "The ½ arises because the voltage rises progressively from zero as the capacitor charges, so the average voltage during charging is half the final value."
+      ]},
+      {"h": "2. Terms and units", "points": [
+        "E is energy in **joules (J)**.",
+        "C is capacitance in **farads (F)**: the charge stored per volt (1 F = 1 coulomb per volt). Defibrillator capacitors are in the microfarad range.",
+        "V is the potential difference across the plates in **volts (V)**.",
+        "Because energy rises with **V²**, doubling the charging voltage quadruples the stored energy."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "E = ½ × 32 × 10⁻⁶ F × (5000 V)².",
+        "(5000)² = 25 × 10⁶, so E = ½ × 32 × 10⁻⁶ × 25 × 10⁶ = ½ × 800 = **400 J**.",
+        "Selecting a lower energy on the defibrillator simply charges the capacitor to a lower voltage."
+      ]},
+      {"h": "4. Delivered versus stored energy", "points": [
+        "**Delivered energy is less than stored energy** because some is lost as heat in the internal resistance of the circuit and the inductor, and in the electrode–skin interface.",
+        "The energy actually reaching the myocardium also depends on **transthoracic impedance**, reduced by good pad contact, gel pads and shocking at end-expiration.",
+        "An **inductor** in the discharge circuit prolongs and smooths the current pulse; without it the capacitor would discharge in a brief, high-peak spike that damages the myocardium.",
+        "Modern **biphasic** defibrillators reverse current direction part-way through and compensate for patient impedance, so they defibrillate effectively at lower energies than monophasic devices."
+      ]}
+    ],
+    "followup": "Why does a defibrillator take a few seconds to charge but deliver its energy in a few milliseconds?"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with ischaemic heart disease becomes hypertensive and tachycardic at laryngoscopy, with HR 100/min and BP 150/90 mmHg. The examiner asks you about the rate–pressure product.",
+    "questions": [
+      "What is the rate–pressure product and how is it calculated?",
+      "Calculate it for this patient and interpret the result.",
+      "What are the determinants of myocardial oxygen demand, and why does RPP track it?",
+      "What are its limitations, and how would you reduce myocardial oxygen demand here?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**RPP = heart rate × systolic blood pressure**, a simple bedside index of myocardial oxygen demand.",
+        "It has units of mmHg/min but is usually quoted as a number.",
+        "A value above about 12 000 is associated with an increased risk of myocardial ischaemia in patients with coronary disease."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "RPP = 100 × 150 = **15 000**, above the ischaemic threshold of about 12 000.",
+        "This patient's myocardial oxygen demand has risen sharply at the moment their supply may be fixed by coronary stenoses.",
+        "It is a cue to blunt the pressor response and watch for ST changes."
+      ]},
+      {"h": "3. Myocardial O₂ demand", "points": [
+        "The main determinants are **heart rate, wall tension and contractility**.",
+        "Wall tension follows the Laplace relationship: it rises with intraventricular pressure and radius and falls with wall thickness.",
+        "Systolic pressure approximates the pressure the ventricle generates (and so wall tension), and HR gives the number of contractions per minute, so their product tracks demand.",
+        "The heart extracts most of the oxygen delivered to it even at rest, so increased demand must be met by increased coronary flow."
+      ]},
+      {"h": "4. Limitations and management", "points": [
+        "RPP ignores **supply**: tachycardia shortens diastole, when most left coronary flow occurs, so a high RPP from tachycardia is worse than the same RPP from hypertension.",
+        "It also ignores ventricular size, wall thickness and contractility, and diastolic pressure (coronary perfusion pressure).",
+        "Reduce demand by attenuating the pressor response: adequate depth of anaesthesia, opioids such as fentanyl or remifentanil, and β-blockers to slow the heart.",
+        "Maintain supply: preserve diastolic pressure, oxygenation and haemoglobin."
+      ]}
+    ],
+    "followup": "Why is the left ventricle perfused mainly in diastole while the right ventricle is perfused throughout the cardiac cycle?"
+  }
+]

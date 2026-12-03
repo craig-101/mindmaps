@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the concentration–time curve obtained when cardiac output is measured by dye dilution, plotted on semi-logarithmic axes.",
+    "questions": [
+      "Draw and label the curve.",
+      "Why is a second peak seen, and how is it dealt with?",
+      "What equation is used to calculate cardiac output from this curve?",
+      "Work through an example and list the sources of error."
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "y-axis: **concentration of dye on a logarithmic scale**; x-axis: **time**.",
+        "After injection the concentration rises steeply to a peak, then begins to fall.",
+        "The early downslope is exponential, so on a log scale it is a **straight line**.",
+        "The area under the primary curve (shaded) is the quantity needed."
+      ]},
+      {"h": "2. Recirculation", "points": [
+        "A **second peak due to recirculation** appears as dye completes a circuit of the body and returns to the sampling site.",
+        "This would overestimate the area under the curve and therefore underestimate cardiac output.",
+        "Because the decay is exponential, the straight downslope on the semi-log plot is **extrapolated** (dashed line) to exclude recirculated dye.",
+        "Thermodilution avoids this problem because the cold indicator is dissipated in the tissues and does not recirculate significantly."
+      ]},
+      {"h": "3. Stewart–Hamilton equation", "points": [
+        "**Cardiac output = amount of indicator injected / area under the concentration–time curve** (∫C dt).",
+        "This is based on conservation of mass: all the indicator passes the sampling site once, diluted by the blood flow.",
+        "The area is calculated from the primary curve after excluding recirculation."
+      ]},
+      {"h": "4. Example and errors", "points": [
+        "5 mg of dye injected; area under the curve = 1 mg·min/L → CO = 5 / 1 = **5 L/min**.",
+        "Errors: inaccurate dose or loss of indicator, poor mixing, intracardiac shunts, valvular regurgitation, and incorrect extrapolation.",
+        "Indicator must be non-toxic, stay in the circulation during the first pass, and be easily measured (e.g. indocyanine green, lithium)."
+      ]}
+    ],
+    "followup": "How does thermodilution adapt this principle, and what modifications are made to the equation?"
+  }
+]

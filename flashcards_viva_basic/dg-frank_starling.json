@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw Frank–Starling curves for a normal heart, a failing heart and a heart under inotropic stimulation, and to use them to explain treatment of heart failure.",
+    "questions": [
+      "State Starling's law of the heart and draw the curves, labelling the axes.",
+      "What is the cellular basis of the relationship?",
+      "Mark the normal operating point and a failing ventricle. Why does the failing patient develop pulmonary oedema?",
+      "Use the curves to explain the effects of diuretics, venodilators and inotropes."
+    ],
+    "answer": [
+      {"h": "1. The law and the curves", "points": [
+        "**Starling's law: within limits, the energy of contraction is proportional to the initial length of the cardiac muscle fibre.**",
+        "y-axis: **stroke volume (ml)** (or another index of ventricular performance); x-axis: **preload**, here as **LVEDP (mmHg)**, which is proportional to end-diastolic fibre length.",
+        "Each curve rises steeply at low preload and then **flattens to a plateau**.",
+        "The **normal** curve (plateau about 85 ml here) lies between a higher, steeper curve for **increased contractility** (sympathetic stimulation, inotropes) and a lower, flatter curve for **heart failure (reduced contractility)**."
+      ]},
+      {"h": "2. Cellular basis", "points": [
+        "Stretching the sarcomere toward its optimum length (about 2.2 µm) improves **overlap of actin and myosin**, increasing the number of cross-bridges that can form.",
+        "Stretch also **increases troponin C sensitivity to Ca²⁺** (length-dependent activation), the more important mechanism in cardiac muscle.",
+        "Unlike skeletal muscle, cardiac muscle normally works on the **ascending limb** because the stiff pericardium and connective tissue resist overstretch.",
+        "The mechanism matches the output of the two ventricles beat by beat."
+      ]},
+      {"h": "3. Operating points", "points": [
+        "**Point A**: normal operating point on the steep part of the normal curve (LVEDP about 8 mmHg, stroke volume about 60 ml), so extra filling raises stroke volume.",
+        "**Point B**: failing ventricle on the flat part of the depressed curve, with a **high filling pressure but low stroke volume**.",
+        "On the flat part, further filling adds **little stroke volume but raises LVEDP**, and hence left atrial and pulmonary capillary pressure.",
+        "When filling pressure exceeds about **20 mmHg** (the dashed line), hydrostatic pressure overwhelms plasma oncotic pressure and fluid enters the interstitium: **pulmonary oedema**."
+      ]},
+      {"h": "4. Effects of treatment", "points": [
+        "**Diuretics and venodilators** (e.g. GTN) reduce preload, moving the patient **left along the same flat curve**: LVEDP falls below the oedema threshold with little loss of stroke volume.",
+        "**Inotropes** (e.g. dobutamine) shift the patient **up onto a higher curve**: stroke volume rises at the same filling pressure.",
+        "**Afterload reduction** (arterial vasodilators) also moves the curve upward by making ejection easier.",
+        "In a hypovolaemic patient on the steep part of the curve, the opposite applies: **fluid** moves them up and right and greatly increases stroke volume, which is the basis of fluid responsiveness testing."
+      ]}
+    ],
+    "followup": "How could you tell at the bedside whether a hypotensive patient is on the steep or flat part of their Starling curve?"
+  }
+]

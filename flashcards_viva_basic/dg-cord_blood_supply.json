@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the blood supply of the spinal cord.",
+    "questions": [
+      "Draw the arterial supply of the spinal cord in longitudinal view and in cross-section.",
+      "What is the artery of Adamkiewicz, and where is the cord most vulnerable to ischaemia?",
+      "Describe anterior spinal artery syndrome.",
+      "What are its causes, and how is cord perfusion protected during aortic surgery?"
+    ],
+    "answer": [
+      {"h": "1. Arterial supply", "points": [
+        "**One anterior spinal artery**, formed from branches of **both vertebral arteries at the foramen magnum**, running in the anterior median fissure.",
+        "**Two posterior spinal arteries**, running along the posterolateral surface.",
+        "These are **reinforced along their length by segmental (radicular) arteries** from the vertebral, intercostal and lumbar arteries, which arise from the aorta.",
+        "In cross-section, the **anterior spinal artery supplies the anterior two-thirds** and the **posterior spinal arteries the posterior one-third** (dorsal columns)."
+      ]},
+      {"h": "2. Adamkiewicz and the watershed", "points": [
+        "The **artery of Adamkiewicz** (arteria radicularis magna) is the largest segmental feeder to the anterior spinal artery in the lower cord.",
+        "It arises between **T9 and L2 in about 75%** of people, usually on the **left**.",
+        "The **mid-thoracic cord (T4–T8)** is a **watershed** with the least collateral supply, so it is the most vulnerable to ischaemia."
+      ]},
+      {"h": "3. Anterior spinal artery syndrome", "points": [
+        "Below the lesion: **paralysis** (lateral corticospinal tracts) and **loss of pain and temperature** (spinothalamic tracts).",
+        "**Spared: proprioception, vibration and fine touch**, because the dorsal columns are supplied by the posterior circulation.",
+        "Bladder and bowel dysfunction are common."
+      ]},
+      {"h": "4. Causes and protection", "points": [
+        "Causes: **aortic cross-clamping or aneurysm repair**, prolonged hypotension, and compression from **epidural haematoma or abscess**.",
+        "**Cord perfusion pressure = MAP − CSF pressure** (or venous pressure if higher).",
+        "Protection in aortic surgery: maintain MAP, and use **lumbar CSF drainage** to lower CSF pressure and so improve cord perfusion.",
+        "After neuraxial blocks, new or worsening motor weakness should prompt urgent MRI to exclude haematoma or abscess, as early decompression improves outcome."
+      ]}
+    ],
+    "followup": "How would you distinguish clinically between anterior spinal artery syndrome and a prolonged dense epidural block after surgery?"
+  }
+]

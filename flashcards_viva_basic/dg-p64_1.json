@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a Wright respirometer and explain how it measures tidal volume.",
+    "questions": [
+      "Draw the Wright respirometer and label its main parts.",
+      "Explain how it works.",
+      "What are its sources of error and limitations?",
+      "Where is it used, and what alternatives exist for measuring volume and flow?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "A small cylindrical body with an **inlet and outlet**, containing a **central rotating vane** on a low-friction pivot.",
+        "Around the vane is a ring of **fixed slots (stator) angled tangentially**, with gas passing round an outer channel before entering through the slots.",
+        "The vane is connected by **gears to a dial** that displays the volume passed.",
+        "It is light and portable and needs no power supply."
+      ]},
+      {"h": "2. How it works", "points": [
+        "Gas entering through the **tangential slots** is made to swirl, setting up a circular flow that **rotates the vane**.",
+        "Each rotation corresponds to a fixed volume of gas, so the gearing converts rotations into **volume**.",
+        "It measures **volume (tidal and minute volume)**, from which flow can be calculated over time; it is an **inferential** meter.",
+        "It is designed for **flow in one direction** only."
+      ]},
+      {"h": "3. Errors and limitations", "points": [
+        "Because of the vane's **inertia and momentum**, it **over-reads at high flows** (the vane keeps spinning) and **under-reads at low flows** (friction stops it turning).",
+        "**Water vapour condensation** can make the vane stick, so readings become inaccurate with prolonged use in humidified gas.",
+        "It is unsuitable for **continuous flow** measurement and for very low tidal volumes such as in neonates.",
+        "Gas composition and density have a small effect on accuracy."
+      ]},
+      {"h": "4. Use and alternatives", "points": [
+        "Used to measure **expired tidal and minute volume**, for example on the expiratory limb of a breathing system or to check spontaneous ventilation at weaning.",
+        "Modern electronic versions use a **light beam interrupted by the vane** to count rotations.",
+        "Alternatives: **pneumotachograph** (pressure drop across a fixed laminar resistance, ΔP ∝ flow), **hot-wire anemometer**, **ultrasonic flowmeters** and **Pitot tube** (D-lite) sensors.",
+        "Flow integrated over time gives volume in these devices."
+      ]}
+    ],
+    "followup": "How does a pneumotachograph measure flow, and why is it heated?"
+  }
+]

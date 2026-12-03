@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structure of etomidate and relate it to the drug's properties.",
+    "questions": [
+      "Draw etomidate and identify its main structural features.",
+      "How does its structure relate to its formulation, isomerism and metabolism?",
+      "What is its mechanism of action and what are its clinical effects?",
+      "What is its most important adverse effect, and when might you still choose it?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "Etomidate is a **carboxylated imidazole**: a five-membered ring containing **two nitrogen atoms**.",
+        "An **ethyl ester** group (C₂H₅O–C=O) is attached to the ring.",
+        "One ring nitrogen carries a carbon bonded to **H, CH₃ and a phenyl (benzene) ring**.",
+        "That carbon has four different groups, making it a **chiral centre**."
+      ]},
+      {"h": "2. Formulation, isomerism and metabolism", "points": [
+        "Only the **R(+) enantiomer** is active as a hypnotic; it is presented as this single enantiomer.",
+        "The imidazole ring is weakly basic; the drug is formulated in **propylene glycol** or a **lipid emulsion**, the latter causing less pain on injection.",
+        "The **ester linkage** is hydrolysed by plasma and hepatic esterases to an inactive carboxylic acid, contributing to rapid clearance.",
+        "Recovery from a single dose is mainly by **redistribution**."
+      ]},
+      {"h": "3. Mechanism and effects", "points": [
+        "It acts by **positive allosteric modulation of GABA-A receptors** (β-subunit), increasing chloride conductance.",
+        "Induction dose is about **0.3 mg/kg**, with rapid onset.",
+        "Its key advantage is **cardiovascular stability**: minimal fall in blood pressure or cardiac output.",
+        "Side effects include **pain on injection, myoclonus/excitatory movements and a high incidence of PONV**."
+      ]},
+      {"h": "4. Adrenal suppression", "points": [
+        "The imidazole ring inhibits **11β-hydroxylase** (and to a lesser extent 17α-hydroxylase), blocking cortisol and aldosterone synthesis.",
+        "This occurs even after a **single induction dose**, and prolonged infusions in ICU were associated with increased mortality, so infusions are no longer used.",
+        "Its role in septic patients remains debated for this reason.",
+        "It may still be chosen for **haemodynamically unstable patients** or those with limited cardiac reserve, where avoiding hypotension outweighs the adrenal effect."
+      ]}
+    ],
+    "followup": "Which other drug with an imidazole ring also inhibits adrenal steroid synthesis?"
+  }
+]

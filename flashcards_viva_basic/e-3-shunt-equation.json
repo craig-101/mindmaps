@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with right lower lobe pneumonia remains hypoxaemic despite an FiO₂ of 0.6. The examiner asks you to explain this using the shunt equation.",
+    "questions": [
+      "Define shunt and state the shunt equation, defining each term.",
+      "Derive or explain the logic behind the equation.",
+      "What is the normal shunt fraction and where does it come from?",
+      "Why does increasing FiO₂ correct hypoxaemia poorly in a large shunt? Give a worked example."
+    ],
+    "answer": [
+      {"h": "1. Definition and equation", "points": [
+        "**Shunt** is blood that passes from the venous to the arterial side of the circulation without taking part in gas exchange (V/Q = 0).",
+        "**Q̇s/Q̇t = (Cc′O₂ − CaO₂) / (Cc′O₂ − Cv̄O₂)**.",
+        "Q̇s = shunt flow, Q̇t = total cardiac output; Cc′O₂ = end-capillary O₂ content (from ideal alveoli), CaO₂ = arterial O₂ content, Cv̄O₂ = mixed venous O₂ content.",
+        "Cc′O₂ cannot be measured directly; it is calculated assuming end-capillary PO₂ equals ideal alveolar PO₂ (from the alveolar gas equation)."
+      ]},
+      {"h": "2. Logic of the equation", "points": [
+        "It is a **mass balance for oxygen**: total O₂ flow in arterial blood = O₂ from the pulmonary capillaries + O₂ from the shunt.",
+        "Q̇t × CaO₂ = (Q̇t − Q̇s) × Cc′O₂ + Q̇s × Cv̄O₂.",
+        "Rearranging gives Q̇s/Q̇t = (Cc′O₂ − CaO₂)/(Cc′O₂ − Cv̄O₂).",
+        "It treats the lung as two compartments, ideal and shunt, so it calculates a **venous admixture**, which includes the effect of low V/Q units as if they were true shunt."
+      ]},
+      {"h": "3. Normal shunt", "points": [
+        "Normal shunt is about **2–5% of cardiac output**.",
+        "It comes from the **bronchial veins** (draining into pulmonary veins) and the **Thebesian veins** (draining into the left heart).",
+        "This, together with V/Q mismatch, explains the normal small alveolar–arterial PO₂ difference.",
+        "Pathological causes: atelectasis, consolidation, pulmonary oedema, and intracardiac right-to-left shunts."
+      ]},
+      {"h": "4. Effect of FiO₂ and a worked example", "points": [
+        "Increasing FiO₂ raises the PO₂ of ventilated alveoli, but their blood is already nearly fully saturated, so it carries **little extra oxygen** (only dissolved O₂ rises).",
+        "Shunted blood never meets the raised alveolar O₂, so it continues to dilute arterial content; with shunt above about 30%, increasing FiO₂ has little effect on PaO₂.",
+        "Worked example: Cc′O₂ = 20 ml/dl, CaO₂ = 19 ml/dl, Cv̄O₂ = 15 ml/dl → Q̇s/Q̇t = (20 − 19)/(20 − 15) = 1/5 = **20%**.",
+        "Treatment therefore aims to reopen the shunted lung (PEEP, recruitment, physiotherapy, treating the cause) rather than relying on FiO₂."
+      ]}
+    ],
+    "followup": "How would a fall in cardiac output affect PaO₂ in a patient with a fixed shunt, and why?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the major veins of the head and neck as seen from the side, before discussing central venous cannulation.",
+    "questions": [
+      "Draw a lateral view of the neck showing the main veins and their relationship to sternocleidomastoid.",
+      "Describe the course and relations of the internal jugular vein.",
+      "Describe the external jugular vein and its uses and limitations.",
+      "How does this anatomy guide internal jugular cannulation, and what are the risks?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "Draw **sternocleidomastoid** running from the mastoid process down to the sternum and clavicle, with its **sternal and clavicular heads** diverging inferiorly.",
+        "The **transverse sinus** continues as the **sigmoid sinus**, which becomes the **internal jugular vein (IJV)** and runs down deep to sternocleidomastoid.",
+        "The **facial vein** joins the IJV in the upper neck; the **temporal** and **occipital** veins drain the scalp.",
+        "The **external jugular vein (EJV)** runs superficially, crossing sternocleidomastoid obliquely; the IJV joins the **subclavian vein** behind the clavicle, and the venous system continues into the **SVC**."
+      ]},
+      {"h": "2. The internal jugular vein", "points": [
+        "Begins at the **jugular foramen** as the continuation of the sigmoid sinus, with a dilatation (the superior jugular bulb).",
+        "Runs within the **carotid sheath**, lateral to the internal then common carotid artery, with the **vagus nerve** lying posteriorly between them.",
+        "Lies deep to sternocleidomastoid; lower down it sits in the triangle between the sternal and clavicular heads.",
+        "Ends behind the sternoclavicular joint by joining the subclavian vein to form the **brachiocephalic vein**; the right brachiocephalic and left brachiocephalic veins join to form the SVC."
+      ]},
+      {"h": "3. The external jugular vein", "points": [
+        "Formed near the angle of the mandible (from the posterior auricular vein and the posterior division of the retromandibular vein).",
+        "Runs **superficially across sternocleidomastoid**, under platysma, pierces the deep fascia above the clavicle and drains into the subclavian vein.",
+        "It is easily visible and can be used for **peripheral venous access** in emergencies, or for central line insertion.",
+        "Limitations: valves and its angled junction with the subclavian vein make passing a guidewire centrally difficult; it is often not visible in obese or shocked patients."
+      ]},
+      {"h": "4. IJV cannulation", "points": [
+        "**Ultrasound guidance** is the standard of care: the IJV is usually lateral to the carotid, compressible and enlarges with head-down tilt or Valsalva.",
+        "Landmark technique: needle at the apex of the triangle between the two heads of sternocleidomastoid, lateral to the carotid pulse, directed towards the ipsilateral nipple.",
+        "The **right side is preferred**: a straighter route to the SVC and avoidance of the **thoracic duct** on the left.",
+        "Risks: **carotid puncture**, pneumothorax, **air embolism** (reduced by head-down tilt), arrhythmia from the guidewire, haematoma, and later infection and thrombosis."
+      ]}
+    ],
+    "followup": "Why is the head-down position used during IJV cannulation, and when might it be harmful?"
+  }
+]

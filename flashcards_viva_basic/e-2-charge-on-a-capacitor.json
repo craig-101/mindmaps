@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a defibrillator and asks you how it stores the energy it delivers.",
+    "questions": [
+      "What is a capacitor and what equation relates charge, capacitance and voltage?",
+      "Define the farad and the coulomb. What determines a capacitor's capacitance?",
+      "How much energy does a capacitor store, and how is that used in a defibrillator?",
+      "Work through a simple example."
+    ],
+    "answer": [
+      {"h": "1. The capacitor", "points": [
+        "A capacitor is **two conducting plates separated by an insulator (dielectric)** that stores electrical charge.",
+        "**Q = C × V**: the charge stored is proportional to the capacitance and the potential difference across the plates.",
+        "It allows the passage of alternating current but blocks direct current once charged.",
+        "Its impedance falls as frequency rises, which is why it is used in filters and why high-frequency diathermy current can pass through capacitive coupling."
+      ]},
+      {"h": "2. Units and determinants", "points": [
+        "**Coulomb**: the charge passed by a current of 1 ampere flowing for 1 second.",
+        "**Farad**: the capacitance of a capacitor that holds 1 coulomb when the potential difference is 1 volt; practical capacitors are in µF or smaller.",
+        "Capacitance increases with **larger plate area, smaller plate separation and a dielectric with a higher permittivity**.",
+        "Charging and discharging are exponential, with a time constant = R × C."
+      ]},
+      {"h": "3. Stored energy and the defibrillator", "points": [
+        "Stored energy **E = ½ × Q × V = ½ × C × V²**, because the voltage rises progressively as charge accumulates.",
+        "In a defibrillator a DC supply (via a step-up transformer and rectifier) charges the capacitor; the switch then discharges it through the patient.",
+        "An **inductor** in the discharge circuit prolongs and shapes the current pulse so that it is more effective and less damaging to the myocardium.",
+        "Delivered energy is less than stored energy because of losses in the circuit and transthoracic impedance."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "A 10 µF capacitor charged to 5000 V holds Q = 10 × 10⁻⁶ × 5000 = **0.05 C**.",
+        "Its stored energy is ½ × 10 × 10⁻⁶ × 5000² = ½ × 10 × 10⁻⁶ × 25 × 10⁶ = **125 J**.",
+        "Doubling the voltage doubles the charge but quadruples the stored energy (V² term).",
+        "This explains why small changes in charging voltage make large differences in delivered energy."
+      ]}
+    ],
+    "followup": "Why does a defibrillator contain an inductor, and how does a biphasic waveform differ from a monophasic one?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about renal clearance, and how it is used to measure glomerular filtration rate and renal plasma flow.",
+    "questions": [
+      "Define clearance and state the equation, with units.",
+      "Work through an example using creatinine.",
+      "Which substances are used to measure GFR and renal plasma flow, and why?",
+      "What are the limits of creatinine clearance as a measure of GFR?"
+    ],
+    "answer": [
+      {"h": "1. Definition and equation", "points": [
+        "Renal clearance is the **volume of plasma completely cleared of a substance per unit time** by the kidneys.",
+        "**C = (U × V) ÷ P**, where U is the urine concentration, V is the urine flow rate and P is the plasma concentration.",
+        "U and P must be in the **same units**, so they cancel and clearance has the units of V, usually **ml/min**.",
+        "It is a virtual volume: no single portion of plasma is fully cleared, but the result is as if it were."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "Urine creatinine 10 mmol/L (10 000 µmol/L), urine flow 1 ml/min, plasma creatinine 100 µmol/L.",
+        "C = (10 000 × 1) ÷ 100 = **100 ml/min**.",
+        "This is close to a normal GFR in an adult (roughly 120 ml/min).",
+        "In practice urine is collected over **24 hours** to average out changes in flow."
+      ]},
+      {"h": "3. Markers of GFR and RPF", "points": [
+        "To measure GFR, a substance must be **freely filtered and neither reabsorbed nor secreted**, and not made or broken down by the kidney.",
+        "**Inulin** meets these criteria and is the gold standard, but it must be infused; **creatinine** is made by the body and gives a practical estimate of GFR.",
+        "**PAH (para-aminohippuric acid)** is filtered and also almost completely secreted by the tubules, so nearly all of it is removed in one pass: its clearance ≈ **effective renal plasma flow**.",
+        "Renal blood flow can then be found from RPF ÷ (1 − haematocrit)."
+      ]},
+      {"h": "4. Limits of creatinine", "points": [
+        "Creatinine is **secreted by the tubules** in small amounts, so creatinine clearance slightly **overestimates** GFR, especially as GFR falls.",
+        "Plasma creatinine depends on **muscle mass**, diet and age, so a normal value can hide significant renal impairment in small, elderly or wasted patients.",
+        "Plasma creatinine rises only after a large fall in GFR, and lags behind acute changes, so it is a poor guide in acute kidney injury.",
+        "Some drugs (for example trimethoprim) block tubular secretion and raise plasma creatinine without changing true GFR."
+      ]}
+    ],
+    "followup": "If a substance has a clearance greater than the GFR, what does that tell you about how the kidney handles it?"
+  }
+]

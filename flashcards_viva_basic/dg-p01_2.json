@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the structure of acetylcholine and explain how it relates to drugs acting at the neuromuscular junction.",
+    "questions": [
+      "Draw the structure of acetylcholine and name its key parts.",
+      "How is acetylcholine synthesised, stored and broken down?",
+      "Why is the quaternary ammonium group important?",
+      "How do suxamethonium and the non-depolarising relaxants relate structurally to acetylcholine?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "An **acetyl group** (CH₃–C=O) joined by an **ester linkage** (–O–) to choline.",
+        "Choline is a two-carbon chain (–CH₂–CH₂–) ending in a **positively charged quaternary nitrogen, N⁺(CH₃)₃**.",
+        "So acetylcholine is the **acetic acid ester of choline**: CH₃COO–CH₂CH₂–N⁺(CH₃)₃.",
+        "The ester bond is the site of hydrolysis by cholinesterases."
+      ]},
+      {"h": "2. Synthesis and breakdown", "points": [
+        "Made in the nerve terminal from **choline and acetyl-CoA** by **choline acetyltransferase**.",
+        "Packaged into vesicles; release is triggered by **Ca²⁺ influx** through voltage-gated channels when the action potential arrives.",
+        "Rapidly hydrolysed in the synaptic cleft by **acetylcholinesterase** into choline and acetate.",
+        "Choline is taken back up into the nerve terminal and recycled."
+      ]},
+      {"h": "3. The quaternary nitrogen", "points": [
+        "The permanent **positive charge** binds to the anionic (negatively charged) site on the α subunits of the nicotinic receptor.",
+        "Being **permanently ionised and water-soluble**, acetylcholine does not cross lipid membranes or the blood–brain barrier.",
+        "The same group is found in neuromuscular blocking drugs, which explains their **small volume of distribution** and lack of CNS effects.",
+        "The ester and the cationic head together form the pharmacophore recognised by the receptor."
+      ]},
+      {"h": "4. Related drugs", "points": [
+        "**Suxamethonium is two acetylcholine molecules joined through their acetyl groups**, so it acts as an agonist and causes depolarisation.",
+        "It is hydrolysed by **plasma cholinesterase** (butyrylcholinesterase), not acetylcholinesterase, which is why it lasts minutes rather than milliseconds.",
+        "Non-depolarising relaxants (e.g. rocuronium, atracurium) contain **quaternary ammonium groups** separated by a bulky rigid structure, so they bind the receptor without activating it.",
+        "The distance between the two quaternary nitrogens in bisquaternary drugs is important for potency."
+      ]}
+    ],
+    "followup": "Why does neostigmine not cross the blood–brain barrier while physostigmine does?"
+  }
+]

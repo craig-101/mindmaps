@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the fuel cell oxygen analyser found in the breathing circuit of many anaesthetic machines.",
+    "questions": [
+      "Draw and label a fuel cell.",
+      "Write the reactions at each electrode and explain how a reading is produced.",
+      "What are its advantages and limitations?",
+      "How does it differ from a polarographic (Clark) electrode and a paramagnetic analyser?"
+    ],
+    "answer": [
+      {"h": "1. Construction", "points": [
+        "A cell containing **potassium hydroxide (KOH) electrolyte**, separated from the sampled gas by an **oxygen-permeable membrane**.",
+        "A **gold mesh cathode** lies just above the membrane; a **lead anode** sits in the electrolyte.",
+        "The electrodes are joined through an external circuit containing a **galvanometer** (ammeter).",
+        "Oxygen from the gas diffuses across the membrane to the cathode."
+      ]},
+      {"h": "2. Reactions and output", "points": [
+        "Cathode: **O₂ + 2H₂O + 4e⁻ → 4OH⁻**.",
+        "Anode: **Pb + 2OH⁻ → PbO + H₂O + 2e⁻** (the lead is gradually oxidised).",
+        "The electron flow from anode to cathode is a current **proportional to the partial pressure of oxygen** at the membrane.",
+        "It is a **galvanic cell (a battery)**: it generates its own current and needs no external power source."
+      ]},
+      {"h": "3. Advantages and limitations", "points": [
+        "Advantages: simple, cheap, no power supply needed, accurate for monitoring inspired O₂ concentration.",
+        "**Slow response time** (tens of seconds), so it gives an average, not breath-by-breath, reading.",
+        "**Finite life**: the lead anode is consumed, more quickly at high O₂ concentrations, so cells need replacing.",
+        "Output is temperature-dependent (compensated with a thermistor), and it must be calibrated, typically against air and 100% O₂."
+      ]},
+      {"h": "4. Comparison", "points": [
+        "**Clark electrode**: platinum cathode and silver/silver chloride anode, needs an **external polarising voltage**; used for PO₂ in blood gas machines.",
+        "**Paramagnetic analyser**: relies on O₂ being attracted into a magnetic field; **rapid response allows breath-by-breath** inspired and expired O₂ measurement.",
+        "The fuel cell is the simplest and most robust for continuous FiO₂ monitoring in the circuit."
+      ]}
+    ],
+    "followup": "Why does a fuel cell placed in a circuit running high oxygen concentrations need replacing sooner than one used mainly with air?"
+  }
+]

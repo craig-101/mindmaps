@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to transfer a ventilated patient and the oxygen cylinder gauge reads half full. The examiner asks you about Boyle's law and how you would work out how long the oxygen will last.",
+    "questions": [
+      "State Boyle's law and the conditions under which it applies.",
+      "How does it allow you to estimate the contents of an oxygen cylinder from its pressure?",
+      "Work through a simple example: a cylinder with a water capacity of 10 litres filled to 137 bar.",
+      "Why can't the same method be used for a nitrous oxide cylinder?"
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "**At constant temperature, the volume of a fixed mass of gas is inversely proportional to its absolute pressure**: P₁V₁ = P₂V₂.",
+        "It applies to an **ideal gas** and requires a fixed mass and a constant temperature (an isothermal change).",
+        "Pressures must be **absolute**, not gauge, although at cylinder pressures the 1 bar difference is negligible for practical estimates.",
+        "It is one of the three perfect gas laws which, with Avogadro's hypothesis, combine to give the ideal gas equation PV = nRT."
+      ]},
+      {"h": "2. Cylinder contents", "points": [
+        "Oxygen is stored above its critical temperature (−118 °C), so it stays a **gas** in the cylinder and obeys Boyle's law reasonably well.",
+        "The amount of gas is therefore **directly proportional to the gauge pressure**: a cylinder at half its full pressure is half full.",
+        "Knowing the cylinder's internal volume and its pressure, Boyle's law gives the volume the gas would occupy at atmospheric pressure, i.e. the litres available to the patient.",
+        "Dividing that volume by the flow rate (or the ventilator's total gas consumption) gives the **time remaining**, which is why the calculation matters on transfers."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "P₁V₁ = P₂V₂ → 137 bar × 10 L = 1 bar × V₂, so **V₂ ≈ 1370 L** of oxygen at atmospheric pressure.",
+        "If the gauge now reads about 68 bar (half full), roughly **685 L** remain.",
+        "At 10 L/min that lasts about 68 minutes; in practice you would plan with a generous safety margin, since a ventilator driven by oxygen also consumes gas to power itself.",
+        "The calculation is approximate: rapid emptying cools the cylinder (adiabatic expansion), lowering the pressure temporarily."
+      ]},
+      {"h": "4. Nitrous oxide", "points": [
+        "Nitrous oxide has a critical temperature of about 36.5 °C, so at room temperature it is stored as a **liquid in equilibrium with its vapour**.",
+        "The gauge shows the **saturated vapour pressure** (about 44 bar at 15 °C, rising with temperature), which stays constant until all the liquid has evaporated.",
+        "So the pressure does **not** fall in proportion to the contents and Boyle's law cannot be used; the cylinder must be **weighed** and compared with its tare weight.",
+        "The pressure only begins to fall once roughly the last quarter is left, when no liquid remains."
+      ]}
+    ],
+    "followup": "Why does the pressure gauge of a nitrous oxide cylinder fall during use and then recover when the flow is turned off?"
+  }
+]

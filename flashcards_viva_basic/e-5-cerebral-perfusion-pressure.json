@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A ventilated patient with a traumatic brain injury has a MAP of 80 mmHg and an intracranial pressure bolt reading 25 mmHg. The examiner asks you about cerebral perfusion pressure.",
+    "questions": [
+      "Define cerebral perfusion pressure and give the equation.",
+      "What is normal ICP, and why does ICP rise steeply once intracranial compensation is exhausted?",
+      "Calculate this patient's CPP and explain why it matters.",
+      "How would you act to improve his CPP?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "CPP is the **net pressure gradient driving blood through the brain**: **CPP = MAP − ICP**.",
+        "If central venous pressure is higher than ICP, the outflow pressure is CVP instead, so **CPP = MAP − CVP** in that situation.",
+        "Cerebral blood flow = CPP / cerebrovascular resistance; within the autoregulatory range, resistance changes keep flow roughly constant despite changes in CPP."
+      ]},
+      {"h": "2. ICP and compensation", "points": [
+        "Normal ICP is **5–15 mmHg** in a supine adult.",
+        "**Monro–Kellie doctrine**: the skull is a rigid box containing brain, blood and CSF; a rise in one must be offset by a fall in another.",
+        "Early on, CSF is displaced into the spinal sac and venous blood is squeezed out, so ICP barely rises.",
+        "Once these buffers are used up, compliance falls and **small increases in volume cause large rises in ICP** (the steep part of the intracranial pressure–volume curve)."
+      ]},
+      {"h": "3. This patient", "points": [
+        "CPP = 80 − 25 = **55 mmHg**.",
+        "This is below the usual target in traumatic brain injury of about **60–70 mmHg**.",
+        "Injured brain often has **impaired autoregulation**, so flow becomes pressure-passive and a low CPP risks secondary ischaemic injury.",
+        "An ICP above about 20–22 mmHg is itself treated as raised in TBI."
+      ]},
+      {"h": "4. Improving CPP", "points": [
+        "**Raise MAP**: fluids and vasopressors (e.g. noradrenaline), avoiding hypotension.",
+        "**Lower ICP**: 30° head-up tilt, neck neutral with loose tube ties (venous drainage), adequate sedation and analgesia, avoid coughing.",
+        "Normocapnia (PaCO₂ about 4.5–5 kPa), normoxia, normothermia and normoglycaemia; osmotherapy with mannitol or hypertonic saline.",
+        "CSF drainage via an external ventricular drain or surgical decompression if refractory; avoid hyperventilation except briefly as a rescue, because it causes cerebral vasoconstriction and ischaemia."
+      ]}
+    ],
+    "followup": "Why does a high PEEP potentially reduce CPP, and how would you decide whether it is safe in this patient?"
+  }
+]

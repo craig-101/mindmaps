@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an arterial line trace and asks about mean arterial pressure and why it matters.",
+    "questions": [
+      "Define mean arterial pressure and give the formula used to estimate it.",
+      "Why is the diastolic pressure weighted more heavily?",
+      "What determines MAP, and how does it relate to cardiac output and SVR?",
+      "Why is MAP the important pressure for organ perfusion? Work through an example."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "MAP is the **time-averaged pressure in the arteries over one cardiac cycle**, i.e. the area under the pressure waveform divided by the cycle time.",
+        "It is estimated as **MAP ≈ DBP + ⅓(SBP − DBP)**, i.e. diastolic plus one third of the pulse pressure.",
+        "Invasive monitors and oscillometric NIBP measure MAP more directly: oscillometric devices take MAP as the cuff pressure at **maximum oscillation**.",
+        "Normal is roughly 70–100 mmHg."
+      ]},
+      {"h": "2. Why weight diastole", "points": [
+        "At normal heart rates **diastole lasts about two thirds of the cycle** and systole one third.",
+        "So the pressure spends more time near diastolic values.",
+        "At **fast heart rates** diastole shortens, so the one-third estimate becomes less accurate (true MAP moves towards the arithmetic mean).",
+        "The shape of the waveform also matters, which is why the integrated value from an arterial line is preferred."
+      ]},
+      {"h": "3. Determinants", "points": [
+        "By the hydraulic equivalent of Ohm's law, **MAP − CVP = CO × SVR**.",
+        "As CVP is small, MAP ≈ CO × SVR, and CO = HR × SV.",
+        "So MAP depends on **heart rate, stroke volume (preload, contractility, afterload) and vascular tone**.",
+        "The baroreceptor reflex adjusts HR and SVR to keep MAP constant on a beat-to-beat basis."
+      ]},
+      {"h": "4. Organ perfusion and example", "points": [
+        "Perfusion pressure of an organ = MAP − downstream pressure: e.g. **CPP = MAP − ICP (or CVP if higher)**; renal perfusion pressure = MAP − renal venous/interstitial pressure.",
+        "Autoregulating organs (brain, kidney) keep flow constant only over a range of MAP.",
+        "Example: BP 120/60 mmHg → MAP ≈ 60 + ⅓(60) = **80 mmHg**.",
+        "Rearranging, SVR = (MAP − CVP) / CO × 80 in dyn·s·cm⁻⁵: with MAP 80, CVP 5 and CO 5 L/min, SVR = 75/5 × 80 = **1200 dyn·s·cm⁻⁵**."
+      ]}
+    ],
+    "followup": "Why does the systolic pressure measured in the dorsalis pedis exceed that in the aorta, while the mean pressure is slightly lower?"
+  }
+]

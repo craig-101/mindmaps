@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A ventilated patient with pneumonia remains hypoxaemic despite increasing the FiO₂. The examiner hands you a blank sheet and asks you to draw the iso-shunt diagram and use it to explain why.",
+    "questions": [
+      "Draw the iso-shunt diagram and label the axes and lines.",
+      "Why does increasing FiO₂ have less effect as the shunt fraction rises?",
+      "What assumptions is the diagram based on?",
+      "How would you use it clinically, and how would you treat a large shunt?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "The **x-axis is FiO₂** (shown from 0.2 to 0.8) and the **y-axis is PaO₂ in kPa** (0 to 80).",
+        "Each line is an **iso-shunt line** for a given **virtual shunt** fraction: 0%, 10%, 20%, 30% and 40%.",
+        "With **0% shunt**, PaO₂ rises steeply and almost linearly with FiO₂; with 10% shunt it still rises well.",
+        "As shunt rises the lines become **flatter**: at **30% and 40%** PaO₂ barely rises even at FiO₂ 0.8, staying around 10–25 kPa."
+      ]},
+      {"h": "2. Why extra oxygen helps less", "points": [
+        "Shunted blood passes non-ventilated alveoli and **never meets the raised alveolar O₂**, so it returns to the arterial side as mixed venous blood.",
+        "Blood from well-ventilated alveoli is **already almost fully saturated** on air; raising FiO₂ adds only a little extra **dissolved** O₂ to it (about 0.0225 ml/dl/kPa).",
+        "This small extra content cannot make up for the low content of the shunted blood, and because of the shape of the **oxyhaemoglobin dissociation curve**, mixing gives a low PaO₂.",
+        "So with a large shunt, raising FiO₂ has little effect, whereas hypoxaemia from **V/Q mismatch** (low but not zero V/Q) responds well to extra O₂."
+      ]},
+      {"h": "3. Assumptions", "points": [
+        "The diagram was produced by **Nunn's group** assuming a normal haemoglobin, a normal PaCO₂ and an **arterial–mixed venous O₂ content difference of about 5 ml/dl**.",
+        "It describes a **virtual shunt**, which lumps true shunt and the effect of low V/Q areas together.",
+        "If cardiac output falls, mixed venous O₂ content falls and the PaO₂ for the same shunt is lower.",
+        "Anaemia or a raised O₂ consumption have a similar effect, so the lines are a guide rather than exact."
+      ]},
+      {"h": "4. Clinical use and treatment", "points": [
+        "Plotting the patient's FiO₂ and PaO₂ on the diagram gives an **estimate of the shunt fraction** and shows whether increasing FiO₂ will help.",
+        "If the shunt is large, **more oxygen alone will not fix the hypoxaemia**; the aim is to reopen collapsed alveoli.",
+        "Measures include **PEEP and recruitment manoeuvres**, prone positioning, physiotherapy and clearing secretions, and treating the cause (for example antibiotics, draining an effusion).",
+        "Also keep cardiac output and haemoglobin adequate so mixed venous O₂ content does not fall further."
+      ]}
+    ],
+    "followup": "How would a fall in cardiac output change the PaO₂ in a patient with a fixed 30% shunt, and why?"
+  }
+]

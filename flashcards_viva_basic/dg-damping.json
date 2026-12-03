@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The arterial line trace in theatre looks 'spiky' with a very high systolic pressure. The examiner hands you a blank sheet and asks you to draw and explain damping.",
+    "questions": [
+      "Draw the response of a measuring system to a step change in pressure, showing different degrees of damping.",
+      "Define damping, critical damping and optimal damping.",
+      "What causes over- and underdamping in an arterial line, and how does each affect the readings?",
+      "How do you test the damping of an arterial line at the bedside?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **time**; y-axis: **displacement/measured pressure**, with a dashed line marking the **true** value after a step change.",
+        "**Underdamped (D = 0.1)**: overshoots well above the true value and oscillates for some time.",
+        "**Optimal (D = 0.64)**: rises quickly with a **small overshoot** then settles; **critical (D = 1)**: reaches the true value as fast as possible **without overshoot**.",
+        "**Overdamped (D = 2.5)**: a slow rise that approaches the true value only after a long delay."
+      ]},
+      {"h": "2. Definitions", "points": [
+        "**Damping** is the tendency of a system to resist oscillation, caused by energy loss (friction).",
+        "The **damping coefficient (D)** describes how much damping is present; critical damping is D = 1.",
+        "**Optimal damping (D ≈ 0.64)** gives the fastest response with about **7% overshoot**, reproducing about **98% of the true waveform**.",
+        "A trade-off exists between **speed of response and accuracy**."
+      ]},
+      {"h": "3. Causes and effects", "points": [
+        "**Overdamped**: air bubbles, clots, kinks, compliant tubing or narrow cannula — **systolic under-reads, diastolic over-reads, MAP unchanged**.",
+        "**Underdamped**: stiff, long or resonant tubing — **systolic over-reads** (and diastolic tends to under-read).",
+        "The system's **natural (resonant) frequency** should be well above the frequencies in the arterial waveform — above the 8th–10th harmonic of the heart rate (over about 40 Hz) — to avoid resonance.",
+        "Natural frequency is increased by **short, wide, stiff tubing** and the absence of bubbles."
+      ]},
+      {"h": "4. Bedside test", "points": [
+        "Perform a **fast-flush (square-wave) test**: briefly activate the flush, then release.",
+        "Optimal damping: **one or two oscillations** before returning to the baseline waveform.",
+        "Underdamped: multiple oscillations; overdamped: slow return with no oscillation.",
+        "Correct by removing bubbles and clots, using appropriate non-compliant tubing and checking for kinks; MAP remains the most reliable value."
+      ]}
+    ],
+    "followup": "Why is the mean arterial pressure unaffected by damping, whereas systolic and diastolic values are not?"
+  }
+]

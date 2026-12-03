@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the therapeutic index, and why some drugs need their plasma levels monitored.",
+    "questions": [
+      "Define the therapeutic index and give the equation.",
+      "Draw the dose–response curves from which it is derived.",
+      "What are the limits of the therapeutic index, and what other measures are used?",
+      "Give clinical examples of drugs with a narrow therapeutic index."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "The therapeutic index is a measure of a drug's **safety margin**: **TI = LD₅₀ ÷ ED₅₀**.",
+        "**LD₅₀** is the dose that is lethal in 50% of a population; **ED₅₀** is the dose that gives the desired effect in 50% of a population.",
+        "In humans, a toxic dose (TD₅₀) is often used instead of a lethal dose.",
+        "A **high TI** means a wide gap between the effective and toxic doses, so the drug is safer."
+      ]},
+      {"h": "2. The curves", "points": [
+        "These are **quantal** dose–response curves: percentage of the population responding plotted against log dose.",
+        "Each is sigmoid; the **effect curve** lies to the left of the **toxicity (or lethal) curve**.",
+        "The ED₅₀ and LD₅₀ are read off where each curve crosses 50%.",
+        "The further apart the two curves, the greater the therapeutic index."
+      ]},
+      {"h": "3. Limits and other measures", "points": [
+        "The TI uses only the 50% points, so it ignores the **slopes** of the curves: if they are not parallel, the curves may overlap at the extremes even with a reasonable TI.",
+        "The **certain safety factor = LD₁ ÷ ED₉₉** compares the dose that kills 1% with the dose effective in 99%, and so looks at the overlap directly.",
+        "A certain safety factor below 1 means some patients would be harmed by a dose needed to treat nearly everyone.",
+        "Toxicity may be a different effect from lethality, and LD₅₀ data come mainly from animal studies."
+      ]},
+      {"h": "4. Clinical examples", "points": [
+        "**Digoxin**, **lithium**, **phenytoin**, **theophylline**, **aminoglycosides** (gentamicin) and **warfarin** have narrow therapeutic indices.",
+        "For these, small changes in dose, absorption, clearance or drug interactions can cause toxicity, so **plasma levels or effects are monitored** (for example INR for warfarin).",
+        "Many anaesthetic agents also have a **narrow therapeutic index**, which is why they are titrated to effect with continuous monitoring.",
+        "Drugs such as penicillin have a very wide therapeutic index (apart from allergy)."
+      ]}
+    ],
+    "followup": "Why is the certain safety factor a more useful measure than the therapeutic index when the two dose–response curves have different slopes?"
+  }
+]

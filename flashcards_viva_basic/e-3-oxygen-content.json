@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you how oxygen is carried in arterial blood and how you would calculate the arterial oxygen content.",
+    "questions": [
+      "Write the equation for arterial oxygen content and define each term with its units.",
+      "What is the Hüfner constant and why is there a range of values?",
+      "Calculate the oxygen content for a healthy adult breathing air.",
+      "How do anaemia and hyperoxia each change oxygen content, and what does this tell you about oxygen delivery?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**CaO₂ = (1.34 × Hb × SaO₂) + (0.023 × PaO₂)**, expressed in ml O₂/dl of blood.",
+        "Hb in g/dl; SaO₂ as a fraction (e.g. 0.98); PaO₂ in kPa.",
+        "The first term is O₂ **bound to haemoglobin**; the second is O₂ **dissolved in plasma** according to Henry's law.",
+        "0.023 ml/dl/kPa is the solubility of O₂ in plasma (0.003 ml/dl/mmHg if PaO₂ is in mmHg)."
+      ]},
+      {"h": "2. The Hüfner constant", "points": [
+        "It is the volume of O₂ (ml) that **1 g of haemoglobin** can carry when fully saturated.",
+        "The theoretical value calculated from the molecular weight of haemoglobin is about 1.39 ml/g.",
+        "In vivo the measured value is lower, about 1.34 ml/g, because some haemoglobin exists as forms that cannot carry O₂ (e.g. carboxyhaemoglobin, methaemoglobin).",
+        "Either value is acceptable in the exam if you explain why they differ."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "Hb 15 g/dl, SaO₂ 0.98, PaO₂ 13 kPa.",
+        "Bound: 1.34 × 15 × 0.98 ≈ 19.7 ml/dl.",
+        "Dissolved: 0.023 × 13 ≈ 0.3 ml/dl.",
+        "**Total ≈ 20 ml/dl**: almost all O₂ is carried by haemoglobin, and dissolved O₂ contributes only about 1.5%."
+      ]},
+      {"h": "4. Anaemia, hyperoxia and delivery", "points": [
+        "Halving Hb to 7.5 g/dl roughly **halves** O₂ content (≈ 10 ml/dl), even though PaO₂ and SaO₂ are normal.",
+        "Breathing 100% O₂ when SaO₂ is already near 1 adds little: only the dissolved component rises (≈ 1.8 ml/dl at 80 kPa).",
+        "O₂ delivery = cardiac output × CaO₂ × 10 (to convert dl to litres), so content and cardiac output together determine supply.",
+        "This explains why anaemic patients compensate by increasing cardiac output, and why PaO₂ alone is a poor guide to oxygen delivery."
+      ]}
+    ],
+    "followup": "Why does carbon monoxide poisoning reduce oxygen content more than an equivalent fall in haemoglobin concentration would suggest?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A new bedside test is proposed to predict difficult laryngoscopy at preoperative assessment. The examiner asks how you would describe how good the test is.",
+    "questions": [
+      "Draw a 2 × 2 table and define sensitivity and specificity.",
+      "Define positive and negative predictive value. How do they differ from sensitivity and specificity?",
+      "In 1000 patients with a prevalence of 10%, a test has a sensitivity of 90% and specificity of 80%. Calculate the PPV and NPV.",
+      "Why is there a trade-off between sensitivity and specificity, and how is this displayed?"
+    ],
+    "answer": [
+      {"h": "1. The 2 × 2 table", "points": [
+        "Columns: disease present / absent; rows: test positive / negative. Cells: **true positive (TP), false positive (FP), false negative (FN), true negative (TN)**.",
+        "**Sensitivity = TP / (TP + FN)**: the proportion of people with the disease who test positive.",
+        "**Specificity = TN / (TN + FP)**: the proportion of people without the disease who test negative.",
+        "These are **properties of the test itself and are independent of prevalence**."
+      ]},
+      {"h": "2. Predictive values", "points": [
+        "**PPV = TP / (TP + FP)**: the probability that a positive result is a true positive.",
+        "**NPV = TN / (TN + FN)**: the probability that a negative result is a true negative.",
+        "Predictive values answer the clinician's question ('does this patient have the disease?'), but **depend on prevalence**.",
+        "When prevalence is low, even a good test produces many false positives and a low PPV."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "100 have the disease: TP = 90% × 100 = 90, FN = 10.",
+        "900 do not: TN = 80% × 900 = 720, FP = 180.",
+        "**PPV = 90 / (90 + 180) = 90/270 ≈ 33%**; **NPV = 720 / (720 + 10) = 720/730 ≈ 98.6%**.",
+        "So a positive result is usually wrong here, but a negative result is very reassuring: typical of airway screening tests applied to a low-prevalence population."
+      ]},
+      {"h": "4. Trade-off and ROC curve", "points": [
+        "Changing the **cut-off** of a continuous test increases sensitivity at the expense of specificity, or vice versa.",
+        "A **receiver operating characteristic (ROC) curve** plots sensitivity (true positive rate) against 1 − specificity (false positive rate) across all cut-offs.",
+        "The **area under the curve** summarises discrimination: 0.5 is no better than chance, 1.0 is perfect.",
+        "A screening test should be highly sensitive (few missed cases, 'SnNout'); a confirmatory test highly specific ('SpPin')."
+      ]}
+    ],
+    "followup": "What are likelihood ratios, and why might they be more useful than predictive values when applying a test to an individual patient?"
+  }
+]

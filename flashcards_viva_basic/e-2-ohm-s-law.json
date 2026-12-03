@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about Ohm's law and how it relates to electrical safety in theatre.",
+    "questions": [
+      "State Ohm's law and define its terms with units.",
+      "What is impedance and how does it differ from resistance?",
+      "Use Ohm's law to explain why the current through a patient determines the risk of electrocution.",
+      "Work through a simple example: a 240 V mains supply touching a person with a total resistance of 1 kΩ."
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "Ohm's law states that **the current through a conductor is proportional to the potential difference across it**, at constant temperature: V = I × R.",
+        "**V = potential difference** in volts (V), the driving 'pressure' for charge flow.",
+        "**I = current** in amperes (A), the rate of flow of charge (1 A = 1 coulomb per second).",
+        "**R = resistance** in ohms (Ω), the opposition to direct current flow."
+      ]},
+      {"h": "2. Impedance", "points": [
+        "**Impedance (Z) is the AC equivalent of resistance**, also measured in ohms, so V = I × Z for alternating current.",
+        "It includes resistance plus **reactance** from capacitors and inductors, which is frequency dependent.",
+        "Capacitor impedance **falls as frequency rises**, which is why high-frequency diathermy current can pass through the body without causing ventricular fibrillation and why stray capacitance can allow leakage currents.",
+        "Inductor impedance rises with frequency."
+      ]},
+      {"h": "3. Current and electrocution", "points": [
+        "It is **current, not voltage, that causes harm**; Ohm's law shows that current depends on both the voltage and the resistance of the pathway.",
+        "Dry skin has a high resistance, so a mains voltage drives only a small current; wet skin or a breach of skin lowers resistance and increases current.",
+        "**Microshock**: if current is delivered directly to the heart (e.g. via a central line or pacing wire) the resistance bypasses skin, so tiny currents can cause VF.",
+        "Equipment classes (CF, BF, B) set maximum permitted leakage currents for this reason."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "I = V / R = 240 V / 1000 Ω = **0.24 A (240 mA)**.",
+        "A current of this size passing across the chest is well above the level that can cause **ventricular fibrillation**.",
+        "If skin resistance were 100 kΩ (dry), I = 240 / 100 000 = 2.4 mA, a tingle rather than a lethal shock: the same voltage gives a very different risk."
+      ]}
+    ],
+    "followup": "How does an isolating transformer protect the patient, and why does the current density matter in diathermy burns?"
+  }
+]

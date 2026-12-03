@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A child with stridor from upper airway narrowing is given heliox. The examiner asks you how this helps, starting with Reynolds number.",
+    "questions": [
+      "What is Reynolds number and how is it calculated?",
+      "Define each term and explain why Reynolds number has no units.",
+      "What values predict laminar and turbulent flow, and why does the type of flow matter?",
+      "Apply this to heliox in upper airway obstruction."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Reynolds number predicts whether flow in a tube will be laminar or turbulent**.",
+        "Re = ρvd/η: density × velocity × diameter, divided by viscosity.",
+        "It is the ratio of inertial forces (which tend to cause turbulence) to viscous forces (which damp it out)."
+      ]},
+      {"h": "2. Terms and units", "points": [
+        "ρ = density of the fluid (kg/m³); v = linear velocity (m/s); d = tube diameter (m); η = viscosity (Pa·s).",
+        "The units cancel completely, so **Re is dimensionless** and applies to any fluid in any tube.",
+        "A high Re follows from high density, high velocity or a wide tube; a high viscosity lowers it."
+      ]},
+      {"h": "3. Thresholds and importance", "points": [
+        "**Re < 2000: laminar; Re > 4000: turbulent**; between the two flow is transitional.",
+        "In laminar flow (Hagen–Poiseuille) flow is proportional to pressure and to r⁴, and depends on **viscosity**.",
+        "In turbulent flow, flow is proportional to the square root of pressure, so doubling flow needs about four times the driving pressure, and it depends on **density**.",
+        "Turbulence is favoured at narrowings, branches, sharp bends and high flows, e.g. the larynx, large airways and in stridor."
+      ]},
+      {"h": "4. Heliox", "points": [
+        "Helium is much less dense than nitrogen, so heliox has a **much lower density than air** while its viscosity is similar.",
+        "Lower ρ lowers Re, so flow through the narrowing is more likely to be laminar.",
+        "Where flow stays turbulent, the lower density still reduces the pressure needed for a given flow, so the work of breathing falls.",
+        "It buys time but does not treat the cause, and the FiO₂ it can deliver is limited because helium makes up most of the mixture."
+      ]}
+    ],
+    "followup": "Why does turbulent flow through an orifice depend on density rather than viscosity?"
+  }
+]

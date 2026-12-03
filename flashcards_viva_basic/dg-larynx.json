@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the view of the larynx you see at direct laryngoscopy, and then to describe its nerve supply.",
+    "questions": [
+      "Draw and label the laryngoscopic view of the larynx.",
+      "Describe the nerve supply of the larynx.",
+      "What are the effects of damage to the recurrent laryngeal nerve?",
+      "Describe the Cormack–Lehane grades, and how you would anaesthetise the airway for an awake intubation."
+    ],
+    "answer": [
+      {"h": "1. The view", "points": [
+        "**Anterior is at the top** (epiglottis) and **posterior at the bottom** (arytenoids), as seen from above with the laryngoscope.",
+        "From the top: the **vallecula**, where the tip of a **Macintosh blade** sits and lifts the epiglottis via the hyoepiglottic ligament; then the **epiglottis**.",
+        "In the middle the **glottis (rima glottidis)** is bounded by the pale, avascular **true vocal cords**, with the pink **vestibular (false) folds** lateral to them; tracheal rings can be seen through the opening.",
+        "The **aryepiglottic folds** run back from the epiglottis to the **corniculate and cuneiform tubercles** over the arytenoids, with the **interarytenoid notch** (posterior commissure) between; the **piriform fossae** lie on either side (where foreign bodies lodge) and the **oesophagus** lies behind."
+      ]},
+      {"h": "2. Nerve supply (all from the vagus, CN X)", "points": [
+        "**Superior laryngeal nerve, internal branch**: **sensory** to the mucosa **above the cords**.",
+        "**Superior laryngeal nerve, external branch**: **motor to cricothyroid**, which tenses the cords.",
+        "**Recurrent laryngeal nerve**: **motor to all other intrinsic muscles** and **sensory below the cords**.",
+        "The **glossopharyngeal nerve (CN IX)** supplies sensation to the vallecula and anterior surface of the epiglottis; the **posterior cricoarytenoid** is the **only abductor** of the cords."
+      ]},
+      {"h": "3. Recurrent laryngeal nerve damage", "points": [
+        "It can be injured in **thyroid and neck surgery**, by mediastinal tumours, or (on the left) by aortic arch problems, as the left nerve loops under the arch.",
+        "**Unilateral palsy**: the cord lies in the **paramedian position**, giving a **hoarse voice**; the airway is usually adequate.",
+        "**Bilateral palsy**: both cords lie near the midline, causing **stridor and airway obstruction**, which may need reintubation or tracheostomy.",
+        "This is why vocal cord movement may be checked after thyroidectomy."
+      ]},
+      {"h": "4. Cormack–Lehane grades and awake intubation", "points": [
+        "**Grade 1**: most of the glottis seen; **grade 2**: only the posterior glottis or arytenoids; **grade 3**: epiglottis only; **grade 4**: epiglottis not seen.",
+        "Grades 3 and 4 indicate a **difficult laryngoscopy** and should be recorded and passed on to the patient and GP.",
+        "For **awake fibreoptic intubation**, the airway is anaesthetised to match the nerve supply: the **glossopharyngeal** area (tongue base and pharynx), the **internal laryngeal nerve** (above the cords) and the **recurrent laryngeal** area (below the cords).",
+        "This is usually done with **topical lidocaine** (spray-as-you-go), or with nerve blocks such as a superior laryngeal nerve block near the greater horn of the hyoid and a transtracheal injection through the cricothyroid membrane."
+      ]}
+    ],
+    "followup": "Why does damage to the external branch of the superior laryngeal nerve cause only a weak, tired voice rather than airway obstruction?"
+  }
+]

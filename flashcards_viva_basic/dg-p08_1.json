@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the bronchial tree and name the bronchopulmonary segments of each lobe.",
+    "questions": [
+      "Draw the main bronchi and lobes, and name the segments of each lobe.",
+      "What is a bronchopulmonary segment, and why does it matter?",
+      "How do the right and left main bronchi differ?",
+      "How is this anatomy relevant to anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. The segments", "points": [
+        "The trachea divides into right and left main bronchi; the right gives the **upper, middle and lower lobe** bronchi, the left the **upper and lower lobe** bronchi.",
+        "**Right: 10 segments**. RUL: apical, posterior, anterior. RML: lateral, medial. RLL: apical (superior), medial, anterior, lateral, posterior (mnemonic **APALM, APALM**).",
+        "**Left: in this scheme 10 segments**. LUL: apical, posterior, anterior, plus the lingula with superior and inferior segments. LLL: apical, anterior, medial, lateral, posterior (mnemonic **APASI, APALM**).",
+        "On the left, apical and posterior are often combined as apicoposterior, and anterior and medial basal as anteromedial, giving 8–9 segments in some texts."
+      ]},
+      {"h": "2. Bronchopulmonary segments", "points": [
+        "A segment is the **lung tissue supplied by a segmental (tertiary) bronchus** and its accompanying branch of the pulmonary artery.",
+        "Each is **pyramidal**, with its apex at the hilum and base at the pleura, separated from neighbours by connective tissue.",
+        "Pulmonary veins run **between** segments (intersegmental).",
+        "Segments are **functionally and surgically independent**, so one can be resected (segmentectomy) without disturbing others."
+      ]},
+      {"h": "3. Right vs left main bronchus", "points": [
+        "The **right main bronchus is shorter (about 2.5 cm), wider and more vertical** than the left (about 5 cm).",
+        "The right upper lobe bronchus arises within about 2.5 cm of the carina.",
+        "The left main bronchus passes under the aortic arch, so it is longer and leaves the trachea at a wider angle.",
+        "So **aspirated material and endotracheal tubes tend to enter the right side**."
+      ]},
+      {"h": "4. Anaesthetic relevance", "points": [
+        "**Endobronchial intubation** is usually right-sided and can occlude the RUL bronchus.",
+        "**Double-lumen tubes** are usually left-sided, because a right-sided tube risks blocking the RUL; correct position is confirmed with a fibreoptic scope using segmental anatomy.",
+        "**Aspiration** goes to dependent segments: supine to the **apical segment of the lower lobes** and posterior segment of the upper lobe; upright to the right lower lobe basal segments.",
+        "Physiotherapy postural drainage and bronchoscopic lavage are planned by segment."
+      ]}
+    ],
+    "followup": "A patient aspirates while lying supine. Which segments are most likely to be affected, and why?"
+  }
+]

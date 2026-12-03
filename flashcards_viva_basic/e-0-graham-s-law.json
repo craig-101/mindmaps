@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about Graham's law and how it relates to the movement of gases in the lung and in anaesthetic equipment.",
+    "questions": [
+      "State Graham's law.",
+      "Why does molecular weight affect the rate of diffusion?",
+      "How does Graham's law combine with solubility to explain why CO₂ diffuses more readily than O₂ across the alveolar membrane?",
+      "Give a clinical example where the molecular weight of a gas matters."
+    ],
+    "answer": [
+      {"h": "1. Statement", "points": [
+        "**The rate of diffusion of a gas is inversely proportional to the square root of its molecular weight**: rate ∝ 1/√MW.",
+        "It applies to gases diffusing in the gas phase (or effusing through a small orifice) at the same temperature and pressure.",
+        "So a gas four times heavier diffuses at half the rate."
+      ]},
+      {"h": "2. Why molecular weight matters", "points": [
+        "At a given temperature all gas molecules have the **same mean kinetic energy** (½mv²).",
+        "Heavier molecules must therefore move more slowly: mean velocity ∝ 1/√m.",
+        "Slower molecules spread out more slowly, so the rate of diffusion falls with the square root of mass."
+      ]},
+      {"h": "3. CO₂ versus O₂", "points": [
+        "By Graham's law alone, CO₂ (MW 44) should diffuse slightly **slower** than O₂ (MW 32): √(32/44) ≈ 0.85.",
+        "But across the alveolar–capillary membrane the gas must dissolve in tissue fluid, and **Henry's law** applies: CO₂ is about 24 times more soluble than O₂.",
+        "Combining the two, diffusivity ∝ solubility/√MW, so **CO₂ diffuses about 20 times faster than O₂**.",
+        "This is why hypoxaemia from diffusion impairment occurs long before CO₂ retention."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Heliox**: helium (MW 4) is light, so the mixture has a low density, which helps flow through a narrowed upper airway where flow is turbulent and density-dependent.",
+        "Lighter gases pass through small leaks or porous materials faster (e.g. loss from balloons and cuffs).",
+        "N₂O (MW 44) diffuses into air-filled cuffs and spaces mainly because it is **34 times more soluble than N₂**, not because of its molecular weight: a reminder that solubility often dominates in practice."
+      ]}
+    ],
+    "followup": "Is the benefit of heliox in upper airway obstruction mainly explained by Graham's law, or by something else?"
+  }
+]

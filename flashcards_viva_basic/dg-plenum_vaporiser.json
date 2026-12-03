@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a plenum vaporiser such as a Tec 5 and explain how it delivers an accurate concentration of volatile agent.",
+    "questions": [
+      "Draw and label a variable-bypass plenum vaporiser.",
+      "Explain how the output concentration is set.",
+      "How does it compensate for temperature, and what other factors affect its output?",
+      "Why can desflurane not be given through this type of vaporiser?"
+    ],
+    "answer": [
+      {"h": "1. Construction", "points": [
+        "Fresh gas enters and meets a **splitting valve**: most passes along the **bypass channel**, a smaller portion enters the **vaporising chamber**.",
+        "The chamber contains **liquid agent** with **wicks** that give a large surface area, so the gas leaving it is **fully saturated** with vapour at the agent's SVP.",
+        "A **control dial** sets a variable orifice that determines the splitting ratio; a **bimetallic strip** (or expansion valve) sits in the bypass.",
+        "The two streams rejoin at the outlet: **gas + vapour out**."
+      ]},
+      {"h": "2. Setting the concentration", "points": [
+        "Output concentration depends on the **splitting ratio** and on the agent's **saturated vapour pressure**.",
+        "Because each agent has a different SVP, the dial is **agent-specific**, calibrated for one agent only.",
+        "As the chamber gas is always saturated, output is largely independent of fresh gas flow across the normal clinical range.",
+        "It is a high-resistance vaporiser, so it must be used **out of circuit**, driven by the machine's gas pressure."
+      ]},
+      {"h": "3. Temperature and other factors", "points": [
+        "Vaporisation uses **latent heat**, so the liquid cools and its SVP falls, which would reduce output.",
+        "The **bimetallic strip narrows the bypass as temperature falls**, sending more gas through the chamber to restore the concentration.",
+        "A **heat sink** (large metal mass, e.g. copper) supplies heat and limits cooling.",
+        "Other factors: very low or very high flows, the **pumping effect** from back pressure during IPPV, carrier gas composition, tilting, and filling with the wrong agent; keyed fillers and an interlock on the back bar reduce errors."
+      ]},
+      {"h": "4. Desflurane", "points": [
+        "Desflurane has an **SVP of about 89 kPa and boils at 22.8 °C**, close to room temperature.",
+        "In a plenum vaporiser it could boil, and small temperature changes would cause large, unpredictable swings in output.",
+        "It is low in potency, so large amounts would be needed, causing marked cooling.",
+        "It is given through a **heated, pressurised vaporiser (Tec 6)**, which heats the agent to produce a controlled vapour pressure and injects vapour into the fresh gas stream."
+      ]}
+    ],
+    "followup": "What is the pumping effect, and how is a modern plenum vaporiser designed to minimise it?"
+  }
+]

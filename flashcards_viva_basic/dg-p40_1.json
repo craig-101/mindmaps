@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relationship between the potency of inhalational anaesthetics and their lipid solubility.",
+    "questions": [
+      "Draw the Meyer–Overton graph, labelling the axes and placing the common agents.",
+      "Define MAC and the oil:gas partition coefficient.",
+      "What does the relationship suggest about the mechanism of anaesthesia, and what are the exceptions?",
+      "Distinguish the oil:gas from the blood:gas partition coefficient in terms of clinical effect."
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "x-axis: **oil:gas partition coefficient (log scale)**; y-axis: **MAC (log scale)**.",
+        "The agents lie close to a **straight line sloping downwards**: the more lipid soluble the agent, the lower the MAC (the more potent).",
+        "**N₂O and xenon** sit at the top left (low lipid solubility, high MAC); **desflurane** in the middle; **sevoflurane, enflurane and isoflurane** lower; **halothane** at the bottom right.",
+        "This is the **Meyer–Overton relationship**: MAC × oil:gas partition coefficient is approximately constant."
+      ]},
+      {"h": "2. Definitions", "points": [
+        "**MAC** is the minimum alveolar concentration, at steady state and 1 atmosphere, that prevents movement to a standard surgical stimulus in 50% of subjects.",
+        "It is an **inverse measure of potency**: a low MAC means a potent agent.",
+        "The **oil:gas partition coefficient** is the ratio of the amount of agent in oil to that in gas at equilibrium, with equal volumes and partial pressures.",
+        "Examples: halothane MAC about 0.75% with oil:gas about 224; N₂O MAC about 104% with oil:gas about 1.4."
+      ]},
+      {"h": "3. Mechanism and exceptions", "points": [
+        "The correlation led to the **lipid (unitary) theory**: anaesthesia occurs when a critical concentration of agent dissolves in the lipid membrane.",
+        "Exceptions undermine it: the **cut-off effect** (in a homologous series, potency rises with chain length then abruptly stops), **stereoisomers** with equal lipid solubility but different potency, and **non-immobilisers** that are lipid soluble but not anaesthetic.",
+        "**Pressure reversal** of anaesthesia was taken as support for membrane expansion theories.",
+        "Current evidence favours **protein targets**, e.g. GABA-A and glycine receptor potentiation, NMDA antagonism (N₂O, xenon) and two-pore domain K⁺ channels."
+      ]},
+      {"h": "4. Oil:gas versus blood:gas", "points": [
+        "**Oil:gas** relates to **potency** (MAC).",
+        "**Blood:gas** relates to **speed of onset and offset**: a low blood:gas coefficient means alveolar concentration rises quickly towards inspired concentration.",
+        "Desflurane and N₂O have low blood:gas coefficients (fast); halothane has a higher one (slow).",
+        "So an agent can be potent but slow (halothane) or weak but fast (N₂O)."
+      ]}
+    ],
+    "followup": "Which physiological and pharmacological factors decrease MAC?"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with upper airway obstruction from a tumour is struggling to breathe, and a colleague suggests heliox. The examiner asks you about turbulent flow.",
+    "questions": [
+      "What is turbulent flow, and how does the relationship between flow and pressure differ from laminar flow?",
+      "Which physical property of the fluid determines turbulent flow, and why?",
+      "When does flow become turbulent?",
+      "Why does heliox help in this patient?"
+    ],
+    "answer": [
+      {"h": "1. Definition and relationship", "points": [
+        "Turbulent flow is **disorganised flow with eddies**, in which the fluid no longer moves in parallel layers and the flat velocity profile replaces the parabolic profile of laminar flow.",
+        "In turbulent flow **Q ∝ √P**, so the pressure drop needed rises with the **square of flow (P ∝ Q²)**: doubling flow needs four times the pressure.",
+        "In laminar flow (Hagen–Poiseuille) Q ∝ P, so pressure and flow are linearly related.",
+        "Turbulence therefore greatly increases the work needed to drive a given flow, and resistance is no longer constant but rises with flow."
+      ]},
+      {"h": "2. Density, not viscosity", "points": [
+        "In turbulent flow, **flow is inversely related to density (ρ)** rather than viscosity.",
+        "Energy is lost mainly by accelerating chaotic masses of gas in eddies, which depends on the inertia (mass) of the gas, i.e. its density.",
+        "In laminar flow, energy is lost by friction between layers, so viscosity dominates."
+      ]},
+      {"h": "3. Onset of turbulence", "points": [
+        "Predicted by the **Reynolds number**, Re = ρvd/η (density × velocity × diameter / viscosity), which is dimensionless.",
+        "Flow in a straight tube is likely to be laminar below about 2000 and turbulent above about 4000, with mixed flow in between.",
+        "Turbulence is favoured by high flow velocity, wide tubes, dense gases, and by sharp bends, branches, orifices and constrictions."
+      ]},
+      {"h": "4. Heliox", "points": [
+        "Helium is much **less dense** than nitrogen; heliox (e.g. 79% He / 21% O₂) has a far lower density than air.",
+        "Across a tight upper airway stenosis flow is turbulent (and orifice-like), so lowering density increases flow for the same driving pressure and **reduces the work of breathing**.",
+        "It also lowers the Reynolds number, so more of the airway may return to laminar flow.",
+        "It is a temporising measure only: the high helium fraction limits the FiO₂ that can be given, and it does not treat the obstruction itself."
+      ]}
+    ],
+    "followup": "Why does heliox offer little benefit in the small peripheral airways, for example in severe asthma affecting distal bronchioles?"
+  }
+]

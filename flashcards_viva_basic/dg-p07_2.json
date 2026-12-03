@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw plasma concentration–time curves for the same dose of a drug given intravenously and orally, and to use them to explain bioavailability.",
+    "questions": [
+      "Draw and label the two curves.",
+      "Define bioavailability and show how it is derived from your graph.",
+      "What factors reduce oral bioavailability?",
+      "Calculate bioavailability if the oral AUC is 20 mg·h/L and the IV AUC is 50 mg·h/L for the same dose. What are the clinical implications?"
+    ],
+    "answer": [
+      {"h": "1. The curves", "points": [
+        "Axes: **plasma concentration (mg/L) on y, time (h) on x**.",
+        "IV curve: **highest concentration at time zero**, then an exponential decline as the drug is distributed and eliminated.",
+        "Oral curve: **starts at zero, rises during absorption to a peak (Cmax at Tmax), then declines**; the peak is lower and later than the IV value.",
+        "The area under each curve (AUC) is shaded; the oral AUC is smaller."
+      ]},
+      {"h": "2. Bioavailability", "points": [
+        "**Bioavailability (F) is the fraction of an administered dose that reaches the systemic circulation unchanged**.",
+        "By definition F = 1 (100%) for IV administration.",
+        "**F = AUC oral/AUC IV** for equal doses; if doses differ, F = (AUC oral × dose IV)/(AUC IV × dose oral).",
+        "AUC reflects total drug exposure and is usually calculated by the trapezoidal method."
+      ]},
+      {"h": "3. Factors reducing F", "points": [
+        "**Absorption**: formulation, lipid solubility and ionisation (pKa versus gut pH), gut motility, food, vomiting, surface area and gut blood flow.",
+        "Destruction in the gut lumen (acid, enzymes) or gut wall metabolism, and efflux pumps such as P-glycoprotein.",
+        "**Hepatic first-pass metabolism**: drug absorbed into the portal vein passes the liver before reaching the systemic circulation; high extraction drugs lose much of the dose here.",
+        "Routes that avoid the portal system (sublingual, transdermal, rectal in part) avoid first-pass metabolism."
+      ]},
+      {"h": "4. Worked example and implications", "points": [
+        "F = 20/50 = **0.4 (40%)**.",
+        "So the oral dose must be about 2.5 times the IV dose to give the same total exposure.",
+        "Converting between routes requires dose adjustment, e.g. morphine has a much larger oral than IV dose because of first-pass metabolism.",
+        "Note bioavailability says nothing about rate: two formulations with the same F may have different Cmax and Tmax (bioequivalence considers both)."
+      ]}
+    ],
+    "followup": "Why might bioavailability of an oral drug change in a patient with cirrhosis and a portosystemic shunt?"
+  }
+]

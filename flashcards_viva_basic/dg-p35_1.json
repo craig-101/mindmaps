@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the basic structure of a local anaesthetic, then the structures of lidocaine and bupivacaine, and to explain how structure relates to function.",
+    "questions": [
+      "What is the general structure of a local anaesthetic, and how do esters and amides differ?",
+      "Draw lidocaine and bupivacaine and point out their key features, including the starred carbon on bupivacaine.",
+      "How do the physicochemical properties of these two drugs explain their onset, potency and duration?",
+      "Why does the ester/amide distinction matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. General structure", "points": [
+        "Three parts: a **lipophilic aromatic ring**, an **intermediate chain** and a **hydrophilic tertiary amine**.",
+        "The intermediate link classifies the drug: **esters contain –CO.O–** and **amides contain –NH.CO–**.",
+        "A simple memory aid: amides have an 'i' in the name before '-caine' (lidocaine, bupivacaine); esters do not (procaine, cocaine, tetracaine).",
+        "The tertiary amine makes them **weak bases**, existing in equilibrium between ionised and unionised forms."
+      ]},
+      {"h": "2. The two structures", "points": [
+        "Both have a **benzene ring with two methyl groups** adjacent to the amide link (a xylidine ring), then –NH–CO–.",
+        "**Lidocaine**: –CH₂– then a **diethyl-substituted tertiary amine** at the hydrophilic end.",
+        "**Bupivacaine**: the amine is part of a **piperidine ring** carrying a **butyl (C₄H₉) group** on the nitrogen; the butyl group greatly increases lipid solubility.",
+        "The **starred carbon is a chiral centre**, so bupivacaine is a racemic mixture of R and S enantiomers; the S enantiomer is marketed as **levobupivacaine**, which is less cardiotoxic."
+      ]},
+      {"h": "3. Properties and function", "points": [
+        "**Onset depends on pKa**: the unionised base crosses the nerve membrane. Lidocaine (pKa about 7.9) is more unionised at pH 7.4 than bupivacaine (pKa about 8.1), so it acts faster.",
+        "**Potency depends on lipid solubility**: bupivacaine's butyl group makes it far more lipid soluble and so more potent.",
+        "**Duration depends on protein binding**: bupivacaine is about 95% bound, lidocaine about 70%, so bupivacaine lasts longer.",
+        "Inside the axon the **ionised form** binds the inner side of the voltage-gated Na⁺ channel to block conduction."
+      ]},
+      {"h": "4. Clinical significance", "points": [
+        "**Esters** are hydrolysed by **plasma cholinesterase**, so they have short half-lives; their metabolite **para-aminobenzoic acid** can cause allergic reactions.",
+        "**Amides** are metabolised in the **liver**, so they can accumulate in hepatic failure; true allergy is rare.",
+        "Toxicity limits differ: lidocaine about 3 mg/kg plain (7 mg/kg with adrenaline); bupivacaine about 2 mg/kg.",
+        "Bupivacaine binds and dissociates slowly from cardiac Na⁺ channels, so its **cardiotoxicity** is severe and hard to reverse (treat with lipid emulsion)."
+      ]}
+    ],
+    "followup": "Why is a local anaesthetic less effective when injected into infected, inflamed tissue?"
+  }
+]

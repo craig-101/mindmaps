@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain how the pH electrode in a blood gas analyser works.",
+    "questions": [
+      "Draw the pH electrode and label its components.",
+      "Explain how a voltage is generated and related to pH.",
+      "What conditions are needed for accurate measurement, and how is it calibrated?",
+      "What are the sources of error, and how does this relate to the other blood gas electrodes?"
+    ],
+    "answer": [
+      {"h": "1. Components", "points": [
+        "Two half-cells connected through a **voltmeter**.",
+        "**Measuring electrode**: a **silver/silver chloride (Ag/AgCl) electrode** in a **buffer solution** of known, constant pH, separated from the blood by **H⁺-sensitive glass**.",
+        "**Reference electrode**: an Ag/AgCl electrode (or calomel, mercury/mercurous chloride) in **saturated KCl**, in contact with the sample via a KCl bridge or porous membrane.",
+        "The **blood sample** sits between the two."
+      ]},
+      {"h": "2. Principle", "points": [
+        "H⁺ ions in the blood interact with the glass, producing a **potential difference across the glass that depends on the difference in H⁺ concentration** between the blood and the internal buffer.",
+        "The reference electrode provides a **constant** potential, so the voltage measured reflects the sample's pH.",
+        "The relationship is logarithmic (Nernst equation): about **61 mV per pH unit at 37 °C**, so the output is linear with pH."
+      ]},
+      {"h": "3. Requirements and calibration", "points": [
+        "Kept at **37 °C**, because the electrode potential is temperature dependent.",
+        "Calibrated with **two buffer solutions of known pH** (two-point calibration, typically around 6.8 and 7.4), giving slope and offset.",
+        "The glass and membranes must be clean; protein deposition slows the response."
+      ]},
+      {"h": "4. Errors and related electrodes", "points": [
+        "Errors from air bubbles (CO₂ loss raises pH), delay before analysis (ongoing metabolism lowers pH), excess heparin (acidic, dilutional), and protein contamination of the glass.",
+        "The **Severinghaus CO₂ electrode** is a modified pH electrode: CO₂ diffuses across a membrane into bicarbonate solution and alters its pH.",
+        "The **Clark electrode** measures PO₂ polarographically, so the pH electrode is potentiometric whereas the Clark electrode is amperometric."
+      ]}
+    ],
+    "followup": "Why does a blood gas sample left at room temperature for an hour show a falling pH and PO₂?"
+  }
+]

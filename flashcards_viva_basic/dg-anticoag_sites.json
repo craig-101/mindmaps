@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the coagulation cascade, fibrinolysis and the platelet, and to show where the main anticoagulant, antiplatelet and antifibrinolytic drugs act.",
+    "questions": [
+      "Draw the classical coagulation cascade with its intrinsic, extrinsic and common pathways, marking the vitamin K-dependent factors.",
+      "Show where heparins, the direct oral anticoagulants and warfarin act.",
+      "Draw a platelet and show the targets of the antiplatelet drugs.",
+      "Show fibrinolysis and where alteplase and tranexamic acid act. How would you reverse each class of anticoagulant?"
+    ],
+    "answer": [
+      {"h": "1. The cascade", "points": [
+        "**Extrinsic (tissue factor) pathway**: vessel injury exposes tissue factor, which binds **VIIa**; this is the **main physiological trigger**, and VIIa also activates IX.",
+        "**Intrinsic (contact) pathway**: XII → XIIa → XI → XIa → IX → IXa, which with VIIIa forms the **tenase** complex.",
+        "**Common pathway**: both activate **X → Xa**, which with Va forms **prothrombinase**, converting **prothrombin (II) to thrombin (IIa)**; thrombin converts **fibrinogen to fibrin**, cross-linked by XIIIa.",
+        "**Thrombin amplifies** its own production by activating V, VIII, XI and platelets. Vitamin K-dependent factors: **II, VII, IX and X** (and proteins C and S)."
+      ]},
+      {"h": "2. Anticoagulants", "points": [
+        "**Unfractionated heparin**: potentiates **antithrombin**, inhibiting both **IIa and Xa**.",
+        "**LMWH and fondaparinux**: act via antithrombin mainly on **Xa**, as their shorter chains cannot bridge antithrombin to thrombin.",
+        "**Direct Xa inhibitors**: rivaroxaban, apixaban, edoxaban. **Direct thrombin (IIa) inhibitors**: dabigatran, bivalirudin, argatroban.",
+        "**Warfarin** blocks **vitamin K epoxide reductase (VKORC1)**, so II, VII, IX and X are made in inactive form. Protein C falls early (short half-life), giving a transient **procoagulant** state, which is why heparin cover is used when starting warfarin."
+      ]},
+      {"h": "3. Antiplatelet drugs", "points": [
+        "**Aspirin**: **irreversibly** acetylates **COX-1**, blocking arachidonic acid → thromboxane A₂; the effect lasts the platelet's lifespan (**7–10 days**).",
+        "**Clopidogrel, prasugrel, ticagrelor**: block the **P2Y₁₂ ADP receptor** (ticagrelor reversibly; clopidogrel and prasugrel are irreversible prodrugs).",
+        "**Dipyridamole**: inhibits **phosphodiesterase**, raising cAMP and reducing platelet activation.",
+        "**Abciximab, eptifibatide, tirofiban**: block **GPIIb/IIIa**, the final common receptor that cross-links platelets via fibrinogen. Thrombin activates platelets via **PAR-1**."
+      ]},
+      {"h": "4. Fibrinolysis and reversal", "points": [
+        "**Plasminogen → plasmin** (activated by tPA and urokinase); plasmin breaks down cross-linked fibrin into **FDPs and D-dimer**.",
+        "**Alteplase (recombinant tPA)** promotes fibrinolysis; **tranexamic acid** is a lysine analogue that blocks plasminogen binding to fibrin, inhibiting fibrinolysis.",
+        "Reversal: UFH with **protamine** (LMWH only partially); warfarin with **vitamin K and prothrombin complex concentrate**; dabigatran with **idarucizumab**; Xa inhibitors with **andexanet alfa** or PCC.",
+        "Antiplatelet effects can only be overcome by **platelet transfusion**, and this is less effective while a reversible drug (ticagrelor) is still circulating."
+      ]}
+    ],
+    "followup": "Why does the APTT monitor unfractionated heparin but not LMWH, and how would you measure the effect of LMWH if needed?"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient in the ICU is anaemic and hypotensive. The examiner asks you how oxygen is delivered to the tissues and how you would quantify it.",
+    "questions": [
+      "Write down the equation for global oxygen delivery and give a normal value.",
+      "What determines arterial oxygen content?",
+      "Work through the calculation for a healthy adult.",
+      "Which factor has the largest effect, and how would you improve delivery in this patient?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**DO₂ = CO × CaO₂ × 10**.",
+        "CO is in L/min and CaO₂ in ml/dl; the **× 10 converts dl to L**, giving DO₂ in ml/min.",
+        "Normal DO₂ is **about 1000 ml/min**; it can be indexed to body surface area using cardiac index."
+      ]},
+      {"h": "2. Arterial oxygen content", "points": [
+        "CaO₂ = (1.34 × Hb × SaO₂) + (0.023 × PaO₂), with Hb in g/dl and PaO₂ in kPa.",
+        "1.34 ml is the volume of O₂ carried per gram of fully saturated haemoglobin (Hüfner's constant).",
+        "The second term is **dissolved O₂**, which is very small at normal PaO₂.",
+        "So **haemoglobin concentration and saturation** dominate oxygen content."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "Hb 15 g/dl, SaO₂ 98%: 1.34 × 15 × 0.98 ≈ 19.7 ml/dl; dissolved O₂ at PaO₂ 13 kPa ≈ 0.3 ml/dl.",
+        "CaO₂ ≈ **20 ml/dl**.",
+        "With CO 5 L/min: DO₂ = 5 × 20 × 10 = **1000 ml/min**.",
+        "Resting O₂ consumption is about 250 ml/min, so the normal **extraction ratio is about 25%**."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "Delivery depends on the product of **cardiac output, Hb and SaO₂**: halving any one of them halves DO₂.",
+        "Raising PaO₂ above the level giving full saturation adds little, as dissolved O₂ contributes so little (except in hyperbaric conditions).",
+        "In this patient: restore circulating volume, then support cardiac output (fluids, inotropes) and correct anaemia with transfusion if indicated.",
+        "Ensure adequate saturation; also reduce O₂ demand (treat fever, pain, shivering)."
+      ]}
+    ],
+    "followup": "What happens to oxygen consumption as delivery falls, and what is meant by critical DO₂?"
+  }
+]

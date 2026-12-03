@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on the neurosurgical ICU is passing large volumes of urine and the plasma sodium is rising. The examiner asks you about free water clearance and how it helps you assess the kidney's handling of water.",
+    "questions": [
+      "What is free water clearance and what is its equation?",
+      "How is osmolar clearance calculated?",
+      "What do positive and negative values mean, and how does the kidney produce them?",
+      "Work through an example and relate it to diabetes insipidus and SIADH."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Free water clearance is the volume of **solute-free water** removed from the plasma by the kidneys per unit time.",
+        "**C_H₂O = V − C_osm**, where V is the urine flow rate and C_osm is the osmolar clearance.",
+        "Conceptually, urine is split into an isotonic portion (C_osm) that carries all the solute at plasma osmolality, plus a portion of pure water (C_H₂O) that is either added or removed."
+      ]},
+      {"h": "2. Osmolar clearance", "points": [
+        "**C_osm = (U_osm × V) / P_osm**: the volume of plasma cleared of osmoles per minute.",
+        "U_osm and P_osm are urine and plasma osmolality; V is urine flow in ml/min.",
+        "It follows that C_H₂O = V × (1 − U_osm / P_osm), so the sign depends simply on whether urine is more or less concentrated than plasma."
+      ]},
+      {"h": "3. Positive and negative values", "points": [
+        "**Positive**: urine is **dilute** (U_osm < P_osm); the kidney is excreting free water, raising plasma osmolality.",
+        "**Negative**: urine is **concentrated** (U_osm > P_osm); the kidney is retaining free water, lowering plasma osmolality.",
+        "**Zero**: urine is isotonic with plasma.",
+        "The diluting segment is the thick ascending limb (solute removed without water); **ADH** inserts aquaporin-2 channels in the collecting duct, letting water leave down the medullary osmotic gradient and producing concentrated urine."
+      ]},
+      {"h": "4. Worked example and clinical relevance", "points": [
+        "V = 2 ml/min, U_osm 150 mOsm/kg, P_osm 300 mOsm/kg: C_osm = (150 × 2) / 300 = 1 ml/min; **C_H₂O = 2 − 1 = +1 ml/min**.",
+        "**Diabetes insipidus** (lack of ADH or renal resistance to it): large volumes of dilute urine, **strongly positive** free water clearance and rising plasma sodium.",
+        "**SIADH**: inappropriately concentrated urine, **negative** free water clearance and dilutional hyponatraemia.",
+        "Tracking it helps guide desmopressin in DI or fluid restriction in SIADH."
+      ]}
+    ],
+    "followup": "Why can giving 0.9% saline worsen the hyponatraemia in a patient with SIADH?"
+  }
+]

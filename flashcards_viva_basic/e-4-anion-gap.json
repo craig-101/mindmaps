@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A type 1 diabetic presents unwell with an arterial pH of 7.15. Na⁺ 140 mmol/L, Cl⁻ 100 mmol/L, HCO₃⁻ 10 mmol/L. The examiner asks you about the anion gap.",
+    "questions": [
+      "What is the anion gap, how is it calculated and what is the normal value?",
+      "Why is there a 'gap' at all, given that plasma is electrically neutral?",
+      "Calculate the anion gap here and interpret it. What are the causes of a raised and a normal anion gap acidosis?",
+      "What factors make the anion gap misleading?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**AG = [Na⁺] − ([Cl⁻] + [HCO₃⁻])**, the difference between the main measured cations and the main measured anions.",
+        "Normal is about **8–12 mmol/L** (about 12–16 mmol/L if K⁺ is included).",
+        "It is used to classify a **metabolic acidosis** and point towards its cause."
+      ]},
+      {"h": "2. Why a gap exists", "points": [
+        "Plasma is electrically neutral: total cations = total anions.",
+        "The 'gap' reflects **unmeasured anions** exceeding unmeasured cations.",
+        "The main unmeasured anion is **albumin**, with phosphate, sulphate and organic anions such as lactate.",
+        "Unmeasured cations (K⁺, Ca²⁺, Mg²⁺) are relatively small in amount."
+      ]},
+      {"h": "3. Interpretation", "points": [
+        "Here AG = 140 − (100 + 10) = **30 mmol/L, a raised anion gap metabolic acidosis**, consistent with diabetic ketoacidosis.",
+        "In a raised AG acidosis an acid is added whose anion is unmeasured: H⁺ is buffered by HCO₃⁻, so HCO₃⁻ falls and the anion replaces it. Causes: **ketones, lactate, renal failure (retained phosphate and sulphate), toxins** (methanol, ethylene glycol, salicylate).",
+        "In a normal AG (hyperchloraemic) acidosis, HCO₃⁻ lost is replaced by Cl⁻: **diarrhoea, ileostomy, renal tubular acidosis, large volumes of 0.9% saline**, acetazolamide.",
+        "Distinguishing the two narrows the differential and guides treatment."
+      ]},
+      {"h": "4. Pitfalls", "points": [
+        "**Hypoalbuminaemia** lowers the AG: it falls by about 2.5 mmol/L for each 10 g/L fall in albumin, which can mask a raised AG acidosis in critically ill patients.",
+        "Laboratory reference ranges vary with the analyser, so use local values.",
+        "Unmeasured cations (e.g. lithium toxicity, paraproteins in myeloma) can lower the AG.",
+        "Mixed disorders are common; comparing the rise in AG with the fall in HCO₃⁻ helps identify a coexisting process."
+      ]}
+    ],
+    "followup": "A patient with an albumin of 20 g/L (normal about 40 g/L) has a measured anion gap of 12 mmol/L. Is this normal?"
+  }
+]

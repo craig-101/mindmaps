@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about Henry's law and how it relates to the oxygen dissolved in plasma.",
+    "questions": [
+      "State Henry's law and define its terms.",
+      "What factors alter the amount of gas that dissolves?",
+      "Apply it to oxygen carriage in blood: how much O₂ is dissolved at a normal PaO₂?",
+      "Give some clinical situations where Henry's law is important."
+    ],
+    "answer": [
+      {"h": "1. Statement", "points": [
+        "**At a constant temperature, the amount of gas dissolved in a liquid is directly proportional to the partial pressure of that gas above the liquid**: dissolved gas = k × P_gas.",
+        "k is the solubility coefficient, specific to the gas, the solvent and the temperature.",
+        "It applies at equilibrium between the gas phase and the liquid phase, and each gas in a mixture behaves independently according to its own partial pressure (linking to Dalton's law).",
+        "It holds for gases that dissolve physically and do not react chemically with the solvent."
+      ]},
+      {"h": "2. What changes solubility", "points": [
+        "**Temperature**: gas solubility in liquids increases as temperature falls, so a cold patient carries more dissolved gas (relevant to blood gas temperature correction and volatile agents).",
+        "**The gas itself**: CO₂ is roughly 20 times more soluble in plasma than O₂.",
+        "**The solvent**: lipid versus water content changes solubility, which is the basis of the blood:gas and oil:gas partition coefficients of volatile anaesthetics.",
+        "Partial pressure is the driving variable: doubling the partial pressure doubles the amount dissolved."
+      ]},
+      {"h": "3. Oxygen in plasma", "points": [
+        "The solubility of O₂ in plasma is about **0.023 ml/dl/kPa** (0.003 ml/dl/mmHg).",
+        "At a PaO₂ of 13.3 kPa: 0.023 × 13.3 ≈ **0.3 ml/dl** dissolved, compared with about 20 ml/dl carried by haemoglobin.",
+        "Breathing 100% O₂ (PaO₂ around 80 kPa) raises dissolved O₂ to about 0.023 × 80 ≈ 1.8 ml/dl, which is why dissolved O₂ becomes significant only at high inspired fractions or hyperbaric pressures.",
+        "It is the dissolved fraction that sets PaO₂ and drives diffusion into tissues."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "**Hyperbaric oxygen therapy**: at 3 atmospheres, dissolved O₂ can approach resting tissue requirements without haemoglobin (CO poisoning, decompression illness).",
+        "**Decompression sickness**: nitrogen dissolved at depth comes out of solution as bubbles if ambient pressure falls too quickly.",
+        "**Uptake of volatile agents**: the partial pressure in the alveolus governs how much dissolves in blood and ultimately in the brain.",
+        "Blood gas analysis: samples are measured at 37 °C, and the reported partial pressures change if corrected to a hypothermic patient's temperature."
+      ]}
+    ],
+    "followup": "Why does a highly blood-soluble volatile agent have a slower onset of action, even though more of it dissolves?"
+  }
+]

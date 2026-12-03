@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to define clearance and explain how it relates to volume of distribution, half-life and dosing.",
+    "questions": [
+      "Define clearance and give its units.",
+      "State two equations for clearance and explain where they come from.",
+      "A drug has a volume of distribution of 50 L and an elimination rate constant of 0.1 h⁻¹. Calculate its clearance and half-life.",
+      "What determines hepatic and renal clearance, and why does clearance matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "**Clearance is the volume of plasma completely cleared of drug per unit time.**",
+        "Units are volume per time, e.g. ml/min or L/h (often per kg).",
+        "It is a measure of the body's ability to eliminate a drug, independent of its concentration for first-order drugs.",
+        "Total clearance is the sum of individual organ clearances (hepatic + renal + other)."
+      ]},
+      {"h": "2. The equations", "points": [
+        "**CL = V_d × k**, where k is the elimination rate constant: the fraction of the volume of distribution cleared per unit time.",
+        "**CL = dose / AUC** for an IV dose: the area under the concentration–time curve reflects total exposure, and all the dose is eventually eliminated.",
+        "At steady state during an infusion, **infusion rate = CL × C_ss**, so clearance determines the maintenance dose.",
+        "Since k = 0.693/t½, **t½ = 0.693 × V_d / CL**: half-life depends on both distribution and clearance."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "CL = V_d × k = 50 L × 0.1 h⁻¹ = **5 L/h**.",
+        "t½ = 0.693 / k = 0.693 / 0.1 = **6.93 h (about 7 h)**.",
+        "Check: if 500 mg were given IV, the AUC would be dose/CL = 500/5 = 100 mg·h/L.",
+        "A larger V_d with the same clearance would lengthen the half-life, because less of the drug is in plasma available for elimination."
+      ]},
+      {"h": "4. Determinants and clinical relevance", "points": [
+        "**Hepatic clearance = Q × E** (hepatic blood flow × extraction ratio): high-extraction drugs (e.g. propofol, lidocaine) are flow-limited; low-extraction drugs depend on enzyme activity and protein binding.",
+        "**Renal clearance** depends on glomerular filtration, tubular secretion and reabsorption; drugs such as gentamicin need dose adjustment in renal impairment.",
+        "Clearance determines the **maintenance dose rate** and steady-state concentration, while V_d determines the loading dose.",
+        "Reduced clearance in the elderly, in liver or renal disease, or with low cardiac output leads to accumulation and toxicity."
+      ]}
+    ],
+    "followup": "Why can propofol's measured total body clearance exceed hepatic blood flow?"
+  }
+]

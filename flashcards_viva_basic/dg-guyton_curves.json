@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain Guyton's cardiac output and venous return curves.",
+    "questions": [
+      "Draw the cardiac function and venous return curves on the same axes, with labels.",
+      "Define mean systemic filling pressure and explain the shape of the venous return curve.",
+      "Show what happens with increased contractility, increased volume or venoconstriction, and changes in resistance to venous return.",
+      "Apply this to a clinical situation, such as induction of anaesthesia or haemorrhage."
+    ],
+    "answer": [
+      {"h": "1. The curves", "points": [
+        "**x-axis: right atrial pressure (mmHg)**, e.g. −4 to +12; **y-axis: cardiac output / venous return (l/min)**.",
+        "**Cardiac function curve** (Frank–Starling): rises steeply as RAP increases, then plateaus.",
+        "**Venous return curve**: falls as RAP increases, reaching zero at the **mean systemic filling pressure (MSFP ≈ 7 mmHg)**; at negative RAP it flattens because the great veins collapse.",
+        "In a steady state output must equal return, so **the circulation settles where the two curves cross** (equilibrium, about 5–6 l/min at a RAP near 0 mmHg on this sketch)."
+      ]},
+      {"h": "2. MSFP and venous return", "points": [
+        "**MSFP** is the pressure throughout the circulation if the heart stopped and pressures equalised; it is the RAP at which venous return is zero.",
+        "**VR = (MSFP − RAP) / resistance to venous return**: the driving pressure is the gradient from the peripheral veins back to the right atrium.",
+        "MSFP depends on the **stressed volume** and the compliance of the venous system.",
+        "Lowering RAP increases return until the veins collapse, after which further falls in RAP give no further rise ('veins collapse: no further rise')."
+      ]},
+      {"h": "3. Shifting the curves", "points": [
+        "**↑ Contractility** (e.g. inotropes, sympathetic drive): the cardiac curve moves up, giving a higher cardiac output at a slightly lower RAP.",
+        "**↑ Volume or venoconstriction**: MSFP rises and the venous return curve **shifts right in parallel**, so the new equilibrium has higher output and higher RAP.",
+        "**↓ Resistance to venous return** rotates the VR curve clockwise (steeper) about MSFP; **↑ resistance** flattens it.",
+        "Combined changes (e.g. exercise: more contractility plus venoconstriction) explain large increases in output with little change in RAP."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "**Induction of anaesthesia**: venodilation lowers MSFP (VR curve shifts left) and myocardial depression lowers the cardiac curve, so cardiac output and blood pressure fall.",
+        "**Haemorrhage**: loss of stressed volume lowers MSFP, shifting the VR curve left; sympathetic venoconstriction partially restores it.",
+        "**Positive pressure ventilation and PEEP** raise RAP and so reduce the gradient for venous return, which is why they can cause hypotension in hypovolaemic patients.",
+        "Fluid and vasopressors (venoconstriction) both work by raising MSFP."
+      ]}
+    ],
+    "followup": "Why can a falling central venous pressure accompany a rising cardiac output, and what does that tell you about which curve has moved?"
+  }
+]

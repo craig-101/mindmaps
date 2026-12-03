@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the law of Laplace as applied to the left ventricle, and why it matters for myocardial oxygen demand.",
+    "questions": [
+      "State the equation for ventricular wall stress and define each term.",
+      "How does the heart adapt to a chronic pressure load, and how does the equation explain this?",
+      "How does wall stress relate to myocardial oxygen consumption?",
+      "What is the clinical relevance to the anaesthetist, for example in a patient with a dilated ventricle?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Wall stress σ = (P × r) / 2h**, derived from the law of Laplace for a thick-walled sphere.",
+        "P = transmural (intraventricular) pressure, r = radius of the chamber, h = wall thickness.",
+        "Wall stress is the force per unit cross-sectional area of the wall that the myocardium must generate to sustain the cavity pressure.",
+        "Stress rises with pressure and radius and falls as the wall thickens."
+      ]},
+      {"h": "2. Adaptation to pressure load", "points": [
+        "In aortic stenosis or chronic hypertension, P rises, which would increase wall stress.",
+        "The ventricle responds with **concentric hypertrophy**: increasing h returns wall stress towards normal.",
+        "In contrast, a chronic volume load (e.g. aortic or mitral regurgitation) causes eccentric hypertrophy, with the chamber dilating and the wall thickening proportionately.",
+        "The cost of hypertrophy is a stiff ventricle (diastolic dysfunction) and a larger muscle mass that is vulnerable to subendocardial ischaemia."
+      ]},
+      {"h": "3. Link to oxygen demand", "points": [
+        "**Wall tension is a major determinant of myocardial O₂ consumption**, together with heart rate and contractility.",
+        "Anything that increases P (afterload) or r (preload/dilatation) raises the energy cost of each beat.",
+        "Systolic wall stress is a better index of true afterload than systemic vascular resistance because it accounts for chamber geometry.",
+        "Raised diastolic wall stress also compresses subendocardial vessels, reducing coronary perfusion while demand rises."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "In a **dilated ventricle** r is large, so a given pressure demands more wall stress and O₂: such hearts tolerate increases in afterload poorly.",
+        "Reducing preload (nitrates) and afterload (vasodilators) reduces radius and pressure, which lowers O₂ demand: the basis of treating heart failure and angina.",
+        "In aortic stenosis, hypotension and tachycardia are dangerous because the hypertrophied muscle has high demand and coronary perfusion depends on diastolic pressure and time.",
+        "Example: if radius doubles at the same pressure and thickness, wall stress doubles."
+      ]}
+    ],
+    "followup": "Why does the subendocardium of a hypertrophied left ventricle become ischaemic first?"
+  }
+]

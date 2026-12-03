@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a G-protein-coupled receptor and explain how it signals inside the cell.",
+    "questions": [
+      "Draw the structure of a G-protein-coupled receptor.",
+      "Describe the G-protein activation cycle.",
+      "Explain the Gs/Gi and Gq second messenger pathways.",
+      "Give clinical examples of drugs acting through each pathway, and explain how the signal is switched off."
+    ],
+    "answer": [
+      {"h": "1. Receptor structure", "points": [
+        "A single polypeptide with **seven transmembrane α-helices** (shown as seven bars crossing the lipid bilayer).",
+        "The **N-terminus (H₂N) is extracellular** and the **C-terminus (COOH) is intracellular**.",
+        "The ligand binds within the transmembrane core or extracellular loops; the intracellular loops couple to the G-protein.",
+        "The intracellular tail can be **phosphorylated and bind β-arrestin**, which causes desensitisation and internalisation."
+      ]},
+      {"h": "2. The G-protein cycle", "points": [
+        "The G-protein is a **heterotrimer of α, β and γ subunits**; at rest α binds **GDP** (inactive).",
+        "Agonist binding causes the receptor to make α **exchange GDP for GTP** (activation).",
+        "The **α-GTP subunit dissociates from the βγ dimer**; both can act on effector enzymes and ion channels.",
+        "α has intrinsic **GTPase** activity: it hydrolyses GTP to GDP + Pᵢ and recombines with βγ, ending the signal."
+      ]},
+      {"h": "3. Second messenger pathways", "points": [
+        "**Gs stimulates and Gi inhibits adenylate cyclase**, which converts ATP to **cAMP**.",
+        "cAMP activates **protein kinase A** by releasing its catalytic (C) subunits from the regulatory (R) subunits; PKA phosphorylates target proteins.",
+        "cAMP is broken down by **phosphodiesterase** (e.g. PDE III in the heart).",
+        "**Gq activates phospholipase C**, which splits PIP₂ into **IP₃ (releases Ca²⁺ from the endoplasmic reticulum) and DAG (activates protein kinase C)**."
+      ]},
+      {"h": "4. Clinical examples", "points": [
+        "**Gs**: β₁ and β₂ adrenoceptors (adrenaline, dobutamine, salbutamol), H₂, D₁ receptors.",
+        "**Gi**: α₂ adrenoceptors (clonidine, dexmedetomidine), μ-opioid, M₂ muscarinic receptors.",
+        "**Gq**: α₁ adrenoceptors (phenylephrine, metaraminol), M₁/M₃ muscarinic, V₁ vasopressin receptors.",
+        "**PDE III inhibitors (milrinone)** raise cAMP independently of β-receptors, useful when β-receptors are downregulated, as in chronic heart failure."
+      ]}
+    ],
+    "followup": "Why does a prolonged adrenaline infusion become less effective over time, and how does milrinone get around this?"
+  }
+]

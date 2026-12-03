@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe the Fick principle and how it can be used to measure cardiac output.",
+    "questions": [
+      "State the Fick principle and write the equation for cardiac output.",
+      "How would you obtain each of the measurements needed?",
+      "Why is it regarded as the gold standard, and what are its limitations?",
+      "Calculate cardiac output from a worked example."
+    ],
+    "answer": [
+      {"h": "1. The principle", "points": [
+        "The Fick principle states that **the amount of a substance taken up by an organ per unit time equals the blood flow multiplied by the arteriovenous concentration difference** of that substance.",
+        "Applied to oxygen in the lungs: **CO = V̇O₂ / (CaO₂ − Cv̄O₂)**.",
+        "It is based on **conservation of mass**: all the oxygen consumed must be carried away by blood flowing through the lungs."
+      ]},
+      {"h": "2. The measurements", "points": [
+        "**V̇O₂**: measured from inspired and expired gas volumes and oxygen concentrations (e.g. with a spirometer or metabolic cart).",
+        "**CaO₂**: from a systemic arterial blood sample.",
+        "**Cv̄O₂**: from a **mixed venous** sample taken from the pulmonary artery, because only there is venous blood from all parts of the body fully mixed.",
+        "Contents are calculated from Hb, saturation and the dissolved oxygen fraction."
+      ]},
+      {"h": "3. Gold standard and limitations", "points": [
+        "It is the **gold standard** because it relies on a direct physical principle rather than calibration or assumptions about vessel size or waveform.",
+        "It needs a **steady state**, so is inaccurate when oxygen consumption or cardiac output is changing.",
+        "It requires a **pulmonary artery catheter** for mixed venous blood.",
+        "Errors arise with intracardiac or intrapulmonary shunts and in patients with high FiO₂, where measuring V̇O₂ accurately is difficult."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "V̇O₂ 250 ml/min, CaO₂ 200 ml/l, Cv̄O₂ 150 ml/l.",
+        "CO = 250 / (200 − 150) = 250 / 50 = **5 l/min**.",
+        "Note the units: if contents are in ml/dl (20 and 15), the difference must be multiplied by 10 to give ml/l."
+      ]}
+    ],
+    "followup": "How have indicator dilution and thermodilution methods adapted the Fick principle?"
+  }
+]

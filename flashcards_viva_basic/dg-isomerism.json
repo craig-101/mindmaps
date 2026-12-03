@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a classification of isomerism and explain it with examples from anaesthetic drugs.",
+    "questions": [
+      "Define an isomer and draw a classification of the types of isomerism.",
+      "Explain structural isomerism and tautomerism with examples.",
+      "Explain stereoisomerism, including chiral centres, enantiomers and diastereomers.",
+      "Why does stereoisomerism matter clinically?"
+    ],
+    "answer": [
+      {"h": "1. Definition and classification", "points": [
+        "Isomers are compounds with the **same molecular formula but a different arrangement of atoms**.",
+        "Two main branches: **structural (constitutional)**, where atoms are bonded in a different order, and **stereoisomers**, which have the same bonds but a different 3-D arrangement.",
+        "Structural divides into structural isomers and tautomers; stereoisomers divide into geometric (cis–trans) and optical, and optical into enantiomers and diastereomers."
+      ]},
+      {"h": "2. Structural isomers and tautomers", "points": [
+        "**Structural isomers** are effectively different drugs: **enflurane and isoflurane** are both C₃H₂ClF₅O but have different properties.",
+        "**Tautomers** (dynamic isomerism) interconvert depending on conditions such as pH.",
+        "**Midazolam**: ring open (water soluble) at pH < 4, closed (lipid soluble) at pH 7.4.",
+        "**Thiopental**: keto–enol tautomerism; the enol form allows a water-soluble sodium salt."
+      ]},
+      {"h": "3. Stereoisomers", "points": [
+        "**Geometric (cis–trans)** isomerism occurs where rotation is restricted by a double bond or ring; mivacurium's cis–trans and trans–trans isomers are the active ones.",
+        "**Optical isomerism** requires a **chiral centre**: a carbon with **four different groups**, giving two non-superimposable mirror images that rotate polarised light.",
+        "**Enantiomers**: mirror-image pair with one chiral centre. **Diastereomers**: ≥ 2 chiral centres, not mirror images; atracurium has 10 stereoisomers.",
+        "Naming: **R/S** describes spatial arrangement by Cahn–Ingold–Prelog priority; **+/− (d/l)** describes the direction of light rotation; the two systems are unrelated."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Enantiomers can differ in potency, side effects and kinetics because receptors and enzymes are themselves chiral.",
+        "**Racemic** mixtures are 50:50 enantiomers (e.g. bupivacaine, ketamine).",
+        "**Chiral switch**: marketing a single enantiomer. **Levobupivacaine** is less cardiotoxic than racemic bupivacaine; **S(+)-ketamine (esketamine)** is more potent.",
+        "**Cisatracurium** is one of atracurium's 10 stereoisomers; it releases less histamine and produces less laudanosine for an equivalent effect."
+      ]}
+    ],
+    "followup": "Why might a single-enantiomer drug still behave differently from its racemate even if the other enantiomer is inactive at the target receptor?"
+  }
+]

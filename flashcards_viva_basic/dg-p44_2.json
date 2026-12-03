@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how the pressure gauge reading of a nitrous oxide cylinder changes as it is emptied slowly at a constant flow.",
+    "questions": [
+      "Draw the graph of cylinder pressure against time, with the contents remaining on the same axes.",
+      "Explain the shape of the pressure curve.",
+      "How then do you know how much nitrous oxide is in a cylinder, and how is the cylinder filled?",
+      "What happens if the cylinder is emptied rapidly?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "Axes: **pressure (bar)** on the y-axis, **time** on the x-axis.",
+        "The pressure line stays **flat at the saturated vapour pressure** (drawn at about 50 bar) for most of the time, then **falls steeply in a straight line to zero**.",
+        "The number of molecules (contents) remaining falls **steadily and linearly** throughout, because flow is constant.",
+        "The key point the drawing shows is the **mismatch**: contents fall continuously while the gauge reading does not change until late."
+      ]},
+      {"h": "2. Why the pressure stays constant", "points": [
+        "Nitrous oxide has a **critical temperature of 36.5 °C**, above room temperature, so it is stored as a **liquid with vapour above it**.",
+        "The gauge reads the **saturated vapour pressure**, which depends only on temperature, not on how much liquid is left.",
+        "As gas is withdrawn, more liquid evaporates to replace it, keeping the pressure constant while any liquid remains.",
+        "Once all the liquid has vaporised, the cylinder contains only gas, and pressure then falls **in proportion to the gas remaining (Boyle's law)**, giving the steep linear fall."
+      ]},
+      {"h": "3. Contents and filling ratio", "points": [
+        "The gauge cannot indicate contents until the cylinder is nearly empty, so contents are assessed by **weighing** the cylinder and subtracting the tare (empty) weight stamped on it.",
+        "Cylinders are filled to a **filling ratio** (mass of N₂O in the cylinder / mass of water the cylinder could hold) of **0.75** in temperate climates, and **0.67** in hot climates.",
+        "Filling only partly leaves space above the liquid so that a rise in temperature, with liquid expansion, does not cause a dangerous rise in pressure.",
+        "Cylinders are French blue with a blue shoulder in the UK."
+      ]},
+      {"h": "4. Rapid emptying", "points": [
+        "Vaporisation requires the **latent heat of vaporisation**, taken from the remaining liquid and the cylinder.",
+        "With high flows the liquid **cools**, its saturated vapour pressure falls, and the **gauge pressure drops** even though plenty of liquid remains.",
+        "Water vapour may condense and freeze on the outside of the cylinder (ice forming at the level of the liquid).",
+        "If flow stops, the cylinder warms back to room temperature and the pressure recovers."
+      ]}
+    ],
+    "followup": "How would the same graph look for an oxygen cylinder, and why?"
+  }
+]

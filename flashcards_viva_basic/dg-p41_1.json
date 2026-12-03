@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the Mapleson breathing systems and explain how they work.",
+    "questions": [
+      "Draw the Mapleson A to F systems, showing the position of the fresh gas flow, reservoir bag, corrugated tubing and expiratory (APL) valve.",
+      "Explain how the Mapleson A works during spontaneous ventilation, and why it is efficient.",
+      "Which system is most efficient for controlled ventilation and why? Give approximate fresh gas flow requirements.",
+      "Which coaxial systems are based on these, and where is the Mapleson F used?"
+    ],
+    "answer": [
+      {"h": "1. The drawings", "points": [
+        "**A (Magill)**: fresh gas enters at the machine end next to the **reservoir bag**; long corrugated tube; **APL valve at the patient end**.",
+        "**B**: bag at the machine end; fresh gas and APL valve both near the patient. **C**: the same arrangement but with no corrugated tube (bag close to patient), as in a resuscitation 'Waters' circuit.",
+        "**D**: fresh gas enters at the **patient end**; long tube; **APL valve and bag at the machine end**.",
+        "**E (Ayre's T-piece)**: fresh gas at the patient end, open reservoir tube, no valve or bag. **F (Jackson-Rees)**: E with an **open-tailed bag** on the end of the tube.",
+        "All are **semi-closed systems without CO₂ absorption**: rebreathing is prevented only by adequate fresh gas flow."
+      ]},
+      {"h": "2. Mapleson A, spontaneous breathing", "points": [
+        "The patient inhales fresh gas from the tube and bag.",
+        "On exhalation, **dead-space gas** (no CO₂) enters the tube first, followed by alveolar gas; meanwhile fresh gas refills the bag.",
+        "Once the bag is full, pressure rises and the **APL valve opens, venting alveolar gas** at the patient end first.",
+        "During the expiratory pause fresh gas pushes the remaining alveolar gas out of the valve, so dead-space gas is reused but CO₂-rich gas is not: a fresh gas flow of about **alveolar minute ventilation (about 70 ml/kg/min)** suffices. It is inefficient for IPPV, needing about 2–3 times minute volume."
+      ]},
+      {"h": "3. Controlled ventilation", "points": [
+        "The **Mapleson D** is the most efficient for controlled ventilation (D > B > C > A).",
+        "Fresh gas enters at the patient end; during the expiratory pause it pushes exhaled gas back down the tube towards the bag and valve, so the next breath draws mainly fresh gas.",
+        "Approximate requirements: about **70–100 ml/kg/min for IPPV**, but about **2–3 times minute volume** for spontaneous breathing.",
+        "Memory aid: **'All Dogs Can Bite'** for spontaneous efficiency (A > D > C > B)."
+      ]},
+      {"h": "4. Coaxial versions and the F", "points": [
+        "The **Lack** is a coaxial Mapleson A: the expiratory limb is the inner tube, allowing the APL valve to sit at the machine end.",
+        "The **Bain** is a coaxial Mapleson D: fresh gas runs in the inner tube to the patient end; a disconnected or kinked inner tube causes large dead space and rebreathing.",
+        "The **Mapleson F** is used in **children (traditionally under about 20 kg)** because it has minimal resistance and dead space, and the bag allows observation of breathing and hand ventilation.",
+        "Its fresh gas requirement is high (about 2–3 times minute volume), and scavenging from the open bag is difficult."
+      ]}
+    ],
+    "followup": "How could you tell from a capnograph trace that a patient is rebreathing in a Mapleson system, and what would you do?"
+  }
+]

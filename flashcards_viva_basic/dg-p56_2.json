@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a sarcomere and use it to explain how muscle contracts.",
+    "questions": [
+      "Draw and label a sarcomere, including the bands and lines.",
+      "What happens to each band during contraction, and why?",
+      "Describe the cross-bridge cycle and the role of calcium.",
+      "How does the sarcomere explain the length–tension relationship and the Frank–Starling law?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "The sarcomere is the **contractile unit of striated muscle**, running from one **Z-line** to the next.",
+        "Thin **actin** filaments are anchored at the Z-lines and project inwards; thick **myosin** filaments sit in the centre, held at the **M-line**.",
+        "**A-band**: the full length of the myosin filaments (including overlap with actin); **I-band**: actin only, either side of a Z-line; **H-band (zone)**: the central part of the A-band containing myosin only."
+      ]},
+      {"h": "2. Changes with contraction", "points": [
+        "By the **sliding filament theory**, actin filaments slide over myosin towards the M-line; neither filament shortens.",
+        "The **A-band stays the same length**, because it is defined by the myosin filament length.",
+        "The **I-band and H-band shorten**, and the Z-lines move closer together, so the sarcomere shortens."
+      ]},
+      {"h": "3. Cross-bridge cycle", "points": [
+        "An action potential causes Ca²⁺ release from the sarcoplasmic reticulum; **Ca²⁺ binds troponin C**, moving tropomyosin to uncover the myosin-binding sites on actin.",
+        "Energised myosin heads (holding ADP and Pi) bind actin; release of Pi and ADP produces the **power stroke**, pulling actin towards the M-line.",
+        "**ATP binding detaches** myosin from actin; ATP hydrolysis re-cocks the head for the next cycle.",
+        "Relaxation needs ATP-driven Ca²⁺ reuptake into the sarcoplasmic reticulum; without ATP, heads stay bound (rigor mortis)."
+      ]},
+      {"h": "4. Length–tension relationship", "points": [
+        "Tension depends on the **degree of overlap between actin and myosin**, which sets the number of cross-bridges that can form.",
+        "At the optimal length overlap is maximal; if overstretched, overlap and tension fall; if too short, filaments collide and overlap with each other, so tension also falls.",
+        "In the heart, increased end-diastolic volume stretches sarcomeres towards the optimum, giving a stronger contraction: the **Frank–Starling mechanism**.",
+        "Stretch also increases the sensitivity of the myofilaments to calcium, adding to this effect."
+      ]}
+    ],
+    "followup": "How does the source of calcium for contraction differ between skeletal and cardiac muscle?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw an isobologram, and to use it to explain how two anaesthetic drugs can interact.",
+    "questions": [
+      "Draw an isobologram and label the axes.",
+      "Explain the additive, synergistic and inhibitory lines.",
+      "Give anaesthetic examples of each type of interaction.",
+      "Why does this matter in clinical practice?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "The **y-axis is the dose of drug 1** and the **x-axis is the dose of drug 2**.",
+        "The point on the y-axis is the dose of drug 1 alone that gives a chosen effect (for example the ED₅₀); the point on the x-axis is the dose of drug 2 alone that gives the same effect.",
+        "Each line joining the two points is an **isobole**: every combination of doses on it gives the **same effect**.",
+        "The shape of the line shows the type of interaction."
+      ]},
+      {"h": "2. The three lines", "points": [
+        "**B – additive**: a **straight line** between the two points. Half the dose of drug 1 plus half the dose of drug 2 gives the full effect; the drugs simply add.",
+        "**A – synergistic**: a line that **bows inwards** (towards the origin), below the straight line. Smaller doses than expected are needed: the effect is greater than additive (supra-additive).",
+        "**C – inhibitory**: a line that **bows outwards**, above the straight line. Larger doses than expected are needed: the effect is less than additive (infra-additive).",
+        "The further the curve is from the straight line, the stronger the interaction."
+      ]},
+      {"h": "3. Anaesthetic examples", "points": [
+        "**Additive**: inhaled agents combined; for example the MAC fractions of **nitrous oxide and a volatile agent** add together.",
+        "**Synergistic**: **propofol with midazolam**, or **opioids with propofol or volatile agents**, for loss of consciousness and suppression of movement.",
+        "Opioids lower the MAC of volatile agents more than would be expected from their effect alone.",
+        "**Inhibitory**: one drug reducing the effect of another at a different site, so more is needed to achieve the same effect."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Synergy lets us use **smaller doses of each drug**, reducing dose-related side effects such as hypotension and delayed recovery (the basis of balanced anaesthesia).",
+        "It also means **unexpected deep sedation or apnoea** can occur, for example when benzodiazepines and opioids are given together for sedation.",
+        "Synergy usually happens when drugs act by **different mechanisms**; drugs acting on the same site usually add.",
+        "Isobolograms only describe one effect at one level; the interaction may differ for other effects (for example hypnosis versus respiratory depression)."
+      ]}
+    ],
+    "followup": "Why do drugs that act at the same receptor tend to be additive, whereas drugs acting by different mechanisms are often synergistic?"
+  }
+]

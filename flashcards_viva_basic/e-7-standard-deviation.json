@@ -1,0 +1,36 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are reading a trial that reports patients' ages as mean ± SD and pain scores as median. The examiner asks you about standard deviation.",
+    "questions": [
+      "What does the standard deviation measure, and what is its equation?",
+      "Why is the denominator n − 1, and how are variance and coefficient of variation related to SD?",
+      "How is SD used with a normal distribution?",
+      "Calculate the SD of a small set of numbers, and distinguish SD from standard error of the mean."
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "SD is a **measure of the spread of individual values around the mean**, in the same units as the data.",
+        "**SD = √[Σ(x − x̄)² / (n − 1)]**, where x is each value, x̄ the sample mean and n the number of values.",
+        "Deviations are squared so that positive and negative differences do not cancel; the square root returns the result to the original units.",
+        "It is appropriate for normally distributed (parametric) data."
+      ]},
+      {"h": "2. n − 1, variance and CV", "points": [
+        "Using **n − 1** (degrees of freedom) corrects for the fact that a sample mean is used, which would otherwise underestimate the population spread.",
+        "**Variance = SD²**.",
+        "**Coefficient of variation = SD / mean**, often expressed as a percentage; it is unitless, so it allows comparison of variability between measurements with different scales."
+      ]},
+      {"h": "3. Normal distribution", "points": [
+        "About **68%** of values lie within ±1 SD of the mean, **95%** within ±1.96 SD, and about **99.7%** within ±3 SD.",
+        "Reference ('normal') ranges are often defined as mean ± 2 SD.",
+        "For skewed data, the median and interquartile range are more appropriate than mean and SD."
+      ]},
+      {"h": "4. Example and SEM", "points": [
+        "Values 2, 4, 6: mean = 4; deviations −2, 0, +2; squares 4, 0, 4, sum = 8; divide by n − 1 = 2 → variance 4; **SD = 2**.",
+        "**Standard error of the mean (SEM) = SD / √n**: it describes the precision of the estimate of the mean, not the spread of the data.",
+        "SEM shrinks as sample size grows, whereas SD does not; SEM is used to calculate confidence intervals (mean ± 1.96 SEM for 95%)."
+      ]}
+    ],
+    "followup": "Why might an author present results as mean ± SEM rather than mean ± SD, and why can this be misleading?"
+  }
+]

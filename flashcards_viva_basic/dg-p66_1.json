@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a vacuum-insulated evaporator and explain how it supplies oxygen to the hospital pipeline.",
+    "questions": [
+      "Draw and label a vacuum-insulated evaporator (VIE).",
+      "How is the oxygen kept liquid, and why must it be stored below a certain temperature?",
+      "How does the VIE respond to low and high oxygen demand?",
+      "What safety features and backup systems are in place?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "An **inner vessel** containing **liquid oxygen** at about −160 °C, with gaseous oxygen above it, surrounded by an outer shell with a **vacuum insulating layer packed with perlite**.",
+        "A gas outlet from the top of the vessel passes a **pressure gauge and 15 bar safety valve**, then through a **superheater** (warming coil) to the pipeline.",
+        "A line from the bottom of the vessel carries liquid oxygen through a **control valve** to join the gas line before the superheater.",
+        "Downstream, a **pressure regulator** reduces pressure to the pipeline pressure of about **4 bar**, shown on a gauge."
+      ]},
+      {"h": "2. Keeping oxygen liquid", "points": [
+        "The **critical temperature of oxygen is about −119 °C**: above this it cannot be liquefied, however much pressure is applied.",
+        "The VIE keeps it well below this, and the vacuum minimises heat gain by conduction and convection (a thermos-flask principle).",
+        "Some heat still leaks in, causing liquid to evaporate; the **latent heat of vaporisation** absorbed keeps the remaining liquid cold.",
+        "Storage as liquid is efficient: one volume of liquid oxygen produces several hundred times its volume of gas at room temperature and pressure."
+      ]},
+      {"h": "3. Responding to demand", "points": [
+        "**Normal or low demand**: gas evaporating from the surface is drawn off the top, warmed in the superheater and supplied to the pipeline.",
+        "If demand is low and pressure in the vessel rises too high, gas is vented through the **safety valve** to prevent over-pressurisation.",
+        "**High demand**: vessel pressure falls, the **control valve opens** and liquid oxygen is drawn from the bottom and evaporated through the superheater, rapidly increasing supply.",
+        "Contents are monitored by **weighing** the vessel or by a differential pressure gauge, since vessel pressure does not reflect the amount of liquid."
+      ]},
+      {"h": "4. Safety and backup", "points": [
+        "Pressure relief valve, pressure regulator and pipeline pressure alarms for high and low pressure.",
+        "**Reserve supply**: banks of cylinders connected via a manifold that switches over automatically, plus emergency cylinders on each anaesthetic machine.",
+        "The VIE is sited outside, away from buildings and sources of ignition, because liquid oxygen is a severe fire hazard and causes cold burns.",
+        "Pipeline outlets are gas-specific (Schrader sockets, NIST connections), and the anaesthetic machine has an oxygen failure alarm."
+      ]}
+    ],
+    "followup": "Why is the superheater needed, and what would happen if cold oxygen entered the pipeline?"
+  }
+]

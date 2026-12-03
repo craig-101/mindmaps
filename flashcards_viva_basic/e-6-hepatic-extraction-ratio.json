@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks why a lidocaine infusion might accumulate in a patient with low cardiac output, and leads you into the hepatic extraction ratio.",
+    "questions": [
+      "Define the hepatic extraction ratio and give the equation.",
+      "How is hepatic clearance related to it? Work through an example.",
+      "Explain the difference between high- and low-extraction drugs.",
+      "What is the clinical relevance, including for oral bioavailability?"
+    ],
+    "answer": [
+      {"h": "1. Extraction ratio", "points": [
+        "**The extraction ratio is the fraction of drug removed from the blood in a single pass through the liver**.",
+        "ER = (Ca − Cv)/Ca, where Ca is the concentration entering the liver and Cv the concentration leaving in hepatic venous blood.",
+        "It is dimensionless and lies between 0 (nothing removed) and 1 (everything removed)."
+      ]},
+      {"h": "2. Hepatic clearance", "points": [
+        "**CL_H = Q_H × ER**: hepatic clearance equals hepatic blood flow multiplied by the extraction ratio.",
+        "Hepatic blood flow is about 1.5 L/min in an adult, so this is the maximum possible hepatic clearance.",
+        "Worked example: Ca = 10 mg/L and Cv = 2 mg/L gives ER = 8/10 = 0.8; with Q_H = 1.5 L/min, CL_H = 1.5 × 0.8 = **1.2 L/min**.",
+        "If hepatic blood flow halves to 0.75 L/min, clearance of this high-ER drug roughly halves to about 0.6 L/min."
+      ]},
+      {"h": "3. High vs low extraction", "points": [
+        "**High ER (> 0.7, e.g. propofol, lidocaine): clearance is flow-dependent**. The liver removes almost all drug delivered, so clearance follows hepatic blood flow.",
+        "These drugs are largely unaffected by changes in enzyme activity or protein binding.",
+        "**Low ER: clearance is capacity-limited**, depending on enzyme activity and the free (unbound) fraction rather than flow.",
+        "Low-ER drugs are therefore sensitive to enzyme induction or inhibition and to changes in plasma protein binding."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Reduced hepatic blood flow (low cardiac output, hypovolaemia, β-blockade, general anaesthesia) reduces clearance of high-ER drugs, so infusions such as lidocaine can accumulate.",
+        "High-ER drugs undergo extensive **first-pass metabolism**, so oral bioavailability is low and oral doses are much larger than IV doses.",
+        "Low-ER drugs are more affected by liver enzyme disease, drug interactions and hypoalbuminaemia.",
+        "Knowing which group a drug falls into predicts how illness and co-medication will change its dosing."
+      ]}
+    ],
+    "followup": "How would you expect an enzyme inducer to affect the clearance of a high-extraction drug compared with a low-extraction drug, and why?"
+  }
+]

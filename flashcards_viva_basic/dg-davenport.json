@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a Davenport diagram and use it to show the four primary acid–base disturbances.",
+    "questions": [
+      "Draw the Davenport diagram with labelled axes, PCO₂ isobars and the blood buffer line.",
+      "How are the isobars derived, and what determines the slope of the buffer line?",
+      "Show how primary respiratory and metabolic disturbances move the point.",
+      "How does compensation appear on the diagram?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **pH** (about 7.0–7.8); y-axis: **plasma HCO₃⁻ (mmol/l)**.",
+        "Curved **PCO₂ isobars**, each showing all combinations of pH and HCO₃⁻ at one PCO₂ (e.g. 2.7, 5.3, 8 and 10.7 kPa); higher PCO₂ isobars lie up and to the left.",
+        "The **normal point** at pH 7.4, HCO₃⁻ 24 mmol/l, lying on the 5.3 kPa isobar.",
+        "A straight **blood buffer line** with a negative slope passing through the normal point."
+      ]},
+      {"h": "2. Isobars and the buffer line", "points": [
+        "Isobars come from the **Henderson–Hasselbalch equation**: pH = 6.1 + log([HCO₃⁻] / (0.23 × PCO₂)), with PCO₂ in kPa.",
+        "Check: 0.23 × 5.3 ≈ 1.22; 24 / 1.22 ≈ 19.7; log 19.7 ≈ 1.29; pH ≈ 6.1 + 1.29 ≈ **7.39**, so the normal point lies on the 5.3 kPa isobar.",
+        "The buffer line shows how HCO₃⁻ changes when PCO₂ alone changes in blood: a rise in CO₂ generates H⁺ and HCO₃⁻, and **non-bicarbonate buffers (mainly haemoglobin)** take up the H⁺, so HCO₃⁻ rises.",
+        "Its slope depends on the **haemoglobin concentration**: anaemia flattens the line, a higher Hb makes it steeper."
+      ]},
+      {"h": "3. Primary disturbances", "points": [
+        "**Respiratory changes move along the buffer line**: respiratory acidosis moves up and to the left (HCO₃⁻ rises slightly as pH falls); respiratory alkalosis moves down and to the right.",
+        "**Metabolic changes move along the PCO₂ isobar** (if PCO₂ is unchanged): metabolic acidosis moves down and to the left along the 5.3 kPa isobar; metabolic alkalosis moves up and to the right.",
+        "Reading the point's position relative to the isobars and buffer line identifies the primary disturbance.",
+        "A mixed disorder places the point where neither a single isobar nor the buffer line explains it."
+      ]},
+      {"h": "4. Compensation", "points": [
+        "**Compensation moves the point back towards pH 7.4**, but complete correction is unusual.",
+        "**Respiratory compensation** for a metabolic disturbance changes PCO₂, so the point moves onto a **different isobar** (e.g. hyperventilation shifts a metabolic acidosis onto a lower PCO₂ isobar), within minutes to hours.",
+        "**Metabolic (renal) compensation** for a respiratory disturbance changes HCO₃⁻ along the same isobar, taking **days**: in chronic respiratory acidosis the point moves up the high PCO₂ isobar towards pH 7.4.",
+        "This is why acute and chronic respiratory acidosis with the same PCO₂ have different pH values."
+      ]}
+    ],
+    "followup": "Why does the in vivo CO₂ titration curve have a flatter slope than the in vitro buffer line?"
+  }
+]

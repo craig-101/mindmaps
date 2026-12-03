@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the oxyhaemoglobin dissociation curve and mark the key points on it.",
+    "questions": [
+      "Draw the curve with labelled axes and mark the arterial point, the mixed venous point and the P50.",
+      "Why is the curve sigmoid in shape?",
+      "What shifts the curve to the right and to the left?",
+      "What is the physiological and clinical significance of these shifts?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **PO₂ (kPa)**; y-axis: **haemoglobin saturation (%)**.",
+        "**Arterial point**: PO₂ 13.3 kPa, saturation about 97%.",
+        "**Mixed venous point**: PO₂ 5.3 kPa, saturation about 75%.",
+        "**P50**: the PO₂ at which Hb is 50% saturated, normally **about 3.5 kPa**."
+      ]},
+      {"h": "2. Sigmoid shape", "points": [
+        "Haemoglobin has four haem subunits that bind O₂ with **cooperative binding**: binding of each O₂ molecule changes the shape of Hb (tense → relaxed), increasing affinity for the next.",
+        "This produces a steep middle section, so a small fall in PO₂ in the tissues releases a large amount of O₂.",
+        "The **flat upper section** means saturation is maintained despite moderate falls in alveolar PO₂, protecting O₂ loading in the lungs."
+      ]},
+      {"h": "3. Shifts", "points": [
+        "**Right shift** (P50 increases, lower affinity): ↓pH/↑H⁺, ↑temperature, ↑2,3-DPG, ↑PaCO₂, HbS, anaemia, pregnancy, acclimatisation to altitude.",
+        "**Left shift** (P50 falls, higher affinity): ↑pH/↓H⁺, ↓temperature, ↓2,3-DPG, ↓PaCO₂, fetal haemoglobin (HbF), methaemoglobinaemia, carboxyhaemoglobin, stored blood.",
+        "The effect of CO₂ and H⁺ on the curve is the **Bohr effect**."
+      ]},
+      {"h": "4. Significance", "points": [
+        "A **right shift favours O₂ unloading** to active, warm, acidotic tissues.",
+        "A **left shift favours O₂ loading** (e.g. HbF in the placenta) but impairs release to tissues.",
+        "Transfusing large volumes of stored blood (low 2,3-DPG) or hypothermia can impair tissue O₂ delivery despite a good SpO₂.",
+        "Carbon monoxide both reduces O₂ content and shifts the curve to the left, worsening tissue hypoxia."
+      ]}
+    ],
+    "followup": "What is the double Bohr effect at the placenta?"
+  }
+]

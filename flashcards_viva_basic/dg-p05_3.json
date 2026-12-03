@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how barbituric acid is formed, and then relate its structure to thiopental.",
+    "questions": [
+      "Draw the reaction forming barbituric acid and label the reactants and products.",
+      "Describe the ring structure and number its key positions.",
+      "How is the ring modified to produce clinically useful barbiturates such as thiopental and methohexital?",
+      "How does the structure explain thiopental's formulation and properties?"
+    ],
+    "answer": [
+      {"h": "1. The reaction", "points": [
+        "**Urea + malonic acid → barbituric acid + 2H₂O**: a condensation reaction.",
+        "Urea is O=C(NH₂)₂; malonic acid is a dicarboxylic acid, HOOC–CH₂–COOH.",
+        "Each NH₂ of urea joins a carboxyl carbon of malonic acid, losing one water molecule per bond.",
+        "The product is a **six-membered pyrimidine ring**."
+      ]},
+      {"h": "2. The ring", "points": [
+        "The ring contains **two nitrogens (positions 1 and 3)** each bearing a hydrogen, and three carbonyl (C=O) groups at **C2, C4 and C6**.",
+        "C2 is the carbonyl derived from urea, between the two nitrogens.",
+        "**C5** is the CH₂ derived from malonic acid, opposite C2.",
+        "Barbituric acid itself has **no hypnotic activity**; substitution is needed."
+      ]},
+      {"h": "3. Clinically useful derivatives", "points": [
+        "**Substitution of both hydrogens at C5** with alkyl or aryl groups confers hypnotic activity and increases lipid solubility.",
+        "**Thiopental**: oxygen at C2 replaced by **sulphur** (a thiobarbiturate), increasing lipid solubility, speed of onset and potency; C5 carries an ethyl and a 1-methylbutyl group.",
+        "**Methohexital**: an oxybarbiturate **methylated at N1**, which increases potency but also excitatory effects.",
+        "Phenobarbital has a phenyl group at C5, giving anticonvulsant activity."
+      ]},
+      {"h": "4. Structure and formulation", "points": [
+        "The ring shows **keto–enol tautomerism**: in alkaline solution the enol form predominates and forms a water-soluble sodium salt.",
+        "Thiopental is supplied as a yellow powder (sodium salt with sodium carbonate under nitrogen) and reconstituted to an **alkaline solution (pH about 10.5)**.",
+        "At physiological pH the keto form predominates; with a pKa of about 7.6 most of the drug is **un-ionised and lipid soluble**, so it crosses the blood–brain barrier rapidly.",
+        "The alkaline pH explains tissue damage with extravasation and intra-arterial injection, and precipitation when mixed with acidic drugs such as some neuromuscular blockers."
+      ]}
+    ],
+    "followup": "Why does recovery from a single dose of thiopental depend on redistribution, but recovery from an infusion does not?"
+  }
+]

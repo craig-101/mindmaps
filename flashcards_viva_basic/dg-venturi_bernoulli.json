@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a tube with a constriction, show what happens to pressure and velocity along it, and explain how a Venturi oxygen mask works.",
+    "questions": [
+      "Draw the tube with manometers before, at and after the constriction, and describe what they show.",
+      "State the Bernoulli principle and explain the pressure drop.",
+      "How is this used in a fixed-performance oxygen mask? Calculate the air entrainment ratio for a 40% mask.",
+      "Name other applications of the Venturi effect in anaesthesia."
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "A tube of uniform width narrowing to a **constriction** and then widening again, with fluid flowing from left to right.",
+        "Manometer tubes show **high pressure before the constriction, low pressure at the constriction** and **pressure recovering** downstream (slightly below the original because of frictional losses).",
+        "Velocity arrows are short (**low velocity**) in the wide sections and long (**high velocity**) at the constriction.",
+        "A **side port** at the constriction draws in **entrained gas**, e.g. room air, because local pressure is low."
+      ]},
+      {"h": "2. Bernoulli principle", "points": [
+        "For a flowing fluid, **P + ½ρv² = constant along a streamline** (ignoring height differences): the sum of pressure (potential) energy and kinetic energy is conserved.",
+        "By **conservation of mass**, flow is the same everywhere, so at the narrow section (smaller area) **velocity must increase** (A₁v₁ = A₂v₂).",
+        "Higher velocity means more kinetic energy, so **pressure must fall**.",
+        "The **Venturi effect** is this pressure drop at a constriction, used to entrain a second gas or fluid through a side opening."
+      ]},
+      {"h": "3. Venturi (fixed-performance) mask", "points": [
+        "Oxygen at a set flow passes through a jet; the high-velocity stream creates low pressure that entrains air through side holes of fixed size, giving a **fixed FiO₂** for each colour-coded valve. (Strictly much of the entrainment is by viscous shearing, but it is conventionally taught as a Venturi device.)",
+        "For 40%: if x is O₂ flow and y air flow, (x + 0.21y)/(x + y) = 0.40 → 0.6x = 0.19y → **air:O₂ ≈ 3.2:1**.",
+        "So 10 L/min of O₂ entrains about 32 L/min of air, giving a **total flow of about 42 L/min**.",
+        "Because total flow exceeds the patient's peak inspiratory flow, there is no further entrainment of room air around the mask, so FiO₂ is **independent of the patient's breathing pattern**: hence 'fixed performance'."
+      ]},
+      {"h": "4. Other applications", "points": [
+        "**Nebulisers**: a gas jet draws liquid up a tube and breaks it into droplets.",
+        "**Suction devices** driven by gas flow.",
+        "The **Sanders injector** for jet ventilation during rigid bronchoscopy, which entrains air to increase tidal volume.",
+        "The same principle explains entrainment in some CPAP and high-flow devices, and flow measurement with a Venturi meter."
+      ]}
+    ],
+    "followup": "Why does the FiO₂ delivered by a Venturi mask become less reliable in a patient with very high inspiratory flow rates?"
+  }
+]

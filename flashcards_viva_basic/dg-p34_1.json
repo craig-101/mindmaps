@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relationship between pressure and flow for laminar flow through tubes of low and high resistance.",
+    "questions": [
+      "Draw the graph, labelling the axes and the two lines.",
+      "What is laminar flow and what equation describes it?",
+      "Which factors determine resistance, and what does the slope of each line represent?",
+      "Apply this to choosing an IV cannula for rapid fluid resuscitation."
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "x-axis: **pressure** (driving pressure difference); y-axis: **flow**.",
+        "Both lines are **straight and pass through the origin**: in laminar flow, flow is directly proportional to pressure.",
+        "The **low resistance** line is steep; the **high resistance** line is shallow.",
+        "The **slope is 1/resistance** (conductance), since flow = pressure/resistance."
+      ]},
+      {"h": "2. Laminar flow", "points": [
+        "Fluid moves in **smooth concentric layers** parallel to the tube wall, fastest in the centre (about twice the mean velocity) and near zero at the wall, giving a parabolic velocity profile.",
+        "Described by the **Hagen–Poiseuille equation: Q = πPr⁴/8ηl**.",
+        "Q is flow, P pressure difference, r radius, η viscosity and l length.",
+        "It applies to Newtonian fluids in long straight tubes below a critical velocity (low Reynolds number)."
+      ]},
+      {"h": "3. Determinants of resistance", "points": [
+        "Resistance = 8ηl/πr⁴, so it depends on **viscosity, length and radius**.",
+        "Radius has by far the largest effect: **halving the radius reduces flow 16-fold** (2⁴ = 16).",
+        "Doubling the length or viscosity halves the flow.",
+        "If flow becomes **turbulent**, flow is no longer proportional to pressure (it varies with √P), density becomes important and the line would curve away from linear."
+      ]},
+      {"h": "4. Clinical application", "points": [
+        "For rapid infusion choose a **short, wide-bore cannula**: e.g. a 14G peripheral cannula gives far more flow than a long, narrower central venous catheter lumen.",
+        "**Pressure bags** increase driving pressure and so increase flow proportionally.",
+        "Warming blood **reduces viscosity**, improving flow; viscous fluids such as cold packed red cells flow more slowly.",
+        "The same principles apply to airways: a smaller tracheal tube markedly increases resistance and work of breathing."
+      ]}
+    ],
+    "followup": "What is Reynolds number, and at what approximate value does flow become turbulent?"
+  }
+]

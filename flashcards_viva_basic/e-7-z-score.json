@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the normal distribution and how a z score describes where a single value lies within it.",
+    "questions": [
+      "Describe the normal distribution and its key properties.",
+      "State the formula for a z score and define each term.",
+      "What proportion of values lie within 1, 1.96 and 2.58 standard deviations of the mean?",
+      "How are z scores used in practice? Give a worked example."
+    ],
+    "answer": [
+      {"h": "1. The normal distribution", "points": [
+        "A **symmetrical, bell-shaped** distribution of continuous data, fully described by its **mean (μ) and standard deviation (σ)**.",
+        "**Mean, median and mode are equal** and lie at the centre.",
+        "The curve is asymptotic to the x-axis and the total area under it is 1 (100% of values).",
+        "Many biological measurements are approximately normal, and parametric tests (e.g. t-test) assume it."
+      ]},
+      {"h": "2. The z score", "points": [
+        "**z = (x − μ) / σ**: x is the observed value, μ the population mean and σ the standard deviation.",
+        "It expresses **how many standard deviations a value lies from the mean**; it has no units.",
+        "Positive z is above the mean, negative z below it.",
+        "Converting to z scores gives the **standard normal distribution** (mean 0, SD 1), so values on different scales can be compared."
+      ]},
+      {"h": "3. Areas under the curve", "points": [
+        "**±1 SD contains about 68%** of values.",
+        "**±1.96 SD contains 95%**: the basis of the 95% reference range and 95% confidence intervals.",
+        "**±2.58 SD contains 99%**.",
+        "So a value with |z| > 1.96 lies in the outer 5% (2.5% in each tail), which corresponds to two-tailed p < 0.05."
+      ]},
+      {"h": "4. Use and worked example", "points": [
+        "Used to define **reference ranges**, to compare an individual with a population (e.g. growth charts, bone density T/Z scores) and in hypothesis tests.",
+        "Example: mean systolic BP 120 mmHg, SD 10 mmHg; a patient with 140 mmHg has z = (140 − 120) / 10 = **2.0**.",
+        "This lies beyond 1.96 SD, so it is outside the 95% reference range (roughly the top 2.5%).",
+        "A 95% confidence interval for a mean is **mean ± 1.96 × SEM**, where SEM = SD/√n."
+      ]}
+    ],
+    "followup": "What is the difference between the standard deviation and the standard error of the mean, and when would you report each?"
+  }
+]

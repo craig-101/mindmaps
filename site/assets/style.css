@@ -281,6 +281,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .deck{width:100%;height:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem;display:flex;flex-direction:column;gap:.15rem;transition:box-shadow .15s,transform .15s}
 .deck.all{border-left-color:var(--accent)}
 .deck:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}.deck:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.deck.none{opacity:.45;cursor:default}.deck.none:hover{transform:none;box-shadow:none}
 .deck b{font-weight:650;line-height:1.3}.deck .dn,.deck .ds{font-size:.8rem;color:var(--muted)}
 .deck .bar{display:block;height:5px;border-radius:9px;background:var(--track);margin-top:.35rem;overflow:hidden}.deck .bar i{display:block;height:100%;width:0;background:var(--teal)}
 #study{max-width:760px;margin:0 auto}

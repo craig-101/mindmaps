@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how the resistance of a thermistor changes with temperature, and explain how it is used to measure a patient's temperature.",
+    "questions": [
+      "Draw the resistance–temperature curve for a thermistor and label the axes.",
+      "What is a thermistor and why does its resistance behave this way?",
+      "How is the change in resistance converted into a temperature reading?",
+      "Compare it with other methods of temperature measurement and give clinical uses."
+    ],
+    "answer": [
+      {"h": "1. The curve", "points": [
+        "x-axis: **temperature (K)**; y-axis: **resistance (Ω)**.",
+        "The curve **falls steeply and non-linearly**: resistance decreases as temperature rises, in an approximately exponential (concave upward) curve.",
+        "This is a **negative temperature coefficient (NTC)** thermistor, the type used clinically.",
+        "Contrast with a platinum resistance thermometer, whose resistance rises approximately **linearly** with temperature."
+      ]},
+      {"h": "2. What it is", "points": [
+        "A thermistor is a small bead of **semiconductor material** (metal oxides) whose resistance changes markedly with temperature.",
+        "As temperature rises, more charge carriers are released, so **resistance falls**.",
+        "It is **very sensitive** (large resistance change per degree), small and cheap, with a fast response because of its low thermal mass.",
+        "Disadvantages: non-linear output, calibration drift with age, and damage by heat sterilisation."
+      ]},
+      {"h": "3. Measurement", "points": [
+        "The thermistor forms one arm of a **Wheatstone bridge**, which detects very small changes in resistance.",
+        "The bridge output is processed electronically to **linearise** the non-linear curve over the clinical range.",
+        "It must be calibrated against a reference.",
+        "The small current used must not itself heat the bead appreciably (self-heating error)."
+      ]},
+      {"h": "4. Comparison and uses", "points": [
+        "**Thermocouple**: junction of two dissimilar metals generating a voltage (Seebeck effect); **thermistor**: resistance change; **infrared** tympanic thermometers: detect emitted radiation.",
+        "Thermistors are used in **oesophageal, nasopharyngeal, rectal and bladder probes**.",
+        "They are also in the tip of a **pulmonary artery catheter** for thermodilution cardiac output measurement.",
+        "Their sensitivity makes them ideal for detecting the small temperature changes that matter perioperatively."
+      ]}
+    ],
+    "followup": "Explain how a thermodilution pulmonary artery catheter uses its thermistor to measure cardiac output."
+  }
+]

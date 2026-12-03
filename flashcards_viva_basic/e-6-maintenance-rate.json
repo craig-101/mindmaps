@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to set up a continuous infusion of a drug to achieve a particular plasma concentration. The examiner asks you how you would work out the maintenance rate.",
+    "questions": [
+      "State the equation for the maintenance infusion rate and define the terms.",
+      "Why does the steady-state concentration depend on clearance and not on volume of distribution?",
+      "If the maintenance rate is fixed, what determines how long it takes to reach steady state, and how can you get there faster?",
+      "Work through an example: clearance 5 L/h, target concentration 10 mg/L."
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Maintenance rate = CL × C_ss**.",
+        "CL is clearance: the volume of plasma completely cleared of drug per unit time (e.g. L/h).",
+        "C_ss is the target steady-state plasma concentration (e.g. mg/L), giving a rate in mg/h.",
+        "If the drug is given orally, the rate must be divided by its bioavailability."
+      ]},
+      {"h": "2. Why clearance, not V_d", "points": [
+        "At **steady state, rate in equals rate out**.",
+        "The rate of elimination equals CL × plasma concentration, so to hold a given concentration you must replace exactly what is cleared.",
+        "**V_d** only describes how widely the drug spreads; once distribution is complete it does not affect the level at which input and elimination balance.",
+        "Halving clearance (e.g. hepatic or renal failure) will therefore double C_ss at the same infusion rate, risking toxicity."
+      ]},
+      {"h": "3. Time to steady state", "points": [
+        "Time to steady state depends only on the **elimination half-life**: about **4–5 half-lives** to reach roughly 94–97% of C_ss.",
+        "Half-life = 0.693 × V_d / CL, so here V_d does matter: a large V_d or low clearance means a long wait.",
+        "To reach the target quickly, give a **loading dose = V_d × C_ss**, then start the maintenance infusion.",
+        "Context-sensitive half-time describes the fall in concentration after stopping an infusion, which can be much longer than the elimination half-life suggests."
+      ]},
+      {"h": "4. Worked example", "points": [
+        "Rate = 5 L/h × 10 mg/L = **50 mg/h**.",
+        "If V_d were 50 L, the loading dose would be 50 L × 10 mg/L = 500 mg.",
+        "Half-life would be 0.693 × 50 / 5 ≈ 6.9 h, so without a loading dose steady state would take roughly 30 hours."
+      ]}
+    ],
+    "followup": "Why do target-controlled infusion pumps need a pharmacokinetic model rather than simply running at CL × C_ss?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the synthesis of the catecholamines, starting from tyrosine.",
+    "questions": [
+      "Draw the pathway from tyrosine to adrenaline, with the structure at each step.",
+      "Name the enzyme and the type of chemical change at each step. Which step is rate limiting?",
+      "Where in the cell and in the body do the later steps happen?",
+      "How are catecholamines broken down, and what is the clinical relevance of this pathway?"
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "**L-tyrosine**: a benzene ring with one hydroxyl group, attached by CH₂ to a carbon bearing NH₂ and COO⁻ (a chiral centre, marked * on the diagram).",
+        "**L-DOPA**: a second hydroxyl is added to the ring, giving the **catechol** (two adjacent –OH groups).",
+        "**Dopamine**: the COO⁻ group is removed, leaving a CH₂–CH₂–NH₂ side chain.",
+        "**Noradrenaline**: an –OH is added to the side-chain carbon next to the ring; **adrenaline**: a **methyl (CH₃)** is added to the amine nitrogen."
+      ]},
+      {"h": "2. Enzymes and steps", "points": [
+        "Tyrosine → L-DOPA: **tyrosine hydroxylase** (oxidation/hydroxylation); this is the **rate-limiting step** and is inhibited by its products (feedback).",
+        "L-DOPA → dopamine: **DOPA decarboxylase** (decarboxylation).",
+        "Dopamine → noradrenaline: **dopamine-β-hydroxylase** (oxidation).",
+        "Noradrenaline → adrenaline: **phenylethanolamine N-methyltransferase (PNMT)** (methylation). The diagram's memory aid is **SODOM**: Substitutions – Oxidation, Decarboxylation, Oxidation, Methylation."
+      ]},
+      {"h": "3. Location", "points": [
+        "Tyrosine comes from the diet or from **phenylalanine** in the liver.",
+        "The first two steps happen in the **cytoplasm** of the nerve terminal; dopamine is then taken up into **storage vesicles**, where dopamine-β-hydroxylase converts it to noradrenaline.",
+        "PNMT is found mainly in the **adrenal medulla**, so most adrenaline is made there; noradrenaline leaves the vesicle to be methylated in the cytoplasm.",
+        "PNMT is **induced by cortisol**, which reaches the medulla in high concentration from the adrenal cortex via the portal blood supply."
+      ]},
+      {"h": "4. Breakdown and clinical relevance", "points": [
+        "Released noradrenaline is mainly removed by **reuptake** into the nerve terminal (uptake 1).",
+        "It is broken down by **monoamine oxidase (MAO)** and **catechol-O-methyltransferase (COMT)**, giving **vanillylmandelic acid (VMA)** and metanephrines, which are measured in urine or plasma to diagnose **phaeochromocytoma**.",
+        "L-DOPA is given with a **peripheral decarboxylase inhibitor** (carbidopa) in Parkinson's disease, so it reaches the brain before being converted to dopamine.",
+        "MAO inhibitors interact dangerously with **indirect-acting sympathomimetics** such as ephedrine, causing a hypertensive crisis."
+      ]}
+    ],
+    "followup": "Why does the adrenal medulla make mainly adrenaline, whereas sympathetic nerve endings release noradrenaline?"
+  }
+]

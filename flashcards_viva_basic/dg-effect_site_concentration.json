@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the plasma and effect-site concentrations of a drug after an IV bolus, and to explain why the clinical effect lags behind.",
+    "questions": [
+      "Draw both curves on the same axes and mark the time of peak effect.",
+      "What is the effect site, and what equation describes equilibration with plasma?",
+      "What is k_e0, and how does it relate to the speed of onset of different drugs?",
+      "How is this concept used in clinical practice?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "x-axis: **time (min)**; y-axis: **concentration (% of peak plasma)**.",
+        "**Plasma concentration (Cp)** is maximal immediately after the bolus and falls rapidly as the drug distributes and is eliminated.",
+        "**Effect-site concentration (Ce)** starts at zero, rises to a peak, then declines more slowly, remaining above Cp afterwards.",
+        "**Peak effect occurs where the curves cross (Ce = Cp)**: at that moment there is no gradient, so Ce stops rising."
+      ]},
+      {"h": "2. Effect site and equilibration", "points": [
+        "The effect site is a hypothetical compartment where the drug acts (e.g. brain, receptor biophase); it has negligible volume, so it does not alter plasma pharmacokinetics.",
+        "Drug moves down a concentration gradient: **dCe/dt = k_e0 · (Cp − Ce)**.",
+        "While Cp > Ce, Ce rises; after the crossing point Cp < Ce and Ce falls.",
+        "The lag between plasma concentration and effect is **hysteresis**."
+      ]},
+      {"h": "3. k_e0", "points": [
+        "**k_e0 is the rate constant for equilibration** between plasma and effect site; t½k_e0 = 0.693/k_e0.",
+        "A **smaller t½k_e0 means faster onset**.",
+        "Time to peak effect after a bolus: alfentanil about 1.4 min, remifentanil about 1.6 min, propofol about 1.5–2 min, **fentanyl about 3.6 min**.",
+        "Time to peak also depends on how fast plasma concentration falls, not only on k_e0."
+      ]},
+      {"h": "4. Clinical use", "points": [
+        "Time boluses so that the **peak effect coincides with the stimulus**: e.g. give fentanyl a few minutes before laryngoscopy, but alfentanil only about a minute before.",
+        "Wait for the peak effect before giving further doses, to avoid overdosing (stacking).",
+        "**Effect-site targeted TCI** uses k_e0 to overshoot the plasma concentration temporarily so the effect site reaches the target faster.",
+        "Slow onset in elderly or low cardiac output patients means patience is needed during induction."
+      ]}
+    ],
+    "followup": "In effect-site TCI with propofol, why does the plasma concentration temporarily exceed the target, and what are the implications for elderly patients?"
+  }
+]

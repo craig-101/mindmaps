@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a normal flow–volume loop, then show how it changes in obstructive and restrictive disease and in upper airway obstruction.",
+    "questions": [
+      "Draw and label a normal flow–volume loop.",
+      "Show the changes in obstructive and restrictive lung disease and explain them.",
+      "Draw the loops for fixed, variable extrathoracic and variable intrathoracic upper airway obstruction, and explain why they differ.",
+      "Why is this relevant to an anaesthetist assessing a patient with a mediastinal mass or goitre?"
+    ],
+    "answer": [
+      {"h": "1. Normal loop", "points": [
+        "Axes: **flow (L/s) on y, with expiration above and inspiration below the axis; volume on x**, by convention falling from **TLC on the left to RV on the right**.",
+        "Expiration: a **rapid rise to peak expiratory flow (PEF)**, then a **near-linear fall to RV**; this later part is effort-independent because of dynamic airway compression.",
+        "Inspiration: a **symmetrical, rounded (U-shaped) curve** below the axis back to TLC.",
+        "The width of the loop is the **vital capacity**."
+      ]},
+      {"h": "2. Obstructive and restrictive", "points": [
+        "**Obstructive** (asthma, COPD): lower PEF and a **scooped, concave expiratory limb** as small airways close early; the loop is shifted to the left (higher volumes) because **TLC and RV rise** with gas trapping.",
+        "**Restrictive** (fibrosis): a **small, narrow loop** of normal shape, shifted towards lower volumes.",
+        "Flows are **high for the lung volume**, because increased elastic recoil holds the airways open.",
+        "Spirometry correlates: obstructive has a low FEV₁/FVC; restrictive has a normal or high ratio with low FVC."
+      ]},
+      {"h": "3. Upper airway obstruction", "points": [
+        "**Fixed** (tracheal stenosis, goitre): the lesion does not change with pressure, so **both limbs are flattened** into a box shape.",
+        "**Variable extrathoracic** (vocal cord palsy, OSA): on inspiration, airway pressure falls below atmospheric and the extrathoracic airway narrows, so the **inspiratory limb is flattened**.",
+        "**Variable intrathoracic** (tracheomalacia, lower tracheal tumour): on forced expiration, raised pleural pressure compresses the intrathoracic airway, so the **expiratory limb is flattened**.",
+        "The key is the pressure difference across the airway wall in each phase and location."
+      ]},
+      {"h": "4. Relevance", "points": [
+        "Loops help **localise and characterise** an obstruction and indicate how it may behave when spontaneous breathing stops.",
+        "Intrathoracic lesions such as mediastinal masses may cause **airway collapse after induction and paralysis**, when negative intrathoracic pressure and muscle tone are lost.",
+        "Findings inform planning: imaging, awake fibreoptic or inhalational techniques, maintaining spontaneous ventilation, rigid bronchoscopy and cardiopulmonary bypass standby where appropriate."
+      ]}
+    ],
+    "followup": "Why is the latter part of the expiratory limb said to be effort-independent?"
+  }
+]

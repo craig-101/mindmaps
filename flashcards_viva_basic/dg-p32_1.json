@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the relationship between intracranial volume and intracranial pressure, and to explain its shape.",
+    "questions": [
+      "Draw the intracranial pressure–volume curve with labelled axes and key pressure thresholds.",
+      "Explain the Monro–Kellie doctrine and the compensatory mechanisms that give the curve its shape.",
+      "What happens to cerebral perfusion as ICP rises?",
+      "How can the anaesthetist reduce ICP in a patient on the steep part of the curve?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "x-axis: **added intracranial volume (ml)**; y-axis: **intracranial pressure (mmHg)**, from 0 to 100.",
+        "Normal ICP is about **5–15 mmHg**; the curve is initially **flat**, then turns sharply upwards (an exponential shape).",
+        "Pressure bands can be marked: above about 10 mmHg brain compression begins; above 20 mmHg (the usual treatment threshold) **focal ischaemia**; above about 50 mmHg **global ischaemia**.",
+        "The slope (ΔP/ΔV) is the **elastance**; its inverse is compliance, which is high on the flat part and very low on the steep part."
+      ]},
+      {"h": "2. Monro–Kellie and compensation", "points": [
+        "**The skull is a rigid box of fixed volume containing brain (about 80%), blood and CSF**: an increase in one must be offset by a decrease in another, or pressure rises.",
+        "Early compensation: **CSF is displaced** into the spinal subarachnoid space and its absorption increases.",
+        "**Venous blood is squeezed out** of the cerebral veins and sinuses into the jugular veins.",
+        "Once these buffers are exhausted, small further increases in volume cause **large rises in ICP**: the steep part of the curve."
+      ]},
+      {"h": "3. Effect on perfusion", "points": [
+        "**CPP = MAP − ICP** (or CVP if this is higher).",
+        "As ICP rises, CPP falls; once autoregulation is exceeded, cerebral blood flow falls and ischaemia develops, initially focally then globally.",
+        "Raised ICP can cause **herniation** of brain tissue (uncal, tonsillar) with brainstem compression.",
+        "The **Cushing response** (hypertension, bradycardia, irregular breathing) is a late sign of brainstem compromise."
+      ]},
+      {"h": "4. Reducing ICP", "points": [
+        "**Head-up tilt** of about 30°, neutral neck position and avoiding tight ETT ties to promote venous drainage.",
+        "Normocapnia (avoiding hypercapnia, which causes cerebral vasodilatation); brief hyperventilation only as a temporising measure for impending herniation.",
+        "Adequate sedation and analgesia, avoiding coughing and straining; **osmotherapy** with mannitol or hypertonic saline.",
+        "Maintain MAP to preserve CPP, avoid hyperthermia and seizures, and arrange **CSF drainage** or surgical decompression if needed."
+      ]}
+    ],
+    "followup": "How does hyperventilation reduce ICP, and why is prolonged hyperventilation potentially harmful?"
+  }
+]

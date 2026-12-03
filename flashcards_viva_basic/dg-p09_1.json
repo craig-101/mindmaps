@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the action potential of a ventricular myocyte.",
+    "questions": [
+      "Draw the ventricular action potential with labelled axes, values and phases.",
+      "Describe the ionic basis of each phase.",
+      "Mark the refractory periods and explain their significance.",
+      "How do drugs and electrolyte disturbances alter this action potential?"
+    ],
+    "answer": [
+      {"h": "1. The drawing", "points": [
+        "Axes: **membrane potential (mV)** on the y-axis, from about −100 to +30 mV; **time (ms)** on the x-axis, the whole potential lasting about 300–400 ms.",
+        "Resting potential about **−90 mV** (phase 4), a rapid upstroke (phase 0) to a peak of about **+30 mV**, a brief notch (phase 1), a long **plateau** just above 0 mV (phase 2), then repolarisation (phase 3) back to −90 mV.",
+        "The prolonged plateau is the defining feature that distinguishes it from a nerve action potential.",
+        "Phase 4 is flat in ventricular cells: there is no spontaneous depolarisation, unlike pacemaker cells."
+      ]},
+      {"h": "2. Ionic basis", "points": [
+        "**Phase 0**: opening of fast voltage-gated **Na⁺ channels** gives rapid Na⁺ influx once threshold is reached.",
+        "**Phase 1**: Na⁺ channels inactivate and a transient outward **K⁺ current** produces early partial repolarisation.",
+        "**Phase 2 (plateau)**: inward **Ca²⁺ through L-type channels** is balanced by outward K⁺ current; the Ca²⁺ triggers Ca²⁺ release from the sarcoplasmic reticulum for contraction.",
+        "**Phase 3**: Ca²⁺ channels close and delayed rectifier **K⁺ efflux** repolarises the cell. **Phase 4**: resting potential maintained by K⁺ (inward rectifier) and the Na⁺/K⁺-ATPase."
+      ]},
+      {"h": "3. Refractory periods", "points": [
+        "The **absolute refractory period** runs from the upstroke until repolarisation reaches about −50 mV (shown on the diagram as ending in phase 3 at about −30 to −50 mV): no stimulus, however strong, can trigger another action potential because Na⁺ channels are inactivated.",
+        "The **relative refractory period** follows through the rest of phase 3: a stronger than normal stimulus can produce an action potential.",
+        "Because the refractory period lasts almost as long as contraction, **cardiac muscle cannot be tetanised**, allowing the ventricle to relax and fill.",
+        "Stimuli falling in the relative refractory period (the vulnerable period, around the T wave) can trigger arrhythmias such as VF ('R on T')."
+      ]},
+      {"h": "4. Drugs and electrolytes", "points": [
+        "**Class I antiarrhythmics** (e.g. lidocaine, flecainide) block Na⁺ channels and slow phase 0; local anaesthetic toxicity acts here.",
+        "**Class III** drugs (e.g. amiodarone, sotalol) block K⁺ channels, prolong phase 3 and the QT interval.",
+        "**Hyperkalaemia** makes the resting potential less negative, partly inactivating Na⁺ channels and slowing conduction; **hypokalaemia** delays repolarisation and promotes arrhythmias.",
+        "Calcium channel blockers reduce the plateau Ca²⁺ influx, reducing contractility."
+      ]}
+    ],
+    "followup": "How does the action potential of a sinoatrial node cell differ, and why?"
+  }
+]

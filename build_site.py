@@ -1210,6 +1210,7 @@ def build_exams_page():
 
 QA_DIR = os.path.join(ROOT, "flashcards_qa")
 VIVA_DIR = os.path.join(ROOT, "flashcards_viva")
+BASIC_VIVA_DIR = os.path.join(ROOT, "flashcards_viva_basic")
 OLD_BEFORE = 2010  # maps from reviews older than this get an "older guidance" badge on their flashcards
 
 
@@ -1218,16 +1219,30 @@ def _rich(t):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", e(t))
 
 
+def _viva_html(c):
+    """(question html, answer html) for one viva card dict."""
+    q = f'<p class="stem">{_rich(c["stem"])}</p>' + ("<ol class=\"vq\">" + "".join(f"<li>{_rich(x)}</li>" for x in c["questions"]) + "</ol>" if c.get("questions") else "")
+    a = "".join(f'<h3>{_rich(sec["h"])}</h3><ul>' + "".join(f"<li>{_rich(x)}</li>" for x in sec["points"]) + "</ul>" for sec in c["answer"])
+    if c.get("followup"):
+        a += f'<p class="fu"><b>Examiner\'s follow-up:</b> {_rich(c["followup"])}</p>'
+    return q, a
+
+
+def basic_vivas(name):
+    """Viva cards for one equation or diagram from flashcards_viva_basic/<name>: [(id suffix, q, a)]."""
+    f = os.path.join(BASIC_VIVA_DIR, name)
+    if not os.path.exists(f):
+        return []
+    return [("vv" + hashlib.md5(c["stem"].encode()).hexdigest()[:8], *_viva_html(c)) for c in json.load(open(f))]
+
+
 def viva_cards(m):
     f = os.path.join(VIVA_DIR, re.sub(r"[^A-Za-z0-9-]", "_", m["pmc"]) + ".json")
     if not os.path.exists(f):
         return []
     out = []
     for c in json.load(open(f)):
-        q = f'<p class="stem">{_rich(c["stem"])}</p>' + ("<ol class=\"vq\">" + "".join(f"<li>{_rich(x)}</li>" for x in c["questions"]) + "</ol>" if c.get("questions") else "")
-        a = "".join(f'<h3>{_rich(sec["h"])}</h3><ul>' + "".join(f"<li>{_rich(x)}</li>" for x in sec["points"]) + "</ul>" for sec in c["answer"])
-        if c.get("followup"):
-            a += f'<p class="fu"><b>Examiner\'s follow-up:</b> {_rich(c["followup"])}</p>'
+        q, a = _viva_html(c)
         out.append(["v" + hashlib.md5(c["stem"].encode()).hexdigest()[:8], "vv", c.get("topic", "Viva scenario"), q, a])
     return out
 _UNITS = (r"mg/kg/h|mg/kg/min|µg/kg/min|µg/kg/h|ml/kg/h|mL/kg/h|mg/kg|µg/kg|ng/ml|ng/mL|mg/l|mg/L|mmol/l|mmol/L|ml/kg|mL/kg|"
@@ -1302,20 +1317,29 @@ def build_flashcard_data(maps):
         keep.add(name)
         json.dump(obj, open(os.path.join(dest, name), "w"), ensure_ascii=False, separators=(",", ":"))
 
+    # viva rows carry 7 (equations) or 6 (diagrams) items; plain recall rows 5 or 4
     eq = []
     for si, (sname, _col, rows) in enumerate(meq.SECTIONS):
         for nm, f, nt in rows:
-            eq.append([f"e:{si}:{re.sub(r'[^a-z0-9]+', '-', nm.lower()).strip('-')}", sname, nm, f.replace("   ·   ", '<span class="sep"></span>'), nt])
+            slug = re.sub(r'[^a-z0-9]+', '-', nm.lower()).strip('-')
+            eq.append([f"e:{si}:{slug}", sname, nm, f.replace("   ·   ", '<span class="sep"></span>'), nt])
+            eq += [[f"e:{si}:{slug}:{vid}", sname, nm, None, None, q, a] for vid, q, a in basic_vivas(f"e-{si}-{slug}.json")]
     dump("eq.json", eq)
-    decks.append(("e:", "Key equations", "All equations", len(eq), "eq.json"))
+    nv = lambda rows: sum(1 for r in rows if ":vv" in r[0])
+    decks.append(("e:", "Key equations", "All equations", len(eq), "eq.json", nv(eq)))
     for si, (sname, _c, rows) in enumerate(meq.SECTIONS):
-        decks.append((f"e:{si}:", "Key equations", sname, len(rows), "eq.json"))
+        sub = [r for r in eq if r[0].startswith(f"e:{si}:")]
+        decks.append((f"e:{si}:", "Key equations", sname, len(sub), "eq.json", nv(sub)))
 
-    dg = [[f"d:{c}:{i}", c, t, i] for i, t, c in sorted(json.load(open(os.path.join(ROOT, "site_diagrams.json"))), key=lambda x: (x[2], x[1].lower()))]
+    dg = []
+    for i, t, c in sorted(json.load(open(os.path.join(ROOT, "site_diagrams.json"))), key=lambda x: (x[2], x[1].lower())):
+        dg.append([f"d:{c}:{i}", c, t, i])
+        dg += [[f"d:{c}:{i}:{vid}", c, t, i, q, a] for vid, q, a in basic_vivas(f"dg-{i}.json")]
     dump("dg.json", dg)
-    decks.append(("d:", "Must-know diagrams", "All diagrams", len(dg), "dg.json"))
+    decks.append(("d:", "Must-know diagrams", "All diagrams", len(dg), "dg.json", nv(dg)))
     for c in sorted({x[1] for x in dg}):
-        decks.append((f"d:{c}:", "Must-know diagrams", c, sum(1 for x in dg if x[1] == c), "dg.json"))
+        sub = [r for r in dg if r[1] == c]
+        decks.append((f"d:{c}:", "Must-know diagrams", c, len(sub), "dg.json", nv(sub)))
 
     names = {c: n for c, n, _d, _s in SECTIONS}
     names["OT"] = "Other"
@@ -1323,17 +1347,18 @@ def build_flashcard_data(maps):
         ms = [m for m in maps if m["sec"] == code]
         if not ms:
             continue
-        out, n = [], 0
+        out, n, nv = [], 0, 0
         for m in sorted(ms, key=lambda m: m["title"].lower()):
             cs = map_cards(m)
             out.append([m["pmc"], m["title"], m["slug"], cs])
             n += len(cs)
+            nv += sum(1 for c in cs if c[1] == "vv")
         dump(f"m-{code}.json", out)
-        decks.append((f"m:{code}:", "Mindmaps by section", names[code], n, f"m-{code}.json"))
+        decks.append((f"m:{code}:", "Mindmaps by section", names[code], n, f"m-{code}.json", nv))
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    return decks
+    return [d if len(d) == 6 else d + (0,) for d in decks]  # 6th item: number of viva scenarios
 
 
 FC_JS = r"""
@@ -1342,14 +1367,20 @@ const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5
 let S;try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){S={}}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
-const stats=p=>{let l=0,d=0,t=today();for(const k in S)if(k.startsWith(p)){if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d]};
-function paintDecks(){document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],[l,du]=stats(d[0]),seen=Object.keys(S).filter(k=>k.startsWith(d[0])).length;
-const nw=Math.max(0,d[3]-seen);b.querySelector('.ds').textContent=`${l}/${d[3]} learned · ${du} due · ${nw} new`;
-b.querySelector('.bar i').style.width=(d[3]?100*l/d[3]:0)+'%'})}
+const isV=k=>/:vv[0-9a-f]{8}$/.test(k)||(k.startsWith('m:')&&k[k.lastIndexOf(':')+1]==='v'),inMode=(k,md)=>md==='all'||(md==='viva')===isV(k);
+const stats=(p,md)=>{let l=0,d=0,s=0,t=today();for(const k in S)if(k.startsWith(p)&&inMode(k,md)){s++;if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d,s]};
+const fmode=()=>(document.querySelector('[name=fmode]:checked')||{}).value||'all';
+function paintDecks(){const md=fmode();document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],nv=d[5],n=md==='viva'?nv:md==='quick'?d[3]-nv:d[3];
+b.querySelector('.dn').textContent=md==='viva'?(n?`${n} viva scenario${n===1?'':'s'}`:'No viva scenarios'):`${n} card${n===1?'':'s'}`;b.classList.toggle('none',!n);b.disabled=!n});
+document.querySelectorAll('.fgrp').forEach(g=>{g.hidden=![...g.querySelectorAll('.deck')].some(b=>!b.disabled)});
+document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=md==='viva'?d[5]:md==='quick'?d[3]-d[5]:d[3],[l,du,seen]=stats(d[0],md);
+const nw=Math.max(0,n-seen);b.querySelector('.ds').textContent=n?`${l}/${n} learned · ${du} due · ${nw} new`:'';
+b.querySelector('.bar i').style.width=(n?100*l/n:0)+'%'})}
 const cache={};async function load(f){if(!cache[f]){const r=await fetch('assets/cards/'+f);cache[f]=await r.json()}return cache[f]}
 function cardsFor(f,data,only){const out=[];
-if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt])=>out.push({id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
-else if(f==='dg.json')data.forEach(([id,c,t,img])=>out.push({id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
+const VH='Talk through your answer out loud, as in the viva, then flip';
+if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt,vq,va])=>out.push(vq?{id,kind:'mm vv',tag:sec+' · '+nm,q:vq,hint:VH,a:va}:{id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
+else if(f==='dg.json')data.forEach(([id,c,t,img,vq,va])=>out.push(vq?{id,kind:'mm vv',tag:c+' · '+t,q:vq,hint:VH,a:va+`<img src="diagrams/${img}.png" alt="${esc(t)}">`}:{id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
 else{const code=f.slice(2,-5),H={qa:'Answer, then flip',cz:'Fill the gap',vv:'Talk through your answer out loud, as in the viva, then flip'};data.forEach(([pmc,title,slug,cs])=>{if(only&&pmc!==only)return;
 cs.forEach(([cid,k,ctx,q,a,old])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
 out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
@@ -1358,7 +1389,7 @@ const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i]
 let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
 const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&(mode==='all'||(mode==='viva')===c.kind.endsWith(' vv')));const t=today(),cram=$('#cram').checked;
-if(!all.length){D={prefix,f,label,only};title=label;$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);finish(mode==='viva'?'No viva scenarios here yet':'No quick questions here',mode==='viva'?'Viva scenarios are being added section by section, starting with the Primary FRCA core topics and paediatrics. Switch <b>Card type</b> to <b>All</b> to practise this deck now.':'Switch <b>Card type</b> to <b>All</b> to practise this deck.');return}
+if(!all.length){D={prefix,f,label,only};title=label;$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);finish(mode==='viva'?'No viva scenarios here yet':'No quick questions here',mode==='viva'?'This mindmap has no viva scenario yet. Switch <b>Card type</b> to <b>All</b> to practise its questions.':'Switch <b>Card type</b> to <b>All</b> to practise this deck.');return}
 let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
 Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;D={prefix,f,label,only};
 $('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);
@@ -1396,7 +1427,7 @@ else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();s
 else if(ev.key==='Escape')back()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];start(d[0],d[4],d[2])}));
 try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
-document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}}));
+document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}paintDecks()}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
@@ -1406,17 +1437,17 @@ if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('
 
 def build_flashcards_page(decks):
     groups, body = {}, []
-    for i, (key, g, label, n, f) in enumerate(decks):
+    for i, (key, g, label, n, f, _nv) in enumerate(decks):
         groups.setdefault(g, []).append(
             f'<li><button type="button" class="deck{" all" if label.startswith("All ") else ""}" data-i="{i}"><b>{e(label)}</b>'
             f'<span class="dn">{n} cards</span><span class="ds"></span><span class="bar"><i></i></span></button></li>')
     intro = {"Key equations": "Recall each formula from its name.",
              "Must-know diagrams": "Sketch each diagram from its title, then compare.",
-             "Mindmaps by section": "Questions and fill-the-gap cards drawn from every mindmap (exam-style Q&As are being added section by section). You can also start flashcards from any mindmap page."}
+             "Mindmaps by section": "Exam-style questions and viva scenarios for every mindmap. You can also start flashcards from any mindmap page."}
     for g, items in groups.items():
-        body.append(f'<section class="fgrp"><h2>{e(g)}</h2><p>{e(intro[g])}</p><ul class="dgrid2">{"".join(items)}</ul></section>')
+        body.append(f'<section class="fgrp" data-g="{e(g)}"><h2>{e(g)}</h2><p>{e(intro[g])}</p><ul class="dgrid2">{"".join(items)}</ul></section>')
     js = FC_JS.replace("__KEY__", FC_KEY).replace("__DECKS__", json.dumps(decks, ensure_ascii=False))
-    total = sum(n for _k, _g, label, n, _f in decks if label.startswith("All ")) + sum(n for _k, g, _l, n, _f in decks if g == "Mindmaps by section")
+    total = sum(d[3] for d in decks if d[2].startswith("All ")) + sum(d[3] for d in decks if d[1] == "Mindmaps by section")
     return head(f"Flashcards · {SITE_TITLE}",
                 "Free FRCA flashcards with spaced repetition: key equations, must-know diagrams and every mindmap branch.",
                 "", "flashcards.html") + f"""
@@ -1477,6 +1508,7 @@ EXTRA_CSS = r"""
 .deck{width:100%;height:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem;display:flex;flex-direction:column;gap:.15rem;transition:box-shadow .15s,transform .15s}
 .deck.all{border-left-color:var(--accent)}
 .deck:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}.deck:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.deck.none{opacity:.45;cursor:default}.deck.none:hover{transform:none;box-shadow:none}
 .deck b{font-weight:650;line-height:1.3}.deck .dn,.deck .ds{font-size:.8rem;color:var(--muted)}
 .deck .bar{display:block;height:5px;border-radius:9px;background:var(--track);margin-top:.35rem;overflow:hidden}.deck .bar i{display:block;height:100%;width:0;background:var(--teal)}
 #study{max-width:760px;margin:0 auto}

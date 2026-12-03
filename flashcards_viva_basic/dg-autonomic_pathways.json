@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the efferent pathways of the somatic, parasympathetic and sympathetic nervous systems, showing the neurotransmitter and receptor at each synapse.",
+    "questions": [
+      "Draw the somatic and parasympathetic pathways and label transmitters and receptors.",
+      "Draw the sympathetic pathway, including the two exceptions: sweat glands and the adrenal medulla.",
+      "Compare the anatomical outflow and fibre types of the two autonomic divisions.",
+      "Where do ganglion blockers, neuromuscular blockers and antimuscarinic drugs act?"
+    ],
+    "answer": [
+      {"h": "1. Somatic and parasympathetic", "points": [
+        "**Somatic**: a single myelinated α motor neuron from the CNS to skeletal muscle with **no ganglion**; it releases **ACh at nicotinic (Nm) receptors**.",
+        "**Parasympathetic**: a long preganglionic fibre releases **ACh at nicotinic (Nn) receptors** in a ganglion near or within the organ.",
+        "A short postganglionic fibre then releases **ACh at muscarinic receptors** on the effector organ."
+      ]},
+      {"h": "2. Sympathetic and its exceptions", "points": [
+        "Preganglionic fibres release **ACh at nicotinic (Nn) receptors** in the **paravertebral chain or prevertebral ganglia**.",
+        "Postganglionic fibres release **noradrenaline at α and β adrenoceptors** on the effector organ.",
+        "**Sweat glands**: sympathetic postganglionic fibres release **ACh at muscarinic receptors**.",
+        "**Adrenal medulla**: preganglionic fibres synapse (ACh, Nn) directly on **chromaffin cells, which are modified postganglionic neurons**; they release hormone into the blood, about 80% adrenaline and 20% noradrenaline."
+      ]},
+      {"h": "3. Outflow and fibre types", "points": [
+        "**Sympathetic: thoracolumbar outflow (T1–L2)**, with short preganglionic and long postganglionic fibres.",
+        "**Parasympathetic: craniosacral outflow** (cranial nerves III, VII, IX and X, and S2–S4), with long preganglionic and short postganglionic fibres.",
+        "Preganglionic fibres are **myelinated B fibres**; postganglionic fibres are **unmyelinated C fibres**.",
+        "Sympathetic ganglia lie close to the cord, allowing divergence and widespread responses; parasympathetic ganglia lie near the organ, giving more localised effects."
+      ]},
+      {"h": "4. Drug sites of action", "points": [
+        "**Ganglion blockers** (e.g. trimetaphan) act at **Nn** receptors, blocking both sympathetic and parasympathetic outflow.",
+        "**Neuromuscular blockers** act at **Nm** receptors at the neuromuscular junction; the receptor subtypes differ, so these drugs largely spare autonomic ganglia at clinical doses.",
+        "**Atropine and glycopyrronium** block **muscarinic** receptors, so they are given with neostigmine to prevent its muscarinic effects (bradycardia, secretions).",
+        "A high spinal or epidural blocks sympathetic preganglionic outflow, explaining the hypotension and, above T1–T4, bradycardia."
+      ]}
+    ],
+    "followup": "Why does a high thoracic block cause bradycardia, and which fibres are responsible?"
+  }
+]
