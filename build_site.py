@@ -1196,6 +1196,7 @@ def build_exams_page():
 <p><small>Dates last checked {e(data["checked"])}. The <a href="https://www.rcoa.ac.uk/examinations/frca-examination-information/examination-calendars" target="_blank" rel="noopener">RCoA examination calendars</a> are the only authoritative source: always check there before applying. Applications open at 9am and close at 5pm on the dates shown. Spotted a wrong date? Email {MAILTO}.</small></p></div>
 <ul class="exgrid">{"".join(cards)}</ul>
 <p id="xnone" class="cnone" hidden>No upcoming sittings are listed right now. Check the RCoA website.</p>
+<section class="lsec xres"><h2>Official RCoA practice materials</h2><p>Sample questions, SOE videos and examiners' reports published by the Royal College of Anaesthetists. All open on the RCoA website.</p><ul class="lgrid">{"".join(f'<li class="lk"><a href="{e(r["url"])}" target="_blank" rel="noopener"><b>{e(r["name"])} <span aria-hidden="true">↗</span></b><span class="d">{e(r["what"])}</span></a></li>' for r in data.get("resources", []))}</ul></section>
 <section class="xchg"><h2>New exam formats from 2027</h2>{changes}<p><a href="{e(data["changes_url"])}" target="_blank" rel="noopener">RCoA: 2027 launch of the new FRCA exams ↗</a></p></section>
 <p class="alt2">Revising? Try the <a href="flashcards.html">flashcards</a>, or see <a href="conferences.html">upcoming conferences</a>.</p>
 </main>
