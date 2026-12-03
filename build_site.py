@@ -505,6 +505,7 @@ def year_opts(maps):
     since = lambda y: sum(n for k, n in cnt.items() if k >= y)
     o = ['<option value="">Any year</option>',
          f'<option value="s{top - 1}">{top - 1}–{top} ({since(top - 1)})</option>',
+         f'<option value="s{top - 2}">{top - 2}–{top} ({since(top - 2)})</option>',
          f'<option value="s{top - 4}">{top - 4}–{top} ({since(top - 4)})</option>',
          f'<option value="b{OLD_BEFORE}">Before {OLD_BEFORE} ({sum(n for k, n in cnt.items() if k < OLD_BEFORE)})</option>',
          '<optgroup label="Single year">']
