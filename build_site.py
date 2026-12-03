@@ -451,7 +451,7 @@ EXAM_JS = ("<script>(()=>{const K='frca-exam',P=" + json.dumps(PRIMARY_SECS) + "
            "for(const k in D)if(+k<t-120)delete D[k];try{localStorage.setItem(DK,JSON.stringify(D))}catch(e){}},"
            "streak:()=>{const D=ld();let t=td(),n=0;if(!D[t])t--;while(D[t]&&D[t][0]+D[t][1]>0){n++;t--}return n},"
            "load:(per,pd)=>{const off=[1,4,11,27,62,152];let k=0;off.forEach(o=>{if(o<=pd)k++});"
-           "const rev=Math.round(per*k*1.2);return{rev,min:Math.round((per*40+rev*20)/60)}}}})()</script>")
+           "const rev=Math.round(per*k*1.1);return{rev,min:Math.round((per*25+rev*8)/60)}}}})()</script>")
 EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revising for?"><span>Revising for</span>'
             '<button type="button" data-x="primary" aria-pressed="false">Primary</button>'
             '<button type="button" data-x="final" aria-pressed="false">Final</button>'
@@ -1772,8 +1772,8 @@ if(d===0){box.innerHTML=`<p class="psd"><b>Today</b> ${esc(v.name)}. Good luck!<
 const{pd,per}=frcaSit.plan(unseen,d),by=new Date(),[tn,tr]=frcaDay.today(),st=frcaDay.streak(),wl=frcaDay.load(per,pd),hrs=m=>m<60?`${m} min`:`${(m/60).toFixed(1).replace('.0','')} h`;by.setDate(by.getDate()+pd);const md=frcaExam.get(),scope=md==='mixed'?'':` in your ${md==='primary'?'Primary':'Final'} sections`;
 box.innerHTML=`<p class="psd"><b>${d}</b> day${d===1?'':'s'} to <b>${esc(v.name)}</b> · ${frcaSit.fmt(v)}</p>`+
 (unseen>0?`<p>To see all <b>${unseen.toLocaleString()}</b> flashcards you have not met yet${scope} ${d>21?`by ${by.toLocaleDateString(undefined,{day:'numeric',month:'short'})}, leaving the last week for review`:'before then'}, learn about <b>${per.toLocaleString()} new card${per===1?'':'s'} a day</b>, plus whatever is due (<b>${due.toLocaleString()}</b> today).</p>`+
-`<p class="pwl">Expect about <b>${per} new + ${wl.rev} reviews a day</b> once the reviews build up: roughly <b>${hrs(wl.min)}</b> a day.</p>`+
-(wl.min>120?`<p class="pwarn"><b>That is a lot.</b> ${md==='mixed'?'Switching to <b>Primary</b> or <b>Final</b> mode narrows it to the sections for your exam. ':''}You could also focus on your weak sections, lean on practice tests, or plan for a later sitting.</p>`:'')+
+`<p class="pwl">At its busiest that is about ${per} new cards and ${wl.rev} quick reviews a day, roughly ${hrs(wl.min)}. Most reviews take a few seconds.</p>`+
+(wl.min>180?`<p class="pwarn">Tip: ${md==='mixed'?'choosing <b>Primary</b> or <b>Final</b> above focuses the plan on your exam and makes the daily load lighter.':'you do not need to see every card: focusing on your weaker sections and practice tests works well too.'}</p>`:'')+
 `<p class="ptoday">Today: <b>${Math.min(tn,per)}/${per}</b> new · <b>${tr}</b> reviewed${tn>=per?' ✓':''}${st>1?` · <b>${st}</b>-day streak`:''}</p>`
 :`<p>You have met every card${scope}. Keep on top of your due cards (<b>${due.toLocaleString()}</b> today) and use practice tests.</p>`)+
 `<div class="bact"><a class="fbtn pri" href="flashcards.html?today=1">Start today's session</a><a class="fbtn" href="flashcards.html?due=1">Due cards only</a><a class="fbtn" href="questions.html">Practice test</a></div>`}
