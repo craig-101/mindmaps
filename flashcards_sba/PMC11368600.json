@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Opioids",
+  "stem": "A 45-year-old woman with BMI 52 kg/m² and severe obstructive sleep apnoea on CPAP has had a laparoscopic sleeve gastrectomy. She has regular paracetamol and dexamethasone was given intraoperatively. The surgical junior proposes morphine PCA with a 1 mg/h background infusion.",
+  "lead": "What is the most appropriate change to the plan?",
+  "options": [
+   "Increase the background infusion to 2 mg/h",
+   "Add gabapentin 300 mg three times daily",
+   "Use intramuscular morphine every 4 hours",
+   "Use i.v. PCA without a background infusion, with CPAP and naloxone protocol",
+   "Replace PCA with modified-release oxycodone twice daily"
+  ],
+  "answer": 3,
+  "explanation": "Background opioid infusions should never be used in OSA; IV PCA with regular simple analgesia, CPAP and a naloxone rescue protocol is safer. Gabapentinoids should not be started, and long-acting opioids are most dangerous in the first 24 hours."
+ },
+ {
+  "topic": "Dosing scalars",
+  "stem": "A 1.65 m tall woman weighing 140 kg (BMI 51 kg/m²) is having a laparoscopic bariatric procedure. The anaesthetist plans a ketamine infusion as an opioid-sparing adjunct.",
+  "lead": "Which weight scalar should be used to dose ketamine?",
+  "options": [
+   "Total body weight",
+   "Adjusted body weight",
+   "Ideal body weight",
+   "Twice ideal body weight",
+   "Lean body weight"
+  ],
+  "answer": 2,
+  "explanation": "Ketamine, dexmedetomidine, magnesium and dexamethasone are dosed on ideal body weight, whereas opioids, lidocaine and local anaesthetics use lean body weight. Total body weight would cause overdose."
+ },
+ {
+  "topic": "Regional and neuraxial",
+  "stem": "A 60-year-old man with BMI 48 kg/m² and treated OSA is having an open lower abdominal procedure under spinal anaesthesia. The anaesthetist plans intrathecal morphine.",
+  "lead": "Which plan is most appropriate?",
+  "options": [
+   "Intrathecal diamorphine with discharge to an unmonitored ward",
+   "Avoid intrathecal morphine and use a background i.v. morphine infusion",
+   "Intrathecal morphine 0.1 mg with monitoring for at least 24 hours",
+   "Intrathecal morphine 0.3 mg with monitoring for 6 hours",
+   "Intrathecal morphine 0.5 mg with ward observations 4-hourly"
+  ],
+  "answer": 2,
+  "explanation": "Intrathecal morphine ≤0.3 mg is safer than i.v. opioids, 0.1 mg is safe in OSA, and patients should be monitored for at least 24 hours. Background opioid infusions should be avoided in OSA."
+ },
+ {
+  "topic": "Adjuvants",
+  "stem": "A patient with severe obesity has had a laparoscopic Roux-en-Y gastric bypass with bilateral TAP blocks using bupivacaine. The team wishes to start an intravenous lidocaine infusion for analgesia.",
+  "lead": "What is the most appropriate timing and dosing of the lidocaine infusion?",
+  "options": [
+   "Lidocaine is contraindicated after any block",
+   "Start immediately at 1–2 mg/kg/h by total body weight",
+   "Start 4–8 hours after the blocks at 1–2 mg/kg/h by lean body weight",
+   "Start after 24 hours at 3 mg/kg/h by lean body weight",
+   "Start immediately at 1–2 mg/kg/h by ideal body weight"
+  ],
+  "answer": 2,
+  "explanation": "Lidocaine is dosed at 1–2 mg/kg/h on lean body weight and should be delayed 4–8 hours after regional blocks to limit cumulative local anaesthetic toxicity."
+ }
+]

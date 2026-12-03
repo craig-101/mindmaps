@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Measures of effect",
+  "stem": "In a trial of a new antiemetic, PONV occurs in 30% of the placebo group and 20% of the treatment group.",
+  "lead": "What is the number needed to treat to prevent one episode of PONV?",
+  "options": [
+   "1.5",
+   "3",
+   "5",
+   "10",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "The absolute risk reduction is 0.30 − 0.20 = 0.10, so NNT = 1 / 0.10 = 10. A relative risk of 0.67 (and relative risk reduction of 33%) sounds larger; taking 1/0.3 or 1/0.2 gives 3 or 5."
+ },
+ {
+  "topic": "Diagnostic tests (2×2 table)",
+  "stem": "A bedside test for difficult laryngoscopy has a sensitivity of 90% and specificity of 80%. It is introduced in a hospital where difficult laryngoscopy is much rarer than in the study population.",
+  "lead": "Which change is most likely in the new setting?",
+  "options": [
+   "Positive predictive value will fall",
+   "Sensitivity will fall",
+   "Specificity will rise",
+   "Negative predictive value will fall",
+   "The likelihood ratio will fall"
+  ],
+  "answer": 0,
+  "explanation": "Sensitivity, specificity and likelihood ratios are properties of the test, but predictive values depend on prevalence. When the condition is rarer, a positive result is more likely to be a false positive, so PPV falls while NPV rises."
+ },
+ {
+  "topic": "Study designs",
+  "stem": "Investigators want to examine whether a rare form of postoperative visual loss is associated with prolonged prone positioning. Only a few cases occur each year nationally.",
+  "lead": "Which study design is most appropriate?",
+  "options": [
+   "Randomised controlled trial",
+   "Prospective cohort study",
+   "Cross-sectional survey",
+   "Meta-analysis of RCTs",
+   "Case–control study"
+  ],
+  "answer": 4,
+  "explanation": "Case–control studies start from cases and compare exposures with controls, making them suited to rare outcomes; they yield an odds ratio. A cohort study would need very large numbers followed up, and randomising patients to a potentially harmful exposure is not appropriate."
+ },
+ {
+  "topic": "Trial analysis",
+  "stem": "In an RCT of a regional technique, 15% of patients allocated to the block did not receive it because of technical failure. The investigators analyse only patients who actually received the block, and report a large benefit.",
+  "lead": "What is the main problem with this analysis?",
+  "options": [
+   "It is an intention-to-treat analysis that underestimates benefit",
+   "It is a per-protocol analysis that loses the protection of randomisation and may overestimate benefit",
+   "It introduces detection bias by unblinding assessors",
+   "It causes publication bias",
+   "It reduces the study's statistical power, making a false negative likely"
+  ],
+  "answer": 1,
+  "explanation": "Analysing only those who received the treatment is a per-protocol analysis, which may overestimate benefit because those excluded differ systematically. Intention-to-treat analysis keeps patients in their allocated groups and preserves randomisation."
+ }
+]

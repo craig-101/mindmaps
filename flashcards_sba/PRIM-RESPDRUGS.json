@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Acute severe asthma",
+    "stem": "A 24-year-old woman presents with acute severe asthma. She has received oxygen, back-to-back nebulised salbutamol with ipratropium, and IV hydrocortisone, but remains wheezy and unable to complete sentences 30 minutes later.",
+    "lead": "What is the most appropriate next drug?",
+    "options": [
+      "Intravenous aminophylline",
+      "Subcutaneous omalizumab",
+      "Intravenous magnesium sulphate",
+      "Nebulised acetylcysteine",
+      "Oral montelukast"
+    ],
+    "answer": 2,
+    "explanation": "After oxygen, nebulised salbutamol and ipratropium and steroids, IV magnesium (smooth muscle relaxation via Ca²⁺ antagonism) is the next step; aminophylline or a salbutamol infusion follow if needed. Montelukast and biologics are for maintenance, not rescue."
+  },
+  {
+    "topic": "Methylxanthines",
+    "stem": "A 70-year-old man with COPD on long-term oral theophylline is started on clarithromycin for a chest infection. Three days later he develops vomiting, palpitations and then a generalised seizure.",
+    "lead": "Which is the most likely explanation?",
+    "options": [
+      "Hypokalaemia from β₂-agonist use",
+      "Hypoglycaemia from clarithromycin",
+      "Anticholinergic toxicity from tiotropium",
+      "Theophylline toxicity due to enzyme inhibition",
+      "Steroid-induced psychosis"
+    ],
+    "answer": 3,
+    "explanation": "Theophylline has a narrow therapeutic index, and its levels rise with enzyme inhibitors such as macrolides; toxicity causes vomiting, arrhythmias and seizures. Plasma level monitoring is needed when interacting drugs are started. β₂-agonists cause hypokalaemia but not this picture."
+  },
+  {
+    "topic": "Anaesthetic agents in bronchospasm",
+    "stem": "A 19-year-old with brittle asthma needs an emergency laparotomy. She is wheezy despite maximal therapy. The anaesthetist is choosing induction and neuromuscular blocking drugs.",
+    "lead": "Which combination is most appropriate?",
+    "options": [
+      "Propofol with morphine and atracurium",
+      "Etomidate and mivacurium",
+      "Thiopental and atracurium",
+      "Thiopental and morphine",
+      "Ketamine and rocuronium"
+    ],
+    "answer": 4,
+    "explanation": "Ketamine is a bronchodilator, and histamine releasers such as atracurium and morphine should be avoided in brittle asthma; rocuronium avoids histamine release. Volatile agents such as sevoflurane are also bronchodilators for maintenance."
+  },
+  {
+    "topic": "Acute severe asthma",
+    "stem": "A 30-year-old man with life-threatening asthma is intubated and ventilated. Airway pressures are high, blood pressure is falling, and the expiratory flow trace does not return to zero before the next breath.",
+    "lead": "What is the most appropriate ventilator adjustment?",
+    "options": [
+      "Reduce respiratory rate to lengthen expiratory time",
+      "Increase respiratory rate to clear CO₂",
+      "Increase inspiratory time",
+      "Increase tidal volume",
+      "Increase PEEP substantially"
+    ],
+    "answer": 0,
+    "explanation": "The trace shows gas trapping (breath stacking), raising intrathoracic pressure and reducing venous return. A low rate with a long expiratory time allows complete exhalation; raising rate or inspiratory time shortens expiration and worsens trapping."
+  }
+]

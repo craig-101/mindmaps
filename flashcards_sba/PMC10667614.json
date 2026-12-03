@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Dosing (PK/PD)",
+    "stem": "A 58-year-old man is admitted to ICU with septic shock from pneumonia, requiring noradrenaline and 6 litres of crystalloid. His creatinine has doubled from baseline. A β-lactam is being started empirically.",
+    "lead": "What is the most appropriate dosing strategy on day 1?",
+    "options": [
+      "Give a full loading dose and use extended or continuous infusion",
+      "Reduce the first dose because of acute kidney injury",
+      "Withhold the antibiotic until renal function is known",
+      "Give a single daily bolus to maximise peak concentration",
+      "Give half the dose by intermittent bolus and monitor levels"
+    ],
+    "answer": 0,
+    "explanation": "Volume of distribution is increased in sepsis with capillary leak, so a full loading dose is needed and the day-1 dose should not routinely be reduced for AKI. β-lactams are time-dependent (time above MIC), favouring extended or continuous infusion; peak-dependent once-daily dosing suits aminoglycosides."
+  },
+  {
+    "topic": "Resistance mechanisms",
+    "stem": "A 70-year-old woman in ICU develops a bloodstream infection. A rapid molecular test detects Klebsiella pneumoniae with an NDM gene.",
+    "lead": "Which treatment is most appropriate for this resistance mechanism?",
+    "options": [
+      "Meropenem–vaborbactam",
+      "Ceftazidime–avibactam combined with aztreonam",
+      "Ceftolozane–tazobactam",
+      "Meropenem monotherapy",
+      "Piperacillin–tazobactam"
+    ],
+    "answer": 1,
+    "explanation": "NDM is a metallo-β-lactamase, which is not inhibited by avibactam or vaborbactam; ceftazidime–avibactam plus aztreonam, or cefiderocol, are options. Meropenem–vaborbactam and ceftazidime–avibactam alone suit KPC, and ceftolozane–tazobactam suits AmpC."
+  },
+  {
+    "topic": "MDR risk factors",
+    "stem": "A 45-year-old previously well woman presents from home with community-acquired pneumonia and sepsis. She has had no antibiotics or hospital admissions in the past year, no MRSA history and no invasive devices.",
+    "lead": "What is the most appropriate empirical antibiotic strategy?",
+    "options": [
+      "Ceftazidime–avibactam plus aztreonam",
+      "Cefiderocol monotherapy",
+      "First-line agents per local guidance, without routine MRSA cover",
+      "Two Gram-negative agents plus vancomycin",
+      "A carbapenem plus linezolid"
+    ],
+    "answer": 2,
+    "explanation": "Community-acquired infection without risk factors for multidrug resistance should be treated with first-line agents; Surviving Sepsis 2021 recommends MRSA cover only if high risk and two Gram-negative agents only if MDR risk is high. Unnecessarily broad therapy increases mortality, resistance and C. difficile."
+  },
+  {
+    "topic": "Site of infection",
+    "stem": "A ventilated patient has ventilator-associated pneumonia with a multidrug-resistant Gram-negative organism sensitive only to colistin and aminoglycosides.",
+    "lead": "Which strategy best addresses drug delivery to the site of infection?",
+    "options": [
+      "Rely on intravenous colistin alone, as lung penetration is excellent",
+      "Give the drug intrathecally",
+      "Increase the intravenous dose interval",
+      "Add nebulised colistin or aminoglycoside to systemic therapy",
+      "Switch to oral therapy"
+    ],
+    "answer": 3,
+    "explanation": "Epithelial lining fluid is hard to reach, and colistin and aminoglycosides penetrate the lung poorly, so nebulised delivery is used. Linezolid penetrates lung well, but it does not cover Gram-negatives; intrathecal routes are for CNS infection."
+  }
+]

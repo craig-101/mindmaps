@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Energy targets",
+  "stem": "A 70-year-old man weighing 80 kg is ventilated in ICU with pneumonia. He is haemodynamically stable on day 2, and nasogastric feeding is to be started. Indirect calorimetry is not available and the ventilator cannot measure CO₂ production.",
+  "lead": "What daily energy target should be reached over the next 2–3 days?",
+  "options": [
+   "1000 kcal/day",
+   "1600 kcal/day",
+   "2000 kcal/day",
+   "2400 kcal/day",
+   "2800 kcal/day"
+  ],
+  "answer": 2,
+  "explanation": "Without indirect calorimetry or ventilator-derived VCO₂, a default of 25 kcal/kg/day reached progressively over 2–3 days is used: 25 × 80 = 2000 kcal/day. Predictive equations can err by up to 60%. The other options correspond to 20, 30, 35 and 12.5 kcal/kg/day."
+ },
+ {
+  "topic": "EN practicalities",
+  "stem": "A 55-year-old woman on day 3 of ICU admission is receiving nasogastric feeding at her target rate. At the 6-hourly check, her gastric residual volume is 350 ml. Her abdomen is soft and non-distended and she has not vomited.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Stop enteral feeding and start parenteral nutrition",
+   "Insert a nasojejunal tube",
+   "Halve the feed rate for 24 h",
+   "Continue feeding at the current rate",
+   "Start erythromycin and metoclopramide together"
+  ],
+  "answer": 3,
+  "explanation": "A gastric residual volume below 500 ml with no other signs of intolerance is not a reason to interrupt feeding. If intolerance develops, prokinetics are added (erythromycin first, then metoclopramide), and post-pyloric feeding is reserved for a persisting aspiration risk. Parenteral nutrition is used when enteral feeding fails or is contraindicated."
+ },
+ {
+  "topic": "EN vs PN",
+  "stem": "A 62-year-old man with faecal peritonitis is on day 1 after laparotomy in ICU. He requires high-dose noradrenaline with a lactate of 4 mmol/L. The surgeons are happy for him to be fed enterally, and the team is deciding how to start nutrition.",
+  "lead": "What is the most appropriate feeding strategy at this stage?",
+  "options": [
+   "Cautious low-volume (trophic) enteral feeding, increasing as shock resolves",
+   "Full-target enteral feeding from the first hour",
+   "Immediate full parenteral nutrition",
+   "Nil by mouth with no nutrition for 14 days",
+   "Immune-modulating enteral feed at full rate"
+  ],
+  "answer": 0,
+  "explanation": "Enteral nutrition remains first-line, but caution is needed in patients on high-dose vasopressors: in NUTRIREA-2, full enteral feeding in shock was associated with four times as much bowel ischaemia. Trophic feeding is acceptable for up to 6 days. No nutrition for 14 days increases mortality, and immune-modulating feeds should be avoided in severe sepsis."
+ },
+ {
+  "topic": "PN complications",
+  "stem": "A 48-year-old man with alcohol dependence and a BMI of 16 kg/m² is admitted to ICU with aspiration pneumonia. He has eaten very little for 2 weeks. Nasogastric feeding is about to begin, and his phosphate is at the lower limit of normal.",
+  "lead": "What is the most important step before starting feeding?",
+  "options": [
+   "Start full-target feeding to correct his calorie deficit rapidly",
+   "Give glutamine supplementation",
+   "Give thiamine before starting feeding",
+   "Start high-dose selenium",
+   "Give vitamin D 500,000 IU"
+  ],
+  "answer": 2,
+  "explanation": "Malnourished patients with alcohol dependence are at risk of refeeding syndrome and Wernicke's encephalopathy, so thiamine should be given before feeding starts, with cautious build-up of feed and monitoring of electrolytes. Rapid full feeding increases refeeding risk. Glutamine is not routinely recommended, selenium showed no benefit, and vitamin D is given only for proven severe deficiency."
+ }
+]

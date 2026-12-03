@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Referral criteria (NHS)",
+  "stem": "A 38-year-old man with severe bacterial pneumonia has been ventilated for 2 days. Despite optimised protective ventilation, neuromuscular block and 6 h of prone positioning, his PaO₂/FiO₂ ratio has been 6.0 kPa for 4 h. His pH is 7.24, and he has no other organ failure.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Continue prone ventilation and reassess in 24 h",
+   "Refer to a commissioned ECMO centre now",
+   "Start inhaled nitric oxide and refer only if he deteriorates",
+   "Increase tidal volume to improve CO₂ clearance",
+   "Refer for VA ECMO"
+  ],
+  "answer": 1,
+  "explanation": "He meets NHS referral criteria: a P/F ratio below 6.7 kPa for at least 3 h, and failure after at least 6 h of prone ventilation. He has a reversible cause, short ventilation time and no multiorgan failure, which all favour referral. Inhaled nitric oxide can bridge a safe transfer but should not delay referral. VA ECMO is for cardiac support, not isolated respiratory failure."
+ },
+ {
+  "topic": "Physiology",
+  "stem": "A patient on VV ECMO for ARDS has a circuit blood flow of 4 L/min and a sweep gas flow of 4 L/min at FdO₂ 1.0. Arterial blood gas: PaO₂ 7.0 kPa, PaCO₂ 5.5 kPa. Cardiac output measured by echo is 9 L/min, owing to sepsis.",
+  "lead": "Which change is most likely to improve arterial oxygenation?",
+  "options": [
+   "Increase sweep gas flow",
+   "Increase ventilator FiO₂ alone",
+   "Reduce ECMO blood flow to reduce recirculation",
+   "Increase ECMO blood flow relative to cardiac output",
+   "Increase ventilator PEEP"
+  ],
+  "answer": 3,
+  "explanation": "In VV ECMO, oxygenation is set by the ratio of ECMO flow to cardiac output. A high cardiac output dilutes the oxygenated return. Increasing blood flow, for example through pump speed or cannula size, improves this ratio. Sweep gas clears CO₂ but does not raise oxygenation, and FdO₂ is already 1.0. Changing ventilator settings does little when the lungs contribute minimal gas exchange."
+ },
+ {
+  "topic": "Ultra-protective ventilation",
+  "stem": "A patient with severe ARDS has just been established on VV ECMO with good gas exchange. The ventilator is set to tidal volume 6 ml/kg, PEEP 12 cmH₂O, plateau pressure 30 cmH₂O and rate 24 breaths/min.",
+  "lead": "Which ventilator change is most appropriate?",
+  "options": [
+   "Reduce tidal volume and rate to keep plateau <25 and driving pressure <15 cmH₂O",
+   "Keep current settings because 6 ml/kg is already protective",
+   "Increase PEEP to 20 cmH₂O and keep the rate the same",
+   "Increase the rate to 35 breaths/min to clear CO₂",
+   "Extubate and support on ECMO alone"
+  ],
+  "answer": 0,
+  "explanation": "VV ECMO allows ultra-protective ventilation: plateau pressure below 25 cmH₂O, driving pressure below 15 cmH₂O and a rate of 4–15 breaths/min, even if tidal volume falls below 100 ml. Here the driving pressure is 18 cmH₂O and the plateau is 30 cmH₂O. CO₂ clearance comes from sweep gas, so raising the ventilator rate adds injury without benefit."
+ },
+ {
+  "topic": "Retrieval and cannulation",
+  "stem": "During percutaneous femoral–jugular cannulation for VV ECMO, shortly after the heparin bolus, the patient becomes profoundly hypotensive and then has a cardiac arrest. Before the arrest, ECMO flow was falling.",
+  "lead": "Which group of causes should be considered first?",
+  "options": [
+   "Anaphylaxis to heparin, hyperkalaemia, hypothermia",
+   "Oxygenator failure, air in the sweep line, high FdO₂",
+   "Recirculation, high sweep flow, low PEEP",
+   "Bleeding, pneumothorax, cardiac tamponade",
+   "Heparin-induced thrombocytopenia, stroke, sepsis"
+  ],
+  "answer": 3,
+  "explanation": "Arrest during cannulation should prompt consideration of bleeding, pneumothorax and tamponade. Vascular or cardiac injury, including tricuspid injury, causes bleeding in 10–19%, and a falling ECMO flow is an early sign of a complication. Air embolism is another recognised cause. Recirculation reduces oxygenation but does not cause sudden collapse."
+ }
+]

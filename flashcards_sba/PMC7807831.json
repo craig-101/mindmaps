@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Ketamine",
+  "stem": "A 45-year-old is maintained on sevoflurane with a ketamine infusion for major spinal surgery. The processed EEG index reads 65, and the anaesthetist plans to increase the sevoflurane. The spectrogram shows high β and γ power.",
+  "lead": "What is the most likely explanation for the high index?",
+  "options": [
+   "Inadequate anaesthesia with impending awareness",
+   "Ketamine-induced high-frequency activity raising the index",
+   "Burst suppression misread by the algorithm",
+   "Electrocautery interference only",
+   "Age-related loss of α power"
+  ],
+  "answer": 1,
+  "explanation": "Ketamine increases β/γ activity, which makes processed indices read high even when anaesthesia is adequate, so chasing the number risks overdose. Burst suppression lowers the index, and loss of α in older patients does not explain high β/γ power."
+ },
+ {
+  "topic": "Sevoflurane & propofol",
+  "stem": "A 40-year-old is having a propofol TCI with remifentanil. The spectrogram shows strong, coherent power at 8–12 Hz together with slow-δ oscillations, without burst suppression.",
+  "lead": "Which state does this pattern best indicate?",
+  "options": [
+   "Light sedation with risk of awareness",
+   "Excessive depth needing a dose reduction",
+   "Adequate surgical anaesthesia",
+   "Paradoxical excitation",
+   "Dexmedetomidine-like NREM sleep"
+  ],
+  "answer": 2,
+  "explanation": "Increased α (8–12 Hz) and slow-δ power marks adequate propofol or sevoflurane anaesthesia, from thalamocortical GABA-A coupling. Sedation shows increased β with slow-δ, excessive depth progresses to burst suppression, and dexmedetomidine produces spindles rather than coherent α."
+ },
+ {
+  "topic": "Age effects",
+  "stem": "An 82-year-old is having sevoflurane anaesthesia at a standard MAC for his age. The spectrogram shows slow-δ power but almost no α band. The trainee wants to deepen anaesthesia.",
+  "lead": "What is the best interpretation?",
+  "options": [
+   "Light anaesthesia; deepen",
+   "Ketamine effect; reduce the index target",
+   "Dexmedetomidine effect",
+   "Lower α power is common in older patients and does not mean light anaesthesia",
+   "Electrode failure; replace the sensor"
+  ],
+  "answer": 3,
+  "explanation": "α and δ power fall with age, and α can be nearly absent in some people over 60, so this does not mean light anaesthesia. Deepening risks burst suppression, which is associated with postoperative delirium in older patients."
+ },
+ {
+  "topic": "BIS & paralysis",
+  "stem": "A patient is paralysed with rocuronium during TIVA. The BIS reads 40 throughout. Postoperatively she reports awareness.",
+  "lead": "Which mechanism best explains why the index failed to detect this?",
+  "options": [
+   "Rocuronium directly suppresses cortical α oscillations",
+   "Propofol produces γ bursts that the index ignores",
+   "Paralysis causes burst suppression",
+   "The index is accurate; the report is likely false",
+   "The algorithm relies partly on β/EMG activity, which paralysis removes"
+  ],
+  "answer": 4,
+  "explanation": "The index algorithm weights β activity, which includes muscle artefact; paralysis removes this, so awake paralysed volunteers have shown 'anaesthetic' index values. NAP5 found most awareness occurred under neuromuscular block. Rocuronium does not act on the cortex."
+ }
+]

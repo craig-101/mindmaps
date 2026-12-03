@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Transfusion targets (6th European guideline)",
+  "stem": "A 30-year-old man with a severe traumatic brain injury and pelvic fractures is on ICU after angioembolisation. His bleeding has slowed. Bloods show Hb 82 g/L, platelets 75 × 10⁹/L, fibrinogen 1.8 g/L and ionised calcium 1.15 mmol/L.",
+  "lead": "Which treatment is most indicated now?",
+  "options": [
+   "Red cells",
+   "Fresh frozen plasma",
+   "Cryoprecipitate",
+   "Platelets",
+   "Calcium chloride"
+  ],
+  "answer": 3,
+  "explanation": "In traumatic brain injury the platelet target is >100 × 10⁹/L, rather than >50 × 10⁹/L, so platelets are indicated. His Hb is within the 70–90 g/L target, fibrinogen is above 1.5 g/L and ionised calcium is within 1.1–1.3 mmol/L. Empirical cryoprecipitate showed no mortality benefit in CRYOSTAT-2."
+ },
+ {
+  "topic": "Haemodynamics",
+  "stem": "A 40-year-old woman is on ICU 6 h after damage-control laparotomy with packing for liver injury. She is sedated with propofol and had been stable on low-dose noradrenaline. Over the last hour her noradrenaline requirement has doubled and her lactate has risen.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Re-evaluate for ongoing bleeding",
+   "Increase noradrenaline and add vasopressin",
+   "Reduce propofol and switch to midazolam",
+   "Give hydrocortisone for relative adrenal insufficiency",
+   "Start an adrenaline infusion for presumed blunt cardiac injury"
+  ],
+  "answer": 0,
+  "explanation": "Low-dose noradrenaline is often needed to counteract sedation-related vasodilation, but a rising vasopressor requirement should prompt re-evaluation for bleeding: hypotension is bleeding until proven otherwise. The principle is fill first, then squeeze. Vasopressin reduces product use, but its safety is unclear and it does not address the cause."
+ },
+ {
+  "topic": "Decompressive craniectomy (BTF 2020)",
+  "stem": "A 25-year-old man with severe traumatic brain injury has had refractory intracranial hypertension since admission 36 h ago despite tier 1 and 2 measures. The neurosurgeons are considering decompressive craniectomy.",
+  "lead": "Which statement best reflects current guidance on decompressive craniectomy in this situation?",
+  "options": [
+   "Recommended to improve functional outcome",
+   "Not recommended to improve outcome, though it lowers ICP and ICU stay",
+   "Mandatory for any refractory ICP, whatever the timing",
+   "Recommended only after 10 days of refractory ICP",
+   "Contraindicated in patients under 30"
+  ],
+  "answer": 1,
+  "explanation": "The Brain Trauma Foundation 2020 guidance does not recommend decompressive craniectomy for early (<72 h) refractory ICP to improve outcome, though it is suggested to lower ICP and ICU stay. Secondary craniectomy is recommended for late (>72 h–10 days) refractory ICP. Survival may come with disability, so acceptable outcomes should be discussed with the family early."
+ },
+ {
+  "topic": "Antibiotics and nutrition",
+  "stem": "A 22-year-old motorcyclist has an open tibial fracture with extensive soft tissue damage and contamination, classified as Gustilo grade III. He is also ventilated on ICU for a chest injury.",
+  "lead": "What is the most appropriate antibiotic strategy for the fracture?",
+  "options": [
+   "Gram-positive cover only, started after debridement",
+   "No antibiotics until cultures are available",
+   "Gram-negative cover only",
+   "Antibiotics for 24 h after surgical fixation only",
+   "Gram-positive cover as soon as possible plus Gram-negative cover"
+  ],
+  "answer": 4,
+  "explanation": "Open fractures need Gram-positive cover as soon as possible, with Gram-negative cover added for Gustilo grade III injuries. Delaying antibiotics until debridement or cultures is inappropriate. A 24-h course after laparotomy relates to hollow viscus injury, not open fractures."
+ }
+]

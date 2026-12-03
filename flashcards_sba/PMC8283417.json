@@ -1,0 +1,20 @@
+[
+{"topic": "Hierarchy of effectiveness",
+ "stem": "An investigation finds that an epidural infusion was connected to an intravenous line because the connectors were compatible. The draft report recommends several actions to prevent recurrence.",
+ "lead": "Which action is likely to be most effective?",
+ "options": ["Retraining all staff in safe connection of infusions", "A new trust policy requiring two-person checks", "A checklist completed before starting infusions", "Introduction of NRFit non-Luer neuraxial connectors", "An email reminder to all anaesthetic staff"],
+ "answer": 3,
+ "explanation": "Forcing functions such as NRFit connectors, which physically prevent misconnection, sit at the top of the hierarchy of effectiveness. Checklists and standardisation are in the middle, while education, retraining, rules and policies are the least effective."},
+{"topic": "Safety-II (resilience)",
+ "stem": "A department wishes to understand why its emergency laparotomy pathway usually runs safely despite frequent staffing shortages and variable bed availability. It plans to study cases that went well rather than only reviewing incidents.",
+ "lead": "Which safety concept underpins this approach?",
+ "options": ["Safety-II, viewing performance variability as a source of resilience", "Safety-I, defining safety as the absence of incidents", "Root cause analysis of a linear chain of events", "Work-as-prescribed, measuring compliance with protocols", "The hierarchy of effectiveness of interventions"],
+ "answer": 0,
+ "explanation": "Safety-II defines safety as the ability to succeed under varying conditions, treating human adaptation as a resource and learning from what normally goes right. Safety-I and traditional RCA focus on deviations and incidents, assuming events are predictable and linear."},
+{"topic": "FRAM",
+ "stem": "An investigator wants to model a theatre handover process as a set of everyday functions, showing how normal variability in human, technical and organisational performance can combine to produce an unexpected outcome, without seeking a single root cause.",
+ "lead": "Which method is most suitable?",
+ "options": ["Traditional root cause analysis", "Hierarchy of effectiveness", "Functional Resonance Analysis Method (FRAM)", "Failure-to-comply audit", "Fishbone diagram of a single cause"],
+ "answer": 2,
+ "explanation": "FRAM models a system as everyday functions, each with six aspects linking it to others, and describes how variability combines rather than identifying a single cause. Traditional RCA assumes a linear chain of events and studies components in isolation."}
+]

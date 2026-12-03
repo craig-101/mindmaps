@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Normal ICP and CPP",
+  "stem": "A 35-year-old man with a traumatic brain injury is sedated and ventilated on the neurocritical care unit. His mean arterial pressure is 80 mmHg, intracranial pressure 15 mmHg and central venous pressure 20 mmHg.",
+  "lead": "What is his cerebral perfusion pressure?",
+  "options": [
+   "45 mmHg",
+   "60 mmHg",
+   "65 mmHg",
+   "75 mmHg",
+   "95 mmHg"
+  ],
+  "answer": 1,
+  "explanation": "CPP = MAP − ICP, or MAP − CVP if CVP is higher than ICP; here CVP (20) exceeds ICP (15), so CPP = 80 − 20 = 60 mmHg. 65 mmHg comes from using ICP regardless, and 45 mmHg from subtracting both pressures."
+ },
+ {
+  "topic": "CO₂ and O₂",
+  "stem": "A healthy adult with a baseline cerebral blood flow of 50 ml/100 g/min and PaCO₂ of 5 kPa is hyperventilated under anaesthesia so that PaCO₂ falls to 4 kPa. Assume CO₂ reactivity is normal and linear over this range.",
+  "lead": "What is the expected cerebral blood flow?",
+  "options": [
+   "20 ml/100 g/min",
+   "35 ml/100 g/min",
+   "42.5 ml/100 g/min",
+   "50 ml/100 g/min",
+   "65 ml/100 g/min"
+  ],
+  "answer": 1,
+  "explanation": "CBF changes by about 15 ml/100 g/min per kPa change in PaCO₂ (linear between 3 and 10 kPa), so a 1 kPa fall gives 50 − 15 = 35 ml/100 g/min. 65 is the direction error; hyperventilation causes vasoconstriction, which is why it risks ischaemia."
+ },
+ {
+  "topic": "Autoregulation",
+  "stem": "A 78-year-old man with long-standing poorly controlled hypertension is having a beach-chair shoulder procedure under general anaesthesia. His mean arterial pressure is allowed to fall to 60 mmHg for a prolonged period. He wakes with new confusion and focal weakness.",
+  "lead": "Which mechanism best explains his vulnerability to cerebral ischaemia?",
+  "options": [
+   "His autoregulation curve is shifted to the right",
+   "His autoregulation is abolished entirely by hypertension",
+   "Hypertension increases cerebral CO₂ reactivity",
+   "Chronic hypertension lowers cerebral metabolic rate",
+   "His autoregulation curve is shifted to the left"
+  ],
+  "answer": 0,
+  "explanation": "CBF is normally autoregulated over a MAP of roughly 60–160 mmHg, but in chronic hypertension the curve shifts right, so a MAP at the usual lower limit may fall below his own and cause cerebral hypoperfusion. Autoregulation is shifted, not abolished; it is lost in conditions such as TBI and stroke."
+ },
+ {
+  "topic": "Raised ICP",
+  "stem": "A ventilated patient with a head injury has a stable ICP of 14 mmHg. After being turned for a chest X-ray, her ICP rises to 28 mmHg. Her PaCO₂ is 4.8 kPa, she is adequately sedated and normothermic, and her head is turned sharply to one side with tight tube ties around the neck.",
+  "lead": "What is the most appropriate first action?",
+  "options": [
+   "Hyperventilate to a PaCO₂ of 3.5 kPa",
+   "Give an osmotic agent",
+   "Arrange urgent CT scanning",
+   "Deepen sedation with a propofol bolus",
+   "Reposition the head neutrally, 30° head up, and loosen the tube ties"
+  ],
+  "answer": 4,
+  "explanation": "Jugular venous obstruction from head rotation and tight tube ties raises cerebral blood volume and ICP; simple positioning (neutral, 30° head up) and loosening ties should be done first. Hyperventilation risks ischaemia and is only a brief bridge in herniation, and osmotherapy and imaging are considered if simple measures fail."
+ }
+]

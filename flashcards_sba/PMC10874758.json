@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Stewart approach",
+  "stem": "A 45-year-old man in ICU after a laparotomy has received 6 L of 0.9% saline. Blood tests show Na⁺ 140 mmol/L, Cl⁻ 118 mmol/L, HCO₃⁻ 17 mmol/L, K⁺ 4.0 mmol/L, albumin 36 g/L and lactate 1.2 mmol/L. Ketones are negative.",
+  "lead": "What is the most likely mechanism of his metabolic acidosis?",
+  "options": [
+   "Lactic acidosis from hypoperfusion",
+   "Ketoacidosis",
+   "Excess chloride relative to sodium",
+   "Renal failure with retained anions",
+   "Exogenous toxin"
+  ],
+  "answer": 2,
+  "explanation": "SIDa = Na⁺ − Cl⁻ = 140 − 118 = 22, well below the normal of about 35, which indicates a chloride-associated (normal anion gap) acidosis. AG = 140 + 4 − 118 − 17 = 9, which is normal (expected about 9 for albumin 36). Saline should be stopped in favour of a balanced fluid."
+ },
+ {
+  "topic": "Traditional tools",
+  "stem": "A septic 70-year-old woman has Na⁺ 136 mmol/L, K⁺ 4 mmol/L, Cl⁻ 106 mmol/L, HCO₃⁻ 20 mmol/L and albumin 16 g/L.",
+  "lead": "What is her strong ion gap (albumin-corrected anion gap excess)?",
+  "options": [
+   "4 mmol/L",
+   "6 mmol/L",
+   "10 mmol/L",
+   "14 mmol/L",
+   "18 mmol/L"
+  ],
+  "answer": 2,
+  "explanation": "AG = 136 + 4 − 106 − 20 = 14. Expected AG = albumin ÷ 4 = 4. SIG = 14 − 4 = 10, well above the normal of 0 ± 2, so there is a high anion gap acidosis that low albumin had hidden. Answering 14 forgets the albumin correction."
+ },
+ {
+  "topic": "Stepwise approach",
+  "stem": "A 25-year-old with diabetic ketoacidosis is drowsy and breathing spontaneously. Arterial gas shows pH 7.05, HCO₃⁻ 12 mmol/L and PaCO₂ 5.3 kPa (40 mmHg).",
+  "lead": "Which interpretation of the respiratory component is correct?",
+  "options": [
+   "Appropriate respiratory compensation",
+   "Over-compensation, with a primary respiratory alkalosis",
+   "Respiratory compensation cannot be judged in DKA",
+   "Normal PaCO₂, so there is no respiratory disorder",
+   "Inadequate compensation, with a coexisting respiratory acidosis"
+  ],
+  "answer": 4,
+  "explanation": "Expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 = 1.5 × 12 + 8 = 26 ± 2 mmHg (about 3.5 kPa). A PaCO₂ of 40 mmHg is much higher, so there is a coexisting respiratory acidosis, which is worrying in a drowsy patient. A 'normal' PaCO₂ is inappropriate in a severe metabolic acidosis."
+ },
+ {
+  "topic": "Less common",
+  "stem": "An 80-year-old malnourished woman on day 10 of intravenous flucloxacillin for a prosthetic joint infection, also taking regular paracetamol, develops a high anion gap metabolic acidosis. Lactate is normal, ketones are negative, renal function is stable and the osmolar gap is normal.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Stop paracetamol, change flucloxacillin if possible, and consider N-acetylcysteine",
+   "Give intravenous sodium bicarbonate to correct the pH",
+   "Start fomepizole",
+   "Begin renal replacement therapy",
+   "Give 0.9% saline to correct the base deficit"
+  ],
+  "answer": 0,
+  "explanation": "Unexplained HAGMA with paracetamol and flucloxacillin suggests pyroglutamic (5-oxoproline) acidosis. It is treated by stopping the drugs and giving N-acetylcysteine. A normal osmolar gap makes toxic alcohols, which need fomepizole, unlikely, and saline or bicarbonate chase the numbers rather than treating the cause."
+ }
+]

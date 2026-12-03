@@ -1,0 +1,20 @@
+[
+{"topic": "Laminar flow",
+ "stem": "During major haemorrhage, a peripheral cannula is replaced by one of the same length with twice the internal radius. The fluid, driving pressure and laminar flow conditions are otherwise unchanged.",
+ "lead": "By what factor does the flow rate increase?",
+ "options": ["2", "4", "8", "16", "32"],
+ "answer": 3,
+ "explanation": "By the Hagen–Poiseuille equation (Q = πPr⁴ / 8ηl), laminar flow is proportional to the fourth power of the radius, so doubling the radius increases flow 2⁴ = 16-fold. A factor of 4 comes from mistakenly squaring the radius, as for cross-sectional area."},
+{"topic": "Critical flow",
+ "stem": "A 60-year-old man with a laryngeal tumour has inspiratory stridor and increased work of breathing while awaiting definitive airway management. A helium–oxygen mixture is started and his work of breathing improves.",
+ "lead": "Which property of heliox best explains the improvement?",
+ "options": ["Its low density lowers Reynolds number and resistance to turbulent flow", "Its low viscosity reduces resistance to laminar flow", "Its high oxygen content corrects hypoxaemia", "It relaxes laryngeal smooth muscle", "It increases the radius of the narrowed airway"],
+ "answer": 0,
+ "explanation": "Flow through a constriction is turbulent, and turbulent flow depends on density; helium's low density lowers Reynolds number and resistance. Laminar flow depends on viscosity, which helium does not reduce usefully, and heliox does not dilate the airway."},
+{"topic": "Rotameters",
+ "stem": "An old anaesthetic machine's rotameter calibrated for one gas is mistakenly used to measure a different gas. The error is found to be much greater at high flows, where flow past the bobbin is through a relatively wide annular orifice.",
+ "lead": "Which physical property of the gas mainly determines the error at high flow?",
+ "options": ["Viscosity", "Saturated vapour pressure", "Density", "Thermal conductivity", "Specific heat capacity"],
+ "answer": 2,
+ "explanation": "At high flows the rotameter behaves as an orifice with turbulent flow, so density determines the reading. At low flows the flow is laminar and viscosity matters instead, which is why rotameters are calibrated for one specific gas."}
+]

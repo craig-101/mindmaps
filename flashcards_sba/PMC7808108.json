@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Bridging",
+  "stem": "A 72-year-old man with non-valvular atrial fibrillation (CHADS₂ score 2), who takes warfarin, is listed for an elective open inguinal hernia repair. He has no history of stroke, VTE or a mechanical valve.",
+  "lead": "What is the most appropriate perioperative anticoagulation plan?",
+  "options": [
+   "Stop warfarin 5 days before surgery without bridging",
+   "Stop warfarin 5 days before surgery and bridge with treatment-dose LMWH",
+   "Continue warfarin throughout",
+   "Stop warfarin 2 days before surgery and give vitamin K on the day",
+   "Switch to a DOAC for 2 weeks before surgery, then stop it the day before"
+  ],
+  "answer": 0,
+  "explanation": "Warfarin should be stopped 5 days before a procedure with significant bleeding risk. Bridging is overprescribed: BRIDGE showed no benefit for AF with a CHADS₂ score of 1–4, only more bleeding. Bridging is considered only for the highest thrombotic risk, such as a mechanical mitral valve or recent VTE or stroke."
+ },
+ {
+  "topic": "Stopping DOACs",
+  "stem": "A 78-year-old woman taking dabigatran for atrial fibrillation is listed for an elective hip replacement under general anaesthesia, which carries a high bleeding risk. Her creatinine clearance is 40 ml/min.",
+  "lead": "When should her last dose of dabigatran be taken?",
+  "options": [
+   "5 days before surgery, with LMWH bridging",
+   "24 h before surgery",
+   "48 h before surgery",
+   "72 h before surgery",
+   "96 h before surgery"
+  ],
+  "answer": 4,
+  "explanation": "Dabigatran is 85% renally cleared, so stopping times lengthen as clearance falls. For a high-bleeding-risk procedure with a CrCl of 30–49 ml/min, dabigatran is stopped 96 h before surgery. The 24 h and 48–72 h intervals apply to low- and high-risk procedures with a CrCl of 50 or more. DOACs do not usually need bridging."
+ },
+ {
+  "topic": "Neuraxial (ASRA 2018)",
+  "stem": "A 68-year-old man taking apixaban for atrial fibrillation needs an urgent but not emergency hip fracture fixation. His renal function is normal. His last dose was 40 h ago, and a spinal anaesthetic is being considered.",
+  "lead": "What is the most appropriate approach to spinal anaesthesia?",
+  "options": [
+   "Proceed, as more than 24 h has elapsed",
+   "Proceed if the PT and APTT are normal",
+   "Proceed only if an anti-Xa level confirms low anticoagulant activity; otherwise use an alternative technique",
+   "Proceed after giving vitamin K",
+   "Proceed if the INR is below 1.5"
+  ],
+  "answer": 2,
+  "explanation": "ASRA 2018 recommends 72 h between the last dose of rivaroxaban or apixaban and neuraxial block. Within this period, an anti-Xa level can show whether activity is low. A normal PT or APTT does not exclude a clinically relevant DOAC effect. The INR and vitamin K are relevant to warfarin, not to Xa inhibitors."
+ },
+ {
+  "topic": "LMWH bridge",
+  "stem": "An 80 kg woman with a mechanical mitral valve is on warfarin and is listed for a bowel resection on Friday morning. Warfarin is stopped, and after a rest day she starts bridging with enoxaparin once her INR is below 1.5. The once-daily regimen is chosen.",
+  "lead": "What is the most appropriate enoxaparin plan before surgery?",
+  "options": [
+   "120 mg once daily, with the last full dose on Friday morning before surgery",
+   "80 mg once daily, with the last dose on Wednesday morning",
+   "80 mg twice daily, with the last dose on Thursday evening",
+   "120 mg once daily, stopped 5 days before surgery",
+   "120 mg once daily, with a final halved dose (60 mg) on Thursday morning, at least 24 h before surgery"
+  ],
+  "answer": 4,
+  "explanation": "A mechanical mitral valve is a high thrombotic risk, which justifies bridging. The once-daily regimen is 1.5 mg/kg (120 mg for 80 kg); the alternative is 1 mg/kg twice daily. The last dose should be given at least 24 h before surgery, at half the daily dose. A dose on the evening before surgery breaks the 24 h rule."
+ }
+]

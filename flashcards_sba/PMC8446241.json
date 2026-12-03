@@ -1,0 +1,20 @@
+[
+{"topic": "DCR principles",
+ "stem": "A 28-year-old man with a stab wound to the abdomen arrives in the emergency department with a systolic blood pressure of 72 mmHg. He is alert with no head injury. Theatre is being prepared.",
+ "lead": "What is the most appropriate resuscitation strategy before haemorrhage control?",
+ "options": ["2 litres of warmed crystalloid to restore a normal blood pressure", "Colloid boluses until SBP exceeds 100 mmHg", "Red cells alone until haemoglobin is normal", "Permissive hypotension with early red cells and plasma 1:1", "Vasopressor infusion to reach MAP 80 mmHg"],
+ "answer": 3,
+ "explanation": "Damage control resuscitation uses permissive hypotension (SBP about 70, MAP about 50), minimal crystalloid and early blood products in a 1:1 red cell:plasma ratio while moving to haemostasis. Crystalloids and colloids cause dilutional coagulopathy and worse outcomes."},
+{"topic": "TBI dilemma",
+ "stem": "A 40-year-old woman has a severe head injury (GCS 7) and a pelvic fracture with ongoing bleeding. Her blood pressure is 80/50 mmHg.",
+ "lead": "Which blood pressure strategy is most appropriate?",
+ "options": ["Permissive hypotension with SBP about 70 mmHg", "Prioritise cerebral perfusion, avoiding hypotension with blood products ± vasopressors", "4% albumin to restore blood pressure", "Withhold fluids until the pelvis is stabilised", "Large-volume crystalloid to a normal blood pressure"],
+ "answer": 1,
+ "explanation": "Brief hypotension increases mortality in TBI, and permissive hypotension trials excluded neurological injury, so cerebral perfusion pressure takes priority. 4% albumin increased mortality in severe TBI, and large crystalloid volumes worsen coagulopathy."},
+{"topic": "Correct coagulopathy",
+ "stem": "During massive transfusion for traumatic haemorrhage, the laboratory fibrinogen is 1.0 g/L.",
+ "lead": "What is the most appropriate target for fibrinogen replacement?",
+ "options": ["0.5–1.0 g/L", "1.0–1.5 g/L", "1.5–2.0 g/L", "3.0–4.0 g/L", "No replacement until 0.8 g/L"],
+ "answer": 2,
+ "explanation": "Hypofibrinogenaemia should be avoided, with a target of 1.5–2.0 g/L using cryoprecipitate or fibrinogen concentrate. Alongside this, give tranexamic acid early, avoid hypothermia and correct hypocalcaemia."}
+]

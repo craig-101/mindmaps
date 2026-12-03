@@ -1,0 +1,20 @@
+[
+{"topic": "Built-in bias",
+ "stem": "A 60-year-old man with dark skin is recovering from laparotomy and is receiving supplemental oxygen. His SpO₂ reads 93% throughout, but he is increasingly drowsy and tachypnoeic.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Accept the SpO₂ and reduce his opioid", "Change the probe to an earlobe sensor", "Take an arterial blood gas to measure SaO₂ and PaO₂", "Increase the oxygen to aim for SpO₂ above 96%", "Repeat the SpO₂ after warming his hands"],
+ "answer": 2,
+ "explanation": "Pulse oximeters overestimate SpO₂ in dark skin, which can hide hypoxaemia. When clinical signs do not match the reading, arterial blood gas measurement is the appropriate check. Changing the probe site or warming the hands does not correct this built-in bias."},
+{"topic": "Upstander responses",
+ "stem": "During a theatre list, a surgeon makes a dismissive comment about a patient's accent to a junior nurse, who looks uncomfortable. You are the anaesthetist, and the patient is under general anaesthesia.",
+ "lead": "Which response best reflects a recommended upstander approach?",
+ "options": ["Say nothing during the case and report the surgeon anonymously later", "Calmly ask 'What do you mean by that?' and later check on the nurse", "Tell the surgeon in front of the team that they are racist", "Make a joke to defuse the tension and move on", "Explain that the remark was harmless because there was no intent"],
+ "answer": 1,
+ "explanation": "Recommended direct responses include reflecting the remark back ('What do you mean?'), focusing on the behaviour rather than the person, and supporting the target afterwards. Labelling the person can cause defensiveness, and joking or staying silent lets the behaviour pass. Impact is judged by the target, not by the speaker's intent."},
+{"topic": "Designing a programme",
+ "stem": "A hospital's anaesthesia department wants to reduce the effect of implicit bias on patient care. The department's first proposal is a single mandatory 1-hour online lecture for all staff.",
+ "lead": "Which approach is most likely to be effective?",
+ "options": ["A longitudinal skills-based curriculum with organisational process change", "Annual repetition of the mandatory lecture", "Telling staff to suppress stereotypes when they notice them", "An Implicit Association Test for each staff member, with feedback only", "A voluntary evening seminar for interested staff"],
+ "answer": 0,
+ "explanation": "Longitudinal, skills-based curricula that are integrated into training and paired with organisational change are probably the most effective. They should start with a needs assessment and use trained facilitators. One-off mandatory training breeds resentment, voluntary sessions reach mainly those already engaged, and suppressing stereotypes can backfire."}
+]

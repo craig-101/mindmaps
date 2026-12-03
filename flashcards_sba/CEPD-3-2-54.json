@@ -1,0 +1,23 @@
+[
+{"topic": "Neutrophils & macrophages",
+ "stem": "A 6-year-old boy has recurrent deep bacterial and fungal abscesses. His neutrophil count is normal and his neutrophils migrate and ingest bacteria normally, but they fail to kill them. Testing shows absent superoxide production.",
+ "lead": "Which neutrophil process is defective?",
+ "options": ["Adhesion to post-capillary venules", "Chemotaxis towards C5a", "Phagolysosome formation", "NADPH oxidase respiratory burst", "Antigen presentation to T cells"],
+ "answer": 3,
+ "explanation": "Killing after phagocytosis depends on the respiratory burst, in which NADPH oxidase generates superoxide; its absence explains normal migration and ingestion with failed killing. Antigen presentation is a macrophage function, and adhesion and chemotaxis are intact here."
+},
+{"topic": "Pro- vs anti-inflammatory",
+ "stem": "Several large trials of single anti-cytokine agents, such as anti-TNF-α antibodies, in patients with severe sepsis have failed to reduce mortality, despite strong evidence that TNF-α drives the inflammatory response.",
+ "lead": "Which feature of the inflammatory response best explains these negative results?",
+ "options": ["Cytokines act only in an endocrine manner", "Overlapping, redundant actions of many mediators", "TNF-α is an anti-inflammatory cytokine", "Cytokines act without receptors", "Inflammation is driven only by acquired immunity"],
+ "answer": 1,
+ "explanation": "Cytokines have overlapping, redundant actions, so blocking a single mediator leaves others (IL-1, IL-6, IL-8, complement, eicosanoids) to sustain the response. Cytokines act mainly in a paracrine or autocrine fashion via receptors, and TNF-α is pro-inflammatory."
+},
+{"topic": "Mediators by action",
+ "stem": "A 40-year-old woman develops fever 24 hours after a laparotomy. Her surgeon asks which endogenous mediators are responsible for resetting her hypothalamic thermostat.",
+ "lead": "Which group of mediators best explains her fever?",
+ "options": ["Histamine, bradykinin and C5a", "C5a, LTB4 and IL-8", "IL-4, IL-10 and IL-13", "Serotonin and platelet-activating factor", "IL-1, IL-6, TNF-α and PGE2"],
+ "answer": 4,
+ "explanation": "Fever is mediated by the pyrogenic cytokines IL-1, IL-6 and TNF-α, acting through PGE2. Histamine, bradykinin and C5a mainly increase permeability, C5a, LTB4 and IL-8 are chemotactic, and IL-4, IL-10 and IL-13 are anti-inflammatory."
+}
+]

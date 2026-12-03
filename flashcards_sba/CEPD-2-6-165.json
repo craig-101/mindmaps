@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Fallot spells",
+  "stem": "A 10-month-old infant with unrepaired tetralogy of Fallot is crying vigorously in the anaesthetic room before a hernia repair. He becomes deeply cyanosed with SpO2 falling to 55%, and the systolic murmur becomes much quieter. He has been given 100% oxygen by facemask, and the knees have been flexed onto the chest.",
+  "lead": "Which is the most appropriate drug to give next?",
+  "options": [
+   "Adrenaline",
+   "Phenylephrine",
+   "Glyceryl trinitrate",
+   "Salbutamol",
+   "Dobutamine"
+  ],
+  "answer": 1,
+  "explanation": "A Fallot spell is RVOT spasm with increased right-to-left shunting; raising systemic vascular resistance with phenylephrine (alongside fluid and 100% oxygen) pushes blood back through the pulmonary circulation. Inotropes such as adrenaline or dobutamine worsen infundibular spasm, and vasodilators such as GTN lower SVR and increase the shunt."
+ },
+ {
+  "topic": "Single ventricle",
+  "stem": "A 19-year-old woman with a Fontan circulation for tricuspid atresia is anaesthetised for a laparoscopic appendicectomy. After induction and the start of positive-pressure ventilation with PEEP, her blood pressure falls from 110/70 to 75/45 mmHg and SpO2 falls slightly.",
+  "lead": "Which mechanism best explains her hypotension?",
+  "options": [
+   "Increased right-to-left shunting through a fenestration",
+   "Myocardial depression from the induction agent",
+   "Reduced passive pulmonary blood flow from raised intrathoracic pressure",
+   "Vasodilatation from pneumoperitoneum",
+   "Air embolism through the Fontan connection"
+  ],
+  "answer": 2,
+  "explanation": "In a Fontan circulation pulmonary blood flow is passive, driven by systemic venous pressure, so positive intrathoracic pressure reduces pulmonary flow and therefore ventricular filling and cardiac output. This is why spontaneous breathing is preferred where possible and a low PVR is essential."
+ },
+ {
+  "topic": "Cyanosed neonate",
+  "stem": "A 2-day-old baby on the postnatal ward becomes increasingly cyanosed and then collapses with poor perfusion. Echocardiography shows a duct-dependent congenital heart lesion with a closing ductus arteriosus.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "Intravenous indometacin",
+   "Intravenous propranolol",
+   "Emergency transfer without drug therapy",
+   "Inhaled nitric oxide",
+   "Prostaglandin infusion"
+  ],
+  "answer": 4,
+  "explanation": "The ductus closes functionally within hours of birth, and duct-dependent lesions collapse as it closes; a prostaglandin infusion reopens it. Prostaglandin may cause apnoea, so the baby may need ventilating for transfer. Indometacin is used to close a duct, the opposite of what is needed."
+ },
+ {
+  "topic": "Specialist referral",
+  "stem": "Five adults with congenital heart disease are listed for elective non-cardiac surgery at a district general hospital. All report being well, with no new or worsening symptoms.",
+  "lead": "Which patient should be referred to a specialist congenital heart centre before surgery?",
+  "options": [
+   "A 20-year-old with a Fontan circulation",
+   "A 22-year-old after an arterial switch for TGA",
+   "A 25-year-old with a patched ASD",
+   "A 30-year-old with a closed VSD",
+   "A 35-year-old with a repaired coarctation"
+  ],
+  "answer": 0,
+  "explanation": "All patients with palliated circulations, such as a Fontan, should be referred for specialist review, as should those with severe or new symptoms. Asymptomatic patients with corrected lesions such as a patched ASD, closed VSD or arterial switch can usually be managed locally."
+ }
+]

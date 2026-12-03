@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Acute management",
+  "stem": "A 72-year-old man develops new atrial fibrillation on day 2 after an open right hemicolectomy. His heart rate is 140 beats/min and blood pressure is 70/40 mmHg, and he is clammy and confused.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "Synchronised DC cardioversion",
+   "Intravenous metoprolol",
+   "Intravenous amiodarone infusion",
+   "Intravenous digoxin",
+   "Intravenous magnesium and observation"
+  ],
+  "answer": 0,
+  "explanation": "New AF with haemodynamic instability (shock, confusion) needs synchronised DC cardioversion. In stable patients rate control is preferred, starting with a beta-blocker, because 80% revert within 24 h. A beta-blocker would worsen hypotension here, and amiodarone or digoxin act too slowly."
+ },
+ {
+  "topic": "Postoperative triggers",
+  "stem": "A 68-year-old woman on long-term bisoprolol for hypertension develops atrial fibrillation at 125 beats/min, 36 hours after a hip arthroplasty. She is haemodynamically stable. Her drug chart shows her bisoprolol has not been given since surgery.",
+  "lead": "Which is the most appropriate first step after checking potassium and magnesium?",
+  "options": [
+   "Synchronised DC cardioversion",
+   "Start a flecainide infusion",
+   "Restart her beta-blocker",
+   "Start anticoagulation immediately",
+   "Insert a temporary atrial pacing wire"
+  ],
+  "answer": 2,
+  "explanation": "Stopping beta-blockers is a key postoperative trigger for AF, so they should be continued and restarted, and correcting K⁺ and Mg²⁺ comes first. A beta-blocker is also first-line rate control in a stable patient. Cardioversion is for instability, and anticoagulation is considered only if AF persists beyond 48 h."
+ },
+ {
+  "topic": "Acute management",
+  "stem": "A 75-year-old man with known poor left ventricular function develops new, haemodynamically stable atrial fibrillation after a laparotomy. He feels breathless. Electrolytes have been corrected and he is started on rate control.",
+  "lead": "What is the most appropriate target heart rate?",
+  "options": [
+   "Below 60 beats/min",
+   "Below 80 beats/min",
+   "Below 100 beats/min",
+   "Below 110 beats/min",
+   "Below 120 beats/min"
+  ],
+  "answer": 1,
+  "explanation": "The usual rate-control target is a heart rate below 100 beats/min, but a stricter target below 80 is advised when the patient is symptomatic or has poor LV function, as here. Below 60 risks excessive bradycardia, and 110–120 are too lenient for this patient."
+ },
+ {
+  "topic": "Rhythm control and long term",
+  "stem": "A 70-year-old woman with hypertension and diabetes has persistent atrial fibrillation 72 hours after a thoracotomy for lung resection. Rate control is adequate and the surgical team say the bleeding risk is now acceptable.",
+  "lead": "What is the most appropriate next step regarding thromboembolism?",
+  "options": [
+   "No action, as postoperative AF is always self-limiting",
+   "Consider anticoagulation after weighing CHA₂DS₂-VASc against HAS-BLED and surgical bleeding risk",
+   "Give aspirin alone",
+   "Proceed directly to surgical left atrial appendage exclusion",
+   "Arrange catheter ablation before discharge"
+  ],
+  "answer": 1,
+  "explanation": "Postoperative AF lasting more than 48 h should prompt consideration of anticoagulation, weighing stroke risk (CHA₂DS₂-VASc) against bleeding risk (HAS-BLED and surgical factors). POAF is associated with roughly double the 1-year stroke risk, so doing nothing is inappropriate. Appendage exclusion and ablation are longer-term options, not first steps."
+ }
+]

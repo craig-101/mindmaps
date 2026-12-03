@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Bacterial meningitis",
+  "stem": "A 68-year-old man on long-term immunosuppression after a renal transplant presents with fever, headache, neck stiffness and confusion. There is no rash and no history of foreign travel. Blood cultures have been taken.",
+  "lead": "Which empirical treatment is most appropriate?",
+  "options": [
+   "Ceftriaxone alone",
+   "Ceftriaxone and dexamethasone",
+   "Ceftriaxone, amoxicillin and dexamethasone",
+   "Benzylpenicillin and dexamethasone",
+   "Vancomycin and meropenem"
+  ],
+  "answer": 2,
+  "explanation": "He is over 60 and immunosuppressed, so Listeria must be covered with amoxicillin as well as the third-generation cephalosporin, with dexamethasone, given within 1 hour. Ceftriaxone alone does not cover Listeria. Vancomycin with an anti-pseudomonal β-lactam is the regimen for healthcare-associated ventriculitis."
+ },
+ {
+  "topic": "Lumbar puncture",
+  "stem": "A 19-year-old student arrives in the emergency department with fever, a spreading purpuric rash and a fluctuating GCS. Blood pressure is 78/40 mmHg. Blood cultures have been taken and a CT head is being arranged.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Perform a lumbar puncture before giving antibiotics",
+   "Give antibiotics after the CT head excludes a mass",
+   "Give antibiotics after a lumbar puncture confirms meningitis",
+   "Give IV antibiotics immediately",
+   "Wait for the Gram stain of the blood cultures"
+  ],
+  "answer": 3,
+  "explanation": "Antibiotics should not be delayed for imaging or lumbar puncture. Here LP is contraindicated anyway because of shock, spreading purpura and a fluctuating GCS. Blood cultures before antibiotics are good practice but should not hold up treatment, which should start within 1 hour."
+ },
+ {
+  "topic": "Lumbar puncture",
+  "stem": "A 45-year-old man who recently arrived from a country with high TB prevalence has had headache and fever for 3 weeks and now has a reduced GCS. CSF shows 250 cells/mm³, mostly lymphocytes, a CSF:plasma glucose ratio of 0.2 and a markedly raised protein. MRI shows basal meningeal enhancement and hydrocephalus.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Viral meningitis",
+   "Tuberculous meningitis",
+   "Pneumococcal meningitis",
+   "Herpes simplex encephalitis",
+   "Anti-NMDA receptor encephalitis"
+  ],
+  "answer": 1,
+  "explanation": "A lymphocytic CSF with very low glucose and very high protein, together with basal enhancement and hydrocephalus on imaging, is typical of TB meningitis. Viral meningitis has normal glucose, bacterial meningitis gives a neutrophilic CSF, and HSV encephalitis typically affects the temporal lobes."
+ },
+ {
+  "topic": "Healthcare-associated",
+  "stem": "A 52-year-old woman on neurosurgical ICU has had an external ventricular drain for 9 days after a subarachnoid haemorrhage. She develops a fever and her GCS falls. CSF from the drain shows a rising white cell count, but the Gram stain is negative.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Vancomycin with an anti-pseudomonal β-lactam, and remove or replace the drain",
+   "Wait for CSF culture, as a negative Gram stain excludes infection",
+   "Ceftriaxone and dexamethasone, and leave the drain in place",
+   "IV aciclovir pending viral PCR",
+   "Vancomycin alone, and leave the drain in place"
+  ],
+  "answer": 0,
+  "explanation": "Drain-associated ventriculitis needs empirical vancomycin plus an anti-pseudomonal β-lactam, and the infected device should be removed or replaced. A negative CSF result does not exclude it. Community-acquired regimens and steroids do not cover the likely hospital organisms."
+ }
+]

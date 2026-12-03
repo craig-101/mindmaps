@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Hypoxaemia sequence",
+    "stem": "A 66-year-old man is undergoing right upper lobectomy via thoracotomy with a left-sided double-lumen tube. Twenty minutes into one-lung ventilation his SpO₂ falls to 86% on FiO₂ 1.0. Fibreoptic bronchoscopy confirms correct tube position, suction yields no secretions and blood pressure is stable.",
+    "lead": "What is the most effective next step?",
+    "options": [
+      "Start a vasodilator infusion to improve cardiac output",
+      "Increase the volatile concentration to deepen anaesthesia",
+      "Increase the tidal volume to the ventilated lung",
+      "Apply CPAP 5–10 cmH₂O to the non-dependent (operative) lung",
+      "Reduce the FiO₂ to limit absorption atelectasis"
+    ],
+    "answer": 3,
+    "explanation": "After FiO₂ 1.0, checking tube position, suction and the circuit, CPAP to the upper (non-ventilated) lung is the most effective manoeuvre because it oxygenates blood flowing through the shunt. Vasodilators inhibit hypoxic pulmonary vasoconstriction and worsen shunt; larger tidal volumes risk high airway pressures and diverting flow."
+  },
+  {
+    "topic": "Effects on HPV",
+    "stem": "A 70-year-old woman is having a left lower lobectomy under one-lung ventilation. The anaesthetist is choosing a maintenance technique and wants to minimise interference with hypoxic pulmonary vasoconstriction (HPV) in the collapsed lung.",
+    "lead": "Which statement best describes the effect of anaesthetic agents on HPV?",
+    "options": [
+      "Isoflurane above 2 MAC has negligible effect on HPV",
+      "Ketamine is the agent most likely to inhibit HPV",
+      "Opioids abolish HPV at analgesic doses",
+      "Propofol significantly inhibits HPV",
+      "Volatiles below 1 MAC have only a small effect, and propofol has none"
+    ],
+    "answer": 4,
+    "explanation": "Volatiles below 1 MAC have a small effect on HPV (isoflurane at 1 MAC causes about 21% inhibition), whereas propofol, ketamine and opioids have none. TIVA therefore spares HPV, although the clinical gain is small."
+  },
+  {
+    "topic": "Double-lumen tubes",
+    "stem": "A 58-year-old man needs lung isolation for a right pneumonectomy. The anaesthetist is choosing between a left- and a right-sided double-lumen tube.",
+    "lead": "Why is a left-sided double-lumen tube usually preferred?",
+    "options": [
+      "A right-sided tube risks occluding the right upper lobe bronchus",
+      "Right-sided tubes cannot be used with a bronchial blocker",
+      "The left main bronchus is shorter, so placement is easier",
+      "The left lung receives most of the pulmonary blood flow",
+      "Left-sided tubes do not need fibreoptic confirmation"
+    ],
+    "answer": 0,
+    "explanation": "The right upper lobe bronchus arises close to the carina, so a right-sided tube risks occluding it; left-sided tubes are therefore used for most procedures. The left main bronchus is longer, not shorter, and all double-lumen tubes should be confirmed with a fibrescope and rechecked after turning."
+  },
+  {
+    "topic": "High-risk predictors",
+    "stem": "A 68-year-old man with COPD is assessed for lobectomy. His FEV₁ is 1.6 l (45% predicted), RV/TLC is 55%, and his calculated predicted post-operative FEV₁ is 0.75 l. He is normocapnic.",
+    "lead": "What is the most appropriate interpretation of these results?",
+    "options": [
+      "A single normal arterial blood gas makes further assessment unnecessary",
+      "He is at high risk of post-operative respiratory failure on several criteria",
+      "Only his RV/TLC ratio is abnormal",
+      "His FEV₁ above 1.5 l excludes high risk",
+      "He is low risk because he is normocapnic"
+    ],
+    "answer": 1,
+    "explanation": "FEV₁ below 50% predicted, RV/TLC above 50% and predicted post-operative FEV₁ below 0.85 l are all high-risk predictors, and FEV₁ below 2 l is associated with up to 40% respiratory failure. Normocapnia is reassuring only in the sense that hypercapnia would suggest he is unlikely to tolerate surgery; no single test predicts outcome."
+  }
+]

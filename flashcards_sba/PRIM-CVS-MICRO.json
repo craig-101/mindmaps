@@ -1,0 +1,20 @@
+[
+{"topic": "Starling equation",
+ "stem": "At the arteriolar end of a skeletal muscle capillary, capillary hydrostatic pressure is 35 mmHg and interstitial hydrostatic pressure is 0 mmHg. Plasma oncotic pressure is 25 mmHg and interstitial oncotic pressure is 5 mmHg. Assume a reflection coefficient of 1.",
+ "lead": "What is the net filtration pressure at this point?",
+ "options": ["5 mmHg", "10 mmHg", "15 mmHg", "35 mmHg", "55 mmHg"],
+ "answer": 2,
+ "explanation": "Net pressure = (Pc − Pi) − σ(πc − πi) = (35 − 0) − 1 × (25 − 5) = 15 mmHg favouring filtration. 10 mmHg results from ignoring interstitial oncotic pressure, and 55 mmHg from adding rather than subtracting the oncotic gradient."},
+{"topic": "Revised Starling principle",
+ "stem": "A trainee explains that fluid filtered at the arteriolar end of systemic capillaries is reabsorbed at the venular end, where hydrostatic pressure has fallen to about 15 mmHg. A consultant points out that this classic description is contradicted by the revised Starling principle.",
+ "lead": "According to the revised principle, how is most filtered fluid returned to the circulation?",
+ "options": ["Via the lymphatic system", "By venular reabsorption driven by plasma oncotic pressure", "By vesicular transport across endothelial cells", "By diffusion back into fenestrated capillaries", "By reabsorption in the renal tubules"],
+ "answer": 0,
+ "explanation": "Because the protein-poor subglycocalyx space keeps the effective oncotic gradient small, there is little reabsorption in most capillaries and the filtrate returns as lymph (about 4–8 L/day). Venular reabsorption is the classic model that the revised principle challenges."},
+{"topic": "Causes of oedema",
+ "stem": "A 45-year-old man with nephrotic syndrome has generalised pitting oedema. His jugular venous pressure is not raised, his heart is structurally normal, and there is no evidence of sepsis or lymphatic obstruction.",
+ "lead": "Which mechanism is mainly responsible for his oedema?",
+ "options": ["Raised capillary hydrostatic pressure", "Increased capillary permeability", "Lymphatic obstruction", "Arteriolar vasoconstriction", "Reduced plasma oncotic pressure"],
+ "answer": 4,
+ "explanation": "Hypoalbuminaemia from renal protein loss lowers plasma oncotic pressure, favouring filtration. Raised hydrostatic pressure is typical of heart failure or fluid overload, and increased permeability of sepsis, burns or anaphylaxis."}
+]

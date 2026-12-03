@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Contraindications",
+  "stem": "A 13-year-old with dilated cardiomyopathy is assessed for heart transplant listing. Cardiac catheterisation shows mean pulmonary artery pressure 34 mmHg and pulmonary capillary wedge pressure 14 mmHg.",
+  "lead": "How should these haemodynamics be interpreted for listing?",
+  "options": [
+   "Transpulmonary gradient 20 mmHg, normal for heart failure",
+   "Transpulmonary gradient 48 mmHg, an absolute contraindication",
+   "Transpulmonary gradient 20 mmHg, above the 15 mmHg threshold and a concern for donor RV failure",
+   "Transpulmonary gradient 14 mmHg, acceptable",
+   "Wedge pressure 14 mmHg excludes pulmonary hypertension"
+  ],
+  "answer": 2,
+  "explanation": "Transpulmonary gradient = mPAP − PCWP = 34 − 14 = 20 mmHg, which exceeds the 15 mmHg threshold (alongside PVR above 480 dyn·s/cm⁵) used as a contraindication, because the unconditioned donor RV may fail against high pulmonary resistance. 48 mmHg adds rather than subtracts the pressures. A normal wedge pressure does not exclude a raised gradient."
+ },
+ {
+  "topic": "Graft function",
+  "stem": "Shortly after release of the aortic cross-clamp during heart transplantation in a 9-year-old, the ECG shows complete heart block with a ventricular rate of 40 beats/min and a low blood pressure.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Atropine 20 µg/kg",
+   "Temporary dual-chamber epicardial pacing",
+   "Isoprenaline alone as definitive treatment",
+   "Plan an immediate permanent pacemaker",
+   "Accept the rate as normal for a denervated heart"
+  ],
+  "answer": 1,
+  "explanation": "Heart block is common after cross-clamp release in the newly transplanted heart and is managed with temporary dual-chamber pacing. The heart is denervated, so atropine, which acts through the vagus, is ineffective. Block often recovers, so a permanent pacemaker is not the immediate step."
+ },
+ {
+  "topic": "Graft function",
+  "stem": "After weaning from bypass following heart transplant in a 14-year-old with a preoperative PVR near the upper acceptable limit, TOE shows a dilated, poorly contracting right ventricle with a well-filled, vigorous left ventricle. CVP is rising.",
+  "lead": "What is the most appropriate intervention?",
+  "options": [
+   "Large fluid bolus to increase RV preload",
+   "Return to bypass and list for retransplantation",
+   "High PEEP to recruit the lungs",
+   "Phenylephrine alone",
+   "Inhaled nitric oxide 20 ppm with milrinone"
+  ],
+  "answer": 4,
+  "explanation": "Raised PVR is a threat to the donor RV, which is protected with inhaled nitric oxide 20 ppm and milrinone to lower pulmonary resistance and support contractility. Fluid worsens RV distension, high PEEP raises RV afterload, and phenylephrine alone does not offload the RV."
+ },
+ {
+  "topic": "Long term",
+  "stem": "A 17-year-old who had a heart transplant 6 years ago presents to a local hospital with breathlessness and fatigue. He denies chest pain. His ECG shows new ischaemic changes and echo shows reduced function.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Acute cellular rejection",
+   "Cytomegalovirus pneumonitis",
+   "Post-transplant lymphoproliferative disorder",
+   "Cardiac allograft vasculopathy",
+   "Tacrolimus toxicity"
+  ],
+  "answer": 3,
+  "explanation": "Cardiac allograft vasculopathy develops after about 3 years and, because the heart is denervated, presents without angina. Acute cellular rejection is an early problem, and antibody-mediated rejection occurs later. The local team should contact the transplant centre."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Normal values",
+  "stem": "Echocardiography in a patient before surgery shows a left ventricular end-diastolic volume of 150 ml and end-systolic volume of 90 ml.",
+  "lead": "What is the ejection fraction?",
+  "options": [
+   "33%",
+   "40%",
+   "60%",
+   "67%",
+   "150%"
+  ],
+  "answer": 1,
+  "explanation": "Stroke volume = EDV − ESV = 150 − 90 = 60 ml, and EF = SV / EDV = 60 / 150 = 40%. Dividing by ESV gives 67%, and dividing ESV by EDV gives 60%, which is the fraction remaining rather than ejected."
+ },
+ {
+  "topic": "Venous (CVP) waveform",
+  "stem": "A patient in recovery has a slow, regular pulse. The CVP trace shows intermittent very large a waves that do not occur with every beat.",
+  "lead": "Which is the most likely cause?",
+  "options": [
+   "Atrial fibrillation",
+   "Severe tricuspid regurgitation",
+   "Complete heart block",
+   "Constrictive pericarditis",
+   "Hypovolaemia"
+  ],
+  "answer": 2,
+  "explanation": "Cannon a waves occur when the atrium contracts against a closed tricuspid valve; in complete heart block this happens intermittently as atria and ventricles beat independently. AF abolishes the a wave, and tricuspid regurgitation produces large v waves."
+ },
+ {
+  "topic": "Tachycardia",
+  "stem": "A patient with severe aortic stenosis and a stiff, hypertrophied left ventricle develops atrial fibrillation with a ventricular rate of 140 beats/min during anaesthesia and becomes hypotensive.",
+  "lead": "Which mechanism best explains the hypotension?",
+  "options": [
+   "Loss of the atrial kick and a shortened diastolic filling time",
+   "Increased afterload from aortic stenosis worsening acutely",
+   "Reduced contractility from the volatile agent",
+   "Shortening of systole more than diastole",
+   "Increased venous return overfilling the ventricle"
+  ],
+  "answer": 0,
+  "explanation": "Tachycardia shortens diastole more than systole, reducing filling and coronary perfusion time, and AF removes the atrial contribution to filling, which matters most in a stiff ventricle such as in AS or HCM. Aortic stenosis is a fixed obstruction that does not acutely worsen."
+ },
+ {
+  "topic": "Pressure–volume loop",
+  "stem": "A patient's LV pressure–volume loop is recorded before and after an infusion of a pure vasoconstrictor. With contractility and end-diastolic volume unchanged, the new loop is taller and narrower.",
+  "lead": "Which change explains the new loop?",
+  "options": [
+   "Increased preload",
+   "Increased contractility",
+   "Reduced ventricular compliance",
+   "Increased afterload",
+   "Reduced heart rate"
+  ],
+  "answer": 3,
+  "explanation": "Raised afterload means higher pressure is needed to eject and ejection ends at a larger end-systolic volume, giving a taller, narrower loop. Increased preload widens the loop, contractility is the ESPVR slope, and compliance is shown by the EDPVR."
+ }
+]

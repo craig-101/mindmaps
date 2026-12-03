@@ -1,0 +1,20 @@
+[
+{"topic": "Pharmacogenetics",
+ "stem": "A 25-year-old man has suxamethonium for a short procedure. Two hours later he remains paralysed with no twitches on train-of-four, although he is sedated and stable. His mother had a similar problem after an operation many years ago.",
+ "lead": "Which test is most useful to confirm the likely cause?",
+ "options": ["RYR1 genetic testing", "Dibucaine number with plasma cholinesterase activity", "G6PD assay", "Urinary porphobilinogen", "CYP2D6 genotyping"],
+ "answer": 1,
+ "explanation": "Prolonged suxamethonium apnoea suggests an inherited plasma cholinesterase variant, identified by measuring cholinesterase activity and the dibucaine number. RYR1 relates to malignant hyperthermia, and CYP2D6 to codeine metabolism."},
+{"topic": "Extrahepatic metabolism",
+ "stem": "A 70-year-old woman with both end-stage renal failure and severe hepatic impairment needs a general anaesthetic with neuromuscular blockade. You want a non-depolarising relaxant whose elimination does not depend on liver or kidney function.",
+ "lead": "Which drug is the most appropriate choice?",
+ "options": ["Rocuronium", "Vecuronium", "Pancuronium", "Cisatracurium", "Mivacurium"],
+ "answer": 3,
+ "explanation": "Cisatracurium (like atracurium) undergoes Hofmann degradation, which depends on pH and temperature rather than organ function. Rocuronium, vecuronium and pancuronium rely on hepatic and renal elimination, and mivacurium depends on plasma cholinesterase."},
+{"topic": "Enzyme induction",
+ "stem": "A 45-year-old man on long-term warfarin with a stable INR is started on rifampicin for tuberculosis. Two weeks later, at preoperative assessment, his INR has fallen to 1.3 on the same warfarin dose.",
+ "lead": "Which mechanism best explains the fall in INR?",
+ "options": ["Rifampicin displacing warfarin from albumin", "Rifampicin inhibiting CYP3A4", "Rifampicin inducing hepatic cytochrome P450 enzymes", "Rifampicin reducing vitamin K absorption", "Rifampicin acting as a prodrug for vitamin K"],
+ "answer": 2,
+ "explanation": "Rifampicin is a potent enzyme inducer, increasing warfarin metabolism and reducing its effect. Enzyme inhibitors such as clarithromycin or amiodarone have the opposite effect, and protein binding displacement would transiently increase, not decrease, the anticoagulant effect."}
+]

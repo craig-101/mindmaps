@@ -1,0 +1,30 @@
+[
+{"topic": "Complications",
+ "stem": "A 66-year-old man is on day 5 after an Ivor Lewis oesophagectomy. He was in sinus rhythm until this morning, when he developed new atrial fibrillation at 140/min and a temperature of 38.2 °C. His epidural is working well.",
+ "lead": "What is the most important diagnosis to exclude?",
+ "options": ["Anastomotic leak", "Epidural abscess", "Pulmonary embolism", "Hypokalaemia", "Thyrotoxicosis"],
+ "answer": 0,
+ "explanation": "Anastomotic leaks occur on days 3–7 and about half are not clinically obvious; new AF or fever after day 3 should prompt a search for a leak. Electrolyte disturbance and other causes of AF should be corrected, but missing a leak is the most dangerous error."
+},
+{"topic": "Functional assessment",
+ "stem": "A 64-year-old man with a lower oesophageal adenocarcinoma has completed neoadjuvant chemotherapy and is being assessed for transthoracic oesophagectomy. Cardiopulmonary exercise testing shows an anaerobic threshold of 9 ml/kg/min with desaturation on exercise.",
+ "lead": "What is the most appropriate interpretation?",
+ "options": ["Low risk; standard ward care post-op", "Average risk; no change to planning", "Test invalid after chemotherapy", "High risk; plan for critical care post-op", "Surgery is absolutely contraindicated"],
+ "answer": 3,
+ "explanation": "An anaerobic threshold below 11 ml/kg/min indicates high risk, as does desaturation on exercise, so post-operative critical care should be planned. CPET informs risk discussion and the level of care rather than being an absolute contraindication."
+},
+{"topic": "Circulation",
+ "stem": "During the abdominal phase of an oesophagectomy, a 70-year-old woman's urine output falls. Her CVP is 6 mmHg. A 200 ml colloid challenge raises the CVP to 15 mmHg, and it remains at 15 mmHg 10 minutes later.",
+ "lead": "What is the most appropriate interpretation?",
+ "options": ["She is still hypovolaemic; repeat the challenge", "She is adequately filled; further fluid is unlikely to help", "The CVP rise is transient; give more fluid", "She needs a larger crystalloid bolus", "She is in left ventricular failure and needs diuresis"],
+ "answer": 1,
+ "explanation": "A sustained CVP rise of more than 7 mmHg above baseline after a 100–200 ml colloid challenge indicates the circulation is full. A small or transient rise would indicate a need for more fluid."
+},
+{"topic": "Analgesia",
+ "stem": "A 60-year-old man with COPD is listed for an Ivor Lewis oesophagectomy with right thoracotomy and laparotomy. Respiratory complications are the commonest cause of morbidity after this operation.",
+ "lead": "Which analgesic technique is most appropriate?",
+ "options": ["Intravenous morphine PCA", "Intercostal blocks at the end of surgery", "Thoracic epidural analgesia", "Regular NSAIDs and paracetamol", "Intramuscular morphine as required"],
+ "answer": 2,
+ "explanation": "Thoracic epidural is the preferred technique and is superior to IV PCA; analgesia must allow coughing and mobilisation to reduce the 25% respiratory complication rate. Intercostal blocks and simple analgesics alone are inadequate for combined thoracotomy and laparotomy."
+}
+]

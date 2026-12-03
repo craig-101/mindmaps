@@ -1,0 +1,20 @@
+[
+  {"topic": "Choosing drug & dose",
+   "stem": "A 40-year-old man is having a day-case knee arthroscopy under spinal anaesthesia. The surgeon expects the operation to take 30 minutes, but positioning, preparation and draping usually take a further 25 minutes. A block to T10 is adequate.",
+   "lead": "Which intrathecal drug and dose is most appropriate?",
+   "options": ["Plain 2-chloroprocaine 1%, 40 mg", "Hyperbaric prilocaine 2%, 15 mg in the sitting position", "Hyperbaric prilocaine 2%, 50 mg", "Lidocaine 2%", "Low-dose hyperbaric bupivacaine"],
+   "answer": 2,
+   "explanation": "Surgical preparation time must be included in the expected duration, giving about 55 minutes; for blocks up to T10 lasting up to 90 minutes, prilocaine 40–60 mg is appropriate. Chloroprocaine 40–50 mg suits procedures of 40 minutes or less, prilocaine 10–20 mg sitting gives only a saddle block, lidocaine causes transient neurological symptoms in about 1 in 7, and low-dose bupivacaine risks block failure or delayed discharge."},
+  {"topic": "Recommended agents",
+   "stem": "A 25-year-old man with sickle cell disease is listed for a day-case arthroscopic knee procedure expected to last 30 minutes in total, including preparation. He would prefer to stay awake under a spinal anaesthetic.",
+   "lead": "Which intrathecal agent is most appropriate?",
+   "options": ["Plain 2-chloroprocaine 1%", "Hyperbaric prilocaine 2%", "Lidocaine 2%", "Mepivacaine", "Plain ropivacaine"],
+   "answer": 0,
+   "explanation": "Chloroprocaine 40–50 mg is suitable for surgery of 40 minutes or less and is metabolised by plasma cholinesterase. Prilocaine would otherwise be a good choice but should be used with caution in sickle cell disease because of the risk of methaemoglobinaemia. Lidocaine and mepivacaine cause transient neurological symptoms, and ropivacaine is unlicensed and long acting."},
+  {"topic": "Complications",
+   "stem": "A 70-year-old man is having a day-case inguinal hernia repair under spinal anaesthesia. He has mild prostatic symptoms and is keen to go home the same day. You want to minimise the risk of postoperative urinary retention.",
+   "lead": "Which intraoperative measure is most appropriate?",
+   "options": ["Give 1500 ml of intravenous crystalloid", "Add intrathecal fentanyl", "Use hyperbaric bupivacaine rather than prilocaine", "Use prilocaine and limit intravenous fluid to 500 ml or less", "Use a 22 G cutting needle"],
+   "answer": 3,
+   "explanation": "Voiding requires the block to recede below S3; retention is less common with prilocaine than bupivacaine, and limiting intravenous fluid to 500 ml or less reduces the risk. Intrathecal opioids increase urinary retention, and needle type affects post-dural puncture headache (a 25–27 G pencil-point needle is preferred), not retention."}
+]

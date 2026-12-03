@@ -1,0 +1,20 @@
+[
+{"topic": "Limits with VL",
+ "stem": "A trainee uses a hyperangulated videolaryngoscope for an elective intubation. The screen shows a full view of the vocal cords, but despite a stylet the tube repeatedly impinges on the anterior tracheal wall and several attempts are needed. The trainee documents 'Cormack–Lehane grade 1'.",
+ "lead": "Which is the most important problem with this documentation?",
+ "options": ["The view should have been recorded as grade 2b", "CL grade with VL does not reflect the ease of tube passage", "CL grade is valid only in children", "CL grading has excellent inter-rater reliability so should be kept", "The device name is irrelevant to future anaesthetists"],
+ "answer": 1,
+ "explanation": "Because the camera angle of a videolaryngoscope is 50–60°, a good view does not guarantee easy intubation ('good view, cannot intubate'), so routine VL has decoupled CL grade from ease of intubation. CL grading also varies with device and camera position and has poor inter-rater reliability. VL grading should focus on tube passage and record the device, blade, attempts and adjuncts."},
+{"topic": "Fremantle score",
+ "stem": "Using a McGrath MAC, an anaesthetist obtains a full view of the glottis but needs a bougie and external laryngeal manipulation to pass the tube successfully.",
+ "lead": "Which Fremantle score best documents this intubation?",
+ "options": ["F1 McGrath MAC", "P2 McGrath MAC", "F3 McGrath MAC", "F2 McGrath MAC", "N2 McGrath MAC"],
+ "answer": 3,
+ "explanation": "The Fremantle score records view (F full, P partial, N none), ease (1 easy, 2 modified, 3 unachievable) and device. A full view with a modified technique (bougie and manipulation) is F2, followed by the device name. F1 would imply easy passage, and F3 would mean intubation was unachievable."},
+{"topic": "PeDiAC and IDS",
+ "stem": "A 4-year-old is intubated with a videolaryngoscope. The PeDiAC score is calculated at 3 after a difficult intubation. The anaesthetist is completing the anaesthetic record.",
+ "lead": "What is the most appropriate action?",
+ "options": ["No action, as a score of 3 is within normal limits", "Recalculate using the Intubation Difficulty Scale", "Record the score and issue a difficult airway alert", "Replace the score with a Cormack–Lehane grade", "Record only the glottic view"],
+ "answer": 2,
+ "explanation": "A PeDiAC score of 2 or more indicates difficult videolaryngoscopic intubation in children, and a difficult airway alert should be issued. The Intubation Difficulty Scale was built for direct laryngoscopy and should be avoided with VL. In children, glottic view is only a minor factor in difficulty, so recording view alone is inadequate."}
+]

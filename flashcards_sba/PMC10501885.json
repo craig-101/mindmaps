@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "At discharge",
+  "stem": "A 54-year-old woman is ready for discharge on day 2 after laparoscopic cholecystectomy. In hospital she has needed regular paracetamol, ibuprofen and two to three doses of immediate-release oral morphine daily. She has no previous opioid use. The surgical team asks for advice on her discharge analgesia.",
+  "lead": "Which discharge prescription is most appropriate?",
+  "options": [
+   "Co-codamol 30/500 mg as required, 100 tablets with one repeat",
+   "Oral morphine solution as required for 4 weeks with paracetamol",
+   "Regular paracetamol and ibuprofen with a small pack of immediate-release opioid for under 7 days and no repeats",
+   "Modified-release oxycodone twice daily for 14 days with paracetamol",
+   "Tramadol modified-release once daily for 2 weeks with ibuprofen"
+  ],
+  "answer": 2,
+  "explanation": "Stewardship discharge principles are regular paracetamol ± NSAID with an immediate-release opioid for less than 7 days in a small pack without repeats. Modified-release, compound and liquid opioids should be avoided, and large packs with repeats are a driver of persistent postoperative opioid use."
+ },
+ {
+  "topic": "On the ward",
+  "stem": "A 78-year-old man is on the ward after a total knee replacement and receives oral immediate-release opioid as required. The nurse notes he is drowsy and difficult to keep awake during conversation. His respiratory rate is 12 breaths min⁻¹ and SpO₂ 95% on 2 L min⁻¹ oxygen.",
+  "lead": "Which observation is the most useful early warning of opioid-induced ventilatory impairment in this patient?",
+  "options": [
+   "Pain score at rest",
+   "Oxygen saturation",
+   "Sedation score",
+   "Respiratory rate",
+   "Pupil size"
+  ],
+  "answer": 2,
+  "explanation": "Sedation precedes opioid-induced ventilatory impairment, so regular sedation scoring (for example the Australian sedation score) is the key ward monitor. Respiratory rate and saturations can remain reassuring until late, particularly with supplemental oxygen, and pain scores do not detect OIVI."
+ },
+ {
+  "topic": "Drivers of persistent use",
+  "stem": "An audit of a surgical unit finds a high rate of patients still taking opioids more than 90 days after surgery. The unit wishes to change one prescribing practice that most directly targets the main modifiable drivers of persistent postoperative opioid use.",
+  "lead": "Which change is most likely to reduce persistent postoperative opioid use?",
+  "options": [
+   "Switching all discharge opioids from morphine to oxycodone",
+   "Delaying the first postoperative opioid dose until day 1",
+   "Prescribing gabapentin routinely on discharge instead of opioids",
+   "Using opioid-free anaesthesia for all major cases",
+   "Limiting the dose and duration of the first opioid prescription and avoiding repeats and modified-release preparations"
+  ],
+  "answer": 4,
+  "explanation": "The dose and duration of the first prescription, repeat prescriptions and modified-release opioids are the main prescribing drivers of persistent use. Oxycodone is particularly 'likeable' with abuse risk, opioid-free anaesthesia has no proven benefit and may cause rebound pain, and gabapentinoids should be avoided."
+ },
+ {
+  "topic": "Special groups",
+  "stem": "A 31-year-old woman is breastfeeding her 2-week-old baby and is listed for an elective laparoscopic procedure. She asks which oral analgesics are safe for discharge, as her GP previously gave her codeine.",
+  "lead": "What is the main reason to avoid codeine in this patient?",
+  "options": [
+   "It has a ceiling effect that makes it ineffective after surgery",
+   "Ultra-rapid metabolisers can generate excess morphine, putting the infant at risk",
+   "It causes uterine atony in the postpartum period",
+   "It accumulates in breast milk only when combined with paracetamol",
+   "It inhibits lactation by suppressing prolactin"
+  ],
+  "answer": 1,
+  "explanation": "Codeine is a prodrug; in ultra-rapid metabolisers it is converted to high concentrations of morphine, which can reach the breastfed infant. This is why codeine is avoided in lactation and prodrug opioids are avoided generally at discharge. The other options are not the basis for the recommendation."
+ }
+]

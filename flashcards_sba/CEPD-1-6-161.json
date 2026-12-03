@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Open eye injury",
+  "stem": "A 24-year-old man needs urgent repair of a penetrating eye injury. He ate a large meal an hour before the injury and a rapid sequence induction is planned. His airway assessment is reassuring.",
+  "lead": "Which neuromuscular blocking drug is most appropriate for intubation?",
+  "options": [
+   "Suxamethonium",
+   "Rocuronium",
+   "Atracurium",
+   "Mivacurium",
+   "Suxamethonium after a precurarising dose"
+  ],
+  "answer": 1,
+  "explanation": "Rocuronium 0.9 mg/kg gives rapid intubating conditions without raising intra-ocular pressure, balancing the risk to the eye against aspiration; its drawback is a long block if intubation fails. Suxamethonium, with or without precurarisation, raises IOP by 8–10 mmHg for 5–10 minutes and may worsen an open eye injury. Atracurium and mivacurium have too slow an onset for a rapid sequence induction."
+ },
+ {
+  "topic": "Cholinergic drops",
+  "stem": "A 66-year-old man with long-standing glaucoma has electroconvulsive therapy under general anaesthesia with propofol and suxamethonium. Spontaneous breathing does not return for over 30 minutes, although his routine bloods are normal.",
+  "lead": "Which eye drop is most likely to be responsible?",
+  "options": [
+   "Timolol",
+   "Betaxolol",
+   "Brimonidine",
+   "Pilocarpine",
+   "Ecothiopate"
+  ],
+  "answer": 4,
+  "explanation": "Ecothiopate is an anticholinesterase that depletes plasma cholinesterase and prolongs the action of suxamethonium and mivacurium; it should be stopped 3–4 weeks before suxamethonium is used. Pilocarpine is a cholinergic agonist without this effect, and the β-blockers and brimonidine do not affect suxamethonium metabolism."
+ },
+ {
+  "topic": "Topical β-blockers",
+  "stem": "A 70-year-old woman with asthma is having cataract surgery. Shortly after eye drops are instilled in the anaesthetic room she becomes wheezy, and her heart rate falls from 72 to 45 beats/min.",
+  "lead": "Which eye drop is most likely to be responsible?",
+  "options": [
+   "Timolol",
+   "Cyclopentolate",
+   "Phenylephrine",
+   "Tropicamide",
+   "Chloramphenicol"
+  ],
+  "answer": 0,
+  "explanation": "Topical β-blockers such as timolol are absorbed systemically and can cause bronchospasm, bradycardia and heart failure, so they should be avoided in asthma and heart block. Cyclopentolate and tropicamide are anticholinergic and cause tachycardia, and phenylephrine causes hypertension and arrhythmias."
+ },
+ {
+  "topic": "Anticholinergic drops",
+  "stem": "A 4-year-old boy is admitted for squint surgery. Shortly after mydriatic drops are instilled on the ward he becomes flushed, tachycardic, agitated and is hallucinating.",
+  "lead": "Which eye drop is the most likely cause?",
+  "options": [
+   "Timolol",
+   "Pilocarpine",
+   "Phenylephrine",
+   "Cyclopentolate",
+   "Betaxolol"
+  ],
+  "answer": 3,
+  "explanation": "Anticholinergic drops such as cyclopentolate can cause tachycardia, flushing and confusion, with psychosis described particularly with cyclopentolate; children are most at risk. Pilocarpine and β-blockers cause bradycardia, and phenylephrine mainly causes hypertension and arrhythmias."
+ }
+]

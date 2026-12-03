@@ -1,0 +1,20 @@
+[
+  {"topic": "Natural or unnatural?",
+   "stem": "A 78-year-old man with metastatic bowel cancer is admitted to ICU with an anastomotic leak after an emergency laparotomy and dies 5 days later of multiorgan failure. The surgery went as planned, there were no errors, and the leak was a recognised and expected risk discussed with the family. The cause of death is clear.",
+   "lead": "What is the most appropriate course of action for death certification?",
+   "options": ["The attending practitioner proposes the cause of death and the medical examiner scrutinises it without coroner referral", "Refer to the coroner, because all deaths within 30 days of surgery must be referred", "Refer to the coroner, because any surgical complication makes a death unnatural", "Delay certification until a postmortem confirms the cause", "Refer to the coroner, because death occurred in ICU"],
+   "answer": 0,
+   "explanation": "There is no set postoperative time window for referral. A recognised, expected complication without error, in a patient whose underlying disease caused the need for treatment, can be a natural death, so the attending practitioner proposes the cause and the ME scrutinises it. Referral is needed if a complication was unexpected or arose from an error, or if the cause is unknown."},
+  {"topic": "Organ donation",
+   "stem": "A 45-year-old woman in ICU after a traumatic brain injury from an assault is being considered for donation after circulatory death. Her death will need to be referred to the coroner.",
+   "lead": "What is the most appropriate step before withdrawal of treatment?",
+   "options": ["Ask the medical examiner to authorise donation", "Proceed with donation, because consent from the family is all that is required", "Discuss with the coroner before withdrawal, as the coroner may need to object to removal of some organs", "Wait until after death to contact the coroner", "Ask the medical examiner to complete a full record review before death"],
+   "answer": 2,
+   "explanation": "This is a violent, unnatural death, so the coroner is involved and may object if organs are needed for the investigation. For DCD the coroner should be contacted before withdrawal of treatment. Neither the ME nor the coroner authorises donation, which requires consent, and the ME can give only an early opinion before death, with record review after death."},
+  {"topic": "Attending practitioner (AP) duties",
+   "stem": "A consultant anaesthetist is asked to complete the MCCD for a patient who died on the ward. She last saw the patient 6 weeks ago at a preoperative assessment and is not completely certain of the exact cause of death, although she has a reasonable view based on the notes.",
+   "lead": "Which statement best describes her position?",
+   "options": ["She cannot certify because she did not see the patient in the last 28 days", "She must wait for complete certainty before proposing a cause", "She should refer to the coroner because she is not certain", "She can propose the cause of death to the best of her knowledge and belief for ME scrutiny", "Only the ME can write the certificate"],
+   "answer": 3,
+   "explanation": "The 28-day rule has been abolished, so any prior care qualifies, and the attending practitioner proposes causes 'to the best of knowledge and belief' without needing certainty. The ME then scrutinises and agrees the certificate. Coroner referral is triggered by suspicion of an unnatural death or an unknown cause, not by lack of absolute certainty."}
+]

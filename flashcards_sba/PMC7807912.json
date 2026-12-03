@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Airway & breathing",
+  "stem": "A ventilated patient is to be transferred to a regional centre, a journey expected to take 60 minutes. He is ventilated on FiO₂ 1.0 with a minute volume of 6 L/min, and the transport ventilator consumes 1 L/min of oxygen to drive itself.",
+  "lead": "What is the minimum quantity of oxygen that should be taken?",
+  "options": [
+   "360 L",
+   "420 L",
+   "720 L",
+   "840 L",
+   "1680 L"
+  ],
+  "answer": 3,
+  "explanation": "Oxygen required = 2 × (patient use + ventilator use) × time = 2 × (6 + 1) × 60 = 840 L. 420 L is the calculated need without the safety doubling, 720 L forgets the ventilator's driving gas and 360 L makes both errors. Taking double allows for delays and equipment problems."
+ },
+ {
+  "topic": "Airway & breathing",
+  "stem": "A 35-year-old man with a traumatic brain injury and rib fractures is intubated and ventilated for transfer to the neurosurgical centre. His chest radiograph shows a small left pneumothorax. He is currently stable with SpO₂ 97%.",
+  "lead": "What is the most appropriate management of the pneumothorax before transfer?",
+  "options": [
+   "Observe and decompress only if he deteriorates in transit",
+   "Insert a chest drain before departure",
+   "Repeat the chest radiograph on arrival",
+   "Increase PEEP to splint the lung",
+   "Transfer with a needle and cannula ready"
+  ],
+  "answer": 1,
+  "explanation": "A pneumothorax in a ventilated patient may tension in transit, where space, light and help are limited, so it should be drained before leaving. Planning to decompress en route ignores the principle of anticipating deterioration and stabilising before departure. Higher PEEP may worsen the pneumothorax."
+ },
+ {
+  "topic": "Who and when",
+  "stem": "At 02:00 the ICU is full and a new patient needs a bed. The consultant must choose one of the current patients for a capacity transfer to a neighbouring ICU.",
+  "lead": "Which approach is most appropriate?",
+  "options": [
+   "Transfer the most stable patient, ideally in daytime",
+   "Transfer the newest admission immediately",
+   "Transfer the sickest patient to a larger unit",
+   "Transfer whoever has the shortest journey time",
+   "Transfer the patient on the most organ support"
+  ],
+  "answer": 0,
+  "explanation": "Capacity (non-clinical) transfers should involve the most stable patient and be done in daytime, because transfer carries real risk and gives that patient no clinical benefit. Moving the sickest patients maximises the chance of adverse events, which are frequent and often preventable."
+ },
+ {
+  "topic": "Kit & handover",
+  "stem": "A trainee is preparing to transfer an intubated patient by road to another hospital. The available transport monitor shows ECG, SpO₂, invasive arterial pressure and NIBP, but the capnography module is missing.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Proceed and rely on SpO₂ and chest movement",
+   "Proceed and check an arterial gas on arrival",
+   "Delay until end-tidal CO₂ monitoring is available",
+   "Proceed with a self-inflating bag instead of the ventilator",
+   "Proceed but record vital signs every 5 minutes"
+  ],
+  "answer": 2,
+  "explanation": "End-tidal CO₂ monitoring is mandatory for intubated patients in transfer, detecting displacement and allowing control of ventilation. SpO₂ falls late after tube displacement, and frequent recording does not replace the missing monitor. Missing or unfamiliar kit is a recognised preventable cause of transfer incidents."
+ }
+]

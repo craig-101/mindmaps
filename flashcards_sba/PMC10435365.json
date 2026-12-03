@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Ventricular action potential",
+    "stem": "During cardiopulmonary bypass, cold cardioplegia containing a high potassium concentration is delivered to the aortic root. The heart stops in diastole and the membrane potential of ventricular myocytes rises to about −50 mV.",
+    "lead": "Which mechanism best explains the diastolic arrest?",
+    "options": [
+      "Opening of the transient outward K⁺ channel (Ito)",
+      "Inhibition of the Na⁺/K⁺-ATPase",
+      "Blockade of L-type calcium channels",
+      "Activation of the funny current (If)",
+      "Inactivation of fast Nav1.5 sodium channels"
+    ],
+    "answer": 4,
+    "explanation": "Cardioplegia with K⁺ 16–20 mM depolarises the membrane to about −50 mV, which inactivates Nav1.5 so phase 0 cannot occur, arresting the heart in diastole. L-type channel blockade affects the plateau and pacemaker upstroke but is not the mechanism of potassium cardioplegia."
+  },
+  {
+    "topic": "Excitation–contraction coupling",
+    "stem": "A patient with cardiogenic shock is started on dobutamine. Echocardiography shows improved contraction and faster ventricular relaxation.",
+    "lead": "Which mechanism is mainly responsible for the improved relaxation (lusitropy)?",
+    "options": [
+      "PKA phosphorylation of phospholamban, relieving inhibition of SERCA2a",
+      "Dephosphorylation of cardiac myosin-binding protein C",
+      "Reduced Na⁺/Ca²⁺ exchanger activity",
+      "Increased Ca²⁺ binding to troponin C",
+      "Increased RyR2 calcium release"
+    ],
+    "answer": 0,
+    "explanation": "β-adrenergic stimulation raises cAMP and activates PKA, which phosphorylates phospholamban; this relieves its inhibition of SERCA2a, speeding Ca²⁺ re-uptake into the SR, the main lusitropic mechanism. Increased RyR2 release and troponin C binding drive contraction, not relaxation, and dephosphorylated cMyBP-C acts as a brake."
+  },
+  {
+    "topic": "Resting membrane potential",
+    "stem": "A patient with acute kidney injury has a serum potassium of 7.0 mmol/l. Her ventricular myocyte resting membrane potential is less negative than normal.",
+    "lead": "Which principle best explains this change?",
+    "options": [
+      "Resting permeability is highest to Na⁺, so the membrane follows the Na⁺ gradient",
+      "K⁺ dominates resting permeability, so a smaller K⁺ gradient depolarises the membrane",
+      "Ca²⁺ influx through L-type channels sets the resting potential",
+      "Raised extracellular K⁺ inhibits the Na⁺/K⁺-ATPase directly",
+      "Cl⁻ is the main determinant of the resting potential"
+    ],
+    "answer": 1,
+    "explanation": "The resting membrane potential (about −90 mV) is dominated by K⁺, which has the highest resting permeability, as described by the Nernst and Goldman–Hodgkin–Katz equations. Raising extracellular K⁺ reduces the gradient and makes the resting potential less negative."
+  },
+  {
+    "topic": "Metabolism",
+    "stem": "A 65-year-old man with chronic heart failure is studied with myocardial metabolic imaging. Compared with a healthy heart, his myocardium shows increased glucose uptake and reduced fatty acid oxidation.",
+    "lead": "Which is the best explanation for this finding?",
+    "options": [
+      "Increased CD36-mediated fatty acid transport",
+      "Reduced myocardial oxygen extraction",
+      "A reversion to a fetal metabolic pattern in the failing heart",
+      "Normal ageing of the myocardium",
+      "Insulin resistance preventing fatty acid uptake"
+    ],
+    "answer": 2,
+    "explanation": "The healthy heart uses mainly fatty acids (taken up via CD36), but the failing heart shifts to glucose in a fetal pattern, with mitochondrial dysfunction as disease progresses. This metabolic remodelling is an emerging therapeutic target, for example with GIK or metabolic modulators."
+  }
+]

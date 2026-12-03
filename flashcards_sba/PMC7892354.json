@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Heparins",
+  "stem": "A 66-year-old woman is listed for elective knee replacement. She takes treatment-dose low molecular weight heparin for a recent DVT, and her last dose was given 14 h ago. A spinal anaesthetic is planned.",
+  "lead": "What is the earliest appropriate time to perform the spinal?",
+  "options": [
+   "Now, as 12 h has passed since the last dose",
+   "4 h from now",
+   "6 h from now",
+   "10 h from now",
+   "36 h from now"
+  ],
+  "answer": 3,
+  "explanation": "Treatment-dose LMWH requires 24 h before central neuraxial block, so with 14 h elapsed she must wait a further 10 h. The 12 h interval applies only to prophylactic doses, and 4 h applies to low-dose subcutaneous unfractionated heparin."
+ },
+ {
+  "topic": "Hip fracture (AoA)",
+  "stem": "An 88-year-old woman on warfarin for atrial fibrillation presents with a fractured neck of femur. After vitamin K, her INR on the morning of surgery is 1.6. She has no contraindication to general anaesthesia.",
+  "lead": "What is the most appropriate anaesthetic plan?",
+  "options": [
+   "Spinal anaesthesia, as INR is below 1.8",
+   "General anaesthesia, as INR exceeds the spinal threshold",
+   "Delay surgery until INR is 1.0",
+   "Give FFP and then perform a spinal",
+   "Epidural anaesthesia, as it is safer than spinal"
+  ],
+  "answer": 1,
+  "explanation": "AoA hip fracture guidance allows surgery at INR ≤1.8 but spinal only at INR ≤1.5, so general anaesthesia is appropriate. FFP is not recommended for warfarin reversal (PCC or vitamin K is used), and epidural carries more haematoma risk than single-shot spinal."
+ },
+ {
+  "topic": "AoA block risk hierarchy",
+  "stem": "A 79-year-old man on therapeutic apixaban, last taken 8 h ago, has a fractured neck of femur. He is in severe pain in the emergency department and needs regional analgesia before surgery.",
+  "lead": "Which block is most appropriate?",
+  "options": [
+   "Fascia iliaca block",
+   "Lumbar plexus block",
+   "Paravertebral block",
+   "Epidural catheter",
+   "Single-shot spinal"
+  ],
+  "answer": 0,
+  "explanation": "Fascia iliaca block is relatively low risk in the AoA hierarchy because it is superficial and compressible. Lumbar plexus and paravertebral blocks are in the highest-risk group and are managed like central blocks, and neuraxial techniques require a longer interval after a xaban."
+ },
+ {
+  "topic": "Catheters & restarting",
+  "stem": "A patient has a lumbar epidural catheter after major abdominal surgery and is being restarted on warfarin. The team plans to remove the catheter. Today's INR is 1.7.",
+  "lead": "What is the most appropriate action regarding the catheter?",
+  "options": [
+   "Remove now and start neurological observations for 24 h",
+   "Remove now, with no further monitoring needed",
+   "Give a loading dose of warfarin and then remove",
+   "Leave the catheter in until the INR is below 1.5",
+   "Remove after giving FFP to normalise the INR"
+  ],
+  "answer": 3,
+  "explanation": "With warfarin the catheter should be removed only when INR is below 1.5, followed by 24 h of neurological observations. FFP is not recommended for warfarin reversal, and further warfarin would raise the INR further."
+ }
+]

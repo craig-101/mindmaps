@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Hypertensive emergency",
+  "stem": "A 32-year-old at 34 weeks with pre-eclampsia has a BP of 168/114 mmHg sustained for 20 minutes. She is asthmatic and has no intravenous access yet. A magnesium infusion has not been started.",
+  "lead": "What is the most appropriate initial antihypertensive?",
+  "options": [
+   "Intravenous labetalol 20 mg",
+   "Oral methyldopa",
+   "Intravenous hydralazine 5–10 mg",
+   "Oral atenolol",
+   "Oral immediate-release nifedipine 10 mg"
+  ],
+  "answer": 4,
+  "explanation": "Labetalol, hydralazine and immediate-release oral nifedipine are suitable for hypertensive emergencies. With asthma (avoid labetalol) and no IV access, oral nifedipine 10 mg is the best choice; it is not given with magnesium, which has not been started. Methyldopa is too slow and atenolol should be avoided."
+ },
+ {
+  "topic": "Neuraxial",
+  "stem": "A woman with severe pre-eclampsia and HELLP syndrome requests labour epidural analgesia. Her platelet count 8 hours ago was 110 × 10⁹/L, and her ALT is rising.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Check a repeat platelet count before siting it",
+   "Site the epidural now, as platelets are above 70",
+   "Offer remifentanil PCA as the only option",
+   "Wait until after delivery",
+   "Give a platelet transfusion first"
+  ],
+  "answer": 0,
+  "explanation": "A platelet count within 6 hours is needed before neuraxial block in severe pre-eclampsia, and sooner in HELLP because platelets can fall quickly. An 8-hour-old count is too old. Haematoma risk is under 0.2% with platelets above 70, so a fresh count may well allow the epidural; remifentanil PCA is for when neuraxial is contraindicated."
+ },
+ {
+  "topic": "Prevention",
+  "stem": "A 41-year-old primiparous woman with a BMI of 26 attends booking at 10 weeks. She has no medical history.",
+  "lead": "What is the most appropriate preventive advice?",
+  "options": [
+   "No intervention, as she has no strong risk factors",
+   "Aspirin 75–150 mg daily from 12 weeks",
+   "High-dose folic acid",
+   "Calcium supplements only",
+   "Start labetalol from 20 weeks"
+  ],
+  "answer": 1,
+  "explanation": "Primiparity and age ≥40 are two moderate risk factors, which is enough to recommend aspirin 75–150 mg from 12 weeks (ASPRE reduced pre-eclampsia from 4.3% to 1.6%). High-dose folic acid doesn't help, calcium is only for low dietary intake, and antihypertensives are not used for prevention."
+ },
+ {
+  "topic": "GA & delivery timing",
+  "stem": "A woman with severe pre-eclampsia on magnesium sulphate needs a category 1 caesarean section under general anaesthesia. Her BP is 165/105 mmHg.",
+  "lead": "Which induction plan best reduces her main anaesthetic risk?",
+  "options": [
+   "Thiopental and suxamethonium only",
+   "Reduce the rocuronium dose to 0.3 mg/kg",
+   "Add remifentanil 1 µg/kg to obtund the pressor response",
+   "Use a 7.5 mm tube to ease intubation",
+   "Give ergometrine after delivery to reduce bleeding"
+  ],
+  "answer": 2,
+  "explanation": "The main risk is haemorrhagic stroke from the pressor response to laryngoscopy; alfentanil 25 µg/kg or remifentanil 1 µg/kg obtunds it, aiming for MAP <110. Rocuronium 1.2 mg/kg with sugammadex available is used, a smaller tube (5.5–6.5 mm) suits airway oedema, and ergometrine should be avoided."
+ }
+]

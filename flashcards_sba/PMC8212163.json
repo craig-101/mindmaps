@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Septic / distributive",
+  "stem": "A 64-year-old man with faecal peritonitis has had adequate fluid resuscitation and source control. He remains hypotensive with MAP 58 mmHg on noradrenaline 0.6 µg/kg/min. Echocardiography shows a hyperdynamic left ventricle and no RV dysfunction.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Switch noradrenaline to dopamine",
+   "Add dobutamine",
+   "Add vasopressin",
+   "Replace noradrenaline with phenylephrine",
+   "Give further fluid boluses of 4 ml/kg until MAP is 65 mmHg"
+  ],
+  "answer": 2,
+  "explanation": "Refractory vasodilatory shock with noradrenaline above 0.5 µg/kg/min warrants adding vasopressin (or adrenaline) and steroids; relative vasopressin deficiency contributes, and VASST/VANISH showed vasopressin comparable to noradrenaline with less renal replacement therapy. Dopamine increases arrhythmias, phenylephrine can lower cardiac output, and an inotrope is only indicated if myocardial depression dominates."
+ },
+ {
+  "topic": "Cardiogenic",
+  "stem": "A 70-year-old woman has cardiogenic shock after an anterior myocardial infarction treated with primary PCI. She has cool peripheries, a rising lactate, MAP 68 mmHg and a severely impaired LV on echo. Filling pressures are adequate.",
+  "lead": "Which vasoactive agent is most appropriate first?",
+  "options": [
+   "Dobutamine",
+   "Phenylephrine",
+   "Vasopressin",
+   "Metaraminol",
+   "High-dose noradrenaline alone"
+  ],
+  "answer": 0,
+  "explanation": "In cardiogenic shock with adequate preload and acceptable MAP, an inotrope is needed; dobutamine is first line, with levosimendan second. Pure vasopressors raise afterload on a failing LV and should be titrated carefully only if hypotension persists."
+ },
+ {
+  "topic": "α-agonists",
+  "stem": "During a laparotomy under general anaesthesia a 50-year-old man's blood pressure falls to 82/45 mmHg with a heart rate of 52 beats min⁻¹. He has only peripheral venous access and volume status appears adequate. The anaesthetist gives a 0.5 mg bolus of metaraminol.",
+  "lead": "Which haemodynamic effect is most likely to accompany the rise in blood pressure?",
+  "options": [
+   "Tachyarrhythmia from β-receptor stimulation",
+   "Reflex bradycardia",
+   "A rise in lactate and blood glucose",
+   "Digital ischaemia",
+   "A large increase in cardiac output"
+  ],
+  "answer": 1,
+  "explanation": "Metaraminol, like phenylephrine, is a predominantly α-agonist vasopressor that can be given peripherally as 0.5–1 mg boluses; the rise in afterload causes baroreceptor-mediated reflex bradycardia, which matters when the heart rate is already low. Tachyarrhythmias and raised lactate and glucose are features of adrenaline, digital ischaemia of vasopressin, and α-agonists may reduce rather than increase cardiac output."
+ },
+ {
+  "topic": "Non-catecholamines",
+  "stem": "A patient with refractory vasoplegic shock after cardiopulmonary bypass is given methylene blue. Shortly afterwards the pulse oximeter reads 85%, although arterial blood gas shows PaO₂ 18 kPa on FiO₂ 0.5.",
+  "lead": "Which explanation is most likely?",
+  "options": [
+   "Development of a large intrapulmonary shunt",
+   "Methaemoglobinaemia from noradrenaline",
+   "Pulmonary embolism",
+   "Peripheral vasoconstriction causing poor signal",
+   "Falsely low SpO₂ caused by the dye"
+  ],
+  "answer": 4,
+  "explanation": "Methylene blue interferes with pulse oximetry and gives a falsely low SpO₂; the high measured PaO₂ excludes true hypoxaemia from shunt or embolism. Noradrenaline does not cause methaemoglobinaemia."
+ }
+]

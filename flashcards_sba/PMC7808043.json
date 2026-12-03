@@ -1,0 +1,20 @@
+[
+  {"topic": "Duty of candour",
+   "stem": "During a routine operation, a patient receives a drug intended for another patient because of a labelling error. The patient suffers moderate harm requiring an unplanned overnight stay in a high-dependency unit, but recovers fully.",
+   "lead": "What is the most appropriate action towards the patient?",
+   "options": ["Tell the patient only if they ask what happened", "Wait until the investigation is complete before saying anything", "Explain what happened, apologise, offer support and say an investigation will follow", "Ask the medical director to write to the patient after discharge", "Report the incident internally but not inform the patient as they recovered"],
+   "answer": 2,
+   "explanation": "Duty of candour requires openness and honesty when harm occurs: explain what happened, apologise, offer support, explain that an investigation will follow and later share the findings. Waiting for the investigation or withholding the information because the patient recovered does not meet this duty."},
+  {"topic": "Incidents",
+   "stem": "An anaesthetist notices just before injection that a syringe labelled as an antibiotic actually contains a neuromuscular blocking drug drawn up by a colleague. The error is corrected and the patient comes to no harm.",
+   "lead": "What is the most appropriate action?",
+   "options": ["No action, as no harm occurred", "Report it through the incident reporting system as a near miss", "Report it as a never event", "Report it under RIDDOR", "Raise it informally with the colleague only"],
+   "answer": 1,
+   "explanation": "A near miss is an event in which harm was narrowly avoided, and near misses should be reported as well as harmful incidents so that systems can be improved in an open, blame-free way. RIDDOR covers staff injuries, and a never event refers to wholly preventable incidents that actually occurred."},
+  {"topic": "Risk register",
+   "stem": "A department's governance lead learns that the difficult airway trolley in the remote MRI suite is regularly found incomplete. Replacing it with a dedicated, regularly checked trolley needs funding that will not be available for several months.",
+   "lead": "What is the most appropriate governance step?",
+   "options": ["Discuss it at the next M&M meeting only", "Wait until an incident occurs before escalating", "Report it to CQC", "Write a new national guideline", "Add it to the risk register with its severity and a plan to manage it"],
+   "answer": 4,
+   "explanation": "The risk register is a systematic record of organisational risks, documenting severity, impact and consequences and whether each risk is accepted, managed or avoided, with regular review. Unmanaged hazards should be added rather than waiting for harm; M&M meetings focus on learning from cases that have already occurred."}
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Management",
+ "stem": "A 52-year-old woman is anaesthetised for a hysterectomy with full monitoring and intravenous access. Three minutes after intravenous co-amoxiclav her systolic blood pressure falls to 60 mmHg, airway pressures rise and a widespread rash appears. The antibiotic has been stopped, help called and 100% oxygen given.",
+ "lead": "What is the most appropriate next drug treatment?",
+ "options": ["Intravenous chlorphenamine", "Intravenous hydrocortisone", "Intravenous adrenaline 50 µg bolus", "Nebulised salbutamol", "Intravenous metaraminol"],
+ "answer": 2,
+ "explanation": "Adrenaline is first-line for anaphylaxis; in a monitored, anaesthetised patient it is given as IV 50 µg boluses, then by infusion if needed. Antihistamines and steroids are not first-line resuscitation drugs, and a pure vasoconstrictor does not treat bronchospasm or mediator release."},
+{"topic": "Management",
+ "stem": "A patient has suspected perioperative anaphylaxis to rocuronium. After initial resuscitation, the team plans blood tests to support the diagnosis before referral to an allergy clinic.",
+ "lead": "Which mast cell tryptase sampling schedule is most appropriate?",
+ "options": ["As soon as possible, at 1–2 h, and at ≥ 24 h", "A single sample at 24 h", "A single sample immediately after the reaction", "Daily samples for 1 week", "At 6 h and 12 h only"],
+ "answer": 0,
+ "explanation": "Tryptase should be sampled at once, at 1–2 h, and at or after 24 h to show a rise and return to baseline. A single sample cannot distinguish an acute rise from a raised baseline, and timing too late misses the peak."},
+{"topic": "Hypersensitivity (Gell and Coombs)",
+ "stem": "Shortly after starting a unit of red cells, an anaesthetised patient develops hypotension, haemoglobinuria and oozing from wounds. It emerges that the blood was intended for another patient with an incompatible ABO group.",
+ "lead": "Which type of hypersensitivity reaction is this?",
+ "options": ["Type I", "Type III", "Type IV", "Type II", "Non-IgE direct mast cell activation"],
+ "answer": 3,
+ "explanation": "An acute haemolytic transfusion reaction is type II hypersensitivity: antibodies directed against antigens on cells. Type I is IgE-mediated anaphylaxis, type III involves immune complexes and type IV is delayed T-cell mediated."}
+]

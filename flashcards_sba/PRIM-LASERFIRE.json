@@ -1,0 +1,20 @@
+[
+{"topic": "Airway fire management",
+ "stem": "During CO₂ laser resection of a laryngeal papilloma through a laser-resistant tracheal tube, a flame is seen at the tip of the tube in the airway.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Increase FiO₂ to 1.0 and continue ventilation through the tube", "Stop the laser and gas flow and remove the tracheal tube", "Deflate the cuff and leave the tube in place", "Perform bronchoscopy through the existing tube", "Switch to nitrous oxide in oxygen"],
+ "answer": 1,
+ "explanation": "Management of an airway fire is to stop the laser and gas flow and remove the tube, then pour saline into the airway, re-intubate and perform bronchoscopy. Increasing oxygen or using nitrous oxide feeds the fire, and leaving the burning tube in place worsens injury."},
+{"topic": "Airway fire prevention",
+ "stem": "You are planning anaesthesia for microlaryngoscopy with laser excision of a vocal cord lesion in a 50-year-old man with healthy lungs. The surgeon will use a class 4 laser close to a laser-resistant tracheal tube.",
+ "lead": "Which ventilation strategy best minimises the risk of an airway fire?",
+ "options": ["100% oxygen to maximise safety margin", "50% nitrous oxide in oxygen", "66% nitrous oxide in oxygen", "Oxygen in nitrous oxide with FiO₂ 0.3", "Oxygen in air with the lowest FiO₂ possible, below 0.3"],
+ "answer": 4,
+ "explanation": "Oxygen and nitrous oxide are both oxidisers in the fire triangle, so the lowest possible FiO₂ (below 0.3) in air is used and nitrous oxide is avoided. Any N₂O-containing mixture supports combustion even when the FiO₂ is low."},
+{"topic": "Safety",
+ "stem": "A theatre runs an Nd:YAG laser list in the morning and a CO₂ laser list in the afternoon. In the afternoon, staff arrive wearing the protective glasses they used in the morning.",
+ "lead": "What is the most important safety concern?",
+ "options": ["Eye protection must be specific to the laser wavelength", "Glasses are unnecessary for CO₂ lasers because water absorbs the light", "Any tinted glasses provide adequate protection", "Only the surgeon needs eye protection", "Protection is only needed for class 1 lasers"],
+ "answer": 0,
+ "explanation": "Laser eye protection must match the wavelength in use; Nd:YAG (1064 nm) and CO₂ (10 600 nm) need different protection. Class 4 surgical lasers pose eye, skin and fire hazards for everyone in the controlled area."}
+]

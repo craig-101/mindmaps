@@ -1,0 +1,30 @@
+[
+{"topic": "Equipment types",
+ "stem": "A patient in cardiac theatre has a central venous catheter and temporary epicardial pacing wires. A new pressure transducer and cardiac output computer are to be connected directly to his central venous catheter.",
+ "lead": "Which equipment classification is required?",
+ "options": ["Class II", "Type B", "Type BF", "Type CF", "Class I"],
+ "answer": 3,
+ "explanation": "Equipment connected directly to the heart must be type CF, with leakage current below 10 µA, because as little as 50 µA delivered directly to the myocardium can cause VF (microshock). Type B allows up to 100 µA and is not for cardiac use; Class I and II describe earthing and insulation, not leakage limits."
+},
+{"topic": "Diathermy",
+ "stem": "At the end of a long hip operation using monopolar diathermy, a full-thickness burn is found under the edge of the patient return (neutral) plate. The plate had partly peeled away from the skin over a bony prominence.",
+ "lead": "Which mechanism best explains the burn?",
+ "options": ["Capacitive coupling to the operating table", "High current density from a small contact area", "Leakage current from the diathermy unit casing", "Microshock through an ECG electrode", "Use of a modulated coagulation waveform"],
+ "answer": 1,
+ "explanation": "The neutral plate works by spreading current over a large area to keep current density low; partial detachment concentrates the current and generates heat. The plate should be placed over muscle close to the site, and burns also occur where the patient contacts earthed points."
+},
+{"topic": "Circuit breakers",
+ "stem": "Fluid spills into a faulty fluid warmer in theatre, so that current flows from the live conductor to earth through the casing. Within milliseconds the supply to that socket cuts out and nobody is injured.",
+ "lead": "Which device most likely interrupted the supply?",
+ "options": ["Isolating transformer", "Equipotential bonding bar", "Residual current device", "Fuse in the plug", "Antistatic flooring"],
+ "answer": 2,
+ "explanation": "A residual current device detects an imbalance between live and neutral currents and trips at around 30 mA within milliseconds. An isolating transformer prevents an earth path completing a circuit rather than cutting the supply, and a fuse responds to much larger overcurrents."
+},
+{"topic": "Diathermy",
+ "stem": "A 79-year-old man with a permanent pacemaker is having a transurethral resection of a bladder tumour. The surgeon wishes to use diathermy for haemostasis.",
+ "lead": "Which diathermy technique is most appropriate?",
+ "options": ["Bipolar diathermy", "Monopolar cutting mode", "Monopolar coagulation with plate on the chest", "Monopolar with plate on the opposite arm", "Monopolar at maximum power for short bursts"],
+ "answer": 0,
+ "explanation": "In bipolar diathermy current passes only between the forceps tips, so little current crosses the body and pacemaker interference is minimised. Monopolar diathermy passes current from the active electrode to a distant neutral plate, and any current path across the chest increases risk."
+}
+]

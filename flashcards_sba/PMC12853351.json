@@ -1,0 +1,20 @@
+[
+{"topic": "Publication bias",
+ "stem": "A meta-analysis of 18 small trials of a perioperative antiemetic shows a strong pooled benefit. The funnel plot shows that small studies with negative or null results are missing from the bottom left, giving marked asymmetry.",
+ "lead": "Which is the most likely explanation for this pattern?",
+ "options": ["Statistical heterogeneity between trials", "Use of a random-effects model", "Publication bias", "Inverse variance weighting of large studies", "Indirectness of the trial populations"],
+ "answer": 2,
+ "explanation": "Positive studies are published more often and faster, so small negative studies are missing and the funnel plot becomes asymmetrical; Egger's test can be used to assess this. Heterogeneity is assessed with τ², I² and prediction intervals rather than funnel plot shape. Publication bias is also one of the five GRADE domains that lower certainty."},
+{"topic": "Fixed vs random effects",
+ "stem": "Researchers are planning a meta-analysis of trials of a regional block for hip fracture surgery. The trials used different local anaesthetic volumes, patient populations and outcome timings, and the true effect is expected to vary between settings.",
+ "lead": "What is the most appropriate approach to choosing the pooling model?",
+ "options": ["Use fixed effect unless I² exceeds 50%", "Use random effects, as the assumption is a distribution of true effects", "Use fixed effect because it gives a narrower confidence interval", "Decide after seeing the heterogeneity statistics", "Use fixed effect because larger studies should dominate"],
+ "answer": 1,
+ "explanation": "Fixed-effect models assume one common true effect, whereas random-effects models assume a distribution of effects and add τ². The model should be chosen on these assumptions, not on the value of a heterogeneity statistic such as I². Prediction intervals help show how much the effect may vary in a new setting."},
+{"topic": "GRADE certainty",
+ "stem": "A systematic review finds that i.v. lidocaine reduces chronic postsurgical pain. The included trials are small, the pooled confidence interval is wide, several trials have high risk of bias and results vary substantially between studies.",
+ "lead": "How should the certainty of this evidence most likely be rated under GRADE?",
+ "options": ["High, because it comes from a meta-analysis of RCTs", "Moderate, downgraded only for risk of bias", "High, because the pooled effect is statistically significant", "Low, downgraded for risk of bias, inconsistency and imprecision", "Not assessable, as GRADE applies only to observational data"],
+ "answer": 3,
+ "explanation": "GRADE downgrades certainty for risk of bias, inconsistency, indirectness, imprecision and publication bias. With high risk of bias, variable results and a wide confidence interval, certainty is low; this was the rating given for i.v. lidocaine for chronic postsurgical pain. Being a meta-analysis does not guarantee high certainty, which is rare."}
+]

@@ -1,0 +1,23 @@
+[
+{"topic": "Extrajunctional receptors",
+ "stem": "A 30-year-old man with 40% burns is anaesthetised 12 days after injury for debridement. Suxamethonium is given for a rapid sequence induction and he develops ventricular arrhythmias with a serum potassium of 7.8 mmol/l.",
+ "lead": "Which mechanism best explains this response?",
+ "options": ["Increased acetylcholinesterase activity", "Reduced choline uptake by the nerve terminal", "Proliferation of extrajunctional receptors with prolonged opening", "Excessive quantal release of acetylcholine", "Loss of perijunctional sodium channels"],
+ "answer": 2,
+ "explanation": "After burns, denervation or immobility, extrajunctional receptors containing a γ subunit spread over the muscle membrane and stay open 2–10 times longer, so suxamethonium causes massive potassium efflux. The same upregulation explains resistance to non-depolarising relaxants."
+},
+{"topic": "Evoked release",
+ "stem": "A 35-year-old woman develops progressive descending weakness with ptosis and diplopia after eating home-preserved food. Botulism is diagnosed; nerve conduction is normal but neuromuscular transmission fails.",
+ "lead": "Which step in neuromuscular transmission is directly blocked?",
+ "options": ["Vesicle fusion mediated by SNARE proteins", "Calcium entry through P-type channels", "Acetylcholine synthesis by choline acetyltransferase", "Acetylcholine binding to the α subunits", "Breakdown of acetylcholine by acetylcholinesterase"],
+ "answer": 0,
+ "explanation": "Botulinum toxin cleaves SNARE proteins (synaptobrevin, SNAP-25, syntaxin), preventing vesicle docking and fusion, so acetylcholine is not released despite normal calcium entry. Synthesis, receptor binding and enzymatic breakdown are unaffected."
+},
+{"topic": "Safety margin",
+ "stem": "During recovery from a non-depolarising block, a patient's twitch response returns to normal on single-twitch testing although a large proportion of postjunctional receptors are still occupied by the relaxant.",
+ "lead": "Which property of the neuromuscular junction best explains this?",
+ "options": ["Rapid hydrolysis of acetylcholine within 1 ms", "Multiple innervation of each muscle fibre", "Non-quantal leakage of acetylcholine", "Only a small fraction of released acetylcholine is needed to trigger an action potential", "Extrajunctional receptors compensate for blocked junctional receptors"],
+ "answer": 3,
+ "explanation": "The safety margin: only 6–25% of the released acetylcholine is needed to reach threshold, so many receptors must be blocked before transmission fails and clinical tests stay normal despite substantial occupancy. Multiple innervation is a feature of neonatal, not adult, muscle."
+}
+]

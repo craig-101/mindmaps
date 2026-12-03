@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Oxygenation",
+  "stem": "A 62-year-old man with pneumonia in ICU needs intubation. On a 15 L/min non-rebreather mask his SpO₂ is 86% and his respiratory rate is 34 breaths/min. He is cooperative and has no vomiting.",
+  "lead": "Which preoxygenation strategy is most appropriate?",
+  "options": [
+   "Continue the non-rebreather mask for 3 min",
+   "Bag-valve-mask without PEEP",
+   "Non-invasive ventilation, with HFNO for apnoeic oxygenation",
+   "Nasal cannulae at 15 L/min alone",
+   "Supine positioning with a face mask"
+  ],
+  "answer": 2,
+  "explanation": "Hypoxaemic patients should be preoxygenated with positive pressure. In PREOXI, NIV reduced hypoxaemia, and HFNO can continue apnoeic oxygenation, as in the HFNO + NIV combination (OPTINIV). A non-rebreather gives no positive pressure. Head-up positioning helps because the reduced FRC shortens the safe apnoea time."
+ },
+ {
+  "topic": "Haemodynamics",
+  "stem": "A 70-year-old woman with septic shock needs intubation in ICU. Her blood pressure is 88/50 mmHg and her heart rate 118 beats/min, giving a shock index of about 1.3. She has already received 2 L of fluid.",
+  "lead": "What is the most appropriate haemodynamic preparation before induction?",
+  "options": [
+   "A further routine 500 ml fluid bolus before induction",
+   "No preparation; treat hypotension if it occurs",
+   "Full-dose propofol, with metaraminol after intubation",
+   "Start a vasopressor before induction and reduce the induction dose",
+   "Delay intubation until her lactate normalises"
+  ],
+  "answer": 3,
+  "explanation": "Cardiovascular collapse occurs in up to 43% of critically ill patients at intubation. Early or pre-emptive vasopressors and reduced induction doses are recommended, guided by focused assessment and the shock index. PrePARE I and II found that a routine fluid bolus did not help. Propofol is linked to collapse and arrest."
+ },
+ {
+  "topic": "Laryngoscopy",
+  "stem": "An intensive care unit is reviewing its intubation policy for critically ill adults. At present, direct laryngoscopy is used first and videolaryngoscopy is kept for predicted difficult airways.",
+  "lead": "Which policy is best supported?",
+  "options": [
+   "Videolaryngoscopy for all intubations",
+   "Direct laryngoscopy first, then VL after one failed attempt",
+   "Supraglottic airway first-line in hypoxaemic patients",
+   "Awake fibreoptic intubation for all patients",
+   "VL only for patients with blood in the airway"
+  ],
+  "answer": 0,
+  "explanation": "VL for all critically ill intubations increases first-pass success (+14% in DEVICE) and reduces failed intubation. Hyperangulated blades should be used with a stylet. Blood and secretions can still spoil the VL view, so fibreoptic skills should be maintained, and SADs have only a limited role."
+ }
+]

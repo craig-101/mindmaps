@@ -1,0 +1,20 @@
+[
+{"topic": "Categories",
+ "stem": "A 66-year-old man with severe community-acquired pneumonia needs mechanical ventilation in a district general hospital. The hospital has an intensive care unit that can provide all the organ support he needs, but every bed is full. He is to be transferred to an intensive care unit in a neighbouring hospital.",
+ "lead": "Which transfer category does this represent?",
+ "options": ["Category 1", "Category 2", "Category 3", "Category 4", "Primary transfer"],
+ "answer": 3,
+ "explanation": "Transfer because no local ICU bed is available is category 4, the most criticised type, which should be reduced. Category 1 is for specialist care, category 2 for organ support not available locally and category 3 for repatriation; a primary transfer is from the scene to the emergency department."},
+{"topic": "Transport",
+ "stem": "A ventilated patient with a head injury is being transferred by road ambulance to a neurosurgical centre. Twenty minutes into the journey the SpO2 falls from 97% to 88% and the capnograph trace becomes irregular. The vehicle is travelling at speed on a winding road.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Continue at speed to minimise the journey time", "Ask the driver to stop so the patient can be assessed", "Divert to the nearest emergency department", "Increase the FiO2 and reassess on arrival", "Reintubate the patient while the vehicle is moving"],
+ "answer": 1,
+ "explanation": "Meaningful assessment or intervention in a moving vehicle is near impossible, so the vehicle should be stopped to assess the airway and ventilation. Simply turning up the oxygen and pressing on risks missing a displaced tube, and attempting procedures in a moving vehicle is unsafe."},
+{"topic": "Prepare and package",
+ "stem": "A 25-year-old woman with a ruptured spleen has had a laparotomy and needs transfer to a specialist centre for further care. Before departure she remains hypotensive at 80/45 mmHg despite fluids, and the receiving team is pressing for her to leave quickly.",
+ "lead": "What is the most appropriate approach?",
+ "options": ["Leave immediately and resuscitate during the journey", "Leave immediately with the fastest available vehicle", "Leave now with a doctor ready to intervene en route", "Cancel the transfer and manage her locally", "Stabilise her circulation before departure"],
+ "answer": 4,
+ "explanation": "ACCEPT requires meticulous stabilisation before departure, because intervening in a moving vehicle is near impossible, and hypotension is the commonest critical incident during transfer. Leaving unstable and planning to resuscitate en route exposes her to physiological upset with limited resources; the transfer is still needed, so cancelling it is not appropriate."}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Anaemia & blood management",
+  "stem": "A 68-year-old man is referred for elective CABG in 8 weeks. Pre-assessment bloods show Hb 98 g/L with low ferritin. He has no active bleeding.",
+  "lead": "What is the most appropriate management of his anaemia?",
+  "options": [
+   "Proceed with surgery and transfuse intraoperatively as needed",
+   "Oral iron and recheck on the day of surgery",
+   "Investigate the cause and give IV iron now",
+   "Preoperative red cell transfusion to Hb 120 g/L",
+   "No treatment, as his Hb is acceptable for surgery"
+  ],
+  "answer": 2,
+  "explanation": "Hb ≤10 g/dl is associated with a fivefold rise in mortality. Preoperative anaemia should be investigated and treated as soon as it is found, and IV iron such as ferric carboxymaltose works better than oral iron. Transfusion is avoided under patient blood management."
+ },
+ {
+  "topic": "Intraoperative",
+  "stem": "A 75-year-old woman with a history of epilepsy is having aortic valve replacement on bypass. The surgeon requests a high dose of tranexamic acid to reduce bleeding.",
+  "lead": "What is the most appropriate limit for the total tranexamic acid dose?",
+  "options": [
+   "No limit, as higher doses reduce bleeding further",
+   "Up to 100 mg/kg, because seizure risk rises above this",
+   "No limit in epilepsy, as bypass protects against seizures",
+   "Avoid tranexamic acid altogether",
+   "Up to 100 mg/kg, because renal failure rises above this"
+  ],
+  "answer": 1,
+  "explanation": "Tranexamic acid is capped at 100 mg/kg because seizures become more likely above this dose. It remains part of patient blood management, alongside cell salvage and point-of-care-guided transfusion."
+ },
+ {
+  "topic": "Delirium",
+  "stem": "A 79-year-old man is agitated and inattentive on the evening after CABG, pulling at his lines. He was cognitively normal before surgery.",
+  "lead": "Which approach best supports diagnosis and management?",
+  "options": [
+   "Regular haloperidol and benzodiazepine sedation",
+   "Physical restraint until the next morning",
+   "Screen with CAM-ICU each shift, with orientation, sleep and sensory aids",
+   "Wait until day 3 before formal assessment",
+   "Increase sedation and keep him ventilated"
+  ],
+  "answer": 2,
+  "explanation": "Delirium affects about half of patients after cardiac surgery and is linked to mortality and cognitive decline. It should be screened for every shift with CAM-ICU or ICDSC, and managed with sedation holds, orientation, sleep promotion and aids."
+ },
+ {
+  "topic": "Glucose, temperature, PONV",
+  "stem": "On ICU after cardiac surgery a non-diabetic patient's blood glucose is 11 mmol/L on two readings.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Observe, as stress hyperglycaemia needs no treatment",
+   "Give a subcutaneous insulin bolus only",
+   "Tight glucose control with intensive insulin",
+   "Stop all enteral feeding",
+   "Start an insulin infusion, avoiding hypoglycaemia"
+  ],
+  "answer": 4,
+  "explanation": "An insulin infusion is recommended when glucose exceeds 8.8–9.9 mmol/L, while avoiding hypoglycaemia. Tight targets risk hypoglycaemia, and untreated hyperglycaemia increases infection risk."
+ }
+]

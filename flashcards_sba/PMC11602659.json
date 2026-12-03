@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Pharmacogenomics",
+  "stem": "A 30-year-old woman had no analgesic effect from codeine after a previous operation, but a good response to morphine. Genotyping shows she is a CYP2D6 poor metaboliser. She is now planned for day-case surgery.",
+  "lead": "Which oral analgesic is most likely to be effective for her?",
+  "options": [
+   "Codeine at a higher dose",
+   "Tramadol",
+   "Oxycodone",
+   "Dihydrocodeine",
+   "Morphine"
+  ],
+  "answer": 4,
+  "explanation": "Codeine is a prodrug that needs CYP2D6 to convert it to morphine, so poor metabolisers get little effect. Tramadol and oxycodone also depend on CYP2D6. Morphine does not need CYP2D6 activation, and she has already responded to it. A higher codeine dose would not overcome the lack of enzyme activity."
+ },
+ {
+  "topic": "Monogenic pain disorders",
+  "stem": "A 6-year-old child has repeated painless fractures and burns, and an absent sense of smell. Sweating and intelligence are normal.",
+  "lead": "Which genetic abnormality is most likely?",
+  "options": [
+   "Gain-of-function mutation in SCN9A",
+   "Loss-of-function mutation in SCN9A (NaV1.7)",
+   "NTRK1 mutation",
+   "FAAH-OUT microdeletion",
+   "NGF mutation"
+  ],
+  "answer": 1,
+  "explanation": "Loss-of-function SCN9A mutations cause congenital insensitivity to pain with anosmia. Gain-of-function mutations cause painful conditions such as erythromelalgia and PEPD. NTRK1 or NGF mutations cause insensitivity to pain with anhidrosis, which does not fit her normal sweating. FAAH-OUT causes painlessness with low anxiety and fast healing, but not anosmia."
+ },
+ {
+  "topic": "Heritability",
+  "stem": "In a twin study of chronic widespread pain, the correlation between monozygotic twins is 0.50 and the correlation between dizygotic twins is 0.30.",
+  "lead": "What is the estimated heritability using Falconer's formula?",
+  "options": [
+   "20%",
+   "40%",
+   "50%",
+   "60%",
+   "80%"
+  ],
+  "answer": 1,
+  "explanation": "Falconer's formula is h² = 2(rMZ − rDZ) = 2(0.50 − 0.30) = 0.40, or 40%. Forgetting to double gives 20%, adding the correlations gives 80%, and doubling rDZ gives 60%. This lies within the 27–59% range reported in twin studies of chronic pain."
+ }
+]

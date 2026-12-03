@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Quality assurance",
+  "stem": "A UK intensive care unit takes part in the ICNARC Case Mix Programme. Over one year, 120 patients died in the unit, while the risk-adjusted model predicted 150 deaths for the same case mix.",
+  "lead": "What is the unit's standardised mortality ratio?",
+  "options": [
+   "0.20",
+   "0.25",
+   "0.80",
+   "1.20",
+   "1.25"
+  ],
+  "answer": 2,
+  "explanation": "Standardised mortality ratio = observed/expected deaths = 120/150 = 0.80, meaning fewer deaths than predicted. 1.25 comes from inverting the ratio (expected/observed), and 0.20 and 0.25 result from using the difference of 30 deaths as the numerator."
+ },
+ {
+  "topic": "Performance",
+  "stem": "A severity-of-illness model is applied to a recent national ICU cohort. Its AUROC for separating survivors from non-survivors is 0.88. However, among patients given a predicted mortality of 20%, the observed mortality is 30%.",
+  "lead": "What is the best description of the model's performance in this cohort?",
+  "options": [
+   "Poor discrimination and good calibration",
+   "Good discrimination and good calibration",
+   "Good discrimination and poor calibration",
+   "Poor discrimination and poor calibration",
+   "Unacceptable discrimination because AUROC is below 0.9"
+  ],
+  "answer": 2,
+  "explanation": "An AUROC of 0.88 shows good discrimination (above 0.7 is acceptable, above 0.9 outstanding), but the gap between predicted and observed mortality shows poor calibration. Calibration drifts over time as populations and care change, so models need recalibration."
+ },
+ {
+  "topic": "Sepsis scores",
+  "stem": "A 72-year-old man on a surgical ward has a suspected chest infection. His respiratory rate is 24 breaths per minute, his blood pressure is 105/60 mmHg, and he is newly confused.",
+  "lead": "What is his qSOFA score?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "qSOFA gives one point each for a respiratory rate of 22 or more, altered mentation, and systolic BP of 100 mmHg or less. He scores for respiratory rate and confusion but not for systolic BP, which is 105 mmHg, giving 2. The maximum possible score is 3."
+ },
+ {
+  "topic": "Not for ICU admission",
+  "stem": "A 78-year-old woman is referred to intensive care with severe pneumonia. The referring team calculates an APACHE II score of 36 and suggests she should be declined because her predicted mortality is about 80%.",
+  "lead": "What is the most appropriate response?",
+  "options": [
+   "Decline admission because the score exceeds 35",
+   "Admit only if the score falls below 25 after resuscitation",
+   "Calculate APACHE IV, which is accurate enough for individual decisions",
+   "Use NEWS2 instead to decide whether to admit",
+   "Decide on clinical assessment, her wishes and the likely benefit, not on the score"
+  ],
+  "answer": 4,
+  "explanation": "Outcome prediction scores are derived for populations and are not accurate for individuals; they ignore patients' wishes, resources and potential harms, and are affected by lead-time bias. NEWS2 and other decision-support tools should trigger review, not decide ICU admission."
+ }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Haemodynamics",
+    "stem": "A 6-year-old boy is sedated with dexmedetomidine for an MRI scan. Twenty minutes in, his heart rate falls from 95 to 68 beats/min. His blood pressure, SpO₂, capillary refill and respiratory rate are normal for age.",
+    "lead": "What is the most appropriate management?",
+    "options": [
+      "Start an isoprenaline infusion",
+      "Stop the scan and give a fluid bolus",
+      "Observe without treatment",
+      "Give glycopyrrolate",
+      "Give atropine"
+    ],
+    "answer": 2,
+    "explanation": "Bradycardia is an expected effect of dexmedetomidine (up to 30%) and should be treated only if other vital signs are abnormal. Anticholinergics such as glycopyrrolate can cause severe hypertension in this setting and should be avoided for isolated dexmedetomidine bradycardia."
+  },
+  {
+    "topic": "Intranasal premedication",
+    "stem": "A 4-year-old girl with severe anxiety is listed for dental extractions. Her parents are concerned about separation at the anaesthetic room door. Intranasal dexmedetomidine premedication is planned.",
+    "lead": "When should the premedication be given relative to the planned separation?",
+    "options": [
+      "About 10 minutes before separation",
+      "The evening before surgery",
+      "Immediately before separation",
+      "About 45 minutes before separation",
+      "About 3 hours before separation"
+    ],
+    "answer": 3,
+    "explanation": "Intranasal dexmedetomidine reaches peak effect at about 45 minutes, so it should be given well in advance. It is better than midazolam or ketamine at parental separation and causes no nasal sting, but giving it immediately or 10 minutes before is too early for its slow onset."
+  },
+  {
+    "topic": "Actions",
+    "stem": "A 3-year-old child with obstructive sleep apnoea is having adenotonsillectomy. The anaesthetist wants an adjunct that reduces opioid requirements and provides sedation without significant respiratory depression.",
+    "lead": "Which mechanism best explains these properties of dexmedetomidine?",
+    "options": [
+      "NMDA receptor antagonism",
+      "5-HT₃ receptor antagonism",
+      "μ-opioid receptor partial agonism",
+      "GABA-A receptor potentiation in the cortex",
+      "Selective α2-adrenoceptor agonism in the locus coeruleus"
+    ],
+    "answer": 4,
+    "explanation": "Dexmedetomidine is a highly selective α2-agonist acting at the locus coeruleus to produce rousable, sleep-like sedation, anxiolysis, sympatholysis and anaesthetic- and opioid-sparing effects without significant respiratory depression. GABA-ergic drugs and opioids cause dose-dependent respiratory depression, which is why it is useful in OSA."
+  },
+  {
+    "topic": "Cardiac",
+    "stem": "A 2-year-old is being managed with dexmedetomidine after repair of tetralogy of Fallot, aiming for early extubation. The team discuss the adverse effects to monitor for.",
+    "lead": "Which adverse effect is particularly associated with dexmedetomidine after paediatric cardiac surgery?",
+    "options": [
+      "Junctional arrhythmias",
+      "Malignant hyperthermia",
+      "Bronchospasm",
+      "Severe respiratory depression",
+      "Hyperkalaemia"
+    ],
+    "answer": 0,
+    "explanation": "Junctional arrhythmias were more common with dexmedetomidine after paediatric cardiac surgery (14% vs 6%), so continuous ECG monitoring is needed; it is given by infusion without a bolus in this setting. It causes no significant respiratory depression, which is part of why it facilitates early extubation."
+  }
+]

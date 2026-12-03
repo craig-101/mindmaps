@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Hyperkalaemia",
+  "stem": "A 35-year-old man with 30% burns sustained 10 days ago needs an urgent laparotomy. He has eaten recently and a rapid sequence induction is planned. Sugammadex is available in theatre.",
+  "lead": "Which neuromuscular blocking drug is most appropriate?",
+  "options": [
+   "Suxamethonium 1.5 mg/kg",
+   "Suxamethonium 3 mg/kg i.m.",
+   "Rocuronium 1.2 mg/kg",
+   "Rocuronium 0.3 mg/kg",
+   "Atracurium 0.5 mg/kg"
+  ],
+  "answer": 2,
+  "explanation": "Suxamethonium can cause a major rise in potassium after burns or denervation, risking arrhythmia or cardiac arrest, so it should be avoided. High-dose rocuronium (0.9–1.2 mg/kg) gives intubating conditions comparable to suxamethonium; low-dose rocuronium gives inferior conditions."
+ },
+ {
+  "topic": "Sugammadex",
+  "stem": "An 80 kg woman has a rapid sequence induction with propofol and rocuronium 1.2 mg/kg. Intubation fails, a supraglottic airway cannot be placed, and bag-mask ventilation is inadequate. The team decides to reverse the block immediately while preparing for front-of-neck access.",
+  "lead": "What dose of sugammadex should be given?",
+  "options": [
+   "160 mg",
+   "320 mg",
+   "640 mg",
+   "1280 mg",
+   "1600 mg"
+  ],
+  "answer": 3,
+  "explanation": "Immediate reversal of rocuronium needs sugammadex 16 mg/kg, so 16 × 80 = 1280 mg. Lower doses (2–8 mg/kg, giving 160–640 mg) are for shallower block, and 1600 mg comes from using 20 mg/kg. Reversal must not delay airway rescue, as spontaneous breathing may not return before hypoxaemia."
+ },
+ {
+  "topic": "Myth of rapid offset",
+  "stem": "A woman with a BMI of 45 kg/m² has a rapid sequence induction with suxamethonium after preoxygenation. Laryngoscopy is unexpectedly difficult and the anaesthetist plans to wait for spontaneous breathing to return if intubation fails.",
+  "lead": "Which outcome is most likely if this plan is relied upon?",
+  "options": [
+   "Spontaneous breathing returns within 60 s",
+   "Significant hypoxaemia before spontaneous breathing returns",
+   "Hyperkalaemic arrest before spontaneous breathing returns",
+   "Prolonged block lasting over 30 minutes",
+   "Malignant hyperthermia during the wait"
+  ],
+  "answer": 1,
+  "explanation": "Recovery from suxamethonium takes about 10 minutes, but the time to desaturation is shorter in obesity because of the reduced FRC, so the patient will usually desaturate before breathing resumes. Waking the patient should not be relied on as the rescue plan; prolonged block occurs only with cholinesterase deficiency."
+ },
+ {
+  "topic": "Other adverse effects",
+  "stem": "A 30-year-old man has a rapid sequence induction with thiopental and suxamethonium 1.5 mg/kg for an appendicectomy, with no further neuromuscular blocking drug given. Forty minutes later, at the end of a 25-minute procedure, there is no response to train-of-four stimulation. He is normothermic, with normal electrolytes and acid–base status.",
+  "lead": "Which is the most likely explanation?",
+  "options": [
+   "Malignant hyperthermia",
+   "Unrecognised hyperkalaemia",
+   "Residual thiopental",
+   "Plasma cholinesterase deficiency",
+   "Anaphylaxis to suxamethonium"
+  ],
+  "answer": 3,
+  "explanation": "Suxamethonium is normally broken down by plasma cholinesterase, with recovery in about 10 minutes; prolonged block points to cholinesterase deficiency. Normal temperature, electrolytes and acid–base status make malignant hyperthermia and hyperkalaemia unlikely, and residual thiopental would not abolish the train-of-four response."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "VA ECMO",
+  "stem": "A previously well 6-year-old girl with fulminant myocarditis is in a paediatric intensive care unit at an ECMO centre. Despite adrenaline and milrinone infusions and ventilation, she has a rising lactate, poor perfusion and an echocardiographic ejection fraction of 15%. Her lungs are relatively clear.",
+  "lead": "Which form of extracorporeal support is most appropriate?",
+  "options": [
+   "Veno-venous ECMO",
+   "Veno-arterial ECMO",
+   "Conventional cardiopulmonary bypass",
+   "Veno-venous ECMO with an atrial septostomy",
+   "High-frequency oscillatory ventilation"
+  ],
+  "answer": 1,
+  "explanation": "Cardiac failure needs VA ECMO, which drains venous blood and returns it to the arterial system, supporting both heart and lungs. VV ECMO supports gas exchange only. CPB is used for hours in theatre with full anticoagulation, not for days to weeks of support."
+ },
+ {
+  "topic": "VV ECMO",
+  "stem": "A 4-year-old with severe pneumonia is on veno-venous ECMO with rest ventilator settings. His SpO₂ falls to 80%, although the post-oxygenator blood is fully saturated. When the pump flow is increased, his saturation does not improve, and the drainage cannula blood looks bright red.",
+  "lead": "Which explanation is most likely?",
+  "options": [
+   "Oxygenator failure",
+   "Recovery of native lung function",
+   "Differential hypoxaemia from left ventricular ejection",
+   "Recirculation of oxygenated blood into the drainage cannula",
+   "Severe pulmonary hypertension causing right-to-left shunting"
+  ],
+  "answer": 3,
+  "explanation": "In VV ECMO, oxygenated return blood can be drawn straight back into the drainage cannula. This recirculation lowers efficiency and gets worse at higher flows, as shown by bright red blood in the drainage line. The oxygenator is working, because the post-oxygenator blood is fully saturated. Differential hypoxaemia is a problem of peripheral VA ECMO."
+ },
+ {
+  "topic": "eCPR",
+  "stem": "A 2-year-old arrests on the paediatric cardiac ICU at an ECMO centre, 1 day after cardiac surgery. Despite 10 min of high-quality CPR and treatment of reversible causes, there is no ROSC. The unit has a primed circuit and an eCPR activation protocol.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Activate eCPR and continue high-quality CPR until bypass is established",
+   "Stop resuscitation, as more than 10 min of CPR predicts a poor outcome",
+   "Pause CPR to allow cannulation",
+   "Continue conventional CPR and consider ECMO only if ROSC is achieved",
+   "Transfer the child to theatre for an emergency resternotomy before considering ECMO"
+  ],
+  "answer": 0,
+  "explanation": "eCPR, ECMO started during CPR for refractory arrest, improves survival and neurological outcome compared with CPR alone. It needs a primed circuit, a rapid cannulation team and clear activation criteria. High-quality CPR must continue until flow is established."
+ },
+ {
+  "topic": "Worse outcome",
+  "stem": "A paediatric ECMO team reviews referrals for neonatal and infant ECMO. They are considering which patient characteristics are associated with poorer survival on ECMO.",
+  "lead": "Which patient has the poorest expected outcome?",
+  "options": [
+   "A 2.6 kg neonate with a single-ventricle circulation",
+   "A 3.2 kg neonate with respiratory failure from sepsis",
+   "A 3.5 kg neonate with meconium aspiration syndrome",
+   "A 4 kg neonate with persistent pulmonary hypertension of the newborn",
+   "A 6-year-old with severe viral pneumonia"
+  ],
+  "answer": 0,
+  "explanation": "A single-ventricle circulation, weight below 3 kg, a high RACHS-1 score, pertussis and malignancy are associated with worse outcomes. Neonatal cardiac ECMO survival is about 41%, compared with about 75% for neonatal respiratory indications."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diffusion and A–a gradient",
+  "stem": "A 60-year-old woman is very drowsy on the ward on the first night after surgery, having received frequent doses from her morphine PCA. Breathing air, her PaO₂ is 9.5 kPa and PaCO₂ is 8.0 kPa, giving a calculated A–a gradient of about 1.5 kPa. Her chest radiograph is clear.",
+  "lead": "Which mechanism best explains her hypoxaemia?",
+  "options": [
+   "Alveolar hypoventilation",
+   "True intrapulmonary shunt",
+   "V/Q mismatch from atelectasis",
+   "Diffusion impairment",
+   "Right-to-left shunt through a PFO"
+  ],
+  "answer": 0,
+  "explanation": "A normal A–a gradient (<2 kPa) with a raised PaCO₂ indicates hypoventilation, where the rise in PaCO₂ lowers PAO₂ via the alveolar gas equation. Shunt, V/Q mismatch and diffusion impairment all raise the A–a gradient. Sedation is a recognised cause of alveolar hypoventilation."
+ },
+ {
+  "topic": "Shunt",
+  "stem": "A ventilated patient with lobar collapse has a PaO₂ of 8 kPa on FiO₂ 0.4. Increasing the FiO₂ to 1.0 raises the PaO₂ only to 8.6 kPa. PaCO₂ is 5.2 kPa. Echocardiography shows a low cardiac output.",
+  "lead": "Which is the best explanation for the poor response to oxygen?",
+  "options": [
+   "Low V/Q units that respond poorly to oxygen",
+   "Diffusion limitation across a thickened membrane",
+   "True shunt, worsened by low mixed venous saturation",
+   "Increased alveolar dead space",
+   "Alveolar hypoventilation from inadequate minute ventilation"
+  ],
+  "answer": 2,
+  "explanation": "True shunt (V = 0) barely responds to supplemental oxygen, unlike low V/Q units, and has little effect on CO₂. A low cardiac output lowers SvO₂ and worsens shunt hypoxaemia, so correcting cardiac output can improve oxygenation. Dead space and hypoventilation would raise PaCO₂ rather than cause refractory hypoxaemia."
+ },
+ {
+  "topic": "Dead space",
+  "stem": "A ventilated patient on ICU has stable settings with PEEP 8 cmH₂O. Over 2 h his PaCO₂–ETCO₂ gap widens from 0.5 to 1.8 kPa, while his BP and SpO₂ remain stable and airway pressures are unchanged.",
+  "lead": "Which diagnosis should be considered first?",
+  "options": [
+   "Bronchospasm",
+   "Pulmonary embolism",
+   "Right main bronchus intubation",
+   "Pulmonary oedema from fluid overload",
+   "Lobar atelectasis"
+  ],
+  "answer": 1,
+  "explanation": "A PaCO₂–ETCO₂ gap greater than 1 kPa indicates high alveolar dead space; a rising gap should prompt consideration of low cardiac output, high PEEP or pulmonary embolism. With stable haemodynamics and unchanged PEEP and airway pressures, PE is the most likely. Atelectasis and oedema cause low V/Q and shunt rather than dead space."
+ },
+ {
+  "topic": "Positioning",
+  "stem": "A 45-year-old man with severe ARDS is ventilated with VT 6 ml/kg ideal body weight, plateau pressure 28 cmH₂O and PEEP 14 cmH₂O. His PaO₂/FiO₂ ratio remains very low despite optimised PEEP.",
+  "lead": "Which intervention is most likely to reduce his mortality?",
+  "options": [
+   "Routine recruitment manoeuvres with very high PEEP",
+   "Prolonged neuromuscular blockade",
+   "Increasing VT to 10 ml/kg to recruit lung",
+   "Prone positioning for at least 16 h a day",
+   "Inverse ratio ventilation"
+  ],
+  "answer": 3,
+  "explanation": "Prone positioning for at least 16 h a day reduces mortality in severe ARDS by improving V/Q matching, reducing abdominal compression and aiding drainage. Neuromuscular block has no mortality benefit, and routine recruitment with very high PEEP has been linked to increased mortality. Lung protection limits VT to 4–8 ml/kg IBW."
+ }
+]

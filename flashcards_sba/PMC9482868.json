@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Bicarbonate system",
+  "stem": "In a patient with an acute metabolic acidosis, the plasma ratio of bicarbonate to dissolved CO₂ (HCO₃⁻ : 0.03 × PCO₂) falls from its normal 20:1 to 10:1. The pKa of the bicarbonate system is 6.1.",
+  "lead": "What is the resulting arterial pH?",
+  "options": [
+   "6.80",
+   "7.00",
+   "7.10",
+   "7.25",
+   "7.40"
+  ],
+  "answer": 2,
+  "explanation": "From Henderson–Hasselbalch, pH = pKa + log (ratio) = 6.1 + log 10 = 6.1 + 1 = 7.10. The normal ratio of 20:1 gives 6.1 + 1.3 = 7.40; halving the ratio lowers pH by about 0.3."
+ },
+ {
+  "topic": "Respiratory control",
+  "stem": "In patient A, PaCO₂ rises acutely and arterial pH falls. In patient B, arterial pH falls by the same amount because of a metabolic acid load, with PaCO₂ initially unchanged. Ventilation increases much more in patient A than in patient B.",
+  "lead": "Which mechanism best explains this difference?",
+  "options": [
+   "CO₂ crosses the blood–brain barrier and forms H⁺ in poorly buffered CSF",
+   "Peripheral chemoreceptors respond only to CO₂",
+   "Bicarbonate crosses the blood–brain barrier rapidly",
+   "The Haldane effect increases CO₂ carriage in the brain",
+   "Renal compensation blunts the response to metabolic acid"
+  ],
+  "answer": 0,
+  "explanation": "CO₂ diffuses freely across the blood–brain barrier and forms H⁺ in poorly buffered CSF, stimulating medullary chemoreceptors; alveolar ventilation rises 1–2 L/min per 0.1 kPa PCO₂. The response to a change in blood pH alone is only about one-tenth as great, because H⁺ and HCO₃⁻ cross the barrier poorly."
+ },
+ {
+  "topic": "Liver–kidney ammonium",
+  "stem": "A patient with diabetic ketoacidosis has a persistent metabolic acidosis. Over the next 1–2 days, renal acid excretion increases substantially even though urinary phosphate excretion is unchanged.",
+  "lead": "Which adaptation best explains the increased acid excretion?",
+  "options": [
+   "Increased titratable acid excretion as phosphate",
+   "Increased free H⁺ excretion lowering urine pH below 4",
+   "Increased hepatic urea synthesis",
+   "Increased glutamine metabolism with renal ammonium excretion",
+   "Increased bicarbonate filtration at the glomerulus"
+  ],
+  "answer": 3,
+  "explanation": "In acidosis the liver diverts nitrogen to glutamine rather than urea (sparing bicarbonate), and proximal tubular glutaminase releases NH₄⁺; ammonium clearance can triple within 1–2 days. Titratable acid depends on phosphate, which is unchanged, and urine pH cannot fall much below 4.5."
+ }
+]

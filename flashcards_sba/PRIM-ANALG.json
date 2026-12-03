@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "NSAIDs: side effects",
+  "stem": "A 72-year-old man on ramipril is 1 day after a laparotomy. He has been vomiting, his urine output has fallen and his blood pressure is 95/50 mmHg. The surgical team want to add a regular NSAID for analgesia.",
+  "lead": "What is the most important reason to avoid an NSAID in this patient?",
+  "options": [
+   "Risk of bronchospasm",
+   "Increased cardiovascular thrombotic risk",
+   "Irreversible platelet inhibition",
+   "Risk of zone 3 hepatic necrosis",
+   "Risk of acute kidney injury from loss of prostaglandin-mediated afferent vasodilatation"
+  ],
+  "answer": 4,
+  "explanation": "NSAIDs inhibit prostaglandin synthesis, causing afferent arteriolar vasoconstriction; this renal impairment is worse with hypovolaemia and ACE inhibitors. Irreversible platelet inhibition is specific to aspirin, and zone 3 necrosis relates to paracetamol toxicity."
+ },
+ {
+  "topic": "α₂-agonists",
+  "stem": "A patient taking long-term oral clonidine for hypertension is nil by mouth for 2 days after major bowel surgery and his regular medication has been omitted. He becomes agitated, tachycardic and hypertensive at 210/115 mmHg.",
+  "lead": "What is the most likely cause?",
+  "options": [
+   "Opioid withdrawal",
+   "Malignant hyperthermia",
+   "Serotonin syndrome from paracetamol",
+   "Rebound hypertension after stopping clonidine",
+   "Gabapentinoid toxicity"
+  ],
+  "answer": 3,
+  "explanation": "Abrupt cessation of clonidine causes rebound hypertension with sympathetic overactivity. Gabapentinoids cause sedation and respiratory depression rather than hypertension and tachycardia."
+ },
+ {
+  "topic": "Ketamine",
+  "stem": "A 45-year-old man on high-dose long-term opioids for chronic back pain undergoes spinal fusion. He has escalating pain and increasing opioid requirements postoperatively, with features suggesting opioid-induced hyperalgesia.",
+  "lead": "Which adjunct is most appropriate to target the mechanism of his pain?",
+  "options": [
+   "Low-dose ketamine infusion",
+   "Parecoxib",
+   "Additional paracetamol",
+   "Increase morphine PCA bolus",
+   "Clonidine patch"
+  ],
+  "answer": 0,
+  "explanation": "Ketamine is an NMDA antagonist that is opioid-sparing and reduces hyperalgesia and central sensitisation. Increasing opioids may worsen hyperalgesia, and NSAIDs and paracetamol do not target NMDA-mediated sensitisation."
+ },
+ {
+  "topic": "Gabapentinoids",
+  "stem": "An 80-year-old woman with COPD is started on pregabalin for postoperative neuropathic pain while also using a morphine PCA. Overnight she becomes drowsy with a respiratory rate of 8 breaths/min.",
+  "lead": "Which explanation is most likely?",
+  "options": [
+   "NSAID-induced bronchospasm",
+   "Rebound hypertension",
+   "Additive sedation and respiratory depression from gabapentinoid and opioid",
+   "α₂-agonist-induced bradycardia",
+   "Paracetamol-induced hepatic encephalopathy"
+  ],
+  "answer": 2,
+  "explanation": "Gabapentinoids bind the α₂δ subunit of calcium channels and add to opioid sedation and respiratory depression, so monitoring of sedation and respiration is essential when combined. The other options do not explain sedation with respiratory depression."
+ }
+]

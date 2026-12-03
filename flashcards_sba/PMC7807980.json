@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Monitoring",
+  "stem": "A baby born at 30 weeks' gestation is now 14 weeks old and has an uneventful inguinal hernia repair under sevoflurane general anaesthesia with a caudal block. He has had no apnoeas in recovery and is feeding well. His haemoglobin is normal.",
+  "lead": "What is the most appropriate postoperative plan?",
+  "options": [
+   "Discharge home after 2 hours in recovery",
+   "Discharge home after 6 hours on the ward",
+   "Admit overnight with apnoea, SpO₂ and ECG monitoring",
+   "Admit to the ward without monitoring",
+   "Admit to PICU for elective ventilation"
+  ],
+  "answer": 2,
+  "explanation": "His post-menstrual age is 30 + 14 = 44 weeks; postoperative apnoea is inversely related to PMA and most occurs below 44 weeks, so infants under about 54–60 weeks PCA should be monitored overnight with SpO₂, ECG and an apnoea monitor until 6–12 apnoea-free hours have passed. Same-day discharge is unsafe, and elective ventilation is not required."
+ },
+ {
+  "topic": "Awake spinal",
+  "stem": "A 3-week-old ex-preterm infant is to have an inguinal hernia repair under awake spinal anaesthesia without sedation. The anaesthetist is selecting the site of needle insertion.",
+  "lead": "Which interspace is most appropriate?",
+  "options": [
+   "T12/L1",
+   "L1/2",
+   "L2/3",
+   "L3/4",
+   "L4/5"
+  ],
+  "answer": 4,
+  "explanation": "In preterm infants the conus may extend to L3–L4, so the L4/5 interspace is used to avoid cord injury. Higher interspaces that are acceptable in adults risk needle contact with the conus in neonates."
+ },
+ {
+  "topic": "Postoperative apnoea",
+  "stem": "Two ex-preterm infants of the same post-menstrual age are scheduled for inguinal hernia repair. One has a haemoglobin of 85 g/L; the other has a normal haemoglobin. Both are otherwise well.",
+  "lead": "Which statement best describes the anaemic infant's risk of postoperative apnoea?",
+  "options": [
+   "It is increased, because anaemia is an independent risk factor",
+   "It is the same, because PMA is the only important predictor",
+   "It is reduced, because of a lower oxygen-carrying demand",
+   "It is increased only if a general anaesthetic is used",
+   "It is increased only if gestational age at birth was below 28 weeks"
+  ],
+  "answer": 0,
+  "explanation": "Anaemia is an independent risk factor for postoperative apnoea, in addition to post-menstrual and gestational age, so haemoglobin should be checked. PMA is the key predictor but not the only one, and the risk applies regardless of anaesthetic technique, although awake regional anaesthesia reduces early apnoea."
+ },
+ {
+  "topic": "Awake spinal",
+  "stem": "A 2.5 kg ex-preterm infant is to have an awake spinal for inguinal hernia repair. The anaesthetist plans to use 0.5% bupivacaine at a dose of 1 mg/kg.",
+  "lead": "What volume of 0.5% bupivacaine should be drawn up?",
+  "options": [
+   "0.05 ml",
+   "0.25 ml",
+   "0.5 ml",
+   "1.0 ml",
+   "2.5 ml"
+  ],
+  "answer": 2,
+  "explanation": "The dose is 1 mg/kg × 2.5 kg = 2.5 mg. 0.5% bupivacaine contains 5 mg/ml, so 2.5 mg is 0.5 ml. 0.05 ml results from treating 0.5% as 50 mg/ml, and 2.5 ml from confusing milligrams with millilitres. The block lasts about 60 minutes, and conversion to GA is common."
+ }
+]

@@ -1,0 +1,30 @@
+[
+{"topic": "Flow physics",
+ "stem": "A free radial forearm flap has just been anastomosed for a head and neck reconstruction. Cold and circulating catecholamines cause the flap's arterial pedicle to constrict, reducing its radius by 10% with the perfusion pressure unchanged.",
+ "lead": "By approximately how much will flow through the pedicle fall?",
+ "options": ["10%", "19%", "34%", "40%", "66%"],
+ "answer": 2,
+ "explanation": "By Hagen–Poiseuille, flow is proportional to r⁴: 0.9⁴ ≈ 0.66, so flow falls by about 34%. 19% squares the radius instead of raising it to the fourth power, and 66% is the remaining flow rather than the reduction."
+},
+{"topic": "Hyperdynamic circulation",
+ "stem": "A 58-year-old man is 5 hours into a free fibular flap reconstruction of the mandible. He has received crystalloid and colloid. His haemoglobin is 9.2 g/dl, MAP 85 mmHg, CVP 4 mmHg above baseline and core–peripheral temperature gap 0.8 °C.",
+ "lead": "What is the most appropriate management of his haemoglobin?",
+ "options": ["Transfuse 2 units of red cells", "Transfuse to a haematocrit of 40%", "No transfusion; continue current management", "Give 1 unit of red cells", "Give fresh frozen plasma"],
+ "answer": 2,
+ "explanation": "A haematocrit of about 30% is optimal for flap flow because viscosity rises steeply above 40%, so transfusion is indicated only if Hb falls below 8 g/dl. His other targets (MAP, CVP +3–5 above baseline, Δt < 1 °C) are already met."
+},
+{"topic": "Temperature",
+ "stem": "Two hours into a free latissimus dorsi flap reconstruction, a 45-year-old woman has a core temperature of 36.8 °C and a peripheral temperature of 32.9 °C. Her MAP is 70 mmHg and CVP is at her baseline.",
+ "lead": "What is the most appropriate interpretation and action?",
+ "options": ["Normal gradient; no action needed", "Excess anaesthetic depth; reduce volatile", "Hypervolaemia; give a diuretic", "Inadequate analgesia; give remifentanil bolus", "Peripheral vasoconstriction from hypovolaemia or cooling; give fluid and warm"],
+ "answer": 4,
+ "explanation": "The core–peripheral gap (Δt) should be below 1 °C; a gap of nearly 4 °C indicates peripheral vasoconstriction, reflecting hypovolaemia or cooling, both of which reduce flap flow. Fluid to a CVP 3–5 above baseline and forced-air warming are needed."
+},
+{"topic": "Analgesia",
+ "stem": "A 60-year-old woman is having a free TRAM flap breast reconstruction. A thoracic epidural catheter was sited before induction. She has had significant blood loss and is estimated to be about 10% hypovolaemic when the trainee proposes loading the epidural.",
+ "lead": "What is the most appropriate management?",
+ "options": ["Load the epidural now to reduce the stress response", "Restore circulating volume first, then start the epidural", "Load the epidural and support MAP with a β-blocker", "Load the epidural and give sodium nitroprusside", "Remove the catheter; epidurals are contraindicated"],
+ "answer": 1,
+ "explanation": "Epidural sympathectomy combined with 10% hypovolaemia reduces flap flow by about 40%, so the epidural should be started late, once the patient is filled. β-blockers and sodium nitroprusside reduce flap flow and should be avoided; epidurals are used with caution rather than contraindicated."
+}
+]

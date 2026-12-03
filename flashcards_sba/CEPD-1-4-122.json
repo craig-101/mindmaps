@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Monitoring trap",
+    "stem": "A 55-year-old man who smokes 40 cigarettes a day, including one just before arriving at hospital, is anaesthetised for an urgent laparotomy. His pulse oximeter reads 99% on FiO₂ 0.5, yet an arterial sample shows a carboxyhaemoglobin of 12%.",
+    "lead": "Which statement best describes his true oxygenation?",
+    "options": [
+      "Oxygen delivery is preserved because CO shifts the dissociation curve to the right",
+      "The oximeter accurately reflects oxygen delivery because COHb does not absorb light",
+      "The oximeter underestimates oxyhaemoglobin saturation",
+      "Raising the FiO₂ to 1.0 will normalise the pulse oximeter reading",
+      "The oximeter overestimates the saturation, and oxygen release to tissues is also impaired"
+    ],
+    "answer": 4,
+    "explanation": "A standard pulse oximeter reads COHb as oxyhaemoglobin, so it overestimates saturation. Carbon monoxide also shifts the dissociation curve to the left, so less oxygen is released to tissues, leaving little reserve before desaturation. The left (not right) shift is the tempting error."
+  },
+  {
+    "topic": "Night before",
+    "stem": "A 60-year-old heavy smoker is listed for elective varicose vein surgery tomorrow morning. He says he cannot stop smoking completely but is willing to make one change before his operation.",
+    "lead": "What is the most useful short-term advice to improve his oxygen delivery?",
+    "options": [
+      "Avoid cigarettes the night before and the morning of surgery",
+      "Halve the number of cigarettes smoked from now",
+      "Take nicotine replacement only on the morning of surgery",
+      "Stop smoking 2 hours before coming to theatre",
+      "Switch to low-tar cigarettes for the next 24 hours"
+    ],
+    "answer": 0,
+    "explanation": "COHb has a half-life of about 4–6 hours (longer during sleep), so overnight abstinence lowers COHb and improves oxygen delivery; smoking late at night and early in the morning is worst. Two hours is too short for COHb to fall meaningfully, and partial quitters may suffer worse withdrawal."
+  },
+  {
+    "topic": "Weeks to months",
+    "stem": "A 48-year-old smoker attends a pre-operative clinic 6 weeks before elective hip arthroplasty. She asks whether stopping now is worthwhile, having read that stopping shortly before surgery may increase complications.",
+    "lead": "What is the most appropriate advice?",
+    "options": [
+      "She should continue smoking until after surgery to avoid increased sputum",
+      "She should stop now: there are benefits at every stage and it is still worth stopping late",
+      "She should cut down by half rather than stop completely",
+      "She should only stop the night before to avoid withdrawal",
+      "Stopping is not worthwhile unless she can delay surgery by 6 months"
+    ],
+    "answer": 1,
+    "explanation": "Specific benefits accrue at specific times: COHb falls overnight, airway reactivity improves by 48 h, cilia and sputum improve over weeks, and by 6 months risk equals never-smokers. Although complications may rise transiently at 1–2 months, it is still worth stopping late, and surgery is a teachable moment. Partial quitting can worsen withdrawal."
+  },
+  {
+    "topic": "Drugs",
+    "stem": "A 52-year-old man who smokes 30 cigarettes a day is admitted for elective colorectal surgery with a planned 7-day stay. He wants to stop smoking but is worried about cravings and irritability on the ward.",
+    "lead": "What is the most appropriate intervention on admission?",
+    "options": [
+      "Allow him to smoke outside the hospital to avoid withdrawal",
+      "Advise him to cut down gradually during his stay",
+      "Offer nicotine replacement therapy with brief cessation advice",
+      "Warn him of the risks of smoking and defer support until discharge",
+      "Prescribe a benzodiazepine for withdrawal symptoms"
+    ],
+    "answer": 2,
+    "explanation": "Nicotine replacement doubles quit success and relieves psychological withdrawal, and support rather than threats is more effective; brief advice and pre-discharge advice also improve abstinence. Partial quitters experience worse withdrawal, and hospitals help by restricting smoking."
+  }
+]

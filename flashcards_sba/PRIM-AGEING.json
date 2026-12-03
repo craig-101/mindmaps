@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Renal",
+  "stem": "An 84-year-old frail woman weighing 45 kg is listed for hip fracture surgery. Her serum creatinine is within the laboratory reference range. The team plans to give a renally excreted drug at a standard adult dose on the basis that her renal function is 'normal'.",
+  "lead": "Which explanation best indicates why this assumption is unsafe?",
+  "options": [
+   "Creatinine secretion increases with age, lowering serum levels",
+   "Ageing increases the renal concentrating ability",
+   "GFR has fallen with age, but reduced muscle mass keeps creatinine in the normal range",
+   "Renal blood flow increases with age to preserve GFR",
+   "Albumin falls with age, increasing creatinine clearance"
+  ],
+  "answer": 2,
+  "explanation": "GFR falls by about 1 ml/min/year after 40, but because muscle mass also falls, creatinine production falls and serum creatinine can stay 'normal' despite a substantially reduced GFR. Concentrating and sodium-conserving ability decline rather than increase with age."
+ },
+ {
+  "topic": "Pharmacodynamics",
+  "stem": "An 88-year-old man is anaesthetised for a laparotomy. Thirty seconds after a carefully calculated reduced dose of propofol he is still responsive to voice, and the trainee reaches for a second full bolus.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Wait longer, as slower arm–brain circulation delays onset",
+   "Give a second full induction dose immediately",
+   "Switch to a benzodiazepine for induction",
+   "Give an anticholinergic to speed the circulation",
+   "Abandon intravenous induction for an inhalational technique"
+  ],
+  "answer": 0,
+  "explanation": "Older people have a slower arm–brain circulation time, so induction agents act later; they are also more sensitive to propofol, so stacking doses causes overshoot and hypotension. Doses should be reduced and titrated slowly. Benzodiazepines and anticholinergics are best avoided because of delirium risk."
+ },
+ {
+  "topic": "Cardiovascular",
+  "stem": "A 79-year-old woman with hypertension and left ventricular hypertrophy develops new atrial fibrillation with a ventricular rate of 140/min during a hemiarthroplasty. Her blood pressure falls sharply despite a normal ejection fraction on a recent echocardiogram.",
+  "lead": "Which mechanism best explains her disproportionate haemodynamic deterioration?",
+  "options": [
+   "Increased β-receptor responsiveness to catecholamines",
+   "Reduced afterload from stiff arteries",
+   "Enhanced baroreflex causing vasodilation",
+   "Loss of atrial kick in a stiff ventricle with diastolic dysfunction",
+   "Increased elastic recoil of the aorta"
+  ],
+  "answer": 3,
+  "explanation": "The aged, hypertrophied left ventricle has diastolic dysfunction and relies on atrial contraction for filling, so AF (and the short diastole of a fast rate) markedly reduces stroke volume. Ageing reduces β-receptor responsiveness and baroreflex function, and stiff arteries increase rather than reduce afterload."
+ },
+ {
+  "topic": "Respiratory",
+  "stem": "A 75-year-old man with no lung disease has an arterial blood gas on air before elective surgery. Using the approximate relationship PaO₂ ≈ 13.3 − (age/30) kPa, you estimate his expected PaO₂.",
+  "lead": "What is his approximate expected PaO₂?",
+  "options": [
+   "8.3 kPa",
+   "9.3 kPa",
+   "10.8 kPa",
+   "11.8 kPa",
+   "13.3 kPa"
+  ],
+  "answer": 2,
+  "explanation": "75/30 = 2.5, so PaO₂ ≈ 13.3 − 2.5 ≈ 10.8 kPa. PaO₂ falls with age mainly because reduced elastic recoil raises closing capacity, causing airway closure and V/Q mismatch during tidal breathing; 13.3 kPa ignores the age effect."
+ }
+]

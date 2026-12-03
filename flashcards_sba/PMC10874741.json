@@ -1,0 +1,20 @@
+[
+{"topic": "Excitation–contraction coupling",
+ "stem": "Isolated skeletal muscle fibres are placed in a calcium-free extracellular solution and stimulated electrically. Twitch contractions continue normally for a short period.",
+ "lead": "Which mechanism best explains this?",
+ "options": ["Calcium entry through Cav1.1 triggers calcium-induced calcium release", "Store-operated calcium entry through Orai1 channels", "Calcium entry through the Na⁺/Ca²⁺ exchanger", "Calcium entry through nicotinic acetylcholine receptors", "Voltage-sensing Cav1.1 mechanically coupled to RYR1"],
+ "answer": 4,
+ "explanation": "In skeletal muscle, Cav1.1 (the DHPR) acts as a voltage sensor in the t-tubule and is mechanically coupled to RYR1. It releases SR calcium without needing extracellular Ca²⁺ entry. Store-operated entry refills depleted stores during sustained activity and is not needed for a single twitch. Calcium-induced calcium release is the cardiac mechanism."},
+{"topic": "Malignant hyperthermia",
+ "stem": "A 22-year-old man with a known RYR1 variant has a muscle biopsy for research. His fibres show increased calcium entry during repetitive depolarisation, which depends on Cav1.1.",
+ "lead": "Which drug inhibits both RYR1 release and this calcium entry pathway?",
+ "options": ["Dantrolene", "Verapamil", "Magnesium sulfate", "Sugammadex", "Nifedipine"],
+ "answer": 0,
+ "explanation": "Calcium entry during repetitive depolarisation that depends on Cav1.1 is excitation-coupled calcium entry (ECCE), which is increased in MH variants. Dantrolene inhibits both RYR1 and ECCE. Calcium channel blockers do not treat MH, and sugammadex reverses aminosteroid neuromuscular block only."},
+{"topic": "ICU-acquired weakness",
+ "stem": "A 58-year-old man is weak in all four limbs after 3 weeks of ventilation for septic shock. Direct muscle stimulation produces reduced compound muscle action potentials, and sensory nerve studies are normal.",
+ "lead": "Which mechanism best explains his weakness?",
+ "options": ["Antibodies against acetylcholine receptors", "Axonal degeneration of sensory and motor nerves", "Loss of muscle membrane excitability from Nav1.4 inactivation", "Excess store-operated calcium entry", "Upregulation of extrajunctional acetylcholine receptors"],
+ "answer": 2,
+ "explanation": "Reduced direct muscle excitability with normal sensory studies suggests critical illness myopathy. In this condition, Nav1.4 inactivation reduces membrane excitability and myosin is lost. Critical illness polyneuropathy would also affect sensory nerves. Antibodies against acetylcholine receptors cause myasthenia gravis, not ICU-acquired weakness."}
+]

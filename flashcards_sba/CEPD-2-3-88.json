@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Neuromuscular blockers",
+  "stem": "A 60 kg woman with generalised myasthenia gravis, well controlled on pyridostigmine, needs a laparotomy for which neuromuscular blockade is required. The usual intubating dose of atracurium is 0.5 mg/kg. Neuromuscular monitoring will be used.",
+  "lead": "What is the most appropriate initial dose of atracurium?",
+  "options": [
+   "3 mg",
+   "10 mg",
+   "20 mg",
+   "30 mg",
+   "60 mg"
+  ],
+  "answer": 1,
+  "explanation": "Patients with myasthenia are very sensitive to non-depolarising blockers, and about 30–40% of the usual dose is used: 0.5 mg/kg × 60 kg = 30 mg, and 30–40% of that is about 10 mg, titrated against neuromuscular monitoring. A full 30 mg dose risks prolonged block, and 3 mg is a tenfold underestimate."
+ },
+ {
+  "topic": "Predictors of ventilation",
+  "stem": "A 55-year-old man with myasthenia gravis is assessed before trans-sternal thymectomy. He was diagnosed 8 years ago, has moderate generalised weakness without bulbar symptoms, and has no other lung disease. His forced vital capacity is 2.4 l.",
+  "lead": "Which feature of his assessment most strongly suggests he may need postoperative ventilation?",
+  "options": [
+   "Forced vital capacity of 2.4 l",
+   "Male sex",
+   "Absence of bulbar symptoms",
+   "Age over 50 years",
+   "Planned use of a nasal tube"
+  ],
+  "answer": 0,
+  "explanation": "Predictors of the need for postoperative ventilation include an FVC below 2.9 l, disease for more than 6 years, grade III or IV disease and chronic respiratory disease, so his FVC (and long disease duration) are the key findings. Absence of bulbar symptoms is reassuring, and sex is not a recognised predictor."
+ },
+ {
+  "topic": "Neuromuscular blockers",
+  "stem": "A 35-year-old woman with myasthenia gravis needs an emergency appendicectomy with rapid sequence induction. The trainee asks how her response to suxamethonium will differ from that of a patient without myasthenia.",
+  "lead": "Which response is most likely?",
+  "options": [
+   "Increased sensitivity, so the dose should be reduced",
+   "Hyperkalaemia from receptor up-regulation",
+   "An exaggerated rise in intragastric pressure",
+   "No difference from a normal patient",
+   "Relative resistance, so a larger dose may be needed"
+  ],
+  "answer": 4,
+  "explanation": "With fewer functional acetylcholine receptors, patients with myasthenia are resistant to suxamethonium, so a larger dose may be needed, although this increases the risk of a phase II block. They are, by contrast, very sensitive to non-depolarising drugs. Hyperkalaemia from receptor up-regulation occurs in denervation, not myasthenia."
+ },
+ {
+  "topic": "Associations & drugs",
+  "stem": "A 40-year-old woman with myasthenia gravis is recovering well on the HDU after thymectomy, with an FVC of 2.8 l. She develops a urinary tract infection and is started on a new drug. Six hours later her ptosis, dysphagia and limb weakness have worsened and her FVC has fallen to 1.6 l.",
+  "lead": "Which newly started drug is most likely to be responsible?",
+  "options": [
+   "Nitrofurantoin",
+   "Gentamicin",
+   "Paracetamol",
+   "Ondansetron",
+   "Enoxaparin"
+  ],
+  "answer": 1,
+  "explanation": "Aminoglycosides such as gentamicin impair neuromuscular transmission and can precipitate a myasthenic deterioration, as can polymyxins, quinine, procainamide and β-blockers. Paracetamol, ondansetron and enoxaparin have no such effect."
+ }
+]

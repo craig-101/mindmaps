@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Gestational (GT)",
+    "stem": "A 31-year-old woman at 38 weeks' gestation in her first pregnancy requests epidural analgesia. She is normotensive with no proteinuria and no bleeding history. Her platelet count is 105 × 10⁹/L, down from 190 × 10⁹/L at booking; clotting screen is normal.",
+    "lead": "Which is the most likely diagnosis?",
+    "options": [
+      "Disseminated intravascular coagulation",
+      "HELLP syndrome",
+      "Type 2B von Willebrand disease",
+      "Immune thrombocytopenia",
+      "Gestational thrombocytopenia"
+    ],
+    "answer": 4,
+    "explanation": "Gestational thrombocytopenia accounts for 75% of cases, occurs in the third trimester, is asymptomatic and usually keeps the count above 100 × 10⁹/L. ITP is commonest in the first and second trimesters, and HELLP is less likely without hypertension, although 15% of HELLP cases lack hypertension or proteinuria, so the trend should be watched."
+  },
+  {
+    "topic": "CNB in pre-eclampsia",
+    "stem": "A 27-year-old woman with severe pre-eclampsia at 34 weeks is in labour and requests an epidural. Her platelet count was 110 × 10⁹/L 10 hours ago and 92 × 10⁹/L 4 hours ago.",
+    "lead": "What is the most appropriate next step before siting the epidural?",
+    "options": [
+      "Check PT, APTT and fibrinogen and proceed with caution if normal",
+      "Proceed without further tests because the count is above 75 × 10⁹/L",
+      "Refuse neuraxial block and plan remifentanil analgesia",
+      "Transfuse platelets before insertion",
+      "Give desmopressin before insertion"
+    ],
+    "answer": 0,
+    "explanation": "In pre-eclampsia, a count of 75–100 × 10⁹/L warrants caution with a check of PT, APTT and fibrinogen, and the count and clotting should be within 6 hours because platelets can fall rapidly; the trend matters more than a single value. Above 100 × 10⁹/L there is no extra risk, and declining neuraxial block outright ignores the risks of general anaesthesia."
+  },
+  {
+    "topic": "VWD and neuraxial block",
+    "stem": "A 29-year-old woman with type 1 von Willebrand disease is admitted in labour at 39 weeks. Third-trimester factor levels showed VWF and FVIII both above 0.5 IU/ml, and her coagulation screen is normal. She requests epidural analgesia.",
+    "lead": "What is the most appropriate plan?",
+    "options": [
+      "Give VWF concentrate before any neuraxial block",
+      "Site the epidural and plan catheter removal soon after delivery",
+      "Decline neuraxial block because of the bleeding disorder",
+      "Use desmopressin before insertion and restrict fluids",
+      "Give an NSAID-based analgesic regimen instead"
+    ],
+    "answer": 1,
+    "explanation": "In type 1 VWD, neuraxial block is acceptable if VWF and FVIII are above 0.5 IU/ml with normal clotting, since VWF rises 2–3× in pregnancy. The catheter should be removed soon after delivery because levels fall by around 7 days postpartum. Neuraxial block is avoided in types 2 and 3 even after replacement, and NSAIDs should be avoided in VWD."
+  },
+  {
+    "topic": "Haemophilia carriers",
+    "stem": "A 30-year-old haemophilia B carrier is at 36 weeks' gestation. Her factor IX level is 0.35 IU/ml. The obstetric team suggest desmopressin to cover delivery, as they have used it for a haemophilia A carrier.",
+    "lead": "What is the best reason this strategy is unsuitable?",
+    "options": [
+      "Haemophilia B carriers cannot have a vaginal delivery",
+      "FIX rises in pregnancy so no treatment is needed",
+      "Desmopressin raises FVIII but not FIX",
+      "Desmopressin causes severe thrombocytopenia in carriers",
+      "Desmopressin is contraindicated in all pregnant women"
+    ],
+    "answer": 2,
+    "explanation": "Desmopressin raises FVIII (and VWF) but not FIX, so it is ineffective for haemophilia B. FVIII rises in pregnancy but FIX does not, so her level is likely to remain below the target of 0.5 IU/ml and she needs a haematology-led plan for factor replacement. Elective Caesarean section is considered for an affected male fetus but is not mandatory."
+  }
+]

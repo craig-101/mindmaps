@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Neurobiology",
+  "stem": "In a laboratory study, volunteers are given morphine for experimental pain over several days. On the test day they receive saline that they believe is morphine and report analgesia. Before the saline, one group is given naloxone.",
+  "lead": "What effect would naloxone be expected to have on the placebo analgesia?",
+  "options": [
+   "Enhance it via CCK release",
+   "Block it, because opioid-conditioned placebo uses endogenous opioids",
+   "No effect, as the response is purely psychological",
+   "Block it only if the placebo was NSAID-conditioned",
+   "Convert it into a nocebo hyperalgesia"
+  ],
+  "answer": 1,
+  "explanation": "Naloxone blocks opioid-conditioned placebo analgesia, showing it is mediated by endogenous opioids. NSAID-conditioned placebo works via endocannabinoids (CB1) rather than opioids. CCK opposes placebo analgesia, and proglumide (a CCK antagonist) enhances it."
+ },
+ {
+  "topic": "Procedures",
+  "stem": "A 55-year-old with chronic low back pain reports 60% pain relief after a single diagnostic lumbar medial branch block. He asks to proceed straight to radiofrequency denervation.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Proceed to radiofrequency denervation",
+   "Give a facet joint steroid injection instead",
+   "Repeat the diagnostic block before radiofrequency",
+   "Discharge, as a placebo response is likely",
+   "Proceed only if relief exceeds 80%"
+  ],
+  "answer": 2,
+  "explanation": "Medial branch blocks have false-positive rates of 25–41%, and saline facet injections give more than 50% relief in about a third of patients, so a confirmatory repeat block is advised before radiofrequency. Discharging him assumes the response is placebo without testing it."
+ },
+ {
+  "topic": "Mistaken for placebo",
+  "stem": "Patients are enrolled in a trial when their chronic pain flares to its worst. Both treatment and no-treatment arms improve by the next visit.",
+  "lead": "Which phenomenon best explains improvement in the no-treatment arm?",
+  "options": [
+   "Placebo effect",
+   "Nocebo effect",
+   "Classical conditioning",
+   "Regression to the mean",
+   "Hawthorne effect"
+  ],
+  "answer": 3,
+  "explanation": "Patients recruited at extreme pain scores tend to move back towards their average, so they improve with no intervention. This is regression to the mean, which can be mistaken for placebo. The placebo effect is defined as the difference between the placebo and no-treatment arms, so it cannot explain change in the no-treatment arm."
+ },
+ {
+  "topic": "Using it well",
+  "stem": "A pain specialist is starting a patient on a new neuropathic agent. She wants to maximise benefit while remaining ethical.",
+  "lead": "Which approach is most likely to enhance the treatment effect?",
+  "options": [
+   "Give the drug covertly in the patient's usual medicines",
+   "Prescribe an inert tablet described as a strong analgesic",
+   "Emphasise every possible side-effect in detail before starting",
+   "Avoid discussing expectations to prevent bias",
+   "Give it openly with honest, positive information about expected benefit"
+  ],
+  "answer": 4,
+  "explanation": "Open administration beats hidden administration, and positive but honest information improves the effect. Deceptive placebo is unethical, and dwelling on side-effects risks nocebo responses. Placebo effects are unavoidable, so they should be harnessed rather than ignored."
+ }
+]

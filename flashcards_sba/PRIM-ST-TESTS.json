@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Non-parametric",
+  "stem": "A trial randomises 60 patients to either a fascial plane block or no block before laparotomy. The primary outcome is pain score on a 0–10 numerical rating scale at 24 h, and the data are clearly skewed rather than normally distributed.",
+  "lead": "Which statistical test is most appropriate to compare the two groups?",
+  "options": [
+   "Student's unpaired t-test",
+   "Mann–Whitney U test",
+   "Wilcoxon signed-rank test",
+   "Chi-squared test",
+   "Kruskal–Wallis test"
+  ],
+  "answer": 1,
+  "explanation": "Two independent groups with non-normal data are compared with the Mann–Whitney U test. The unpaired t-test assumes normality, the Wilcoxon signed-rank test is for paired data, and Kruskal–Wallis is for more than two groups."
+ },
+ {
+  "topic": "Agreement",
+  "stem": "Investigators want to know whether a new non-invasive cardiac output monitor can replace thermodilution. They measure cardiac output with both methods simultaneously in 40 patients.",
+  "lead": "Which analysis is most appropriate to assess agreement between the two methods?",
+  "options": [
+   "Pearson correlation coefficient",
+   "Paired t-test",
+   "Linear regression",
+   "Kappa statistic",
+   "Bland–Altman plot"
+  ],
+  "answer": 4,
+  "explanation": "A Bland–Altman plot of differences against means shows bias and limits of agreement between two measurement methods. Correlation measures association, not agreement, and kappa assesses agreement between observers for categorical data."
+ },
+ {
+  "topic": "Multiple comparisons",
+  "stem": "A study compares 10 different secondary outcomes between two groups, each with a separate significance test. The authors want to keep the overall chance of a false positive result at 5%, using a Bonferroni correction.",
+  "lead": "What significance level should be applied to each individual test?",
+  "options": [
+   "0.0005",
+   "0.005",
+   "0.01",
+   "0.05",
+   "0.5"
+  ],
+  "answer": 1,
+  "explanation": "The Bonferroni correction divides α by the number of tests: 0.05 / 10 = 0.005. Using 0.05 for each test greatly increases the chance of a type I error across multiple comparisons."
+ },
+ {
+  "topic": "Errors",
+  "stem": "A pilot study of 24 patients compares two antiemetics and finds a lower PONV rate with the new drug, but with p = 0.30. No sample size calculation was performed, and a much larger trial later shows a real, clinically important difference.",
+  "lead": "Which best describes the error in the pilot study's conclusion of no difference?",
+  "options": [
+   "Type I error",
+   "Multiple comparisons error",
+   "Selection bias",
+   "Type II error",
+   "Confounding"
+  ],
+  "answer": 3,
+  "explanation": "Failing to detect a real difference is a type II (β) error, a typical risk of an underpowered study. A type I error is a false positive, rejecting a true null hypothesis."
+ }
+]

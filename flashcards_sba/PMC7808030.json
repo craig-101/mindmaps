@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Max doses (mg/kg)",
+  "stem": "A 70 kg man is having excision of a large lipoma under local infiltration. The surgeon wants to use lidocaine 1% with adrenaline. He has normal hepatic and cardiac function.",
+  "lead": "What is the maximum volume of lidocaine 1% with adrenaline that can be given?",
+  "options": [
+   "4.9 ml",
+   "21 ml",
+   "24.5 ml",
+   "49 ml",
+   "63 ml"
+  ],
+  "answer": 3,
+  "explanation": "The maximum dose of lidocaine with adrenaline is 7 mg/kg, so 7 × 70 = 490 mg; lidocaine 1% contains 10 mg/ml, giving 49 ml. 21 ml uses the plain lidocaine limit of 3 mg/kg, 63 ml the 9 mg/kg airway topical limit, 24.5 ml assumes a 2% solution, and 4.9 ml is a decimal error."
+ },
+ {
+  "topic": "Key properties",
+  "stem": "A surgeon tries to incise and drain a large, inflamed perianal abscess after infiltrating lidocaine around it. Ten minutes later the patient still feels sharp pain despite an appropriate dose.",
+  "lead": "Which mechanism best explains the poor block?",
+  "options": [
+   "Increased protein binding of lidocaine in inflamed tissue",
+   "The acidic tissue increases the ionised fraction, so less drug crosses the nerve membrane",
+   "Rapid hydrolysis by plasma cholinesterase in inflamed tissue",
+   "Use-dependent block is prevented by inflammation",
+   "Inflammation reduces lipid solubility of the drug"
+  ],
+  "answer": 1,
+  "explanation": "Local anaesthetics are weak bases; in acidic, inflamed tissue more drug is ionised, and only the unionised form crosses the nerve membrane to reach its binding site inside the sodium channel. Lidocaine is an amide metabolised in the liver, not by plasma cholinesterase, and protein binding governs duration rather than onset."
+ },
+ {
+  "topic": "Key properties",
+  "stem": "Two equipotent epidural top-ups are compared for urgent Caesarean section: one of lidocaine and one of bupivacaine. The lidocaine block reaches the required height noticeably faster.",
+  "lead": "Which property best explains the faster onset of lidocaine?",
+  "options": [
+   "Higher lipid solubility",
+   "Higher protein binding",
+   "Ester linkage",
+   "Lower pKa, giving a larger unionised fraction at physiological pH",
+   "Longer carbon chain"
+  ],
+  "answer": 3,
+  "explanation": "Onset is determined by pKa: lidocaine (pKa 7.8) is closer to physiological pH than bupivacaine (8.1), so more is unionised and crosses the nerve membrane faster. Lipid solubility determines potency and protein binding determines duration; both are higher for bupivacaine, and both drugs are amides."
+ },
+ {
+  "topic": "Toxicity & new agents",
+  "stem": "Shortly after an intravenous regional anaesthetic for hand surgery using a large dose of local anaesthetic, a patient appears cyanosed. Her SpO2 reads 88% despite supplemental oxygen, she is not breathless, and her arterial blood is dark brown.",
+  "lead": "Which mechanism best explains these findings?",
+  "options": [
+   "Bupivacaine binding to cardiac sodium channels",
+   "Ester metabolism to PABA",
+   "Ropivacaine-induced bronchospasm",
+   "Hepatic accumulation of an amide local anaesthetic",
+   "Prilocaine metabolism to o-toluidine, oxidising haemoglobin"
+  ],
+  "answer": 4,
+  "explanation": "Prilocaine is metabolised to o-toluidine, which oxidises haemoglobin to methaemoglobin, causing cyanosis, a low SpO2 unresponsive to oxygen and dark brown blood. PABA from ester metabolism is linked to allergy, and bupivacaine cardiotoxicity causes arrhythmias rather than cyanosis with normal breathing."
+ }
+]

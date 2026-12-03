@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Paracetamol and codeine",
+  "stem": "A 38-year-old white woman phones the day surgery unit the evening after a laparoscopic sterilisation. She has taken co-codamol 30/500 regularly as instructed and has no nausea or constipation, but reports that it has had no effect on her pain, whereas paracetamol alone helped slightly. She is taking no other medicines.",
+  "lead": "Which mechanism best explains the lack of effect of codeine?",
+  "options": [
+   "Rapid development of opioid tolerance",
+   "Induction of hepatic glucuronidation",
+   "Poor oral absorption of codeine",
+   "Competitive antagonism by paracetamol",
+   "Absent CYP2D6 activity"
+  ],
+  "answer": 4,
+  "explanation": "Codeine is a prodrug; about 10% is O-demethylated to morphine by CYP2D6, which is absent in about 7% of white people, so these patients get little analgesia from it. Tolerance does not develop within a day, and paracetamol does not antagonise opioids."
+ },
+ {
+  "topic": "Local anaesthesia",
+  "stem": "A 60 kg man is having a day-case inguinal hernia repair under general anaesthesia. The surgeon plans to infiltrate the wound and perform an ilioinguinal block with 0.5% plain bupivacaine, using a maximum dose of 2 mg/kg.",
+  "lead": "What is the maximum volume of 0.5% bupivacaine that can be used?",
+  "options": [
+   "12 ml",
+   "24 ml",
+   "48 ml",
+   "60 ml",
+   "240 ml"
+  ],
+  "answer": 1,
+  "explanation": "Maximum dose = 2 mg/kg × 60 kg = 120 mg. A 0.5% solution contains 5 mg/ml, so 120 ÷ 5 = 24 ml. 48 ml would be correct for a 0.25% solution, and 240 ml comes from reading 0.5% as 0.5 mg/ml."
+ },
+ {
+  "topic": "Preload and protocol",
+  "stem": "A 45-year-old woman has a day-case bunionectomy under general anaesthesia with an ankle block using long-acting local anaesthetic. In the second-stage recovery area she has no pain, is eating and drinking, and is ready for discharge home with oral analgesics.",
+  "lead": "When should she take her first dose of oral analgesia?",
+  "options": [
+   "Before discharge, while the block is still working",
+   "As soon as she feels the block begin to wear off",
+   "When her pain reaches a moderate level",
+   "At bedtime, to cover the first night",
+   "Only if pain is not controlled by elevation"
+  ],
+  "answer": 0,
+  "explanation": "The first oral dose should be given before the local anaesthetic wears off, ideally in recovery, so that analgesia is established when the block regresses; patients should not wait for pain to return. Waiting until the block starts to fade or pain becomes moderate allows severe pain to break through before the oral drugs work."
+ },
+ {
+  "topic": "NSAIDs and opioids",
+  "stem": "A 30-year-old man is having a day-case knee arthroscopy. He has asthma that became much worse after he took aspirin for a headache. His renal function is normal and he has no history of peptic ulcer.",
+  "lead": "Which is the most appropriate regimen to take home?",
+  "options": [
+   "Diclofenac with paracetamol",
+   "Ibuprofen with paracetamol",
+   "Paracetamol with codeine",
+   "Meloxicam once daily",
+   "Tenoxicam once daily"
+  ],
+  "answer": 2,
+  "explanation": "Aspirin-sensitive asthma is a contraindication to NSAIDs, so the multimodal regimen should be built on paracetamol and an opioid such as codeine. All the other options include an NSAID, which risks bronchospasm; once-daily dosing (meloxicam, tenoxicam) does not change this."
+ }
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Carbonic anhydrase inhibitors (proximal)",
+ "stem": "A 62-year-old man taking acetazolamide for glaucoma attends for cataract surgery. His bloods show sodium 139 mmol/L, chloride 112 mmol/L, bicarbonate 17 mmol/L and potassium 3.6 mmol/L. He is otherwise well.",
+ "lead": "Which is the most likely explanation for these results?",
+ "options": ["Hypokalaemic metabolic alkalosis from diuretic use", "Lactic acidosis from occult sepsis", "Hyperchloraemic metabolic acidosis from bicarbonate loss", "Respiratory alkalosis with renal compensation", "Ketoacidosis from starvation"],
+ "answer": 2,
+ "explanation": "Acetazolamide inhibits carbonic anhydrase in the proximal tubule, causing urinary bicarbonate loss and a hyperchloraemic metabolic acidosis. Loop and thiazide diuretics cause hypokalaemic alkalosis, and there is nothing to suggest sepsis or ketosis."},
+{"topic": "Potassium-sparing",
+ "stem": "A 78-year-old woman with heart failure takes ramipril and has recently started spironolactone. She has chronic kidney disease. On admission for a hip fracture her potassium is 6.6 mmol/L.",
+ "lead": "Which explanation best accounts for her hyperkalaemia?",
+ "options": ["Spironolactone blocking aldosterone, compounded by ACE inhibition and renal impairment", "Spironolactone inhibiting NKCC2 in the thick ascending limb", "Ramipril blocking ENaC in the collecting duct", "Release of potassium from fracture haematoma alone", "Spironolactone causing a metabolic alkalosis"],
+ "answer": 0,
+ "explanation": "Spironolactone is an aldosterone antagonist that spares potassium; hyperkalaemia is worse with ACE inhibitors and renal failure. NKCC2 is the loop diuretic target, ENaC is blocked by amiloride, and potassium-sparing diuretics do not cause alkalosis."},
+{"topic": "Loop diuretics (thick ascending limb)",
+ "stem": "A 70-year-old man develops acute pulmonary oedema in recovery after a hip replacement. Intravenous furosemide is given, and his breathlessness improves within minutes, well before any significant urine output.",
+ "lead": "Which action best explains this early improvement?",
+ "options": ["Inhibition of NCC in the distal convoluted tubule", "Osmotic withdrawal of fluid from the lungs", "Direct positive inotropic effect", "Venodilation reducing preload", "Aldosterone antagonism"],
+ "answer": 3,
+ "explanation": "Loop diuretics block NKCC2 in the thick ascending limb, but in acute LVF furosemide causes venodilation before diuresis, reducing preload. NCC is the thiazide target, and furosemide has no osmotic or inotropic action."}
+]

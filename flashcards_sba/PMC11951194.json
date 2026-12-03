@@ -1,0 +1,20 @@
+[
+{"topic": "Safety",
+ "stem": "A ventilated ICU patient with septic shock has a non-diagnostic transthoracic echo, with 4 of 17 LV segments not visualised. The intensivist plans an ultrasound-enhancing agent. The patient has a documented severe allergy to polyethylene glycol (PEG).",
+ "lead": "What is the most appropriate course of action?",
+ "options": ["Use SonoVue", "Use Luminity", "Use Optison", "Use agitated saline instead", "Avoid all contrast agents and proceed to TOE"],
+ "answer": 2,
+ "explanation": "Allergy to a component is the only absolute contraindication to ultrasound-enhancing agents. SonoVue and Luminity are lipid-shelled agents and should be avoided in PEG allergy, whereas Optison (perflutren with human albumin) is PEG-free. Agitated saline is cleared by the lungs and does not opacify the LV cavity, so it cannot define the endocardial border."},
+{"topic": "Physics",
+ "stem": "A trainee gives a bolus of an ultrasound-enhancing agent during transthoracic echo but sees the LV cavity opacify briefly and then rapidly clear with a swirling appearance. The machine is on the standard 2D imaging preset.",
+ "lead": "Which change is most likely to improve the images?",
+ "options": ["Increase the mechanical index to improve penetration", "Switch to the contrast preset with a low mechanical index", "Give agitated saline instead", "Switch to a higher-frequency probe", "Give a larger bolus at the same settings"],
+ "answer": 1,
+ "explanation": "Standard 2D imaging uses a high mechanical index (1–1.3), which destroys the microspheres. A low mechanical index (0.1–0.3) makes them oscillate non-linearly, producing harmonics that separate contrast from tissue, so the machine's contrast preset should be used. No special probe is needed, and a larger bolus will still be destroyed at high MI."},
+{"topic": "Agitated saline vs UEA",
+ "stem": "A young patient with a cryptogenic stroke and unexplained hypoxaemia on ICU is being assessed for a patent foramen ovale. The intensivist is choosing between an agitated saline bubble study and an ultrasound-enhancing agent.",
+ "lead": "Why is agitated saline, rather than an ultrasound-enhancing agent, the appropriate test for shunt?",
+ "options": ["Saline bubbles are normally filtered by the lungs, so left-heart bubbles indicate a shunt", "Saline bubbles are smaller than UEA microspheres", "UEA microspheres are contraindicated when a shunt is present", "Saline provides better endocardial border definition", "UEA requires a high mechanical index to visualise the atria"],
+ "answer": 0,
+ "explanation": "Agitated saline bubbles are normally cleared by the pulmonary capillaries, so bubbles appearing in the left heart indicate a shunt. UEA microspheres are smaller than 7 µm and cross the pulmonary capillaries intact, so they would appear in the left heart regardless. Shunt and pulmonary hypertension are not contraindications to UEA."}
+]

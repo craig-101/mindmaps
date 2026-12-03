@@ -1,0 +1,30 @@
+[
+{"topic": "Pharynx",
+ "stem": "A 55-year-old man with limited mouth opening is having an awake fibreoptic intubation. His nose has been anaesthetised with cocaine pledgets, but as the scope passes over the posterior third of his tongue he gags repeatedly.",
+ "lead": "Which nerve is most likely to have been inadequately anaesthetised?",
+ "options": ["Recurrent laryngeal nerve", "Internal branch of the superior laryngeal nerve", "Maxillary division of the trigeminal nerve", "Glossopharyngeal nerve", "Hypoglossal nerve"],
+ "answer": 3,
+ "explanation": "The posterior third of the tongue and the pharynx are supplied by the glossopharyngeal nerve, usually anaesthetised with 10% lidocaine spray. The trigeminal nerve via the sphenopalatine ganglion supplies the nose, and the superior and recurrent laryngeal nerves supply the larynx above and below the cords."
+},
+{"topic": "Larynx",
+ "stem": "During preparation for an awake fibreoptic intubation, the anaesthetist performs a cricothyroid puncture, aspirates air and injects 2–3 ml of 2% lidocaine. The patient coughs vigorously.",
+ "lead": "Which nerve territory is primarily anaesthetised by this injection?",
+ "options": ["Recurrent laryngeal nerve, below the cords", "Superior laryngeal nerve, above the cords", "Glossopharyngeal nerve, oropharynx", "Trigeminal nerve, nasal mucosa", "Vagal pharyngeal branches, hypopharynx"],
+ "answer": 0,
+ "explanation": "Injection through the cricothyroid membrane anaesthetises the tracheal and infraglottic mucosa supplied by the recurrent laryngeal nerve; the resulting cough spreads some solution upwards. The supraglottic larynx is supplied by the superior laryngeal nerve, which is blocked separately at the thyrohyoid membrane."
+},
+{"topic": "Sedation",
+ "stem": "A 68-year-old man with a large laryngeal tumour has inspiratory stridor at rest. An awake fibreoptic intubation is planned in theatre with an ENT surgeon scrubbed and ready.",
+ "lead": "What is the most appropriate approach to sedation?",
+ "options": ["Midazolam boluses titrated to sleep", "Propofol TCI to loss of verbal contact", "Temazepam premedication and midazolam increments", "Deep sevoflurane sedation", "Topical anaesthesia with no or minimal sedation"],
+ "answer": 4,
+ "explanation": "Sedation should be avoided in an obstructed airway because over-sedation causes airway obstruction; good topical anaesthesia reduces sedative needs and verbal contact must be maintained. Midazolam or propofol TCI are appropriate for unobstructed airways, but deep or titrated-to-sleep sedation is dangerous here."
+},
+{"topic": "Spray-as-you-go",
+ "stem": "A tracheal tube has just been railroaded over the fibrescope into the trachea of an awake, cooperative patient with an unstable cervical spine. The scope has been withdrawn and the cuff inflated.",
+ "lead": "What is the most appropriate next step before inducing general anaesthesia?",
+ "options": ["Check the tube position on chest X-ray", "Auscultate both axillae", "Confirm a sustained capnography trace", "Ask the patient to phonate", "Perform a neurological examination"],
+ "answer": 2,
+ "explanation": "Tracheal placement must be confirmed with end-tidal CO2 before induction. Auscultation and chest X-ray are less reliable or too slow, and an awake neurological check after intubation is useful in unstable cervical spines but does not confirm tube position."
+}
+]

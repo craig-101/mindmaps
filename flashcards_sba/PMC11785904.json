@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Cervical spine",
+  "stem": "A 35-year-old man is admitted to ICU sedated and ventilated after a road traffic collision. Whole-body CT, reported by a consultant radiologist as high quality, shows no cervical spine injury. He has a severe traumatic brain injury with raised ICP, and he remains in a rigid collar.",
+  "lead": "What is the most appropriate management of his cervical spine?",
+  "options": [
+   "Keep the collar on until an MRI can be performed",
+   "Remove the collar on the basis of the normal consultant-reported CT",
+   "Keep the collar on until he is awake for clinical clearance",
+   "Replace the collar with a softer collar and repeat CT at 48 h",
+   "Keep the collar on and treat raised ICP with osmotherapy"
+  ],
+  "answer": 1,
+  "explanation": "The collar can be removed if a consultant-reported high-quality CT is normal; MRI after a normal CT in obtunded patients is positive in only 0.17%. With raised ICP the collar should be removed and bolsters used instead. Clinical clearance once awake, with a tertiary survey, is still needed later."
+ },
+ {
+  "topic": "Pneumothorax and drains",
+  "stem": "A 50-year-old woman is admitted to ICU after blunt chest trauma and is ventilated with lung-protective settings. CT shows a small anterior pneumothorax on the left with rib fractures. She is haemodynamically stable with SpO₂ 96% on FiO₂ 0.4.",
+  "lead": "What is the most appropriate management of the pneumothorax?",
+  "options": [
+   "Insert a chest drain because she is ventilated",
+   "Needle decompression followed by chest drain",
+   "Reduce PEEP to zero and observe",
+   "Bilateral prophylactic chest drains",
+   "Observe without a drain, mark the side and drain if she deteriorates"
+  ],
+  "answer": 4,
+  "explanation": "A small pneumothorax does not mandate a drain just because the patient is ventilated; fewer than 10% of conservatively managed cases later need one. The side should be marked on the patient and a low threshold kept for drainage if she deteriorates. A large pneumothorax predicts failure of conservative management."
+ },
+ {
+  "topic": "Who needs ICU?",
+  "stem": "A 76-year-old man arrives after a fall from height with an ISS of 25. His prehospital GCS was 6, SBP 85 mmHg, base excess −8 mmol/L and INR 1.6.",
+  "lead": "What is his approximate predicted mortality based on these risk factors?",
+  "options": [
+   "About 3%",
+   "About 20%",
+   "About 45%",
+   "About 86%",
+   "About 100%"
+  ],
+  "answer": 3,
+  "explanation": "In a German cohort with ISS >15, five risk factors predicted mortality: age >70, base excess beyond 6, prehospital GCS 3–8, SBP ≤90 mmHg and INR >1.4. Patients with none had 3.1% mortality and those with all five 86%. The overall cohort mortality was 20.4%."
+ },
+ {
+  "topic": "Assessment on arrival",
+  "stem": "A 45-year-old man is admitted to ICU after a single-vehicle collision into a tree on a straight road in clear weather. Injuries include rib fractures and a splenic laceration managed by angioembolisation. Handover from the emergency department was brief.",
+  "lead": "Which aspect of his assessment is most important to add on admission?",
+  "options": [
+   "Consideration of a medical cause of the collision, such as cardiac, diabetic or drug-related",
+   "Repeat whole-body CT within 6 h",
+   "Routine MRI of the cervical spine",
+   "Immediate tertiary survey within the first hour",
+   "Formal psychiatric assessment before extubation"
+  ],
+  "answer": 0,
+  "explanation": "A medical cause of the incident, such as a cardiac event, diabetic emergency or drugs, should always be considered, particularly with an unexplained single-vehicle collision. Collateral history, log-roll examination, operation notes and final radiology reports complete the assessment. Repeat whole-body CT and routine MRI after a normal CT are not routinely needed."
+ }
+]

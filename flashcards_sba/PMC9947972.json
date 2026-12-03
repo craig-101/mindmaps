@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Timing",
+  "stem": "A 29-year-old woman at 9 weeks' gestation presents with clinical and ultrasound features of acute appendicitis. The surgeon suggests treating her with antibiotics and delaying appendicectomy until the second trimester, which is 'safer for the baby'.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Delay surgery until the second trimester",
+   "Proceed with appendicectomy now; laparoscopy is acceptable",
+   "Delay surgery until after delivery",
+   "Proceed only by open appendicectomy",
+   "Proceed only under neuraxial anaesthesia"
+  ],
+  "answer": 1,
+  "explanation": "Indicated surgery should never be delayed because of pregnancy; only elective surgery waits until after delivery. The second trimester is traditionally preferred for semi-elective cases, but untreated disease and maternal compromise are the greater fetal risk. Laparoscopy is safe in all trimesters, with pneumoperitoneum ≤15 mmHg."
+ },
+ {
+  "topic": "Physiology targets",
+  "stem": "A woman at 28 weeks' gestation is having a laparoscopic cholecystectomy under general anaesthesia. Fifteen minutes after insufflation her end-tidal CO₂ has risen to a value normal for a non-pregnant patient. Oxygenation and blood pressure are satisfactory.",
+  "lead": "What is the most appropriate ventilatory adjustment?",
+  "options": [
+   "Increase the respiratory rate to target the normal PaCO₂ of pregnancy",
+   "No change, as the end-tidal CO₂ is in the normal range",
+   "Increase tidal volume to 10 ml/kg to fully correct the CO₂",
+   "Hyperventilate to well below the pregnant target to protect the fetus",
+   "Allow permissive hypercapnia to limit airway pressures"
+  ],
+  "answer": 0,
+  "explanation": "Pregnant women have a lower baseline PaCO₂, so ventilation should target pregnancy values, increasing the rate rather than the tidal volume. A 'non-pregnant normal' value represents relative hypercapnia and causes fetal acidosis, while marked hypocapnia causes uterine vasoconstriction; both are to be avoided."
+ },
+ {
+  "topic": "Drugs",
+  "stem": "A woman at 20 weeks' gestation has had an open laparotomy for ovarian torsion under general anaesthesia with rocuronium. At the end of surgery train-of-four count is 4 with fade. She has no allergies.",
+  "lead": "Which is the most appropriate reversal strategy?",
+  "options": [
+   "Sugammadex as standard",
+   "Neostigmine alone",
+   "No reversal; extubate when spontaneous breathing resumes",
+   "Edrophonium with atropine",
+   "Neostigmine with glycopyrrolate, extubating when quantitative TOF ratio >0.9"
+  ],
+  "answer": 4,
+  "explanation": "Sugammadex is not routine in pregnancy because it may bind progesterone, so neostigmine with glycopyrrolate (or atropine) is used, confirming a quantitative TOF ratio >0.9 before extubation. Neostigmine alone risks bradycardia, and clinical signs alone do not exclude residual block in a patient at increased airway risk."
+ },
+ {
+  "topic": "Position and monitoring",
+  "stem": "A woman at 30 weeks' gestation is anaesthetised for repair of a fractured femur. Five minutes after induction, while supine, her blood pressure falls to 70% of baseline. Heart rate is 95 beats/min and there is no blood loss.",
+  "lead": "What is the most appropriate first step?",
+  "options": [
+   "Give a 1 L crystalloid bolus",
+   "Give ephedrine",
+   "Establish 15–30° left lateral tilt",
+   "Reduce the volatile to zero",
+   "Request continuous intraoperative CTG"
+  ],
+  "answer": 2,
+  "explanation": "From 18–20 weeks aortocaval compression is a key cause of hypotension, so the first step is left uterine displacement with 15–30° tilt. Blood pressure should then be kept at 80–100% of baseline because the uterine circulation does not autoregulate, using phenylephrine in preference to ephedrine."
+ }
+]

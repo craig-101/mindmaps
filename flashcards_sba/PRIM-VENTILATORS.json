@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Monitoring",
+  "stem": "A patient is ventilated in volume control mode during laparoscopic surgery. The peak airway pressure suddenly rises from 22 to 38 cmH₂O while the plateau pressure remains unchanged at 18 cmH₂O.",
+  "lead": "Which is the most likely cause?",
+  "options": [
+   "Reduced chest wall compliance from pneumoperitoneum",
+   "Endobronchial intubation",
+   "Tension pneumothorax",
+   "Increased airway resistance such as a kinked tube or bronchospasm",
+   "Pulmonary oedema"
+  ],
+  "answer": 3,
+  "explanation": "Peak pressure rises with resistance while plateau pressure reflects compliance; a widened peak–plateau gap with an unchanged plateau indicates increased airway resistance. Pneumoperitoneum, pneumothorax, oedema and endobronchial intubation reduce compliance and raise plateau pressure."
+ },
+ {
+  "topic": "Settings",
+  "stem": "A 110 kg man of predicted body weight 60 kg is ventilated after emergency laparotomy. You are setting the tidal volume for lung-protective ventilation.",
+  "lead": "Which tidal volume range is most appropriate?",
+  "options": [
+   "220–300 ml",
+   "360–480 ml",
+   "600–700 ml",
+   "660–880 ml",
+   "900–1000 ml"
+  ],
+  "answer": 1,
+  "explanation": "Tidal volume is set at 6–8 ml/kg predicted body weight: 6–8 × 60 = 360–480 ml. Using actual body weight (660–880 ml) would deliver excessive volumes and risk volutrauma."
+ },
+ {
+  "topic": "Special situations",
+  "stem": "A 30-year-old man with acute severe asthma is intubated and ventilated at a rate of 20/min. Over several minutes his blood pressure falls progressively and the expiratory flow waveform does not return to zero before each breath.",
+  "lead": "What is the most appropriate immediate action?",
+  "options": [
+   "Increase the respiratory rate to improve CO₂ clearance",
+   "Increase PEEP to 15 cmH₂O",
+   "Give a large fluid bolus and continue unchanged",
+   "Switch to pressure control with a higher inspiratory pressure",
+   "Briefly disconnect the circuit and then lengthen the expiratory time"
+  ],
+  "answer": 4,
+  "explanation": "Incomplete expiration indicates gas trapping and auto-PEEP, which raises intrathoracic pressure and reduces venous return, causing hypotension. Disconnecting allows trapped gas to escape, and a lower rate or longer expiratory time prevents recurrence; increasing the rate worsens trapping."
+ },
+ {
+  "topic": "Ventilator-induced lung injury",
+  "stem": "A patient with ARDS is ventilated with a tidal volume of 6 ml/kg predicted body weight and PEEP of 10 cmH₂O. The measured plateau pressure is 28 cmH₂O.",
+  "lead": "Which parameter is outside lung-protective targets and should prompt adjustment?",
+  "options": [
+   "Driving pressure",
+   "Plateau pressure",
+   "Tidal volume",
+   "PEEP",
+   "None, all are within targets"
+  ],
+  "answer": 0,
+  "explanation": "Driving pressure is plateau minus PEEP: 28 − 10 = 18 cmH₂O, above the target of less than 15 cmH₂O. The plateau pressure is below 30 cmH₂O and the tidal volume is at the lower end of the 6–8 ml/kg range."
+ }
+]

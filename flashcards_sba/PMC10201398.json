@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Respiratory acidosis",
+  "stem": "During laparoscopic cholecystectomy under GA with volume-controlled ventilation unchanged, the end-tidal CO₂ rises steadily from 4.8 to 7.5 kPa over 20 minutes. The inspired CO₂ is zero, temperature is 37.0°C stable, and there is no muscle rigidity. Peak airway pressure is unchanged.",
+  "lead": "Which is the most likely cause?",
+  "options": [
+   "Increased CO₂ load from pneumoperitoneum",
+   "Pulmonary embolism",
+   "Bronchospasm",
+   "Malignant hyperthermia",
+   "Rebreathing from an exhausted soda lime absorber"
+  ],
+  "answer": 0,
+  "explanation": "Laparoscopy increases CO₂ production/absorption, raising PaCO₂ at fixed ventilation; hypercapnia should prompt a check of CO₂ production as well as ventilation. Inspired CO₂ of zero excludes rebreathing, a stable temperature without rigidity makes MH unlikely, and PE increases dead space, lowering end-tidal CO₂."
+ },
+ {
+  "topic": "Cerebral blood flow",
+  "stem": "A patient with a traumatic brain injury is ventilated with a PaCO₂ of 5.0 kPa. The ventilator is inadvertently adjusted and PaCO₂ rises to 7.0 kPa. Blood pressure is normal.",
+  "lead": "What is the expected approximate change in cerebral blood flow?",
+  "options": [
+   "No change, due to autoregulation",
+   "Decrease of 14–44%",
+   "Increase of 7–22%",
+   "Increase of 200%",
+   "Increase of 44–90%"
+  ],
+  "answer": 4,
+  "explanation": "CBF increases by 22–45% per kPa above normal, so a 2 kPa rise gives roughly 44–90%. The 7–22% per kPa figure applies to reductions below normal, and the response is lost only in severe hypotension."
+ },
+ {
+  "topic": "Chemoreceptors",
+  "stem": "A patient under general anaesthesia was hyperventilated to a PaCO₂ of 3.5 kPa. At the end of surgery the anaesthetist stops controlled ventilation and waits for spontaneous breathing, but the patient remains apnoeic.",
+  "lead": "Which mechanism best explains the apnoea?",
+  "options": [
+   "Excessive peripheral chemoreceptor stimulation",
+   "Residual neuromuscular blockade",
+   "Haldane effect",
+   "PaCO₂ below the apnoeic threshold with no cortical drive under GA",
+   "Hypoxic ventilatory decline"
+  ],
+  "answer": 3,
+  "explanation": "Below the apnoeic threshold, awake patients continue breathing because of cortical drive, but under GA this is absent, so hypocapnic patients stay apnoeic until CO₂ rises. Ventilation should be reduced to allow PaCO₂ to rise."
+ },
+ {
+  "topic": "Dead space",
+  "stem": "A 70 kg adult is ventilated with a tidal volume of 450 ml. To limit plateau pressure in ARDS, the tidal volume is reduced to 300 ml with the respiratory rate unchanged. Anatomical dead space is 150 ml.",
+  "lead": "By how much does alveolar ventilation per breath fall?",
+  "options": [
+   "By one-half",
+   "By one-quarter",
+   "By two-thirds",
+   "It is unchanged",
+   "By one-third"
+  ],
+  "answer": 0,
+  "explanation": "Alveolar volume per breath falls from 300 ml (450 − 150) to 150 ml (300 − 150) – a 50% reduction, while tidal volume falls by only a third. Small tidal volumes make dead space a larger fraction, so the rate must be increased to limit hypercapnia."
+ }
+]

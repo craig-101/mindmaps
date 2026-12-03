@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Optimisation",
+  "stem": "A 72-year-old woman is listed for pancreaticoduodenectomy in 3 weeks. Her haemoglobin is 98 g/L, ferritin 45 µg/L and transferrin saturation 14%. She has lost 8 kg in 2 months.",
+  "lead": "What is the most appropriate treatment for her anaemia?",
+  "options": [
+   "Oral ferrous sulphate until surgery",
+   "Preoperative red cell transfusion",
+   "Erythropoietin alone",
+   "Intravenous iron now",
+   "No treatment; transfuse intraoperatively if needed"
+  ],
+  "answer": 3,
+  "explanation": "With iron deficiency (ferritin <100 µg/L, TSAT <20%) and surgery less than 6 weeks away, intravenous iron is first line. Oral iron is too slow over this timescale, and preoperative transfusion is not the first choice for a stable iron-deficient patient. Nutrition should be addressed at the same time, as cachexia affects up to 80%."
+ },
+ {
+  "topic": "Neuroendocrine tumours",
+  "stem": "A 45-year-old woman with an insulinoma is scheduled for enucleation. She has been taking diazoxide to control fasting hypoglycaemia. She is to be nil by mouth from midnight.",
+  "lead": "What is the most appropriate preoperative glucose management?",
+  "options": [
+   "Continue diazoxide until induction; no infusion needed",
+   "Stop diazoxide 24 h before surgery and give IV dextrose with close glucose checks",
+   "Start a variable-rate insulin infusion the night before",
+   "Give octreotide and stop all monitoring after induction",
+   "Give a high-dose proton pump inhibitor and oral glucose"
+  ],
+  "answer": 1,
+  "explanation": "Diazoxide should be stopped 24 h before surgery, with IV dextrose and close glucose monitoring to prevent hypoglycaemia during fasting. A variable-rate insulin infusion is for insulin-treated diabetes, not insulinoma. High-dose PPI is the preparation for gastrinoma, and octreotide for VIPoma."
+ },
+ {
+  "topic": "Postoperative",
+  "stem": "Seventeen days after a Whipple procedure, a 66-year-old man who had been recovering well develops a sudden haematemesis and blood in his abdominal drain. His HR is 115 beats min⁻¹ and BP 95/60 mmHg.",
+  "lead": "Which is the most likely cause of the bleeding?",
+  "options": [
+   "Delayed gastric emptying",
+   "Bleeding from a surgical vessel missed at closure",
+   "Stress ulceration from critical illness",
+   "Coagulopathy from obstructive jaundice",
+   "Pseudoaneurysm rupture"
+  ],
+  "answer": 4,
+  "explanation": "Late post-pancreatectomy haemorrhage, occurring 1–3 weeks after surgery, may herald a pseudoaneurysm, whereas early bleeding within 24–48 h is more likely surgical. Delayed gastric emptying does not cause haemorrhage. Bleeding into a drain with haematemesis at this stage should prompt urgent investigation of the vasculature."
+ },
+ {
+  "topic": "Risk stratification",
+  "stem": "A 68-year-old man undergoes CPET before planned pancreaticoduodenectomy. His anaerobic threshold is 9 ml kg⁻¹ min⁻¹ and his VE/VCO₂ is 36.",
+  "lead": "Which postoperative outcome is most strongly associated with this result?",
+  "options": [
+   "Longer length of stay and more anastomotic leaks",
+   "Worse long-term survival from the VE/VCO₂",
+   "Higher risk of postoperative delirium",
+   "Increased risk of delayed gastric emptying",
+   "No increased risk as both values are normal"
+  ],
+  "answer": 0,
+  "explanation": "An anaerobic threshold below 10 ml kg⁻¹ min⁻¹ is associated with longer stay and more anastomotic leaks after pancreatic resection. A VE/VCO₂ above 41 is linked to worse survival, but his value of 36 is below that threshold. The AT is therefore the abnormal value here."
+ }
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Clinical examples",
+ "stem": "A 30-year-old woman needs a large-volume peripheral nerve block for which a long-acting amide local anaesthetic is chosen. You want to minimise the risk of cardiotoxicity by choosing a single-enantiomer preparation rather than a racemic mixture.",
+ "lead": "Which drug is the most appropriate choice?",
+ "options": ["Racemic bupivacaine", "Lidocaine", "Levobupivacaine", "Prilocaine", "Chloroprocaine"],
+ "answer": 2,
+ "explanation": "Levobupivacaine is the S-enantiomer of bupivacaine and is less cardiotoxic than the racemic mixture; ropivacaine is another pure S-enantiomer. Racemic bupivacaine is a 50:50 mixture, and lidocaine, prilocaine and chloroprocaine are not single-enantiomer long-acting alternatives."},
+{"topic": "Formulation",
+ "stem": "During induction, thiopental is injected through a cannula immediately after rocuronium without a flush. A white precipitate forms in the line and the cannula becomes blocked.",
+ "lead": "Which property best explains this interaction?",
+ "options": ["Thiopental is formulated as a lipid emulsion", "Thiopental is a racemic mixture", "Thiopental is highly protein bound", "Thiopental contains a metabisulfite preservative", "Thiopental is an alkaline solution that precipitates with acidic drugs"],
+ "answer": 4,
+ "explanation": "Thiopental is presented as an alkaline solution (pH 10.5) and precipitates when mixed with acidic drugs such as many neuromuscular blockers, a pharmaceutical interaction. Propofol, not thiopental, is the lipid emulsion."},
+{"topic": "Ionisation",
+ "stem": "Local anaesthetic is injected into an infected, acidic abscess cavity for incision and drainage. The block is much less effective than expected, although the correct dose and site were used.",
+ "lead": "Which mechanism best explains the poor block?",
+ "options": ["More of the weak base is ionised and cannot cross the nerve membrane", "More of the drug is unionised and is rapidly absorbed systemically", "Acidity increases protein binding to albumin", "Acidity converts the drug to its less active enantiomer", "Acidity increases the lipid solubility of the drug"],
+ "answer": 0,
+ "explanation": "Local anaesthetics are weak bases; in an acidic environment, below their pKa, more drug is ionised, and only the unionised form crosses membranes to reach its site of action. Weak bases bind mainly to α₁-acid glycoprotein rather than albumin, and pH does not change enantiomers."}
+]

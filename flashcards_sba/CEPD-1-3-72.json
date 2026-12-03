@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Gradients",
+  "stem": "A 74-year-old man with an ejection systolic murmur is examined with transoesophageal echocardiography before cardiac surgery. Continuous wave Doppler across the aortic valve shows a peak velocity of 4 m/s. LVOT velocity is low enough to be ignored.",
+  "lead": "What is the estimated peak pressure gradient across the aortic valve?",
+  "options": [
+   "8 mmHg",
+   "16 mmHg",
+   "32 mmHg",
+   "64 mmHg",
+   "128 mmHg"
+  ],
+  "answer": 3,
+  "explanation": "The modified Bernoulli equation gives ΔP = 4v² = 4 × 4² = 64 mmHg. Forgetting to square the velocity gives 16 mmHg, and using 2v² gives 32 mmHg."
+ },
+ {
+  "topic": "Continuity equation",
+  "stem": "During TOE assessment of a stenotic aortic valve, the left ventricular outflow tract (LVOT) cross-sectional area is measured as 3.0 cm². Pulsed wave Doppler gives an LVOT velocity of 0.9 m/s, and continuous wave Doppler gives a peak aortic valve velocity of 4.5 m/s.",
+  "lead": "What is the aortic valve area calculated by the continuity equation?",
+  "options": [
+   "0.6 cm²",
+   "1.35 cm²",
+   "2.7 cm²",
+   "13.5 cm²",
+   "15 cm²"
+  ],
+  "answer": 0,
+  "explanation": "Flow is conserved, so AV area = LVOT area × LVOT velocity ÷ AV velocity = 3.0 × 0.9 ÷ 4.5 = 0.6 cm², well below the normal 1.6–2.6 cm². Inverting the velocity ratio gives 15 cm², and multiplying all three values gives 13.5 cm²."
+ },
+ {
+  "topic": "Gradients",
+  "stem": "A 60-year-old woman with rheumatic mitral stenosis is assessed with TOE before non-cardiac surgery. Continuous wave Doppler across the mitral valve shows a pressure half-time of 200 ms.",
+  "lead": "What is the estimated mitral valve area?",
+  "options": [
+   "0.55 cm²",
+   "0.9 cm²",
+   "1.1 cm²",
+   "2.2 cm²",
+   "4.4 cm²"
+  ],
+  "answer": 2,
+  "explanation": "Mitral valve area = 220 ÷ pressure half-time = 220 ÷ 200 = 1.1 cm². Inverting the ratio gives about 0.9 cm². A longer pressure half-time means a tighter valve, so the area falls as PHT rises."
+ },
+ {
+  "topic": "Hypotension",
+  "stem": "A 68-year-old man becomes hypotensive (BP 75/40 mmHg) after coming off cardiopulmonary bypass. A TOE transgastric view shows a vigorously contracting left ventricle with an estimated ejection fraction above 0.8 and a normal left ventricular end-diastolic area. There is no pericardial collection or outflow tract obstruction.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "A fluid bolus",
+   "An inotrope such as adrenaline",
+   "Pericardial exploration",
+   "A vasoconstrictor such as noradrenaline",
+   "An intra-aortic balloon pump"
+  ],
+  "answer": 3,
+  "explanation": "A hyperdynamic ventricle (EF > 0.8) with a normal end-diastolic area is the TOE pattern of low systemic vascular resistance, so a vasoconstrictor is appropriate. Hypovolaemia would also give a high EF but with a small LVEDA, and LV failure shows a low EF with a large LVEDA, which would need inotropes or mechanical support."
+ }
+]

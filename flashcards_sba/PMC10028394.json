@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diagnosis",
+  "stem": "A 72-year-old man with a prosthetic aortic valve presents with 2 weeks of fevers and a new murmur. He is haemodynamically stable. Transthoracic echo shows no vegetation.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Start empirical antibiotics before blood cultures",
+   "Take one set of blood cultures and repeat TTE in a week",
+   "Take three sets of blood cultures from separate sites at least an hour apart, then arrange TOE",
+   "Reassure him that endocarditis is excluded",
+   "Arrange CT head to look for septic emboli"
+  ],
+  "answer": 2,
+  "explanation": "In a stable patient, antibiotics wait for cultures: three sets of at least 30 ml from separate sites at least an hour apart. TTE sensitivity is only about 55%, so TOE is needed when suspicion is high, and PET-CT or leucocyte SPECT help with prosthetic valves."
+ },
+ {
+  "topic": "Complications",
+  "stem": "A patient being treated for aortic valve endocarditis is noted on daily ECGs to have a progressively lengthening PR interval.",
+  "lead": "Which complication is most likely?",
+  "options": [
+   "Aortic root abscess",
+   "Septic coronary embolus",
+   "Mitral valve perforation",
+   "Mycotic aneurysm",
+   "Drug-induced conduction block from antibiotics"
+  ],
+  "answer": 0,
+  "explanation": "An aortic root abscess extends into the conduction tissue, causing a lengthening PR and heart block; this is why the PR interval is watched. Abscess is also an indication for surgery. Mycotic aneurysms and mitral perforation do not typically cause PR prolongation."
+ },
+ {
+  "topic": "Surgery indications",
+  "stem": "A patient with mitral valve endocarditis has a 14 mm vegetation, moderate regurgitation, and a recent splenic infarct. He is now drowsy, and CT shows an intracranial haemorrhage.",
+  "lead": "What is the most appropriate decision about valve surgery?",
+  "options": [
+   "Emergency surgery within 24 h because the vegetation exceeds 10 mm",
+   "Urgent surgery within days with standard CPB heparinisation",
+   "Surgery only if blood cultures are still positive at day 10",
+   "Proceed with surgery once the splenic infarct is imaged",
+   "Surgery is contraindicated for now because of the intracranial bleed"
+  ],
+  "answer": 4,
+  "explanation": "A vegetation over 10 mm with embolism is an indication for surgery, but intracranial haemorrhage (or coma) is a contraindication because CPB heparinisation would risk extending the bleed. Timing is decided by the endocarditis team."
+ },
+ {
+  "topic": "After bypass",
+  "stem": "After valve replacement for endocarditis, a patient cannot be weaned from bypass. TOE shows a well-filled, vigorously contracting LV and the radial MAP is 12 mmHg below the femoral MAP. Systemic vascular resistance is low.",
+  "lead": "What is the most appropriate first-line vasoactive drug?",
+  "options": [
+   "Milrinone",
+   "Noradrenaline",
+   "Dobutamine",
+   "Levosimendan",
+   "Glyceryl trinitrate"
+  ],
+  "answer": 1,
+  "explanation": "Good contractility with low SVR indicates vasoplegia, and a radial–femoral MAP gap over 10 mmHg supports this. Noradrenaline is first line, followed by vasopressin, methylene blue or hydroxocobalamin if refractory. Milrinone and dobutamine are inodilators that would worsen vasodilatation."
+ }
+]

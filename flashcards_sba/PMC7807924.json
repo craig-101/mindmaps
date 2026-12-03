@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Pain",
+    "stem": "A 5-year-old boy is being discharged after adenotonsillectomy. The surgical team suggest regular paracetamol with codeine for breakthrough pain at home.",
+    "lead": "What is the main reason codeine should not be used?",
+    "options": [
+      "Variable CYP2D6 metabolism makes its effect unpredictable and potentially dangerous",
+      "It interacts with paracetamol",
+      "It causes more PONV than morphine",
+      "It is ineffective for visceral pain",
+      "It increases post-tonsillectomy bleeding"
+    ],
+    "answer": 0,
+    "explanation": "Codeine is contraindicated after paediatric tonsillectomy because it depends on CYP2D6 metabolism to morphine; ultra-rapid metabolisers can develop dangerous respiratory depression and poor metabolisers get little analgesia. Bleeding is a concern with NSAIDs such as ketorolac, not codeine."
+  },
+  {
+    "topic": "Opioids in OSA",
+    "stem": "A 4-year-old with severe obstructive sleep apnoea (SpO₂ nadir 76% on overnight oximetry) is in recovery after adenotonsillectomy and is in pain.",
+    "lead": "Which statement best guides opioid use in this child?",
+    "options": [
+      "Opioid requirements are reduced because chronic hypoxaemia blunts pain",
+      "Recurrent hypoxaemia increases opioid sensitivity, so initial doses should be reduced and titrated",
+      "Round-the-clock opioid dosing gives the most stable analgesia",
+      "Opioids should be avoided entirely",
+      "A benzodiazepine should be added to reduce opioid requirement"
+    ],
+    "answer": 1,
+    "explanation": "Hypoxaemia upregulates µ receptors, so children with OSA may have more pain but are more sensitive to respiratory depression; initial opioid doses should be halved and titrated, without round-the-clock dosing, and sedatives avoided. Opioids are part of stepwise analgesia, so total avoidance is not required."
+  },
+  {
+    "topic": "Postoperative monitoring",
+    "stem": "A 3-year-old with moderate OSA has an adenotonsillectomy. In PACU he has one episode of desaturation with obstructive breathing, which resolves with repositioning. He is otherwise comfortable.",
+    "lead": "What is the most appropriate next step?",
+    "options": [
+      "Insert a nasopharyngeal airway and discharge home",
+      "Admit to the paediatric intensive care unit",
+      "Extend PACU observation by about 60 minutes",
+      "Discharge to the day-case ward as planned",
+      "Give naloxone and discharge"
+    ],
+    "answer": 2,
+    "explanation": "A single sentinel respiratory event in PACU warrants about 60 minutes of further observation, whereas repeated events should lead to admission; critical events mostly occur in the first 12–24 hours. Assessing the sleeping child on room air before discharge is advised."
+  },
+  {
+    "topic": "Drug choice",
+    "stem": "A 6-year-old with severe OSA and adenotonsillar hypertrophy needs anaesthesia. The anaesthetist wants to choose adjuncts that best preserve upper airway tone during induction and emergence.",
+    "lead": "Which drugs best preserve upper airway tone?",
+    "options": [
+      "Midazolam and morphine",
+      "High-concentration sevoflurane with remifentanil",
+      "Propofol and sevoflurane",
+      "Ketamine and α₂ agonists",
+      "Neuromuscular blockers with neostigmine reversal"
+    ],
+    "answer": 3,
+    "explanation": "Ketamine and α₂ agonists spare airway tone, whereas volatiles and propofol most collapse the airway. Benzodiazepine premedication should be avoided in OSA, and neuromuscular blockers with reversal are associated with more respiratory events."
+  }
+]

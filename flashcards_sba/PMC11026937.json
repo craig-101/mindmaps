@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diagnosis (ESC)",
+  "stem": "A 72-year-old woman with exertional breathlessness has an LVEF of 60%. She has a BMI of 34 kg/m², takes two antihypertensive drugs, and is in permanent AF. Echo shows an E/e′ of 12 and an estimated RVSP of 30 mmHg.",
+  "lead": "What is her H2FPEF score?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Points: BMI >30 = 2, two or more antihypertensives = 1, AF = 3, age over 60 = 1, E/e′ >9 = 1, RVSP over 35 = 0. Total 8, which rules in HFpEF (6–9). Common slips are scoring AF as 1 (6) or counting the RVSP (9)."
+ },
+ {
+  "topic": "Intraoperative",
+  "stem": "A 78-year-old man with HFpEF and hypertension has a hip hemiarthroplasty under general anaesthesia. After induction, his blood pressure falls from 160/85 to 82/45 mmHg, and his heart rate rises from 75 to 110 beats/min in sinus rhythm.",
+  "lead": "What is the most appropriate initial treatment?",
+  "options": [
+   "Ephedrine 6 mg boluses",
+   "A pure α-agonist such as metaraminol or phenylephrine",
+   "A rapid 1000 ml crystalloid bolus",
+   "Glycopyrrolate",
+   "Dobutamine infusion"
+  ],
+  "answer": 1,
+  "explanation": "In HFpEF, tachycardia shortens diastolic filling, so the aim is to restore afterload and coronary perfusion without raising the heart rate, which favours an α-agonist. Ephedrine and dobutamine add tachycardia. A large fluid bolus risks pulmonary oedema because of the narrow volume window ('teaspoon physiology')."
+ },
+ {
+  "topic": "Postoperative",
+  "stem": "A 68-year-old woman with HFpEF on empagliflozin has had a laparotomy. Her drug was continued until the day before surgery. On day 1 she is nauseated, tachypnoeic and drowsy. Blood glucose is 9 mmol/L, pH 7.18, bicarbonate 10 mmol/L, and capillary ketones 5.2 mmol/L.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Euglycaemic diabetic ketoacidosis",
+   "Lactic acidosis from bowel ischaemia",
+   "Starvation ketosis",
+   "Hyperchloraemic acidosis from saline",
+   "Acute kidney injury"
+  ],
+  "answer": 0,
+  "explanation": "SGLT2 inhibitors can cause euglycaemic DKA perioperatively. Severe ketosis and acidosis occur with near-normal glucose, so ketones should be checked after surgery. Starvation ketosis does not cause an acidosis this severe. The drug should be stopped 2–3 days before surgery."
+ },
+ {
+  "topic": "Preoperative",
+  "stem": "A 70-year-old man with HFpEF is listed for elective laparoscopic colectomy in 1 week. His medications are dapagliflozin 10 mg, furosemide and spironolactone.",
+  "lead": "What is the most appropriate instruction about dapagliflozin?",
+  "options": [
+   "Continue it, including on the morning of surgery",
+   "Stop it 2 weeks before surgery",
+   "Omit only the dose on the morning of surgery",
+   "Stop it 2–3 days before surgery",
+   "Switch to a sulfonylurea perioperatively"
+  ],
+  "answer": 3,
+  "explanation": "SGLT2 inhibitors should be stopped 2–3 days before surgery to reduce the risk of euglycaemic DKA, and restarted when eating and drinking. Omitting only the morning dose leaves an active drug effect. Stopping it for 2 weeks needlessly removes a first-line HF treatment."
+ }
+]

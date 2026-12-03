@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Regional timing",
+  "stem": "A 15-year-old girl is on prophylactic enoxaparin while recovering from a pelvic fracture. She is listed for further orthopaedic surgery with a planned epidural. Her last dose of enoxaparin was given at 20:00. Her INR, platelet count and APTT are normal.",
+  "lead": "What is the earliest time the epidural can be sited?",
+  "options": [
+   "00:00",
+   "04:00",
+   "08:00",
+   "12:00",
+   "20:00 the following day"
+  ],
+  "answer": 2,
+  "explanation": "Neuraxial blocks should be performed at least 12 h after a prophylactic dose of LMWH, giving 08:00. A 24 h interval (20:00 the following day) applies after a therapeutic dose. 00:00 and 04:00 are too early, and waiting until 12:00 is unnecessary."
+ },
+ {
+  "topic": "Regional timing",
+  "stem": "A 14-year-old with an epidural catheter after spinal surgery is receiving prophylactic enoxaparin 12-hourly at 08:00 and 20:00. The team wants to remove the epidural catheter today without omitting a dose.",
+  "lead": "What is the most appropriate time to remove the catheter?",
+  "options": [
+   "10:00",
+   "12:00",
+   "16:00",
+   "18:00",
+   "19:00"
+  ],
+  "answer": 2,
+  "explanation": "The catheter should be removed at least 8 h after an LMWH dose, and the next dose should be given at least 4 h after removal. 16:00 is 8 h after the 08:00 dose and 4 h before the 20:00 dose. 10:00 and 12:00 are too soon after the dose, and 18:00 and 19:00 leave less than 4 h before the next dose."
+ },
+ {
+  "topic": "Imaging",
+  "stem": "A 5-year-old with a tunnelled central venous catheter for chemotherapy develops swelling of the face and neck, and the line has become difficult to flush. She is haemodynamically stable with normal oxygen saturation.",
+  "lead": "Which investigation is most appropriate to confirm the diagnosis?",
+  "options": [
+   "D-dimer",
+   "Lower limb Doppler ultrasound",
+   "Ventilation–perfusion scan",
+   "Thrombophilia screen",
+   "Magnetic resonance venography"
+  ],
+  "answer": 4,
+  "explanation": "Face and neck swelling with loss of line patency suggests a central venous thrombosis, which is best imaged with MR venography; ultrasound suits upper-limb veins. D-dimer is unhelpful in children, routine thrombophilia testing is not recommended, and there are no features suggesting PE."
+ },
+ {
+  "topic": "Duration",
+  "stem": "A 10-year-old with a femoral central venous catheter on the paediatric ward is found to have an extensive deep vein thrombosis of the same leg. The catheter is no longer needed. There are no other risk factors and no previous thrombosis.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Remove the line immediately and give no anticoagulation",
+   "Start LMWH, remove the line after 3–5 days, and treat for 3 months",
+   "Start a DOAC for 6 months",
+   "Start LMWH and continue anticoagulation lifelong",
+   "Start warfarin with a target INR of 3.5 for 3 months"
+  ],
+  "answer": 1,
+  "explanation": "This is a provoked, line-related thrombosis: LMWH is first line, the CVC should be removed after 3–5 days of treatment, and treatment continues for 3 months. DOACs are not used in children outside trials, lifelong treatment is for recurrent VTE or antiphospholipid syndrome, and warfarin targets an INR of 2.5."
+ }
+]

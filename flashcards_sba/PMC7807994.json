@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Calculating ppo values",
+  "stem": "A 66-year-old man is being assessed before lobectomy for lung cancer. His preoperative FEV1 is 76% predicted. The planned resection will remove 5 bronchopulmonary segments, and CT shows no obstructed segments.",
+  "lead": "Using the anatomical segment-counting method, what is his predicted postoperative FEV1 (ppoFEV1)?",
+  "options": [
+   "20% predicted",
+   "34% predicted",
+   "38% predicted",
+   "56% predicted",
+   "71% predicted"
+  ],
+  "answer": 3,
+  "explanation": "ppo = preop × (1 − resected/total unobstructed segments) = 76 × (1 − 5/19) = 76 × 14/19 = 56%. 20% is the value for the resected portion (76 × 5/19), 38% and 34% come from dividing by the segments of one lung (10 or 9) rather than 19, and 71% simply subtracts the number of segments."
+ },
+ {
+  "topic": "COPD",
+  "stem": "An 82-year-old woman with mild exertional breathlessness has spirometry before elective hernia repair. Her post-bronchodilator FEV1/FVC ratio is 68%. The laboratory reports this ratio as a z-score of −1.2 against GLI 2012 reference values.",
+  "lead": "What is the most appropriate interpretation of her FEV1/FVC ratio?",
+  "options": [
+   "Diagnostic of COPD because the ratio is below 70%",
+   "Within the normal range because it is above the lower limit of normal",
+   "Diagnostic of asthma because the ratio is below 70%",
+   "Indicative of a restrictive defect",
+   "Uninterpretable without a methacholine challenge"
+  ],
+  "answer": 1,
+  "explanation": "The lower limit of normal (5th percentile) corresponds to a z-score of −1.64, so a z-score of −1.2 lies within the normal range. The fixed FEV1/FVC <70% cut-off overdiagnoses COPD in the elderly because the ratio falls with age, so using the LLN avoids labelling her as having COPD."
+ },
+ {
+  "topic": "Other uses",
+  "stem": "An 80 kg man with Guillain–Barré syndrome is being monitored on the ward. His FVC was 3.0 L on admission and is now 1.5 L. He is talking in full sentences and his SpO2 is 97% breathing air.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Repeat FVC in 12 hours",
+   "Wait for a rise in PaCO2 before acting",
+   "Start overnight CPAP",
+   "Arrange tracheal intubation and ventilation",
+   "Measure TLCO"
+  ],
+  "answer": 3,
+  "explanation": "His FVC is about 19 ml/kg and has fallen by 50%; an FVC <20 ml/kg or a 30% fall indicates the need for ventilatory support. SpO2 and blood gases change late in neuromuscular respiratory failure, so waiting for hypercapnia or simply repeating the test risks a crisis, and TLCO does not assess respiratory muscle weakness."
+ },
+ {
+  "topic": "Lung resection workup",
+  "stem": "A 70-year-old woman is being assessed for lobectomy. Her cardiac risk screen is satisfactory. Spirometry and TLCO place her in a moderate-risk category, and on a stair-climb test she manages 15 m before stopping.",
+  "lead": "What is the most appropriate next investigation?",
+  "options": [
+   "Cardiopulmonary exercise testing",
+   "Quantitative perfusion scintigraphy",
+   "Repeat spirometry with reversibility",
+   "Methacholine challenge test",
+   "Arterial blood gas on air"
+  ],
+  "answer": 0,
+  "explanation": "Patients at moderate to high risk on spirometry and TLCO should have exercise testing, and a stair climb of less than 22 m should prompt formal CPET to measure peak VO2. A perfusion scan is mainly used to calculate ppo values before pneumonectomy, and repeat spirometry or challenge testing would not assess cardiopulmonary reserve."
+ }
+]

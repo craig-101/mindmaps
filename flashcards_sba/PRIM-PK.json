@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Dosing",
+  "stem": "A drug has a volume of distribution of 40 L in a particular patient. The team wants to achieve a target plasma concentration of 2 mg/L as quickly as possible with a single intravenous bolus.",
+  "lead": "What loading dose is required?",
+  "options": [
+   "0.05 mg",
+   "20 mg",
+   "42 mg",
+   "80 mg",
+   "800 mg"
+  ],
+  "answer": 3,
+  "explanation": "Loading dose = Vd × target concentration = 40 L × 2 mg/L = 80 mg. Dividing Vd by concentration gives 20 mg and the inverse gives 0.05 mg; adding the numbers gives 42 mg. The maintenance rate, by contrast, depends on clearance rather than Vd."
+ },
+ {
+  "topic": "Elimination kinetics",
+  "stem": "A drug follows first-order kinetics with a volume of distribution of 100 L and a clearance of 1 L/min in a patient.",
+  "lead": "What is its approximate elimination half-life?",
+  "options": [
+   "≈ 1.4 min",
+   "≈ 6.9 min",
+   "≈ 69 min",
+   "≈ 100 min",
+   "≈ 144 min"
+  ],
+  "answer": 2,
+  "explanation": "t½ = 0.693 × Vd / CL = 0.693 × 100 / 1 ≈ 69 min. Omitting 0.693 gives 100 min, dividing by 0.693 instead gives about 144 min, and inverting Vd and CL gives values of a few minutes or less."
+ },
+ {
+  "topic": "Context-sensitive half-time",
+  "stem": "A 50-year-old man is having an 8-hour spinal operation under total intravenous anaesthesia with an opioid infusion. Early neurological assessment at the end of surgery is required, so the opioid effect must wane quickly and predictably however long the infusion has run.",
+  "lead": "Which opioid infusion is most appropriate?",
+  "options": [
+   "Fentanyl",
+   "Morphine",
+   "Remifentanil",
+   "Methadone",
+   "Buprenorphine"
+  ],
+  "answer": 2,
+  "explanation": "Remifentanil's context-sensitive half-time changes little with infusion duration, so offset is rapid and predictable even after long infusions. Fentanyl's context-sensitive half-time rises markedly with duration because of accumulation in peripheral compartments, so its elimination half-life is a poor guide after a long infusion."
+ },
+ {
+  "topic": "Ionisation",
+  "stem": "A woman in labour has an epidural topped up with a local anaesthetic for an operative delivery. Fetal blood sampling had shown significant fetal acidosis. The neonate is later noted to have a higher than expected local anaesthetic concentration.",
+  "lead": "Which mechanism best explains the accumulation of drug in the fetus?",
+  "options": [
+   "Increased fetal protein binding of acidic drugs",
+   "Zero-order elimination in the fetal liver",
+   "Greater lipid solubility of the ionised form",
+   "Reduced placental first-pass metabolism",
+   "Increased ionisation of the weak base in acidotic fetal blood trapping it"
+  ],
+  "answer": 4,
+  "explanation": "Local anaesthetics are weak bases, which become more ionised below their pKa; in acidotic fetal blood more drug is ionised and cannot cross back across the placenta, so it is trapped (ion trapping). It is the unionised, not ionised, form that is lipid-soluble and crosses membranes."
+ }
+]

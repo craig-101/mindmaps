@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Timing",
+  "stem": "A 50-year-old man had an out-of-hospital cardiac arrest and was treated with targeted temperature management. Normothermia was restored 10 hours ago and sedation stopped 12 hours ago. He has no brainstem reflexes, and CT shows diffuse hypoxic injury.",
+  "lead": "What is the most appropriate action regarding testing for death using neurological criteria?",
+  "options": [
+   "Proceed with testing now, as 6 hours have passed since sedation stopped",
+   "Proceed now, as hypothermia has been corrected",
+   "Wait until at least 24 hours after normothermia was restored",
+   "Perform an ancillary test immediately instead",
+   "Test once now and repeat at 24 hours"
+  ],
+  "answer": 2,
+  "explanation": "Testing should wait at least 24 hours after hypoxic brain injury and at least 24 hours after normothermia is restored following TTM. The 6-hour interval applies to other aetiologies. Ancillary tests are not mandatory in the UK and do not replace meeting the preconditions."
+ },
+ {
+  "topic": "Apnoea pitfalls",
+  "stem": "During apnoea testing in a 65-year-old man with COPD, whose usual PaCO₂ is high, the arterial gas after 5 minutes off the ventilator shows PaCO₂ 7.0 kPa (rise of 0.6 kPa) and pH 7.43. No respiratory effort is seen.",
+  "lead": "How should this result be interpreted?",
+  "options": [
+   "The test is complete, as PaCO₂ is >6.5 kPa",
+   "The test is complete, as PaCO₂ has risen by >0.5 kPa",
+   "The test is invalid; CPAP must be used throughout",
+   "Continue until PaCO₂ is >6.5 kPa and pH is <7.40",
+   "The test is invalid; an ancillary test is mandatory"
+  ],
+  "answer": 3,
+  "explanation": "In chronic CO₂ retainers the apnoea test target is PaCO₂ >6.5 kPa with pH <7.40, so a pH of 7.43 does not yet give an adequate respiratory stimulus. The usual PaCO₂ criteria are met, which is the tempting trap. Ancillary tests are reserved for when confounders can't be excluded."
+ },
+ {
+  "topic": "Eye reflexes",
+  "stem": "During brainstem reflex testing, 50 ml of ice-cold water is instilled into each ear after otoscopy. On the right there is a brief, slow deviation of both eyes without nystagmus.",
+  "lead": "How should this finding be interpreted?",
+  "options": [
+   "Absent reflex, as there is no nystagmus",
+   "Absent reflex, as only a slow phase was seen",
+   "Spinal reflex; continue testing",
+   "Equivocal; repeat after 24 hours",
+   "Present reflex; brainstem function persists"
+  ],
+  "answer": 4,
+  "explanation": "Any eye movement in the oculovestibular test counts as a positive response, not just nystagmus, so brainstem function is present and death cannot be diagnosed. Eye movements are mediated by cranial nerves, so they cannot be spinal reflexes."
+ },
+ {
+  "topic": "Apnoea pitfalls",
+  "stem": "A 30-year-old with a traumatic brain injury is undergoing an apnoea test while still connected to the ventilator in a spontaneous mode. The ventilator records a breath rate of 12 per minute.",
+  "lead": "What is the most likely explanation?",
+  "options": [
+   "Ventilator autotriggering from cardiac oscillations or leak",
+   "Preserved respiratory drive excluding death",
+   "Spinal reflex respiration",
+   "Hypercapnic chemoreceptor response from the carotid bodies",
+   "Residual neuromuscular block"
+  ],
+  "answer": 0,
+  "explanation": "Staying on the ventilator during apnoea testing risks autotriggering, which falsely suggests respiratory effort; the patient should be disconnected and observed directly. Assuming preserved drive from ventilator-recorded breaths is the pitfall. Neuromuscular block would reduce, not cause, breaths."
+ }
+]

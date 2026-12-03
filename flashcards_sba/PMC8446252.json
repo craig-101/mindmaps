@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Necrotising fasciitis",
+  "stem": "A 52-year-old man with diabetes presents with severe thigh pain 24 hours after a minor abrasion. The skin looks only mildly red, but he is tachycardic and needs increasing opioids. There is crepitus on palpation.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Oral antibiotics and review in 24 hours",
+   "MRI before any surgical decision",
+   "IV antibiotics alone and observe the margin",
+   "Urgent surgical debridement with IV antibiotics",
+   "Skin biopsy to confirm the diagnosis"
+  ],
+  "answer": 3,
+  "explanation": "Pain out of proportion to the skin findings with crepitus suggests necrotising fasciitis. It needs urgent, complete surgical debridement plus antibiotics; delaying for imaging or biopsy worsens outcome."
+ },
+ {
+  "topic": "Cellulitis & TSS",
+  "stem": "A 24-year-old woman is admitted with fever of 39.5 °C, diffuse erythroderma and hypotension. She is using a tampon.",
+  "lead": "Which antibiotic should be added to broad-spectrum cover to switch off toxin production?",
+  "options": [
+   "Clindamycin",
+   "Metronidazole",
+   "Gentamicin",
+   "Ciprofloxacin",
+   "Doxycycline"
+  ],
+  "answer": 0,
+  "explanation": "This is toxic shock syndrome (fever ≥38.9 °C, erythroderma, hypotension, with desquamation 1–2 weeks later). Management is source control (remove the tampon) and broad-spectrum antibiotics plus clindamycin, which suppresses toxin production, ± vancomycin."
+ },
+ {
+  "topic": "SJS/TEN",
+  "stem": "Three weeks after starting allopurinol, a man develops painful erythema with blistering and mucosal erosions. Nikolsky's sign is positive. Detached and detachable epidermis covers 40% of body surface area.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Stevens–Johnson syndrome",
+   "SJS/TEN overlap",
+   "Erythema multiforme major",
+   "Toxic epidermal necrolysis",
+   "Pemphigus vulgaris"
+  ],
+  "answer": 3,
+  "explanation": "SJS involves <10% BSA, overlap 10–30% and TEN >30%, so 40% is TEN. The most important step is stopping the culprit drug immediately, which reduces mortality; epidermal loss >10% BSA should be managed in a burns centre."
+ },
+ {
+  "topic": "Acute skin failure",
+  "stem": "A patient with extensive epidermal loss from toxic epidermal necrolysis is admitted to ICU. You are planning fluids and monitoring.",
+  "lead": "Which approach is most appropriate?",
+  "options": [
+   "Fluids by the Parkland formula as for a burn of equal area",
+   "Prophylactic broad-spectrum antibiotics",
+   "Restrict fluids to maintenance only",
+   "Place ECG electrodes and BP cuff on the least affected lesional skin",
+   "Fluids lower than Parkland predicts, with lines placed through non-lesional skin"
+  ],
+  "answer": 4,
+  "explanation": "Fluid needs are lower than the Parkland formula predicts, with albumin considered. Lines should go through non-lesional skin, and BP cuffs, adhesives and ECG dots kept off lesional skin. Antibiotics are given only for infection."
+ }
+]

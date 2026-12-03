@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Factors affecting MAC",
+  "stem": "An 80-year-old man is maintained on sevoflurane in oxygen and air for a hip fracture repair. Take the MAC of sevoflurane in a 40-year-old as 2.0% and assume MAC falls by about 6% per decade over the age of 40.",
+  "lead": "What is his approximate MAC for sevoflurane?",
+  "options": [
+   "1.2%",
+   "1.5%",
+   "1.8%",
+   "2.0%",
+   "2.5%"
+  ],
+  "answer": 1,
+  "explanation": "Four decades over 40 gives a reduction of about 4 × 6% = 24%, so MAC ≈ 2.0 × 0.76 ≈ 1.5%. A value of 1.8% applies only one decade of reduction, and MAC increases rather than falls only in infants."
+ },
+ {
+  "topic": "Uptake and distribution",
+  "stem": "A child with cyanotic congenital heart disease and a right-to-left intracardiac shunt is having an inhalational induction. A trainee asks how the shunt will affect the speed of induction.",
+  "lead": "Which statement best describes the effect of the shunt?",
+  "options": [
+   "Induction is faster, most markedly with soluble agents",
+   "Induction is faster, most markedly with insoluble agents",
+   "Induction is unaffected because uptake depends only on ventilation",
+   "Induction is slower, most markedly with soluble agents",
+   "Induction is slower, most markedly with insoluble agents"
+  ],
+  "answer": 4,
+  "explanation": "Shunted blood bypasses the lungs and dilutes the arterial anaesthetic partial pressure, slowing induction. The effect is greatest for insoluble agents, whose fast rise in FA/FI normally gives the quickest induction and cannot compensate by increased uptake."
+ },
+ {
+  "topic": "Nitrous oxide",
+  "stem": "A 25-year-old man with a small traumatic pneumothorax (no chest drain) requires general anaesthesia for an urgent orthopaedic procedure. The trainee plans to use 66% nitrous oxide as part of the maintenance gas mixture.",
+  "lead": "Which mechanism makes nitrous oxide hazardous in this patient?",
+  "options": [
+   "It increases pulmonary vascular resistance",
+   "It is a potent bronchoconstrictor",
+   "It enters the air space far faster than nitrogen can leave",
+   "It oxidises vitamin B12 and inhibits methionine synthase",
+   "It inhibits hypoxic pulmonary vasoconstriction more than volatiles"
+  ],
+  "answer": 2,
+  "explanation": "Nitrous oxide is about 35 times more soluble than nitrogen, so it diffuses into closed air spaces much faster than nitrogen leaves, expanding the pneumothorax. Vitamin B12 oxidation is a real effect but explains haematological and neurological toxicity, not air-space expansion."
+ },
+ {
+  "topic": "Desflurane",
+  "stem": "A new anaesthetic assistant asks why the desflurane vaporiser is electrically powered and different from the variable-bypass sevoflurane vaporiser. The theatre temperature is around 22–24 °C.",
+  "lead": "Which property of desflurane best explains the need for a heated, pressurised vaporiser?",
+  "options": [
+   "Its high blood:gas solubility",
+   "Its low MAC",
+   "Its pungency causing laryngospasm",
+   "Its boiling point close to room temperature",
+   "Its production of compound A"
+  ],
+  "answer": 3,
+  "explanation": "Desflurane has an SVP of 88 kPa and boils at about 23 °C, so its output from a variable-bypass vaporiser would be unpredictable; the Tec 6 heats and pressurises it. It has a low blood:gas coefficient and a high MAC (about 6%), and compound A is associated with sevoflurane."
+ }
+]

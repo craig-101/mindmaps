@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Midazolam",
+  "stem": "A 20 kg, 5-year-old boy is very anxious before a day-case dental extraction under general anaesthesia. He will not swallow a drink, so you decide to give buccal midazolam. He has no contraindications to sedative premedication.",
+  "lead": "What is the most appropriate dose of buccal midazolam?",
+  "options": [
+   "2 mg",
+   "5 mg",
+   "6 mg",
+   "10 mg",
+   "20 mg"
+  ],
+  "answer": 2,
+  "explanation": "Buccal midazolam is given at 0.3 mg/kg up to a maximum of 10 mg, so 0.3 × 20 = 6 mg, with onset in about 20 minutes. 5 mg and 10 mg are the oral doses at 0.25 and 0.5 mg/kg, and 20 mg is the maximum oral dose. Higher doses add little benefit and make paradoxical reactions more likely."
+ },
+ {
+  "topic": "OSA, obesity, failures",
+  "stem": "A 4-year-old boy with obstructive sleep apnoea is listed for adenotonsillectomy. He is extremely distressed, refuses all oral medication and did not settle with distraction or play therapy. He has no cardiac disease.",
+  "lead": "Which premedication is most appropriate?",
+  "options": [
+   "Oral midazolam hidden in a drink",
+   "Intranasal midazolam",
+   "Intranasal dexmedetomidine",
+   "Intramuscular ketamine",
+   "Oral temazepam"
+  ],
+  "answer": 2,
+  "explanation": "Intranasal dexmedetomidine suits children who refuse oral drugs and causes natural-sleep sedation without respiratory depression; in OSA it may be better than midazolam, which raises airway resistance. Intranasal midazolam is painful and causes bleeding, intramuscular ketamine is kept for when all else fails, and temazepam is for 12–18-year-olds."
+ },
+ {
+  "topic": "Paradoxical reaction",
+  "stem": "Twenty-five minutes after oral midazolam 0.5 mg/kg, a 6-year-old girl who briefly became drowsy is now agitated, crying inconsolably and lashing out. Her parents are unable to calm her. Her SpO2 is 99% on air.",
+  "lead": "Which is the most likely explanation?",
+  "options": [
+   "Paradoxical reaction to midazolam",
+   "Inadequate dose of midazolam",
+   "Emergence delirium",
+   "Hypoxaemia",
+   "Local anaesthetic toxicity"
+  ],
+  "answer": 0,
+  "explanation": "A paradoxical reaction to midazolam typically causes brief sedation followed by agitation, aggression and crying that does not settle with parents or more drug, and is more likely at higher doses. Giving more midazolam will not help; flumazenil has been reported to reverse it. Emergence delirium occurs after anaesthesia, not before it."
+ },
+ {
+  "topic": "α₂-agonists",
+  "stem": "A 14 kg, 3-year-old girl with autism who refuses oral medication is to have intranasal dexmedetomidine before an MRI scan under general anaesthesia. You plan to use the standard dose with an atomiser.",
+  "lead": "What dose of dexmedetomidine should be drawn up for delivery, before allowing for atomiser dead space?",
+  "options": [
+   "2.8 µg",
+   "14 µg",
+   "28 µg",
+   "56 µg",
+   "200 µg"
+  ],
+  "answer": 2,
+  "explanation": "The standard intranasal dose is 2 µg/kg (range 1–4, maximum 200 µg), so 2 × 14 = 28 µg, with onset in about 25 minutes. 14 µg and 56 µg are the extremes of the dose range, 2.8 µg is a decimal error, and 200 µg is the maximum dose. The atomiser dead space must be added to the volume drawn up."
+ }
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Immersion pulmonary oedema",
+ "stem": "A 56-year-old woman with hypertension becomes breathless and coughs up frothy sputum during a cold-water scuba dive after a strenuous swim against a current. She recovers within hours on oxygen.",
+ "lead": "What is the most likely diagnosis?",
+ "options": ["Decompression sickness", "Pulmonary barotrauma", "Arterial gas embolism", "Immersion pulmonary oedema", "Salt water aspiration only"],
+ "answer": 3,
+ "explanation": "Immersion pulmonary oedema arises from raised pulmonary capillary pressure plus negative airway pressure, and is worse with cold, exertion and fluid loading. It is commoner in women, those over 50 and those with hypertension, it recurs, and it is the leading medical cause of diving deaths."},
+{"topic": "Cardiac disease",
+ "stem": "A 35-year-old recreational diver has had two episodes of unexplained decompression sickness after conservative dives. He also has migraine with aura.",
+ "lead": "What is the most appropriate investigation?",
+ "options": ["Spirometry", "Assessment for a right-to-left shunt such as PFO", "Exercise ECG", "CT chest for bullae", "Thyroid function tests"],
+ "answer": 1,
+ "explanation": "Right-to-left shunts (PFO, ASD, PAVM) increase DCS risk, and about 40% of people with migraine with aura have one. Divers with unexplained DCS or migraine with aura should be assessed for a PFO."},
+{"topic": "Respiratory disease",
+ "stem": "A 28-year-old diver with well-controlled asthma checks her peak flow before a dive. Her best is 500 L/min and today it is 400 L/min.",
+ "lead": "What is the most appropriate advice?",
+ "options": ["Dive, as she has controlled asthma", "Dive after taking salbutamol", "Do not dive today", "Dive but limit depth to 10 m", "Dive with a rebreather instead"],
+ "answer": 2,
+ "explanation": "Her PEF is 20% below best (100/500), more than the 15% threshold below which she should not dive. Controlled asthma is acceptable, but lung disease predisposes to barotrauma and arterial gas embolism."}
+]

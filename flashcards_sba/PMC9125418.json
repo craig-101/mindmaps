@@ -1,0 +1,14 @@
+[
+{"topic": "TSS treatment",
+ "stem": "A 22-year-old woman is admitted to critical care with fever, a diffuse macular rash and hypotension requiring noradrenaline, out of proportion to any obvious focus of infection. A retained tampon has been removed. She has been started on piperacillin–tazobactam and vancomycin, and toxic shock syndrome is suspected.",
+ "lead": "What is the most appropriate addition to her treatment?",
+ "options": ["Clindamycin", "Anti-endotoxin IgM antibody", "Polymyxin B haemoperfusion", "Switching to meropenem", "Waiting for blood culture results"],
+ "answer": 0,
+ "explanation": "Clindamycin acts on bacterial ribosomes to reduce exotoxin production and should be added when toxin-mediated disease is suspected; linezolid is an alternative if clindamycin resistance is present. Anti-endotoxin IgM (CHESS) and polymyxin B haemoperfusion (EUPHRATES) target Gram-negative endotoxin and showed no benefit. Blood cultures are positive in under 5% of staphylococcal TSS, so treatment must not wait for them."},
+{"topic": "Type 1: superantigens",
+ "stem": "A patient with streptococcal toxic shock syndrome develops profound vasodilatory shock and multiorgan failure within hours. Investigations suggest an overwhelming release of IFN-γ, IL-1, IL-6 and TNF driven by T-cell activation on a scale far exceeding a normal antigen-specific response.",
+ "lead": "Which mechanism best explains this cytokine release?",
+ "options": ["Lipopolysaccharide binding CD14 and TLR-4 on macrophages", "Pore formation in cell membranes releasing DAMPs", "ADP-ribosylation of host proteins by an A–B toxin", "Toxin binding MHC class II and the T-cell receptor directly", "Direct activation of the classical complement pathway"],
+ "answer": 3,
+ "explanation": "Superantigens such as streptococcal pyrogenic exotoxins bypass antigen processing and bind MHC class II and the T-cell receptor directly, activating up to 40% of T cells (normally under 1%). This produces IFN-γ and a massive IL-1, IL-6 and TNF storm. LPS–CD14–TLR-4 signalling is the Gram-negative endotoxin pathway, while pore formation and ADP-ribosylation are the mechanisms of type 2 and type 3 exotoxins."}
+]

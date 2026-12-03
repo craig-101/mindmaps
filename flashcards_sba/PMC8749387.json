@@ -1,0 +1,20 @@
+[
+{"topic": "Environment & procedure",
+ "stem": "A patient with suspected COVID-19 is intubated in a theatre with 25 air changes per hour. The team wants to know when the doors can be opened safely for other staff to enter.",
+ "lead": "Approximately how long should they wait after the aerosol-generating procedure?",
+ "options": ["About 2 minutes", "About 5 minutes", "About 12 minutes", "About 20 minutes", "About 60 minutes"],
+ "answer": 2,
+ "explanation": "Five air changes clear more than 99% of airborne particles. At 25 air changes per hour, one change takes 60/25 = 2.4 minutes, so five take 12 minutes. Two minutes is only one air change, and 20–60 minutes would apply to a room with fewer air changes, such as an ICU at 6 per hour."},
+{"topic": "Emerging evidence",
+ "stem": "During tracheal extubation of a patient with a respiratory viral infection, the anaesthetist wishes to minimise the aerosol produced around the airway.",
+ "lead": "Which measure is most likely to reduce aerosol generation?",
+ "options": ["Avoiding coughing at emergence", "Extubating with the patient fully awake and coughing", "Using a fluid-resistant surgical mask on the anaesthetist", "Delaying extubation until the patient is in a ward bay", "Applying high-pressure manual ventilation before removal"],
+ "answer": 0,
+ "explanation": "Measurements show that coughing produces more aerosol than intubation, extubation, mask ventilation or SAD use, so avoiding coughing at emergence is the key measure. A surgical mask on the operator does not reduce generation, and manual ventilation is itself associated with transmission."},
+{"topic": "Droplets vs aerosols",
+ "stem": "Particles of different sizes are released by a coughing patient in a theatre. Staff wish to understand which particles are likely to remain suspended in the air and reach the alveoli of a person nearby.",
+ "lead": "Which particle size best fits this behaviour?",
+ "options": ["More than 100 µm", "About 60 µm", "About 20 µm", "About 12 µm", "Less than 5 µm"],
+ "answer": 4,
+ "explanation": "Particles smaller than 5–10 µm behave as aerosols (droplet nuclei), floating for minutes to hours, and those below 5 µm can reach the alveoli. Large droplets over 10–20 µm fall quickly; a 58.5 µm droplet settles 1 m in about 10 seconds. Size is, however, a continuum rather than a binary."}
+]

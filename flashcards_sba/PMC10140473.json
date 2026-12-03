@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Drug treatment",
+  "stem": "A 31-year-old woman at 28 weeks' gestation presents with sudden-onset palpitations. Her ECG shows a regular narrow-complex tachycardia at 190 beats/min without pre-excitation. She is alert, BP 112/70 mmHg, and a modified Valsalva manoeuvre has failed.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Intravenous amiodarone",
+   "Intravenous adenosine",
+   "Synchronised DC cardioversion",
+   "Intravenous digoxin",
+   "Oral flecainide"
+  ],
+  "answer": 1,
+  "explanation": "Stable SVT in pregnancy is treated as outside pregnancy: vagal manoeuvres, then adenosine, which is safe in pregnancy. Amiodarone is a last-line drug because of fetal effects, and DC cardioversion is for haemodynamic instability. Flecainide is used for pre-excited rhythms."
+ },
+ {
+  "topic": "Electrical therapy",
+  "stem": "A woman at 33 weeks' gestation with a repaired congenital heart lesion presents with a broad-complex tachycardia at 210 beats/min. She is confused and her BP is 70/40 mmHg. The obstetric team asks to delay treatment until the fetus can be assessed.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Intravenous amiodarone loading and repeat assessment in 1 h",
+   "Delay treatment until CTG has been performed",
+   "Light sedation with midazolam then synchronised cardioversion",
+   "Synchronised DC cardioversion under GA with RSI, antacid prophylaxis and left tilt",
+   "Emergency Caesarean delivery followed by cardioversion"
+  ],
+  "answer": 3,
+  "explanation": "Synchronised DC cardioversion is safe in every trimester and should not be delayed in an unstable patient. Before 20 weeks sedation may suffice, but in later pregnancy an RSI is considered because of aspiration risk, with antacid, left tilt and a fetal heart rate check. Delaying for fetal assessment or delivery endangers both mother and fetus."
+ },
+ {
+  "topic": "Channelopathies",
+  "stem": "A 27-year-old woman with long QT syndrome on nadolol has a spinal anaesthetic for elective Caesarean section. Shortly after the block her BP falls to 85/50 mmHg with a heart rate of 82 beats/min in sinus rhythm.",
+  "lead": "Which vasopressor is most appropriate?",
+  "options": [
+   "Phenylephrine",
+   "Ephedrine",
+   "Adrenaline",
+   "Isoprenaline",
+   "Dopamine"
+  ],
+  "answer": 0,
+  "explanation": "In long QT syndrome sympathomimetic stimulation can trigger torsades, so ephedrine and adrenaline are avoided; phenylephrine is the vasopressor of choice for tachyarrhythmia-prone patients. Isoprenaline is kept ready for electrical storm in Brugada syndrome, not for hypotension in LQTS."
+ },
+ {
+  "topic": "Monitoring & anticoagulation",
+  "stem": "A woman at 38 weeks' gestation with persistent AF is on therapeutic low molecular weight heparin. She is in early labour, her rate is controlled and she requests epidural analgesia. Her last LMWH dose was 14 h ago.",
+  "lead": "What is the most appropriate plan for her epidural?",
+  "options": [
+   "Site the epidural now, as more than 12 h has passed",
+   "Avoid neuraxial analgesia for the whole labour",
+   "Site the epidural now if the platelet count is normal",
+   "Give pethidine instead and avoid the epidural",
+   "Wait until 24 h after the last dose, then site the epidural"
+  ],
+  "answer": 4,
+  "explanation": "Epidural analgesia is recommended for tachyarrhythmias because it blunts pain-driven catecholamine surges and the Valsalva of pushing. Therapeutic LMWH requires 24 h before neuraxial block (12 h for prophylactic doses). Pethidine is avoided because it causes tachycardia."
+ }
+]

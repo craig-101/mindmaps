@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Other reflexes",
+  "stem": "A 24-year-old man is brought in after a severe head injury. Over the next hour his GCS falls, his blood pressure rises to 190/100 mmHg and his heart rate falls to 45/min, with an irregular breathing pattern.",
+  "lead": "Which is the most likely explanation for the change in his haemodynamics?",
+  "options": [
+   "Cushing reflex from rising intracranial pressure",
+   "Bainbridge reflex from atrial stretch",
+   "Bezold–Jarisch reflex from ventricular receptors",
+   "Chemoreceptor reflex from hypoxia",
+   "Resetting of the baroreceptors"
+  ],
+  "answer": 0,
+  "explanation": "Raised intracranial pressure produces hypertension with bradycardia (Cushing reflex), a late and ominous sign. The Bainbridge reflex causes tachycardia, the Bezold–Jarisch reflex causes bradycardia with hypotension, and the chemoreceptor reflex increases sympathetic activity."
+ },
+ {
+  "topic": "Determinants",
+  "stem": "A 78-year-old man with stiff arteries has a non-invasive blood pressure of 150/60 mmHg before surgery. You estimate his mean arterial pressure.",
+  "lead": "What is his approximate MAP?",
+  "options": [
+   "70 mmHg",
+   "80 mmHg",
+   "90 mmHg",
+   "105 mmHg",
+   "120 mmHg"
+  ],
+  "answer": 2,
+  "explanation": "MAP ≈ DBP + ⅓ pulse pressure = 60 + (90/3) = 90 mmHg. Averaging systolic and diastolic gives 105 mmHg, and subtracting a third of the pulse pressure from systolic gives 120 mmHg; the wide pulse pressure reflects reduced arterial compliance."
+ },
+ {
+  "topic": "Renin–angiotensin–aldosterone",
+  "stem": "A 68-year-old woman taking an ACE inhibitor for hypertension (taken on the morning of surgery) becomes profoundly hypotensive after a standard induction of general anaesthesia, responding poorly to an initial dose of vasopressor.",
+  "lead": "Which mechanism best explains her hypotension?",
+  "options": [
+   "Enhanced baroreflex activity from the ACE inhibitor",
+   "Increased aldosterone causing sodium loss",
+   "Excess ADH release causing vasodilation",
+   "Loss of angiotensin II-mediated vasoconstriction when sympathetic tone falls",
+   "Increased renin release causing vasodilation"
+  ],
+  "answer": 3,
+  "explanation": "Induction reduces sympathetic tone, and with the RAAS blunted by an ACE inhibitor there is little angiotensin II to maintain vasoconstriction, so hypotension is marked. Angiotensin II and vasopressin (V₁) are vasoconstrictors, and aldosterone retains rather than loses sodium."
+ },
+ {
+  "topic": "Other reflexes",
+  "stem": "A 30-year-old woman has a high spinal anaesthetic for a lower limb procedure. Several minutes later, with a poorly filled heart, she suddenly develops profound bradycardia and hypotension.",
+  "lead": "Which reflex is most likely responsible for the sudden bradycardia?",
+  "options": [
+   "Bainbridge reflex",
+   "Cushing reflex",
+   "Baroreceptor reflex",
+   "Chemoreceptor reflex",
+   "Bezold–Jarisch reflex"
+  ],
+  "answer": 4,
+  "explanation": "The Bezold–Jarisch reflex arises from ventricular stretch receptors and produces bradycardia and hypotension, as can occur with a vigorously contracting, underfilled ventricle after spinal anaesthesia. The baroreceptor reflex would produce tachycardia in response to hypotension, and the Bainbridge reflex causes tachycardia with atrial stretch."
+ }
+]

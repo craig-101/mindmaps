@@ -1,0 +1,30 @@
+[
+{"topic": "Delayed ischaemia",
+ "stem": "A 52-year-old woman is on day 7 after coiling of a ruptured anterior communicating artery aneurysm. Over several hours she becomes drowsy with a new left arm weakness. Repeat CT shows no new blood and unchanged ventricular size; serum sodium is 137 mmol/l.",
+ "lead": "Which is the most likely diagnosis?",
+ "options": ["Rebleeding from the aneurysm", "Acute hydrocephalus", "Hyponatraemic encephalopathy", "Delayed cerebral ischaemia", "Non-convulsive status epilepticus"],
+ "answer": 3,
+ "explanation": "Delayed ischaemia affects about a quarter of patients between days 4 and 12, from vasospasm and endothelial inflammation, and is worsened by hypovolaemia and low CPP. No new blood excludes rebleeding, unchanged ventricles argue against hydrocephalus, and the sodium is normal."
+},
+{"topic": "Protect perfusion",
+ "stem": "A 48-year-old man is on day 5 after subarachnoid haemorrhage from a coiled posterior communicating aneurysm. His serum sodium has fallen from 138 to 127 mmol/l. He is clinically euvolaemic to slightly dry and taking nimodipine.",
+ "lead": "What is the most appropriate management of his sodium?",
+ "options": ["Fludrocortisone or hypertonic saline", "Fluid restriction to 1 litre per day", "Intravenous furosemide", "Stop nimodipine", "Accept it and recheck in one week"],
+ "answer": 0,
+ "explanation": "After SAH, sodium below 130 mmol/l should be treated with fludrocortisone or hypertonic saline while maintaining at least 3 l of fluid a day. Fluid restriction is contraindicated because hypovolaemia worsens delayed ischaemia, and diuretics would compound volume loss."
+},
+{"topic": "ICP in theatre",
+ "stem": "A 45-year-old woman with a WFNS grade II SAH is anaesthetised for clipping of a middle cerebral artery aneurysm. After induction, before the skull is opened, the surgeon asks for brisk drainage of CSF through a lumbar drain and the trainee proposes hyperventilating to a PaCO2 of 3.5 kPa.",
+ "lead": "Which mechanism best explains the danger of these manoeuvres at this stage?",
+ "options": ["Cerebral vasoconstriction causing global ischaemia", "Rise in aneurysm transmural pressure", "Reflex hypertension from CSF loss", "Herniation of the brainstem through the foramen magnum", "Reduced cerebral metabolic rate for oxygen"],
+ "answer": 1,
+ "explanation": "Transmural pressure across the aneurysm wall is MAP minus ICP, so lowering ICP without lowering MAP increases the risk of rebleeding. This is why PaCO2 is kept low-normal and mannitol and lumbar drainage (at no more than 5 ml/min) are used only once the skull is open."
+},
+{"topic": "Blood pressure in theatre",
+ "stem": "During clipping of a ruptured basilar tip aneurysm in a 55-year-old man, the surgeon applies a temporary clip to the parent artery to allow dissection. His baseline MAP is 85 mmHg.",
+ "lead": "What is the most appropriate blood pressure management while the temporary clip is in place?",
+ "options": ["Reduce MAP by 20% to protect the aneurysm", "Induce hypotension to MAP 50 mmHg", "Allow MAP to drift with anaesthetic depth", "Reduce MAP to 65 mmHg with a β-blocker", "Maintain MAP at baseline or 10–15% above it"],
+ "answer": 4,
+ "explanation": "During temporary clipping, collateral flow to the territory distal to the clip depends on perfusion pressure, so MAP should be kept normal or increased by 10–15%. Deliberate hypotension risks ischaemia in that territory and uncontrolled hypotension should be avoided throughout aneurysm surgery."
+}
+]

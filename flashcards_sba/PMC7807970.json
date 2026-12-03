@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Hypnotics",
+  "stem": "A 60-year-old man has an emergency laparotomy after induction with etomidate. Six hours later his plasma cortisol is unexpectedly low for the magnitude of surgery, while ACTH is raised.",
+  "lead": "Which mechanism best explains these findings?",
+  "options": [
+   "Suppression of hypothalamic CRH release",
+   "Inhibition of 11β-hydroxylase in the adrenal cortex",
+   "Suppression of pituitary ACTH release",
+   "Increased hepatic clearance of cortisol",
+   "Blockade of afferent nociceptive input"
+  ],
+  "answer": 1,
+  "explanation": "Etomidate inhibits adrenal 11β-hydroxylase for up to 8 h, blocking cortisol synthesis, so ACTH rises because of loss of negative feedback. Opioids and volatiles act higher up by reducing CRH and ACTH, which would lower ACTH rather than raise it, and neuraxial block works by blocking afferent pathways."
+ },
+ {
+  "topic": "Markers & risk",
+  "stem": "A research group wants a blood marker that reflects the magnitude of surgical tissue injury, to compare open and laparoscopic colectomy. They plan to sample at a single time point when the marker is near its peak.",
+  "lead": "Which marker and sampling time are most appropriate?",
+  "options": [
+   "Cortisol at 24 h",
+   "White cell count at 6 h",
+   "Interleukin-6 at 12–24 h",
+   "ACTH at 48 h",
+   "Cortisol at 72 h"
+  ],
+  "answer": 2,
+  "explanation": "Only IL-6 and CRP track the magnitude of surgery; IL-6 peaks at 12–24 h (CRP at 24–72 h). Cortisol peaks at 0–4 h and does not track magnitude, the white cell count peaks at 24–48 h, and ACTH has returned to normal by 24 h."
+ },
+ {
+  "topic": "Regional & surgical technique",
+  "stem": "A 65-year-old man is having an open infrarenal aortic aneurysm repair, a procedure that causes one of the greatest surgical stress responses. You want to minimise his neuroendocrine response, including hyperglycaemia and catecholamine release.",
+  "lead": "Which anaesthetic intervention will most effectively attenuate this response?",
+  "options": [
+   "Thoracic epidural blockade",
+   "Sevoflurane at 1 MAC",
+   "Propofol TIVA",
+   "A single dose of dexmedetomidine",
+   "Intermittent morphine boluses"
+  ],
+  "answer": 0,
+  "explanation": "Neuraxial blockade blocks both afferent and efferent pathways and so reduces cortisol, catecholamine release and hyperglycaemia more than any general anaesthetic technique. Volatiles, propofol and moderate opioid doses modify the response only partially, and GA has little effect on cytokines from direct tissue injury."
+ },
+ {
+  "topic": "Metabolic & fluid",
+  "stem": "On the first night after an open colectomy, a 70-year-old woman passes 0.3 ml/kg/h of urine. She is warm and well perfused with a normal blood pressure, heart rate and lactate, and her creatinine is unchanged from baseline.",
+  "lead": "Which mechanism best explains her low urine output?",
+  "options": [
+   "Acute tubular necrosis",
+   "Hypovolaemia from third-space losses",
+   "Postrenal obstruction",
+   "ADH and renin–angiotensin–aldosterone-mediated salt and water retention",
+   "Reduced cardiac output from residual anaesthetic"
+  ],
+  "answer": 3,
+  "explanation": "The surgical stress response increases ADH and activates the renin–angiotensin–aldosterone system, causing salt and water retention, with postoperative oliguria and fluid accumulation. With normal perfusion, lactate and creatinine, hypovolaemia and acute kidney injury are less likely explanations."
+ }
+]

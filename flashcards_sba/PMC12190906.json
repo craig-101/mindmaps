@@ -1,0 +1,14 @@
+[
+  {"topic": "Respiratory instability and OIRD",
+   "stem": "A 62-year-old man with obstructive sleep apnoea is on a surgical ward after a laparotomy, receiving PCA morphine and pregabalin. He wears a continuous wireless monitor. His observations are stable apart from a respiratory rate trend that has fallen steadily over 3 hours.",
+   "lead": "What is the most appropriate interpretation of this trend?",
+   "options": ["Reassuring, because his SpO₂ is maintained", "An artefact of the impedance sensor until proven otherwise", "An early warning of opioid-induced respiratory depression that needs bedside review", "Normal recovery from surgical pain", "Relevant only if his early warning score has also risen"],
+   "answer": 2,
+   "explanation": "A change in respiratory rate trend is the best predictor of a respiratory event, and opioids combined with other sedatives carry about a 3.5-fold risk of arrest. Respiratory depression is often undetected by intermittent checks, and SpO₂ can stay normal until late. Early warning scores based on spot checks may not yet be triggered."},
+  {"topic": "Taming alarms",
+   "stem": "A ward introduces continuous wireless monitoring with simple threshold alarms. Within a week, nurses report frequent alarms that are mostly false, and some are being ignored.",
+   "lead": "Which change is most likely to reduce false alarms without missing deterioration?",
+   "options": ["Widen all thresholds to extreme values", "Turn off SpO₂ alarms overnight", "Return to 4-hourly spot checks", "Combine artefact removal with duration–severity criteria for alarms, plus escalation if unanswered", "Increase the number of monitored parameters"],
+   "answer": 3,
+   "explanation": "Artefact removal combined with duration–severity criteria reduced alerts from 137 to 19 per patient per day, and escalation of unanswered alarms keeps the response pathway safe. Extreme thresholds or switching alarms off would miss real deterioration, and spot checks miss most hypotension and desaturation."}
+]

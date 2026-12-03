@@ -1,0 +1,20 @@
+[
+{"topic": "Positive symptoms",
+ "stem": "A 64-year-old man has persistent pain in a thoracic dermatome after an episode of shingles. He cannot tolerate his shirt touching the area, and lightly stroking the skin with cotton wool produces severe burning pain. Sensation to pinprick in the area is otherwise normal.",
+ "lead": "Which term best describes the response to cotton wool?",
+ "options": ["Hyperalgesia", "Dysaesthesia", "Hyperpathia", "Allodynia", "Hypoalgesia"],
+ "answer": 3,
+ "explanation": "Allodynia is pain from a stimulus that is not normally painful, such as light touch. Hyperalgesia is increased pain from a stimulus that is normally painful, and hyperpathia is explosive pain in an area of reduced sensation, which is not the case here."},
+{"topic": "Central rewiring",
+ "stem": "After a peripheral nerve injury in an animal model, light touch applied to the affected territory begins to evoke pain behaviour. Histology of the dorsal horn shows changes in the termination of primary afferent fibres.",
+ "lead": "Which mechanism best explains touch becoming painful?",
+ "options": ["Sprouting of Aβ fibres into lamina II", "Sympathetic sprouting into the dorsal root ganglion", "Ectopic firing from a neuroma", "Increased NGF supply to the dorsal horn", "Upregulation of GABA inhibition in the dorsal horn"],
+ "answer": 0,
+ "explanation": "Low-threshold Aβ fibres, which normally carry touch, sprout into lamina II where nociceptive input terminates, so light touch becomes painful (allodynia). This is triggered by loss of NGF, not increased NGF, and dorsal horn GABA inhibition is lost rather than increased. Sympathetic sprouting and neuroma firing cause spontaneous or sympathetically maintained pain rather than this rewiring."},
+{"topic": "Definition",
+ "stem": "A 45-year-old woman develops burning pain, swelling, colour and temperature changes and altered sweating in her hand 6 weeks after a wrist fracture treated in plaster. Nerve conduction studies and clinical examination show no identifiable nerve lesion.",
+ "lead": "Which is the most appropriate classification of her pain?",
+ "options": ["Complex regional pain syndrome type II", "Central post-stroke pain", "Phantom limb pain", "Painful diabetic neuropathy", "Complex regional pain syndrome type I"],
+ "answer": 4,
+ "explanation": "CRPS type I presents with neuropathic pain and vasomotor and sudomotor signs without a nerve lesion, so dysfunction is presumed. CRPS type II requires an identifiable nerve injury, and central pain syndromes arise from lesions of the brain or spinal cord."}
+]

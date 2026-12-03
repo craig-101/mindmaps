@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Acute aortic syndrome",
+  "stem": "A 60-year-old man presents with sudden tearing chest pain radiating to the back. CT confirms a type B aortic dissection. BP is 190/105 mmHg, and heart rate is 98 beats/min. He has been given intravenous opioid analgesia.",
+  "lead": "Which drug is the most appropriate next step?",
+  "options": [
+   "Sodium nitroprusside infusion",
+   "Glyceryl trinitrate infusion",
+   "Esmolol infusion",
+   "Sublingual nifedipine",
+   "Hydralazine bolus"
+  ],
+  "answer": 2,
+  "explanation": "In aortic dissection, after analgesia, a β-blocker such as esmolol or labetalol comes first to reduce heart rate to 60–80 beats/min and the force of ejection, before a vasodilator is added to reach SBP below 120. Vasodilators alone cause a reflex tachycardia that increases shear stress. Sublingual nifedipine should be avoided."
+ },
+ {
+  "topic": "Phaeochromocytoma and toxins",
+  "stem": "A 28-year-old man arrives agitated and diaphoretic after using cocaine, with chest discomfort. BP is 210/120 mmHg, and heart rate is 125 beats/min. The ECG shows sinus tachycardia without ST elevation.",
+  "lead": "What is the most appropriate first-line treatment?",
+  "options": [
+   "Intravenous metoprolol",
+   "Intravenous esmolol infusion",
+   "Intravenous labetalol",
+   "Oral amlodipine",
+   "Intravenous benzodiazepine"
+  ],
+  "answer": 4,
+  "explanation": "Sympathomimetic toxicity is treated with a benzodiazepine first, then phentolamine if needed. A β-blocker alone is contraindicated because unopposed α-stimulation can worsen hypertension. Oral agents are too slow for an emergency."
+ },
+ {
+  "topic": "Definitions",
+  "stem": "A 55-year-old man attending pre-assessment for a hernia repair has a BP of 186/112 mmHg on repeated readings. He is asymptomatic, with a normal ECG, fundoscopy, troponin and renal function. He has stopped his antihypertensives.",
+  "lead": "How is this best classified and managed?",
+  "options": [
+   "Hypertensive emergency; start an intravenous labetalol infusion",
+   "Hypertensive urgency; no immediate intravenous treatment, restart oral therapy and refer to the GP",
+   "Malignant hypertension; admit for intravenous treatment",
+   "Hypertensive emergency; give sublingual nifedipine",
+   "Hypertensive urgency; reduce BP to normal within 1 hour"
+  ],
+  "answer": 1,
+  "explanation": "Severe hypertension (SBP ≥180 and/or DBP ≥110) without acute organ damage is an urgency, which needs no immediate treatment, so oral therapy is restarted. An emergency is defined by acute organ damage, and malignant hypertension needs grade III/IV retinopathy or thrombotic microangiopathy. Rapid reduction risks watershed ischaemia."
+ },
+ {
+  "topic": "Treatment principles",
+  "stem": "A 50-year-old woman has hypertensive encephalopathy, with BP 240/130 mmHg (MAP about 167 mmHg). She has no aortic dissection, pulmonary oedema, ACS, pre-eclampsia or phaeochromocytoma. An intravenous infusion is started.",
+  "lead": "What is the most appropriate target MAP at the end of the first hour?",
+  "options": [
+   "About 84 mmHg",
+   "About 100 mmHg",
+   "About 125 mmHg",
+   "About 140 mmHg",
+   "About 150 mmHg"
+  ],
+  "answer": 2,
+  "explanation": "Without a compelling condition, BP should fall by no more than 25% in the first hour: 167 × 0.75 ≈ 125 mmHg. It should then fall below 160/100 by 2–6 h and to normal by 24 h. About 84 mmHg is a 50% fall, and overshoot risks AKI, MI, watershed stroke and gut ischaemia."
+ }
+]

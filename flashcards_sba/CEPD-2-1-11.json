@@ -1,0 +1,23 @@
+[
+{"topic": "Mitochondria",
+ "stem": "A 63-year-old man with faecal peritonitis is in the ICU on noradrenaline. After fluid resuscitation his MAP is 75 mmHg, CVP 12 mmHg, cardiac index normal and SaO2 98%, yet his lactate remains raised and his organs continue to fail.",
+ "lead": "Which mechanism best explains persistent cellular dysfunction despite adequate oxygen delivery?",
+ "options": ["Microvascular shunting of oxygenated blood", "Leftward shift of the oxyhaemoglobin curve", "Unrecognised hypovolaemia", "Nitric oxide inhibition of cytochrome c oxidase", "Reduced hepatic lactate clearance alone"],
+ "answer": 3,
+ "explanation": "In sepsis, large amounts of NO from inducible NOS inhibit cytochrome c oxidase, and peroxynitrite damages complexes I and III, so cells cannot use oxygen (cytopathic hypoxia). A normal CVP and MAP do not mean cells are oxygenated; reduced lactate clearance contributes but does not explain organ failure on its own."
+},
+{"topic": "Cardiovascular",
+ "stem": "A 40-year-old woman with pyelonephritis and septic shock remains hypotensive despite adequate fluids and escalating doses of noradrenaline. Her systemic vascular resistance is very low.",
+ "lead": "Which mechanism best explains her vasodilatation and catecholamine resistance?",
+ "options": ["NO-mediated rise in smooth-muscle cGMP", "Down-regulation of ryanodine receptors", "Excess endothelial thrombomodulin", "Reduced circulating glucagon", "Increased salivary fibronectin"],
+ "answer": 0,
+ "explanation": "In sepsis nitric oxide raises cGMP in vascular smooth muscle, producing vasodilatation and resistance to catecholamines. Reduced ryanodine receptors explain weak myocardial contraction rather than vasoplegia, and thrombomodulin is impaired, not increased, in septic coagulopathy."
+},
+{"topic": "Innate immunity",
+ "stem": "A 70-year-old man develops fever, tachycardia and hypotension from a Gram-negative urinary infection after cystoscopy. The inflammatory cascade is triggered by bacterial lipopolysaccharide.",
+ "lead": "Which pathway best describes how lipopolysaccharide initiates the host response?",
+ "options": ["Direct binding to the nicotinic receptor", "Exotoxin acting as a superantigen", "LPS–LBP complex binding CD14 and a Toll-like receptor", "Complement-independent platelet activation", "IL-10 release from endothelial cells"],
+ "answer": 2,
+ "explanation": "Lipopolysaccharide binds lipopolysaccharide-binding protein; the complex binds CD14 and signals through a Toll-like receptor to trigger innate immunity. Exotoxins and wall fragments are the triggers in Gram-positive sepsis, and IL-10 is an anti-inflammatory check rather than an initiator."
+}
+]

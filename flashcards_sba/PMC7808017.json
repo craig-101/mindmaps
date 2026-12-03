@@ -1,0 +1,20 @@
+[
+{"topic": "Shared decision-making",
+ "stem": "An 84-year-old woman with heart failure and mild cognitive impairment is referred to a high-risk preoperative clinic before a proposed major colorectal resection for an incidentally found cancer. Her P-POSSUM and SORT scores both predict high mortality. She says her priority is to remain independent at home.",
+ "lead": "What is the most appropriate next step in planning her care?",
+ "options": ["Proceed with surgery as the cancer is curable", "Decline surgery on the basis of the risk scores", "Refer for CPET and proceed only if anaerobic threshold is adequate", "Discuss risks, benefits and non-surgical options in the light of her values", "Ask her family to decide on her behalf"],
+ "answer": 3,
+ "explanation": "Shared decision-making centres the patient's values and preferences, weighs risks against benefits and includes non-surgical options, forming the basis for informed consent. Risk tools should be used in context rather than as a sole decision rule. Mild cognitive impairment does not by itself remove her ability to take part in the decision."},
+{"topic": "Prehabilitation",
+ "stem": "A 62-year-old man who smokes 20 cigarettes a day and drinks above recommended limits is listed for oesophagectomy in 6 weeks after neoadjuvant chemotherapy. He has lost 6 kg, feels low in mood and is largely sedentary.",
+ "lead": "Which prehabilitation programme is most appropriate?",
+ "options": ["High-intensity interval and strength training with nutritional and psychological support, smoking cessation and alcohol reduction", "Gentle walking only, to avoid exhaustion before surgery", "Smoking cessation alone, as it is the single largest modifiable risk", "Postponing all lifestyle advice until after recovery from surgery", "Dietary weight reduction to improve fitness"],
+ "answer": 0,
+ "explanation": "Prehabilitation is multimodal: exercise combining HIIT and strength training, nutrition, psychological support, smoking cessation and alcohol reduction. Surgery is a 'teachable moment' that motivates lasting change, so lifestyle advice should start at the decision to operate rather than after recovery. This man has lost weight and needs nutritional support, not weight reduction."},
+{"topic": "Risk assessment",
+ "stem": "A 70-year-old man is being considered for open abdominal aortic aneurysm repair. He leads a sedentary life and gives an inconsistent account of how far he can walk, so his self-reported functional capacity is unreliable. The team wants an objective measure of cardiorespiratory fitness to inform risk discussion.",
+ "lead": "Which assessment is most appropriate?",
+ "options": ["Self-reported METs from a structured questionnaire", "Resting echocardiography", "Cardiopulmonary exercise testing, interpreted with clinical judgement", "Spirometry", "ACS NSQIP calculator alone"],
+ "answer": 2,
+ "explanation": "CPET provides objective measures (anaerobic threshold, peak VO₂ and VE/VCO₂) of cardiorespiratory reserve and should be combined with clinical judgement. Self-reported METs are unreliable here, and resting tests such as echocardiography and spirometry do not measure exercise capacity. Risk calculators help but should be used in context."}
+]

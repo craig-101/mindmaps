@@ -1,0 +1,30 @@
+[
+{"topic": "Paracetamol dosing",
+ "stem": "A 2-week-old neonate weighing 3.5 kg is on the neonatal surgical ward after pyloromyotomy. The nurse asks you to prescribe regular paracetamol and to state the maximum total daily dose.",
+ "lead": "What is the maximum daily dose of paracetamol for this baby?",
+ "options": ["105 mg", "140 mg", "210 mg", "315 mg", "350 mg"],
+ "answer": 2,
+ "explanation": "Neonates should receive a maximum of 60 mg/kg/day of paracetamol, so 3.5 × 60 = 210 mg per day. The 315 mg figure applies the 90 mg/kg/day limit used for older infants and children, which risks accumulation in neonates with immature glucuronidation and limited glutathione to clear NAPQI."
+},
+{"topic": "Codeine",
+ "stem": "A 10-month-old infant is having a hernia repair under general anaesthesia. A trainee draws up codeine phosphate 1 mg/kg and plans to give it intravenously at the end of the case because there is no rectal access.",
+ "lead": "Which adverse effect is the main reason codeine should not be given by this route?",
+ "options": ["Chest wall rigidity", "Profound hypotension", "Acute renal impairment", "Reye's syndrome", "Neonatal-type apnoea"],
+ "answer": 1,
+ "explanation": "Codeine must never be given intravenously in infants because it causes marked hypotension; it is given orally or rectally at 1 mg/kg. Chest rigidity is a feature of fentanyl, Reye's syndrome is the reason to avoid aspirin, and apnoea in neonates is a recognised effect of clonidine."
+},
+{"topic": "Fentanyl",
+ "stem": "A ventilated 5-day-old neonate on the neonatal ICU has persistent pulmonary hypertension after repair of a congenital diaphragmatic hernia. Continuous opioid analgesia and sedation are required.",
+ "lead": "Which analgesic regimen is most appropriate?",
+ "options": ["Morphine infusion", "Fentanyl infusion", "Intravenous ketorolac", "Oral clonidine", "Low-dose ketamine infusion"],
+ "answer": 1,
+ "explanation": "Fentanyl, given at 1–10 µg/kg/h on ICU, is better than morphine in babies with pulmonary hypertension. Morphine is the usual drug of choice in infants, but its slow, variable elimination in neonates and lack of specific benefit in pulmonary hypertension make it second choice here; ketorolac and ketamine lack infant data or are inappropriate as sole agents."
+},
+{"topic": "Morphine dosing",
+ "stem": "A 3-week-old neonate is returning from laparotomy to a neonatal unit with full cardiorespiratory monitoring. You decide to use nurse-controlled analgesia (NCA) with morphine and no background infusion.",
+ "lead": "Which NCA programme is most appropriate?",
+ "options": ["Bolus 10 µg/kg, lockout 5 min", "Bolus 20 µg/kg, lockout 5 min", "Bolus 50 µg/kg, lockout 20 min", "Bolus 100 µg/kg, lockout 60 min", "Bolus 10 µg/kg, lockout 20 min"],
+ "answer": 4,
+ "explanation": "Neonatal morphine NCA uses a bolus of 10 µg/kg with a 20-minute lockout, reflecting the slow and variable elimination of morphine in neonates, which demands lower doses and longer intervals. A 5-minute lockout with the same bolus allows stacking of doses before peak effect, and larger boluses risk accumulation and respiratory depression."
+}
+]

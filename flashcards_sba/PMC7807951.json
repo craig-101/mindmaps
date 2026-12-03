@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Neuromonitoring-friendly",
+  "stem": "A 14-year-old girl with adolescent idiopathic scoliosis (Cobb angle 58°) is having posterior spinal fusion with SSEP and MEP monitoring. She was intubated using rocuronium 0.3 mg/kg.",
+  "lead": "Which maintenance technique is most appropriate?",
+  "options": [
+   "Sevoflurane 1 MAC with remifentanil",
+   "Desflurane in 50% nitrous oxide",
+   "Propofol, remifentanil and ketamine TIVA without further neuromuscular blocker",
+   "Propofol TIVA with a rocuronium infusion",
+   "Sevoflurane 0.5 MAC with nitrous oxide and fentanyl"
+  ],
+  "answer": 2,
+  "explanation": "Volatiles and nitrous oxide depress evoked potentials, so TIVA with propofol and remifentanil is used, and ketamine actually boosts SSEP and MEP amplitude. Rocuronium is given for intubation only, because further relaxant would abolish MEPs."
+ },
+ {
+  "topic": "Infection, blood, fluids",
+  "stem": "A 55 kg 15-year-old is having posterior spinal fusion expected to last about 6 hours. The team is planning surgical site infection prophylaxis.",
+  "lead": "What is the most appropriate cefazolin regimen?",
+  "options": [
+   "2.2 g at induction only",
+   "1 g at induction, repeated at 8 hours",
+   "2.2 g at induction, repeated at the end of surgery",
+   "40 mg at induction, repeated at 4 hours",
+   "2.2 g at induction, repeated at 4 hours"
+  ],
+  "answer": 4,
+  "explanation": "Cefazolin 40 mg/kg is 2.2 g for 55 kg, redosed after 4 hours, so a 6-hour case needs one repeat dose. A single dose leaves the later part of the operation uncovered, and 40 mg confuses the per-kg dose with the total. Surgical site infection rates reach 6.7% in this surgery."
+ },
+ {
+  "topic": "PONV prophylaxis",
+  "stem": "A 16-year-old girl having scoliosis fusion has a strong history of motion sickness and severe PONV after a previous anaesthetic. She will receive intrathecal morphine and a hydromorphone PCA.",
+  "lead": "Which PONV prophylaxis strategy is most appropriate?",
+  "options": [
+   "Ondansetron alone",
+   "Dexamethasone alone",
+   "Dexamethasone and ondansetron",
+   "Dexamethasone, ondansetron and preoperative aprepitant",
+   "Cyclizine alone"
+  ],
+  "answer": 3,
+  "explanation": "Triple therapy with dexamethasone, ondansetron and preoperative oral aprepitant is more effective than two drugs, and her risk is high given the history and opioid use. Single agents or dual therapy are less effective. Rescue options are kept for breakthrough symptoms."
+ },
+ {
+  "topic": "Day 0",
+  "stem": "On the evening after posterior spinal fusion, a 14-year-old boy reports pain of 9/10 despite intrathecal morphine, regular paracetamol and ketorolac, and appropriate use of a bolus-only hydromorphone PCA. He is not sedated and his respiratory rate is normal.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Add ketamine or a basal PCA infusion",
+   "Stop ketorolac because of the risk of non-union",
+   "Switch to a long-acting oral opioid tonight",
+   "Give nalbuphine",
+   "Reassure him that intrathecal morphine is still working"
+  ],
+  "answer": 0,
+  "explanation": "On day 0, pain of 8/10 or more despite the standard regimen is managed by adding ketamine or a basal PCA infusion. Ketorolac has not been linked to non-union, and long-acting oral opioids start on day 1. Nalbuphine is used for pruritus, not for analgesia escalation."
+ }
+]

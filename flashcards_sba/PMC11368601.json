@@ -1,0 +1,20 @@
+[
+{"topic": "vs nerve conduction",
+ "stem": "A 52-year-old man with type 2 diabetes has burning pain in both feet and reduced pinprick and temperature sensation. Vibration sense and ankle reflexes are preserved, and nerve conduction studies are normal.",
+ "lead": "Which investigation is most appropriate to assess his sensory deficit further?",
+ "options": ["Repeat nerve conduction studies in 6 months", "Quantitative sensory testing", "MRI of the lumbar spine", "Somatosensory evoked potentials", "Electromyography of the foot muscles"],
+ "answer": 1,
+ "explanation": "Nerve conduction studies test only large myelinated fibres. Quantitative sensory testing assesses small-fibre (Aδ and C) function through thermal and pinprick thresholds, and it is used to diagnose and monitor small fibre neuropathy. Repeating NCS would not assess small fibres. QST cannot localise a lesion along the neuraxis, and it needs the patient's active cooperation."},
+{"topic": "Perioperative",
+ "stem": "A research group wants to use QST before total knee arthroplasty to identify patients at risk of chronic postsurgical pain. They can include only one test because of time limits.",
+ "lead": "Which type of measure is most likely to be predictive?",
+ "options": ["Warm detection threshold", "Vibration detection threshold", "Mechanical detection threshold with von Frey filaments", "Cold detection threshold", "Temporal summation of pain or conditioned pain modulation"],
+ "answer": 4,
+ "explanation": "Dynamic QST measures, such as temporal summation (wind-up) and conditioned pain modulation, reflect central pain processing and are the most predictive of postoperative pain. Detection thresholds are static measures that mainly show hypo- or hypersensitivity of particular fibre types. QST is not yet recommended for routine preoperative screening."},
+{"topic": "DFNS protocol (~1 h)",
+ "stem": "During a DFNS QST assessment of a patient with postherpetic neuralgia, gentle stroking of the affected skin with a cotton wisp provokes sharp pain. Testing of the contralateral side is normal.",
+ "lead": "Which finding has been demonstrated?",
+ "options": ["Dynamic mechanical allodynia", "Paradoxical heat sensation", "Thermal hyperalgesia", "Increased wind-up ratio", "Reduced vibration detection"],
+ "answer": 0,
+ "explanation": "Pain evoked by a normally innocuous moving stimulus, such as a cotton wisp, is dynamic mechanical allodynia. It is tested within the mechanical pain sensitivity part of the DFNS protocol. Wind-up ratio uses repeated pinprick stimuli, and thermal hyperalgesia uses heat or cold pain thresholds. Comparison with the contralateral side, using z-scores, confirms that the finding is abnormal."}
+]

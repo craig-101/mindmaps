@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Test doses",
+  "stem": "After siting a thoracic epidural catheter in an awake patient before laparotomy, you give a test dose of 3 ml 2% lidocaine with 1:200,000 adrenaline. Within a minute the heart rate rises from 70 to 88 beats/min and systolic pressure from 120 to 140 mmHg; there is no motor block in the legs.",
+  "lead": "What is the most likely position of the catheter?",
+  "options": [
+   "Correctly placed in the epidural space",
+   "Intrathecal",
+   "Intravascular (epidural vein)",
+   "Subcutaneous tissue",
+   "Subdural"
+  ],
+  "answer": 2,
+  "explanation": "A rise in systolic pressure of 15 mmHg or heart rate of 10 beats/min after adrenaline-containing test dose suggests intravascular placement. Intrathecal placement would produce a rapid dense block from the lidocaine; subcutaneous placement would cause no haemodynamic change."
+ },
+ {
+  "topic": "After threading",
+  "stem": "You thread a thoracic epidural catheter after a convincing saline loss of resistance. Aspiration is negative for blood and CSF. Holding the filter end above the patient, the saline column in the catheter stays stationary.",
+  "lead": "What is the most likely explanation?",
+  "options": [
+   "The catheter is in subcutaneous fat or outside the epidural space",
+   "The catheter is intrathecal",
+   "The catheter is in an epidural vein",
+   "The catheter has been threaded too far into the space",
+   "This is a normal finding in the thoracic epidural space"
+  ],
+  "answer": 0,
+  "explanation": "In the epidural space, the saline column in a held-up catheter falls (meniscal drop); this is absent when the catheter lies in subcutaneous fat. Intrathecal or intravascular placement would usually be suggested by CSF or blood on aspiration."
+ },
+ {
+  "topic": "Interpretation pitfalls",
+  "stem": "A multi-holed epidural catheter is tested with a slow injection of local anaesthetic and produces a modest segmental block. Later, a large rapid bolus is given and the patient develops a dense, high block with hypotension.",
+  "lead": "Which explanation best accounts for this?",
+  "options": [
+   "Delayed absorption of local anaesthetic into epidural veins",
+   "The catheter migrated subcutaneously between doses",
+   "The patient has an unusually small epidural space",
+   "Adrenaline in the test dose masked the initial block",
+   "The distal hole lay intrathecally while slow injection exited mainly through the proximal epidural hole"
+  ],
+  "answer": 4,
+  "explanation": "A multi-holed catheter can straddle two spaces; slow injection exits the proximal hole first, whereas fast injection exits all holes equally, so an intrathecal distal hole is revealed only with a rapid bolus. Subcutaneous migration would reduce, not intensify, the block."
+ }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Dead space",
+    "stem": "A ventilated patient has a PaCO₂ of 6.0 kPa and a mixed expired PCO₂ of 3.0 kPa. The previous day, the values gave a VD/VT of 0.3.",
+    "lead": "What is the current physiological dead space fraction, and the most likely cause of the change?",
+    "options": [
+      "0.3; no change",
+      "0.5; increased shunt from atelectasis",
+      "0.5; increased alveolar dead space such as from pulmonary embolism",
+      "1.0; increased anatomical dead space",
+      "2.0; hypoventilation"
+    ],
+    "answer": 2,
+    "explanation": "Bohr equation: VD/VT = (PaCO₂ − PECO₂)/PaCO₂ = (6.0 − 3.0)/6.0 = 0.5, up from about 0.3. A rise in physiological dead space reflects more ventilated but unperfused alveoli, as with PE, low cardiac output or high PEEP. Dividing by PECO₂ rather than PaCO₂ gives 1.0, and inverting the correct ratio gives 2.0."
+  },
+  {
+    "topic": "Shunt",
+    "stem": "A patient with lobar pneumonia has pulmonary end-capillary O₂ content of 20 ml/dl, arterial O₂ content 18 ml/dl and mixed venous O₂ content 15 ml/dl.",
+    "lead": "What is the shunt fraction?",
+    "options": [
+      "10%",
+      "13%",
+      "25%",
+      "40%",
+      "67%"
+    ],
+    "answer": 3,
+    "explanation": "Qs/Qt = (CcO₂ − CaO₂)/(CcO₂ − CvO₂) = (20 − 18)/(20 − 15) = 2/5 = 40%. With a shunt above 30%, the iso-shunt diagram predicts little response to raising FiO₂. Using CaO₂ − CvO₂ as the denominator gives 67%."
+  },
+  {
+    "topic": "West zones",
+    "stem": "A ventilated patient with ARDS has high PEEP applied and then becomes hypotensive after a sedative bolus. The end-tidal–arterial CO₂ gap widens.",
+    "lead": "Which change in West zones best explains this?",
+    "options": [
+      "Loss of zone 1 from the apex",
+      "Expansion of zone 3, where flow depends on Pa − Pv",
+      "Conversion of zone 2 to zone 3 throughout the lung",
+      "Expansion of zone 1, where alveolar pressure exceeds arterial pressure",
+      "Expansion of zone 2, increasing shunt"
+    ],
+    "answer": 3,
+    "explanation": "Zone 1 (PA > Pa > Pv) has no flow and is alveolar dead space; it appears with hypotension or high airway pressure such as PEEP. A widening ETCO₂–PaCO₂ gap suggests increased alveolar dead space, not shunt."
+  },
+  {
+    "topic": "V/Q mismatch",
+    "stem": "Two patients are hypoxaemic with a raised A–a gradient. In patient A the PaO₂ rises substantially when FiO₂ is increased from 0.3 to 0.6; in patient B it barely changes.",
+    "lead": "Which is the most likely explanation for the difference?",
+    "options": [
+      "Patient A has a large shunt; patient B has low V/Q units",
+      "Patient A has hypoventilation; patient B has V/Q mismatch",
+      "Both have the same pathology but different haemoglobin concentrations",
+      "Patient A has increased dead space; patient B has low V/Q units",
+      "Patient A has low V/Q units; patient B has a large true shunt"
+    ],
+    "answer": 4,
+    "explanation": "Hypoxaemia from low V/Q units responds well to increased FiO₂ because some ventilation reaches those alveoli, whereas true shunt (blood bypassing ventilated alveoli) responds poorly, especially above 30%. Hypoventilation would not cause a raised A–a gradient, and high V/Q units (dead space) have little effect on PaO₂."
+  }
+]

@@ -1,0 +1,30 @@
+[
+{"topic": "Airway",
+ "stem": "A 6-year-old boy with severe pneumonia is being intubated in a district general hospital before transfer to the regional PICU. You plan to use an uncuffed oral tracheal tube according to standard age-based formulae.",
+ "lead": "Which tube size and oral length at the lips are most appropriate?",
+ "options": ["5.0 mm ID, 15 cm", "5.5 mm ID, 12 cm", "5.5 mm ID, 15 cm", "5.5 mm ID, 18 cm", "6.0 mm ID, 15 cm"],
+ "answer": 2,
+ "explanation": "Internal diameter = age/4 + 4 = 5.5 mm and oral length = age/2 + 12 = 15 cm. 18 cm is the nasal length (age/2 + 15), and 12 cm forgets to add age/2; the tube should allow a small leak at 20–25 cmH2O."
+},
+{"topic": "Ventilation",
+ "stem": "A ventilated child with a minute volume of 4 l/min is to be transferred by road to a PICU. The journey is expected to take 90 minutes. The ventilator is driven by oxygen and you assume it consumes gas equal to the minute volume.",
+ "lead": "What is the minimum oxygen supply you should take?",
+ "options": ["180 litres", "270 litres", "360 litres", "540 litres", "720 litres"],
+ "answer": 3,
+ "explanation": "Assume 100% oxygen for the journey: 4 l/min × 90 min = 360 l, then add 50% as reserve, giving 540 l. 360 l omits the reserve, and 180 l wrongly assumes 50% oxygen."
+},
+{"topic": "Access",
+ "stem": "A 2-year-old girl with suspected meningococcal septicaemia is shocked with a capillary refill of 5 seconds. Two attempts at peripheral venous cannulation have failed and she needs fluid and antibiotics urgently before transfer.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Intraosseous needle in the proximal tibia", "Femoral central venous catheter", "Further peripheral attempts by a senior", "Ultrasound-guided internal jugular line", "Surgical cut-down on the saphenous vein"],
+ "answer": 0,
+ "explanation": "Intraosseous access should be used early when IV access is difficult, sited 2–3 cm below the tibial tuberosity, with fluids pushed by syringe. A femoral CVC is the safest central route in small children but takes longer and should not delay resuscitation."
+},
+{"topic": "Principles",
+ "stem": "A 9-year-old boy has a falling GCS after a head injury. CT shows an expanding extradural haematoma. He has been intubated and ventilated in your emergency department, and the nearest neurosurgical centre accepts him. The regional retrieval team is 2 hours away.",
+ "lead": "What is the most appropriate plan for transfer?",
+ "options": ["Wait for the specialist retrieval team", "Transfer immediately with the referring team", "Admit to adult ICU until the team arrives", "Request a neurosurgeon to travel to you", "Arrange interhospital transfer next morning"],
+ "answer": 1,
+ "explanation": "Specialist teams reduce adverse events, but urgent neurosurgical cases are the exception to 'no scoop and run': they should go fast, usually escorted by the referring team. Waiting 2 hours for retrieval risks irreversible brain injury from the expanding haematoma."
+}
+]

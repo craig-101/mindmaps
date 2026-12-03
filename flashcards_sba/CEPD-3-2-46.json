@@ -1,0 +1,30 @@
+[
+{"topic": "Intubate if",
+ "stem": "A 70 kg man with Guillain-Barré syndrome is on the neurology ward. His vital capacity has fallen from 2.8 l on admission to 1.3 l today. SpO2 is 97% on air and his arterial PaCO2 is normal. He has mild bulbar weakness.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Continue VC measurement three times daily", "Start non-invasive ventilation", "Recheck an arterial blood gas in 4 hours", "Elective tracheal intubation and ventilation in ICU", "Start IVIg and observe the response"],
+ "answer": 3,
+ "explanation": "His VC is about 18.6 ml/kg, below the 20 ml/kg threshold, and has fallen by more than 30%, so elective intubation is indicated before a nocturnal crisis. SpO2 falls late and should not be relied on, and NIV is unhelpful in GBS because of secretions and airway collapse."
+},
+{"topic": "Autonomic dysfunction",
+ "stem": "A 45-year-old woman is ventilated on ICU for Guillain-Barré syndrome. During routine tracheal suctioning she develops profound bradycardia to 30/min, followed later in the day by labile blood pressure swinging between 80/50 and 190/110 mmHg.",
+ "lead": "Which is the most likely explanation?",
+ "options": ["Autonomic dysfunction of Guillain-Barré syndrome", "Hypoxic bradycardia from suctioning", "Myocardial ischaemia", "Raised intracranial pressure", "Sedation withdrawal"],
+ "answer": 0,
+ "explanation": "Dysautonomia in GBS causes arrhythmias, blood pressure swings and marked instability on tracheal suction, so cardiac monitoring is essential. The combination of suction-induced bradycardia and labile BP is characteristic rather than a sign of primary cardiac or cerebral disease."
+},
+{"topic": "IVIg",
+ "stem": "A 30-year-old man is diagnosed with Guillain-Barré syndrome 5 days after onset of weakness. He can no longer walk unaided, and the team decides to start intravenous immunoglobulin.",
+ "lead": "Which test should be checked before the first dose?",
+ "options": ["Anti-GM1 antibodies", "Serum IgA level", "Nerve conduction studies", "Repeat lumbar puncture", "Campylobacter serology"],
+ "answer": 1,
+ "explanation": "IgA levels are checked before IVIg because IgA-deficient patients can develop antibodies and severe reactions. Antibody tests, nerve conduction and CSF help confirm the diagnosis but should not delay treatment, which should start within 2 weeks."
+},
+{"topic": "Ventilation",
+ "stem": "A 55-year-old woman with Guillain-Barré syndrome of 10 days' duration needs intubation because of respiratory failure. She has quadriparesis and has been immobile since admission.",
+ "lead": "Which neuromuscular blocking drug is most appropriate for intubation?",
+ "options": ["Suxamethonium 1.5 mg/kg", "Suxamethonium at reduced dose", "Suxamethonium after pretreatment with a non-depolariser", "Mivacurium", "Rocuronium"],
+ "answer": 4,
+ "explanation": "Suxamethonium must be avoided in GBS because denervation leads to receptor upregulation and dangerous hyperkalaemia; reducing the dose or pretreating does not remove this risk. A non-depolarising drug such as rocuronium is appropriate."
+}
+]

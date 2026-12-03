@@ -1,0 +1,20 @@
+[
+{"topic": "Processed EEG (BIS)",
+ "stem": "A 50-year-old woman is anaesthetised with propofol and remifentanil TIVA and is paralysed with rocuronium. A ketamine infusion is then added for analgesia. Her BIS rises from 45 to 68, although drug delivery is confirmed and her haemodynamics are unchanged.",
+ "lead": "What is the most likely explanation for the BIS rise?",
+ "options": ["Disconnection of the propofol infusion", "Ketamine increasing the processed EEG index despite adequate anaesthesia", "Burst suppression from excessive depth", "Electromyographic artefact from residual paralysis", "Nitrous oxide accumulation"],
+ "answer": 1,
+ "explanation": "Ketamine raises BIS despite adequate anaesthesia, a recognised limitation of processed EEG monitors. Drug delivery has been confirmed, burst suppression would lower the index, and full paralysis reduces rather than causes EMG artefact."},
+{"topic": "Evoked potentials",
+ "stem": "A 16-year-old is having scoliosis surgery with motor evoked potential monitoring. The neurophysiologist reports poor-quality signals with low amplitude and prolonged latency. The patient is anaesthetised with 1 MAC sevoflurane, fentanyl and a rocuronium infusion.",
+ "lead": "Which change is most likely to improve monitoring?",
+ "options": ["Increase the sevoflurane to 1.5 MAC", "Add nitrous oxide 50%", "Give a further bolus of rocuronium", "Increase the fentanyl dose and continue volatile", "Convert to TIVA and stop the neuromuscular blocker"],
+ "answer": 4,
+ "explanation": "Volatile agents reduce evoked potential amplitude and increase latency, so TIVA is preferred for MEPs, and neuromuscular blockers should be avoided because MEPs are recorded from muscle. More volatile or more relaxant would worsen the signals."},
+{"topic": "Awareness (NAP5)",
+ "stem": "A 30-year-old woman is having an emergency caesarean section under general anaesthesia with rapid sequence induction. You plan propofol TIVA after induction because of a strong history of PONV, with neuromuscular blockade throughout.",
+ "lead": "Which measure is most appropriate to reduce her risk of accidental awareness?",
+ "options": ["Processed EEG monitoring with a target of 40–60", "Relying on heart rate and blood pressure trends", "Monitoring for sweating and lacrimation", "Avoiding neuromuscular blockade after intubation", "Using Guedel's stages to judge depth"],
+ "answer": 0,
+ "explanation": "NAP5 found awareness more common with TIVA plus neuromuscular block, obstetrics and RSI; processed EEG monitoring (BIS target 40–60) is recommended in this situation, alongside checking the drip site. Clinical signs are unreliable and Guedel's stages describe ether anaesthesia."}
+]

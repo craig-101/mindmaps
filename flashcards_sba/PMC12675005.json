@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Neuraxial",
+  "stem": "A 14-year-old girl weighing 50 kg is having posterior spinal fusion for adolescent idiopathic scoliosis. The team plans intrathecal morphine before incision as part of a multimodal regimen. The trainee suggests 25 µg/kg to give the longest possible analgesia.",
+  "lead": "What is the most appropriate advice on intrathecal morphine dose?",
+  "options": [
+   "Use 25 µg/kg as planned for maximal duration",
+   "Use a dose no higher than 19 µg/kg",
+   "Avoid intrathecal morphine and use an epidural instead",
+   "Use 25 µg/kg but omit the postoperative PCA",
+   "Avoid intrathecal morphine because it interferes with MEPs"
+  ],
+  "answer": 1,
+  "explanation": "Intrathecal morphine gives 12–18 h of analgesia with less opioid use and shorter stay, at doses of 1.5–19 µg/kg. Doses above 19 µg/kg provide no extra benefit but more respiratory depression. Epidurals offer only a small benefit with very low-quality safety evidence and a failure rate of up to 37%."
+ },
+ {
+  "topic": "Opioids and IONM",
+  "stem": "A 15-year-old is having scoliosis correction with motor evoked potential monitoring. The trainee plans to maintain anaesthesia with sevoflurane and to add a dexmedetomidine infusion to reduce opioid requirements.",
+  "lead": "What is the most appropriate maintenance plan?",
+  "options": [
+   "Sevoflurane with dexmedetomidine as proposed",
+   "Sevoflurane alone without dexmedetomidine",
+   "Propofol TIVA with dexmedetomidine infusion",
+   "Desflurane with a ketamine infusion",
+   "Propofol TIVA without intraoperative dexmedetomidine"
+  ],
+  "answer": 4,
+  "explanation": "Both volatile agents and dexmedetomidine reduce MEPs, so TIVA is usual and dexmedetomidine should be avoided intraoperatively. Dexmedetomidine can be used postoperatively, where it reduces PONV. Volatile-based options all compromise neuromonitoring."
+ },
+ {
+  "topic": "Other drugs",
+  "stem": "A 13-year-old is listed for posterior spinal fusion. The pain team wants to include gabapentin in his opioid-sparing regimen. The ward pharmacist suggests giving a single oral dose on the morning of surgery only.",
+  "lead": "Which gabapentin regimen is most likely to reduce pain and opioid use?",
+  "options": [
+   "A single preoperative dose only",
+   "A single dose in recovery only",
+   "Gabapentin only if pain scores exceed 7/10",
+   "Gabapentin 15 mg/kg followed by regular postoperative dosing",
+   "Replace gabapentin with diazepam for muscle spasm"
+  ],
+  "answer": 3,
+  "explanation": "Gabapentin 15 mg/kg followed by regular dosing reduces pain and opioid consumption after scoliosis surgery, whereas a single preoperative dose is ineffective. Diazepam and baclofen are used for spasm, but their analgesic effect is unproven."
+ },
+ {
+  "topic": "Erector spinae plane block",
+  "stem": "A 16-year-old is having posterior spinal fusion from T4 to L1 with MEP and SSEP monitoring. Intrathecal morphine is contraindicated because of a previous adverse reaction. The anaesthetist wants a regional technique that does not interfere with neuromonitoring.",
+  "lead": "Which regional technique is most appropriate?",
+  "options": [
+   "Bilateral bilevel erector spinae plane blocks at T4 and T10",
+   "Lumbar epidural catheter placed before incision",
+   "Unilateral paravertebral catheter at T6",
+   "Bilateral transversus abdominis plane blocks",
+   "Intrapleural catheter on the convex side"
+  ],
+  "answer": 0,
+  "explanation": "Bilateral bilevel erector spinae plane blocks (T4 and T10) with ropivacaine 0.2% reduce pain to 48 h, opioid use and PONV, improve quality of recovery and have no effect on neuromonitoring. Epidural catheters have a failure rate of up to 37%, with common migration, and their safety evidence is very low. TAP blocks do not cover a posterior spinal incision."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Respiratory failure",
+  "stem": "A 38-year-old man with newly diagnosed HIV (CD4 count 80 cells/µl) presents with 3 weeks of progressive breathlessness, dry cough and fever. Chest radiograph shows bilateral perihilar infiltrates and PaO₂ is 7.8 kPa on air.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "Co-trimoxazole for 3 weeks with corticosteroids",
+   "Immediate cART and co-trimoxazole",
+   "Standard community-acquired pneumonia antibiotics",
+   "Co-trimoxazole alone for 3 weeks",
+   "Quadruple anti-tuberculous therapy"
+  ],
+  "answer": 0,
+  "explanation": "The picture suggests PCP (CD4 <200, subacute dry cough and dyspnoea). Treatment is co-trimoxazole for 3 weeks plus steroids if PaO₂ <9.3 kPa. cART is rarely started in acute critical illness because of IRIS; it is usually started at 2–4 weeks."
+ },
+ {
+  "topic": "Needlestick and PEP",
+  "stem": "A theatre nurse receives a blood splash to the eye from a patient with HIV who has been on cART for 5 years with an undetectable viral load. The eye has been irrigated.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "No PEP; report the exposure",
+   "Start PEP within 72 hours for 28 days",
+   "Start PEP after baseline testing returns",
+   "Start PEP for 7 days",
+   "Start PEP only after the donor's viral load is rechecked"
+  ],
+  "answer": 0,
+  "explanation": "PEP is not recommended for a splash from a donor with an undetectable viral load; PEP is indicated if the donor is uncontrolled or on cART for <6 months, started within 72 hours for 28 days. Testing a donor must not delay PEP when it is indicated."
+ },
+ {
+  "topic": "Starting cART and IRIS",
+  "stem": "A 33-year-old woman with newly diagnosed HIV (CD4 25 cells/µl, high viral load) is admitted to ICU with cryptococcal meningitis. She is started on antifungal therapy and her ICP is managed with therapeutic lumbar punctures.",
+  "lead": "When should antiretroviral therapy be started?",
+  "options": [
+   "Only after ICU discharge regardless of timing",
+   "Immediately on ICU admission",
+   "After 6 months",
+   "Only once the CD4 count exceeds 200 cells/µl",
+   "After 2–4 weeks of treatment of the opportunistic infection"
+  ],
+  "answer": 4,
+  "explanation": "Starting cART during an acute opportunistic infection risks IRIS, a paradoxical worsening that is commoner with high viral load, low CD4 and rapid recovery. The OI is treated first and cART started at 2–4 weeks."
+ },
+ {
+  "topic": "Outcomes",
+  "stem": "A 55-year-old man with HIV on cART for 10 years (CD4 420 cells/µl, viral load undetectable) is referred to ICU with severe community-acquired pneumonia. A colleague suggests his HIV makes ICU admission futile.",
+  "lead": "Which statement best reflects current evidence?",
+  "options": [
+   "ICU mortality is several times higher than in HIV-negative patients",
+   "Patients with HIV should not be ventilated",
+   "CD4 count is the best predictor of short-term ICU survival",
+   "ICU mortality is similar to HIV-negative patients, and HIV status should not drive prognosis",
+   "Opportunistic infections carry worse outcomes than in other immunosuppression"
+  ],
+  "answer": 3,
+  "explanation": "With cART, ICU mortality is 16–35%, similar to HIV-negative patients, and CD4 and viral load do not predict short-term survival. Opportunistic infections fare better than in other forms of immunosuppression."
+ }
+]

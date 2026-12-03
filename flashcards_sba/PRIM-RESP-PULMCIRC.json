@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "PVR",
+  "stem": "A 66-year-old man with suspected pulmonary hypertension has a right heart catheter study before cardiac surgery. Mean pulmonary artery pressure is 30 mmHg, pulmonary capillary wedge pressure (as left atrial pressure) is 10 mmHg and cardiac output is 5 L/min.",
+  "lead": "What is his pulmonary vascular resistance?",
+  "options": [
+   "4 dyn·s·cm⁻⁵",
+   "64 dyn·s·cm⁻⁵",
+   "320 dyn·s·cm⁻⁵",
+   "480 dyn·s·cm⁻⁵",
+   "1600 dyn·s·cm⁻⁵"
+  ],
+  "answer": 2,
+  "explanation": "PVR = (mPAP − LAP) / CO × 80 = (30 − 10) / 5 × 80 = 320 dyn·s·cm⁻⁵, above the normal 100–200. Omitting the ×80 conversion gives 4, ignoring LAP gives 480, and forgetting to divide by CO gives 1600."
+ },
+ {
+  "topic": "Factors decreasing PVR",
+  "stem": "A 50-year-old woman with ARDS is ventilated with refractory hypoxaemia. Inhaled nitric oxide is started, and her PaO₂ improves without any fall in systemic blood pressure.",
+  "lead": "Which mechanism best explains this selective benefit?",
+  "options": [
+   "It reaches only ventilated alveoli, dilating their vessels and improving V/Q matching",
+   "It increases hypoxic pulmonary vasoconstriction in unventilated lung",
+   "It raises cardiac output by increasing contractility",
+   "It dilates bronchial arteries from the systemic circulation",
+   "It inhibits phosphodiesterase 3 in the pulmonary vasculature"
+  ],
+  "answer": 0,
+  "explanation": "Inhaled nitric oxide is delivered only to ventilated lung, so it dilates vessels supplying ventilated units, diverting blood towards them and improving V/Q matching; it is inactivated before reaching the systemic circulation. PDE3 inhibition describes milrinone, which can cause systemic vasodilation."
+ },
+ {
+  "topic": "Metabolic functions",
+  "stem": "Four vasoactive drugs are being compared for infusion into a central venous catheter in a critically ill patient. The team is interested in how much of each drug survives its first passage through the pulmonary circulation.",
+  "lead": "Which substance passes through the lungs with the least inactivation?",
+  "options": [
+   "Bradykinin",
+   "Adrenaline",
+   "Serotonin",
+   "Noradrenaline",
+   "Angiotensin I"
+  ],
+  "answer": 1,
+  "explanation": "The pulmonary endothelium inactivates bradykinin and serotonin and partly takes up noradrenaline, and ACE converts angiotensin I to angiotensin II, but it has little effect on adrenaline, dopamine or histamine."
+ },
+ {
+  "topic": "Factors increasing PVR",
+  "stem": "A 58-year-old woman with known pulmonary arterial hypertension is anaesthetised for a laparoscopic procedure. Her right ventricle is known to be at risk of failure with any acute rise in pulmonary vascular resistance.",
+  "lead": "Which ventilatory strategy is most appropriate?",
+  "options": [
+   "Large tidal volumes to maximise alveolar recruitment",
+   "Permissive hypercapnia to limit airway pressures",
+   "A low FiO₂ to avoid absorption atelectasis",
+   "Low lung volumes with zero PEEP",
+   "Ventilation near FRC, maintaining oxygenation and avoiding hypercapnia and acidosis"
+  ],
+  "answer": 4,
+  "explanation": "PVR is lowest at FRC, rising at both high and low lung volumes, and is increased by hypoxia, hypercapnia and acidosis. The right ventricle fails acutely with a sudden rise in PVR, so permissive hypercapnia, low FiO₂ and extremes of lung volume should all be avoided."
+ }
+]

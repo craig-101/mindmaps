@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Applying Stewart",
+  "stem": "A 55-year-old man receives 6 litres of 0.9% sodium chloride during a prolonged laparotomy. Postoperatively his arterial pH is 7.29 with a PaCO₂ of 4.8 kPa. Plasma chloride is raised and lactate is normal.",
+  "lead": "According to the Stewart approach, which mechanism best explains his acidosis?",
+  "options": [
+   "Dilution of plasma bicarbonate as the primary cause",
+   "Accumulation of unmeasured ketoanions",
+   "A fall in the strong ion difference",
+   "A rise in total weak acid concentration",
+   "Reduced renal ammonium excretion"
+  ],
+  "answer": 2,
+  "explanation": "Saline contains equal sodium and chloride, so large volumes raise plasma chloride relative to sodium, reducing the strong ion difference and causing a hyperchloraemic acidosis. In the Stewart model bicarbonate is a dependent variable, so its fall is a consequence, not the cause. Ketones or lactate would give an acidosis with a normal chloride."
+ },
+ {
+  "topic": "Stewart approach",
+  "stem": "A 70-year-old woman in intensive care with sepsis has a plasma albumin of 15 g/l. Her lactate is raised at 4 mmol/l, yet her pH is 7.38 and base excess is close to zero. PaCO₂ is normal.",
+  "lead": "Which mechanism best explains why her acid–base results look nearly normal?",
+  "options": [
+   "Respiratory compensation lowering PaCO₂",
+   "Low total weak acid producing an alkalinising effect",
+   "Increased renal new bicarbonate generation",
+   "A rise in the strong ion difference from lactate",
+   "Increased hepatic urea synthesis"
+  ],
+  "answer": 1,
+  "explanation": "Albumin is a weak acid and one of Stewart's three independent variables; hypoalbuminaemia reduces total weak acid and causes an alkalosis that can mask a coexisting lactic acidosis. PaCO₂ is normal, so respiratory compensation does not explain it, and lactate is a strong anion that lowers, not raises, the SID."
+ },
+ {
+  "topic": "Henderson–Hasselbalch",
+  "stem": "A patient's plasma bicarbonate falls from 24 to 12 mmol/l because of a metabolic acidosis, while PaCO₂ stays at its normal value. Before the change, the ratio of bicarbonate to dissolved CO₂ (αPCO₂) was the normal 20:1 and pK' is 6.1. Take log 10 = 1.0 and log 20 = 1.3.",
+  "lead": "What is the resulting arterial pH?",
+  "options": [
+   "7.00",
+   "7.10",
+   "7.20",
+   "7.30",
+   "7.40"
+  ],
+  "answer": 1,
+  "explanation": "Halving bicarbonate with PaCO₂ unchanged halves the ratio to 10:1, so pH = 6.1 + log 10 = 7.1. The original pH was 6.1 + 1.3 = 7.4; a common slip is to assume pH falls linearly or by only 0.1 for a halving of bicarbonate."
+ }
+]

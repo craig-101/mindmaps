@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Spontaneous breathing",
+  "stem": "A distressed patient with pneumonia is breathing spontaneously through a tightly sealed face mask attached to a self-inflating bag with a reservoir and oxygen at 15 L/min. The bag has a duckbill patient valve with no expiratory valve. Despite this, SpO₂ remains 86%, and an inspired oxygen analyser shows an FiO₂ of 0.55.",
+  "lead": "Which modification is most likely to increase the inspired oxygen fraction?",
+  "options": [
+   "Remove the oxygen reservoir bag",
+   "Reduce oxygen flow to 8 L/min",
+   "Loosen the mask seal",
+   "Fit a PEEP valve to the exhaust port",
+   "Change to a larger adult ventilation bag"
+  ],
+  "answer": 3,
+  "explanation": "With some duckbill designs, air is entrained through the exhaust port during spontaneous breathing, especially with high inspiratory flows; fitting a PEEP valve to the exhaust port reduces entrainment and raises FiO₂. Removing the reservoir or lowering flow would reduce FiO₂ further."
+ },
+ {
+  "topic": "Manual ventilation",
+  "stem": "During cardiac arrest, a patient is ventilated through a tracheal tube with a self-inflating bag and reservoir supplied with oxygen at 8 L/min. Ventilation is vigorous at 600 ml at 24 breaths min⁻¹.",
+  "lead": "What is the most likely effect on delivered oxygen concentration?",
+  "options": [
+   "It falls to about 68%",
+   "It rises above that at 15 L/min",
+   "It is unaffected by rate and volume",
+   "It falls to about 21%",
+   "It stays close to 100%"
+  ],
+  "answer": 0,
+  "explanation": "At 8 L/min, 400 ml at 12 breaths min⁻¹ gives nearly 100%, but 600 ml at 24 breaths min⁻¹ exhausts the reservoir and FDO₂ falls to about 68% as room air is entrained. At 15 L/min delivered oxygen is >95% for most patterns."
+ },
+ {
+  "topic": "vs Mapleson C (Waters)",
+  "stem": "A spontaneously breathing patient on the ICU needs preoxygenation before intubation. Both a self-inflating bag-valve-mask and a Mapleson C circuit with adequate fresh gas flow are available.",
+  "lead": "What is the main advantage of the Mapleson C in this situation?",
+  "options": [
+   "It is easier to breathe through and gives better preoxygenation, with leaks visible as a collapsing bag",
+   "It prevents gastric insufflation completely",
+   "It has no risk of rebreathing",
+   "It works without an oxygen supply",
+   "It needs only low fresh gas flows"
+  ],
+  "answer": 0,
+  "explanation": "The Mapleson C is easier to breathe through, gives better preoxygenation and lets the operator feel compliance and see leaks as a collapsed bag. It needs high fresh gas flow to prevent rebreathing, whereas the BVM works without any oxygen supply."
+ }
+]

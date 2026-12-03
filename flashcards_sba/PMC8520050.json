@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diagnosis",
+  "stem": "A 67-year-old man is on day 4 after an anterior resection. He is tachycardic and newly tachypnoeic, with mild abdominal tenderness. His CRP is 210 mg/L.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Discharge home on oral antibiotics per ERAS",
+   "Investigate urgently for anastomotic leak, typically with CT",
+   "Treat as hospital-acquired pneumonia",
+   "Repeat CRP in 48 hours",
+   "Start total parenteral nutrition"
+  ],
+  "answer": 1,
+  "explanation": "A CRP above 150 mg/L on day 3–4 with tachycardia and new tachypnoea suggests an anastomotic leak, which needs urgent investigation; CT has a sensitivity of about 70%. Leaks have a median onset around day 7 and are often missed after ERAS discharge. Delaying or treating as pneumonia risks progression to peritonitis."
+ },
+ {
+  "topic": "Blood pressure & perfusion",
+  "stem": "During a laparoscopic anterior resection, a 70-year-old with a baseline BP of 150/90 mmHg has a BP of 105/50 mmHg after a fluid bolus. Cardiac output is adequate and he is not fluid responsive.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Further crystalloid boluses until BP normalises",
+   "Accept the BP, as vasopressors harm the anastomosis",
+   "Start a vasopressor to restore an individualised BP target",
+   "Increase volatile to deepen anaesthesia",
+   "Transfuse to raise oxygen delivery"
+  ],
+  "answer": 2,
+  "explanation": "A fall in diastolic pressure of more than 40% from baseline (90 to 50 mmHg) is a leak risk factor, and untreated hypotension harms gut perfusion. In fluid-optimised patients vasopressors have not been associated with leak. Excess crystalloid causes oedema and weakens the anastomosis."
+ },
+ {
+  "topic": "Oxygenation & CO2",
+  "stem": "A colorectal surgeon asks how ventilation can best support colonic tissue oxygenation during an anterior resection in a healthy 55-year-old.",
+  "lead": "Which ventilatory strategy is most appropriate?",
+  "options": [
+   "FiO₂ 0.21 and hyperventilation to PaCO₂ 3.5 kPa",
+   "FiO₂ 1.0 throughout with hyperventilation",
+   "FiO₂ 0.21, accepting SpO₂ 88%",
+   "FiO₂ 0.3–0.8 with SpO₂ >93% and mild hypercapnia",
+   "Normocapnia and FiO₂ 0.21 to avoid oxygen toxicity"
+  ],
+  "answer": 3,
+  "explanation": "Colonic tissue PO₂ below 2.6 kPa predicts leak; recommendations are SpO₂ >93% with FiO₂ 0.3–0.8. Mild hypercapnia raises colonic tissue PO₂, so hyperventilation is counterproductive. Raising FiO₂ increases colonic PO₂, so hypoxaemia should be avoided."
+ },
+ {
+  "topic": "Modifiable risks",
+  "stem": "A 60-year-old with rectal cancer is seen in pre-assessment 6 weeks before an anterior resection. He smokes 20 a day, has a Hb of 88 g/L from iron deficiency, and has lost 12% of his body weight.",
+  "lead": "Which plan best reduces his anastomotic leak risk?",
+  "options": [
+   "Plan a perioperative transfusion to Hb >100 g/L",
+   "Delay surgery for 6 months to optimise fully",
+   "Start long-term steroids to reduce inflammation",
+   "Plan a routine thoracic epidural",
+   "Prehabilitation with smoking cessation, iron replacement and nutritional support"
+  ],
+  "answer": 4,
+  "explanation": "Anaemia (and transfusion), weight loss over 10% and smoking (stop 4–6 weeks before) are modifiable leak risks, best addressed through prehabilitation. Correcting anaemia before surgery is preferred to transfusing. Long-term steroids increase risk, and epidurals have no clear effect on leak."
+ }
+]

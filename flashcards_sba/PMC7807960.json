@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Alveolar gas equation",
+  "stem": "A patient breathing spontaneously through a supraglottic airway under volatile anaesthesia with opioids has a PaCO2 that has risen to 7.5 kPa. Assume an inspired oxygen partial pressure (PiO2) of 20 kPa, a respiratory quotient of 0.8, and that PACO2 equals PaCO2.",
+  "lead": "What is the alveolar oxygen partial pressure (PAO2)?",
+  "options": [
+   "9.4 kPa",
+   "10.6 kPa",
+   "12.5 kPa",
+   "13.8 kPa",
+   "14.0 kPa"
+  ],
+  "answer": 1,
+  "explanation": "PAO2 = PiO2 − PACO2/RQ = 20 − 7.5/0.8 = 20 − 9.4 = 10.6 kPa. 12.5 kPa ignores the RQ, 14.0 kPa multiplies rather than divides by the RQ, and 9.4 kPa is the PACO2/RQ term itself. Hypercapnia lowers PAO2, and a small rise in FIO2 offsets this."
+ },
+ {
+  "topic": "Treating atelectasis",
+  "stem": "A 70-year-old woman having a laparotomy under general anaesthesia with zero PEEP has an SpO2 of 90%. Increasing FIO2 from 0.4 to 0.8 makes almost no difference. The tracheal tube is correctly placed, breath sounds are equal and haemodynamics are stable.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Increase FIO2 to 1.0",
+   "Recruitment manoeuvre to 30–40 cmH2O followed by PEEP",
+   "Increase respiratory rate to lower PaCO2",
+   "Reduce tidal volume",
+   "Give a bronchodilator"
+  ],
+  "answer": 1,
+  "explanation": "Hypoxaemia unresponsive to increased FIO2 indicates true shunt through atelectatic lung, which is not corrected by more oxygen and is worsened by 100% oxygen. A recruitment manoeuvre at an airway pressure of 30–40 cmH2O reopens collapsed alveoli, and PEEP then keeps them open."
+ },
+ {
+  "topic": "Preventing atelectasis",
+  "stem": "A fit 40-year-old man with a normal airway assessment is having elective surgery under general anaesthesia. You want to preoxygenate him in a way that minimises atelectasis after induction.",
+  "lead": "Which preoxygenation strategy is most appropriate?",
+  "options": [
+   "100% oxygen for 3 minutes without CPAP",
+   "Air only, with no CPAP",
+   "100% oxygen followed by zero PEEP during maintenance",
+   "60–80% oxygen with CPAP 6 cmH2O, then PEEP during maintenance",
+   "Room air with a recruitment manoeuvre before induction"
+  ],
+  "answer": 3,
+  "explanation": "Preoxygenation with 60–80% oxygen causes much less atelectasis on CT than 100%, and CPAP of 6 cmH2O before induction followed by PEEP during maintenance further reduces collapse. 100% oxygen promotes absorption atelectasis, and air alone gives little oxygen reserve."
+ },
+ {
+  "topic": "Shunt fraction",
+  "stem": "Ten minutes after induction of general anaesthesia with controlled ventilation, a patient's SpO2 falls to 93% breathing 21% oxygen. Increasing FIO2 to 0.35 restores SpO2 to 98%.",
+  "lead": "Which mechanism best explains the hypoxaemia that responded to this small rise in FIO2?",
+  "options": [
+   "Low V/Q in dependent lung regions",
+   "True shunt through atelectatic lung",
+   "Increased alveolar dead space",
+   "Diffusion impairment across the alveolar membrane",
+   "Reduced FRC from muscle relaxation alone"
+  ],
+  "answer": 0,
+  "explanation": "Positive-pressure ventilation preferentially ventilates the ventral lung while perfusion is unchanged, creating low V/Q areas in dependent lung; these are corrected by FIO2 30–40%. True shunt through atelectasis does not respond to extra oxygen, and dead space impairs CO2 removal rather than oxygenation."
+ }
+]

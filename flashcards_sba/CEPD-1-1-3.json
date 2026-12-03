@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Bain system",
+  "stem": "A 70 kg adult is anaesthetised, intubated and ventilated using a Bain coaxial breathing system attached to a ventilator. You wish to set a fresh gas flow that avoids significant rebreathing using the usual weight-based recommendation.",
+  "lead": "What fresh gas flow should be set?",
+  "options": [
+   "3.5 l/min",
+   "4.9 l/min",
+   "7.0 l/min",
+   "9.8 l/min",
+   "14.0 l/min"
+  ],
+  "answer": 1,
+  "explanation": "For controlled ventilation with a Bain system the recommended flow is 70 ml/kg/min, so 70 × 70 = 4900 ml/min, or 4.9 l/min. 7.0 l/min is the spontaneous-breathing figure of 100 ml/kg/min, and 14.0 l/min doubles that."
+ },
+ {
+  "topic": "System A (Magill)",
+  "stem": "A 40-year-old man is breathing spontaneously through a face mask during a short anaesthetic. His minute volume is 8 l/min. A Magill system is in use and you want to use the lowest fresh gas flow that prevents rebreathing.",
+  "lead": "Which fresh gas flow is closest to the minimum required?",
+  "options": [
+   "2.8 l/min",
+   "5.6 l/min",
+   "8 l/min",
+   "12 l/min",
+   "16 l/min"
+  ],
+  "answer": 1,
+  "explanation": "In spontaneous breathing the Mapleson A system needs a fresh gas flow at least equal to alveolar ventilation, about 70% of minute volume: 0.7 × 8 = 5.6 l/min. 12 l/min reflects the 1.5 × minute volume used for D and E systems, and 8 l/min wrongly equates alveolar ventilation with minute volume."
+ },
+ {
+  "topic": "A when ventilated",
+  "stem": "An intubated patient is manually ventilated using a Magill breathing system with the spill valve partly closed and a fresh gas flow of 5 l/min. Over 15 minutes the end-tidal CO₂ rises steadily, although the minute volume is unchanged.",
+  "lead": "Which mechanism best explains the rising end-tidal CO₂?",
+  "options": [
+   "Fresh gas pools in the expiratory limb during the expiratory pause",
+   "Dead-space gas is retained in the tubing and re-used",
+   "Fresh gas is vented through the valve in inflation and alveolar gas is rebreathed",
+   "The short expiratory limb entrains room air",
+   "The inner fresh gas tube has become disconnected"
+  ],
+  "answer": 2,
+  "explanation": "With IPPV the spill valve opens during inflation, so fresh gas is lost and alveolar gas returns to the patient, making the Mapleson A almost a minimum-efficiency system. Retention and re-use of dead-space gas is what makes it efficient in spontaneous breathing. Pooling of fresh gas in an expiratory pause is why the D system is efficient for IPPV."
+ },
+ {
+  "topic": "Why A is efficient",
+  "stem": "A 30-year-old woman is to breathe spontaneously through a laryngeal mask for a short procedure. You want the most economical semi-closed breathing system with the expiratory valve at a distance from the patient.",
+  "lead": "Which breathing system is most appropriate?",
+  "options": [
+   "Bain system",
+   "Mapleson B system",
+   "Mapleson C system",
+   "Ayre's T-piece",
+   "Lack system"
+  ],
+  "answer": 4,
+  "explanation": "The Lack is a coaxial Mapleson A with a remote valve, and the A system is the most efficient for spontaneous breathing, needing fresh gas only equal to alveolar ventilation regardless of waveform. The Bain (functionally D), the T-piece (E) and B and C systems all need about twice as much fresh gas in spontaneous breathing."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Closing capacity",
+  "stem": "A 74-year-old man with healthy lungs is having a hip replacement under general anaesthesia, lying supine. Soon after induction his SpO2 falls from 97% to 92% on FiO2 0.3, with no change in airway pressure or capnography.",
+  "lead": "Which mechanism best explains his hypoxaemia?",
+  "options": [
+   "Increased anatomical dead space",
+   "Closing capacity exceeding FRC, causing shunt",
+   "Diffusion limitation across the alveolar membrane",
+   "Reduced mixed venous O₂ from increased metabolism",
+   "Bronchospasm increasing airway resistance"
+  ],
+  "answer": 1,
+  "explanation": "Closing capacity rises with age and exceeds FRC when supine from about 44 years, and FRC falls further under anaesthesia. Small airways then close during tidal breathing, causing shunt and hypoxaemia. Dead space would affect CO₂ rather than oxygenation, and bronchospasm would raise airway pressure and change the capnograph."
+ },
+ {
+  "topic": "Airway resistance",
+  "stem": "Gas flows through a tube under laminar conditions. The tube is replaced by one of the same length whose internal radius is half the original, with the same flow rate.",
+  "lead": "By what factor does the resistance to flow increase?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "For laminar flow, Hagen–Poiseuille gives resistance proportional to 1/r⁴, so halving the radius increases resistance by 2⁴ = 16. A factor of 4 would apply if resistance depended on cross-sectional area (r²), and 2 if it were simply proportional to 1/r."
+ },
+ {
+  "topic": "Compliance",
+  "stem": "A ventilated patient receives a tidal volume of 500 ml with PEEP of 5 cmH₂O. Peak airway pressure is 30 cmH₂O, and the plateau pressure during an inspiratory hold is 20 cmH₂O.",
+  "lead": "What is the static compliance of the respiratory system?",
+  "options": [
+   "17 ml/cmH₂O",
+   "20 ml/cmH₂O",
+   "25 ml/cmH₂O",
+   "33 ml/cmH₂O",
+   "100 ml/cmH₂O"
+  ],
+  "answer": 3,
+  "explanation": "Static compliance is measured with no flow: ΔV/ΔP = 500/(20 − 5) = 33 ml/cmH₂O. Using peak pressure (500/25 = 20) includes airway resistance and gives the dynamic value, and leaving out PEEP gives 25. The normal total value is about 100 ml/cmH₂O."
+ },
+ {
+  "topic": "Surfactant and surface tension",
+  "stem": "A baby born at 27 weeks' gestation develops grunting, recession and rising oxygen requirements within hours of birth. The chest X-ray shows a diffuse ground-glass appearance with air bronchograms.",
+  "lead": "Which mechanism best explains the alveolar collapse?",
+  "options": [
+   "Lack of surfactant, so small alveoli need a higher pressure to stay open",
+   "Excess surfactant raising surface tension in large alveoli",
+   "Raised closing capacity from small airway disease",
+   "Increased chest wall compliance alone",
+   "Loss of the Hering–Breuer reflex"
+  ],
+  "answer": 0,
+  "explanation": "By Laplace's law (P = 2T/r), small alveoli need a higher pressure to stay open. Surfactant from type II pneumocytes normally lowers surface tension more in small alveoli, stabilising them. In preterm neonatal respiratory distress syndrome, surfactant deficiency lets small alveoli collapse, reducing compliance."
+ }
+]

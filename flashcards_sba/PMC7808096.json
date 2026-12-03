@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Interpreting the CI",
+  "stem": "A non-inferiority trial compares a cheaper antiemetic with the standard drug. The pre-specified non-inferiority margin is a 5% absolute reduction in the proportion of patients free of PONV. The difference (new minus standard) is −1%, with a 95% confidence interval of −7% to +5%.",
+  "lead": "What is the correct conclusion?",
+  "options": [
+   "The new drug is non-inferior",
+   "The new drug is inferior",
+   "The result is inconclusive for non-inferiority",
+   "The new drug is equivalent",
+   "The new drug is superior"
+  ],
+  "answer": 2,
+  "explanation": "Non-inferiority is shown only when the whole confidence interval lies above the margin (−5%). Here the lower limit (−7%) crosses the margin, so the trial is inconclusive. The new drug would be inferior only if the whole CI lay below the margin, and equivalence requires the CI to sit within −δ to +δ."
+ },
+ {
+  "topic": "Sample size",
+  "stem": "Investigators plan a non-inferiority trial of two analgesic regimens, expecting no true difference in mean pain score between them. The standard deviation of the outcome is 10 points and the non-inferiority margin is 5 points, using a one-sided α of 2.5% and power of 0.9.",
+  "lead": "Approximately how many patients are needed in each arm?",
+  "options": [
+   "21",
+   "42",
+   "54",
+   "84",
+   "168"
+  ],
+  "answer": 3,
+  "explanation": "When no difference is expected, n per arm ≈ 21 × (σ/δ)² = 21 × (10/5)² = 21 × 4 = 84. 42 forgets to square the ratio, 168 is the total for both arms, and 54 is the figure for σ = 8."
+ },
+ {
+  "topic": "ITT vs per protocol",
+  "stem": "In a non-inferiority trial of a new neuromuscular block reversal strategy, 15% of patients did not receive their allocated treatment. The intention-to-treat analysis shows non-inferiority, and the investigators ask which analysis should carry most weight.",
+  "lead": "Which analytical approach is most appropriate?",
+  "options": [
+   "Intention-to-treat alone, as in superiority trials",
+   "As-treated analysis alone",
+   "A superiority test on the intention-to-treat population only",
+   "Exclude the non-adherent patients and report no other analysis",
+   "Per-protocol analysis, ideally with concordant intention-to-treat results"
+  ],
+  "answer": 4,
+  "explanation": "Intention-to-treat analysis tends to make the arms look alike, which biases a non-inferiority trial towards a positive result. A per-protocol analysis (the effect of actually taking the drug) is preferred, and the conclusion is most robust when both analyses agree. ITT alone is the conservative choice only in superiority trials."
+ },
+ {
+  "topic": "Superiority tests can't show sameness",
+  "stem": "A small randomised trial compares two induction agents and finds no statistically significant difference in postinduction hypotension (p = 0.40), with a wide confidence interval. The authors conclude that the two drugs are equally safe.",
+  "lead": "What is the most appropriate appraisal of this conclusion?",
+  "options": [
+   "It is valid because p is above 0.05",
+   "It is valid if the trial was randomised and blinded",
+   "It is valid only if the per-protocol result agrees",
+   "It is not valid, because absence of evidence of a difference is not evidence of no difference",
+   "It is not valid, because a two-sided p-value was used"
+  ],
+  "answer": 3,
+  "explanation": "A superiority test cannot show sameness: 'no difference' is just one value within the confidence interval, and an underpowered trial gives a wide CI that is compatible with important differences. Showing similarity requires a non-inferiority or equivalence design with a pre-specified margin. A negative superiority trial should not be read as equivalence."
+ }
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Diathermy",
+ "stem": "A 78-year-old man with a permanent pacemaker is having a transurethral procedure. The surgeon needs diathermy for haemostasis, and the cardiac physiologist advises minimising the risk of device interference.",
+ "lead": "Which diathermy approach is most appropriate?",
+ "options": ["Monopolar cutting with the plate on the chest", "Monopolar coagulation at the highest setting", "Bipolar diathermy", "Monopolar diathermy with the plate over the pacemaker", "Monopolar diathermy with a smaller return plate"],
+ "answer": 2,
+ "explanation": "In bipolar diathermy current passes only between the forceps tips, so it is safer with pacemakers and other implanted devices. Monopolar diathermy sends current through the body to a return plate, which should be placed away from the device and metal."},
+{"topic": "Burns and hazards",
+ "stem": "After a long abdominal operation using monopolar diathermy, a patient is found to have a full-thickness burn on the thigh under the return plate. The plate was partly lifted at one edge when checked at the end of surgery.",
+ "lead": "Which mechanism best explains the burn?",
+ "options": ["Leakage current from class II equipment", "Alcohol skin preparation igniting", "Alternative earth path through an ECG electrode", "High current density from reduced plate contact area", "Low-frequency current stimulating muscle"],
+ "answer": 3,
+ "explanation": "Diathermy heating depends on current density; the return plate normally spreads current over a large area, but poor contact concentrates current and causes a burn at the plate. Alternative earth paths would burn at the electrode site, and diathermy uses high frequency to avoid stimulating muscle."},
+{"topic": "Equipment types",
+ "stem": "A pulmonary artery catheter and an oesophageal temperature probe connected to theatre monitors are both in use during cardiac surgery. You are checking that the monitor connected to the intracardiac catheter is suitable for direct cardiac contact.",
+ "lead": "Which equipment classification should the monitor's patient connection have?",
+ "options": ["Type CF", "Type B", "Type BF", "Class II", "Class III"],
+ "answer": 0,
+ "explanation": "Type CF equipment is designed for direct cardiac connection and has the lowest leakage current limit (under 10 µA normally), protecting against microshock via catheters. Type B and BF have higher limits, and classes I–III describe protection against macroshock (earthing, double insulation, low voltage), not cardiac suitability."}
+]

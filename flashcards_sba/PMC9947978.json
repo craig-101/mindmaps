@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "During awake surgery",
+  "stem": "A 62-year-old woman is having carpal tunnel and forearm surgery under axillary brachial plexus block with an upper arm tourniquet. Fifty minutes after inflation she becomes restless and complains of a deep aching pain in the upper arm, although the surgical field is numb.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Midazolam sedation to settle her",
+   "Convert immediately to general anaesthesia",
+   "Ketamine 0.1 mg/kg and discuss deflating the tourniquet",
+   "Repeat axillary block with further local anaesthetic",
+   "Reassure her that the pain will settle"
+  ],
+  "answer": 2,
+  "explanation": "Tourniquet pain (C fibres) typically appears at 30–60 minutes and can be managed with low-dose ketamine 0.1 mg/kg and tourniquet deflation. Pain should never be treated with sedation alone, and further block risks exceeding LA maxima."
+ },
+ {
+  "topic": "Testing the block",
+  "stem": "Ten minutes after an infraclavicular brachial plexus block, the anaesthetist wants to predict whether the block will be successful before surgery begins.",
+  "lead": "Which early sign is the best predictor of block success?",
+  "options": [
+   "Inability to flex the elbow",
+   "Loss of proprioception in the fingers",
+   "Temperature change (skin warming or loss of cold sensation)",
+   "Loss of grip strength",
+   "Loss of pinprick sensation in the hand"
+  ],
+  "answer": 2,
+  "explanation": "Blocks develop sympathetic, then sensory, then motor effects; temperature change is the best predictor of success. Motor block appears last, so testing it early underestimates success."
+ },
+ {
+  "topic": "Rescue before incision",
+  "stem": "A 70 kg man had a supraclavicular block with 30 ml of 0.5% bupivacaine for hand surgery. Twenty-five minutes later the hand is numb except for the ulnar side of the hand and little finger. Surgery is due to start in 15 minutes.",
+  "lead": "What is the most appropriate rescue?",
+  "options": [
+   "Distal ulnar nerve block in the forearm within local anaesthetic maxima",
+   "Sedation with propofol during surgery",
+   "Proceed and ask the surgeon to infiltrate if pain occurs",
+   "Repeat supraclavicular block with 30 ml of 0.5% bupivacaine",
+   "Intravenous regional anaesthesia with lidocaine on top of the block"
+  ],
+  "answer": 0,
+  "explanation": "With a single territory missed and surgery imminent, a distal top-up of the ulnar nerve is appropriate, keeping the total within LA maxima (bupivacaine ≤400 mg in 24 h); block the insensate area cautiously with pressure monitoring. Repeating the full block risks toxicity, and sedation should not replace analgesia."
+ }
+]

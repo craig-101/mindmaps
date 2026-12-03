@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Weight scalars",
+  "stem": "A 45-year-old woman with a BMI of 48 kg/m² is having a laparoscopic gastric bypass. A non-depolarising neuromuscular blocker is to be given as an intubating dose of rocuronium.",
+  "lead": "Which weight scalar should be used to calculate the rocuronium dose?",
+  "options": [
+   "Total body weight",
+   "Adjusted body weight",
+   "Ideal body weight",
+   "Lean body weight plus 40% of excess",
+   "Body surface area"
+  ],
+  "answer": 2,
+  "explanation": "Rocuronium is water-soluble with a small volume of distribution, so it is dosed to ideal body weight in obesity. Suxamethonium, by contrast, is dosed to total body weight, and adjusted body weight is used for antibiotics and maintenance infusions."
+ },
+ {
+  "topic": "Respiratory",
+  "stem": "A 50-year-old man with a BMI of 45 kg/m² is preoxygenated and anaesthetised supine. After induction his SpO₂ falls rapidly within the first minute of apnoea, much faster than in a non-obese patient.",
+  "lead": "Which combination best explains his rapid desaturation?",
+  "options": [
+   "Reduced FRC and increased oxygen consumption",
+   "Increased FRC and reduced oxygen consumption",
+   "Reduced haemoglobin and increased cardiac output",
+   "Increased dead space and reduced CO₂ production",
+   "Left-shifted dissociation curve and reduced blood volume"
+  ],
+  "answer": 0,
+  "explanation": "Obesity reduces FRC, especially supine and under general anaesthesia, shrinking the lung oxygen store, while oxygen consumption is increased, so apnoea is poorly tolerated. Blood volume and cardiac output rise in obesity rather than fall."
+ },
+ {
+  "topic": "Airway",
+  "stem": "A 38-year-old woman with a BMI of 52 kg/m² and obstructive sleep apnoea is to undergo general anaesthesia with tracheal intubation. You are positioning her on the operating table before preoxygenation.",
+  "lead": "What is the most appropriate position for induction?",
+  "options": [
+   "Flat supine with a single pillow",
+   "Trendelenburg tilt to improve venous return",
+   "Left lateral position",
+   "Supine with the neck extended and no head support",
+   "Ramped, with the external auditory meatus level with the sternal notch, and head-up"
+  ],
+  "answer": 4,
+  "explanation": "A ramped position aligning the ear with the sternal notch improves the laryngoscopic view, and head-up positioning improves FRC and preoxygenation. Flat supine and head-down positions worsen FRC and accelerate desaturation."
+ },
+ {
+  "topic": "Ventilation",
+  "stem": "A 55-year-old man weighing 140 kg with an ideal body weight of 70 kg is ventilated after induction for a laparotomy. You are setting the tidal volume on the ventilator.",
+  "lead": "Which tidal volume range is most appropriate?",
+  "options": [
+   "280–350 ml",
+   "420–560 ml",
+   "700–840 ml",
+   "840–1120 ml",
+   "1000–1400 ml"
+  ],
+  "answer": 1,
+  "explanation": "Tidal volume should be set to 6–8 ml/kg of ideal body weight: 6–8 × 70 = 420–560 ml, with PEEP and recruitment. Using total body weight (6–8 × 140 = 840–1120 ml) would cause harmful over-distension, as lung size relates to height rather than weight."
+ }
+]

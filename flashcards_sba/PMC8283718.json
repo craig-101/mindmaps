@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Denervated heart",
+  "stem": "After coming off bypass following orthotopic heart transplantation, the new heart is in sinus rhythm at 58 beats per minute with a low cardiac output.",
+  "lead": "What is the most appropriate way to increase the heart rate?",
+  "options": [
+   "Atropine",
+   "Ephedrine",
+   "Glycopyrrolate",
+   "Epicardial DOO pacing at 90–110/min",
+   "Neostigmine"
+  ],
+  "answer": 3,
+  "explanation": "The transplanted heart is denervated, so atropine and glycopyrrolate don't affect rate, and indirect agents such as ephedrine should be avoided. DOO pacing at 90–110/min with dobutamine or dopamine 3–5 µg/kg/min is used. Neostigmine also has no effect on the denervated heart rate."
+ },
+ {
+  "topic": "RV failure & vasoplegia",
+  "stem": "During weaning from bypass after heart transplantation, TOE shows a dilated, poorly contracting right ventricle with severe TR. CVP is 18 mmHg and the LV is underfilled.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Further fluid to raise CVP to 22 mmHg",
+   "High tidal volumes to recruit the lungs",
+   "Phenylephrine alone to raise SVR",
+   "Immediate weaning without inotropes",
+   "Inhaled nitric oxide and milrinone, with ventilation to avoid hypercapnia"
+  ],
+  "answer": 4,
+  "explanation": "RV failure is the commonest cause of failure to wean, as the untrained donor RV fails against raised PVR. A CVP above 15 mmHg suggests more fluid won't help. iNO 10–20 ppm and milrinone, with a rate over 15 and tidal volumes of 5–6 ml/kg, reduce PVR. High tidal volumes raise PVR."
+ },
+ {
+  "topic": "Primary graft dysfunction",
+  "stem": "Two hours after heart transplantation from a DCD donor with 5 hours of ischaemia, the patient has MAP 58 mmHg, CI 1.7 l/min/m² and CVP 17 mmHg despite moderate-dose inotropes. TOE shows biventricular dysfunction with no tamponade.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Early VA ECMO",
+   "Escalate to high-dose adrenaline and reassess in 12 hours",
+   "Intra-aortic balloon pump alone",
+   "Fluid challenge of 1 litre",
+   "Return to bypass for a further 30 minutes only"
+  ],
+  "answer": 0,
+  "explanation": "This is primary graft dysfunction, the most important cause of early death; prolonged ischaemia and DCD donation are risk factors. With MAP below 65, CI below 2 and CVP above 15, early VA ECMO is recommended rather than escalating inotropes. More fluid would worsen RV distension."
+ },
+ {
+  "topic": "Timing & induction",
+  "stem": "A recipient with a durable LVAD and previous sternotomy is called in for heart transplantation. The retrieval team is assessing the donor heart at a distant hospital.",
+  "lead": "When should anaesthesia be induced?",
+  "options": [
+   "Immediately on arrival",
+   "Only once the donor heart arrives in theatre",
+   "1 hour before the heart is expected, as for a first-time sternotomy",
+   "Once the retrieval team accepts the heart, allowing about 2 hours before implantation",
+   "After the warfarin is fully reversed with prothrombin complex"
+  ],
+  "answer": 3,
+  "explanation": "Induction should wait until the retrieval team accepts the heart, allowing about 1 hour for anaesthesia and 1 hour before implantation, or 2 hours for a redo case. Inducing before acceptance risks an unnecessary anaesthetic, and waiting for the heart to arrive prolongs ischaemic time. Warfarin is reversed at LVAD explant, not before."
+ }
+]

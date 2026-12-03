@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Induction",
+  "stem": "A 28-year-old man with a stab wound to the abdomen arrives in theatre with HR 135 beats min⁻¹, BP 75/40 mmHg and a positive FAST. He is on the table, prepped and draped with the surgeons scrubbed. You are about to perform rapid sequence induction.",
+  "lead": "Which induction regimen is most appropriate?",
+  "options": [
+   "Propofol, fentanyl 1 µg/kg and rocuronium 1 mg/kg",
+   "Ketamine 2 mg/kg, fentanyl 1 µg/kg and rocuronium 1 mg/kg",
+   "Ketamine 0.5–1 mg/kg and rocuronium 1–2 mg/kg without fentanyl",
+   "Thiopental and suxamethonium",
+   "High-dose fentanyl and rocuronium 1 mg/kg alone"
+  ],
+  "answer": 2,
+  "explanation": "In the shocked trauma patient ketamine 0.5–1 mg/kg with rocuronium 1–2 mg/kg and no fentanyl is recommended, because even ketamine 2 mg/kg can cause cardiovascular collapse. Fentanyl 1 µg/kg with ketamine 1 mg/kg is reserved for the haemodynamically stable patient. Induction doses should be halved in shock."
+ },
+ {
+  "topic": "Blood and metabolic targets",
+  "stem": "During a trauma laparotomy, a patient has received 8 units of red cells and 8 units of FFP via a rapid infuser. Blood gas shows ionised calcium 0.82 mmol/L, potassium 5.2 mmol/L and lactate 6 mmol/L. BP is 82/50 mmHg despite ongoing transfusion.",
+  "lead": "What is the most appropriate immediate intervention?",
+  "options": [
+   "Calcium chloride to keep ionised calcium above 1.0 mmol/L",
+   "Sodium bicarbonate to correct the acidosis",
+   "Insulin–dextrose to treat hyperkalaemia",
+   "Prothrombin complex concentrate",
+   "Noradrenaline infusion to raise MAP"
+  ],
+  "answer": 0,
+  "explanation": "Citrate in blood products chelates calcium, and hypocalcaemia is part of the lethal diamond; ionised calcium should be kept above 1.0 mmol/L, roughly 10 mmol calcium chloride per 4–6 units. Potassium is below the 5.8 mmol/L threshold. Vasopressors should be avoided before haemostasis as they increase bleeding, and PCC confers no benefit."
+ },
+ {
+  "topic": "Theatre, IR or CT?",
+  "stem": "A 40-year-old woman is brought in after a motorcycle collision. She has abdominal distension, HR 140 beats min⁻¹ and BP 70/35 mmHg despite 4 units of blood in the emergency department. eFAST shows free fluid in the abdomen. Interventional radiology is available.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "CT of the chest, abdomen and pelvis before deciding",
+   "Transfer to interventional radiology for embolisation",
+   "Further resuscitation in the emergency department until SBP is 90 mmHg",
+   "Bypass CT and proceed directly to theatre for laparotomy",
+   "Diagnostic peritoneal lavage to confirm haemoperitoneum"
+  ],
+  "answer": 3,
+  "explanation": "A patient in extremis should bypass CT, which takes 60–75 min, and go directly to theatre; eFAST identifies the cavity that is bleeding. The sickest patients belong in theatre rather than IR, which is better suited to arterial pelvic or solid organ bleeding in more stable patients. Delaying for further resuscitation in the ED wastes time when only surgery will stop the bleeding."
+ },
+ {
+  "topic": "Permissive hypotension",
+  "stem": "A 25-year-old man with penetrating abdominal trauma and no head injury is being transferred to theatre. His SBP is 72 mmHg and he is alert. The emergency department team asks whether to give 2 L of crystalloid and start a vasopressor to normalise his BP.",
+  "lead": "What is the most appropriate haemodynamic strategy before haemostasis?",
+  "options": [
+   "Crystalloid boluses to restore SBP above 110 mmHg",
+   "Accept SBP around 70 mmHg with blood products only, for about 1 h",
+   "Colloid to restore MAP to 65 mmHg",
+   "Vasopressor infusion to MAP 65 mmHg without fluids",
+   "Crystalloid plus vasopressor to maintain normal BP"
+  ],
+  "answer": 1,
+  "explanation": "Permissive hypotension accepts MAP around 50 mmHg or SBP around 70 mmHg until haemostasis, limited to about 1 h, using blood products rather than crystalloid or colloid, which cause dilution. Vasopressors should be avoided before haemostasis as they increase bleeding. Haemorrhage control takes priority, and crystalloid then vasopressors are appropriate only once bleeding is controlled."
+ }
+]

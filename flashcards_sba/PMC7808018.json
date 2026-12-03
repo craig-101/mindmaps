@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Helium dilution",
+  "stem": "A patient's FRC is measured by closed-circuit helium dilution. The spirometer circuit volume is 10 L with an initial helium concentration of 10%. The patient is connected at end-expiration and, after equilibration, the helium concentration is 8%.",
+  "lead": "What is the patient's FRC?",
+  "options": [
+   "0.4 L",
+   "2.0 L",
+   "2.5 L",
+   "8.0 L",
+   "12.5 L"
+  ],
+  "answer": 2,
+  "explanation": "FRC = Vspiro × (FHe1 − FHe2)/FHe2 = 10 × (10 − 8)/8 = 10 × 0.25 = 2.5 L. Dividing by the initial instead of the final concentration gives 2.0 L, and using FHe1/FHe2 alone gives 12.5 L. Connection must occur at end-expiration so that the volume measured is FRC."
+ },
+ {
+  "topic": "N2 washout & plethysmography",
+  "stem": "A 65-year-old smoker with breathlessness has his FRC measured by two methods on the same day. Helium dilution gives an FRC of 2.6 L, whereas whole-body plethysmography gives 3.9 L. Both tests were technically acceptable.",
+  "lead": "Which is the most likely explanation for the difference?",
+  "options": [
+   "Leak in the plethysmograph",
+   "Restrictive lung disease",
+   "Inadequate breath-hold during helium dilution",
+   "Gas trapped behind closed airways",
+   "Excess tissue nitrogen in the measurement"
+  ],
+  "answer": 3,
+  "explanation": "Helium dilution measures only gas in communication with the airways, so it misses gas trapped behind closed airways, whereas plethysmography, based on Boyle's law, measures all thoracic gas. An FRC by helium smaller than by plethysmography therefore suggests gas trapping, as in COPD. The tissue nitrogen correction applies to nitrogen washout, not to these two methods."
+ },
+ {
+  "topic": "Flow–volume loops",
+  "stem": "A 50-year-old woman with a long-standing goitre is seen in preoperative assessment for thyroidectomy. She complains of noisy breathing on exertion. Her flow–volume loop shows flattening of both the inspiratory and expiratory limbs, with a reduced peak expiratory flow.",
+  "lead": "Which is the most likely interpretation?",
+  "options": [
+   "Fixed large-airway obstruction",
+   "Small-airway obstruction as in COPD",
+   "Restrictive lung disease",
+   "Variable extrathoracic obstruction",
+   "Poor patient effort"
+  ],
+  "answer": 0,
+  "explanation": "Flattening of both the inspiratory and expiratory limbs indicates fixed large-airway obstruction, such as tracheal compression by a goitre. Small-airway obstruction produces a concave expiratory limb after a sharp peak. Variable extrathoracic obstruction affects mainly the inspiratory limb, and restriction gives a small loop with preserved shape."
+ },
+ {
+  "topic": "Interpreting TLCO",
+  "stem": "A 68-year-old woman with colorectal cancer and an Hb of 78 g/L has lung function tests before major surgery. Spirometry and lung volumes are normal, but her transfer factor (TLCO) is reported as 65% of predicted.",
+  "lead": "What is the most appropriate first step in interpreting the low TLCO?",
+  "options": [
+   "Diagnose pulmonary fibrosis",
+   "Diagnose pulmonary vascular disease",
+   "Repeat the test lying supine",
+   "Request plethysmographic lung volumes",
+   "Check whether the TLCO has been corrected for haemoglobin"
+  ],
+  "answer": 4,
+  "explanation": "TLCO depends on reactive uptake of CO by haemoglobin, so anaemia reduces it, and results should be corrected to a standard Hb before concluding that parenchymal or vascular disease is present. KCO and VA should then be looked at separately. TLCO rises when supine, so repeating it lying down would not clarify the cause."
+ }
+]

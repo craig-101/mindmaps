@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Meta-analysis (6 RCTs)",
+  "stem": "A meta-analysis of randomised trials of neuraxial block for external cephalic version (ECV) found a success rate of 59.7% with neuraxial block and 37.6% without it.",
+  "lead": "Approximately how many women need a neuraxial block for one additional successful ECV?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "22",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "The absolute risk difference is 59.7 − 37.6 = 22.1%, and NNT = 1/0.221 ≈ 4.5, rounded up to 5. 22 is the absolute difference in percent, not the NNT. Using the relative risk (1.58) instead of the absolute difference gives the wrong, smaller values."
+ },
+ {
+  "topic": "Dose",
+  "stem": "A 33-year-old woman at 37 weeks with a breech baby had a failed ECV at the bedside. She agrees to a second attempt in theatre under neuraxial block, and has decided to have a Caesarean section straight away if it fails.",
+  "lead": "Which analgesic approach is most appropriate?",
+  "options": [
+   "Low-dose spinal block sufficient for ECV only",
+   "Remifentanil PCA",
+   "Inhaled nitrous oxide",
+   "Spinal block with a dose suitable for Caesarean section",
+   "No analgesia, with tocolysis alone"
+  ],
+  "answer": 3,
+  "explanation": "Higher spinal bupivacaine doses add nothing to ECV success compared with low doses, but they allow an immediate Caesarean section if the version fails, so the dose should be chosen for what comes next. A low-dose block would need topping up or repeating. Remifentanil is less effective than spinal block, and nitrous oxide does not improve success."
+ },
+ {
+  "topic": "Remifentanil",
+  "stem": "A 28-year-old woman at 37 weeks with a breech presentation is having an ECV. She is on therapeutic low-molecular-weight heparin for a recent deep vein thrombosis, so neuraxial block is contraindicated. She is anxious about pain.",
+  "lead": "Which analgesic option is most appropriate?",
+  "options": [
+   "Remifentanil PCA",
+   "Inhaled nitrous oxide",
+   "Intramuscular pethidine",
+   "Low-dose epidural",
+   "No analgesia"
+  ],
+  "answer": 0,
+  "explanation": "Remifentanil PCA lowers pain scores, may improve success and is the recommended option when neuraxial block is contraindicated. Nitrous oxide does not change pain scores or overall success, and anticoagulation rules out an epidural."
+ },
+ {
+  "topic": "How neuraxial helps",
+  "stem": "A 31-year-old woman receives a low-dose spinal anaesthetic with fentanyl in theatre before ECV, with tocolysis. Five minutes later, before the version is attempted, she feels nauseated and light-headed and her blood pressure falls from 118/70 to 82/45 mmHg.",
+  "lead": "What is the most likely cause?",
+  "options": [
+   "Placental abruption",
+   "Amniotic fluid embolism",
+   "Vasovagal reaction to the procedure",
+   "Local anaesthetic systemic toxicity",
+   "Sympathetic block from the spinal"
+  ],
+  "answer": 4,
+  "explanation": "Maternal hypotension from sympathetic block is the only extra complication that neuraxial block adds to ECV, and it should be treated promptly. Abruption is a risk of the version itself, which has not yet started. Local anaesthetic toxicity is implausible with a low spinal dose."
+ }
+]

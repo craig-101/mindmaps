@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Infusion strategy",
+  "stem": "A healthy woman is having an elective caesarean section under spinal anaesthesia. Her baseline systolic pressure measured on the ward was 120 mmHg. A phenylephrine infusion was started immediately after the spinal. Ten minutes later her systolic pressure is 94 mmHg and heart rate 82 beats per minute.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Give a 100 µg phenylephrine bolus and increase the infusion",
+   "No change; pressure is within target",
+   "Give ephedrine 3–6 mg",
+   "Give glycopyrrolate",
+   "Stop the infusion and give a 1 L crystalloid bolus"
+  ],
+  "answer": 0,
+  "explanation": "The target is SAP ≥90% of baseline (≥108 mmHg) and a 100 µg bolus is given if SAP falls below 80% (96 mmHg); 94 mmHg is below 80%, so she needs a bolus and the infusion increased. With a normal heart rate there is no indication for ephedrine or an anticholinergic, and crystalloid alone is a weak treatment."
+ },
+ {
+  "topic": "Bradycardia & after delivery",
+  "stem": "During a caesarean section under spinal anaesthesia with a phenylephrine infusion, a woman's heart rate falls to 52 beats per minute. Her systolic pressure is 75% of her pre-theatre baseline.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "Increase the phenylephrine infusion rate",
+   "Give glycopyrrolate or atropine",
+   "Give phenylephrine 100 µg bolus",
+   "Give a further 1 L crystalloid preload",
+   "Increase the left uterine displacement to 30°"
+  ],
+  "answer": 1,
+  "explanation": "With SAP below 80% of baseline and heart rate under 60, an anticholinergic (glycopyrrolate or atropine) is indicated. Giving more phenylephrine would worsen the reflex bradycardia. Ephedrine 3–6 mg is used when the heart rate is low and SAP is under 90% but not this low."
+ },
+ {
+  "topic": "Vasopressor choice",
+  "stem": "An obstetric unit is reviewing its guideline for vasopressor prophylaxis during spinal anaesthesia for caesarean section. A trainee suggests ephedrine as first line because it maintains maternal heart rate.",
+  "lead": "Which is the strongest reason to prefer phenylephrine?",
+  "options": [
+   "Ephedrine causes reflex maternal bradycardia",
+   "Ephedrine carries a high extravasation risk",
+   "Ephedrine crosses the placenta and causes fetal acidaemia",
+   "Ephedrine cannot be given by infusion",
+   "Ephedrine worsens aortocaval compression"
+  ],
+  "answer": 2,
+  "explanation": "Ephedrine crosses the placenta and causes fetal acidaemia, whereas phenylephrine, a pure α-agonist, has the best evidence. Reflex bradycardia is a feature of phenylephrine, not ephedrine, and extravasation risk relates to noradrenaline."
+ },
+ {
+  "topic": "Definition & incidence",
+  "stem": "A woman arrives in theatre for an elective caesarean section looking anxious. Her systolic pressure on the theatre monitor is 140 mmHg; on the ward an hour earlier it was 122 mmHg.",
+  "lead": "Which value should be used as the baseline for vasopressor targets?",
+  "options": [
+   "140 mmHg, as it is the most recent reading",
+   "131 mmHg, the mean of both",
+   "100 mmHg, a fixed absolute threshold",
+   "122 mmHg, the pre-theatre ward reading",
+   "The first reading after the spinal is sited"
+  ],
+  "answer": 3,
+  "explanation": "The theatre baseline is often falsely high by about 15–20 mmHg because of anxiety, so the pre-theatre ward reading should be used. Averaging still inflates the baseline, and readings after the spinal already reflect sympathetic block."
+ }
+]

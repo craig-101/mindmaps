@@ -1,0 +1,30 @@
+[
+{"topic": "BIS values",
+ "stem": "A 45-year-old woman is paralysed and ventilated during a laparotomy under propofol TCI and remifentanil. Her heart rate and blood pressure are unchanged, but her BIS has drifted up to 74 with a good signal quality and a low EMG reading.",
+ "lead": "What is the most appropriate interpretation and action?",
+ "options": ["Adequate surgical anaesthesia; no change", "Burst suppression; reduce propofol", "Sedated rather than anaesthetised; increase propofol", "Artefact from EMG; ignore", "Excessive opioid; reduce remifentanil"],
+ "answer": 2,
+ "explanation": "BIS 60–85 indicates sedation, whereas 40–60 corresponds to surgical anaesthesia and recall is rare below 60, so the hypnotic should be increased. Clinical signs are unreliable under paralysis, and a low EMG reading makes artefact unlikely."
+},
+{"topic": "BIS limitations",
+ "stem": "A 30-year-old man is anaesthetised with sevoflurane and no opioid for a hernia repair. His BIS is stable at 45, but he moves his leg when the surgeon makes the skin incision.",
+ "lead": "Which explanation best accounts for this?",
+ "options": ["The BIS electrode has become detached", "BIS reflects cortical hypnosis, not spinally mediated movement", "He is aware but paralysed", "The BIS value is falsely low from burst suppression", "Sevoflurane is not reflected by BIS"],
+ "answer": 1,
+ "explanation": "BIS reflects the hypnotic effect on the cortical EEG and does not predict movement, which is largely spinally mediated. A BIS of 45 is within the surgical anaesthesia range, and BIS does track volatile hypnotic effect."
+},
+{"topic": "BIS limitations",
+ "stem": "A 40-year-old trauma patient is anaesthetised with a ketamine infusion supplemented with low-dose midazolam. He is haemodynamically stable and shows no signs of light anaesthesia, but his BIS reads 70.",
+ "lead": "What is the most likely explanation for the BIS value?",
+ "options": ["Ketamine's effect is poorly reflected by BIS", "He is about to become aware", "Midazolam causes paradoxical BIS rise", "Burst suppression is causing a false rise", "Hypocapnia has altered the EEG"],
+ "answer": 0,
+ "explanation": "BIS is agent-independent for most hypnotics but poorly reflects ketamine, nitrous oxide and opioids, so a high BIS during ketamine anaesthesia is not reliable evidence of light anaesthesia. Burst suppression would produce a very low BIS."
+},
+{"topic": "Cerebral function monitor",
+ "stem": "A patient is being given increasing doses of propofol for refractory status epilepticus while monitored with an older single-channel cerebral function monitor. The raw EEG now shows alternating bursts of activity and isoelectric periods, yet the monitor's index has risen.",
+ "lead": "Which explanation best accounts for the rising index?",
+ "options": ["The patient is lightening", "Seizure activity has returned", "Hypercapnia has increased cortical activity", "Electrical interference from diathermy", "Burst suppression falsely elevates the index"],
+ "answer": 4,
+ "explanation": "The cerebral function monitor has a biphasic dose response and burst suppression produces a false rise, so a very deep state can be misread as lightening. This is why older indices are not useful for depth monitoring."
+}
+]

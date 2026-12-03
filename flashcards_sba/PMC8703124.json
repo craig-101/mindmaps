@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Chemo – cardiac",
+  "stem": "A 55-year-old woman is due for mastectomy 5 weeks after neoadjuvant chemotherapy including doxorubicin. She reports mild exertional breathlessness, which she attributes to deconditioning.",
+  "lead": "What is the most appropriate preoperative investigation?",
+  "options": [
+   "Spirometry only",
+   "No investigations; proceed",
+   "CT pulmonary angiogram",
+   "Echocardiography with ECG, troponin and NT-proBNP",
+   "Thyroid function tests"
+  ],
+  "answer": 3,
+  "explanation": "Anthracyclines such as doxorubicin can cause irreversible cardiomyopathy (9–18%), so breathlessness needs cardiac screening with ECG, echo, troponin and NT-proBNP. Spirometry would suit bleomycin-related lung toxicity, and thyroid tests are needed after checkpoint inhibitors."
+ },
+ {
+  "topic": "Immunotherapy (checkpoint inhibitors)",
+  "stem": "A 62-year-old man treated with a checkpoint inhibitor for melanoma is hypotensive and drowsy after an uneventful lymph node dissection, despite fluids. His sodium is 128 mmol/L and glucose 3.8 mmol/L.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Anthracycline cardiomyopathy",
+   "Bleomycin pneumonitis",
+   "Cisplatin-induced AKI",
+   "Radiation pericarditis",
+   "Adrenal insufficiency from hypophysitis"
+  ],
+  "answer": 4,
+  "explanation": "Hypophysitis is the commonest endocrinopathy with checkpoint inhibitors, causing secondary adrenal insufficiency that presents with hypotension, hyponatraemia and hypoglycaemia; stress-dose steroids are needed. The other options are not linked to immunotherapy and don't explain the biochemistry."
+ },
+ {
+  "topic": "Radiotherapy",
+  "stem": "A 68-year-old man who had radiotherapy for laryngeal cancer 2 years ago is listed for a neck dissection. He has reduced mouth opening and neck extension, and woody induration of the anterior neck.",
+  "lead": "What is the most appropriate airway plan?",
+  "options": [
+   "Plan for difficult mask ventilation and intubation, such as an awake technique",
+   "Standard intravenous induction and direct laryngoscopy",
+   "Supraglottic airway as primary device",
+   "Intubate after neuromuscular block to overcome trismus",
+   "Front-of-neck access is easier because of fibrosis"
+  ],
+  "answer": 0,
+  "explanation": "Head and neck radiotherapy causes trismus, fibrosis, reduced neck mobility and oedema, making both mask ventilation and intubation difficult, so a planned approach such as awake intubation is needed. Radiation trismus is fibrotic and is not relieved by neuromuscular block, and fibrosis makes front-of-neck access harder, not easier."
+ }
+]

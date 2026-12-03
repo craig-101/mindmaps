@@ -1,0 +1,20 @@
+[
+{"topic": "Communicating risk",
+ "stem": "A 79-year-old man is considering elective major abdominal surgery. His calculated risk of a major complication is 30%. You want to explain this to him in the way most likely to support an informed decision.",
+ "lead": "Which presentation of risk is most appropriate?",
+ "options": ["'There is a significant risk of complications'", "'Your risk is three times that of a younger patient'", "'Out of 100 people like you, 30 will have a major complication and 70 will not'", "'Most people do well, so I wouldn't worry'", "'The chance of complications is about 0.3'"],
+ "answer": 2,
+ "explanation": "Risk should be given as absolute numbers with symmetric framing (those who will and will not be affected), ideally supported by an icon array. Verbal descriptors, relative risks and decimals are less well understood and can bias the decision."},
+{"topic": "Checking understanding",
+ "stem": "After a consultation about high-risk surgery, an 82-year-old woman with limited health literacy says she understands everything. You are not confident she has understood the trade-off between surgery and conservative care.",
+ "lead": "What is the most appropriate way to check her understanding?",
+ "options": ["Ask her to explain the options back in her own words", "Ask her whether she has any questions", "Give her a detailed written consent form to sign", "Repeat the explanation using more technical terms", "Ask her relative to confirm she understood"],
+ "answer": 0,
+ "explanation": "The teach-back method, in which the patient explains the information in her own words, checks understanding directly. Patients with low health literacy gain most from shared decision making, and written material should be pitched at a reading age of 11–14."},
+{"topic": "Three-talk model",
+ "stem": "A 76-year-old man with an abdominal aortic aneurysm attends a consultation. The surgeon has already explained that there is a choice to be made and that they will decide together. Next, open repair, endovascular repair and surveillance alone are compared, with their benefits and risks.",
+ "lead": "Which stage of the three-talk model is now being carried out?",
+ "options": ["Team talk", "Decision talk", "Teach-back", "Option talk", "Preference elicitation"],
+ "answer": 3,
+ "explanation": "Option talk compares alternatives, including no treatment, using risk data. Team talk (already done) establishes that a choice exists and that clinician and patient will work together; decision talk then explores what matters most to reach a decision."}
+]

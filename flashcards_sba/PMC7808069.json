@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "POVOC score",
+  "stem": "A 6-year-old boy is listed for bilateral strabismus correction expected to last about 50 min. He has had one previous anaesthetic without vomiting and has no family history of PONV. He has no other medical problems.",
+  "lead": "What is the most appropriate antiemetic strategy?",
+  "options": [
+   "No prophylaxis",
+   "Ondansetron alone",
+   "Two prophylactic agents from different classes, and consider propofol TIVA",
+   "Metoclopramide and cyclizine",
+   "Dexamethasone alone"
+  ],
+  "answer": 2,
+  "explanation": "His POVOC score is 3 (strabismus surgery, age ≥3 yr, surgery >30 min), placing him at high risk, so two agents from different classes (commonly ondansetron and dexamethasone) are recommended, with TIVA considered for strabismus surgery. A single agent is appropriate for low risk. Metoclopramide and cyclizine are not recommended in children."
+ },
+ {
+  "topic": "First-line drugs",
+  "stem": "A 35 kg 10-year-old girl with a history of motion sickness is having a tonsillectomy. The anaesthetist plans to give intravenous ondansetron for PONV prophylaxis alongside a second agent.",
+  "lead": "What is the most appropriate dose of ondansetron?",
+  "options": [
+   "0.5 mg",
+   "3.5 mg",
+   "4 mg",
+   "5.25 mg",
+   "8 mg"
+  ],
+  "answer": 2,
+  "explanation": "Ondansetron is dosed at 0.15 mg/kg up to a maximum of 4 mg. For 35 kg, 0.15 × 35 = 5.25 mg, which exceeds the maximum, so 4 mg is given. 3.5 mg uses 0.1 mg/kg, and 8 mg is the maximum dose of dexamethasone, not ondansetron."
+ },
+ {
+  "topic": "Cautions",
+  "stem": "A 7-year-old girl with newly diagnosed acute lymphoblastic leukaemia, not yet started on chemotherapy, is having a bone marrow aspirate and central line insertion under general anaesthesia. She is at high risk of PONV and has a normal ECG and QT interval.",
+  "lead": "Which prophylactic antiemetic combination is most appropriate?",
+  "options": [
+   "Ondansetron and dexamethasone",
+   "Dexamethasone and droperidol",
+   "Dexamethasone alone",
+   "Metoclopramide and ondansetron",
+   "Ondansetron and droperidol"
+  ],
+  "answer": 4,
+  "explanation": "Dexamethasone should be avoided in leukaemia or lymphoma because of the risk of precipitating tumour lysis, so ondansetron with droperidol is an appropriate two-class combination when a steroid cannot be used. Both ondansetron and droperidol should be avoided in long QT, which she does not have. Metoclopramide is not recommended in children."
+ },
+ {
+  "topic": "Cautions",
+  "stem": "A 5-year-old boy who had no antiemetic prophylaxis vomits twice in recovery after an umbilical hernia repair. He is well perfused, his pain is controlled and he has no contraindications to any antiemetic.",
+  "lead": "Which drug is first choice for his established vomiting?",
+  "options": [
+   "Cyclizine",
+   "Metoclopramide",
+   "Prochlorperazine",
+   "Ondansetron",
+   "Dexamethasone"
+  ],
+  "answer": 3,
+  "explanation": "Ondansetron is the drug of choice for established POV in children. Dexamethasone is used for prophylaxis rather than as a rapid treatment for established vomiting. Cyclizine, metoclopramide and prochlorperazine are not recommended in children."
+ }
+]

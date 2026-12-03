@@ -1,0 +1,20 @@
+[
+{"topic": "TAP block",
+ "stem": "You are performing an ultrasound-guided lateral TAP block for a lower abdominal incision. On the screen you identify three muscle layers lateral to the rectus abdominis, with peritoneum and bowel deep to them. You need to position the needle tip so that local anaesthetic spreads along the plane containing the T10–T12 nerves.",
+ "lead": "Where should the local anaesthetic be deposited?",
+ "options": ["Between external oblique and internal oblique", "Deep to transversus abdominis, above the peritoneum", "Between internal oblique and transversus abdominis", "Superficial to external oblique", "Between rectus abdominis and the posterior rectus sheath"],
+ "answer": 2,
+ "explanation": "The thoracoabdominal nerves run between internal oblique and transversus abdominis, which is the TAP plane. Injection deep to transversus risks peritoneal puncture, injection between the obliques misses the nerves, and the plane behind rectus is used for a rectus sheath block."},
+{"topic": "Rectus sheath block",
+ "stem": "A 55-year-old man is having an elective open umbilical hernia repair through a small periumbilical midline incision. He has severe COPD and you wish to provide a regional technique to reduce opioid requirements while avoiding neuraxial anaesthesia.",
+ "lead": "Which block is the most appropriate choice?",
+ "options": ["Bilateral rectus sheath block", "Unilateral ilioinguinal–iliohypogastric block", "Unilateral lateral TAP block", "Unilateral subcostal TAP block", "Bilateral ilioinguinal–iliohypogastric block"],
+ "answer": 0,
+ "explanation": "Rectus sheath blocks, placing local anaesthetic between rectus muscle and posterior sheath, are suited to midline incisions such as umbilical surgery, and must be bilateral for a midline wound. Ilioinguinal–iliohypogastric blocks (L1) cover the groin, and unilateral blocks cannot cover a midline incision."},
+{"topic": "TAP block",
+ "stem": "A 40-year-old woman has bilateral lateral TAP blocks after an open lower abdominal gynaecological procedure. In recovery her wound is numb to cold, but she complains of deep, cramping pelvic pain and needs rescue analgesia.",
+ "lead": "Which explanation best accounts for her pain?",
+ "options": ["The local anaesthetic was injected into the wrong plane", "The block has worn off prematurely", "Local anaesthetic systemic toxicity", "TAP blocks provide somatic analgesia only, with no visceral cover", "The L1 dermatome was missed by the lateral approach"],
+ "answer": 3,
+ "explanation": "TAP blocks anaesthetise the anterior abdominal wall (somatic) but not visceral pain, so they should be combined with systemic analgesia. A numb wound shows the block is working, excluding failure or early regression, and a missed L1 dermatome would cause groin wound pain rather than deep cramping pain."}
+]

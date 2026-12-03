@@ -1,0 +1,30 @@
+[
+{"topic": "Settings",
+ "stem": "A 50-year-old woman is started on intravenous morphine PCA after abdominal hysterectomy. The pump is programmed with a bolus of 2 mg, a lockout of 10 minutes and no background infusion.",
+ "lead": "What is the maximum amount of morphine she can self-administer in 1 hour?",
+ "options": ["6 mg", "12 mg", "20 mg", "24 mg", "120 mg"],
+ "answer": 1,
+ "explanation": "With a 10-minute lockout she can receive at most six boluses per hour: 6 × 2 mg = 12 mg/h. 24 mg would require a 5-minute lockout, and 20 mg mistakes the lockout for the dose count."
+},
+{"topic": "Poor analgesia",
+ "stem": "A 62-year-old man on morphine PCA (1 mg bolus, 5-minute lockout) after knee replacement complains of severe pain on the first evening. The pump history shows only six demands in 8 hours and no failed demands. He says he is worried about becoming addicted or overdosing.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Increase the bolus to 2 mg", "Add a background infusion of 1 mg/h", "Change from morphine to fentanyl", "Shorten the lockout to 2 minutes", "Re-educate him about using the PCA safely"],
+ "answer": 4,
+ "explanation": "Poor analgesia on PCA is usually due to incorrect use, and about a third of patients fear overdose; re-education should come before raising the bolus. Background infusions increase respiratory depression, and no opioid is more effective than another."
+},
+{"topic": "Risk factors",
+ "stem": "A 78-year-old man with obstructive sleep apnoea and COPD is in recovery after an open inguinal hernia repair. The surgeon asks for his morphine PCA to include a 1 mg/h background infusion so that he sleeps comfortably overnight.",
+ "lead": "What is the most appropriate PCA prescription?",
+ "options": ["Standard bolus with no background infusion", "Standard bolus with 1 mg/h background infusion", "Double bolus with no background infusion", "Background infusion alone without bolus", "Standard bolus with an antiemetic in the syringe"],
+ "answer": 0,
+ "explanation": "Background infusions raise the incidence of respiratory depression to 1.1–3.9%, and this man has further risk factors (age, OSA, respiratory disease), so a standard bolus-only regimen is safest. Boluses above 1 mg add risk, and adding an antiemetic to the syringe confers no benefit."
+},
+{"topic": "Risk factors",
+ "stem": "A 70-year-old man on morphine PCA after laparotomy is found very drowsy and difficult to rouse, with a respiratory rate of 9/min. The pump is functioning correctly and has no background infusion. His daughter says she has been pressing the button whenever he grimaces in his sleep.",
+ "lead": "Which is the most likely cause of his opioid toxicity?",
+ "options": ["Siphoning from a pump above heart level", "Accumulation from renal impairment", "Proxy pressing of the demand button", "Inherent toxicity of morphine compared with other opioids", "Programming error in the bolus dose"],
+ "answer": 2,
+ "explanation": "PCA is safe because a sedated patient stops pressing; proxy pressing by relatives bypasses this feedback and is a recognised risk factor, which is why only the patient should press the button. The pump is working correctly, and choice of opioid does not affect side-effects."
+}
+]

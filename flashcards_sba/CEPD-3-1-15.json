@@ -1,0 +1,30 @@
+[
+{"topic": "Fick principle",
+ "stem": "A ventilated ICU patient has an oxygen consumption of 250 ml/min. Arterial oxygen content is 200 ml/l and mixed venous oxygen content, sampled from a pulmonary artery catheter, is 150 ml/l.",
+ "lead": "What is his cardiac output?",
+ "options": ["1.25 l/min", "2.5 l/min", "5.0 l/min", "7.5 l/min", "12.5 l/min"],
+ "answer": 2,
+ "explanation": "By the Fick principle, CO = VO2/(CaO2 − CvO2) = 250/(200 − 150) = 5 l/min. Dividing by the arterial content alone gives 1.25 l/min, and dividing by the venous content gives 1.67 l/min."
+},
+{"topic": "Lithium dilution",
+ "stem": "A 56-year-old woman with bipolar disorder controlled on lithium carbonate is admitted to ICU with septic shock. She has a radial arterial line and a central venous catheter, and the team wants calibrated cardiac output monitoring.",
+ "lead": "Which method of calibration is least appropriate for her?",
+ "options": ["Lithium dilution", "Transpulmonary thermodilution", "Pulmonary artery thermodilution", "Transoesophageal echocardiography", "Oesophageal Doppler"],
+ "answer": 0,
+ "explanation": "Lithium dilution (as used by LiDCO) injects a small lithium chloride bolus and measures it with an ion-selective electrode on the arterial line; background lithium from therapy makes it inaccurate, so it is avoided. Thermodilution and Doppler methods are unaffected."
+},
+{"topic": "Thermodilution (gold standard)",
+ "stem": "A patient with severe tricuspid regurgitation has a pulmonary artery catheter inserted after cardiac surgery. Thermodilution cardiac output readings vary widely and disagree with echocardiographic estimates.",
+ "lead": "Which is the most likely reason for the inaccurate readings?",
+ "options": ["Indicator recirculation", "Regurgitation distorting the thermodilution curve", "Use of room-temperature injectate", "Lithium interference", "Arterial waveform damping"],
+ "answer": 1,
+ "explanation": "Tricuspid or pulmonary regurgitation and intracardiac shunts are recognised sources of thermodilution error because the cold indicator does not pass once through the thermistor. Damping affects pulse contour methods, and recirculation is a problem of dye dilution rather than thermodilution."
+},
+{"topic": "Oesophageal Doppler",
+ "stem": "An oesophageal Doppler probe is placed in an anaesthetised patient. The signal is weak and the probe is angled so that the beam meets the descending aortic flow at much more than the assumed angle.",
+ "lead": "Why will the cardiac output reading be inaccurate?",
+ "options": ["The device measures only flow to the head and arms", "Aortic cross-section varies with the respiratory cycle", "Calibration with lithium has been omitted", "Thermistor drift in the probe", "Velocity calculation depends on the cosine of the beam angle"],
+ "answer": 4,
+ "explanation": "Velocity = c·Fd/(2F0 cosθ), so misalignment introduces large errors, particularly when the angle differs by more than about 20°. The descending aorta carries about 70% of cardiac output, which the device corrects for; it does not need lithium calibration."
+}
+]

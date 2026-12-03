@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Pharmacological",
+  "stem": "A 70-year-old man with metastatic lung cancer has severe pain that is not controlled by paracetamol and codeine. His eGFR is 22 ml/min/1.73 m².",
+  "lead": "Which strong opioid is most appropriate?",
+  "options": [
+   "Oral morphine",
+   "Oral codeine at higher doses",
+   "Oral diamorphine",
+   "Transdermal buprenorphine",
+   "Oral tramadol"
+  ],
+  "answer": 3,
+  "explanation": "ESMO guidance makes oral morphine first line for severe cancer pain, but if eGFR is below 30, fentanyl or buprenorphine is preferred because their metabolites do not accumulate in renal impairment. Codeine and tramadol are weak opioids and are not suitable for severe pain."
+ },
+ {
+  "topic": "Pharmacological",
+  "stem": "A 64-year-old woman with breast cancer has severe, localised pain over a lytic metastasis in the T10 vertebral body. There is no neurological deficit or spinal instability. Her pain is only partly controlled on modified-release morphine.",
+  "lead": "What is the most appropriate next step to treat the bone pain?",
+  "options": [
+   "Increase the morphine dose by 50%",
+   "Single 8 Gy fraction of radiotherapy",
+   "Thoracic epidural infusion",
+   "Pregabalin titrated to maximum dose",
+   "Referral for spinal cord stimulation"
+  ],
+  "answer": 1,
+  "explanation": "A single 8 Gy fraction of radiotherapy is effective for painful bone metastases, and denosumab is another option. Cancer-induced bone pain is driven by osteoclast activity, so treating the cause works better than simply escalating opioids. Spinal cord stimulation has limited evidence in cancer."
+ },
+ {
+  "topic": "Systemic therapy",
+  "stem": "Four months after paclitaxel chemotherapy for ovarian cancer, a 55-year-old woman has burning pain and numbness in both feet and hands in a glove-and-stocking pattern. Paracetamol and codeine have not helped.",
+  "lead": "Which drug has the best evidence for her pain?",
+  "options": [
+   "Oral morphine",
+   "Ibuprofen",
+   "Prednisolone",
+   "Oral tramadol",
+   "Duloxetine"
+  ],
+  "answer": 4,
+  "explanation": "This is chemotherapy-induced peripheral neuropathy, a recognised effect of taxanes. Duloxetine has the best evidence for it, and topical menthol, capsaicin or lidocaine are other options. Neuropathic pain needs adjuvants rather than opioid escalation or anti-inflammatory drugs."
+ },
+ {
+  "topic": "Neuromodulation",
+  "stem": "A 60-year-old man with pelvic cancer pain is well controlled on oral morphine 300 mg/day but has intolerable sedation. An intrathecal drug delivery system is to be implanted, starting with intrathecal morphine.",
+  "lead": "Using an oral-to-intrathecal conversion of 300:1, what is the equivalent intrathecal morphine dose per day?",
+  "options": [
+   "0.1 mg",
+   "1 mg",
+   "3 mg",
+   "10 mg",
+   "30 mg"
+  ],
+  "answer": 1,
+  "explanation": "Using the 300:1 ratio, 300 mg ÷ 300 = 1 mg intrathecal morphine per day. 3 mg, 10 mg and 30 mg come from applying too small a conversion ratio, and 0.1 mg is a misplaced decimal point. Patients with refractory pain should be referred early for intrathecal options."
+ }
+]

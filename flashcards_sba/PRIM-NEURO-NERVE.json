@@ -1,0 +1,44 @@
+[
+  {
+    "topic": "Conduction",
+    "stem": "A myelinated Aα motor fibre has a diameter of 15 µm. Assume the conduction velocity of myelinated fibres is proportional to their diameter.",
+    "lead": "What is its approximate conduction velocity?",
+    "options": [
+      "15 m/s",
+      "30 m/s",
+      "60 m/s",
+      "90 m/s",
+      "150 m/s"
+    ],
+    "answer": 3,
+    "explanation": "For myelinated fibres, velocity ≈ 6 × diameter in µm, giving 6 × 15 = 90 m/s, a consequence of saltatory conduction between nodes of Ranvier. Equating velocity with diameter gives 15 m/s; multiplying by 10 gives 150 m/s."
+  },
+  {
+    "topic": "Conduction",
+    "stem": "A patient receives a lumbar epidural with a dilute local anaesthetic. Shortly afterwards there is vasodilatation and loss of pinprick sensation in the lower limbs, while motor power and light touch are preserved.",
+    "lead": "Which fibre properties best explain this pattern of block?",
+    "options": [
+      "Small myelinated B and Aδ fibres are blocked first",
+      "Aα motor fibres are blocked first because they conduct fastest",
+      "All fibres are blocked simultaneously but motor recovery is faster",
+      "Unmyelinated C fibres are the most resistant to local anaesthetic",
+      "Large myelinated fibres are blocked first because they have more sodium channels"
+    ],
+    "answer": 0,
+    "explanation": "Small myelinated fibres (B preganglionic sympathetic and Aδ fast pain) are most sensitive to local anaesthetic, explaining early sympathetic block and loss of pinprick; large Aα motor and Aβ touch fibres are blocked later. Fibre classification explains the order of block."
+  },
+  {
+    "topic": "Resting membrane potential",
+    "stem": "A patient with acute kidney injury has a plasma potassium of 7.5 mmol/L and develops profound muscle weakness and reduced cardiac excitability.",
+    "lead": "Which mechanism best explains the reduced excitability?",
+    "options": [
+      "Blockade of GABA-A chloride channels",
+      "Depolarisation of the resting membrane inactivates voltage-gated Na⁺ channels",
+      "Increased Na⁺/K⁺-ATPase activity makes the membrane more negative",
+      "Increased acetylcholine release at the neuromuscular junction",
+      "Hyperpolarisation moves the membrane further from threshold"
+    ],
+    "answer": 1,
+    "explanation": "The resting potential is set mainly by K⁺ permeability; raising extracellular K⁺ reduces the gradient and depolarises the membrane, which inactivates voltage-gated Na⁺ channels so fewer are available to generate an action potential. Hyperpolarisation would occur with hypokalaemia, not hyperkalaemia."
+  }
+]

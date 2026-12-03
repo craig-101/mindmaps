@@ -1,0 +1,20 @@
+[
+{"topic": "Relatives",
+ "stem": "An 82-year-old man with widespread metastatic cancer is deteriorating on the ward and is judged to be dying. He lacks capacity, has made no advance decision and has appointed no legal proxy. His daughter insists that 'everything must be done', including CPR if his heart stops. The team agree CPR would not restart his heart in any meaningful way.",
+ "lead": "What is the most appropriate course of action?",
+ "options": ["Record that CPR will be given because the family requests it", "Ask the daughter to make the final CPR decision", "Defer any decision until he regains capacity", "Offer CPR as one of the treatment options to the family", "Make a DNAR decision and explain the reasons to the daughter"],
+ "answer": 4,
+ "explanation": "When CPR would be physiologically futile the doctor makes the decision, and there is no duty to provide futile treatment. Relatives should be informed and asked about the patient's wishes, but they have no legal power to decide and should not be burdened with the decision; futile CPR should not be offered as an option. He is dying, so waiting for capacity to return is not realistic."},
+{"topic": "Advance statements",
+ "stem": "A 70-year-old woman with severe COPD made a written advance refusal of CPR while competent, clearly stating that she did not want resuscitation if her heart stopped. The document is valid and was written for exactly this situation. She is now admitted unconscious and has a cardiac arrest on the ward; her son asks for CPR.",
+ "lead": "What is the most appropriate action?",
+ "options": ["Do not attempt CPR, in line with her advance refusal", "Start CPR because her son requests it", "Start CPR because her wishes in an emergency are unknown", "Start CPR and seek a second opinion afterwards", "Start CPR and stop if the son agrees"],
+ "answer": 0,
+ "explanation": "A valid advance refusal made when competent, clear and relevant to the situation is legally binding, so CPR should not be attempted. Relatives cannot override it, and the presumption in favour of CPR applies only when the patient's wishes are unknown."},
+{"topic": "Anaesthetic cases",
+ "stem": "A 78-year-old woman with a DNAR order recorded for her current admission is listed for fixation of a fractured neck of femur. She has capacity. The anaesthetist notes that the anaesthetic itself may cause hypotension or arrhythmias that are readily reversible.",
+ "lead": "What is the most appropriate step before surgery?",
+ "options": ["Suspend the DNAR order automatically for the duration of surgery", "Proceed and follow the DNAR order exactly as written", "Cancel surgery because a DNAR order is in place", "Discuss with her the scope of the order and agree the response to an intraoperative arrest", "Ask her family to decide how an intraoperative arrest should be managed"],
+ "answer": 3,
+ "explanation": "Before theatre the scope of an existing DNAR order or advance directive should be clarified with the patient, the response to an intraoperative arrest agreed, and the discussion documented. Automatic suspension or rigid application both ignore her wishes, and with capacity the decision is hers, not her family's."}
+]

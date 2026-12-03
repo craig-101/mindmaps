@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Day surgery",
+  "stem": "A 45-year-old man with a BMI of 44 kg/m² is listed for day-case laparoscopic cholecystectomy. He snores loudly, his partner has noticed pauses in his breathing, and his STOP-BANG score is 6. He has never had a sleep study. Resting SpO2 is 96%.",
+  "lead": "What is the most appropriate plan?",
+  "options": [
+   "Proceed as a day case with regional analgesia",
+   "Proceed as a day case and avoid opioids",
+   "Proceed as a day case and admit only if desaturation occurs",
+   "Cancel surgery permanently because of his BMI",
+   "Postpone until suspected OSA has been assessed and treated"
+  ],
+  "answer": 4,
+  "explanation": "Day surgery is usually appropriate if the BMI is below 50 and comorbidities are optimised, but should be avoided when OSA is untreated. His high STOP-BANG score suggests OSA, which should be assessed and CPAP started before surgery. His BMI alone is not a reason to cancel."
+ },
+ {
+  "topic": "Drug dosing",
+  "stem": "A 35-year-old woman with a BMI of 48 kg/m² needs an emergency laparotomy for bowel obstruction. A rapid sequence induction with suxamethonium is planned. Her total body weight is 130 kg, lean body weight 65 kg and ideal body weight 60 kg.",
+  "lead": "Which weight should be used to calculate the suxamethonium dose?",
+  "options": [
+   "Total body weight",
+   "Lean body weight",
+   "Ideal body weight",
+   "Adjusted body weight",
+   "The mean of lean and ideal body weight"
+  ],
+  "answer": 0,
+  "explanation": "Suxamethonium is dosed on total body weight, unlike most other anaesthetic drugs, which are dosed on lean body weight. Vasopressors are dosed on ideal body weight, and the minimum dose of atropine is based on lean body weight."
+ },
+ {
+  "topic": "Recovery & bariatric history",
+  "stem": "A 40-year-old woman who had a sleeve gastrectomy 2 years ago is listed for a 20-minute day-case knee arthroscopy under general anaesthesia. She is fasted and asymptomatic, and her BMI is now 31 kg/m².",
+  "lead": "What is the most appropriate airway plan?",
+  "options": [
+   "Second-generation supraglottic airway",
+   "Facemask with spontaneous ventilation",
+   "Tracheal intubation",
+   "Classic laryngeal mask airway",
+   "Supraglottic airway after inserting a nasogastric tube blindly"
+  ],
+  "answer": 2,
+  "explanation": "After a sleeve gastrectomy the patient should always be intubated because of the aspiration risk, even for short procedures. For gastric bands, a rapid sequence induction is used, the band is not deflated and blind nasogastric tube insertion is avoided."
+ },
+ {
+  "topic": "Ventilation",
+  "stem": "A man with a BMI of 52 kg/m² and obstructive sleep apnoea on home CPAP has finished a laparoscopic hernia repair under general anaesthesia with rocuronium. You are planning extubation.",
+  "lead": "Which extubation strategy is most appropriate?",
+  "options": [
+   "Deep extubation in the lateral position",
+   "Extubation supine after reversal judged clinically",
+   "Extubation awake and supine on FIO2 0.5",
+   "Extubation upright and fully awake, with confirmed full reversal and FeO2 of at least 0.9",
+   "Extubation to a nasopharyngeal airway while still sedated"
+  ],
+  "answer": 3,
+  "explanation": "Obese patients should be extubated upright and fully awake, with an end-tidal oxygen of at least 0.9 and neuromuscular block confirmed fully reversed with routine monitoring. Afterwards they should sit 30–45° head up with early CPAP. Deep or supine extubation increases the risk of airway obstruction and hypoxaemia."
+ }
+]

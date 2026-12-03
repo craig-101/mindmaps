@@ -1,0 +1,20 @@
+[
+{"topic": "Consent permits, doesn't mandate",
+ "stem": "A 58-year-old man on the organ donor register is in ICU after a catastrophic stroke, and treatment is to be withdrawn with a plan for donation after circulatory death. The retrieval team asks for a femoral arterial cannula to be placed before withdrawal to support organ perfusion.",
+ "lead": "Which principle should primarily guide the decision on this pre-death intervention?",
+ "options": ["His best interests, weighing harm against the strength of his wish", "His registration, which is legal consent to any pre-death procedure", "The dead donor rule, which forbids all pre-death interventions", "The family's wishes, which override his registration in law", "The retrieval team's judgement of what maximises organ yield"],
+ "answer": 0,
+ "explanation": "Registered consent permits donation but does not mandate it or amount to consent to pre-death steps; actions before death in controlled DCD are guided by Mental Capacity Act best interests, which can include altruism and are weighed against the strength of the wish. The dead donor rule governs organ removal after death, not all pre-death care."},
+{"topic": "Circulatory death",
+ "stem": "After withdrawal of life-sustaining treatment in a controlled DCD donor, circulatory arrest occurs. The family asks why the team must wait 5 minutes before confirming death and starting retrieval.",
+ "lead": "Which concept best justifies the 5-minute observation period?",
+ "options": ["Circulation cannot be restarted by any intervention after 5 minutes", "Brainstem death is complete within 5 minutes of arrest", "It establishes that circulation will not resume spontaneously (permanence)", "It allows organs to cool enough for retrieval", "UK law sets a separate standard for donors and non-donors"],
+ "answer": 2,
+ "explanation": "Death after circulatory arrest relies on permanence (circulation will not resume and will not be restarted), rather than strict irreversibility (it cannot be restarted). The UK uses the same criteria whether or not donation follows."},
+{"topic": "Normothermic regional perfusion",
+ "stem": "A UK transplant team plans abdominal normothermic regional perfusion after death has been confirmed in a DCD donor. A colleague is concerned this might violate the dead donor rule.",
+ "lead": "Which condition is essential for NRP to remain consistent with the determination of death?",
+ "options": ["Perfusion must begin before death is confirmed", "Perfusion must be hypothermic rather than normothermic", "The family must give separate written consent to NRP", "Cerebral circulation must remain excluded from the restored perfusion", "Only thoracic organs may be perfused"],
+ "answer": 3,
+ "explanation": "NRP restores abdominal circulation after death, but the cerebral circulation must stay excluded; otherwise restoring brain perfusion would contradict the basis on which death was declared. Starting before death would breach the standard dead donor rule."}
+]

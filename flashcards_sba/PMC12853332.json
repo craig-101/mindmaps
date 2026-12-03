@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diagnosis",
+  "stem": "A 70-year-old man had CABG 36 h ago. His preoperative creatinine was 100 µmol/L and is now 160 µmol/L. Urine output has averaged 0.4 ml/kg/h over the last 8 h; he has not received diuretics.",
+  "lead": "Which KDIGO stage of acute kidney injury does he meet?",
+  "options": [
+   "No AKI",
+   "Stage 1",
+   "Stage 2",
+   "Stage 3",
+   "Stage 3 requiring renal replacement therapy"
+  ],
+  "answer": 1,
+  "explanation": "A creatinine rise from 100 to 160 µmol/L is a rise of 60 µmol/L (×1.6), which meets stage 1 (rise ≥26.5 µmol/L in 48 h or ×1.5 within 7 days) but not stage 2 (×2–2.9). Urine output <0.5 ml/kg/h for 8 h also fits stage 1 (6–12 h); stage 2 needs >12 h. Creatinine rises late, so the true injury may be greater."
+ },
+ {
+  "topic": "KDIGO bundle",
+  "stem": "A 68-year-old woman with diabetes and CKD stage 3 has just had aortic valve replacement with a 140-min bypass time. NephroCheck is positive on arrival in ICU. Her regular medicines include ramipril, and the team is considering gentamicin for a suspected line infection.",
+  "lead": "Which management plan best reflects the KDIGO bundle?",
+  "options": [
+   "Restart ramipril, give gentamicin, accept a lower MAP",
+   "Give furosemide to maintain urine output and restart ramipril",
+   "Give sodium bicarbonate and high-dose steroids",
+   "Withhold ramipril for 48 h, avoid gentamicin, optimise volume with MAP ≥65 mmHg",
+   "Relax glucose control and arrange contrast CT to look for a line source"
+  ],
+  "answer": 3,
+  "explanation": "The KDIGO bundle for high-risk patients includes stopping ACE inhibitors/ARBs for the first 48 h, avoiding nephrotoxins such as aminoglycosides, NSAIDs and contrast, optimising volume and MAP ≥65 mmHg with monitoring, close creatinine and urine output monitoring, and glucose 6.1–8.3 mmol/L. Furosemide, steroids and bicarbonate show no benefit for prevention."
+ },
+ {
+  "topic": "Pathophysiology",
+  "stem": "During cardiopulmonary bypass for a valve repair, a patient is haemodiluted to a haemoglobin of 70 g/L with a MAP of 55 mmHg and non-pulsatile flow. Postoperatively he develops AKI.",
+  "lead": "Which mechanism best explains why the renal medulla is especially vulnerable in this setting?",
+  "options": [
+   "Medullary PO₂ is normally much lower than cortical PO₂",
+   "Medullary blood flow is higher than cortical blood flow",
+   "The medulla is protected by preserved autoregulation at low MAP",
+   "Angiotensin II increases medullary oxygen delivery",
+   "Haemodilution increases oxygen content in the vasa recta"
+  ],
+  "answer": 0,
+  "explanation": "Medullary PO₂ is normally only 10–30 mmHg compared with about 50 mmHg in the cortex, so haemodilution and oxygen shunting easily tip it into hypoxia. Autoregulation is lost below a MAP of about 80 mmHg, so it does not protect the kidney here. Angiotensin II reduces cortical oxygenation rather than improving it."
+ },
+ {
+  "topic": "Prevention – perfusion",
+  "stem": "A cardiac surgical unit is reviewing its strategy to reduce cardiac surgery-associated AKI. Proposals include a higher intraoperative MAP target, furosemide infusions, amino acid infusion, routine steroids and vitamin C.",
+  "lead": "Which intervention has the best trial evidence for reducing AKI?",
+  "options": [
+   "Higher MAP target during bypass",
+   "Intraoperative furosemide infusion",
+   "Routine perioperative steroids",
+   "High-dose vitamin C",
+   "Intravenous amino acid infusion"
+  ],
+  "answer": 4,
+  "explanation": "A large trial showed that amino acid infusion reduced AKI (26.9% vs 31.7%). Higher MAP targets showed no benefit, and furosemide, steroids, bicarbonate and vitamin C have also shown no benefit. Off-pump surgery and avoiding rapid rewarming are other measures associated with less AKI."
+ }
+]

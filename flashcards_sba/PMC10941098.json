@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "McGaghie translational framework",
+  "stem": "A hospital introduced simulation training for central venous catheter insertion. An audit afterwards shows that catheter-related bloodstream infections on its ICUs fell substantially.",
+  "lead": "At which level of the McGaghie translational framework is this outcome?",
+  "options": [
+   "T0",
+   "T1",
+   "T2",
+   "T3",
+   "T4"
+  ],
+  "answer": 3,
+  "explanation": "T3 outcomes are changes in patient outcomes, such as the 58% fall in CVC-related bloodstream infections. T1 is change in the simulation lab (knowledge and skills), and T2 is change in clinical behaviour or care. Programmes should be judged by T2 and T3 outcomes, not by satisfaction."
+ },
+ {
+  "topic": "Crisis resource management",
+  "stem": "During a simulated anaphylaxis, an anaesthetist says aloud, 'Someone get some adrenaline.' Nobody moves to get it. In the debrief, the team discusses how this should have been handled.",
+  "lead": "Which crisis resource management principle best corrects this?",
+  "options": [
+   "Directed closed-loop communication to a named person",
+   "Calling for help early",
+   "Avoiding fixation error",
+   "Anticipating and planning",
+   "Using a cognitive aid"
+  ],
+  "answer": 0,
+  "explanation": "'Thin air' statements addressed to nobody in particular often go unactioned. Directed, closed-loop communication assigns the task to a named person, who confirms it and reports back when it is done. The other principles are valid parts of CRM but do not address this failure."
+ },
+ {
+  "topic": "Systems improvement",
+  "stem": "A hospital is about to open a new hybrid theatre for intraoperative radiotherapy, with new equipment and a new protocol. The governance lead wants to identify safety problems before the first patient.",
+  "lead": "Which approach is most appropriate?",
+  "options": [
+   "Classroom teaching on the new protocol",
+   "Part-task training on the new equipment",
+   "In situ simulation in the new theatre with the real team",
+   "Screen-based simulation of vital-sign changes",
+   "Auditing incidents during the first 3 months"
+  ],
+  "answer": 2,
+  "explanation": "In situ simulation in the real environment with the real team finds latent safety threats before harm occurs. In the intraoperative radiotherapy example, 20 threats were fixed before go-live. Classroom or part-task training cannot reveal system problems, and incident audit detects them only after patients have been exposed."
+ }
+]

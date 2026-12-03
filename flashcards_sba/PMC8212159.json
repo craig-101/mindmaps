@@ -1,0 +1,20 @@
+[
+{"topic": "Gas embolism management",
+ "stem": "During operative hysteroscopic resection of a submucous fibroid under general anaesthesia, the end-tidal CO₂ suddenly falls from 4.8 to 2.1 kPa. Blood pressure drops to 70/40 mmHg and SpO₂ falls to 88%.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Give a fluid bolus and continue the procedure", "Stop surgery, disconnect the distension medium, occlude the cervix and give FiO₂ 1.0", "Place the patient in steeper Trendelenburg", "Check the sodium and give hypertonic saline", "Start nitrous oxide to deepen anaesthesia"],
+ "answer": 1,
+ "explanation": "A sudden fall in ETCO₂ with hypotension and hypoxia suggests venous gas embolism, the leading cause of death in hysteroscopy. Stop, lie supine, disconnect the media, occlude the cervix, give FiO₂ 1.0 and support MAP. Steep Trendelenburg and nitrous oxide make gas embolism worse."},
+{"topic": "Fluid absorption",
+ "stem": "During a long hysteroscopic endometrial resection using 0.9% saline as distension medium, the fluid deficit reaches 1,600 ml. The patient is stable.",
+ "lead": "What is the most appropriate action?",
+ "options": ["Continue until the deficit reaches 2,500 ml", "Switch to glycine 1.5% to reduce absorption", "Give furosemide and continue surgery", "Increase the distension pressure to improve the view", "Stop the procedure, as the alert threshold has been passed"],
+ "answer": 4,
+ "explanation": "With saline the alert-and-stop threshold is 1,500 ml (750 ml for glycine 1.5%). A deficit over 2,500 ml means isotonic overload, so surgery should not continue to that point. Glycine is hypotonic and carries a lower threshold and the risk of hyponatraemia."},
+{"topic": "Perforation",
+ "stem": "During operative hysteroscopy the surgeon suddenly loses the view and the fluid deficit rises sharply. Bowel is seen through the hysteroscope.",
+ "lead": "What is the most likely diagnosis?",
+ "options": ["Uterine perforation", "Venous gas embolism", "Glycine toxicity", "Electrosurgical burn", "Cervical laceration"],
+ "answer": 0,
+ "explanation": "An instrument passing beyond the fundus with loss of view, bowel or omentum visible and a sudden rise in fluid deficit indicates uterine perforation. The procedure should stop, haemodynamics be assessed, and laparotomy considered if internal bleeding is suspected."}
+]

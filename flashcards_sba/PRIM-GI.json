@@ -1,0 +1,20 @@
+[
+{"topic": "Lower oesophageal sphincter",
+ "stem": "A 30-year-old man with a full stomach needs emergency surgery and a rapid sequence induction with suxamethonium is planned. A trainee is concerned that fasciculations will raise intragastric pressure and cause regurgitation.",
+ "lead": "What is the net effect of suxamethonium on the barrier to reflux?",
+ "options": ["Barrier pressure rises because LOS tone increases more than gastric pressure", "Barrier pressure falls because gastric pressure rises more than LOS tone", "Barrier pressure is unchanged because both pressures fall", "Barrier pressure falls because LOS tone is reduced", "Barrier pressure is unchanged because suxamethonium has no gastric effect"],
+ "answer": 0,
+ "explanation": "Barrier pressure equals LOS pressure minus gastric pressure; suxamethonium raises LOS pressure by more than it raises gastric pressure, so barrier pressure increases. Drugs such as opioids, atropine, propofol and volatiles reduce LOS tone and lower the barrier."},
+{"topic": "PONV risk (Apfel)",
+ "stem": "A 40-year-old man who has never smoked is having a laparoscopic hernia repair. He vomited for a day after a previous anaesthetic, and morphine is planned for postoperative analgesia.",
+ "lead": "What is his simplified Apfel risk score?",
+ "options": ["0", "1", "2", "3", "4"],
+ "answer": 3,
+ "explanation": "The four Apfel factors are female sex, non-smoking, history of PONV or motion sickness, and postoperative opioids. He scores for non-smoking, previous PONV and planned opioids, giving 3; he does not score for sex."},
+{"topic": "Inputs",
+ "stem": "A 55-year-old woman has severe nausea and vomiting with marked vertigo that worsens whenever her head moves after middle ear surgery. Ondansetron has had little effect.",
+ "lead": "Which antiemetic acts most directly on the pathway driving her symptoms?",
+ "options": ["Droperidol", "Aprepitant", "Cyclizine", "Metoclopramide", "Granisetron"],
+ "answer": 2,
+ "explanation": "Vestibular input to the vomiting centre is mediated by H₁ and muscarinic receptors, so cyclizine (H₁ antagonist) is most appropriate. Droperidol and metoclopramide are D₂ antagonists acting at the chemoreceptor trigger zone, and granisetron is a 5-HT₃ antagonist like ondansetron."}
+]

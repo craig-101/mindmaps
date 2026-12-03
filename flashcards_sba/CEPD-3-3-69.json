@@ -1,0 +1,20 @@
+[
+{"topic": "Surgery & anaesthesia",
+ "stem": "A 68-year-old man has an uneventful first night after a laparotomy, receiving a morphine PCA. On the third post-operative night, nursing staff record repeated episodes of desaturation to 84% while he is asleep, with vivid dreams on waking.",
+ "lead": "Which mechanism best explains the timing of these episodes?",
+ "options": ["Accumulation of morphine metabolites", "Rebound of REM sleep after its suppression", "Excess slow wave sleep from sleep debt", "Loss of circadian entrainment by light", "Rising cortisol in the early morning"],
+ "answer": 1,
+ "explanation": "Surgery, opioids and the stress response abolish slow wave and REM sleep on the first night, followed by REM rebound on nights 2–5. REM sleep causes irregular breathing and intercostal atonia, so episodic hypoxaemia is worst then. Slow wave sleep is not the phase in which hypoxaemia is worst."},
+{"topic": "Stage 1 & 2",
+ "stem": "A sleep laboratory recording in a healthy adult shows an EEG with sleep spindles at 12–15 Hz and intermittent K-complexes. This stage accounts for the largest proportion of total sleep time across the night.",
+ "lead": "Which sleep stage is being recorded?",
+ "options": ["Stage 1 NREM sleep", "Stage 3 NREM sleep", "Stage 4 NREM sleep", "Stage 2 NREM sleep", "REM sleep"],
+ "answer": 3,
+ "explanation": "Stage 2 NREM sleep is characterised by spindles at 12–15 Hz and K-complexes and makes up about 50% of total sleep. Stage 1 shows theta activity at 3–7 Hz, stages 3–4 show high-amplitude delta waves, and REM sleep shows a low-voltage saw-tooth pattern."},
+{"topic": "Respiration",
+ "stem": "A patient with chronic lung disease is noted on overnight oximetry to have the most profound falls in oxygen saturation during periods of rapid eye movement, low-voltage EEG activity and loss of postural muscle tone.",
+ "lead": "Which mechanism best explains why hypoxaemia is worst in this sleep phase?",
+ "options": ["Atonia of the intercostal and accessory muscles with reliance on the diaphragm", "Halving of upper airway resistance", "A 10% rise in metabolic rate", "Parasympathetic fall in cardiac output", "Increased hypoxic ventilatory drive"],
+ "answer": 0,
+ "explanation": "In REM sleep there is generalised atonia sparing only the diaphragm, so intercostal and accessory muscle support is lost and breathing becomes irregular. Upper airway resistance rises rather than falls in sleep, metabolic rate falls, and hypoxic and hypercarbic drives are reduced."}
+]

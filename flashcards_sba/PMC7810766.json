@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Drug choices",
+  "stem": "A 28-year-old woman with known acute intermittent porphyria, currently latent, needs an appendicectomy under general anaesthesia.",
+  "lead": "Which induction agent is most appropriate?",
+  "options": [
+   "Propofol",
+   "Thiopental",
+   "Etomidate",
+   "Ketamine",
+   "Methohexital"
+  ],
+  "answer": 0,
+  "explanation": "Propofol, volatiles, opioids and neuromuscular blockers are considered safe in acute porphyria. Thiopental and etomidate are unsafe, and ketamine should be avoided. Barbiturates such as methohexital share thiopental's risk."
+ },
+ {
+  "topic": "Diagnosis",
+  "stem": "A 25-year-old woman develops severe abdominal pain, vomiting, tachycardia and hypertension 2 days after surgery. Her sodium is 128 mmol/L. Acute porphyria is suspected.",
+  "lead": "Which is the most appropriate first investigation?",
+  "options": [
+   "Faecal porphyrins",
+   "Random urine porphobilinogen, protected from light",
+   "Genetic testing for HMBS variants",
+   "Plasma porphyrin fluorescence scan alone",
+   "24-hour urine collection after symptoms resolve"
+  ],
+  "answer": 1,
+  "explanation": "A random urine PBG, protected from light and sent while symptoms are present, is the key test; a normal PBG during symptoms excludes an acute attack. Plasma and faecal porphyrins are used to type the disease rather than diagnose the attack, and testing after symptoms resolve can miss HCP and VP."
+ },
+ {
+  "topic": "Haem arginate",
+  "stem": "A 90 kg woman with a confirmed acute porphyria attack develops progressive proximal limb weakness and a sodium of 124 mmol/L despite supportive care. Haem arginate is to be started.",
+  "lead": "What is the correct daily dose?",
+  "options": [
+   "90 mg",
+   "180 mg",
+   "250 mg",
+   "270 mg",
+   "360 mg"
+  ],
+  "answer": 2,
+  "explanation": "Haem arginate is 3 mg/kg daily for 4 days to a maximum of 250 mg; 3 × 90 = 270 mg, so the cap of 250 mg applies. 270 mg ignores the maximum. It is given over 30–40 minutes into a large vein through an inline filter, then flushed, because of the thrombophlebitis risk."
+ },
+ {
+  "topic": "Supportive treatment",
+  "stem": "A patient with an acute porphyria attack is vomiting and unable to eat. Sodium is 129 mmol/L. The trainee prescribes 3 L of 5% glucose per day to provide carbohydrate.",
+  "lead": "What is the most appropriate modification?",
+  "options": [
+   "Continue 5% glucose; carbohydrate is the priority",
+   "Stop all carbohydrate to prevent haem induction",
+   "Use glucose-saline rather than 5% glucose alone",
+   "Switch to Hartmann's solution without glucose",
+   "Restrict fluids to 500 ml/day"
+  ],
+  "answer": 2,
+  "explanation": "Carbohydrate helps suppress ALAS1 induction, but 5% glucose alone worsens hyponatraemia, which occurs in up to 40% of attacks. Glucose-saline provides both carbohydrate and sodium. Withholding carbohydrate removes a key treatment."
+ }
+]

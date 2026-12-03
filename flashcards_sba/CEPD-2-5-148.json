@@ -1,0 +1,30 @@
+[
+{"topic": "Invasive methods",
+ "stem": "A 58-year-old man on day 8 of mechanical ventilation after a road traffic collision develops fever, purulent secretions and a new infiltrate on chest X-ray. Several respiratory samples are sent.",
+ "lead": "Which result best supports a diagnosis of ventilator-associated pneumonia?",
+ "options": ["Non-quantitative tracheal aspirate growing Pseudomonas", "Quantitative tracheal aspirate of 10⁴ CFU/ml", "Protected specimen brush of 10² CFU/ml", "Negative blood cultures", "Bronchoalveolar lavage of 5 × 10⁴ CFU/ml"],
+ "answer": 4,
+ "explanation": "A BAL culture ≥ 10⁴ CFU/ml supports VAP (sensitivity about 86%, specificity 87%). Non-quantitative aspirates have a specificity of only 19%, quantitative aspirates need ≥ 10⁶ CFU/ml, a PSB needs ≥ 10³ CFU/ml, and blood cultures have low yield."
+},
+{"topic": "Prevent aspiration",
+ "stem": "A 67-year-old woman is ventilated on ICU after a stroke with a GCS of 7. She has a nasogastric tube and is receiving enteral feed. On the ward round she is noted to be lying flat.",
+ "lead": "Which single intervention most directly reduces her risk of ventilator-associated pneumonia?",
+ "options": ["Stopping enteral feeding", "Routine chest physiotherapy", "Nursing her semi-recumbent at 30–45°", "Changing to a nasotracheal tube", "Switching to an H2-receptor antagonist"],
+ "answer": 2,
+ "explanation": "Supine positioning with an NG tube is a major risk factor; semi-recumbent positioning reduces aspiration of infected secretions. Enteral feeding benefits outweigh its risk, chest physiotherapy has little evidence, and nasal tubes cause sinusitis that seeds the lung."
+},
+{"topic": "Antibiotics",
+ "stem": "A 45-year-old man on day 10 of ventilation for pancreatitis has new fever, rising white cell count, purulent secretions and worsening oxygenation. You suspect ventilator-associated pneumonia.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Take lower respiratory samples, then start broad-spectrum high-dose antibiotics", "Await culture results before starting antibiotics", "Start narrow-spectrum Gram-positive cover", "Start antibiotics with added anaerobic cover without sampling", "Begin selective digestive decontamination"],
+ "answer": 0,
+ "explanation": "Early, appropriate antibiotic therapy is key: obtain cultures first, then give empirical broad-spectrum high-dose therapy guided by local resistance, and rationalise when results return. Delaying treatment worsens outcome, VAP is mostly aerobic Gram-negative so narrow Gram-positive cover is inadequate, and anaerobic cover is rarely needed."
+},
+{"topic": "Pathogenesis",
+ "stem": "An ICU is reviewing its stress ulcer prophylaxis policy for ventilated patients. Some data suggest that sucralfate is associated with less ventilator-associated pneumonia than H2-receptor antagonists.",
+ "lead": "Which mechanism best explains this difference?",
+ "options": ["Sucralfate has direct antibacterial activity in the lung", "H2-receptor antagonists impair cough", "H2-receptor antagonists increase salivary fibronectin", "Raised gastric pH allows the stomach to become a bacterial reservoir", "Sucralfate reduces biofilm on the tracheal tube"],
+ "answer": 3,
+ "explanation": "Raising gastric pH allows Gram-negative colonisation of the stomach, which then acts as a reservoir for aspiration past the cuff. Sucralfate does not raise gastric pH to the same extent; loss of salivary fibronectin, not an increase, promotes oropharyngeal colonisation."
+}
+]

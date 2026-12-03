@@ -1,0 +1,20 @@
+[
+{"topic": "Ischaemic mechanisms",
+ "stem": "A 74-year-old man with hypertension and chronic kidney disease has emergency laparotomy. He has 40 minutes of intraoperative hypotension, with systolic pressure about 80 mmHg, and a heart rate of 115 beats/min. On day 2 his hs-troponin T is 65 ng/L. He has no chest pain, and his ECG shows non-specific ST depression.",
+ "lead": "Which mechanism most likely explains the troponin rise?",
+ "options": ["Plaque rupture with coronary thrombus", "Coronary vasospasm induced by vasopressors", "Supply–demand imbalance (type 2 ischaemia)", "Spontaneous coronary artery dissection", "Coronary embolism from the left atrium"],
+ "answer": 2,
+ "explanation": "Over 70% of perioperative MI is type 2, caused by supply–demand imbalance from hypotension, hypoxia, tachycardia and anaemia. Thrombus at a culprit lesion is found in only 13% of perioperative cases, compared with 67% in non-operative MI. Most perioperative myocardial injury is silent because analgesia masks symptoms."},
+{"topic": "Treatment",
+ "stem": "A 68-year-old woman has myocardial injury after non-cardiac surgery, with an isolated troponin rise and no symptoms or ischaemic ECG changes. She has no bleeding concerns and meets trial-type inclusion criteria. The team asks whether any drug therapy is supported by randomised evidence.",
+ "lead": "Which treatment has been shown to reduce major vascular complications in this setting?",
+ "options": ["Starting a beta-blocker acutely", "Dabigatran 110 mg twice daily", "Aspirin, as in POISE-2", "Urgent coronary angiography and PCI", "Stopping her ACE inhibitor"],
+ "answer": 1,
+ "explanation": "In MANAGE, dabigatran 110 mg twice daily reduced major vascular complications by 28%, mainly through fewer strokes and VTE, but the trial had strict exclusions. Acute beta-blockade is harmful. POISE-2 aspirin did not reduce MI. Angiography is reserved for very high-risk patients or confirmed MI, and SPACE found that stopping ACE inhibitors made no difference."},
+{"topic": "Definitions",
+ "stem": "A 72-year-old man has hs-troponin T measured before and after major vascular surgery. His preoperative value is 12 ng/L, and on day 2 it is 30 ng/L. He has no symptoms and his ECG is unchanged.",
+ "lead": "Which statement best describes this result under the BASEL-PMI definition?",
+ "options": ["Not PMI, because there is no ischaemic symptom or ECG change", "Not PMI, because the rise is less than 20%", "PMI only if the rise occurs within 30 days", "Type 1 myocardial infarction", "PMI, because the absolute rise is ≥14 ng/L within 7 days"],
+ "answer": 4,
+ "explanation": "BASEL-PMI defines PMI as an absolute hs-TnT rise of ≥14 ng/L within 7 days, from any cause. Here the rise is 18 ng/L. Ischaemic evidence is needed for myocardial infarction under the 4th Universal Definition, but not for PMI. The rise here is 150%, well above 20%. There is no evidence of a type 1 event."}
+]

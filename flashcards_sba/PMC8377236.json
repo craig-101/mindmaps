@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Induction & airway",
+  "stem": "A 1.5 kg preterm infant is having orotracheal intubation for laparotomy for necrotising enterocolitis.",
+  "lead": "What is the appropriate oral tube depth at the lips?",
+  "options": [
+   "6.0 cm",
+   "7.5 cm",
+   "9.0 cm",
+   "10.5 cm",
+   "12.0 cm"
+  ],
+  "answer": 1,
+  "explanation": "Oral tube depth ≈ 6 + weight (kg) cm, so 6 + 1.5 = 7.5 cm. 6.0 cm leaves out the weight term and 9.0 cm doubles it. Tube position should be rechecked after every repositioning, as small movements cause endobronchial intubation or extubation."
+ },
+ {
+  "topic": "Ventilation",
+  "stem": "A 26-week PMA infant on the NICU ventilator is transferred to theatre for PDA ligation. SpO₂ is 99% on FiO₂ 0.6 with a tidal volume of 9 ml/kg.",
+  "lead": "What is the most appropriate ventilation adjustment?",
+  "options": [
+   "Keep FiO₂ and tidal volume unchanged",
+   "Increase FiO₂ to 1.0 for safety",
+   "Hyperventilate to a low PaCO₂",
+   "Remove PEEP to improve venous return",
+   "Reduce FiO₂ to target SpO₂ 90–95% and reduce tidal volume to about 5 ml/kg"
+  ],
+  "answer": 4,
+  "explanation": "Targets are SpO₂ 90–95% to limit oxygen toxicity (BPD, ROP) and tidal volume about 5 ml/kg with PEEP 6–8, accepting normocapnia or mild hypercapnia. Hypocapnia and BP extremes increase IVH risk, and removing PEEP worsens airway closure."
+ },
+ {
+  "topic": "Apnoea & BPD",
+  "stem": "An ex-28-week infant now 40 weeks PMA is booked for a bilateral inguinal hernia repair. The parents ask whether he can go home the same day.",
+  "lead": "What is the most appropriate plan?",
+  "options": [
+   "Admit for postoperative apnoea monitoring",
+   "Day case if the anaesthetic is uneventful",
+   "Day case if a caudal block is used",
+   "Defer surgery until 70 weeks PMA",
+   "Day case with home apnoea alarm"
+  ],
+  "answer": 0,
+  "explanation": "Former preterm infants need postoperative apnoea monitoring up to 50–60 weeks PMA, so at 40 weeks he should be admitted. An awake spinal reduces apnoea but does not remove the need for monitoring, and delaying hernia repair for this long is not required."
+ },
+ {
+  "topic": "Cardiovascular",
+  "stem": "A 30-week PMA infant under GA becomes hypotensive after a bolus of fentanyl. Heart rate falls from 160 to 95 beats per minute. Ionised calcium is 0.9 mmol/L.",
+  "lead": "Which mechanism best explains the fall in cardiac output?",
+  "options": [
+   "Preterm myocardium increases stroke volume to compensate for bradycardia",
+   "Excess preload from the bolus",
+   "Increased SVR from fentanyl",
+   "Stroke volume is relatively fixed, so cardiac output depends on heart rate, worsened by low calcium",
+   "Closure of the ductus arteriosus"
+  ],
+  "answer": 3,
+  "explanation": "The preterm heart has a relatively fixed stroke volume, so cardiac output depends on heart rate, and the myocardium relies on extracellular calcium, so hypocalcaemia worsens contractility. Atropine 20 µg/kg blunts vagal responses. Fentanyl does not raise SVR."
+ }
+]

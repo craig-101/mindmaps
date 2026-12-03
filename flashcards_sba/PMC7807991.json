@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Fluids",
+  "stem": "A 20 kg child has a 30% TBSA scald. Resuscitation is calculated with the Parkland formula at 4 ml/kg per %TBSA, timed from the burn.",
+  "lead": "How much resuscitation fluid should be given in the first 8 hours, in addition to maintenance?",
+  "options": [
+   "600 ml",
+   "800 ml",
+   "1200 ml",
+   "1800 ml",
+   "2400 ml"
+  ],
+  "answer": 2,
+  "explanation": "Parkland: 4 × 20 × 30 = 2400 ml over 24 hours, half in the first 8 hours, giving 1200 ml. 2400 ml is the 24-hour total, 800 ml divides it into thirds, and 600 ml uses 2 ml/kg (modified Brooke) and then halves it. Maintenance fluid is added separately."
+ },
+ {
+  "topic": "Monitoring & blood loss",
+  "stem": "A 15 kg child is listed for excision and grafting of a 20% TBSA burn.",
+  "lead": "Approximately how much blood should be available?",
+  "options": [
+   "300 ml",
+   "600 ml",
+   "900 ml",
+   "1500 ml",
+   "3000 ml"
+  ],
+  "answer": 2,
+  "explanation": "Blood needed ≈ 3 × weight (kg) × % burn = 3 × 15 × 20 = 900 ml. 300 ml omits the multiplier of 3, and 3000 ml confuses the formula with a 10-fold error. Tourniquets, adrenaline-soaked swabs and clysis help reduce losses."
+ },
+ {
+  "topic": "Initial management",
+  "stem": "A 4-year-old is rescued from a house fire. He has facial burns, singed nasal hairs, a hoarse voice and soot in the mouth. Saturations are 97% on oxygen.",
+  "lead": "What is the most appropriate airway management?",
+  "options": [
+   "Observe in ED and intubate if stridor develops",
+   "Nebulised adrenaline and review in 4 hours",
+   "High-flow nasal oxygen and transfer to the ward",
+   "Early intubation by an experienced anaesthetist",
+   "Awake fibreoptic assessment at 48 hours"
+  ],
+  "answer": 3,
+  "explanation": "Airway oedema from inhalational injury progresses and peaks in the first 48 hours, so early intubation is recommended before it becomes impossible. Waiting for stridor or delaying assessment risks a lost airway. A videolaryngoscope and tracheostomy back-up should be ready."
+ },
+ {
+  "topic": "Airway & temperature",
+  "stem": "A 6-year-old with a 25% TBSA burn develops a temperature of 38.4°C 30 hours after injury. He is haemodynamically stable with good urine output and no other signs of sepsis.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Start broad-spectrum antibiotics",
+   "Start antibiotics covering Gram-negative organisms",
+   "Remove all lines and send tips for culture",
+   "Give prophylactic antifungals",
+   "Recognise likely post-burn pyrexia and monitor for infection"
+  ],
+  "answer": 4,
+  "explanation": "Post-burn pyrexia at 24–48 hours is often not infection, reflecting the hypermetabolic response. Antibiotics are given only for suspected infection. Wounds are colonised with Gram-positive organisms early and Gram-negative organisms at about a week, so colonisation alone is not a reason to treat."
+ }
+]

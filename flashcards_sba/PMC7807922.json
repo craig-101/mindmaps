@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Key thresholds",
+  "stem": "A 72-year-old man weighing 80 kg has CPET before open colorectal surgery. His anaerobic threshold is reported as an oxygen uptake of 0.8 L/min.",
+  "lead": "How should his anaerobic threshold be interpreted?",
+  "options": [
+   "1 ml/kg/min: the test is invalid",
+   "8 ml/kg/min: equivalent to 1 MET",
+   "10 ml/kg/min: below 10.2 ml/kg/min, indicating higher risk",
+   "16 ml/kg/min: low risk",
+   "64 ml/kg/min: excellent fitness"
+  ],
+  "answer": 2,
+  "explanation": "0.8 L/min is 800 ml/min; divided by 80 kg gives 10 ml/kg/min, just below the 10.2 ml/kg/min threshold associated with higher perioperative risk. 1 ml/kg/min and 64 ml/kg/min come from unit or arithmetic slips. 1 MET is 3.5 ml/kg/min."
+ },
+ {
+  "topic": "Maximal effort?",
+  "stem": "A 70-year-old woman stops a CPET after 6 minutes, saying her legs are tired. Her peak heart rate is 110 beats/min, the peak respiratory exchange ratio is 0.95, she reached 60% of predicted work, and there were no ECG changes or arrhythmias.",
+  "lead": "How should her VO2peak be interpreted?",
+  "options": [
+   "As a reliable measure of her maximal aerobic capacity",
+   "As evidence of ventilatory limitation",
+   "As evidence of myocardial ischaemia",
+   "As invalid because the anaerobic threshold cannot be measured in a submaximal test",
+   "As a submaximal test that probably underestimates her true VO2peak"
+  ],
+  "answer": 4,
+  "explanation": "A maximal test reaches over 80% of predicted work, over 80% of predicted maximum heart rate (220 − age = 150, so 120 beats/min) and RER above 1.15. She met none of these, so VO2peak underestimates her capacity. The anaerobic threshold is submaximal and may still be determinable. Nothing suggests ischaemia or ventilatory limitation."
+ },
+ {
+  "topic": "Oxygen pulse",
+  "stem": "During CPET, a 66-year-old man's oxygen pulse in panel 2 rises initially and then falls as work rate increases. The VO2–work rate slope flattens, there is 2 mm ST depression in lead V5, and his blood pressure falls after exercise.",
+  "lead": "What is the most likely cause of his exercise limitation?",
+  "options": [
+   "Myocardial ischaemia",
+   "Ventilatory limitation from COPD",
+   "Deconditioning",
+   "Poor effort",
+   "β-blocker-induced chronotropic incompetence"
+  ],
+  "answer": 0,
+  "explanation": "Oxygen pulse approximates stroke volume × arterial–venous O₂ difference; a flat or falling oxygen pulse with a falling VO2–work slope, ST depression and post-exercise hypotension indicates a cardiac, ischaemic limitation. Deconditioning gives a low but normally shaped response. β-blockers blunt heart rate rise but do not cause a falling oxygen pulse with ST changes."
+ },
+ {
+  "topic": "Ventilatory limitation",
+  "stem": "A 74-year-old man with COPD has an FEV₁ of 1.5 L. On CPET his peak minute ventilation is 58 L/min, his SpO₂ falls to 89% at peak exercise and he stops because of breathlessness.",
+  "lead": "What is the best interpretation of his ventilatory response?",
+  "options": [
+   "Normal breathing reserve; cardiac limitation",
+   "Breathing reserve exhausted; respiratory limitation",
+   "Peak VE is 39% of MVV; normal response",
+   "Hyperventilation from anxiety",
+   "MVV cannot be estimated without a separate test"
+  ],
+  "answer": 1,
+  "explanation": "MVV ≈ FEV₁ × 40 = 60 L/min, so a peak VE of 58 L/min is about 97% of MVV, far above the normal of under 80%; the breathing reserve is exhausted. Desaturation below 95% adds to the evidence of respiratory limitation. 39% arises from mistakenly dividing by FEV₁ × 100."
+ }
+]

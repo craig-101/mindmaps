@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Targets",
+  "stem": "A 72-year-old man with known COPD and previous episodes of hypercapnic respiratory failure is admitted with an infective exacerbation. He is drowsy but rousable, and an arterial blood gas on air shows a raised PaCO₂. The ward team plans to start controlled oxygen therapy.",
+  "lead": "What is the most appropriate SpO₂ target range?",
+  "options": [
+   "85–88%",
+   "88–92%",
+   "92–96%",
+   "94–98%",
+   "98–100%"
+  ],
+  "answer": 1,
+  "explanation": "Patients at risk of hypercapnic respiratory failure, such as known CO₂ retainers with COPD, should be targeted to SpO₂ 88–92%. The 94–98% range applies to most acutely ill patients without this risk, and liberal oxygen to near 100% risks worsening hypercapnia in some COPD patients."
+ },
+ {
+  "topic": "Fixed performance",
+  "stem": "A 60-year-old woman with pneumonia has a respiratory rate of 34 breaths/min and is breathing through a Hudson face mask at 6 L/min. Her SpO₂ fluctuates widely as her breathing pattern changes, and the team wants her inspired oxygen concentration to be known and constant so it can be titrated.",
+  "lead": "Which device best achieves this aim?",
+  "options": [
+   "Nasal cannulae at 4 L/min",
+   "Hudson face mask at 10 L/min",
+   "Non-rebreathe mask with reservoir at 15 L/min",
+   "Venturi mask with an appropriate colour-coded valve",
+   "Hudson face mask with added humidification"
+  ],
+  "answer": 3,
+  "explanation": "A Venturi mask entrains air at a fixed ratio so that total flow exceeds the patient's peak inspiratory flow (about 30 L/min), giving a fixed FiO₂. Nasal cannulae, Hudson masks and non-rebreathe masks are variable-performance devices whose FiO₂ falls unpredictably as the patient's inspiratory flow and minute ventilation rise."
+ },
+ {
+  "topic": "High-flow nasal oxygen",
+  "stem": "A 55-year-old man with acute hypoxaemic respiratory failure is changed from a face mask to high-flow nasal oxygen at 60 L/min, heated and humidified. Within an hour his respiratory rate falls and his PaCO₂ improves slightly, although FiO₂ has not been increased.",
+  "lead": "Which mechanism best explains the improvement in his ventilatory efficiency?",
+  "options": [
+   "Washout of anatomical dead space by the high gas flow",
+   "A large rise in PEEP recruiting collapsed alveoli",
+   "Air entrainment raising the delivered FiO₂",
+   "Increased dissolved oxygen in arterial blood",
+   "Reduced oxygen consumption from warmed gas"
+  ],
+  "answer": 0,
+  "explanation": "High-flow nasal oxygen washes out upper airway dead space, so more of each breath contributes to alveolar ventilation, improving CO₂ clearance and reducing work of breathing. It does produce some PEEP, but only about 1 cmH₂O per 10 L/min with the mouth closed, so a large PEEP effect is not the explanation; FiO₂ was unchanged."
+ },
+ {
+  "topic": "Apnoeic oxygenation",
+  "stem": "A 40-year-old woman is preoxygenated and anaesthetised for intubation with high-flow nasal oxygen left running during apnoea. Her airway remains patent with a jaw thrust. Her SpO₂ stays at 99% for several minutes while a difficult laryngoscopy is performed.",
+  "lead": "Which statement best describes gas exchange during this apnoeic period?",
+  "options": [
+   "CO₂ excretion matches O₂ uptake so arterial gases are stable",
+   "Oxygen diffuses in only because high flow produces tidal ventilation",
+   "PaCO₂ falls because dead space is washed out continuously",
+   "O₂ uptake falls to near zero once SpO₂ is maximal",
+   "O₂ uptake exceeds CO₂ excretion, drawing gas into the lungs, while PaCO₂ rises"
+  ],
+  "answer": 4,
+  "explanation": "During apnoea, oxygen uptake continues at about 250 ml/min while very little CO₂ is excreted into the alveoli, so there is a net flow of gas into the lungs from the airway, sustaining oxygenation. CO₂ is not cleared, so PaCO₂ still rises; oxygenation, not ventilation, is maintained."
+ }
+]

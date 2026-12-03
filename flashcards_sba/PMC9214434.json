@@ -1,0 +1,20 @@
+[
+{"topic": "DASI",
+ "stem": "A 70-year-old man is assessed before elective open aortic surgery. His Duke Activity Status Index (DASI) score is 34. The DASI formula estimates V̇O₂ peak as 0.43 × DASI + 9.6 ml/kg/min.",
+ "lead": "What METs value does the formula estimate?",
+ "options": ["4.2 METs", "5.0 METs", "6.9 METs", "9.7 METs", "24.2 METs"],
+ "answer": 2,
+ "explanation": "V̇O₂ peak = 0.43 × 34 + 9.6 = 24.2 ml/kg/min, and METs = 24.2 / 3.5 ≈ 6.9. Quoting 24.2 forgets to divide by 3.5. In practice, patients with a DASI of 34 achieved only about 5 METs on CPET, so the formula overestimates by about 2 METs and should not be used to estimate METs."},
+{"topic": "Why DASI still helps",
+ "stem": "A 66-year-old woman with diabetes and ischaemic heart disease is assessed before major abdominal surgery. Her DASI score is 28. She has no cardiac symptoms at rest.",
+ "lead": "What is the most appropriate interpretation?",
+ "options": ["Her DASI score indicates excellent functional capacity and no further assessment is needed", "Her DASI score should be converted to METs to decide if she reaches 4 METs", "DASI is unvalidated, so the score should be ignored", "Her score is below 34, which should prompt consideration of further cardiac assessment", "Surgery should be cancelled because DASI below 34 predicts death"],
+ "answer": 3,
+ "explanation": "DASI below 34 is the most evidence-based threshold and is associated with 30-day death or MI (OR 1.05 per point), so it should prompt consideration of further cardiac testing, combined with RCRI, biomarkers and surgical risk. The formula estimates METs inaccurately, and DASI discriminates too poorly to justify cancelling surgery alone."},
+{"topic": "Stair climbing",
+ "stem": "At preoperative assessment, a 72-year-old man says he cannot climb two flights of stairs. On further questioning, severe hip osteoarthritis stops him, not breathlessness or chest pain. He cycles on an exercise bike for 30 minutes daily.",
+ "lead": "What is the most appropriate interpretation of his stair-climbing history?",
+ "options": ["It is invalid as a measure of cardiorespiratory fitness and should be supplemented by another assessment", "It indicates functional capacity below 4 METs and high cardiac risk", "It reliably predicts postoperative cardiac complications", "It confirms V̇O₂ peak is below 11 ml/kg/min", "It means surgery should be deferred until hip replacement"],
+ "answer": 0,
+ "explanation": "Stair climbing is unsuitable when arthritis or back pain limits it, as the answer reflects joint disease rather than cardiorespiratory reserve. Even in suitable patients it has fair sensitivity but poor specificity and is not recommended alone as a screening tool. A structured tool such as DASI or objective testing is more informative."}
+]

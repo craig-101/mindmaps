@@ -1,0 +1,20 @@
+[
+{"topic": "Perlas grade (qualitative)",
+ "stem": "A woman in labour at 39 weeks needs urgent caesarean section under general anaesthesia. Her fasting history is uncertain. Gastric ultrasound shows an anechoic, distended antrum in both the 45° semirecumbent and right lateral semirecumbent positions, with no solid material.",
+ "lead": "How should this finding be interpreted?",
+ "options": ["Perlas grade 0: low aspiration risk", "Perlas grade 1: usually less than 100 ml, low risk", "Perlas grade 3: solid content, high risk", "Perlas grade 2: usually more than 100 ml, high risk", "Normal baseline secretions, low risk"],
+ "answer": 3,
+ "explanation": "Clear fluid seen in both positions is Perlas grade 2, usually over 100 ml and high risk. Grade 1 has fluid visible only in the right lateral position, grade 0 is empty in both, and grade 3 is thick fluid or solids."},
+{"topic": "Pregnancy models",
+ "stem": "A 70 kg woman in the third trimester is scanned in the 45° semirecumbent position before planned sedation. The antrum contains only clear fluid and its cross-sectional area is 800 mm². The Roukhomovsky model is used: volume (ml) = 0.24 × CSA (mm²) − 54.9.",
+ "lead": "What is her estimated gastric volume per kilogram?",
+ "options": ["0.8 ml/kg", "2.0 ml/kg", "2.7 ml/kg", "3.5 ml/kg", "10.6 ml/kg"],
+ "answer": 1,
+ "explanation": "Volume = 0.24 × 800 − 54.9 = 192 − 54.9 = 137.1 ml, which is about 2.0 ml/kg at 70 kg. This exceeds 1.5 ml/kg, indicating increased aspiration risk. 2.7 ml/kg omits the subtraction, 3.5 ml/kg adds the constant, and 10.6 ml/kg omits the 0.24 multiplier."},
+{"topic": "Equipment & position",
+ "stem": "A 34-week pregnant woman needs emergency surgery and an anaesthetist wishes to perform gastric ultrasound to assess aspiration risk.",
+ "lead": "Which scanning approach is most appropriate?",
+ "options": ["Supine, high-frequency linear probe in the left upper quadrant", "Left lateral, curvilinear probe in the left flank", "Supine, curvilinear probe in the sagittal epigastric plane", "Prone, linear probe over the left costal margin", "45° semirecumbent then right lateral semirecumbent, curvilinear probe in the sagittal epigastric plane"],
+ "answer": 4,
+ "explanation": "A low-frequency curvilinear probe is used in the sagittal epigastric plane just right of midline, with the woman 45° semirecumbent and then right lateral semirecumbent, where fluid pools in the antrum. The supine position is avoided in the third trimester because of aortocaval compression."}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Hypoglycaemia",
+  "stem": "A woman with type 1 diabetes is in labour on a variable rate intravenous insulin infusion with substrate fluid. Her capillary blood glucose is 3.2 mmol/L. She is alert.",
+  "lead": "What is the most appropriate immediate management?",
+  "options": [
+   "Stop the insulin permanently and recheck in 1 hour",
+   "Halve the infusion rate and recheck in 1 hour",
+   "Increase the substrate to 150 ml/h",
+   "Give 20% glucose over 15 minutes, stop the infusion for 20 minutes and recheck after 10 minutes",
+   "Give 50% glucose and restart insulin at double rate"
+  ],
+  "answer": 3,
+  "explanation": "For CBG below 4 mmol/L: 20% glucose over 15 minutes, stop the VRIII for 20 minutes and recheck after 10 minutes. Stopping insulin permanently in type 1 diabetes risks DKA, and simply halving the rate is too slow a response."
+ },
+ {
+  "topic": "Insulin pumps (CSII)",
+  "stem": "A woman with type 1 diabetes on an insulin pump is in established labour and managing her pump well. Her CBG has been 8.1 and then 8.4 mmol/L on two consecutive hourly checks. Ketones are 0.4 mmol/L.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Continue the pump; recheck in an hour",
+   "Give a subcutaneous correction dose and continue the pump",
+   "Stop all insulin until delivery",
+   "Start 5% glucose without insulin",
+   "Switch to a variable rate intravenous insulin infusion"
+  ],
+  "answer": 4,
+  "explanation": "Continuing the pump in labour is preferred, but the woman should switch to a VRIII if CBG is above 7 mmol/L twice, if ketones are above 1.5 mmol/L, or if she can't manage the pump. Two readings above 7 meet the criterion. Stopping insulin in type 1 diabetes risks DKA."
+ },
+ {
+  "topic": "Postpartum: insulin-treated",
+  "stem": "A woman with type 1 diabetes has delivered vaginally on a VRIII. She has just eaten her first meal and plans to breastfeed. There is no individual postnatal plan.",
+  "lead": "What is the most appropriate insulin management?",
+  "options": [
+   "Restart subcutaneous insulin at 50% of her late-pregnancy dose and stop the VRIII 30–60 minutes after",
+   "Continue the VRIII at the same rate for 24 hours",
+   "Restart subcutaneous insulin at her late-pregnancy dose",
+   "Stop all insulin, as requirements fall after delivery",
+   "Start metformin and stop insulin"
+  ],
+  "answer": 0,
+  "explanation": "Insulin needs fall rapidly after birth: halve the VRIII, restart subcutaneous insulin per plan or at 50% of the late-pregnancy dose, and stop the VRIII 30–60 minutes after the first meal. Full late-pregnancy doses risk hypoglycaemia, and stopping insulin in type 1 diabetes risks DKA."
+ },
+ {
+  "topic": "VRIII hazards",
+  "stem": "A woman with gestational diabetes and pre-eclampsia is on a VRIII with 5% glucose substrate and an oxytocin infusion during a prolonged induction. She becomes confused and has a seizure. Her glucose is 6 mmol/L and BP is controlled.",
+  "lead": "Which complication should be urgently excluded?",
+  "options": [
+   "Diabetic ketoacidosis",
+   "Hyponatraemia",
+   "Hypokalaemia",
+   "Hypoglycaemia",
+   "Hypermagnesaemia"
+  ],
+  "answer": 1,
+  "explanation": "Glucose fluids combined with oxytocin can cause hyponatraemia, which is why sodium-containing substrate (5% glucose in 0.9% saline with KCl) is recommended. A glucose of 6 mmol/L excludes hypoglycaemia, and DKA occurs mainly when insulin is stopped in type 1 diabetes. Eclampsia must also be considered."
+ }
+]

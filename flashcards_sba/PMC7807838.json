@@ -1,0 +1,20 @@
+[
+{"topic": "Airway fire",
+ "stem": "During laser resection of a vocal cord lesion through a laser-resistant tracheal tube, the surgeon reports a flash and you see flame within the tube lumen.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Increase fresh gas flow of oxygen to flush the circuit", "Deflate the cuff and continue ventilating with air", "Disconnect the circuit and pour saline into the tube while it remains in place", "Remove the tracheal tube and stop gas flow simultaneously, then pour saline into the airway", "Perform immediate rigid bronchoscopy before any other step"],
+ "answer": 3,
+ "explanation": "In an airway fire the tube is removed and gas flow stopped together, saline poured into the airway, and only then is ventilation re-established, followed by inspection for debris with rigid bronchoscopy. Continuing to ventilate or leaving the burning tube in place acts like a bellows; bronchoscopy comes after the fire is out."},
+{"topic": "Silverstein risk score",
+ "stem": "A 70-year-old with COPD is listed for excision of a facial skin lesion under sedation. He needs 4 L/min oxygen via nasal cannula to keep SpO₂ above 92%, and the surgeon plans to use monopolar diathermy.",
+ "lead": "What is the most appropriate approach to fire risk?",
+ "options": ["Proceed as planned, as the risk score is low", "Secure the airway with a tracheal tube or SAD so a higher FiO₂ is not delivered open to the field", "Increase oxygen flow to keep the field flushed", "Ask the surgeon to use a bipolar device but keep open oxygen at the same flow", "Use an alcohol-based skin prep to reduce the infection risk"],
+ "answer": 1,
+ "explanation": "Surgery above the xiphoid, an ignition source and open oxygen above 30% score 3 on the Silverstein scale: high risk. If the patient needs more than 30% oxygen the airway should be secured with an ETT or SAD. Swapping to bipolar lowers but does not remove ignition risk while leaving open oxygen-enriched air at the field."},
+{"topic": "Oxidiser (anaesthetist)",
+ "stem": "A patient intubated for a tracheostomy is being ventilated with FiO₂ 1.0 at a fresh gas flow of 2 L/min. The surgeon announces he will open the trachea with diathermy in one minute.",
+ "lead": "What is the most appropriate action?",
+ "options": ["Reduce FiO₂ to below 30% now and ask the surgeon to wait several minutes before using diathermy", "Reduce FiO₂ to 0.5 immediately; this is sufficient to proceed", "Change to nitrous oxide in oxygen to lower the oxygen fraction", "Deflate the cuff to allow gas to escape away from the field", "Proceed without change, as the cuffed tube isolates the oxidiser"],
+ "answer": 0,
+ "explanation": "FIO₂ should be below 30% several minutes before diathermy in the airway because expired oxygen falls slowly, taking up to 5–6 min at 2 L/min fresh gas flow. Nitrous oxide is itself an oxidiser, and once the trachea is opened the cuff no longer protects the field from oxidiser."}
+]

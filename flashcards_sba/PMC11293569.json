@@ -1,0 +1,20 @@
+[
+{"topic": "Non-insulin drugs (day of surgery)",
+ "stem": "A 62-year-old man with type 2 diabetes takes metformin and empagliflozin. On the first day after laparotomy he is drowsy and nauseated, with a blood glucose of 9.8 mmol/L, pH 7.18, bicarbonate 11 mmol/L and blood ketones 5.2 mmol/L. He took his empagliflozin on the morning of surgery.",
+ "lead": "Which is the most likely diagnosis?",
+ "options": ["Hyperosmolar hyperglycaemic state", "Metformin-associated lactic acidosis", "Euglycaemic diabetic ketoacidosis", "Starvation ketosis", "Hyperchloraemic acidosis from saline"],
+ "answer": 2,
+ "explanation": "SGLT2 inhibitors cause euglycaemic DKA, with ketoacidosis despite near-normal glucose. They should be withheld for 48 h (CPOC) or 72–96 h (ADA) before surgery. HHS causes marked hyperglycaemia and dehydration without significant ketosis. Starvation ketosis does not cause this degree of acidosis."},
+{"topic": "Know the type",
+ "stem": "A 25-year-old woman with type 1 diabetes, who uses basal glargine and prandial aspart, is first on the morning list for elective laparoscopic surgery. She is fasting from midnight.",
+ "lead": "What is the most appropriate plan for her glargine?",
+ "options": ["Omit glargine and start a sliding scale on arrival", "Omit all insulin until she is eating", "Give glargine only if her morning glucose exceeds 10 mmol/L", "Continue glargine, often at a reduced dose", "Convert glargine to twice-daily premixed insulin"],
+ "answer": 3,
+ "explanation": "In type 1 diabetes there is absolute insulin deficiency, so basal insulin must never be omitted, although the dose is often reduced to prevent hypoglycaemia. Omitting it risks DKA. After surgery, a basal-bolus regimen is better than a sliding scale."},
+{"topic": "Anaesthetic factors",
+ "stem": "A 58-year-old man with type 2 diabetes on oral agents has a morning hip arthroplasty and receives dexamethasone 8 mg at induction. His glucose is 7 mmol/L at the end of surgery.",
+ "lead": "When is his glucose most likely to peak?",
+ "options": ["Within 1 hour, in recovery", "About 8–16 hours after the dose", "At 2–4 hours after the dose", "At 48 hours after the dose", "At 72–96 hours after the dose"],
+ "answer": 1,
+ "explanation": "Hyperglycaemia from dexamethasone peaks 8–16 hours after the dose. Monitoring should continue overnight rather than stopping because the glucose is normal in recovery. Hyperglycaemia increases surgical site infection."}
+]

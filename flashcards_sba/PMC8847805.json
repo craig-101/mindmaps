@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Circulation & fluids",
+  "stem": "A 70 kg man has a 30% TBSA flame burn (excluding erythema). He arrives in the emergency department 2 hours after the injury, having received no fluid. You calculate his resuscitation using the Parkland formula at 4 ml/kg/%TBSA.",
+  "lead": "At what rate should crystalloid be given for the next 6 hours?",
+  "options": [
+   "350 ml/h",
+   "525 ml/h",
+   "700 ml/h",
+   "1050 ml/h",
+   "1400 ml/h"
+  ],
+  "answer": 2,
+  "explanation": "4 × 70 × 30 = 8400 ml in 24 hours, with half (4200 ml) in the first 8 hours from the time of injury. Since 2 hours have already passed, 4200 ml must be given over 6 hours = 700 ml/h. 525 ml/h results from spreading it over 8 hours from arrival, and 350 ml/h from spreading the full volume over 24 hours."
+ },
+ {
+  "topic": "Risk prediction",
+  "stem": "A 60-year-old woman is rescued from a house fire with a 40% TBSA burn. She has a hoarse voice and soot in her mouth, consistent with inhalation injury.",
+  "lead": "What is her revised Baux score?",
+  "options": [
+   "83",
+   "100",
+   "100 plus 17 for age over 50",
+   "117",
+   "134"
+  ],
+  "answer": 3,
+  "explanation": "Revised Baux = age + %TBSA + 17 if there is inhalation injury = 60 + 40 + 17 = 117, above the Baux50 of about 110. 100 omits the inhalation injury, and 134 adds 17 twice. Frailty should also be assessed in older patients."
+ },
+ {
+  "topic": "Breathing",
+  "stem": "A 45-year-old man rescued from an enclosed house fire is intubated. Despite appropriate fluid resuscitation and no evidence of bleeding, he becomes increasingly hypotensive with a lactate of 11 mmol/litre. SpO₂ is 99% and co-oximetry shows a COHb of 8%.",
+  "lead": "What is the most appropriate additional treatment?",
+  "options": [
+   "Hyperbaric oxygen therapy",
+   "A further 2 litres of crystalloid",
+   "Sodium bicarbonate infusion",
+   "Chest escharotomy",
+   "Intravenous hydroxocobalamin"
+  ],
+  "answer": 4,
+  "explanation": "Unexplained lactic acidosis and cardiovascular instability after a house fire suggest cyanide poisoning, treated with hydroxocobalamin. Carbon monoxide is treated with 100% oxygen until COHb is below 3%, and hyperbaric oxygen is not recommended. Bleeding should be excluded in early shock, and overestimated fluid needs cause overload."
+ },
+ {
+  "topic": "Airway & inhalation injury",
+  "stem": "A 32-year-old woman with facial burns from a flash fire 1 hour ago is alert with a GCS of 15. Over the past 20 minutes her voice has become hoarse and soft inspiratory stridor has developed. She needs transfer to a regional burns centre 90 minutes away.",
+  "lead": "What is the most appropriate airway management?",
+  "options": [
+   "Early tracheal intubation with a large, uncut tube, planned as a difficult airway",
+   "Nebulised adrenaline and transfer with close observation",
+   "High-flow nasal oxygen and transfer",
+   "Intubate with a tube cut to standard length for secure fixation",
+   "Delay intubation until SpO₂ falls below 94%"
+  ],
+  "answer": 0,
+  "explanation": "Hoarseness, voice change and stridor are red flags of impending airway obstruction; with a long transfer she should be intubated early, planned as a difficult airway, using a large, uncut tube to allow for facial oedema and bronchoscopy. Delaying until desaturation risks an impossible airway as oedema progresses. Suxamethonium is safe within 48 hours of a burn."
+ }
+]

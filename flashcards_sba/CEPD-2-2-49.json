@@ -1,0 +1,23 @@
+[
+{"topic": "Contraindications",
+ "stem": "A 76-year-old man with three fractured ribs is admitted to the ward. He has a permanent pacemaker for complete heart block. He has heard that TENS helped a friend and asks for a unit.",
+ "lead": "What is the most appropriate response?",
+ "options": ["Use pulsed TENS at low amplitude", "Avoid TENS and use alternative analgesia", "Use acupuncture-like TENS away from the chest", "Use continuous high-frequency TENS", "Place the electrodes on the contralateral chest"],
+ "answer": 1,
+ "explanation": "A pacemaker or ICD is a contraindication to TENS, whatever the mode or electrode site, so another analgesic approach should be used. Changing frequency, amplitude or position does not remove the risk of interference with the device."
+},
+{"topic": "Using it",
+ "stem": "A 35-year-old woman after a minor day-case procedure is using TENS for her wound pain. She has used it for 40 minutes and reports no relief. She can feel tingling, but it is mainly lateral to the painful area.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Abandon TENS as ineffective", "Switch to acupuncture-like mode", "Increase the amplitude until it is uncomfortable", "Leave it on continuously for 24 hours", "Move the electrodes until paraesthesia covers the pain"],
+ "answer": 4,
+ "explanation": "TENS works only if the paraesthesia covers the painful area, so the electrodes should be repositioned. Onset takes 20–30 minutes, and continuous use leads to tolerance; acupuncture-like mode is more suited to neuropathic pain."
+},
+{"topic": "Gate mechanism",
+ "stem": "A medical student asks how high-frequency conventional TENS reduces acute pain when the electrodes are placed over the dermatome of a painful incision.",
+ "lead": "Which mechanism best explains its analgesic effect?",
+ "options": ["Direct blockade of C-fibre conduction under the electrodes", "Release of endorphins in the periaqueductal grey", "Peripheral prostaglandin inhibition", "Aβ stimulation causing GABA-mediated presynaptic inhibition of C fibres", "Activation of descending noradrenergic pathways"],
+ "answer": 3,
+ "explanation": "Gate control: TENS stimulates large Aβ fibres, which activate interneurones that release GABA and presynaptically inhibit C-fibre input in the substantia gelatinosa. Opioid peptide release (enkephalin at 2 Hz, dynorphin at 100 Hz) contributes, but the classic mechanism of conventional TENS is spinal gating, not peripheral conduction block."
+}
+]

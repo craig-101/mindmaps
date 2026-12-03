@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Deficits",
+  "stem": "A 3 kg term neonate with duodenal atresia arrives for surgery after a delayed transfer. Capillary refill is 4 s, the fontanelle is sunken, and urine output has been poor. Blood glucose is normal.",
+  "lead": "What is the most appropriate fluid management before induction?",
+  "options": [
+   "10 ml of 10% glucose over 10 min",
+   "30 ml of 0.18% saline with 4% glucose over 1 h",
+   "60 ml of 4.5% albumin over 30 min",
+   "60 ml of an isotonic crystalloid over less than 10 min",
+   "180 ml of an isotonic crystalloid over 1 h"
+  ],
+  "answer": 3,
+  "explanation": "A dehydrated neonate should receive 20 ml/kg of an isotonic fluid over less than 10 min (60 ml for 3 kg), and the deficit should be corrected before induction. Hypotonic fluids risk hyponatraemia, and albumin is no longer advocated. Glucose solutions alone do not restore intravascular volume."
+ },
+ {
+  "topic": "Glucose",
+  "stem": "A healthy term neonate, 2 days old, is having a laparotomy for malrotation. Preoperative blood glucose is 3.4 mmol/L, and maintenance fluid is needed during and after surgery.",
+  "lead": "Which maintenance fluid is most appropriate?",
+  "options": [
+   "Balanced isotonic crystalloid containing 1–2.5% glucose",
+   "0.18% saline with 4% glucose",
+   "10% glucose without added sodium",
+   "0.9% saline without glucose",
+   "4.5% albumin solution"
+  ],
+  "answer": 0,
+  "explanation": "Healthy term neonates can be given isotonic fluid with 1–2.5% glucose, and the blood glucose should be monitored regularly to keep it above 2.6 mmol/L. Hypotonic solutions risk hyponatraemia. Glucose-free fluids risk hypoglycaemia. Albumin is not used as maintenance fluid."
+ },
+ {
+  "topic": "Red cells",
+  "stem": "A 3 kg neonate in theatre for a laparotomy has a haematocrit of 30% after blood loss. The team wants to raise it to about 40%.",
+  "lead": "What volume of packed red cells is most appropriate?",
+  "options": [
+   "3 ml",
+   "10 ml",
+   "30 ml",
+   "60 ml",
+   "90 ml"
+  ],
+  "answer": 2,
+  "explanation": "1 ml/kg of packed red cells raises the haematocrit by about 1%. A 10% rise needs 10 ml/kg, which is 30 ml for 3 kg. 10 ml is the per-kg figure without multiplying by weight. Blood should be warmed, and potassium and calcium watched."
+ },
+ {
+  "topic": "Blood volume",
+  "stem": "A 3.5 kg term neonate is having a resection of a sacrococcygeal teratoma. Weighed swabs and suction show an acute blood loss of 40 ml in 15 min, and the heart rate is rising. Platelets and coagulation were normal before surgery.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Give 20 ml/kg 4.5% albumin",
+   "Give FFP 15 ml/kg as a volume expander",
+   "Transfuse packed red cells",
+   "Give 5 ml/kg cryoprecipitate",
+   "Continue balanced crystalloid only, as the loss is below 5% of blood volume"
+  ],
+  "answer": 2,
+  "explanation": "Term neonatal blood volume is 80–90 ml/kg, so about 280–315 ml at 3.5 kg. A 40 ml loss is more than 10%, which is the threshold for red cell transfusion. FFP should not be used for volume, and albumin is no longer advocated. Cryoprecipitate is for low fibrinogen."
+ }
+]

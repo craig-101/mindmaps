@@ -1,0 +1,20 @@
+[
+{"topic": "Graft sizing",
+ "stem": "A 55 kg recipient is being considered for adult living donor liver transplantation. CT volumetry of the proposed donor's left lobe estimates a graft weight of 385 g, leaving a donor remnant of 65%.",
+ "lead": "What is the most appropriate interpretation of this graft?",
+ "options": ["Acceptable: GRWR 0.7% exceeds the 0.5% minimum", "Unacceptable: the donor remnant is too small", "Acceptable: the donor remnant exceeds 30%", "Acceptable: GRWR 7%", "Too small for the recipient, with a GRWR of 0.7% and risk of small-for-size syndrome"],
+ "answer": 4,
+ "explanation": "Graft-to-recipient weight ratio = 385 g / 55,000 g × 100 = 0.7%, below the recommended GRWR of more than 0.8%, so the recipient risks small-for-size syndrome from portal hyperperfusion. The donor remnant above 30% is safe for the donor but does not make the graft adequate for the recipient. 7% is a decimal slip."},
+{"topic": "Exclusions",
+ "stem": "A 45-year-old man volunteers to donate part of his liver to his brother. He has a BMI of 34, mild hypertension and is otherwise fit. Psychological assessment is satisfactory.",
+ "lead": "What is the main reason he may be excluded as a donor?",
+ "options": ["His age", "His BMI", "Being a relative of the recipient", "Mild hypertension", "The need for an independent living donor advocate"],
+ "answer": 1,
+ "explanation": "Exclusion criteria include age under 18 or over 60, BMI above 30 or excess steatosis, viral hepatitis or HIV, active psychiatric disease, thrombophilia and A1AT deficiency. His BMI of 34 exceeds the threshold. Every donor has an independent living donor advocate to protect autonomy, which is not a reason for exclusion."},
+{"topic": "Donor anaesthesia",
+ "stem": "A healthy 35-year-old woman is having a right hepatectomy as a living liver donor. The surgeon reports troublesome venous bleeding during parenchymal dissection, and the CVP is 12 cmH₂O.",
+ "lead": "What is the most appropriate anaesthetic action?",
+ "options": ["Lower the CVP to aid dissection and reduce blood loss", "Give a fluid bolus to protect renal perfusion", "Increase PEEP to tamponade bleeding", "Transfuse FFP empirically", "Insert a thoracic epidural intraoperatively"],
+ "answer": 0,
+ "explanation": "A low CVP aids dissection during donor hepatectomy and reduces hepatic venous bleeding; autologous haemodilution and cell salvage further limit transfusion. Fluid boluses and PEEP raise hepatic venous pressure. Donor safety is the overriding priority, and an epidural is a concern because of possible postoperative coagulopathy."}
+]

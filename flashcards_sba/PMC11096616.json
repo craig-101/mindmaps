@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Determinants of flow",
+  "stem": "A 70-year-old man with severe aortic stenosis is anaesthetised for hip surgery. His blood pressure is 110/45 mmHg and his heart rate is 105 beats/min. TOE estimates his LVEDP at 25 mmHg.",
+  "lead": "What is his approximate coronary perfusion pressure to the left ventricle?",
+  "options": [
+   "20 mmHg",
+   "42 mmHg",
+   "45 mmHg",
+   "67 mmHg",
+   "85 mmHg"
+  ],
+  "answer": 0,
+  "explanation": "CPP = DBP − LVEDP = 45 − 25 = 20 mmHg. The subendocardium is perfused only in diastole, so a low diastolic pressure, a high LVEDP and tachycardia, which shortens diastole, all threaten it in aortic stenosis. 85 mmHg comes from using systolic pressure, and 42 mmHg from using a MAP of about 67 mmHg."
+ },
+ {
+  "topic": "Heart transplant",
+  "stem": "A 55-year-old man who had a heart transplant 6 years ago is having laparoscopic cholecystectomy. After induction his heart rate is 70 beats/min and his blood pressure falls to 75/40 mmHg. A dose of atropine has no effect.",
+  "lead": "What is the most appropriate next drug?",
+  "options": [
+   "Glycopyrronium",
+   "Ephedrine",
+   "Adrenaline",
+   "A further dose of atropine",
+   "Ketamine"
+  ],
+  "answer": 2,
+  "explanation": "The transplanted heart is denervated, so indirect agents such as atropine and ephedrine are ineffective, and glycopyrronium acts in the same way as atropine. Direct-acting agents such as adrenaline or isoprenaline are needed. After 2 years, assume allograft vasculopathy, which is often silent."
+ },
+ {
+  "topic": "Anaesthetic agents",
+  "stem": "A 68-year-old man with critical three-vessel coronary disease, awaiting CABG, needs emergency laparotomy for perforation. He has adequate fluid resuscitation and a normal heart rate.",
+  "lead": "Which induction agent is most likely to worsen myocardial ischaemia?",
+  "options": [
+   "Etomidate",
+   "Propofol, titrated slowly",
+   "Midazolam with fentanyl",
+   "Thiopental, titrated",
+   "Ketamine"
+  ],
+  "answer": 4,
+  "explanation": "Ketamine raises heart rate and blood pressure, which increases myocardial oxygen demand. This is poorly tolerated with fixed coronary stenoses, although ketamine is useful in tamponade. Etomidate is the most haemodynamically stable agent but causes adrenal suppression. Propofol causes less myocardial depression than thiopental."
+ },
+ {
+  "topic": "Post-MI mechanical complications",
+  "stem": "A 64-year-old man is 4 days after an inferior myocardial infarction. He develops sudden pulmonary oedema and a new loud systolic murmur. Echo shows a flail mitral leaflet with severe regurgitation.",
+  "lead": "Which explains why this structure is particularly vulnerable after this infarct?",
+  "options": [
+   "The anterolateral papillary muscle has a single blood supply",
+   "The posteromedial papillary muscle has a single blood supply",
+   "The anterior mitral leaflet is supplied by the RCA",
+   "The interventricular septum is supplied by the PDA",
+   "Mitral chordae are perfused only in systole"
+  ],
+  "answer": 1,
+  "explanation": "The posteromedial papillary muscle usually has a single blood supply, often from the RCA or PDA, which makes it more vulnerable to rupture than the anterolateral muscle, which has a dual supply. This fits an inferior MI. A post-infarct VSD is also typical at 3–5 days, but it would cause a shunt, not a flail leaflet."
+ }
+]

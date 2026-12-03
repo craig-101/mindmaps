@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Derived values",
+  "stem": "A patient after cardiac surgery has a pulmonary artery catheter. Mean PAP is 34 mmHg, PCWP 14 mmHg and cardiac output 4 L/min.",
+  "lead": "What is the pulmonary vascular resistance?",
+  "options": [
+   "2 Wood units",
+   "3.5 Wood units",
+   "5 Wood units",
+   "8.5 Wood units",
+   "680 dyn·s·cm⁻⁵"
+  ],
+  "answer": 2,
+  "explanation": "PVR = (mPAP − PCWP)/CO = (34 − 14)/4 = 5 Wood units, which is 400 dyn·s·cm⁻⁵ after multiplying by 80. Using mPAP alone gives 8.5 WU, or 680 dyn·s·cm⁻⁵ after converting. Dividing PCWP by CO gives 3.5 WU. A PVR above 2 WU is abnormal."
+ },
+ {
+  "topic": "Floating it (right IJ)",
+  "stem": "A PAC is being floated through an 8 Fr introducer in the right internal jugular vein with the balloon inflated. At 45 cm the trace shows 25/4 mmHg. At 65 cm the trace is unchanged, and the proximal port, at 26 cm, now also shows an RV waveform.",
+  "lead": "What is the most likely explanation?",
+  "options": [
+   "The catheter is wedged in the pulmonary artery",
+   "The catheter has entered the pulmonary artery normally",
+   "The catheter is in the coronary sinus",
+   "The balloon has ruptured",
+   "The catheter is coiling in the right ventricle"
+  ],
+  "answer": 4,
+  "explanation": "If there is no PA trace beyond 60 cm, the catheter should be checked for looping. A proximal port showing an RV trace confirms coiling in the ventricle. The balloon should be deflated and the catheter withdrawn before refloating, for example by pointing the curve left and rotating clockwise. A PA trace would show a diastolic step-up, which is absent here."
+ },
+ {
+  "topic": "Right and left failure",
+  "stem": "A patient is hypotensive after mitral valve surgery. PAC readings: PA pressure 30/22 mmHg, RAP 16 mmHg, PCWP 10 mmHg, cardiac index low and SvO₂ 52%.",
+  "lead": "Which interpretation is most likely?",
+  "options": [
+   "Isolated left ventricular failure",
+   "Hypovolaemia",
+   "Right ventricular failure",
+   "Combined pre- and post-capillary PH",
+   "Vasodilatory shock with high output"
+  ],
+  "answer": 2,
+  "explanation": "PAPi = (30 − 22)/16 = 0.5, which is well below 1.85 and indicates high risk of RV failure. A normal PCWP with high RAP and low CI points to isolated RV failure. LV failure would cause a PCWP above 15, and hypovolaemia would lower RAP. Low SvO₂ and low CI exclude a high-output state."
+ },
+ {
+  "topic": "Accurate readings",
+  "stem": "A ventilated patient in ICU on PEEP 14 cmH₂O has a PAC. The PCWP reads 22 mmHg and PA diastolic pressure is 18 mmHg. The wedge trace has no clear a or v waves, and the PCWP rose by 8 mmHg when PEEP was increased by 10 cmH₂O.",
+  "lead": "What is the most likely explanation of the PCWP reading?",
+  "options": [
+   "Mitral stenosis is raising the PCWP",
+   "The catheter tip is outside West Zone 3",
+   "Aortic regurgitation is raising the PCWP",
+   "Left ventricular failure with fluid overload",
+   "The reading was taken at end-expiration"
+  ],
+  "answer": 1,
+  "explanation": "In Zone 3, PCWP is less than PADP, clear a and v waves are visible, and PCWP changes by less than 50% of a PEEP change. Here all three tests fail, so the tip is probably outside Zone 3 and is reading alveolar pressure. High PEEP also overestimates PCWP. Aortic regurgitation makes PCWP lower than LVEDP, not higher. End-expiration is the correct time to measure."
+ }
+]

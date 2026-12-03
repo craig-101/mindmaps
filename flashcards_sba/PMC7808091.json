@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Induction & after",
+  "stem": "A 58-year-old man with a large malignant pericardial effusion needs a surgical pericardial window. He is tachycardic at 120 beats per minute with a BP of 95/60 mmHg and a raised JVP. Echo shows right atrial systolic and right ventricular diastolic collapse.",
+  "lead": "Which induction plan is most appropriate?",
+  "options": [
+   "Propofol 2 mg/kg with remifentanil infusion after scrubbing",
+   "Thiopental and high-dose fentanyl before scrubbing",
+   "Sevoflurane gas induction with high PEEP once intubated",
+   "Propofol TCI with esmolol to slow the heart rate",
+   "Ketamine 0.5–1 mg/kg with metaraminol, surgeon scrubbed and draped"
+  ],
+  "answer": 4,
+  "explanation": "The goal is 'fast, full and squeezed tight': keep preload, heart rate, SVR and contractility, and induce only once the surgeon is scrubbed and draped. Ketamine with metaraminol supports SVR. Propofol, high-dose opioid, high PEEP and slowing the heart rate all lower cardiac output in tamponade."
+ },
+ {
+  "topic": "Pathophysiology",
+  "stem": "A 40-year-old woman with viral pericarditis has a radial arterial line. Systolic pressure falls from 110 to 92 mmHg during each spontaneous inspiration.",
+  "lead": "Which mechanism best explains this finding?",
+  "options": [
+   "Inspiratory RV filling shifts the septum left and reduces LV filling",
+   "Inspiratory increase in LV afterload from aortic compression",
+   "Reduced pulmonary venous return from lung hyperinflation",
+   "Vagally mediated bradycardia during inspiration",
+   "Inspiratory fall in coronary perfusion causing LV ischaemia"
+  ],
+  "answer": 0,
+  "explanation": "In tamponade the ventricles fill at each other's expense: on inspiration RV filling increases and the septum shifts left, reducing LV filling and stroke volume. A fall in systolic pressure of more than 10 mmHg is pulsus paradoxus. The other options do not describe this ventricular interdependence."
+ },
+ {
+  "topic": "Echo pitfalls",
+  "stem": "On day 2 after aortic valve replacement, a 70-year-old man becomes hypotensive with rising filling pressures and falling drain output. Transthoracic views are poor and show no obvious effusion.",
+  "lead": "What is the most appropriate next investigation?",
+  "options": [
+   "Repeat transthoracic echo in 6 hours",
+   "Transoesophageal echocardiography",
+   "12-lead ECG for electrical alternans",
+   "Chest radiograph for a globular heart",
+   "CT pulmonary angiogram"
+  ],
+  "answer": 1,
+  "explanation": "After cardiac surgery tamponade is often caused by localised clot, which transthoracic echo can miss. TOE is the best imaging in this setting. Delaying for a repeat TTE is unsafe, and ECG or chest radiograph changes are insensitive for a localised collection."
+ },
+ {
+  "topic": "Rate matters",
+  "stem": "A 30-year-old man is stabbed in the chest. He is hypotensive and tachycardic, although his estimated blood loss is small. Echo shows only a small pericardial collection.",
+  "lead": "Which explanation best accounts for his shock?",
+  "options": [
+   "Undiagnosed tension pneumothorax",
+   "Vasovagal reaction to injury",
+   "Rapid accumulation causes tamponade with a small volume",
+   "Small collections only cause tamponade in hypothyroid patients",
+   "Myocardial contusion with an unrelated incidental effusion"
+  ],
+  "answer": 2,
+  "explanation": "Tamponade depends on how fast fluid gathers versus pericardial stretch; an acute bleed can cause tamponade with a small volume, whereas a slow effusion can reach 2 L without it. In trauma, shock out of proportion to blood loss suggests tamponade. The other options ignore the rate-dependent physiology."
+ }
+]

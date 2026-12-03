@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Preoperative planning",
+  "stem": "A 72-year-old man is scheduled for redo aortic valve replacement for a degenerated bioprosthesis 10 years after CABG. Preoperative CT shows that the right ventricle and a patent saphenous vein graft lie within 1 cm of the posterior sternal table.",
+  "lead": "What is the most appropriate plan before sternal re-entry?",
+  "options": [
+   "Proceed with transcatheter valve-in-valve without further assessment",
+   "Proceed with standard re-sternotomy with an oscillating saw",
+   "Delay surgery for 6 months to allow adhesions to mature",
+   "Perform re-sternotomy with a standard sternal saw at full ventilation",
+   "Establish peripheral cardiopulmonary bypass before re-sternotomy"
+  ],
+  "answer": 4,
+  "explanation": "If the RV or grafts lie within 1 cm of the sternum on CT, peripheral CPB should be established first, allowing an empty heart, cooling and low-flow re-entry. Adhesions are densest from 3 weeks to 6 months after surgery, so delay is not the answer."
+ },
+ {
+  "topic": "Before induction",
+  "stem": "A 68-year-old woman with an implantable cardioverter-defibrillator is to undergo redo mitral valve surgery. She is in sinus rhythm and not pacing-dependent.",
+  "lead": "What is the most appropriate sequence before induction?",
+  "options": [
+   "Apply a magnet and induce without pads",
+   "Apply external defibrillator pads, then turn off ICD therapies",
+   "Turn off the ICD after sternotomy",
+   "Turn off ICD therapies, then apply external defibrillator pads",
+   "Leave ICD therapies on and rely on internal paddles"
+  ],
+  "answer": 1,
+  "explanation": "Defibrillator pads should be applied before induction because internal defibrillation is slow during re-entry, and the ICD is switched off only after pads are on. Pacing is set asynchronous where needed."
+ },
+ {
+  "topic": "Sternal re-entry",
+  "stem": "During re-sternotomy in a patient with a patent left internal mammary artery graft to the LAD, the surgeon asks the anaesthetist for help to reduce the risk of injuring the heart as the sternum is divided.",
+  "lead": "Which manoeuvre is most appropriate?",
+  "options": [
+   "Give a fluid bolus of 500 ml",
+   "Ventilatory pause with reverse Trendelenburg positioning",
+   "Head-down tilt to fill the heart",
+   "Increase tidal volume and PEEP",
+   "Start inotropes to reduce heart size"
+  ],
+  "answer": 1,
+  "explanation": "A ventilatory pause and reverse Trendelenburg let the heart drop away from the sternum during re-entry with an oscillating saw. Head-down and fluid increase heart size, bringing it closer to the sternum; injury to a patent IMA carries about a 40% infarct risk."
+ },
+ {
+  "topic": "Haemostasis",
+  "stem": "After a long redo aortic root replacement, a patient is bleeding diffusely despite surgical haemostasis. Temperature is 35.2°C, pH 7.21 and ionised calcium 0.88 mmol/L after major transfusion. Viscoelastic testing shows normal clot formation time and adequate fibrinogen.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Give prothrombin complex concentrate",
+   "Correct calcium, temperature and pH",
+   "Give further tranexamic acid 100 mg/kg",
+   "Give fibrinogen concentrate",
+   "Give aprotinin"
+  ],
+  "answer": 1,
+  "explanation": "Haemostasis requires normal calcium, temperature and pH; hypocalcaemia, hypothermia and acidosis all impair coagulation and should be corrected, with ionised calcium watched during transfusion. High-dose TXA risks seizures, and viscoelastic tests show no need for fibrinogen or PCC."
+ }
+]

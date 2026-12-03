@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Ohm's law",
+  "stem": "Two 6 Ω resistors are connected in parallel across a 12 V DC supply. The internal resistance of the supply and the wires is negligible.",
+  "lead": "What is the total current drawn from the supply?",
+  "options": [
+   "0.25 A",
+   "1 A",
+   "2 A",
+   "4 A",
+   "8 A"
+  ],
+  "answer": 3,
+  "explanation": "For resistors in parallel, 1/R = 1/6 + 1/6, so R = 3 Ω (less than the smallest resistor), and I = V/R = 12/3 = 4 A. 1 A is the answer if the resistors are wrongly added as if in series (12 Ω), and 2 A is the current through each branch."
+ },
+ {
+  "topic": "Transformers",
+  "stem": "An isolating transformer has 1,000 turns on its primary coil and 50 turns on its secondary coil. The primary is connected to the 230 V RMS mains supply. Losses can be ignored.",
+  "lead": "What is the RMS voltage across the secondary coil?",
+  "options": [
+   "1.15 V",
+   "11.5 V",
+   "23 V",
+   "230 V",
+   "4,600 V"
+  ],
+  "answer": 1,
+  "explanation": "Vs/Vp = Ns/Np, so Vs = 230 × 50/1,000 = 11.5 V. Inverting the ratio gives 4,600 V. Because NpIp = NsIs, the current in the secondary is stepped up 20-fold as the voltage is stepped down."
+ },
+ {
+  "topic": "Capacitors",
+  "stem": "A capacitor is connected to a sinusoidal AC supply. The voltage amplitude stays the same, but the frequency of the supply is doubled from 50 Hz to 100 Hz.",
+  "lead": "What happens to the reactance of the capacitor?",
+  "options": [
+   "It doubles",
+   "It halves",
+   "It is unchanged",
+   "It quadruples",
+   "It falls to a quarter"
+  ],
+  "answer": 1,
+  "explanation": "Capacitive reactance Xc = 1/(2πfC), so it is inversely proportional to frequency: doubling f halves Xc and more current flows. 'It doubles' describes an inductor, whose reactance XL = 2πfL rises with frequency. Resistance alone would be unchanged."
+ },
+ {
+  "topic": "Mains supply",
+  "stem": "UK mains electricity is supplied at 230 V RMS and 50 Hz. A trainee is asked about the maximum instantaneous voltage of the sinusoidal waveform relative to zero.",
+  "lead": "What is the approximate peak voltage?",
+  "options": [
+   "163 V",
+   "230 V",
+   "325 V",
+   "460 V",
+   "650 V"
+  ],
+  "answer": 2,
+  "explanation": "For a sine wave, peak = RMS × √2, so 230 × 1.414 ≈ 325 V. 163 V comes from dividing by √2, and 650 V is roughly the peak-to-peak voltage. The RMS value is the DC voltage that would produce the same heating effect."
+ }
+]

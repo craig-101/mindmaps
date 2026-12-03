@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Point estimates (2×2 table)",
+  "stem": "In a trial, 20 of 100 patients given a new antiemetic have PONV, compared with 30 of 100 given placebo.",
+  "lead": "What is the number needed to treat to prevent one episode of PONV?",
+  "options": [
+   "1.5",
+   "3",
+   "5",
+   "10",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "The risk difference is 0.30 − 0.20 = 0.10, and NNT = 1/RD = 1/0.10 = 10. Using the relative risk reduction (0.33) gives 3, using the treated-group risk gives 5, and inverting the relative risk (0.67) gives 1.5. NNT should only be quoted if a real effect is believed."
+ },
+ {
+  "topic": "p-values",
+  "stem": "A trial of a perioperative intervention reports a relative risk of 0.84 (95% CI 0.71–1.01) with p = 0.07. The authors conclude that the intervention has no effect.",
+  "lead": "Which interpretation is most appropriate?",
+  "options": [
+   "There is a 7% probability that the null hypothesis is true",
+   "The intervention has been proven ineffective",
+   "The confidence interval has a 95% chance of containing the true RR",
+   "The result would have been significant with a one-tailed test, so benefit is proven",
+   "The data are only modestly incompatible with no effect, and a benefit is plausible"
+  ],
+  "answer": 4,
+  "explanation": "A p-value measures compatibility of the data with the null hypothesis; it is not the probability that the null is true. The confidence interval includes values from a meaningful benefit to a tiny harm, so the data are only modestly incompatible with no effect and p = 0.06–0.07 should not be called 'no effect'. The 0.05 threshold is arbitrary."
+ },
+ {
+  "topic": "Summaries",
+  "stem": "A study reports ICU length of stay for 200 patients after major surgery. Most patients stay 1–2 days, but a few stay more than 30 days, producing a long right tail.",
+  "lead": "Which summary statistics are most appropriate?",
+  "options": [
+   "Median and interquartile range",
+   "Mean and standard deviation",
+   "Mean and standard error of the mean",
+   "Mode and range",
+   "Mean and 95% confidence interval"
+  ],
+  "answer": 0,
+  "explanation": "Length of stay is typically right-skewed, so the median and interquartile range are the appropriate summaries. Mean ± SD suits symmetric data and would be distorted by the long tail. Transformation (e.g. log) can be used if a normal-based analysis is needed."
+ },
+ {
+  "topic": "RR vs OR",
+  "stem": "A cohort study finds that 50% of patients in one group and 25% in another develop postoperative delirium. The authors report an odds ratio of 3.0 and describe it as 'three times the risk'.",
+  "lead": "Which statement best describes this interpretation?",
+  "options": [
+   "Correct, because OR and RR are always equal",
+   "Incorrect, because the RR is 2.0 and OR exaggerates RR when events are common",
+   "Correct, because the outcome is binary",
+   "Incorrect, because an OR cannot be calculated in a cohort study",
+   "Incorrect, because the RR would be 4.0"
+  ],
+  "answer": 1,
+  "explanation": "The RR is 0.50/0.25 = 2.0, while the odds are 1.0 and 0.33, giving an OR of 3.0. OR and RR are similar only when events are rare (<10%) and diverge when outcomes are common, so describing an OR of 3 as 'three times the risk' overstates the effect. ORs can be calculated in cohort studies, but only ORs are valid in case-control studies."
+ }
+]

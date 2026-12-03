@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Revised cardiac risk index",
+  "stem": "A 72-year-old man is listed for elective open abdominal aortic aneurysm repair. He has hypertension, a myocardial infarction 3 years ago, insulin-treated type 2 diabetes and a serum creatinine of 190 µmol/l. He has no heart failure or cerebrovascular disease.",
+  "lead": "How many Revised Cardiac Risk Index factors does he have?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "He scores for high-risk (aortic) surgery, ischaemic heart disease, insulin-treated diabetes and creatinine above 177 µmol/l: four factors, and three or more factors carry a cardiac complication risk of about 10%. Hypertension and age are not RCRI factors, which is the usual source of an overcount."
+ },
+ {
+  "topic": "Functional capacity",
+  "stem": "A 68-year-old woman is seen in pre-assessment before a major colectomy. She lives alone and manages her housework but has to stop halfway up a single flight of stairs because of breathlessness.",
+  "lead": "What is the most appropriate interpretation of her functional capacity?",
+  "options": [
+   "Below 4 METs, indicating increased peri-operative risk",
+   "At least 4 METs, indicating low cardiac risk",
+   "Normal for age; no further assessment needed",
+   "Below 1 MET, indicating surgery is contraindicated",
+   "Not interpretable without ASA grade"
+  ],
+  "answer": 0,
+  "explanation": "Climbing one flight of stairs corresponds to about 4 METs, so being unable to do so means functional capacity below 4 METs and higher risk. Poor functional capacity flags the need for further assessment and planning, not automatic cancellation."
+ },
+ {
+  "topic": "How to optimise",
+  "stem": "A 70-year-old man listed for oesophagogastrectomy has been admitted to HDU the day before surgery for pre-operative optimisation with cardiac output monitoring. His cardiac index is 2.8 l/min/m² and his stroke volume rises with each fluid challenge.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Start dobutamine at a high dose",
+   "Start dopexamine immediately",
+   "Continue fluid challenges until stroke volume stops rising",
+   "Start a β-blocker to reduce myocardial oxygen demand",
+   "Proceed to surgery without further intervention"
+  ],
+  "answer": 2,
+  "explanation": "Optimisation starts with fluid to maximise stroke volume, and only then adds dopexamine or dobutamine to reach targets such as CI ≥ 4.5 l/min/m². Aggressive dobutamine is harmful, and inotropes before filling are inappropriate while the patient is still fluid-responsive."
+ },
+ {
+  "topic": "Oxygen debt concept",
+  "stem": "A 74-year-old woman undergoing pre-operative goal-directed optimisation before emergency laparotomy has received adequate fluid and an inotrope. Despite this, her cardiac index and oxygen delivery cannot be raised towards target values.",
+  "lead": "What does this failure to respond most likely indicate?",
+  "options": [
+   "The monitoring is inaccurate and should be replaced",
+   "She will repay her oxygen debt quickly",
+   "She needs a higher dose of dobutamine",
+   "Her outcome is likely to be good",
+   "She is at high risk of a poor outcome"
+  ],
+  "answer": 4,
+  "explanation": "Inability to increase cardiac output in response to optimisation predicts a poor outcome, reflecting an oxygen debt that cannot be repaid. Survivors repay the debt quickly; escalating to aggressive dobutamine is harmful."
+ }
+]

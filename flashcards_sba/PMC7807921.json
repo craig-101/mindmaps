@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Emergency algorithm",
+  "stem": "A 2-year-old with an established tracheostomy on the ward suddenly becomes distressed and desaturates. High-flow oxygen has been applied to the face and stoma and help has been called. A suction catheter cannot be passed down the tracheostomy tube.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Inflate the cuff and hand-ventilate via the tube",
+   "Instil saline and repeat suction",
+   "Attempt oral intubation immediately",
+   "Remove the tracheostomy tube",
+   "Perform needle cricothyroidotomy"
+  ],
+  "answer": 3,
+  "explanation": "In the NTSP paediatric algorithm, if a suction catheter cannot pass the tube is presumed blocked or displaced and is removed, with up to three reinsertion attempts (the last using a half-size smaller tube over a suction catheter). Ventilating through a blocked tube is futile. Upper airway or stoma oxygenation comes after failed reinsertion, and many of these children have a difficult upper airway."
+ },
+ {
+  "topic": "Anaesthesia",
+  "stem": "A 6-year-old with a long-standing uncuffed tracheostomy is listed for dental extractions. Inhalational induction through the tracheostomy is slow because of a large leak around the tube.",
+  "lead": "Which is the most appropriate airway plan for maintenance?",
+  "options": [
+   "Remove the tube and intubate orally",
+   "Continue via the uncuffed tube and accept the leak",
+   "Pack the pharynx to seal the leak",
+   "Convert to a supraglottic airway with the stoma occluded",
+   "Change to a cuffed tracheostomy tube or cuffed reinforced tube through the stoma, replacing the original at the end"
+  ],
+  "answer": 4,
+  "explanation": "Options are to keep the tube, swap to a cuffed tracheostomy tube, or pass a cuffed reinforced ETT through the stoma, agreeing the plan in advance and replacing the original tube at the end. Oral intubation may be difficult or impossible, and a pharyngeal pack does not seal a tracheal leak."
+ },
+ {
+  "topic": "Accessories",
+  "stem": "A 4-year-old with a tracheostomy and one-way speaking valve is admitted for an overnight sleep study. The parents ask whether the valve can stay on overnight.",
+  "lead": "What is the most appropriate advice?",
+  "options": [
+   "Remove the valve before sleep",
+   "Keep the valve on with the cuff inflated",
+   "Keep the valve on and add an HME on top",
+   "Keep the valve on if saturations stay normal",
+   "Keep the valve on and downsize the tube"
+  ],
+  "answer": 0,
+  "explanation": "A speaking valve is one-way and relies on a leak around the tube for exhalation; it must never be used during sleep or with the cuff inflated because of the risk of obstruction. Normal saturations at the start do not make overnight use safe."
+ },
+ {
+  "topic": "After insertion",
+  "stem": "A 9-month-old had an open tracheostomy 3 days ago and is on the ward. The tube is accidentally displaced during a nappy change. Stay sutures are taped to the chest.",
+  "lead": "What is the most useful step to help reinsert the tube?",
+  "options": [
+   "Wait for ENT to perform the first tube change",
+   "Pull the stay sutures upwards and outwards to open the stoma",
+   "Insert a tube two sizes larger to seal the stoma",
+   "Perform a percutaneous dilatational technique",
+   "Cut the maturation sutures to enlarge the stoma"
+  ],
+  "answer": 1,
+  "explanation": "Before the stoma matures (days 3–7) and the first change at around a week, stay sutures are taped to the chest so they can be pulled to open the stoma for reinsertion. Waiting delays oxygenation, a larger tube is wrong (the box holds the same size and a half-size smaller), and percutaneous techniques are not used in infants."
+ }
+]

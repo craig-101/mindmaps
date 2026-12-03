@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Intraoperative rupture",
+  "stem": "During dissection of a middle cerebral artery aneurysm under propofol TIVA, the surgeon reports sudden profuse bleeding that obscures the field and prevents placement of a temporary clip. The patient's MAP is 85 mmHg and heart rate 70 beats min⁻¹.",
+  "lead": "Which intervention will most rapidly allow the surgeon to control the aneurysm?",
+  "options": [
+   "Increase the MAP by 20–30% with a vasopressor",
+   "Give mannitol and raise the head of the table",
+   "Start active cooling to reduce cerebral metabolic rate",
+   "Give a bolus of adenosine to produce transient flow arrest",
+   "Give tranexamic acid and request blood products"
+  ],
+  "answer": 3,
+  "explanation": "Adenosine 0.3–0.6 mg/kg produces up to 40 s of flow arrest, giving the surgeon a bloodless field to apply a clip during intraoperative rupture. Alongside this, a brief 10–20% reduction in MAP and a propofol or thiopental bolus are used. Raising MAP is the response to rupture during coiling, not open clipping, and hypothermia gives no benefit (IHAST)."
+ },
+ {
+  "topic": "Temporary clipping",
+  "stem": "A 48-year-old woman is having clipping of a wide-necked MCA aneurysm. The surgeon wishes to apply a temporary clip to the parent vessel to allow dissection of the neck. Her baseline MAP is 80 mmHg.",
+  "lead": "What is the most appropriate anaesthetic management for the temporary clip?",
+  "options": [
+   "Induce hypertension, give burst-suppression drugs before clip placement, aim for <7 min",
+   "Reduce MAP by 20% and apply one continuous clip for as long as needed",
+   "Start triple-H therapy and maintain normal anaesthetic depth",
+   "Cool to 33°C and maintain MAP at baseline",
+   "Give burst-suppression drugs after removal of the clip and lower MAP"
+  ],
+  "answer": 0,
+  "explanation": "During temporary clipping, induced hypertension (MAP +20–30%) supports collateral flow and burst-suppression drugs given before the clip goes on reduce CMRO₂. Clip time should be <7 min, and intermittent clipping is safer than one long clip. Hypothermia gives no benefit (IHAST), and lowering MAP would worsen ischaemia distal to the clip."
+ },
+ {
+  "topic": "Postoperative deterioration",
+  "stem": "Seven days after clipping of a ruptured anterior communicating artery aneurysm, a 55-year-old man on nimodipine becomes newly confused with a right arm weakness. CT shows no hydrocephalus or haematoma and CT angiography suggests vasospasm. He is euvolaemic.",
+  "lead": "What is the most appropriate initial management?",
+  "options": [
+   "Triple-H therapy with hypervolaemia and haemodilution",
+   "Fluid restriction and diuresis",
+   "External ventricular drain insertion",
+   "Loading dose of phenytoin",
+   "Euvolaemic induced hypertension"
+  ],
+  "answer": 4,
+  "explanation": "Delayed cerebral ischaemia peaks on days 3–14 and is treated with euvolaemic induced hypertension, with angioplasty or milrinone as escalation. Triple-H therapy is no longer recommended. With no hydrocephalus on CT an EVD is not indicated, and phenytoin interacts with nimodipine, so levetiracetam is preferred if seizure prophylaxis is needed."
+ },
+ {
+  "topic": "Monitoring and imaging",
+  "stem": "A patient is having clipping of a giant MCA aneurysm with motor evoked potential and somatosensory evoked potential monitoring. The anaesthetist is planning maintenance of anaesthesia.",
+  "lead": "Which maintenance technique best preserves the monitoring signals?",
+  "options": [
+   "Sevoflurane 1 MAC with rocuronium infusion",
+   "Propofol TIVA with dexmedetomidine infusion",
+   "Propofol and remifentanil TIVA without ongoing neuromuscular block",
+   "Desflurane with nitrous oxide and atracurium boluses",
+   "Isoflurane 1 MAC with remifentanil and no neuromuscular block"
+  ],
+  "answer": 2,
+  "explanation": "SSEPs are attenuated by volatile agents whereas propofol has minimal effect, and MEPs require avoidance of neuromuscular block and dexmedetomidine. Propofol–remifentanil TIVA without ongoing neuromuscular block therefore best preserves both. Volatile-based techniques depress SSEPs even without paralysis."
+ }
+]

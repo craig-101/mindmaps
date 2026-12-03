@@ -1,0 +1,30 @@
+[
+{"topic": "Hernia anaesthesia",
+ "stem": "A boy born at 30 weeks' gestation is now 9 weeks old (39 weeks postconceptional age) and still on the neonatal unit. He has a reducible right inguinal hernia and is listed for repair before discharge.",
+ "lead": "What is the most appropriate anaesthetic plan?",
+ "options": ["Day-case GA once he reaches 45 weeks", "Defer repair until 60 weeks postconceptional age", "Awake spinal with at least 12 hours' apnoea monitoring", "GA with tracheal intubation and same-day discharge", "Caudal block alone with discharge after 4 hours"],
+ "answer": 2,
+ "explanation": "Ex-preterm infants are at risk of post-operative apnoea; awake spinal anaesthesia gives less apnoea than GA and lasts about 45 minutes, but monitoring for at least 12 hours is still required. Deferral is wrong because preterm hernias are repaired before discharge given the ~30% risk of incarceration, and day-case surgery is only appropriate after 60 weeks postconceptional age."
+},
+{"topic": "Intussusception surgery",
+ "stem": "A 7-month-old boy has failed air-enema reduction of an intussusception. He is pale and cold with a capillary refill of 4 seconds and a heart rate of 180/min. Peripheral cannulation has failed twice.",
+ "lead": "What is the most appropriate next step?",
+ "options": ["Gas induction and proceed to laparotomy", "Further peripheral attempts on the ward", "Proceed directly to theatre for laparotomy", "Insert a central line under GA before resuscitating", "Intraosseous access and 20–40 ml/kg warmed fluid"],
+ "answer": 4,
+ "explanation": "Infants with intussusception are often shocked and cold, and laparotomy should follow resuscitation: intraosseous access with 20–40 ml/kg of warmed fluid. Taking a shocked infant straight to induction risks cardiovascular collapse."
+},
+{"topic": "Preparation",
+ "stem": "A 5-month-old formula-fed infant is listed for elective talipes surgery. Her last formula feed was at 06:30 and her mother is allowed to give clear fluids.",
+ "lead": "What is the earliest time that anaesthesia can be induced?",
+ "options": ["08:30", "10:30", "11:30", "12:30", "14:30"],
+ "answer": 3,
+ "explanation": "Infants should be fasted 6 hours after formula milk, so the earliest induction is 12:30. 10:30 applies the 4-hour breast milk rule and 08:30 the 2-hour clear fluid rule."
+},
+{"topic": "Cleft lip & palate",
+ "stem": "A 3-month-old infant weighing 5.5 kg has just had a cleft lip repair under general anaesthesia with an infraorbital nerve block. You are writing his post-operative analgesia prescription.",
+ "lead": "Which analgesic plan is most appropriate?",
+ "options": ["Paracetamol with judicious opioid as required", "Regular ibuprofen with paracetamol", "Regular diclofenac alone", "High-dose morphine infusion on the ward", "Codeine intravenously as required"],
+ "answer": 0,
+ "explanation": "NSAIDs should be avoided under 6 months or under 6 kg, so paracetamol with judicious opioid is appropriate after cleft surgery. Infants with clefts may have airway problems such as micrognathia, so large opioid doses are unwise."
+}
+]

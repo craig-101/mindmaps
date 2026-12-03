@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Feminising surgery",
+  "stem": "A 34-year-old transgender woman requires general anaesthesia for laparoscopic cholecystectomy. She had a glottoplasty (laryngeal web formation) for voice feminisation 2 years ago. Her airway examination is otherwise unremarkable.",
+  "lead": "What is the most important adjustment to airway management?",
+  "options": [
+   "Perform awake tracheostomy",
+   "Use a larger tracheal tube to reduce airway resistance",
+   "Use a smaller tracheal tube than predicted",
+   "Avoid videolaryngoscopy",
+   "Mark the cricothyroid membrane by palpation alone"
+  ],
+  "answer": 2,
+  "explanation": "Laryngoplasty or web formation narrows the glottis, so a smaller tracheal tube is needed. Thyroid shave and cricothyroid approximation can distort or remove the cricothyroid membrane space, making palpation unreliable."
+ },
+ {
+  "topic": "Anti-androgens",
+  "stem": "A 28-year-old transgender woman taking oestradiol and spironolactone is admitted for elective facial surgery. Preoperative bloods show potassium 5.2 mmol/L and creatinine within the reference range.",
+  "lead": "What is the most appropriate management of her spironolactone?",
+  "options": [
+   "Switch to cyproterone acetate for the perioperative period",
+   "Continue it, including the morning dose",
+   "Stop it 4 weeks before surgery",
+   "Omit it on the day of surgery and monitor potassium and creatinine",
+   "Double the dose to compensate for perioperative stress"
+  ],
+  "answer": 3,
+  "explanation": "Spironolactone should be omitted on the day of surgery because of the risk of hyperkalaemia and acute kidney injury, with K⁺ and creatinine monitored. Cyproterone carries risks of adrenal suppression and liver failure, so switching is not appropriate."
+ },
+ {
+  "topic": "Oestrogen",
+  "stem": "A 45-year-old transgender woman on long-term transdermal oestradiol is listed for a hernia repair. She is mobile, a non-smoker, BMI 26 kg/m², with no history of VTE. She asks whether she must stop her hormones before surgery.",
+  "lead": "What is the most appropriate advice?",
+  "options": [
+   "Continue oestrogen with standard VTE risk assessment and prophylaxis",
+   "Stop oestrogen 2 weeks before and restart after 6 weeks",
+   "Stop oestrogen 4 weeks before surgery",
+   "Convert to oral oestrogen perioperatively",
+   "Continue oestrogen but give therapeutic-dose anticoagulation"
+  ],
+  "answer": 0,
+  "explanation": "WPATH guidance indicates no extra VTE risk if oestrogen is continued, so it can be continued with assessment of other risk factors and appropriate prophylaxis. Stopping risks dysphoria without proven benefit; warming over a transdermal patch should be avoided."
+ },
+ {
+  "topic": "Dosing & labs",
+  "stem": "A 39-year-old transgender man on testosterone is to receive total intravenous anaesthesia using a target-controlled infusion of propofol and remifentanil. The pump requires a sex to be entered for the pharmacokinetic model.",
+  "lead": "What is the most appropriate way to ensure an adequate depth of anaesthesia?",
+  "options": [
+   "Enter gender identity and increase targets by 20%",
+   "Use processed EEG (BIS) monitoring and titrate to effect",
+   "Use the Marsh model, which needs no sex input, without monitoring",
+   "Enter sex assigned at birth and rely on standard targets",
+   "Use volatile anaesthesia instead because TIVA is contraindicated"
+  ],
+  "answer": 1,
+  "explanation": "TCI models such as Schneider and Minto require sex input, which may not reflect body composition on hormone therapy, so depth-of-anaesthesia monitoring with BIS is recommended with TIVA. TIVA is not contraindicated and arbitrary target changes are unsupported."
+ }
+]

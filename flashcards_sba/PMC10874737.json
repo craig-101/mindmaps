@@ -1,0 +1,20 @@
+[
+{"topic": "Indications",
+ "stem": "A 34-year-old woman is ventilated in ICU for life-threatening asthma. She has high airway pressures and persistent bronchospasm despite nebulised bronchodilators, IV magnesium and steroids. She is sedated with propofol and an opioid.",
+ "lead": "Which sedation change is most appropriate?",
+ "options": ["Add a midazolam infusion", "Switch to dexmedetomidine", "Inhaled sevoflurane or isoflurane via a reflector device", "Increase the opioid infusion", "Switch to a thiopental infusion"],
+ "answer": 2,
+ "explanation": "Volatile agents are bronchodilators, and severe asthma or bronchospasm is a key indication for inhaled sedation using an ACD-S or Mirus reflector device. End-tidal monitoring and scavenging are needed. The other options do not cause bronchodilation, and higher opioid doses can worsen ventilatory problems."},
+{"topic": "Contraindications & cautions",
+ "stem": "A 40-year-old man is ventilated after trauma, and his sedation needs are escalating. The team considers inhaled isoflurane sedation. His notes show that his brother had malignant hyperthermia, and he himself has not been tested.",
+ "lead": "What is the most appropriate decision?",
+ "options": ["Use isoflurane with core temperature monitoring", "Use sevoflurane instead of isoflurane", "Use isoflurane with dantrolene available", "Use isoflurane after a test dose", "Avoid volatile sedation and use IV agents"],
+ "answer": 4,
+ "explanation": "MH susceptibility is an absolute contraindication to volatile sedation, and a first-degree relative with MH means he should be treated as susceptible. All volatile agents trigger MH, so switching agent does not help. Having dantrolene available or monitoring temperature does not make a trigger agent acceptable."},
+{"topic": "Contraindications & cautions",
+ "stem": "A patient with severe ARDS is ventilated with very low tidal volumes of about 250 ml. The team wants to use sevoflurane sedation through an anaesthetic conserving device placed between the Y-piece and the tube.",
+ "lead": "Which problem is most likely with this set-up?",
+ "options": ["Increased dead space causing CO₂ retention", "Rebreathing of agent causing overdose", "Propofol infusion syndrome", "Accumulation of active metabolites", "Raised intracranial pressure"],
+ "answer": 0,
+ "explanation": "The reflector device adds dead space, which matters when tidal volumes are very low and can worsen hypercapnia. Volatile agents have no active metabolites and avoid propofol infusion syndrome. Raised ICP is only a theoretical concern and is not specific to this set-up."}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Open fetal surgery",
+  "stem": "A 24-year-old woman at 24 weeks' gestation is undergoing open in-utero repair of a fetal myelomeningocele via laparotomy and hysterotomy. She has a low thoracic epidural, a general anaesthetic with high-concentration volatile for uterine relaxation and an arterial line. Her MAP drifts down after the hysterotomy and the trainee proposes 'filling her up' with crystalloid.",
+  "lead": "Which intravenous fluid strategy is most appropriate?",
+  "options": [
+   "Liberal crystalloid to maintain a urine output above 1 ml/kg/h",
+   "Goal-directed crystalloid boluses until stroke volume stops rising",
+   "Restrict crystalloid to about 500–1000 ml and support pressure with vasopressors",
+   "Colloid boluses in preference to crystalloid with no volume limit",
+   "Crystalloid matched to the volume of warmed amniotic replacement fluid"
+  ],
+  "answer": 2,
+  "explanation": "In open fetal surgery crystalloid is restricted to roughly 500–1000 ml because these women are at high risk of maternal pulmonary oedema (high-dose volatile, tocolysis with magnesium). Hypotension is treated with phenylephrine or ephedrine rather than volume. Liberal or goal-directed filling ignores this risk, and fluid restriction is specifically not applied in EXIT procedures."
+ },
+ {
+  "topic": "Tocolysis & EXIT",
+  "stem": "An EXIT procedure is under way for a fetus with congenital high airway obstruction. The mother is under general anaesthesia with high-dose volatile for uterine relaxation. The neonatal team has secured the fetal airway and the umbilical cord has just been clamped and cut.",
+  "lead": "What is the most appropriate immediate change to maternal anaesthetic management?",
+  "options": [
+   "Reduce the volatile and start an oxytocin infusion",
+   "Give magnesium sulphate 6 g to prevent preterm labour",
+   "Increase the volatile to maintain uterine relaxation for closure",
+   "Restrict further crystalloid to avoid pulmonary oedema",
+   "Convert to a propofol–remifentanil technique and continue tocolysis"
+  ],
+  "answer": 0,
+  "explanation": "Once the cord is clamped in an EXIT, the goal switches from uterine relaxation to uterine tone: the volatile is cut and oxytocin started to prevent atonic haemorrhage. Magnesium tocolysis and fluid restriction belong to open fetal surgery where the pregnancy continues, not to EXIT."
+ },
+ {
+  "topic": "Fetal care",
+  "stem": "During open fetal surgery at 25 weeks, continuous fetal echocardiography shows a sudden fall in fetal heart rate. The mother's MAP has fallen 25% below baseline over the last few minutes. Fetal resuscitation drugs have been drawn up in advance.",
+  "lead": "What is the most appropriate first step?",
+  "options": [
+   "Give intramuscular atropine 20 µg/kg to the fetus",
+   "Give adrenaline 10 µg/kg to the fetus",
+   "Transfuse O-negative blood to the fetus",
+   "Give calcium gluconate 50 mg/kg to the fetus",
+   "Restore maternal blood pressure and check for cord compression"
+  ],
+  "answer": 4,
+  "explanation": "Fetal bradycardia is managed by optimising the mother first – restoring uterine perfusion with vasopressors and uterine displacement – and checking the cord for compression or kinking. Fetal atropine, adrenaline, calcium and blood are rescue measures if bradycardia persists after maternal causes are corrected."
+ },
+ {
+  "topic": "Minimally invasive",
+  "stem": "A woman with a twin pregnancy complicated by twin–twin transfusion syndrome is scheduled for fetoscopic laser ablation of placental anastomoses. Ultrasound shows an anterior placenta and the surgeon plans to use large trocars through the abdominal wall. She has no contraindication to any technique.",
+  "lead": "Which anaesthetic technique is most appropriate?",
+  "options": [
+   "Local infiltration with deep propofol sedation",
+   "Neuraxial anaesthesia with aspiration prophylaxis and left uterine displacement",
+   "General anaesthesia with high-dose volatile for uterine relaxation",
+   "Local infiltration alone without sedation",
+   "Remifentanil infusion sedation without local anaesthetic"
+  ],
+  "answer": 1,
+  "explanation": "Most minimally invasive procedures can be done with local infiltration and light sedation, but neuraxial anaesthesia is preferred when large trocars are used or the placenta is anterior (requiring a lateral entry). Deep sedation risks aspiration and excessive maternal chest movement, and GA with uterine relaxation is reserved for open procedures or fetoscopic myelomeningocele repair."
+ }
+]

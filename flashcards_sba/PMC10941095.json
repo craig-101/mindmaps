@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Neurological",
+  "stem": "A 48-year-old man has ascending weakness and areflexia that started 10 days ago, and is now admitted to ICU with falling vital capacity. Guillain–Barré syndrome is diagnosed, and he has received a full course of IVIg 2 g/kg over 5 days. The team asks about adding plasma exchange.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Add plasma exchange immediately",
+   "Repeat IVIg 2 g/kg",
+   "Start high-dose methylprednisolone",
+   "Continue supportive care without further immunotherapy",
+   "Give IVIg 0.4 g/kg daily for 5 more days"
+  ],
+  "answer": 3,
+  "explanation": "In GBS, IVIg 2 g/kg over 5 days, given within 4 weeks, is as effective as plasma exchange. It should not be combined with plasma exchange, and a repeat dose is not recommended. Corticosteroids are first-line in ADEM, not GBS, so supportive care continues."
+ },
+ {
+  "topic": "Haematology and other",
+  "stem": "A 35-year-old woman is admitted to ICU 10 days after an adenoviral-vector COVID-19 vaccine. She has cerebral venous sinus thrombosis, a platelet count of 22 × 10⁹/L and positive anti-PF4 antibodies.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "IVIg 1 g/kg early with a non-heparin anticoagulant",
+   "Unfractionated heparin infusion",
+   "Platelet transfusion and low-molecular-weight heparin",
+   "IVIg 0.4 g/kg monthly",
+   "Plasma exchange alone"
+  ],
+  "answer": 0,
+  "explanation": "VITT is treated with early IVIg 1 g/kg and a non-heparin anticoagulant. Heparin must be avoided. Low-dose monthly IVIg is used for hypogammaglobulinaemia after CAR-T therapy, not for VITT."
+ },
+ {
+  "topic": "Adverse effects (5–80%)",
+  "stem": "A 70-year-old woman with obesity, immobility and a previous DVT is starting high-dose IVIg for myasthenic crisis. Thirty minutes into the infusion she develops headache and flu-like symptoms.",
+  "lead": "What is the most appropriate approach?",
+  "options": [
+   "Stop IVIg permanently and switch to plasma exchange",
+   "Continue at the maximum rate to finish the dose quickly",
+   "Give the whole 2 g/kg dose over 1 day",
+   "Stop all fluids to reduce the risk of overload",
+   "Slow the infusion, ensure hydration and assess VTE risk"
+  ],
+  "answer": 4,
+  "explanation": "Headache and flu-like symptoms are common (up to 80%) and settle when the infusion is slowed. High-dose IVIg increases blood viscosity and the risk of arterial and venous thrombosis, so check VTE risk factors and keep her well hydrated. Hydration and avoiding nephrotoxins also reduce the risk of AKI, which occurs at days 5–10. Stopping IVIg permanently is not needed for these reactions."
+ }
+]

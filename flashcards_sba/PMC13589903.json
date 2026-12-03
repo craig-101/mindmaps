@@ -1,0 +1,44 @@
+[
+  {
+    "topic": "Interventions",
+    "stem": "A 78-year-old woman is recovering on the ward after hip fracture surgery and is at high risk of postoperative delirium. The team want to protect her sleep–wake cycle.",
+    "lead": "Which environmental measure is most likely to support her circadian rhythm?",
+    "options": [
+      "Keeping curtains closed during the day to promote rest",
+      "Routine night-time observations every hour",
+      "Bright lighting at night to aid nursing care",
+      "Constant dim lighting day and night",
+      "Bright light in the morning with dark, quiet nights"
+    ],
+    "answer": 4,
+    "explanation": "Bright morning light and dark, quiet nights reinforce the light cycle that resets the central clock; constant dim light, noise and night-time care disrupt it. Light at night suppresses melatonin, and melatonin suppression is associated with postoperative delirium."
+  },
+  {
+    "topic": "Interventions",
+    "stem": "A 72-year-old man is having major abdominal surgery and the anaesthetist is choosing perioperative drugs with sleep and circadian rhythm in mind.",
+    "lead": "Which drug choice is most consistent with protecting natural sleep and reducing delirium?",
+    "options": [
+      "Dexmedetomidine as an adjunct",
+      "Routine evening opioid boluses",
+      "Dexamethasone given in the evening",
+      "High-dose volatile maintenance",
+      "Benzodiazepine premedication"
+    ],
+    "answer": 0,
+    "explanation": "Dexmedetomidine promotes natural sleep pathways and is associated with less delirium. Dexamethasone suppresses melatonin and shifts peripheral clocks, so it is not clock-protective; general anaesthetic agents can shift the clock."
+  },
+  {
+    "topic": "Clock → drug effects",
+    "stem": "Two patients receive identical peripheral nerve blocks with the same local anaesthetic for hand surgery, one at 08:00 and the other at 15:00. The afternoon block lasts noticeably longer.",
+    "lead": "Which is the best explanation?",
+    "options": [
+      "Higher body temperature in the morning",
+      "Circadian rhythms in drug pharmacokinetics and effect",
+      "Random variation in technique",
+      "Fatigue of the anaesthetist",
+      "Greater surgical stimulation in the afternoon"
+    ],
+    "answer": 1,
+    "explanation": "Absorption, distribution, hepatic clearance and excretion follow circadian rhythms, and local anaesthetics last longest around 15:00. Time-of-day effects also affect neuromuscular blockers and opioids, and explain part of inter-patient variability."
+  }
+]

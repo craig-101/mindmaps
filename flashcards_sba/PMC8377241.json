@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Nasoendoscopy uses",
+  "stem": "A 64-year-old with a supraglottic tumour and mild stridor at rest is listed for a diagnostic laryngoscopy and biopsy. Bedside airway tests are unremarkable.",
+  "lead": "What is the most appropriate next step in airway assessment?",
+  "options": [
+   "Proceed with standard intravenous induction",
+   "Request a lateral neck radiograph",
+   "Use the Mallampati score to plan",
+   "Awake flexible nasoendoscopy before induction",
+   "Proceed with inhalational induction without further assessment"
+  ],
+  "answer": 3,
+  "explanation": "Bedside tests have poor sensitivity and positive predictive value, and NAP4 advises considering nasoendoscopy before GA in patients with a neck mass or stridor; it changes the airway plan in about a quarter of cases. The awake view may still overestimate the airway after induction."
+ },
+ {
+  "topic": "More POCUS uses",
+  "stem": "A 36-week pregnant woman with a BMI of 45 needs a caesarean section under GA. The anaesthetist cannot clearly palpate the cricothyroid membrane.",
+  "lead": "What is the most appropriate preparatory step?",
+  "options": [
+   "Rely on palpation after induction",
+   "Plan a surgical tracheostomy as first line",
+   "Use ultrasound instead of capnography to confirm tube position",
+   "Arrange CT for virtual endoscopy",
+   "Mark the cricothyroid membrane with ultrasound while she is awake"
+  ],
+  "answer": 4,
+  "explanation": "Ultrasound identifies the cricothyroid membrane better than palpation, especially in obese and pregnant patients, and should be marked while the patient is awake. Ultrasound may detect oesophageal intubation but does not replace capnography, and virtual endoscopy is static and should not delay care."
+ },
+ {
+  "topic": "VE & US limits",
+  "stem": "Virtual endoscopy reconstructed from a staging CT shows an apparent subglottic mass in a patient listed for elective thyroid surgery. Awake nasoendoscopy shows only pooled secretions at that level.",
+  "lead": "What is the most likely explanation for the discrepancy?",
+  "options": [
+   "Secretions on the scan mimicked a lesion",
+   "Nasoendoscopy cannot see the subglottis",
+   "Virtual endoscopy overestimates airway diameter",
+   "The lesion regressed since the CT",
+   "Ultrasound artefact from air"
+  ],
+  "answer": 0,
+  "explanation": "Virtual endoscopy is only as good as the scan, and secretions can mimic lesions; it is a static image rather than a contemporaneous one. Nasoendoscopy gives a real-time view, though the awake view may overestimate the airway after induction."
+ }
+]

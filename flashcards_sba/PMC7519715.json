@@ -1,0 +1,30 @@
+[
+ {
+  "topic": "Other uses",
+  "stem": "A ventilated patient with COVID-19 desaturates after being turned. Lung ultrasound of the left anterior chest shows no lung sliding, but a lung pulse synchronous with the heartbeat is visible.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Right endobronchial intubation",
+   "Left pneumothorax",
+   "Large left pleural effusion",
+   "Cardiogenic pulmonary oedema",
+   "Pulmonary embolism"
+  ],
+  "answer": 0,
+  "explanation": "Lost sliding with a preserved lung pulse means the pleura is still apposed but the lung is not ventilated, as in endobronchial intubation. In pneumothorax both sliding and lung pulse are lost. An effusion would show fluid, and oedema would show B-lines."
+ },
+ {
+  "topic": "Key principles",
+  "stem": "A patient in ICU with respiratory failure has lung ultrasound showing B-lines, a thickened irregular pleural line and subpleural consolidation. The changes are patchy and mainly posterolateral, with normal lung between abnormal areas.",
+  "lead": "Which interpretation is most appropriate?",
+  "options": [
+   "Typical of cardiogenic pulmonary oedema",
+   "Consistent with COVID-19 pneumonitis; assess the heart as well",
+   "Diagnostic of COVID-19; no further tests needed",
+   "Typical of pneumothorax",
+   "Typical of large pleural effusion"
+  ],
+  "answer": 1,
+  "explanation": "COVID-19 changes are patchy and mainly posterolateral with spared areas, unlike the homogeneous pattern of cardiogenic oedema. Lung ultrasound cannot give a definitive diagnosis on its own, so the heart should be assessed to separate cardiac from pulmonary causes."
+ }
+]

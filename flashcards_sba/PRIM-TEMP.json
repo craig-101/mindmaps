@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Three phases under GA",
+  "stem": "A 50-year-old woman has a general anaesthetic for a laparotomy. Her core temperature is 36.8 °C at induction and 35.6 °C one hour later, although the room is warm and her fluids have been warmed.",
+  "lead": "Which mechanism best explains most of this fall?",
+  "options": [
+   "Evaporative loss from the open abdomen",
+   "Conductive loss to the operating table",
+   "Reduced metabolic heat production",
+   "Redistribution of heat from core to periphery",
+   "Radiant loss to the theatre walls"
+  ],
+  "answer": 3,
+  "explanation": "The rapid fall of about 1–1.5 °C in the first hour is phase 1, caused by anaesthetic vasodilation moving heat from the core to the cooler periphery. Ongoing losses by radiation, convection and evaporation, together with lower metabolic heat production, cause the slower linear fall of phase 2. Pre-warming reduces redistribution."
+ },
+ {
+  "topic": "Heat loss",
+  "stem": "An anaesthetised adult lies largely uncovered in theatre while being positioned and prepared. The skin is dry and the air in the room is still.",
+  "lead": "By which route is most heat being lost?",
+  "options": [
+   "Radiation",
+   "Convection",
+   "Evaporation",
+   "Conduction",
+   "Respiration"
+  ],
+  "answer": 0,
+  "explanation": "Radiation accounts for about 40% of heat loss and is the largest route, followed by convection (about 30%), evaporation (about 15%, including respiratory and wound losses) and conduction (about 5%). Covering the patient and active warming reduce radiant and convective loss."
+ },
+ {
+  "topic": "Prevention (NICE)",
+  "stem": "A 68-year-old man arrives in the anaesthetic room for elective knee replacement. His core temperature is 35.7 °C. There is no clinical urgency.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Induce and start forced-air warming once draped",
+   "Induce, as the temperature will rise after a spinal",
+   "Give warm IV fluids only and proceed",
+   "Cancel the operation and rebook",
+   "Actively warm and delay induction until ≥ 36 °C"
+  ],
+  "answer": 4,
+  "explanation": "Guidance says anaesthesia should not start unless core temperature is at least 36 °C, unless surgery is urgent, so he should be actively warmed first. Starting with a low temperature makes later hypothermia, with its bleeding, infection and cardiac risks, more likely. Cancelling is unnecessary when warming can correct the problem."
+ },
+ {
+  "topic": "Three phases under GA",
+  "stem": "An 80-year-old woman has a hip fracture fixed under spinal anaesthesia with a block to T10, with light sedation. Her core temperature falls by more than 1 °C during the procedure, and she does not shiver.",
+  "lead": "Which mechanism best explains this?",
+  "options": [
+   "Spinal block raising the hypothalamic set point",
+   "Increased brown fat thermogenesis",
+   "Loss of vasoconstriction in the blocked area",
+   "Increased sweating below the block",
+   "Increased metabolic rate from the fracture"
+  ],
+  "answer": 2,
+  "explanation": "Regional anaesthesia blocks vasoconstriction (and shivering) in the blocked area, so heat redistributes from core to periphery and is lost from the blocked area. Brown fat thermogenesis matters mainly in neonates, and sweating is a response to heat, not cold."
+ }
+]

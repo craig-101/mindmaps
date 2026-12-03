@@ -1,0 +1,20 @@
+[
+{"topic": "Measures",
+ "stem": "A day-surgery unit runs a quality improvement project to discharge more patients on the day of their laparoscopic cholecystectomy. The team will track the percentage of patients discharged the same day as their outcome measure and the proportion receiving a standardised analgesia and antiemetic bundle as a process measure.",
+ "lead": "Which is the most appropriate balancing measure?",
+ "options": ["Number of patients given the bundle", "Length of the theatre list", "Unplanned readmission within 7 days", "Percentage of patients discharged the same day", "Number of staff trained in the bundle"],
+ "answer": 2,
+ "explanation": "A balancing measure checks that improving one part of the system has not caused harm elsewhere; unplanned readmission captures the risk of discharging patients too early. Same-day discharge is the outcome measure, and bundle use or staff training are process measures."},
+{"topic": "Variation",
+ "stem": "A hospital plots monthly first-case theatre start times on a run chart. For 18 months the points vary randomly around a stable median. In one month there is a run of late starts that is statistically distinct from the rest, coinciding with a broken lift to the theatre suite.",
+ "lead": "How is this variation best classified and handled?",
+ "options": ["Common-cause variation; redesign the whole start-time process", "Common-cause variation; no action needed", "Special-cause variation; redesign the whole start-time process", "Special-cause variation; identify and address the specific cause", "Unwarranted variation; compare months with a t-test"],
+ "answer": 3,
+ "explanation": "Special-cause variation is statistically distinct and arises from a specific event, so it calls for finding and dealing with that cause. Common-cause variation is inherent to the system and needs system redesign, not reaction to individual points. Before-and-after significance testing is discouraged in favour of run charts."},
+{"topic": "QI vs audit vs research",
+ "stem": "A trainee wants to reduce the time from decision to theatre for emergency laparotomy in her hospital. She plans to test small changes in successive cycles, collecting just enough real-time data to see whether each change helps.",
+ "lead": "Which activity best describes her plan?",
+ "options": ["Clinical audit", "Randomised controlled trial", "Service evaluation against a national standard", "Observational cohort research", "Quality improvement using PDSA cycles"],
+ "answer": 4,
+ "explanation": "Quality improvement is continuous and prospective, uses real-world data and tests changes iteratively in PDSA cycles. Audit provides assurance against a standard, usually sporadically and retrospectively, while research generates new generalisable knowledge and requires equipoise."}
+]

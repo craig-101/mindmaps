@@ -1,0 +1,20 @@
+[
+  {"topic": "Complications and surrogates",
+   "stem": "A trial of preoperative intravenous iron in anaemic patients having major abdominal surgery reports a significant rise in preoperative haemoglobin in the treatment group. There is no difference in transfusion rate or mortality between groups.",
+   "lead": "What is the most appropriate interpretation of the primary finding?",
+   "options": ["It proves benefit, because haemoglobin is a validated patient-reported outcome", "It shows a change in a surrogate marker that did not translate into a patient-centred benefit", "It shows harm, because mortality did not fall", "It is a patient-centred outcome, because it was measured in patients", "It is a composite outcome driven by its commonest component"],
+   "answer": 1,
+   "explanation": "Haemoglobin is a surrogate endpoint, not a patient-centred outcome. IV iron raised Hb without reducing transfusion or mortality, which shows how surrogates can improve without a meaningful effect on recovery. Measuring something in patients does not make it patient-centred or patient-reported."},
+  {"topic": "StEP-recommended measures",
+   "stem": "Researchers designing a large perioperative trial want an outcome that captures both survival and the patient's level of disability at follow-up. They plan to define a good result as the patient being alive without significant disability.",
+   "lead": "Which measure is most suitable for defining disability-free survival?",
+   "options": ["EQ-5D-5L index score", "Clavien–Dindo complication grade", "WHODAS 2.0 score below 25%", "QoR-15 score", "Days alive and out of hospital at 30 days"],
+   "answer": 2,
+   "explanation": "Disability-free survival is defined using WHODAS 2.0 (12-item), with a score below 25% indicating no significant disability. EQ-5D-5L measures health-related quality of life, QoR-15 measures early comfort and recovery, and DAOH30 is an administrative life-impact measure. Clavien–Dindo is a clinician grading of complications."},
+  {"topic": "Caveats",
+   "stem": "A trial reports a reduction in a composite outcome of 'death, myocardial infarction, stroke or postoperative delirium' with a new anaesthetic technique. Most of the events in both groups were mild delirium.",
+   "lead": "What is the most appropriate way to interpret this result?",
+   "options": ["Look at each component, because the effect may be driven by the commonest and mildest event", "Accept that the technique reduces mortality", "Reject the result, because composite outcomes are never valid", "Assume each component was reduced equally", "Reanalyse using troponin as the primary outcome"],
+   "answer": 0,
+   "explanation": "Composite outcomes are often driven by the commonest, mildest event (as in REGAIN), so the components must be interpreted individually. A reduction in the composite does not show fewer deaths, and troponin is a surrogate rather than a patient-centred outcome."}
+]

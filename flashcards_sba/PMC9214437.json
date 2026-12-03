@@ -1,0 +1,20 @@
+[
+{"topic": "Monitoring",
+ "stem": "A 74-year-old man is having an ERCP under propofol sedation, receiving 4 litres/min oxygen via nasal cannulae. His SpO₂ remains 98%, but a nurse notices that he seems to be breathing less.",
+ "lead": "Which monitor will most reliably detect apnoea or airway obstruction early?",
+ "options": ["Pulse oximetry", "Processed EEG", "Sedation score every 5 minutes", "Non-invasive blood pressure", "Capnography via the nasal cannulae"],
+ "answer": 4,
+ "explanation": "Capnography is now core monitoring for sedation: it detects apnoea, bradypnoea and obstruction early, before desaturation, especially when supplemental oxygen is given. Pulse oximetry lags behind hypoventilation in a patient on oxygen. Processed EEG may help avoid unnecessarily deep sedation but does not detect apnoea."},
+{"topic": "Fasting",
+ "stem": "A 60-year-old man with no reflux or gastroparesis is listed for a colonoscopy under moderate sedation with propofol. He drank a cup of black tea 90 minutes ago. The endoscopist asks whether the procedure must be postponed.",
+ "lead": "What is the most appropriate decision?",
+ "options": ["Postpone until at least 6 hours after the tea", "Proceed after an individualised assessment of aspiration risk", "Convert to general anaesthesia with rapid sequence induction", "Give metoclopramide and wait 2 hours", "Proceed without sedation"],
+ "answer": 1,
+ "explanation": "International consensus is that aspiration risk during procedural sedation is negligible, and concerns are out of proportion to the risk, so an algorithm-based individualised approach is recommended rather than rigid fasting rules. Postponing or converting to GA exposes him to unnecessary delay or risk."},
+{"topic": "Drugs",
+ "stem": "A 30-year-old man in the emergency department needs reduction of a dislocated shoulder. He is in severe pain and the team want sedation that provides analgesia while preserving breathing, with fewer psychiatric side effects than a single agent.",
+ "lead": "Which sedation technique is most appropriate?",
+ "options": ["Dexmedetomidine infusion", "Midazolam boluses alone", "Propofol boluses alone", "Ketamine combined with propofol", "Remifentanil infusion alone"],
+ "answer": 3,
+ "explanation": "Ketamine is analgesic and preserves breathing, and combining it with propofol reduces its psychiatric effects. Dexmedetomidine has a slow onset and causes bradycardia and hypotension without clear advantage, and propofol alone gives no analgesia and commonly causes hypotension."}
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Pareto analysis",
+ "stem": "A department's QI team is reducing inadvertent perioperative hypothermia. Their audit lists eight contributing causes. A shortage of warming devices and a cold preoperative waiting area together account for 84% of cases, and the other six causes make up the rest.",
+ "lead": "What is the most appropriate way to prioritise the interventions?",
+ "options": ["Address all eight causes at the same time", "Start with the cause that is easiest to fix", "Start with the six least common causes", "Address warming devices and the waiting area first", "Repeat the audit before acting on any cause"],
+ "answer": 3,
+ "explanation": "Pareto analysis ranks causes by frequency and plots a cumulative percentage line, following the 80/20 rule. Fixing the few biggest causes first gives the greatest improvement. In the example, a previous audit had not been acted on, so repeating the audit without acting would add nothing."},
+{"topic": "FMEA",
+ "stem": "Before introducing a new electronic prescribing process for epidural infusions on a labour ward, a QI lead wants to identify in advance how the process could fail. She also wants to rank each failure by how serious and how likely it is.",
+ "lead": "Which tool is most appropriate?",
+ "options": ["Failure modes and effects analysis", "Root cause analysis", "Pareto chart", "Run chart", "Lewin's change model"],
+ "answer": 0,
+ "explanation": "FMEA is a prospective tool. It identifies the ways a process could fail and scores each by severity and likelihood so that prevention can be prioritised. Root cause analysis is retrospective, after an event. Pareto and run charts analyse existing data rather than predicting failures."},
+{"topic": "Sustainability",
+ "stem": "A successful QI project has improved preoperative carbohydrate loading over six months. The project lead, who has driven the change personally, is about to rotate to another hospital.",
+ "lead": "Which action is most likely to make the improvement last?",
+ "options": ["Present the results at a national meeting", "Ask the lead's successor to send weekly reminder emails", "Stop data collection, as the target has been met", "Rely on staff enthusiasm, built by celebrating early wins", "Build the change into routine systems, with ongoing measurement owned by the team"],
+ "answer": 4,
+ "explanation": "Sustainability comes from standardising and hard-wiring the change into routine systems, with ongoing measurement and ownership by the team, and it should be planned before the project ends. Reminders and enthusiasm alone fade, and stopping measurement removes the feedback that keeps momentum."}
+]

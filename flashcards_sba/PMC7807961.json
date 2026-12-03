@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Indications",
+  "stem": "A 24-year-old man is brought to the emergency department of a major trauma centre with a single stab wound to the left parasternal area. He lost his central pulse 3 minutes ago, having had signs of life on arrival. The airway and intravenous access are being managed by other team members.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Needle pericardiocentesis under ultrasound guidance",
+   "Continue closed chest compressions and give adrenaline",
+   "Urgent transfer to theatre for median sternotomy",
+   "Bilateral needle decompression and stop if no ROSC",
+   "Immediate resuscitative clamshell thoracotomy"
+  ],
+  "answer": 4,
+  "explanation": "A penetrating chest wound with a recent arrest is the main indication for resuscitative thoracotomy, which should start within 10 minutes of arrest; a single knife wound to the heart with tamponade has the best outcome. Closed compressions cannot fill a tamponaded heart, needle aspiration fails with clotted blood, and transfer to theatre wastes critical time. Airway and IV access should run in parallel, not before thoracotomy."
+ },
+ {
+  "topic": "Clamshell: heart",
+  "stem": "During a clamshell thoracotomy for a stab wound, the pericardium is tense and blue. The operator is about to open it.",
+  "lead": "Which technique is most appropriate?",
+  "options": [
+   "Tent the pericardium and open it vertically",
+   "Open it horizontally along the diaphragm",
+   "Needle pericardiocentesis through the opened chest",
+   "Leave it closed and start internal massage",
+   "Open it transversely across the phrenic nerves"
+  ],
+  "answer": 0,
+  "explanation": "The pericardium is tented and opened vertically to spare the phrenic nerves, then clot is scooped out and the wound closed. Releasing tamponade is a key aim, so massage through a closed pericardium or needle aspiration of clot is ineffective."
+ },
+ {
+  "topic": "Anaesthesia",
+  "stem": "After resuscitative thoracotomy and closure of a cardiac wound, a 25-year-old man achieves ROSC and starts to move and grimace. His systolic pressure is 80 mmHg.",
+  "lead": "What is the most appropriate anaesthetic management?",
+  "options": [
+   "Fentanyl 3 µg/kg to blunt the stress response",
+   "Low-dose ketamine titrated to effect",
+   "Propofol 2 mg/kg bolus",
+   "Sevoflurane via the ventilator",
+   "No anaesthesia; he is still too unstable"
+  ],
+  "answer": 1,
+  "explanation": "Patients may wake after ROSC; ketamine at around 1 mg/kg, titrated down if unstable, is appropriate. Fentanyl's sympatholysis can precipitate collapse and propofol would cause profound hypotension. Withholding anaesthesia from a waking patient is inappropriate."
+ },
+ {
+  "topic": "Restarting the heart",
+  "stem": "After the tamponade is released during a clamshell thoracotomy, the heart is seen to be in ventricular fibrillation. Internal paddles are available.",
+  "lead": "What is the most appropriate internal shock energy to start with?",
+  "options": [
+   "2 J",
+   "10 J",
+   "50 J",
+   "150 J",
+   "200 J"
+  ],
+  "answer": 1,
+  "explanation": "Internal defibrillation starts at 10 J, increasing to 20 J. Alternatively the chest can be closed and the shock given externally. 150–200 J are external energies and would injure the myocardium if given directly."
+ }
+]

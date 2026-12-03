@@ -1,0 +1,20 @@
+[
+{"topic": "Parkinson's disease",
+ "stem": "A 62-year-old man with idiopathic Parkinson's disease has disabling motor fluctuations and dyskinesia despite optimised drugs. In a levodopa challenge his UPDRS III score improves by 45%. Neuropsychology shows no dementia.",
+ "lead": "Which DBS target is most appropriate?",
+ "options": ["VIM thalamus", "Subthalamic nucleus", "Substantia nigra pars compacta", "Anterior thalamus", "Nucleus accumbens"],
+ "answer": 1,
+ "explanation": "He meets selection criteria: advanced idiopathic PD with fluctuations and a ≥30% UPDRS III response to levodopa. STN (or GPi) is the target for PD, with STN having well-established benefit at 5 years. VIM thalamus is used for essential tremor."},
+{"topic": "General selection",
+ "stem": "A DBS service reviews its poor outcomes and finds that over 30% of failures relate to one factor.",
+ "lead": "Which factor is most likely responsible?",
+ "options": ["Lead fracture", "Infection", "Intracranial haemorrhage", "Poor patient selection", "Inaccurate MRI–CT fusion"],
+ "answer": 3,
+ "explanation": "More than 30% of DBS failures are due to poor patient selection, which needs MDT assessment, family involvement and baseline neuropsychology, excluding dementia, psychosis and refractory depression."},
+{"topic": "Complications",
+ "stem": "A 70-year-old hypertensive man is having awake DBS lead placement with microelectrode recording. The surgeon asks you to keep his blood pressure controlled.",
+ "lead": "What is the main reason for this request?",
+ "options": ["To reduce intracranial haemorrhage risk", "To reduce brain shift", "To improve microelectrode signals", "To prevent air embolism", "To reduce infection risk"],
+ "answer": 0,
+ "explanation": "Haemorrhage occurs in 0.2–12.5% and its risk increases with age, hypertension and microelectrode recording. Brain shift is caused by CSF loss and pneumocephalus, not blood pressure."}
+]

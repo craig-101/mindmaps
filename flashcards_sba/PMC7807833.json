@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Key triggers",
+  "stem": "A 62-year-old woman taking sertraline for depression is having parathyroidectomy. The surgeon asks for methylene blue to help identify the parathyroid glands.",
+  "lead": "What is the most appropriate response?",
+  "options": [
+   "Suggest an alternative dye and agree an MDT plan",
+   "Give it and add ondansetron for nausea",
+   "Stop the sertraline for 24 hours before giving it",
+   "Give it with prophylactic cyproheptadine",
+   "Give it, as risk exists only with MAOIs"
+  ],
+  "answer": 0,
+  "explanation": "Methylene blue inhibits MAO-A and is the most commonly reported perioperative trigger, especially in patients on SSRIs. Alternative dyes (indigo carmine, indocyanine green) and an MDT plan are advised. Psychotropics should not be stopped routinely, and ondansetron is itself serotonergic."
+ },
+ {
+  "topic": "Differentials",
+  "stem": "A 55-year-old on fluoxetine wakes slowly after cardiac surgery with high-dose fentanyl. In ICU he is agitated and sweating, with temperature 38.6°C, heart rate 125, hyperreflexia and inducible ankle clonus.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Malignant hyperthermia",
+   "Serotonin syndrome",
+   "Neuroleptic malignant syndrome",
+   "Opioid toxicity",
+   "Emergence delirium"
+  ],
+  "answer": 1,
+  "explanation": "A serotonergic drug plus inducible clonus with agitation and sweating meets the Hunter criteria; fentanyl after cardiac surgery is a typical setting. MH causes rigidity with hyporeflexia and no myoclonus, NMS has a gradual onset with lead-pipe rigidity, opioid toxicity causes miosis and hyporeflexia, and delirium has no clonus."
+ },
+ {
+  "topic": "Haemodynamics & temperature",
+  "stem": "A patient with severe serotonin syndrome in ICU has a temperature of 41.5°C despite cooling, with marked muscle rigidity.",
+  "lead": "What is the most appropriate management of the hyperthermia?",
+  "options": [
+   "Intravenous paracetamol",
+   "Dantrolene as first-line therapy",
+   "Sedate, ventilate and give a non-depolarising neuromuscular blocker",
+   "Sedate, intubate with suxamethonium and ventilate",
+   "Ephedrine to support perfusion during cooling"
+  ],
+  "answer": 2,
+  "explanation": "The hyperthermia is muscular in origin, so paracetamol does not work; above 41°C patients need sedation, ventilation and non-depolarising neuromuscular block. Suxamethonium should be avoided, and dantrolene is unproven. Indirect vasopressors such as ephedrine should be avoided."
+ },
+ {
+  "topic": "Specific therapy",
+  "stem": "A ventilated patient with moderate serotonin syndrome remains agitated with clonus despite stopping triggers and giving benzodiazepines. He has a nasogastric tube.",
+  "lead": "Which is the most appropriate specific treatment?",
+  "options": [
+   "Haloperidol by intravenous bolus",
+   "Ondansetron for nausea and agitation",
+   "Tramadol for analgesia and sedation",
+   "Cyproheptadine 12 mg via NG tube, then 2 mg every 2 hours",
+   "Dexmedetomidine as a loading bolus"
+  ],
+  "answer": 3,
+  "explanation": "Cyproheptadine is given crushed via NG tube, 12 mg and then 2 mg every 2 hours. Ondansetron and tramadol are serotonergic. Dexmedetomidine can help refractory cases but is given as an infusion without a bolus, and antipsychotics have little supporting data."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Targets before surgery",
+  "stem": "A 5-week-old boy with pyloric stenosis was admitted 12 hours ago and has received intravenous glucose–saline with potassium. The surgeon wants to operate this evening. Repeat bloods show Na+ 133 mmol/l, Cl– 96 mmol/l, K+ 3.3 mmol/l and HCO3– 31 mmol/l, and urine output is 0.6 ml/kg/h.",
+  "lead": "What is the most appropriate plan?",
+  "options": [
+   "Proceed with surgery this evening",
+   "Continue resuscitation and delay surgery until biochemistry and urine output are corrected",
+   "Proceed with surgery, giving a potassium infusion intraoperatively",
+   "Proceed with surgery after a single 20 ml/kg saline bolus",
+   "Give intravenous ammonium chloride and operate in 1 hour"
+  ],
+  "answer": 1,
+  "explanation": "Pyloric stenosis is a medical, not surgical, emergency, and surgery should wait until Cl– is at least 106 mmol/l, Na+ above 135 mmol/l, HCO3– no higher than 26 mmol/l and urine output above 1 ml/kg/h. Uncorrected alkalosis causes postoperative apnoea and uncorrected hypokalaemia causes arrhythmias."
+ },
+ {
+  "topic": "Resuscitation",
+  "stem": "A 4 kg, 4-week-old infant with pyloric stenosis is lethargic with sunken fontanelle, poor capillary refill and an estimated 15% dehydration. Plasma chloride is 84 mmol/l.",
+  "lead": "What initial intravenous bolus is most appropriate?",
+  "options": [
+   "40 ml 0.9% saline",
+   "80 ml 0.9% saline",
+   "120 ml 0.9% saline",
+   "200 ml 0.9% saline",
+   "600 ml 0.9% saline"
+  ],
+  "answer": 1,
+  "explanation": "Severe dehydration is treated with a 20 ml/kg bolus of 0.9% saline: 20 × 4 = 80 ml, followed by glucose–saline with potassium. 600 ml is the whole estimated 15% deficit and must not be given as a bolus; 40 ml is 10 ml/kg."
+ },
+ {
+  "topic": "Before induction",
+  "stem": "A 6-week-old infant with corrected biochemistry is brought to theatre for pyloromyotomy. A nasogastric tube is in place on free drainage, and the ward reports little drainage over the last few hours.",
+  "lead": "What is the most appropriate step immediately before induction?",
+  "options": [
+   "Remove the nasogastric tube to improve the mask seal",
+   "Give metoclopramide intravenously",
+   "Plan an awake intubation",
+   "Give ranitidine and proceed",
+   "Aspirate the nasogastric tube with the infant supine, lateral and head-down"
+  ],
+  "answer": 4,
+  "explanation": "The stomach should be aspirated through the nasogastric tube in the supine, lateral and head-down positions before induction to reduce aspiration risk; free drainage does not guarantee an empty stomach. Awake intubation should be abandoned in favour of an intravenous or gas induction."
+ },
+ {
+  "topic": "Analgesia",
+  "stem": "A term 5-week-old girl has had an uncomplicated pyloromyotomy under general anaesthesia. You are planning analgesia before she wakes.",
+  "lead": "Which analgesic plan is most appropriate?",
+  "options": [
+   "Rectal paracetamol and wound infiltration with bupivacaine",
+   "Intravenous morphine and rectal paracetamol",
+   "Intravenous fentanyl and wound infiltration",
+   "Oral codeine and rectal paracetamol",
+   "Intravenous morphine infusion with apnoea monitoring"
+  ],
+  "answer": 0,
+  "explanation": "Opioids should be avoided because of the risk of postoperative apnoea, made worse by any residual alkalosis. A rectal paracetamol load with wound infiltration of bupivacaine 0.25% (up to 2 mg/kg) provides adequate analgesia, and the infant should be extubated fully awake."
+ }
+]

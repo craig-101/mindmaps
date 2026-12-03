@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Day 1: lines out, mobilise",
+  "stem": "A 4-year-old is on the ward on day 1 after ASD closure on an enhanced recovery pathway. Chest drain output has been 0.4 ml/kg/h overnight, and his arterial line and urinary catheter have been removed after morning bloods. The surgeons are on site.",
+  "lead": "What is the most appropriate next step in line and drain management?",
+  "options": [
+   "Remove the central line first, then the drains the next day",
+   "Leave all lines and drains until day 2 discharge",
+   "Check drain patency, remove pacing wires, then remove drains with CXR and 4 h monitoring",
+   "Remove drains overnight to save time on day 2",
+   "Remove pacing wires only after discharge echo"
+  ],
+  "answer": 2,
+  "explanation": "On day 1 pacing wires are removed in daytime with surgeons on site, after checking that the drains are patent so any bleeding can be detected. Drains are removed if output is <0.6 ml/kg/h, followed by CXR and 4 h of monitoring, and the CVC comes out in the afternoon. Delaying removal undermines the aim of mobilising and discharge on day 2."
+ },
+ {
+  "topic": "Selection",
+  "stem": "A cardiac MDT is reviewing patients for a paediatric cardiac ERAS pathway at a Joint Cardiac Conference.",
+  "lead": "Which patient is the most suitable candidate?",
+  "options": [
+   "A neonate with hypoplastic left heart syndrome for stage 1 palliation",
+   "A 6-year-old for elective repair of an isolated coarctation",
+   "An infant with pulmonary atresia needing complex unifocalisation",
+   "A child for emergency redo valve surgery with ventricular dysfunction",
+   "An infant with complex single ventricle physiology for Glenn"
+  ],
+  "answer": 1,
+  "explanation": "Patients are selected at MDT for lower-complexity operations, guided by RACHS 1–3 and PRAiS scores, with examples including ASD, VSD, RV–PA conduit, subaortic stenosis and coarctation. Complex neonatal palliation and emergency redo surgery with ventricular dysfunction fall outside this group. The pathway should be abandoned whenever the course becomes complicated."
+ },
+ {
+  "topic": "Sedation and drugs",
+  "stem": "A 2-year-old is admitted to CICU after VSD repair and is to be extubated within 4 h. He needs sedation in the meantime and you wish to minimise emergence delirium.",
+  "lead": "Which sedation regimen is most appropriate?",
+  "options": [
+   "Propofol and morphine",
+   "Midazolam and fentanyl",
+   "Ketamine and remifentanil",
+   "Clonidine and fentanyl",
+   "Dexmedetomidine and morphine"
+  ],
+  "answer": 4,
+  "explanation": "For children under 3 years, dexmedetomidine with morphine is used, and dexmedetomidine reduces emergence delirium. Propofol with morphine is used for older children. Long-acting respiratory depressants are avoided to allow early extubation."
+ }
+]

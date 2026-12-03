@@ -1,0 +1,20 @@
+[
+{"topic": "After nerve injury",
+ "stem": "In a model of chronic neuropathic pain after peripheral nerve injury, ATP released in the dorsal horn activates a population of central nervous system cells. These cells release BDNF and IL-1β, and the pain continues after the injury has healed.",
+ "lead": "Which cell type is principally responsible for this response?",
+ "options": ["Oligodendrocytes", "Microglia", "Schwann cells", "Ependymal cells", "Dorsal root ganglion neurons"],
+ "answer": 1,
+ "explanation": "After nerve injury, ATP activates microglia, which release BDNF and IL-1β. MCP-1 also recruits immune cells. Signalling through toll-like receptors 2 and 4 and p38 MAPK to NF-κB creates a positive feedback loop, so glia keep pain going after the injury has healed."},
+{"topic": "Spinal cord stimulation",
+ "stem": "A 45-year-old woman with CRPS has good relief from BURST spinal cord stimulation. CSF sampling studies show a change in a cytokine that opposes the pro-nociceptive actions of IL-1β, TNF-α and IL-6.",
+ "lead": "Which cytokine change best explains this?",
+ "options": ["A fall in IL-4", "A rise in IL-6", "A rise in TNF-α", "A rise in IL-10", "A fall in IL-13"],
+ "answer": 3,
+ "explanation": "IL-10, IL-4 and IL-13 are anti-inflammatory cytokines, and BURST stimulation raises IL-10. IL-1β, TNF-α and IL-6 promote pain: TNF-α boosts NMDA and AMPA activity, and IL-6 weakens GABA and glycine inhibition. SCS also lowers CSF VEGF and reduces CSF immune proteins."},
+{"topic": "Antidepressants",
+ "stem": "A 52-year-old man with painful neuropathy and low mood improves on low-dose amitriptyline. His physician explains that the benefit may involve neuroimmune effects as well as monoamine reuptake inhibition.",
+ "lead": "Which neuroimmune action of amitriptyline best explains this?",
+ "options": ["Reduced toll-like receptor 4 signalling", "Blockade of NGF binding to TrkA receptors", "Increased release of TNF-α", "Increased microglial activation", "Direct antagonism of IL-10"],
+ "answer": 0,
+ "explanation": "Antidepressants lower IL-1β and IL-6, and amitriptyline reduces TLR4 signalling, which links mood, sleep and pain. Blocking NGF at TrkA is the action of anti-NGF antibodies, which are the most promising antibody therapy. Increasing TNF-α or microglial activation would worsen pain."}
+]

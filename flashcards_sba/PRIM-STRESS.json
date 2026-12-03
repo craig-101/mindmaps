@@ -1,0 +1,20 @@
+[
+{"topic": "Nutrition in critical illness",
+ "stem": "A 45-year-old man with alcohol dependence has eaten very little for 3 weeks before admission to critical care. Two days after full-rate nasogastric feeding is started he develops muscle weakness and difficulty weaning from the ventilator.",
+ "lead": "Which biochemical abnormality is most likely to be responsible?",
+ "options": ["Hypernatraemia", "Hypercalcaemia", "Hypophosphataemia", "Hyperkalaemia", "Hyperglycaemia"],
+ "answer": 2,
+ "explanation": "Refeeding syndrome causes falls in phosphate, potassium and magnesium as nutrition drives them into cells; hypophosphataemia causes muscle weakness including respiratory muscle failure. Potassium falls rather than rises."},
+{"topic": "Energy",
+ "stem": "Indirect calorimetry is performed on a fasted patient on the intensive care unit. Carbon dioxide production is 175 ml/min and oxygen consumption is 250 ml/min.",
+ "lead": "Which fuel is the patient predominantly oxidising?",
+ "options": ["Fat", "Carbohydrate", "Protein", "A mixture dominated by carbohydrate", "Ketones derived from carbohydrate"],
+ "answer": 0,
+ "explanation": "RQ = CO₂ produced / O₂ consumed = 175 / 250 = 0.7, which corresponds to fat oxidation. Carbohydrate gives an RQ of 1.0 and protein about 0.8."},
+{"topic": "Modifying the response",
+ "stem": "A 72-year-old woman with type 2 diabetes is having a total knee replacement. The anaesthetist wants to minimise the perioperative hyperglycaemia and catabolism that accompany the surgical stress response.",
+ "lead": "Which anaesthetic technique most effectively attenuates the stress response for this operation?",
+ "options": ["Volatile-based general anaesthesia alone", "Neuraxial (spinal or epidural) anaesthesia", "Induction with etomidate", "Prolonged preoperative fasting", "Low-dose opioid analgesia alone"],
+ "answer": 1,
+ "explanation": "Neuraxial block for pelvic and lower limb surgery attenuates the neuroendocrine stress response. Etomidate suppresses cortisol but is not a strategy to modify the response, and prolonged fasting worsens insulin resistance, which carbohydrate loading and early feeding reduce."}
+]

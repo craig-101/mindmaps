@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Class IV & magnesium",
+  "stem": "A 68-year-old woman in recovery after hip surgery develops runs of polymorphic broad-complex tachycardia with a twisting QRS axis, self-terminating after 10–20 s. Between runs the QTc is 560 ms. Her serum magnesium is within the normal range and potassium is 4.1 mmol/L.",
+  "lead": "What is the most appropriate drug treatment?",
+  "options": [
+   "Amiodarone 300 mg over 10 min",
+   "Sotalol",
+   "Flecainide",
+   "Magnesium sulphate 1–2 g intravenously",
+   "Adenosine 6 mg rapid bolus"
+  ],
+  "answer": 3,
+  "explanation": "This is torsade de pointes, which is treated with intravenous magnesium 1–2 g even when serum magnesium is normal. Amiodarone and sotalol prolong the action potential and QT and may worsen torsade (sotalol, a pure IKr blocker, particularly carries a torsade risk). Adenosine has no role in ventricular arrhythmia."
+ },
+ {
+  "topic": "Perioperative approach",
+  "stem": "A 72-year-old man with previous myocardial infarction and LVEF 35% develops new-onset AF at 140 beats/min on day 2 after coronary artery bypass grafting. He is haemodynamically stable, potassium and magnesium have been corrected, and the team wants to restore sinus rhythm pharmacologically.",
+  "lead": "Which drug is most appropriate?",
+  "options": [
+   "Amiodarone",
+   "Flecainide",
+   "Verapamil",
+   "Digoxin",
+   "Sotalol"
+  ],
+  "answer": 0,
+  "explanation": "Amiodarone is effective for most perioperative arrhythmias, including rhythm control in AF, with little proarrhythmia. Flecainide is restricted to structurally normal hearts (CAST showed increased sudden death after MI), verapamil is avoided in heart failure, and digoxin controls rate rather than restoring sinus rhythm."
+ },
+ {
+  "topic": "Use dependency",
+  "stem": "A patient with an acute anterior myocardial infarction has recurrent sustained monomorphic VT and is started on lidocaine. A trainee notes that lidocaine has little effect on conduction in normal myocardium at normal heart rates.",
+  "lead": "Which mechanism best explains why lidocaine is selectively effective in this situation?",
+  "options": [
+   "It blocks HCN channels and slows phase 4 depolarisation",
+   "It blocks IKr and prolongs the action potential",
+   "It binds open and inactivated Na⁺ channels, so block is greater at fast rates and in ischaemic tissue",
+   "It blocks L-type Ca²⁺ channels and reduces delayed afterdepolarisations",
+   "It blocks β₁-receptors and reduces sympathetic drive"
+  ],
+  "answer": 2,
+  "explanation": "Class Ib drugs show use dependency: they bind active and inactivated Na⁺ channels rather than resting ones, so their effect is greatest at fast rates and in depolarised ischaemic tissue. This is why lidocaine is used for VT in ischaemia and has no atrial effect. Class III IKr blockers show the opposite, reverse use dependency."
+ },
+ {
+  "topic": "Perioperative approach",
+  "stem": "During a laparoscopic colectomy a 65-year-old man has frequent ventricular ectopics and occasional runs of non-sustained VT of 4–5 beats. Blood pressure is stable. An arterial blood gas shows potassium 3.2 mmol/L and normal oxygenation.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Amiodarone 300 mg over 10 min",
+   "Correct potassium and magnesium and look for other precipitants, without an antiarrhythmic",
+   "Lidocaine bolus followed by an infusion",
+   "Esmolol bolus followed by an infusion",
+   "Synchronised DC cardioversion"
+  ],
+  "answer": 1,
+  "explanation": "PVCs and non-sustained VT need no drug therapy; the priority is to correct precipitants, including potassium and magnesium, ischaemia and hypoxia. Antiarrhythmics can be proarrhythmic and inappropriate use increases mortality. Cardioversion is for unstable sustained arrhythmias."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Bradycardia and pre-eclampsia",
+  "stem": "During elective Caesarean section under spinal anaesthesia, before delivery, a woman on a phenylephrine infusion at 50 µg/min has a heart rate of 48 beats/min and BP of 85/50 mmHg (baseline 120/75). She feels nauseated.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "Increase the phenylephrine infusion to 100 µg/min",
+   "Give a phenylephrine 100 µg bolus",
+   "Give ephedrine 5 mg",
+   "Give glycopyrrolate 200 µg",
+   "Give a rapid 1 L crystalloid bolus only"
+  ],
+  "answer": 3,
+  "explanation": "A heart rate below 60 with low BP before delivery is treated with glycopyrrolate 200 µg. More phenylephrine would worsen the reflex bradycardia and cut cardiac output. Ephedrine 5 mg is reserved for after delivery because it crosses the placenta and causes fetal acidosis."
+ },
+ {
+  "topic": "Phenylephrine (first line)",
+  "stem": "Ten minutes into a Caesarean section under spinal anaesthesia, the phenylephrine infusion has been increased to 120 µg/min, but SBP stays at 75% of baseline. Heart rate is 80 beats/min.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Check the infusion tubing, cannula and BP cuff",
+   "Increase phenylephrine to 200 µg/min",
+   "Give ephedrine 15 mg",
+   "Start an adrenaline infusion",
+   "Convert to general anaesthesia"
+  ],
+  "answer": 0,
+  "explanation": "Needing more than 100 µg/min of phenylephrine should prompt a check for a disconnected or tissued line or a faulty BP cuff, and then consider switching to noradrenaline. Escalating the dose without checking delivery may give a large bolus once the problem is fixed. Ephedrine before delivery causes fetal acidosis."
+ },
+ {
+  "topic": "Bradycardia and pre-eclampsia",
+  "stem": "You are switching from phenylephrine to noradrenaline boluses for spinal-induced hypotension at Caesarean section. A colleague has been giving phenylephrine 100 µg boluses with good effect.",
+  "lead": "What is the approximately equivalent noradrenaline bolus dose?",
+  "options": [
+   "0.8 µg",
+   "4 µg",
+   "8 µg",
+   "16 µg",
+   "80 µg"
+  ],
+  "answer": 2,
+  "explanation": "Phenylephrine 50 µg is roughly equivalent to noradrenaline 4 µg, so 100 µg is about 8 µg. 4 µg is the equivalent of 50 µg phenylephrine, and 80 µg is a tenfold error. Typical noradrenaline boluses are 4–6 µg."
+ },
+ {
+  "topic": "Ephedrine and adrenaline",
+  "stem": "A unit audits cord gases after elective Caesarean section. Lower umbilical artery pH is found when ephedrine is used as the main vasopressor before delivery, compared with phenylephrine or noradrenaline infusions.",
+  "lead": "Which mechanism best explains the finding?",
+  "options": [
+   "Ephedrine causes maternal reflex bradycardia, reducing uteroplacental flow",
+   "Ephedrine is a pure α1-agonist causing uterine artery vasoconstriction",
+   "Ephedrine is metabolised by placental cholinesterase",
+   "Ephedrine has too rapid an onset, causing rebound hypotension",
+   "Ephedrine crosses the placenta and causes fetal acidosis"
+  ],
+  "answer": 4,
+  "explanation": "Ephedrine is an indirect-acting drug with slow onset that crosses the placenta and causes fetal acidosis, so it is reserved for after delivery. Reflex bradycardia is a feature of phenylephrine, the pure α1-agonist. In network meta-analysis, noradrenaline was associated with the least acidosis."
+ }
+]

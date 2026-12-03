@@ -1,0 +1,30 @@
+[
+{"topic": "Gauss lines",
+ "stem": "A ventilated ICU patient on noradrenaline, propofol and fentanyl infusions needs an urgent MRI brain. The pumps are standard ICU syringe drivers.",
+ "lead": "How should the infusions be managed during the scan?",
+ "options": ["Keep the pumps on the trolley at the patient's side", "Place the pumps inside the 30 G line", "Stop all infusions for the duration of the scan", "Convert infusions to intermittent boluses", "Site the pumps outside the 30 G line with extension lines via the waveguide"],
+ "answer": 4,
+ "explanation": "Infusion pumps fail at around 30 G, so they must be kept outside the 30 G line (or outside the room) with long extension lines passed through the waveguide. Stopping vasopressor and sedative infusions is unsafe, and ferromagnetic equipment close to the bore also becomes a projectile at 50 G."
+},
+{"topic": "Monitoring",
+ "stem": "A child under general anaesthesia in a 1.5 T scanner has a normal potassium on a pre-scan blood gas. Once the patient enters the bore, the ECG monitor shows tall peaked T waves and ST changes; SpO2, ETCO2 and blood pressure are unchanged.",
+ "lead": "What is the most likely explanation?",
+ "options": ["Acute hyperkalaemia", "Magnetic field artefact on the ECG", "Myocardial ischaemia", "Burn from looped ECG cables", "Gadolinium reaction"],
+ "answer": 1,
+ "explanation": "The static magnetic field induces ECG artefact that commonly mimics hyperkalaemia or ischaemia, particularly affecting the T wave and ST segment. With normal potassium and stable haemodynamics, a primary cardiac cause is unlikely; short, braided leads in a narrow triangle reduce artefact."
+},
+{"topic": "The magnet",
+ "stem": "During a scan of an anaesthetised patient, a radiographer activates a quench of the superconducting magnet because a colleague is pinned against the bore by an oxygen cylinder.",
+ "lead": "What is the main immediate hazard to people in the scanner room?",
+ "options": ["Hypoxia from escaping helium", "Radiofrequency heating burns", "Hypothermia from cold gas", "Electrical shock from gradient coils", "Acoustic injury above 85 dB"],
+ "answer": 0,
+ "explanation": "A quench releases helium from the superconducting magnet, which can displace oxygen and make the room hypoxic. The magnet is otherwise always on, which is why it must be treated as permanently live and a rapid evacuation plan is needed."
+},
+{"topic": "Sedation or GA?",
+ "stem": "A 4-year-old child with a posterior fossa tumour, morning vomiting and papilloedema needs an MRI scan. He is unlikely to lie still for 45 minutes.",
+ "lead": "What is the most appropriate anaesthetic approach?",
+ "options": ["Oral chloral sedation by the sedation team", "Intravenous midazolam sedation", "General anaesthesia with a secured airway and controlled ventilation", "Scan without sedation using a feed-and-wrap technique", "Deep propofol sedation with an unprotected airway"],
+ "answer": 2,
+ "explanation": "Sedation is contraindicated in raised ICP because hypoventilation raises PaCO2 and ICP; GA with a secured airway gives controlled ventilation and guaranteed stillness. The airway is inaccessible in the bore, so it should be secured before the scan."
+}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Diagnosis",
+  "stem": "A 24-year-old woman is seen in pre-assessment after a family member died suddenly. Her ECG shows a heart rate of 100 beats/min (RR interval 0.6 s) and a measured QT interval of 400 ms. Her electrolytes are normal and she takes no medications.",
+  "lead": "What is her QTc using Bazett's formula?",
+  "options": [
+   "310 ms",
+   "400 ms",
+   "480 ms",
+   "516 ms",
+   "667 ms"
+  ],
+  "answer": 3,
+  "explanation": "Bazett's QTc = QT ÷ √RR = 400 ÷ √0.6 = 400 ÷ 0.775 ≈ 516 ms, which is prolonged (above 460 ms in a woman). 667 ms comes from dividing by RR rather than its square root, and 310 ms from multiplying by √RR. Drug causes and low K⁺, Mg²⁺ and Ca²⁺ must be excluded."
+ },
+ {
+  "topic": "Torsades",
+  "stem": "A 16-year-old with congenital long QT syndrome develops torsades de pointes during emergence from anaesthesia. He has a palpable pulse with a blood pressure of 85/50 mmHg, and the rhythm is recurring in short runs. He weighs 50 kg.",
+  "lead": "What is the most appropriate drug treatment?",
+  "options": [
+   "Intravenous amiodarone",
+   "Intravenous adenosine",
+   "Intravenous adrenaline",
+   "Intravenous magnesium sulphate",
+   "Intravenous esmolol"
+  ],
+  "answer": 3,
+  "explanation": "Torsades is treated with magnesium sulphate 30 mg/kg over 2–3 minutes followed by an infusion of 2–4 mg/min, with pacing above 90/min if needed and ALS if VF occurs. Amiodarone prolongs the QT and should be avoided, and adrenaline can provoke further arrhythmia."
+ },
+ {
+  "topic": "LQTS drugs",
+  "stem": "A 30-year-old woman with LQT1 on nadolol is having a laparoscopic procedure under general anaesthesia with propofol and rocuronium. At the end of surgery, she has a train-of-four count of 2 and needs reversal of neuromuscular block.",
+  "lead": "What is the most appropriate reversal agent?",
+  "options": [
+   "Sugammadex",
+   "Neostigmine with glycopyrronium",
+   "Neostigmine with atropine",
+   "Edrophonium with atropine",
+   "No reversal; allow spontaneous recovery while extubating"
+  ],
+  "answer": 0,
+  "explanation": "Sugammadex is preferred in LQTS because neostigmine with an anticholinergic can cause heart rate and QT changes that provoke torsades. Extubating with residual block risks a stormy emergence and sympathetic surge, whereas a calm emergence is a goal in LQTS."
+ },
+ {
+  "topic": "ARVC anaesthesia",
+  "stem": "A 22-year-old athlete with arrhythmogenic right ventricular cardiomyopathy develops sustained monomorphic VT with left bundle branch block morphology during a general anaesthetic. He has a palpable pulse and a blood pressure of 100/60 mmHg. His ICD has been deactivated and external pads are attached.",
+  "lead": "What is the most appropriate first-line drug?",
+  "options": [
+   "Magnesium sulphate",
+   "Isoprenaline",
+   "Flecainide",
+   "Adrenaline",
+   "Amiodarone"
+  ],
+  "answer": 4,
+  "explanation": "In ARVC, amiodarone is the first choice for VT, together with keeping haemodynamics stable and avoiding sympathetic surges. Isoprenaline and adrenaline increase sympathetic stimulation and may worsen VT, and magnesium is the treatment of torsades in long QT syndrome rather than monomorphic VT in ARVC."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Airway management",
+  "stem": "A 4-year-old boy with trisomy 21 is listed for adenotonsillectomy. The age-based formula predicts a 5.0 mm uncuffed tracheal tube. He was intubated as a neonate and has had episodes of stridor with chest infections.",
+  "lead": "Which uncuffed tube size should be prepared first?",
+  "options": [
+   "3.0 mm",
+   "4.5 mm",
+   "5.0 mm",
+   "5.5 mm",
+   "6.0 mm"
+  ],
+  "answer": 1,
+  "explanation": "Children with trisomy 21 have narrower tracheas, and subglottic stenosis is more common, especially after previous intubation or stridor. The tube should be 0.5–1 mm smaller than age predicts, so 4.5 mm is right. 5.0 mm is the unadjusted prediction, and 3.0 mm is excessively small."
+ },
+ {
+  "topic": "Induction and intraoperative",
+  "stem": "A 3-year-old with trisomy 21 and a repaired AVSD with good function on recent echo has an inhalational induction with 8% sevoflurane. Before intravenous access is secured, heart rate falls from 120 to 65 beats/min with an adequate airway and SpO₂ 99%.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Reduce the sevoflurane concentration and give an anticholinergic",
+   "Start chest compressions",
+   "Give intramuscular adrenaline",
+   "Continue at the same concentration, as it will resolve",
+   "Give suxamethonium to secure the airway"
+  ],
+  "answer": 0,
+  "explanation": "Bradycardia during sevoflurane induction is much more common in trisomy 21 (28% vs 9%). It is managed by reducing the sevoflurane and having an anticholinergic ready. With adequate oxygenation, compressions and adrenaline are not indicated, and suxamethonium would worsen the bradycardia."
+ },
+ {
+  "topic": "Neck assessment",
+  "stem": "An active 8-year-old with trisomy 21 is listed for grommets. She has no neck pain, gait change, weakness or change in bladder function, and her neurological examination is normal. Her parents ask whether she needs a neck X-ray first.",
+  "lead": "What is the most appropriate approach?",
+  "options": [
+   "Request flexion–extension cervical radiographs before surgery",
+   "Request an MRI of the cervical spine before surgery",
+   "Apply a hard collar throughout anaesthesia",
+   "Omit routine imaging and keep the head neutral, avoiding neck flexion",
+   "Postpone until a neurosurgical opinion is obtained"
+  ],
+  "answer": 3,
+  "explanation": "Cervical instability is present in 15–30% but symptomatic in only 1–2%. Routine radiographs are not recommended in asymptomatic children, so the focus is careful positioning with the neck neutral and flexion minimised, as flexion carries the greatest risk. Imaging and referral are for children with symptoms of cord compression."
+ },
+ {
+  "topic": "Postoperative",
+  "stem": "A 6-year-old with trisomy 21 develops inspiratory stridor 30 minutes after extubation following dental extractions. SpO₂ is 95% on face-mask oxygen, and he has mild subcostal recession but is alert.",
+  "lead": "What is the most appropriate initial treatment?",
+  "options": [
+   "Immediate reintubation with the same size tube",
+   "Intravenous furosemide",
+   "Nebulised salbutamol",
+   "Inhaled helium–oxygen alone",
+   "Dexamethasone 0.25 mg/kg and nebulised adrenaline"
+  ],
+  "answer": 4,
+  "explanation": "Post-extubation stridor in trisomy 21, linked to the narrow subglottis, is treated with dexamethasone 0.25 mg/kg and nebulised adrenaline, with HDU care if obstruction persists. Salbutamol treats bronchospasm, not upper airway oedema. Reintubating an alert, oxygenating child with the same tube is premature and may make it worse."
+ }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Fasting",
+    "stem": "A 7-year-old is listed third on a morning paediatric surgery list as part of an enhanced recovery pathway. The ward nurse asks how long clear fluids should be withheld before surgery.",
+    "lead": "What is the most appropriate advice?",
+    "options": [
+      "Nil by mouth from midnight",
+      "Clear fluids allowed until 1 hour before",
+      "Clear fluids allowed until transfer to theatre without limit",
+      "Clear fluids allowed until 6 hours before",
+      "Clear fluids allowed until 4 hours before"
+    ],
+    "answer": 1,
+    "explanation": "Clear fluids up to 1 hour before surgery (limited in volume) are recommended; 2-hour rules lead to actual fasts of 6–15 hours with no difference in gastric volume or pH. Unlimited fluids up to transfer exceeds the recommended volume limit."
+  },
+  {
+    "topic": "PONV",
+    "stem": "A 6-year-old boy whose mother has a history of PONV is having a 45-minute strabismus repair.",
+    "lead": "What is his Eberhart PONV risk score?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "The Eberhart score gives one point each for surgery >30 minutes, age >3 years, strabismus surgery and a family history of PONV; this child scores 4, corresponding to about 70% risk. He should receive multimodal prophylaxis such as ondansetron plus dexamethasone, with TIVA and minimal opioid."
+  },
+  {
+    "topic": "Tubes & drains",
+    "stem": "A 10-year-old girl has a laparoscopic appendicectomy for perforated appendicitis on an enhanced recovery pathway. The surgical trainee asks about routine nasogastric tube and drain placement.",
+    "lead": "What is the most appropriate approach?",
+    "options": [
+      "NG tube until bowel sounds return",
+      "Routine NG tube and pelvic drain",
+      "No routine NG tube and no drain",
+      "Routine NG tube only",
+      "Drain only, left until oral intake is established"
+    ],
+    "answer": 2,
+    "explanation": "Routine NG tubes are not recommended; avoiding them leads to faster feeding and discharge, and a drain is not needed for perforated appendicitis. If drains are used they should be removed early."
+  },
+  {
+    "topic": "Fluids",
+    "stem": "A 12-year-old is on the ward 6 hours after bowel surgery on an enhanced recovery pathway. He is warm, well perfused, with normal heart rate and blood pressure, but his urine output has been below target for the last hour. The nurse asks for a fluid bolus.",
+    "lead": "What is the most appropriate response?",
+    "options": [
+      "Start a furosemide infusion",
+      "Give a 20 ml/kg crystalloid bolus",
+      "Give a colloid bolus",
+      "Reassess without treating isolated oliguria",
+      "Double the maintenance fluid rate"
+    ],
+    "answer": 3,
+    "explanation": "Isolated oliguria or a single abnormal value should not be treated reflexively; fluids above the 90th centile were associated with stays over 6 days (OR 8.1). Shorter fasting also means smaller deficits. Furosemide is not indicated."
+  }
+]

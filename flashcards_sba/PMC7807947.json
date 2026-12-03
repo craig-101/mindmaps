@@ -1,0 +1,20 @@
+[
+  {"topic": "Clinical effects",
+   "stem": "A 52-year-old man with long-standing alcohol misuse is admitted to ICU with pneumonia. After 6 hours of resuscitation his blood pressure and urine output are adequate and the peripheries are warm, but lactate has risen from 4 to 7 mmol/L. He has been receiving a glucose infusion.",
+   "lead": "What is the most appropriate next step?",
+   "options": ["Further fluid boluses", "Intravenous thiamine", "Start an adrenaline infusion", "Increase the glucose infusion rate", "Intravenous sodium bicarbonate"],
+   "answer": 1,
+   "explanation": "Unexplained lactic acidosis in a patient with alcohol misuse receiving glucose suggests thiamine deficiency, which should be treated with intravenous thiamine (and thiamine should be given before glucose). Further fluid is not indicated when perfusion is adequate, more glucose may worsen deficiency, and adrenaline itself raises lactate."},
+  {"topic": "Adverse effects",
+   "stem": "A patient with septic shock is receiving high-dose intravenous vitamin C as part of a trial protocol. The point-of-care glucose meter reads 22 mmol/L, although he is not diabetic and has had no recent change in feeding or steroids.",
+   "lead": "What is the most appropriate next step?",
+   "options": ["Start an insulin infusion", "Stop the enteral feed", "Recheck the glucose in the laboratory", "Repeat the point-of-care test from another finger", "Start a variable-rate insulin regimen guided by the meter"],
+   "answer": 2,
+   "explanation": "High doses of vitamin C (above 50 g/day) can give falsely high point-of-care glucose readings, so glucose should be measured in the laboratory. Treating the meter reading with insulin risks hypoglycaemia, and repeating the same point-of-care test will reproduce the same interference."},
+  {"topic": "TPP functions",
+   "stem": "A malnourished patient on ICU has a raised lactate with adequate oxygen delivery and normal haemodynamics. Whole-blood thiamine pyrophosphate is found to be low.",
+   "lead": "Which mechanism best explains the lactic acidosis?",
+   "options": ["Uncoupling of oxidative phosphorylation", "Inhibition of cytochrome oxidase", "Impaired hepatic gluconeogenesis", "Excess catecholamine-driven glycolysis", "Reduced pyruvate dehydrogenase activity, so pyruvate is converted to lactate"],
+   "answer": 4,
+   "explanation": "Thiamine pyrophosphate is a cofactor for pyruvate dehydrogenase, which converts pyruvate to acetyl CoA; without it pyruvate cannot enter aerobic metabolism and is converted to lactate. TPP is also needed for α-ketoglutarate dehydrogenase and transketolase, but it does not act on cytochrome oxidase or oxidative phosphorylation coupling."}
+]

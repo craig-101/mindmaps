@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Physiology",
+  "stem": "A 31-year-old woman at 34 weeks' gestation has an arterial blood gas taken while breathing room air. She is well and has no respiratory symptoms.",
+  "lead": "Which set of results would be expected?",
+  "options": [
+   "pH 7.32, PaCO₂ 6.0 kPa, HCO₃⁻ 23 mmol/L",
+   "pH 7.36, PaCO₂ 4.0 kPa, HCO₃⁻ 16 mmol/L",
+   "pH 7.40, PaCO₂ 5.3 kPa, HCO₃⁻ 24 mmol/L",
+   "pH 7.44, PaCO₂ 4.0 kPa, HCO₃⁻ 20 mmol/L",
+   "pH 7.52, PaCO₂ 3.9 kPa, HCO₃⁻ 24 mmol/L"
+  ],
+  "answer": 3,
+  "explanation": "Increased minute ventilation in pregnancy lowers PaCO₂ to 3.7–4.2 kPa, with renal compensation lowering HCO₃⁻ to 18–22 mmol/L, giving a compensated respiratory alkalosis with near-normal pH. A 'normal' non-pregnant PaCO₂ of 5.3 kPa represents relative hypercapnia in pregnancy. An uncompensated alkalosis or a metabolic acidosis would be abnormal."
+ },
+ {
+  "topic": "Asthma and CF",
+  "stem": "A 28-year-old woman with poorly controlled asthma has a postpartum haemorrhage from uterine atony after vaginal delivery. Oxytocin and ergometrine have been given, and the uterus remains boggy.",
+  "lead": "Which uterotonic should be avoided?",
+  "options": [
+   "Misoprostol",
+   "Carboprost",
+   "Further oxytocin infusion",
+   "Tranexamic acid as an adjunct",
+   "Bimanual compression"
+  ],
+  "answer": 1,
+  "explanation": "Carboprost (a prostaglandin F2α analogue) can cause bronchospasm and should be avoided in asthma, as should labetalol. Misoprostol and oxytocin do not carry the same bronchospasm risk, and tranexamic acid and bimanual compression are not uterotonic drugs."
+ },
+ {
+  "topic": "Amniotic fluid and air embolism",
+  "stem": "During Caesarean section under spinal anaesthesia, shortly after delivery of the placenta, the patient suddenly becomes breathless and hypotensive. End-tidal CO₂ measured through her nasal cannulae falls sharply, and a mill-wheel murmur is heard.",
+  "lead": "What is the most appropriate immediate management?",
+  "options": [
+   "Reverse Trendelenburg position and give a fluid bolus",
+   "Start thrombolysis for massive PE",
+   "Give intravenous hydrocortisone and adrenaline for anaphylaxis",
+   "Give 100% oxygen, flood the field with saline and position left lateral head-down",
+   "Give terbutaline for bronchospasm"
+  ],
+  "answer": 3,
+  "explanation": "A sudden fall in EtCO₂ with collapse during Caesarean suggests venous air embolism. Management is 100% oxygen, flooding the surgical field with saline to stop further entrainment, and left lateral head-down positioning. Reverse Trendelenburg would increase air entry, and thrombolysis is for thrombotic PE."
+ },
+ {
+  "topic": "Assessment",
+  "stem": "A 33-year-old woman at 28 weeks' gestation has sudden pleuritic chest pain and breathlessness. Her obstetrician is reluctant to request CT pulmonary angiography because of concerns about radiation to the fetus.",
+  "lead": "What is the most appropriate advice?",
+  "options": [
+   "Avoid all imaging and treat empirically until delivery",
+   "Use MRI only, as CT is contraindicated in pregnancy",
+   "Wait for a D-dimer and image only if it is above the pregnancy-adjusted range",
+   "Delay imaging until after 36 weeks",
+   "Proceed with imaging, as fetal doses from CTPA or V/Q are well below the threshold for harm"
+  ],
+  "answer": 4,
+  "explanation": "CXR, CTPA and V/Q scans deliver fetal doses well below the threshold for fetal risk, and imaging should not be withheld when VTE, a leading cause of maternal death, is suspected. A negative D-dimer can help exclude PE, but it should not delay imaging in a woman with sudden symptoms."
+ }
+]

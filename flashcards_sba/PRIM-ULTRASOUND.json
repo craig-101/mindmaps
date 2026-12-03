@@ -1,0 +1,20 @@
+[
+ {"topic": "Artefacts",
+  "stem": "During ultrasound-guided sciatic nerve block, the nerve appears bright and clearly defined at one probe angle, but almost disappears when the probe is tilted by a few degrees.",
+  "lead": "Which artefact explains this?",
+  "options": ["Acoustic shadowing", "Posterior enhancement", "Reverberation", "Mirror image", "Anisotropy"],
+  "answer": 4,
+  "explanation": "Anisotropy is the change in echogenicity of nerves and tendons with the angle of insonation, so tilting the probe alters how bright the nerve appears. Reverberation causes repeated parallel lines, such as A-lines in lung."},
+ {"topic": "Doppler",
+  "stem": "Colour Doppler is used to check an internal jugular vein before cannulation. Flow in the vessel is shown in blue, and the probe orientation is standard.",
+  "lead": "What does the blue colour indicate?",
+  "options": ["Flow towards the probe", "Flow away from the probe", "Arterial flow", "Turbulent flow", "High velocity exceeding the Nyquist limit"],
+  "answer": 1,
+  "explanation": "Colour Doppler follows BART: blue away, red towards the transducer. Colour indicates direction relative to the probe, not whether a vessel is arterial or venous."},
+ {"topic": "Clinical uses",
+  "stem": "A trauma patient develops hypoxaemia after central line insertion. Lung ultrasound at the anterior chest on that side shows lung sliding at the probe site.",
+  "lead": "What is the correct interpretation?",
+  "options": ["Pneumothorax is confirmed", "Pleural effusion is excluded across the hemithorax", "Pneumothorax is excluded at that point only", "Pneumothorax is excluded across the whole hemithorax", "The image represents reverberation from a pneumothorax"],
+  "answer": 2,
+  "explanation": "Lung sliding excludes pneumothorax at the spot being scanned only, so other areas should be examined. Reverberation A-lines are seen in normal aerated lung and do not by themselves indicate pneumothorax."}
+]

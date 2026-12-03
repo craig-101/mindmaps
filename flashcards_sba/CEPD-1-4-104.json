@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Delivery",
+  "stem": "A 60-year-old man on the ICU has a cardiac output of 5 l/min, haemoglobin 10 g/dl, SaO₂ 97% and PaO₂ 13.3 kPa (100 mmHg). Use 1.31 ml O₂ per g of haemoglobin and 0.003 ml/dl per mmHg for dissolved oxygen.",
+  "lead": "What is his approximate oxygen delivery?",
+  "options": [
+   "65 ml/min",
+   "400 ml/min",
+   "650 ml/min",
+   "1000 ml/min",
+   "6500 ml/min"
+  ],
+  "answer": 2,
+  "explanation": "CaO₂ = (1.31 × 10 × 0.97) + (0.003 × 100) ≈ 12.7 + 0.3 = 13 ml/dl. DO₂ = CO × CaO₂ = 50 dl/min × 13 ml/dl ≈ 650 ml/min. 65 and 6500 come from errors converting litres to decilitres, and 1000 ml/min is the normal value in health."
+ },
+ {
+  "topic": "O2 content",
+  "stem": "Several ventilated patients each have a normal haemoglobin. In each, the PaO₂ falls by a different amount after a change in ventilator settings.",
+  "lead": "Which fall in PaO₂ will cause the greatest reduction in arterial oxygen content?",
+  "options": [
+   "From 8 kPa to 5.3 kPa",
+   "From 20 kPa to 13.3 kPa",
+   "From 30 kPa to 13.3 kPa",
+   "From 40 kPa to 20 kPa",
+   "From 60 kPa to 40 kPa"
+  ],
+  "answer": 0,
+  "explanation": "Above about 13 kPa haemoglobin is almost fully saturated, so a fall from a high PaO₂ changes only the small dissolved component (0.003 ml/dl per mmHg). On the steep part of the curve, a smaller fall from 8 to 5.3 kPa takes saturation down towards the mixed venous value of about 75%, a striking fall in content."
+ },
+ {
+  "topic": "Types of hypoxia",
+  "stem": "A 70-year-old woman on the ICU has an SaO₂ of 98% and a mixed venous saturation (SvO₂) of 49%. Her haemoglobin is normal.",
+  "lead": "What is her oxygen extraction ratio?",
+  "options": [
+   "0.25",
+   "0.33",
+   "0.49",
+   "0.50",
+   "2.0"
+  ],
+  "answer": 3,
+  "explanation": "OER = (SaO₂ – SvO₂)/SaO₂ = (0.98 – 0.49)/0.98 = 0.50, twice the normal value of about 25%, indicating inadequate delivery for demand. 0.49 forgets to divide by SaO₂, 2.0 is SaO₂/SvO₂, and 0.33 divides by the sum of the saturations."
+ },
+ {
+  "topic": "Types of hypoxia",
+  "stem": "A 66-year-old man has cardiogenic shock after a large anterior myocardial infarction. His SaO₂ is 97% on oxygen and haemoglobin is 14 g/dl, but his cardiac index is very low, his peripheries are cold and his lactate is rising.",
+  "lead": "Which type of hypoxia best describes his condition?",
+  "options": [
+   "Hypoxic",
+   "Anaemic",
+   "Histotoxic",
+   "Stagnant",
+   "Diffusion-limited"
+  ],
+  "answer": 3,
+  "explanation": "Stagnant hypoxia results from low blood flow despite normal saturation and haemoglobin; delivery falls below the critical DO₂ and lactic acidosis follows. Hypoxic hypoxia implies low saturation and anaemic hypoxia low haemoglobin, neither of which applies."
+ }
+]

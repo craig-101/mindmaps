@@ -1,0 +1,20 @@
+[
+{"topic": "Laboratory clues",
+ "stem": "A 45-year-old man has been on ICU for 5 days with presumed sepsis. Despite broad-spectrum antibiotics he has persistent fever, worsening shock and new hepatosplenomegaly on CT. Haemoglobin, platelets and neutrophils have fallen daily; ferritin is 14,000 µg/L, fibrinogen is low and CRP is only modestly raised.",
+ "lead": "Which is the most likely diagnosis?",
+ "options": ["Refractory bacterial sepsis with DIC", "Haemophagocytic lymphohistiocytosis", "Drug-induced marrow suppression", "Thrombotic thrombocytopenic purpura", "Acute liver failure"],
+ "answer": 1,
+ "explanation": "Fever unresponsive to antibiotics, falling counts in at least two lines and a ferritin above 10,000 (the three Fs) should prompt consideration of HLH. An inappropriately low CRP with high ferritin is a red flag, and low fibrinogen and organomegaly support it. In sepsis ferritin is typically 500–1500."},
+{"topic": "First line: steroids",
+ "stem": "A 30-year-old woman with systemic lupus erythematosus is on ICU with shock, cytopenias and a ferritin of 25,000 µg/L that is rising. Her HScore gives a high probability of HLH. She is alert with no neurological signs. A trigger screen has been sent.",
+ "lead": "What is the most appropriate immediate treatment?",
+ "options": ["Await the trigger screen before immunosuppression", "Bone marrow biopsy to confirm haemophagocytosis first", "Etoposide as first-line therapy", "Methylprednisolone 1 g IV daily for 3 days", "High-dose vitamin C and broad-spectrum antimicrobials only"],
+ "answer": 3,
+ "explanation": "Urgent immunosuppression saves lives in HLH, and first-line treatment is methylprednisolone 1 g IV daily for 3 days, followed by prednisolone. The search for a trigger should run in parallel and must not delay treatment. Haemophagocytosis is neither specific nor required, and etoposide is a second-line, haematology-led option."},
+{"topic": "Second and third line",
+ "stem": "A 50-year-old man with suspected HLH has a falling GCS and seizures. A lymph node biopsy for suspected lymphoma is pending. He has started high-dose corticosteroids.",
+ "lead": "Which additional treatment is most appropriate now?",
+ "options": ["Early IV anakinra", "Rituximab", "Ciclosporin", "Await biopsy result before further treatment", "IVIG alone"],
+ "answer": 0,
+ "explanation": "Early anakinra is recommended when there is CNS or cardiac involvement or when a lymphoma biopsy is pending, given IV in ICU. CNS involvement also means dexamethasone is the preferred steroid. Rituximab is used for EBV-driven HLH, and treatment should not be delayed while awaiting the biopsy."}
+]

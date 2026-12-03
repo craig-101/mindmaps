@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Cylinders",
+  "stem": "Before a list in a remote site, you check the nitrous oxide cylinder on the back of the anaesthetic machine. At room temperature its pressure gauge reads about 44 bar, and you need to know how much nitrous oxide it contains.",
+  "lead": "What is the most reliable way to determine the cylinder contents?",
+  "options": [
+   "Read the contents directly from the gauge pressure",
+   "Weigh the cylinder and subtract the tare weight",
+   "Assume it is full because the gauge is above zero",
+   "Calculate contents from the pressure using Boyle's law",
+   "Check the colour of the cylinder shoulder"
+  ],
+  "answer": 1,
+  "explanation": "Nitrous oxide is stored below its critical temperature as liquid and vapour, so the gauge shows the saturated vapour pressure (about 44 bar) until almost all the liquid has gone; contents are determined by weight. Boyle's law and gauge reading only apply to gases such as oxygen held above their critical temperature."
+ },
+ {
+  "topic": "Critical temperature",
+  "stem": "An ambulance's Entonox cylinder has been stored outdoors overnight in freezing weather. A paramedic is about to use it for analgesia.",
+  "lead": "What is the most appropriate action before use?",
+  "options": [
+   "Use it immediately, as the mixture remains stable at any temperature",
+   "Use it only once the gauge reads 137 bar",
+   "Vent the first litre and then use it without further steps",
+   "Warm the cylinder and invert it several times before use",
+   "Store it upright and use it only with supplemental oxygen"
+  ],
+  "answer": 3,
+  "explanation": "Entonox has a pseudo-critical temperature of about −5.5 °C, below which nitrous oxide liquefies and separates. The patient would first receive oxygen-rich gas and then a hypoxic mixture, so the cylinder should be warmed and inverted to remix before use."
+ },
+ {
+  "topic": "Gas laws",
+  "stem": "An oxygen cylinder with an internal (water) volume of 10 L is filled to approximately 137 bar. Assume the temperature is constant and that atmospheric pressure is 1 bar.",
+  "lead": "Approximately what volume of oxygen would the cylinder deliver at atmospheric pressure?",
+  "options": [
+   "13 700 L",
+   "137 L",
+   "685 L",
+   "1370 L",
+   "2740 L"
+  ],
+  "answer": 3,
+  "explanation": "Boyle's law (PV constant at constant temperature) gives 137 bar × 10 L ÷ 1 bar ≈ 1370 L. Because oxygen is above its critical temperature it remains a gas, so contents are proportional to gauge pressure; 13 700 L is a factor-of-ten slip."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Spinal technique",
+  "stem": "An 88-year-old woman with mild dementia is having a dynamic hip screw for an intertrochanteric fracture under spinal anaesthesia. A fascia iliaca block was performed in the emergency department. Her baseline blood pressure is 140/80 mmHg.",
+  "lead": "Which spinal technique is most appropriate?",
+  "options": [
+   "Hyperbaric bupivacaine 15 mg with intrathecal diamorphine",
+   "Hyperbaric bupivacaine 12.5 mg with propofol sedation",
+   "Hyperbaric bupivacaine 7.5–10 mg with minimal or no sedation",
+   "Hyperbaric bupivacaine 10 mg with intrathecal diamorphine and midazolam",
+   "Hyperbaric bupivacaine 15 mg with no sedation"
+  ],
+  "answer": 2,
+  "explanation": "A low-dose spinal (bupivacaine 10 mg or less, towards 7.5 mg) with minimal sedation limits hypotension, which is associated with higher mortality. Intrathecal diamorphine should be avoided, and heavy sedation and benzodiazepines increase the risk of delirium, which affects a quarter of patients."
+ },
+ {
+  "topic": "Anticoagulants",
+  "stem": "An 82-year-old man on warfarin for atrial fibrillation is admitted with a hip fracture. His INR is 2.6. The team would prefer spinal anaesthesia and wants surgery on the next day's list.",
+  "lead": "What is the most appropriate management of his anticoagulation?",
+  "options": [
+   "Proceed with spinal anaesthesia now",
+   "Stop warfarin and delay surgery for 5 days",
+   "Give fresh frozen plasma in theatre and proceed with spinal",
+   "Switch to a DOAC before surgery",
+   "Give vitamin K early and perform spinal anaesthesia once the INR is 1.5 or less"
+  ],
+  "answer": 4,
+  "explanation": "Spinal anaesthesia is acceptable when the INR is 1.5 or less, so vitamin K should be given early to allow timely surgery. Surgery beyond 24 h is linked to higher 30-day mortality and delay doubles delirium risk, so waiting 5 days is inappropriate, and an INR of 2.6 is too high for neuraxial block."
+ },
+ {
+  "topic": "Cement (BCIS)",
+  "stem": "An 85-year-old man with ischaemic heart disease on furosemide is having a cemented hemiarthroplasty under general anaesthesia with an arterial line. His baseline systolic blood pressure is 130 mmHg. Immediately after the surgeon inserts the cement, his systolic pressure falls to 95 mmHg.",
+  "lead": "What is the most appropriate immediate action?",
+  "options": [
+   "Observe, as a fall of this size is expected during cementing",
+   "Give a vasopressor to restore systolic pressure to at least 104 mmHg",
+   "Deepen anaesthesia to reduce the stress response",
+   "Ask the surgeon to remove the cement",
+   "Give a vasopressor only if systolic pressure falls below 80 mmHg"
+  ],
+  "answer": 1,
+  "explanation": "Systolic pressure should be kept within 20% of baseline during cementing; 20% below 130 mmHg is 104 mmHg, so a fall to 95 mmHg warrants an immediate vasopressor. Male sex, older age, diuretics and cardiopulmonary disease put him at high risk of bone cement implantation syndrome, so vasopressors should be ready before cementing."
+ },
+ {
+  "topic": "Other issues",
+  "stem": "An 84-year-old woman is admitted with a hip fracture. On examination she has a previously unrecognised ejection systolic murmur. She has no history of syncope, chest pain or breathlessness. Formal echocardiography is not available for 3 days.",
+  "lead": "What is the most appropriate plan?",
+  "options": [
+   "Proceed with surgery without delay, with a careful anaesthetic technique",
+   "Delay surgery until formal echocardiography is done",
+   "Cancel surgery and manage conservatively",
+   "Delay surgery for cardiology review",
+   "Proceed only under general anaesthesia after a 48 h delay"
+  ],
+  "answer": 0,
+  "explanation": "An unknown murmur should not delay hip fracture surgery for echocardiography; surgery within 36 h is the standard and delay increases mortality and delirium. Non-operative management carries a very high in-hospital mortality (48.6%), and neither GA nor spinal is superior — how the anaesthetic is given, avoiding hypotension, matters most."
+ }
+]

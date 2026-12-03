@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Leak detection",
+  "stem": "During lower limb isolated limb perfusion with TNFα and melphalan, the precordial scintigraphy probe shows a systemic leak rising to 6%. The patient's MAP is 70 mmHg and the perfusionist reports a stable circuit flow.",
+  "lead": "What is the most appropriate immediate action?",
+  "options": [
+   "Stop the TNFα and rinse the limb immediately",
+   "Release the tourniquet and give a fluid bolus",
+   "Increase systemic MAP and reduce circuit flow while isolation is improved",
+   "Give a systemic vasodilator to reduce perfusion pressure",
+   "Continue unchanged and recheck the leak after melphalan is complete"
+  ],
+  "answer": 2,
+  "explanation": "A leak >5% should be investigated and treated by raising systemic MAP, reducing circuit flow and improving isolation, so that systemic pressure exceeds circuit pressure. Stopping TNFα and rinsing the limb is reserved for a leak >10% or one that does not resolve. Lowering systemic pressure would increase flow from the circuit into the systemic circulation."
+ },
+ {
+  "topic": "TNFα (tasonermin)",
+  "stem": "A 62-year-old woman is having upper limb isolated limb perfusion for in-transit melanoma. Perfusion has been uneventful with no measurable leak. The washout has been completed and the surgeon is about to release the tourniquet.",
+  "lead": "Which complication should the anaesthetist be most prepared for in the next few minutes?",
+  "options": [
+   "Malignant hyperthermia from melphalan",
+   "Anaphylaxis to technetium-labelled red cells",
+   "Hypertensive crisis from reperfusion catecholamines",
+   "Acute myelosuppression with bleeding",
+   "Distributive shock from systemic TNFα"
+  ],
+  "answer": 4,
+  "explanation": "Tourniquet release is the critical point: plasma TNFα peaks in the first 10 min afterwards and can cause distributive shock, fever, arrhythmia and ARDS. Myelosuppression from melphalan is a later systemic effect, not an immediate one. The radiolabelled blood is a tracer and poses no such risk."
+ },
+ {
+  "topic": "Safety",
+  "stem": "A pregnant theatre nurse is allocated to an isolated limb perfusion list. She asks about her exposure risks, particularly from the radiolabelled blood used for leak monitoring and from the patient's body fluids afterwards.",
+  "lead": "Which advice is most accurate?",
+  "options": [
+   "She should not work in theatre because the 99mTc dose is hazardous in pregnancy",
+   "Cytotoxic PPE is needed for body fluids for 24 h only",
+   "Perfusate can go into standard clinical waste after dilution",
+   "The 99mTc poses no risk, but body fluids need cytotoxic precautions for 7 days",
+   "Neither the isotope nor the body fluids need any special precautions"
+  ],
+  "answer": 3,
+  "explanation": "The 99mTc used for leak monitoring poses no risk to staff, including pregnant staff. However, the patient's body fluids should be handled with cytotoxic PPE for 7 days, and perfusate must go into cytotoxic waste bins. Limiting precautions to 24 h understates the duration."
+ },
+ {
+  "topic": "Sequence",
+  "stem": "A patient is about to undergo lower limb isolated limb perfusion. The limb has been cannulated and connected to the bypass circuit. The surgeon now asks for drug administration before vascular clamping.",
+  "lead": "Which drug and target is required at this stage?",
+  "options": [
+   "Heparin to achieve a circuit ACT of about 400 s",
+   "Tranexamic acid to reduce limb bleeding",
+   "Protamine to neutralise priming heparin",
+   "Melphalan into the circuit as a bolus",
+   "TNFα given systemically before clamping"
+  ],
+  "answer": 0,
+  "explanation": "Heparin (e.g. 100 U/kg) is given before clamping, aiming for a circuit ACT of about 400 s. TNFα is added to the circuit at t=0 and melphalan at t=10 over 10–15 min, both into the isolated limb rather than systemically. Protamine has no role at this stage."
+ }
+]

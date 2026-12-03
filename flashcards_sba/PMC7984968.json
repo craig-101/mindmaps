@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Ventilation",
+  "stem": "A woman at 30 weeks' gestation is ventilated in ICU for influenza pneumonia. Arterial gases show PaO₂ 10.5 kPa and PaCO₂ 5.6 kPa. The obstetric team are happy with the fetal trace.",
+  "lead": "What ventilation change is most appropriate?",
+  "options": [
+   "Increase minute ventilation to bring PaCO₂ to 4.0–4.5 kPa",
+   "No change, as these are normal non-pregnant values",
+   "Reduce minute ventilation to allow permissive hypercapnia",
+   "Increase minute ventilation to bring PaCO₂ as low as possible",
+   "Increase FiO₂ to raise PaO₂ further"
+  ],
+  "answer": 0,
+  "explanation": "In pregnancy the targets are PaO₂ ≥9 kPa and PaCO₂ 4.0–4.5 kPa, so 5.6 kPa is relatively high for her. PaCO₂ below 4 kPa reduces uterine blood flow, so overcorrection should be avoided."
+ },
+ {
+  "topic": "Circulation",
+  "stem": "A woman at 34 weeks' gestation is admitted to ICU with sepsis. She is lying supine and her blood pressure is 82/45 mmHg.",
+  "lead": "What is the most appropriate first action?",
+  "options": [
+   "Start noradrenaline peripherally",
+   "Give a 30 ml/kg crystalloid bolus",
+   "Full left lateral position or 15–30° tilt",
+   "Perform a passive leg raise to test fluid responsiveness",
+   "Give vasopressin"
+  ],
+  "answer": 2,
+  "explanation": "The first step is to relieve aortocaval compression with full left lateral position or 15–30° tilt. Fluids easily cause pulmonary oedema in pregnancy, passive leg raise is unreliable in the third trimester, and noradrenaline is the first-line vasopressor; vasopressin is a uterotonic."
+ },
+ {
+  "topic": "Sedation & analgesia",
+  "stem": "A ventilated woman at 32 weeks' gestation in ICU needs analgesia for a chest drain and ongoing sedation. The nurse suggests regular ibuprofen to reduce opioid use.",
+  "lead": "What is the most appropriate response?",
+  "options": [
+   "Ibuprofen is safe at any gestation",
+   "Use ibuprofen only for 48 hours",
+   "Use ketorolac instead of ibuprofen",
+   "Use codeine as the main analgesic",
+   "Avoid NSAIDs after 30 weeks; use other analgesia"
+  ],
+  "answer": 4,
+  "explanation": "NSAIDs should not be used after 30 weeks' gestation. Propofol or midazolam can be used for sedation, bearing in mind neonatal withdrawal, and codeine should be avoided in breastfeeding."
+ },
+ {
+  "topic": "Birth readiness",
+  "stem": "A woman at 36 weeks' gestation in ICU has worsening HELLP and a platelet count of 65 × 10⁹/L. Delivery is being planned within the next few hours.",
+  "lead": "Which anaesthetic implication follows from her platelet count?",
+  "options": [
+   "Neuraxial anaesthesia is acceptable as platelets exceed 50",
+   "Only vaginal delivery is possible",
+   "Delivery must wait until platelets exceed 100",
+   "Platelet transfusion is needed before any delivery",
+   "Neuraxial anaesthesia should be avoided as platelets are below 80"
+  ],
+  "answer": 4,
+  "explanation": "Birth readiness requires platelets >50 × 10⁹/L, but >80 × 10⁹/L is needed for neuraxial techniques, so a count of 65 means general anaesthesia would be needed for operative delivery."
+ }
+]

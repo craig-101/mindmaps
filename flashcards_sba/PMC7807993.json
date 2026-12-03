@@ -1,0 +1,14 @@
+[
+  {"topic": "Variation",
+   "stem": "A national emergency laparotomy audit report shows that a district general hospital has a higher crude 30-day mortality than the national average. The hospital admits a higher proportion of older, frail patients than most units.",
+   "lead": "What is the most appropriate way to judge whether its performance is genuinely worse?",
+   "options": ["Compare crude mortality with the national mean", "Rank all hospitals by crude mortality", "Compare case-mix-adjusted mortality on a funnel plot", "Compare its mortality with the best-performing hospital", "Compare this year's crude mortality with last year's"],
+   "answer": 2,
+   "explanation": "Mortality must be adjusted for case mix, and funnel plots allow for chance variation related to the number of cases. Only then can a negative outlier be identified (and reported to CQC). Crude comparisons and league tables ignore both case mix and random variation."},
+  {"topic": "Local and regional",
+   "stem": "An anaesthetic department starts a quality improvement project to increase the proportion of high-risk emergency laparotomy patients admitted to critical care. It is making small changes in successive PDSA cycles and wants to know quickly whether each change is working.",
+   "lead": "Which data approach is most appropriate?",
+   "options": ["Wait for the annual national audit report", "Run a randomised controlled trial", "Undertake a single retrospective case-note audit at one year", "Plot near-real-time local data on run or control charts", "Survey staff opinion at the end of the project"],
+   "answer": 3,
+   "explanation": "Quality improvement relies on iterative change, and run or control charts of contemporaneous data (for example from real-time dashboards or the NELA web tool) show whether each PDSA cycle produces change. Annual reports are too infrequent for local QI and have achieved limited change on their own."}
+]

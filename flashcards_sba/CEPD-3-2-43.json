@@ -1,0 +1,30 @@
+[
+{"topic": "Entrainment equation",
+ "stem": "A venturi device designed to deliver an FiO2 of 0.5 is driven with oxygen at 10 l/min. Air entrainment follows: air flow = O2 flow × (1 − FiO2)/(FiO2 − 0.2).",
+ "lead": "What is the approximate total gas flow delivered to the patient?",
+ "options": ["17 l/min", "20 l/min", "27 l/min", "30 l/min", "40 l/min"],
+ "answer": 2,
+ "explanation": "Air entrained = 10 × 0.5/0.3 ≈ 17 l/min, so total flow = 10 + 17 ≈ 27 l/min. 17 l/min is the entrained air alone, and 20 l/min is the total for an FiO2 of 0.6, where oxygen and air flows are equal."
+},
+{"topic": "Peak inspiratory flow",
+ "stem": "A breathless patient has a respiratory rate of 20/min, a tidal volume of 500 ml and an I:E ratio of 1:2.",
+ "lead": "What is his mean inspiratory flow rate?",
+ "options": ["10 l/min", "15 l/min", "30 l/min", "60 l/min", "90 l/min"],
+ "answer": 2,
+ "explanation": "Each breath lasts 3 s, so inspiration takes 1 s; 500 ml in 1 s is 30 l/min. 15 l/min is the value at a respiratory rate of 10, and peak inspiratory flow is roughly 2–3 times the mean, so 60–90 l/min would be his peak rather than mean flow."
+},
+{"topic": "The problem",
+ "stem": "A 60-year-old man with pneumonia has a respiratory rate of 36/min and SpO2 of 86% on a 60% venturi mask driven at the labelled 10 l/min of oxygen. His estimated peak inspiratory flow is about 60 l/min.",
+ "lead": "What is the most appropriate change to his oxygen therapy?",
+ "options": ["Turn the wall flow on the 60% venturi up to 15 l/min", "Switch to nasal cannulae at 4 l/min", "Switch to a simple Hudson mask at 6 l/min", "Change to a reservoir mask, or two venturis via a Y-piece", "Change to a 40% venturi at the labelled flow"],
+ "answer": 3,
+ "explanation": "A 60% venturi at 10 l/min delivers only 20 l/min total, well below his peak flow, so room air is entrained and his actual FiO2 is diluted. A tight-fitting reservoir mask meets peak demand at high FiO2, as do two venturis combined through a Y-piece; nasal cannulae and Hudson masks are low-flow variable devices."
+},
+{"topic": "Low flow variable",
+ "stem": "A patient with stable oxygen saturation on nasal cannulae at 2 l/min becomes increasingly tachypnoeic with larger breaths as a chest infection worsens. The oxygen flow is unchanged.",
+ "lead": "What happens to the FiO2 he actually receives?",
+ "options": ["It falls, because more room air is entrained", "It rises, because he breathes more oxygen per minute", "It is unchanged, because cannula flow is fixed", "It rises, because the nasopharynx acts as a reservoir", "It is unchanged, because cannulae are fixed-performance devices"],
+ "answer": 0,
+ "explanation": "Nasal cannulae are low-flow, variable-performance devices: delivered FiO2 depends on breathing pattern, and as peak inspiratory flow rises more room air dilutes the oxygen. Fixed performance requires a flow exceeding peak inspiratory flow, or a tight-fitting reservoir."
+}
+]

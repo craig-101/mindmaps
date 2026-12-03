@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Fluids: Parkland",
+  "stem": "A 70 kg man sustains flame burns to 30% of his body surface area at 10:00. He arrives in the emergency department at 12:00 having received no intravenous fluid. Resuscitation is to follow the Parkland formula using 4 ml/kg/% burn of Hartmann's solution.",
+  "lead": "At what rate should Hartmann's solution be given until 18:00?",
+  "options": [
+   "350 ml/h",
+   "525 ml/h",
+   "700 ml/h",
+   "1050 ml/h",
+   "1400 ml/h"
+  ],
+  "answer": 2,
+  "explanation": "Total = 4 × 70 × 30 = 8400 ml, half of which (4200 ml) is due in the first 8 hours from the time of burn, i.e. by 18:00. As 2 hours have passed, 4200 ml must be given over 6 hours = 700 ml/h. Dividing by 8 hours (525 ml/h) wrongly times from arrival, and 1050 ml/h gives the whole 24-hour volume over 8 hours."
+ },
+ {
+  "topic": "Circulation",
+  "stem": "A 35-year-old woman is brought in 40 minutes after jumping from a first-floor window to escape a house fire. She has 20% full-thickness burns to the legs and back. Her heart rate is 135 beats/min and blood pressure 75/40 mmHg.",
+  "lead": "Which is the most likely cause of her hypotension?",
+  "options": [
+   "Plasma loss from the burn wound",
+   "Occult haemorrhage from associated injuries",
+   "Carbon monoxide poisoning",
+   "Septic shock from wound contamination",
+   "Myocardial depression from cyanide"
+  ],
+  "answer": 1,
+  "explanation": "Hypovolaemic shock in the first hours after a burn is never due to the burn alone, so hidden trauma (here, from the fall) must be sought and treated as in ATLS. Burn plasma loss causes shock more gradually over hours, and sepsis does not occur this early."
+ },
+ {
+  "topic": "Airway and breathing",
+  "stem": "A 50-year-old man is rescued from a burning house after being trapped in a smoke-filled room. He is confused, with a respiratory rate of 24 breaths/min. His pulse oximeter reads 98% on room air and he has no stridor.",
+  "lead": "What is the most appropriate immediate oxygen therapy?",
+  "options": [
+   "High-flow oxygen at 15 l/min via a reservoir mask",
+   "Oxygen titrated to a target SpO2 of 94–98%",
+   "No supplemental oxygen as SpO2 is normal",
+   "Immediate transfer for hyperbaric oxygen",
+   "Oxygen 2 l/min via nasal cannulae"
+  ],
+  "answer": 0,
+  "explanation": "Pulse oximetry is falsely normal with carboxyhaemoglobin, so high-flow oxygen (15 l/min, aiming for FiO2 close to 1.0) is given; this shortens the COHb half-life from about 240 to 30–40 minutes. Titrating to SpO2 is meaningless here, and hyperbaric oxygen is of doubtful value."
+ },
+ {
+  "topic": "Thermal injury above larynx",
+  "stem": "A 40-year-old man is admitted 1 hour after a house fire in which he was trapped in a closed room. He has deep burns to the face, singed nasal hair and a hoarse voice. His SpO2 is 97% on high-flow oxygen, and large-volume fluid resuscitation is about to begin.",
+  "lead": "What is the most appropriate airway management?",
+  "options": [
+   "Observe and reassess the airway after 4 hours",
+   "Nebulised adrenaline and reassess",
+   "Awake fibreoptic intubation once swelling develops",
+   "Early tracheal intubation before airway swelling develops",
+   "Elective tracheostomy under local anaesthesia"
+  ],
+  "answer": 3,
+  "explanation": "Facial burns in an enclosed space with hoarseness indicate thermal injury above the larynx; the airway will swell further with fluid resuscitation, so early intubation while it is still easy is indicated. Once the airway is swollen, fibreoptic intubation is not useful, and tracheostomy is rarely needed."
+ }
+]

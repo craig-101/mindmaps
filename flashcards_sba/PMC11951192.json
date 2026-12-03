@@ -1,0 +1,20 @@
+[
+{"topic": "Complications",
+ "stem": "During microlaryngoscopy with subglottic high-frequency jet ventilation via a catheter, the surgeon places a large swab in the pharynx to control bleeding. Shortly afterwards airway pressure rises, the chest becomes hyperinflated, BP falls and surgical emphysema appears in the neck.",
+ "lead": "What is the most likely cause?",
+ "options": ["Bronchospasm from airway stimulation", "Barotrauma from obstructed gas outflow", "Anaphylaxis to a surgical agent", "Venous air embolism", "Inadequate depth of anaesthesia"],
+ "answer": 1,
+ "explanation": "Unrecognised outflow obstruction is the main cause of barotrauma during jet ventilation, particularly with subglottic or transtracheal routes, causing pneumothorax, pneumomediastinum and surgical emphysema. Upper airway patency must be ensured for gas to escape. Automated systems use a pause pressure limit (20–30 mbar) to stop jetting when pressure rises."},
+{"topic": "Improving CO₂ elimination",
+ "stem": "A patient is ventilated with supraglottic high-frequency jet ventilation for laryngeal surgery at 150 jets/min, driving pressure 1.5 bar and inspiratory time 40%. SpO₂ is 98% but arterial PaCO₂ has risen to 8.5 kPa. The jet is well aligned.",
+ "lead": "Which adjustment is most likely to improve CO₂ elimination?",
+ "options": ["Increase frequency to 250 jets/min", "Increase inspiratory time to 50%", "Reduce driving pressure", "Reduce frequency", "Increase FiO₂"],
+ "answer": 3,
+ "explanation": "In HFJV, CO₂ elimination improves with higher driving pressure, lower frequency and shorter inspiratory time, which allow larger tidal volumes and more time for expiration. Increasing frequency or inspiratory time improves oxygenation rather than CO₂ clearance. ETCO₂ is unreliable with jet ventilation, so CO₂ should be monitored with low-frequency breaths, transcutaneous monitoring or blood gases."},
+{"topic": "Relative contraindications",
+ "stem": "A 60-year-old man is listed for laser resection of a tumour that almost completely obstructs the glottis, with stridor at rest. The surgeon requests transtracheal jet ventilation below the lesion to provide a tubeless field.",
+ "lead": "What is the main concern with this plan?",
+ "options": ["Inadequate oxygenation because of Venturi entrainment", "Airway fire from the dry gas", "Inability of gas to escape through the obstructed upper airway", "Excessive field movement during laser use", "Inability to use TIVA"],
+ "answer": 2,
+ "explanation": "Airway obstruction is a relative contraindication because there is no route for expiration; jetting below an obstruction risks barotrauma. Upper airway patency must be ensured, especially with subglottic or transtracheal routes. Venturi entrainment is a feature of supraglottic jetting, and HFJV actually reduces field movement."}
+]

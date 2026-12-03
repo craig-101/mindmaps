@@ -1,0 +1,30 @@
+[
+{"topic": "Choosing a block",
+ "stem": "A 62-year-old woman with severe COPD is listed for a first metatarsal osteotomy and the plan is to perform it under peripheral nerve blockade alone, with a calf tourniquet.",
+ "lead": "Which block combination is most appropriate?",
+ "options": ["Femoral nerve block alone", "Lumbar plexus block alone", "'3-in-1' block", "Obturator and femoral blocks", "Sciatic block with a saphenous block"],
+ "answer": 4,
+ "explanation": "Below the knee is supplied mostly by the sciatic nerve, so foot surgery needs a sciatic block, adding a saphenous block because the saphenous nerve supplies the medial leg and, in about 10%, the foot. Femoral and lumbar plexus blocks alone do not cover the sciatic territory."
+},
+{"topic": "Choosing a block",
+ "stem": "An 82-year-old man is having a hemiarthroplasty for a fractured neck of femur. The anaesthetist wants a single block to provide post-operative analgesia that reliably includes the obturator nerve.",
+ "lead": "Which block is most appropriate?",
+ "options": ["Posterior lumbar plexus (psoas compartment) block", "'3-in-1' femoral block", "Popliteal sciatic block", "Anterior sciatic block", "Single-shot femoral block"],
+ "answer": 0,
+ "explanation": "The posterior lumbar plexus block reliably covers the femoral, lateral cutaneous and obturator nerves and is the block of choice for hip analgesia. The '3-in-1' block adds the lateral cutaneous nerve but spreads unreliably to the obturator nerve."
+},
+{"topic": "Haemodynamic benefit",
+ "stem": "A 79-year-old man with severe aortic stenosis and poor left ventricular function needs a below-knee amputation for an infected foot. He has no coagulopathy.",
+ "lead": "Which anaesthetic technique is most appropriate?",
+ "options": ["Single-shot spinal anaesthesia", "Lumbar epidural anaesthesia", "Lumbar plexus and sciatic blocks", "Combined spinal–epidural", "Unilateral spinal anaesthesia"],
+ "answer": 2,
+ "explanation": "Lumbar plexus plus sciatic block covers most lower limb surgery without a widespread sympathectomy, giving greater haemodynamic stability than neuraxial techniques, including unilateral spinal, in aortic stenosis and low-output states."
+},
+{"topic": "Local anaesthetics",
+ "stem": "A 70 kg man is to have a single-shot sciatic block with 0.5% levobupivacaine. You plan to use no more than 2 mg/kg of levobupivacaine.",
+ "lead": "What is the maximum volume of 0.5% levobupivacaine you should inject?",
+ "options": ["14 ml", "20 ml", "28 ml", "40 ml", "56 ml"],
+ "answer": 2,
+ "explanation": "2 mg/kg × 70 kg = 140 mg, and 0.5% contains 5 mg/ml, so the maximum is 28 ml. 14 ml results from treating 0.5% as 10 mg/ml, and 56 ml from treating it as 2.5 mg/ml. Injection should be in 5 ml aliquots with aspiration."
+}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Setting sensitivity",
+  "stem": "On the first day after aortic valve replacement, a pacing check is performed on a patient with ventricular epicardial wires in VVI mode. With the pacing rate set below the intrinsic rate, the measured ventricular sensing threshold is 6 mV.",
+  "lead": "What is the most appropriate ventricular sensitivity setting?",
+  "options": [
+   "0.5 mV",
+   "2–3 mV",
+   "6 mV",
+   "9 mV",
+   "12 mV"
+  ],
+  "answer": 1,
+  "explanation": "Sensitivity is set at 30–50% of the measured sensing threshold: 30–50% of 6 mV is about 2–3 mV. Setting it at or above the threshold risks undersensing and R-on-T, while 0.5 mV risks oversensing."
+ },
+ {
+  "topic": "In theatre",
+  "stem": "A 70-year-old man is being weaned from cardiopulmonary bypass after CABG with a junctional rhythm of 45 min⁻¹. Atrial and ventricular wires are placed. The PR interval before surgery was 160 ms. Diathermy will be used during chest closure.",
+  "lead": "Which pacing mode is most appropriate during chest closure?",
+  "options": [
+   "VVI at 80 min⁻¹",
+   "AAI at 50 min⁻¹",
+   "DDD at 80 min⁻¹",
+   "AOO at 80 min⁻¹",
+   "VOO at 50 min⁻¹"
+  ],
+  "answer": 3,
+  "explanation": "During diathermy, asynchronous modes (AOO/DOO) avoid oversensing, and AOO is preferred if the PR interval is under 200 ms as it preserves atrial contribution. The rate should be 70–90 min⁻¹ when weaning; demand modes are resumed when diathermy finishes."
+ },
+ {
+  "topic": "Dangerous rhythms",
+  "stem": "A patient on ICU after mitral valve repair is paced VVI at 70 min⁻¹. Her intrinsic rhythm returns at 80 min⁻¹ but the monitor shows pacing spikes falling on T waves, followed by polymorphic VT and loss of output.",
+  "lead": "What is the most appropriate immediate management?",
+  "options": [
+   "Increase the pacing output to 20 mA",
+   "Pause pacing, defibrillate and start CPR",
+   "Switch to DOO mode",
+   "Unplug the pacing leads from the box",
+   "Give intravenous amiodarone and observe"
+  ],
+  "answer": 1,
+  "explanation": "Ventricular undersensing causes R-on-T and polymorphic VT/VF, managed by pausing pacing, defibrillating and CPR. Asynchronous pacing would worsen R-on-T, and the pause button should be used rather than unplugging leads."
+ },
+ {
+  "topic": "Wire removal",
+  "stem": "A 65-year-old man is on day 4 after CABG and ready for removal of epicardial pacing wires. He is in sinus rhythm, with heparin held, platelets 180 × 10⁹/L and INR 1.2. Thirty minutes after removal he becomes hypotensive and tachycardic with a raised JVP.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Start an adrenaline infusion and recheck in 1 hour",
+   "Re-insert the wires",
+   "Urgent echocardiography for tamponade",
+   "Chest radiograph to look for pneumothorax",
+   "Fluid bolus and observe"
+  ],
+  "answer": 2,
+  "explanation": "New hypotension after wire removal suggests tamponade (9–18 per 10 000), requiring urgent echo. Patients should be observed for 24 hours after removal."
+ }
+]

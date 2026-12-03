@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Indications",
+  "stem": "A 4-year-old boy is listed as a day case for unilateral open inguinal hernia repair. The anaesthetist wants a regional technique that avoids neuraxial risks and is unlikely to delay discharge by causing leg weakness.",
+  "lead": "Which block is most appropriate?",
+  "options": [
+   "Anterior (QL3) quadratus lumborum block",
+   "Lumbar epidural with catheter",
+   "Lateral (QL1) quadratus lumborum block",
+   "Lumbar plexus block",
+   "Femoral nerve block"
+  ],
+  "answer": 2,
+  "explanation": "The lateral QL block suits day-case surgery such as hernia repair, orchidopexy and hydrocoele. The anterior QL block has the strongest evidence but can spread to the lumbar plexus or femoral nerve and cause leg weakness, so it is preferred for inpatient orthopaedics. Epidural or lumbar plexus techniques carry more serious risks and motor block."
+ },
+ {
+  "topic": "Injection",
+  "stem": "A 20 kg child is having a single-shot lateral quadratus lumborum block under general anaesthesia for a laparoscopic procedure. The anaesthetist plans to use levobupivacaine 0.25% at the standard high-volume, low-concentration dose.",
+  "lead": "What volume should be injected?",
+  "options": [
+   "2 ml",
+   "5 ml",
+   "10 ml",
+   "20 ml",
+   "40 ml"
+  ],
+  "answer": 2,
+  "explanation": "The dose is 0.5 ml/kg of levobupivacaine 0.25%, so 0.5 × 20 = 10 ml (25 mg). Using 1 ml/kg would give 20 ml, and 0.25 ml/kg would give 5 ml. Fascial plane blocks depend on volume for spread, so low-volume injections are less effective."
+ },
+ {
+  "topic": "Complications",
+  "stem": "During an anterior quadratus lumborum block in a 10-year-old, the anaesthetist is concerned about puncturing the kidney or a lumbar artery as the needle advances towards the plane between QL and psoas.",
+  "lead": "Which scanning technique best reduces these risks?",
+  "options": [
+   "Tilt the probe cranially to identify the kidney and liver, and use colour Doppler before needling",
+   "Use a high-frequency linear probe regardless of the child's size",
+   "Inject a large test dose to hydrodissect the kidney away",
+   "Use an out-of-plane approach to shorten the needle path",
+   "Release probe pressure so the layers spread apart"
+  ],
+  "answer": 0,
+  "explanation": "Tilting cranially identifies the kidney and liver, and colour Doppler before needling identifies lumbar arteries, reducing the risk of organ perforation and haematoma. A linear probe is used only below 20 kg, firm pressure is needed to straighten the layers, and an in-plane approach keeps the needle tip visible."
+ }
+]

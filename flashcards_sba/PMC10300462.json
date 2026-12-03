@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Hyponatraemic encephalopathy",
+  "stem": "A 6-year-old girl weighing 20 kg is on the ward 18 hours after appendicectomy, receiving intravenous maintenance fluid. She complains of headache, vomits and becomes lethargic, then has a generalised seizure. Plasma sodium is 119 mmol/L.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "3% saline infusion to correct sodium to 135 mmol/L over 4 hours",
+   "3% saline 60–100 ml over 15–30 minutes, repeated if needed",
+   "Intravenous furosemide and 0.45% saline",
+   "0.9% saline bolus 20 ml/kg",
+   "Intravenous levetiracetam and fluid restriction"
+  ],
+  "answer": 1,
+  "explanation": "Hyponatraemic encephalopathy is treated with 3% saline 3–5 ml/kg (60–100 ml for 20 kg) over 15–30 minutes, repeated until seizures stop or Na >125 mmol/L, with the rise limited to ≤2 mmol/L/h thereafter. Anticonvulsants do not work, and rapid full correction risks demyelination."
+ },
+ {
+  "topic": "Intraoperative maintenance",
+  "stem": "An 18 kg child is undergoing elective laparoscopic surgery expected to last 2 hours. She drank clear fluids up to 1 hour before induction and has no hypoglycaemia risk factors.",
+  "lead": "Using the Holliday–Segar formula, what is her hourly maintenance fluid requirement?",
+  "options": [
+   "36 ml/h",
+   "54 ml/h",
+   "56 ml/h",
+   "72 ml/h",
+   "180 ml/h"
+  ],
+  "answer": 2,
+  "explanation": "Holliday–Segar 4/2/1: 4 ml/kg/h for the first 10 kg (40 ml/h) plus 2 ml/kg/h for the next 8 kg (16 ml/h) = 56 ml/h. Applying 4 ml/kg/h to the whole weight gives 72 ml/h, and 180 ml/h is the alternative 10 ml/kg/h regimen that covers maintenance and losses together."
+ },
+ {
+  "topic": "Glucose",
+  "stem": "A 3-week-old neonate is undergoing pyloromyotomy after correction of electrolytes. The anaesthetist wishes to use an isotonic balanced maintenance fluid containing glucose but only 500 ml bags of Plasma-Lyte 148 and vials of 50% glucose are available.",
+  "lead": "How should a 1% glucose solution be prepared?",
+  "options": [
+   "Add 5 ml of 50% glucose to 500 ml",
+   "Add 10 ml of 50% glucose to 500 ml",
+   "Add 20 ml of 50% glucose to 500 ml",
+   "Add 50 ml of 50% glucose to 500 ml",
+   "Add 100 ml of 50% glucose to 500 ml"
+  ],
+  "answer": 1,
+  "explanation": "10 ml of 50% glucose contains 5 g, which in 500 ml gives about 1%. Neonates need glucose, and 1–2% prevents hypoglycaemia and ketosis whereas 5% causes hyperglycaemia; 20 ml would give about 2% and 50 ml about 5%."
+ },
+ {
+  "topic": "Postoperative",
+  "stem": "A 9-year-old boy weighing 30 kg has had a laparotomy for bowel obstruction and is nil by mouth overnight. He is receiving morphine PCA and has had some nausea.",
+  "lead": "What is the most appropriate postoperative maintenance fluid prescription?",
+  "options": [
+   "0.18% saline with 4% glucose at 70 ml/h",
+   "10% glucose alone at 70 ml/h",
+   "Plasma-Lyte 148 with 5% glucose at 100 ml/h",
+   "Plasma-Lyte 148 with 5% glucose at about 35–50 ml/h",
+   "0.45% saline with 5% glucose at 70 ml/h"
+  ],
+  "answer": 3,
+  "explanation": "Full 4/2/1 maintenance for 30 kg is 70 ml/h; after major surgery ADH is raised by pain, nausea, opioids and surgery, so isotonic fluid is reduced by 30–50%, giving about 35–50 ml/h. Hypotonic fluids cause free-water excess and hyponatraemia."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Prevalence effect",
+  "stem": "A screening test for a condition has a sensitivity of 99% and a specificity of 99%. It is applied to a population in which the prevalence of the condition is 1%. A patient tests positive.",
+  "lead": "What is the probability that this patient has the condition?",
+  "options": [
+   "1%",
+   "9%",
+   "50%",
+   "92%",
+   "99%"
+  ],
+  "answer": 2,
+  "explanation": "In 10,000 people, 100 have the condition and 99 test positive; of the 9,900 without it, 1% (99) test falsely positive. So 99 of 198 positives are true, giving a PPV of 50%. 99% confuses PPV with sensitivity, and 92% is the PPV at a prevalence of 10%."
+ },
+ {
+  "topic": "Odds form",
+  "stem": "A laboratory immunoassay for heparin-induced thrombocytopenia has a sensitivity of 90% and a specificity of 40%. You want to know how much a positive result should change your estimate of the probability of HIT.",
+  "lead": "What is the positive likelihood ratio of this test?",
+  "options": [
+   "0.36",
+   "0.67",
+   "1.5",
+   "2.25",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "LR+ = sensitivity/(1 − specificity) = 0.9/0.6 = 1.5, so a positive result changes the odds only slightly. 2.25 divides sensitivity by specificity, 0.67 is the reciprocal, and 0.36 multiplies sensitivity by specificity. Post-test odds equal pre-test odds multiplied by the LR."
+ },
+ {
+  "topic": "Real examples",
+  "stem": "On day 7 of ICU admission after cardiac surgery, a patient's platelet count has fallen by more than 50%, there is a new arterial thrombosis and no other cause is apparent, giving a high 4T score. The HIT immunoassay is positive.",
+  "lead": "What is the most appropriate interpretation and next step?",
+  "options": [
+   "HIT is unlikely because the immunoassay has low specificity",
+   "The high pre-test probability makes HIT likely; confirm with a functional assay",
+   "The result is diagnostic of HIT, and no further testing is needed",
+   "The test should be repeated before any interpretation",
+   "The 4T score is irrelevant once a laboratory test is available"
+  ],
+  "answer": 1,
+  "explanation": "The immunoassay's low specificity gives a PPV of only about 1.5% when used unselectively, but a high 4T score raises the prior so that the PPV rises to around 60%. This is still not certain, so the diagnosis is confirmed with a functional assay. Clinical scores are used to raise the prior before testing."
+ },
+ {
+  "topic": "Why findings mislead",
+  "stem": "A small, underpowered randomised trial tests a novel, biologically unlikely 'long-shot' treatment to prevent postoperative delirium and reports a benefit with P = 0.04. A colleague concludes that there is a 96% chance the treatment works.",
+  "lead": "What is the most appropriate interpretation?",
+  "options": [
+   "The colleague is correct, as P = 0.04 means a 4% chance the null hypothesis is true",
+   "The result should be accepted because P is below 0.05",
+   "The trial proves the treatment works because it was randomised",
+   "The false positive risk may exceed 50% despite P < 0.05, because of the low prior and low power",
+   "The P-value is the probability that the alternative hypothesis is false"
+  ],
+  "answer": 3,
+  "explanation": "A P-value is P(data|H₀), not the probability that the null hypothesis is true. The false positive risk depends on the prior and the power: with a low prior and low power (for example prior 0.2, power 0.2) it can be 50% or more even with P < 0.05, which underlies Ioannidis' critique."
+ }
+]

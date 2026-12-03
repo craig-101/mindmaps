@@ -1,0 +1,23 @@
+[
+{"topic": "Airway fire",
+ "stem": "During CO2 laser excision of a vocal cord lesion through a laser-resistant tube, a flame suddenly appears in the larynx and smoke comes from the tube.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Continue ventilation with 100% oxygen", "Deflate the cuff and continue surgery", "Stop the laser, flood the field with saline and remove the tube", "Increase fresh gas flow to clear the smoke", "Give intravenous dexamethasone and observe"],
+ "answer": 2,
+ "explanation": "In an airway fire the laser is stopped, the field flooded with saline, ventilation disconnected and the tube removed; the patient is then ventilated with air by bag, followed by rigid bronchoscopy, steroids and ICU care. Continuing oxygen fuels the fire, and steroids are part of later management only."
+},
+{"topic": "Fire prevention",
+ "stem": "A 50-year-old man is anaesthetised for laser resection of a tracheal tumour with a metal-wrapped laser tube. His SpO2 is 99% on FiO2 0.5 in nitrous oxide.",
+ "lead": "What is the most appropriate gas mixture for the laser phase?",
+ "options": ["FiO2 0.5 in nitrous oxide", "FiO2 0.25 or less in nitrous oxide", "FiO2 1.0 to maximise safety margin", "FiO2 0.25 or less in air", "FiO2 0.4 in helium–nitrous oxide"],
+ "answer": 3,
+ "explanation": "Fire risk is reduced by keeping FiO2 at or below 25% and using air rather than nitrous oxide, which also supports combustion. A higher FiO2 or any nitrous oxide increases the risk of airway fire."
+},
+{"topic": "Eye hazards",
+ "stem": "An Nd-YAG laser (1064 nm) is being used for an endobronchial tumour. A theatre nurse has borrowed goggles labelled for the CO2 laser used in the next theatre; the anaesthetist wears ordinary prescription spectacles.",
+ "lead": "What is the most appropriate eye protection for staff in this theatre?",
+ "options": ["Goggles specific to the Nd-YAG wavelength for everyone", "Any laser goggles, as all lasers are infrared", "Prescription spectacles are adequate for the anaesthetist", "Eye protection only for the surgeon at the laser", "None, as the fibre-delivered beam is enclosed"],
+ "answer": 0,
+ "explanation": "Eye protection must be specific to the wavelength in use and worn by everyone in the room; goggles for a CO2 laser may not protect against Nd-YAG light. Ordinary spectacles miss the periphery, and the near-parallel, coherent beam means distance gives little safety."
+}
+]

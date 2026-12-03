@@ -1,0 +1,20 @@
+[
+{"topic": "Limitations",
+ "stem": "During mitral valve surgery, a full-volume 3D-TOE dataset is acquired with multi-beat ECG-gated acquisition. The patient is in atrial fibrillation and diathermy is in use. The rendered image shows discontinuities that look like steps across the left ventricle.",
+ "lead": "What is the most likely explanation for this appearance?",
+ "options": ["Dropout artefact from gain set too low", "Blooming from 3D gain set too high", "Stitching artefact from irregular beats and interference", "Reverberation from a calcified mitral annulus", "Side-lobe artefact from the matrix probe"],
+ "answer": 2,
+ "explanation": "Multi-beat acquisition stitches subvolumes from consecutive ECG-gated beats. Arrhythmia, breathing and diathermy misalign the subvolumes and cause stitching artefacts. Dropout and blooming are gain-related artefacts that cause loss of detail or thickened structures, not step-like discontinuities. A live single-beat mode avoids stitching."},
+{"topic": "Data acquisition",
+ "stem": "An anaesthetist acquires a live 3D zoom image of a mobile mitral leaflet with a matrix-array TOE probe, but the volume rate is too low to show the leaflet motion clearly. The patient is in atrial fibrillation.",
+ "lead": "Which adjustment is most appropriate to improve temporal resolution?",
+ "options": ["Increase the size of the pyramidal volume", "Switch to multi-beat ECG-gated full volume", "Add 3D colour flow Doppler to the dataset", "Increase the line density for spatial resolution", "Narrow the pyramid to the region of interest"],
+ "answer": 4,
+ "explanation": "Because the speed of sound is fixed, spatial resolution, temporal resolution and volume size trade off against each other. A smaller pyramid improves the volume rate. Multi-beat stitching would also raise the volume rate, but it causes artefacts in atrial fibrillation. Adding colour flow, enlarging the volume or raising line density all lower the volume rate."},
+{"topic": "Optimisation",
+ "stem": "A trainee is learning to acquire 3D-TOE images of the aortic valve during cardiac surgery. The rendered images are poor, and the trainee plans to correct them by changing 3D brightness and smoothing after acquisition.",
+ "lead": "What is the most important first step to improve image quality?",
+ "options": ["Optimise the 2D image, with the region of interest centred", "Raise 3D gain to the maximum before acquiring", "Switch from 3D zoom to full-volume acquisition", "Use high compression to reduce noise", "Acquire in 3D colour mode to outline structures"],
+ "answer": 0,
+ "explanation": "Good 3D imaging starts with an excellent 2D image, with the region of interest centred and perpendicular to the beam. Mid-range gain and compression are advised: high 3D gain causes blooming and very low gain causes dropout. Post-processing cannot recover information that was not acquired."}
+]

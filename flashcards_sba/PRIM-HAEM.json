@@ -1,0 +1,20 @@
+[
+{"topic": "Tests",
+ "stem": "A 19-year-old man attends preassessment before knee arthroscopy. He reports a previous spontaneous knee haemarthrosis. His APTT is markedly prolonged, while PT, platelet count and fibrinogen are normal; he takes no medication.",
+ "lead": "Deficiency of which factor is most likely?",
+ "options": ["Factor VII", "Factor VIII", "Factor X", "Factor II", "Factor XIII"],
+ "answer": 1,
+ "explanation": "An isolated prolonged APTT with normal PT points to the intrinsic pathway, and haemophilia A (factor VIII deficiency) fits the history of haemarthrosis. Factor VII deficiency prolongs the PT, while factors X and II are in the common pathway and prolong both tests."},
+{"topic": "Fibrinolysis",
+ "stem": "A 35-year-old man with major trauma is bleeding heavily and tranexamic acid is given early as part of the major haemorrhage protocol.",
+ "lead": "Which mechanism best explains the haemostatic effect of tranexamic acid?",
+ "options": ["Inhibition of antithrombin", "Activation of factor XIII", "Inhibition of tissue plasminogen activator synthesis", "Enhancement of platelet GPIIb/IIIa binding", "Blocking plasminogen binding to fibrin"],
+ "answer": 4,
+ "explanation": "Tranexamic acid blocks plasminogen binding to fibrin, preventing plasmin from breaking down the clot. It does not act on antithrombin, factor XIII or platelet receptors."},
+{"topic": "Disorders",
+ "stem": "A 28-year-old woman with sepsis after a retained placenta develops oozing from cannula sites and the wound. Her platelet count and fibrinogen are both low, D-dimer is markedly raised, and PT and APTT are prolonged.",
+ "lead": "Which is the most likely diagnosis?",
+ "options": ["Von Willebrand disease", "Haemophilia B", "Vitamin K deficiency", "Disseminated intravascular coagulation", "Heparin effect"],
+ "answer": 3,
+ "explanation": "DIC causes consumption of clotting factors and platelets with low fibrinogen and a raised D-dimer from fibrinolysis. Vitamin K deficiency and heparin prolong clotting times but do not cause low platelets, low fibrinogen and high D-dimer together."}
+]

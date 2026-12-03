@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Confidence intervals",
+  "stem": "A study measures systolic blood pressure in 100 patients before surgery. The sample mean is 140 mmHg with a standard deviation of 20 mmHg. The data are approximately normally distributed.",
+  "lead": "What is the 95% confidence interval for the population mean?",
+  "options": [
+   "100.8 to 179.2 mmHg",
+   "120 to 160 mmHg",
+   "136.1 to 143.9 mmHg",
+   "138 to 142 mmHg",
+   "139.6 to 140.4 mmHg"
+  ],
+  "answer": 2,
+  "explanation": "SEM = SD / √n = 20 / 10 = 2 mmHg; 95% CI = mean ± 1.96 × SEM = 140 ± 3.9, giving 136.1 to 143.9 mmHg. 100.8 to 179.2 uses the SD instead of the SEM (the range containing 95% of individuals), and 138 to 142 is ±1 SEM only."
+ },
+ {
+  "topic": "Presenting data",
+  "stem": "A service evaluation records length of hospital stay after hip fracture surgery. Most patients stay 5–10 days, but a few stay over 60 days, giving a long tail to the right.",
+  "lead": "Which summary statistics are most appropriate to present these data?",
+  "options": [
+   "Mean and standard deviation",
+   "Mean and standard error",
+   "Median and interquartile range",
+   "Mode and range",
+   "Mean and 95% confidence interval"
+  ],
+  "answer": 2,
+  "explanation": "Length of stay is positively skewed, so the mean is pulled towards the tail; median and interquartile range are robust to skew. Mean and SD are suited to normally distributed data, and the SEM describes precision of the mean rather than spread."
+ },
+ {
+  "topic": "Types of data",
+  "stem": "A trial compares two analgesic regimens and records pain on an 11-point numerical rating scale (0–10) at 24 hours.",
+  "lead": "How should these pain scores be classified?",
+  "options": [
+   "Ordinal categorical data",
+   "Continuous ratio data",
+   "Nominal categorical data",
+   "Continuous interval data",
+   "Discrete count data"
+  ],
+  "answer": 0,
+  "explanation": "Pain scores are ordered categories without equal, meaningful intervals between them, so they are ordinal, not continuous; they are best summarised with median and IQR. Nominal data, such as blood group, have no order."
+ }
+]

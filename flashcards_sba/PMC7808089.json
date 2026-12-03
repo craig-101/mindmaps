@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Practice",
+  "stem": "A 30-year-old man with severe traumatic brain injury after a road collision has an ICP of 28 mmHg. His mean arterial pressure is 65 mmHg and he is hypovolaemic from a femoral fracture. His serum sodium is 138 mmol/L.",
+  "lead": "Which osmotherapy is most appropriate?",
+  "options": [
+   "Hypertonic saline",
+   "Mannitol 1 g/kg over 30 min",
+   "Mannitol 0.25 g/kg followed by furosemide",
+   "0.9% saline 20 ml/kg",
+   "No osmotherapy until the hypotension is corrected"
+  ],
+  "answer": 0,
+  "explanation": "Hypertonic saline lowers ICP and also expands the circulating volume, which helps support CPP in hypotensive or hypovolaemic patients. Mannitol produces a diuresis after about 45 min and can cause hypotension and a low CPP. Isotonic saline has no osmotic effect on ICP."
+ },
+ {
+  "topic": "Practice",
+  "stem": "A 45-year-old woman with severe TBI in neurocritical care has a sustained ICP of 25 mmHg despite tier 1 measures. She is normotensive and euvolaemic. She has had several doses of hypertonic saline, and her serum sodium is now 156 mmol/L.",
+  "lead": "Which osmotic agent is most appropriate now?",
+  "options": [
+   "Further 3% hypertonic saline",
+   "7.5% hypertonic saline",
+   "Mannitol",
+   "0.45% saline",
+   "4.5% albumin"
+  ],
+  "answer": 2,
+  "explanation": "The choice of osmotic agent depends on volume and sodium status. With a sodium already near the cap of about 155 mmol/L, further hypertonic saline risks harmful hypernatraemia, so mannitol is preferred. Urine losses after mannitol should be replaced to protect CPP. Hypotonic fluids would worsen cerebral oedema."
+ },
+ {
+  "topic": "Hypertonic saline",
+  "stem": "A 70 kg adult with traumatic brain injury and rising ICP is to receive a bolus of 3% hypertonic saline through a large peripheral cannula, according to local guidance.",
+  "lead": "What is the most appropriate bolus volume?",
+  "options": [
+   "14 ml",
+   "35 ml",
+   "70 ml",
+   "140 ml",
+   "700 ml"
+  ],
+  "answer": 3,
+  "explanation": "The usual bolus of 3% hypertonic saline is about 2 ml/kg, which is 140 ml for 70 kg. The 1–2 ml/kg range applies to 7.5% saline. Peripheral 3% seems safe, but the cannula should be flushed afterwards. The concentration and dose should always be stated, because many formulations exist."
+ },
+ {
+  "topic": "HTS harms",
+  "stem": "A patient with severe TBI has received repeated hypertonic saline boluses over 48 h. Blood gas analysis now shows pH 7.29, base excess −7 mmol/L, chloride 122 mmol/L, sodium 152 mmol/L and a normal lactate. The anion gap is normal.",
+  "lead": "Which is the most likely cause of the acidosis?",
+  "options": [
+   "Lactic acidosis from cerebral ischaemia",
+   "Hyperchloraemic acidosis from hypertonic saline",
+   "Hyperosmolar renal failure from mannitol",
+   "Diabetic ketoacidosis",
+   "Central pontine myelinolysis"
+  ],
+  "answer": 1,
+  "explanation": "Hypertonic saline causes a hyperchloraemic, normal anion gap metabolic acidosis, as well as hypernatraemia. Sodium and chloride should be checked regularly. Lactate is normal, which excludes lactic acidosis. Hyperosmolar renal failure is a harm of mannitol, and myelinolysis is a theoretical risk that does not cause acidosis."
+ }
+]

@@ -1,0 +1,20 @@
+[
+  {"topic": "Diagnosis",
+   "stem": "A 46-year-old man with type 2 diabetes and a BMI of 33 kg/m² describes 3 months of burning pain and numbness over the outer front of his right thigh. It is worse when standing and walking. Examination shows reduced pinprick sensation over the anterolateral thigh, with normal power, normal knee reflex and no back pain.",
+   "lead": "Which is the most useful investigation to confirm the diagnosis?",
+   "options": ["MRI of the lumbar spine", "Ultrasound of the lateral femoral cutaneous nerve near the ASIS", "Nerve conduction studies of the femoral nerve", "Plain radiograph of the pelvis", "CT of the abdomen and pelvis"],
+   "answer": 1,
+   "explanation": "Sensory-only anterolateral thigh symptoms with risk factors (diabetes, obesity) suggest meralgia paraesthetica. Ultrasound is the preferred diagnostic tool: it shows nerve swelling or hypoechogenicity, identifies anatomical variants and allows a confirmatory diagnostic block. Electrophysiology is useful when uncertain but is rarely used routinely, and the absence of motor or reflex change makes a lumbar root or femoral nerve lesion unlikely."},
+  {"topic": "Treatment",
+   "stem": "A 34-year-old woman develops numbness and burning over the anterolateral thigh in the third trimester of pregnancy. Examination is otherwise normal and there is no motor weakness. She is anxious about the long-term outlook and asks what should happen next.",
+   "lead": "What is the most appropriate initial management?",
+   "options": ["Landmark-guided LFCN injection of local anaesthetic and steroid", "Referral for surgical neurolysis", "Pulsed radiofrequency treatment of the LFCN", "Reassurance, avoidance of tight clothing and neuropathic analgesia if needed", "Urgent MRI of the lumbar spine"],
+   "answer": 3,
+   "explanation": "Meralgia paraesthetica is usually self-limiting, with 91% resolving fully, so conservative management (reassurance, weight control, avoiding tight clothing, neuropathic analgesics) is first line. Interventions such as LFCN infiltration, neuromodulation and surgery are for persistent or refractory symptoms, and landmark injection fails in about 60%."},
+  {"topic": "Treatment",
+   "stem": "A 52-year-old man has persistent meralgia paraesthetica despite 6 months of conservative treatment. A previous landmark-guided injection gave no benefit. He wants a procedure that offers good pain relief while keeping sensation in the thigh.",
+   "lead": "Which is the most appropriate next intervention?",
+   "options": ["Ultrasound-guided LFCN infiltration with local anaesthetic and steroid", "Neurectomy of the LFCN", "Repeat landmark-guided injection at a higher volume", "Spinal cord stimulation", "Lumbar epidural steroid injection"],
+   "answer": 0,
+   "explanation": "Landmark technique fails in around 60% because LFCN anatomy is variable; ultrasound-guided local anaesthetic plus steroid has about 89% success and also confirms the diagnosis. Neurectomy has a higher success rate than neurolysis but leaves permanent numbness and is reserved for refractory cases, and spinal cord stimulation is supported only by case reports."}
+]

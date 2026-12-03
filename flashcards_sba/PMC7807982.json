@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Adrenaline (ISPAR)",
+  "stem": "Three minutes after intravenous co-amoxiclav and induction of anaesthesia, a 55-year-old woman becomes profoundly hypotensive (BP 62/35 mmHg) with a heart rate of 135 beats per minute. There is no rash and no bronchospasm. The antibiotic has been stopped, help called and the legs raised, and a crystalloid bolus is running.",
+  "lead": "What is the most appropriate initial adrenaline dose?",
+  "options": [
+   "1 mg i.v.",
+   "10 µg i.v.",
+   "50 µg i.v.",
+   "200 µg i.v.",
+   "500 µg i.m."
+  ],
+  "answer": 2,
+  "explanation": "This is grade III anaphylaxis (life-threatening hypotension); skin signs may be absent until BP is restored. The initial intravenous dose is 50 µg, escalating to 100 µg then 200 µg if needed, with an infusion of 0.05–0.1 µg/kg/min after three boluses. 1 mg is reserved for cardiac arrest (grade IV), and adrenaline should be titrated because overdose causes arrhythmia and pulmonary oedema."
+ },
+ {
+  "topic": "Adrenaline (ISPAR)",
+  "stem": "A 40-year-old man develops anaphylaxis after rocuronium. Despite two boluses of intravenous adrenaline and rapid crystalloid infusion, his non-invasive systolic BP is 45 mmHg. ECG shows a sinus tachycardia and a carotid pulse is difficult to feel.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Give chlorphenamine and hydrocortisone",
+   "Give sugammadex to encapsulate the rocuronium",
+   "Start a vasopressin infusion",
+   "Give a third adrenaline bolus and wait 3 min",
+   "Start chest compressions and follow the cardiac arrest algorithm"
+  ],
+  "answer": 4,
+  "explanation": "A systolic BP below 50 mmHg in anaphylaxis is an indication to start CPR, managing the patient as grade IV with adrenaline 1 mg every 3–5 min. Antihistamines and steroids have no acute benefit, and sugammadex does not reliably treat rocuronium anaphylaxis. Vasopressin is reserved for refractory hypotension."
+ },
+ {
+  "topic": "After the event",
+  "stem": "A patient has a suspected anaphylactic reaction at induction. Serum tryptase taken 1 h after the event is 9 µg/L, and a baseline sample taken more than 24 h later is 5 µg/L. The anaesthetist is completing the referral to the allergy clinic.",
+  "lead": "How should the acute tryptase result be interpreted?",
+  "options": [
+   "Not raised, as it is below 11.4 µg/L",
+   "Raised, as it exceeds 1.2 × baseline + 2 µg/L",
+   "Not raised, as it is less than twice the baseline",
+   "Uninterpretable, as it was taken within 4 h",
+   "Raised, because any value above baseline is significant"
+  ],
+  "answer": 1,
+  "explanation": "A rise is significant if the acute tryptase exceeds 1.2 × baseline + 2 µg/L: 1.2 × 5 + 2 = 8 µg/L, and 9 µg/L exceeds this. Samples should be taken at 1–4 h, so the timing is appropriate. The anaesthetist should refer the patient to an allergy clinic for skin testing."
+ },
+ {
+  "topic": "Pearls and adjuncts",
+  "stem": "Shortly after a gelatin colloid is started, an anaesthetised 65-year-old man becomes severely hypotensive (BP 55/30 mmHg) and his heart rate falls from 90 to 42 beats per minute. There is no airway problem and the infusion has been stopped.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "Atropine 600 µg i.v.",
+   "Glycopyrronium 400 µg i.v.",
+   "External cardiac pacing",
+   "Intravenous adrenaline and rapid crystalloid",
+   "Intravenous chlorphenamine"
+  ],
+  "answer": 3,
+  "explanation": "Paradoxical bradycardia (Bezold–Jarisch reflex) can occur in severe anaphylaxis with profound hypovolaemia. Atropine should be avoided; treatment is adrenaline and fluid to restore venous return. Antihistamines have no acute benefit."
+ }
+]

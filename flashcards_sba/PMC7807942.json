@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Relative potency",
+  "stem": "A 68-year-old woman taking prednisolone 20 mg daily for polymyalgia rheumatica is admitted to ICU after a laparotomy and is nil by mouth. The team wants to give the equivalent glucocorticoid dose as intravenous hydrocortisone.",
+  "lead": "What daily dose of hydrocortisone is equivalent to her usual prednisolone?",
+  "options": [
+   "20 mg",
+   "40 mg",
+   "80 mg",
+   "100 mg",
+   "200 mg"
+  ],
+  "answer": 2,
+  "explanation": "Hydrocortisone 100 mg is equivalent to prednisolone 25 mg, a ratio of 4:1, so prednisolone 20 mg equals hydrocortisone 80 mg. 20 mg ignores the potency difference, 40 mg uses a 2:1 ratio and 100 mg corresponds to prednisolone 25 mg. 200 mg/24 h is the septic shock dose, not a replacement equivalent."
+ },
+ {
+  "topic": "Septic shock",
+  "stem": "A 55-year-old man with faecal peritonitis has been in septic shock for 8 hours. Despite source control, adequate fluid resuscitation and escalating noradrenaline plus vasopressin, his MAP remains below target.",
+  "lead": "What is the most appropriate steroid management?",
+  "options": [
+   "Dexamethasone 10 mg QDS",
+   "Methylprednisolone 15 mg/kg once",
+   "Hydrocortisone 200 mg/24 h",
+   "Fludrocortisone alone",
+   "No steroid, as trials show no mortality benefit"
+  ],
+  "answer": 2,
+  "explanation": "Hydrocortisone 200 mg/24 h is indicated when vasopressors fail to restore blood pressure, then tapered off when pressors stop. ADRENAL showed no mortality benefit but faster shock reversal, so withholding steroids in refractory shock ignores that benefit. Dexamethasone has no mineralocorticoid effect, and the methylprednisolone dose is the organ donor regimen."
+ },
+ {
+  "topic": "Meningitis",
+  "stem": "A 24-year-old student presents with fever, neck stiffness, photophobia and a GCS of 13. Bacterial meningitis is suspected and blood cultures have been taken. Intravenous ceftriaxone is being prepared.",
+  "lead": "What is the most appropriate steroid management?",
+  "options": [
+   "Dexamethasone 10 mg QDS, starting with or before the first antibiotic dose",
+   "Dexamethasone only once pneumococcus is confirmed",
+   "Hydrocortisone 200 mg/24 h",
+   "Methylprednisolone 40 mg once",
+   "No steroid until the CSF results are available"
+  ],
+  "answer": 0,
+  "explanation": "Dexamethasone 10 mg QDS started with or before antibiotics reduces deafness and neurological sequelae, and is continued for 4 days if pneumococcal. Delaying it until the organism or CSF results are known loses the benefit. Hydrocortisone and single methylprednisolone doses are regimens for other indications."
+ },
+ {
+  "topic": "Perioperative cover",
+  "stem": "A 60-year-old man has taken prednisolone 15 mg daily for 6 months for rheumatoid arthritis. He is listed for an elective open colectomy.",
+  "lead": "What is the most appropriate perioperative steroid plan?",
+  "options": [
+   "Omit prednisolone on the day and give nothing",
+   "Stop prednisolone 1 week before surgery",
+   "Give hydrocortisone only if hypotension develops",
+   "Hydrocortisone at induction and continue cover for 48–72 h",
+   "A single hydrocortisone dose at induction only"
+  ],
+  "answer": 3,
+  "explanation": "More than 10 mg prednisolone in the last 3 months suppresses the HPA axis, so he needs hydrocortisone at induction, continued for 48–72 h after major surgery. A single induction dose is the plan for minor surgery. Stopping long courses abruptly risks adrenal crisis, and waiting for hypotension is reactive."
+ }
+]

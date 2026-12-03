@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Performance metrics",
+  "stem": "A machine learning model predicts postoperative pulmonary complications, which occur in 3% of patients. The developers report 97% accuracy and an AUROC of 0.85, but on external testing it predicts an average risk of 12% in a population where the observed rate is 3%.",
+  "lead": "Which property of the model is most clearly deficient?",
+  "options": [
+   "Internal validity",
+   "Discrimination",
+   "Calibration",
+   "Accuracy",
+   "Sensitivity"
+  ],
+  "answer": 2,
+  "explanation": "Calibration describes agreement between predicted and observed risk; systematic over-prediction indicates poor calibration even with good discrimination (AUROC >0.8). Accuracy is misleading with imbalanced outcomes, as predicting 'no complication' for everyone would also give 97%."
+ },
+ {
+  "topic": "Development and validation",
+  "stem": "A hospital is considering adopting a commercial AI tool to predict postoperative AKI. It was developed and internally validated using an 80/20 train–test split at a single US centre, with excellent performance.",
+  "lead": "What is the most important next step before local clinical use?",
+  "options": [
+   "Replace it with a deep learning model",
+   "Deploy immediately and audit outcomes after a year",
+   "Increase the training split to 90%",
+   "External validation in the local population, with recalibration if performance drops",
+   "Retrain the model on the full dataset"
+  ],
+  "answer": 3,
+  "explanation": "Internal validation overestimates performance; external (temporal then geographical) validation is needed, and performance usually drops, requiring recalibration or retraining. The Epic Sepsis Model is an example of poor external performance."
+ },
+ {
+  "topic": "AI vs statistics",
+  "stem": "A research team has a dataset of 600 surgical patients with 15 routinely collected preoperative variables and wishes to build a prediction model for 30-day mortality.",
+  "lead": "Which approach is most appropriate?",
+  "options": [
+   "Convolutional neural network",
+   "Logistic regression",
+   "Deep neural network",
+   "Natural language processing",
+   "Unsupervised clustering"
+  ],
+  "answer": 1,
+  "explanation": "ML is not better than logistic regression on small tabular datasets and needs big data to avoid overfitting; ML is best suited to images and text. Unsupervised clustering does not predict a labelled outcome."
+ }
+]

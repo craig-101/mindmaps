@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Holliday–Segar",
+  "stem": "A 25 kg child is nil by mouth after an appendicectomy and needs maintenance intravenous fluid. You calculate the rate using the Holliday–Segar 4-2-1 rule.",
+  "lead": "What is the hourly maintenance rate?",
+  "options": [
+   "50 ml/h",
+   "65 ml/h",
+   "75 ml/h",
+   "100 ml/h",
+   "125 ml/h"
+  ],
+  "answer": 1,
+  "explanation": "4 ml/kg/h for the first 10 kg (40 ml), 2 ml/kg/h for the next 10 kg (20 ml) and 1 ml/kg/h for the remaining 5 kg (5 ml) gives 65 ml/h. 50 ml/h stops at 20 kg, and 100 ml/h applies 4 ml/kg/h to the whole weight."
+ },
+ {
+  "topic": "Starvation deficit",
+  "stem": "A 15 kg child has been fasted for 6 hours before elective surgery and has had no fluids. You plan to replace the starvation deficit intra-operatively according to the standard regime.",
+  "lead": "How much of the deficit should be given in the first hour?",
+  "options": [
+   "50 ml",
+   "75 ml",
+   "100 ml",
+   "150 ml",
+   "300 ml"
+  ],
+  "answer": 3,
+  "explanation": "Hourly maintenance is 40 + 10 = 50 ml/h, so the 6-hour deficit is 300 ml; half (150 ml) is given in the first hour and the rest over the next 2 hours. 300 ml gives the whole deficit at once, and 75 ml halves the half."
+ },
+ {
+  "topic": "Allowable blood loss",
+  "stem": "A 20 kg child is having major spinal surgery. His estimated blood volume is 80 ml/kg, the starting haematocrit is 0.40 and the lowest acceptable haematocrit is 0.25.",
+  "lead": "What is the approximate allowable blood loss?",
+  "options": [
+   "480 ml",
+   "600 ml",
+   "740 ml",
+   "960 ml",
+   "1200 ml"
+  ],
+  "answer": 2,
+  "explanation": "ABL = weight × EBV × (H0 − H1)/Ha, where Ha = (0.40 + 0.25)/2 = 0.325. So ABL = 1600 × 0.15/0.325 ≈ 740 ml. Dividing by H0 gives 600 ml and dividing by H1 gives 960 ml, the commonest slips."
+ },
+ {
+  "topic": "Electrolytes",
+  "stem": "A 20 kg child has a serum sodium of 125 mmol/l after several days of hypotonic maintenance fluids. You plan to correct the sodium towards 135 mmol/l using the standard deficit formula.",
+  "lead": "What is the calculated sodium deficit?",
+  "options": [
+   "30 mmol",
+   "60 mmol",
+   "120 mmol",
+   "200 mmol",
+   "600 mmol"
+  ],
+  "answer": 1,
+  "explanation": "Deficit = weight × (desired − measured) × 0.3 = 20 × 10 × 0.3 = 60 mmol. Omitting the 0.3 factor gives 200 mmol, and using 0.6 (total body water) instead of 0.3 gives 120 mmol."
+ }
+]

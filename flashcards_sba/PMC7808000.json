@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Dosing regimens (70 kg)",
+  "stem": "A 70 kg man has bilateral rectus sheath catheters after a midline laparotomy. He is prescribed ropivacaine 0.2% 20 ml into each catheter every 6 hours. The pharmacist asks for the total ropivacaine dose over 24 hours.",
+  "lead": "What is the total daily dose of ropivacaine?",
+  "options": [
+   "32 mg",
+   "80 mg",
+   "160 mg",
+   "320 mg",
+   "640 mg"
+  ],
+  "answer": 3,
+  "explanation": "0.2% is 2 mg/ml, so each 20 ml side gets 40 mg and each bilateral bolus is 80 mg; four boluses in 24 h gives 320 mg. 80 mg is a single bilateral bolus, 160 mg counts only one side, 640 mg uses 4 mg/ml and 32 mg uses 0.2 mg/ml. Totals must be calculated per kg because two catheters with large volumes carry a risk of LAST."
+ },
+ {
+  "topic": "What it covers",
+  "stem": "A 64-year-old woman is 12 hours after an open bowel resection. Bilateral rectus sheath catheters are being bolused regularly. Her midline wound is comfortable, but she reports deep, cramping abdominal pain. Observations are normal and there is no sign of a surgical complication.",
+  "lead": "What is the most appropriate management of her pain?",
+  "options": [
+   "Give an extra rectus sheath bolus now",
+   "Remove and resite both catheters",
+   "Increase the concentration of the rectus sheath local anaesthetic",
+   "Convert to a continuous rectus sheath infusion",
+   "Add regular systemic multimodal analgesia"
+  ],
+  "answer": 4,
+  "explanation": "Rectus sheath catheters block the anterior rami supplying the abdominal wall, so they give somatic wound analgesia only and do not cover visceral pain. A comfortable wound shows the catheters are working, so resiting them or giving more local anaesthetic will not help and adds to the LAST risk. Visceral pain needs systemic multimodal analgesia."
+ },
+ {
+  "topic": "US-guided insertion",
+  "stem": "An anaesthetist is placing a rectus sheath catheter before closure of a midline laparotomy. With a linear probe in the transverse plane lateral to the linea alba, she sees the rectus muscle and the tramlines of the posterior sheath, then rotates to a longitudinal in-plane approach.",
+  "lead": "Where should the catheter tip be placed?",
+  "options": [
+   "Between the rectus muscle and the posterior rectus sheath",
+   "Between the internal oblique and transversus abdominis",
+   "Superficial to the anterior rectus sheath",
+   "Within the body of the rectus muscle",
+   "Deep to the posterior rectus sheath, on the peritoneum"
+  ],
+  "answer": 0,
+  "explanation": "The T6–L1 nerves run between internal oblique and transversus abdominis, then pierce the posterior rectus sheath to reach the rectus, so local anaesthetic is deposited between the muscle and the posterior sheath. Hydrodissection confirms the plane before threading 6–8 cm. Deep to the sheath risks peritoneal or bowel puncture; the IO–TA plane is a TAP block."
+ },
+ {
+  "topic": "Contraindications",
+  "stem": "A 72-year-old man with septic shock and a coagulopathy needs an emergency laparotomy for perforated diverticulitis. He would like good postoperative wound analgesia and is willing to have a regional technique.",
+  "lead": "Which analgesic technique is most appropriate?",
+  "options": [
+   "Thoracic epidural",
+   "Spinal with intrathecal diamorphine",
+   "Bilateral rectus sheath catheters",
+   "Bilateral thoracic paravertebral catheters",
+   "Lumbar epidural"
+  ],
+  "answer": 2,
+  "explanation": "Coagulopathy and sepsis are only relative contraindications to rectus sheath catheters, which carry a lower bleeding risk than neuraxial techniques and are an alternative to thoracic epidural. Epidural, spinal and paravertebral catheters are deep blocks where a haematoma is harder to compress and more dangerous in this setting."
+ }
+]

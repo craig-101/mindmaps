@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Non-VF/VT",
+  "stem": "A previously well 4-year-old child is in cardiac arrest in the emergency department, with asystole on the monitor. Intraosseous access has been obtained, and her weight is unknown. Adrenaline 1:10 000 (100 µg/ml) is available.",
+  "lead": "What volume of adrenaline 1:10 000 should be given?",
+  "options": [
+   "0.16 ml",
+   "0.8 ml",
+   "1.6 ml",
+   "3.2 ml",
+   "16 ml"
+  ],
+  "answer": 2,
+  "explanation": "Estimated weight = 2 × (age + 4) = 2 × 8 = 16 kg. The dose is 10 µg/kg = 160 µg, which is 1.6 ml of 1:10 000 (0.1 ml/kg). 16 ml is a tenfold error, and 0.16 ml would be the volume of 1:1000 adrenaline."
+ },
+ {
+  "topic": "Reversible causes",
+  "stem": "A 6-year-old boy is in pulseless electrical activity after a road traffic collision, with signs of major blood loss. CPR is in progress and intravenous access has been obtained. His weight is not known.",
+  "lead": "What volume should the first fluid bolus be?",
+  "options": [
+   "120 ml",
+   "200 ml",
+   "320 ml",
+   "400 ml",
+   "800 ml"
+  ],
+  "answer": 3,
+  "explanation": "Estimated weight = 2 × (6 + 4) = 20 kg, and the bolus for hypovolaemia is 20 ml/kg = 400 ml. Using 10 ml/kg gives 200 ml, and calculating weight as 2 × 6 + 4 = 16 kg gives 320 ml."
+ },
+ {
+  "topic": "Circulation",
+  "stem": "A 4-month-old infant is brought in floppy and grey after a respiratory illness. After airway opening and effective bag-valve-mask ventilation with high-flow oxygen, the brachial pulse is palpable at 50 beats/min and the infant remains mottled with poor perfusion.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Give atropine and reassess",
+   "Continue ventilation alone and reassess in 1 minute",
+   "Start chest compressions",
+   "Prepare for transcutaneous pacing",
+   "Give a 20 ml/kg fluid bolus before anything else"
+  ],
+  "answer": 2,
+  "explanation": "In an infant, a heart rate below 60 beats/min with poor perfusion despite adequate oxygenation is treated as cardiac arrest, so chest compressions start. Paediatric arrest is usually hypoxic, progressing from respiratory failure to bradycardia to arrest; waiting or giving atropine delays effective circulation."
+ },
+ {
+  "topic": "Reversible causes",
+  "stem": "A 2-year-old child has return of spontaneous circulation after a cardiac arrest. A bedside blood glucose is 2.1 mmol/l. His weight has not been measured.",
+  "lead": "What volume of 10% dextrose should be given?",
+  "options": [
+   "12 ml",
+   "24 ml",
+   "40 ml",
+   "60 ml",
+   "120 ml"
+  ],
+  "answer": 3,
+  "explanation": "Glucose below 3 mmol/l is treated with 5 ml/kg of 10% dextrose. Estimated weight = 2 × (2 + 4) = 12 kg, so the volume is 60 ml. 120 ml comes from using 10 ml/kg, and 12 ml from mistaking the weight for the dose."
+ }
+]

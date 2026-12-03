@@ -1,0 +1,20 @@
+[
+{"topic": "Phasic flow",
+ "stem": "A 70-year-old man with severe coronary artery disease is anaesthetised for a hip replacement. His blood pressure is 110/45 mmHg and his left ventricular end-diastolic pressure, estimated from a pulmonary artery catheter, is 20 mmHg.",
+ "lead": "What is his approximate coronary perfusion pressure to the left ventricle?",
+ "options": ["25 mmHg", "45 mmHg", "65 mmHg", "90 mmHg", "110 mmHg"],
+ "answer": 0,
+ "explanation": "Left ventricular coronary perfusion occurs mainly in diastole, so CPP = aortic diastolic pressure − LVEDP = 45 − 20 = 25 mmHg. 45 mmHg ignores LVEDP, and 90 mmHg uses systolic pressure, which is wrong because the LV subendocardium is compressed in systole."},
+{"topic": "O₂ demand",
+ "stem": "A 65-year-old woman with stable angina develops ST depression in V5 during emergence from anaesthesia. Her heart rate has risen from 70 to 125 beats/min, and her blood pressure is 140/80 mmHg.",
+ "lead": "Which change is most responsible for the imbalance in myocardial oxygen supply and demand?",
+ "options": ["Increased afterload from hypertension", "Reduced arterial oxygen content", "Coronary steal from vasodilators", "Reduced preload from venodilation", "Tachycardia increasing demand and shortening diastolic perfusion time"],
+ "answer": 4,
+ "explanation": "Heart rate is the key determinant of myocardial oxygen balance: tachycardia increases demand and reduces supply by shortening diastole, when the LV is perfused. Her blood pressure is not markedly raised, and nothing suggests hypoxaemia or vasodilator use."},
+{"topic": "Normal flow",
+ "stem": "During exercise testing, a healthy man's myocardial oxygen consumption doubles. Resting oxygen extraction across the coronary circulation is already about 70%.",
+ "lead": "How is the increased oxygen demand mainly met?",
+ "options": ["Increased oxygen extraction", "Increased haemoglobin concentration", "Increased coronary blood flow", "Increased arterial oxygen saturation", "Anaerobic metabolism"],
+ "answer": 2,
+ "explanation": "Myocardial oxygen extraction is near maximal at rest, so increased demand is met mainly by increased coronary flow through metabolic vasodilation (adenosine, NO, H⁺, CO₂, K⁺). Extraction cannot rise much further, and haemoglobin and saturation do not change acutely."}
+]

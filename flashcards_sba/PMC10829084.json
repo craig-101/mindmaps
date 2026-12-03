@@ -1,0 +1,14 @@
+[
+{"topic": "Technology and tools",
+ "stem": "An anaesthetist mistakenly gives a neuromuscular blocker instead of an antiemetic during emergence. Both drugs come from the same manufacturer in ampoules of identical size and colour, and the patient comes to no lasting harm. The department is reviewing the incident.",
+ "lead": "Which response is most consistent with a human factors approach?",
+ "options": ["Mandatory retraining of the anaesthetist in drug checking", "A written warning to the anaesthetist", "A systems investigation that addresses the look-alike packaging and storage", "Reminding all staff by email to be more careful", "No action, since no harm occurred"],
+ "answer": 2,
+ "explanation": "Look-alike labels are design-induced error, and half of device recalls stem from design flaws. A just-culture, systems investigation looks for those contributors and redesigns things such as storage, colour and tall-man lettering. Training and reminders are weak interventions and risk a 'blame and retrain' culture."},
+{"topic": "Tasks",
+ "stem": "An audit finds that anaesthetists rarely follow the written 12-step checking procedure for a new infusion pump. Instead they use a shorter sequence they developed, which has not been linked to any incidents. Managers propose disciplinary action for non-compliance.",
+ "lead": "What is the best interpretation of this finding?",
+ "options": ["Work-as-done differs from work-as-imagined; the procedure should be analysed and possibly redesigned", "Clinicians are violating policy and need sanctions", "The pump should be withdrawn immediately", "Non-technical skills training is the priority", "The deviation is drift to failure and must be stopped"],
+ "answer": 0,
+ "explanation": "A gap between work-as-imagined and work-as-done may be a useful adaptation or drift to failure. Task analysis tells which, and the procedure may need redesign around how clinicians actually work. Clinicians' expertise and trade-offs often keep imperfect systems safe, so sanctions without analysis are counterproductive."}
+]

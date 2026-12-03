@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "ACEIs",
+  "stem": "A 58-year-old man with type 2 diabetes and hypertension was started on ramipril 2 months ago. At preoperative assessment he reports a persistent, troublesome dry cough. Chest examination and chest radiograph are normal.",
+  "lead": "What is the most appropriate change to his antihypertensive therapy?",
+  "options": [
+   "Switch to an angiotensin receptor blocker",
+   "Switch to a different ACE inhibitor",
+   "Add a neprilysin inhibitor",
+   "Reduce the ramipril dose by half",
+   "Add a cough suppressant and continue ramipril"
+  ],
+  "answer": 0,
+  "explanation": "ACE inhibitors reduce breakdown of bradykinin, which causes a dry cough in up to 20% of patients; this is a class effect, so changing to another ACE inhibitor will not help. ARBs block AT1 receptors without affecting bradykinin. A neprilysin inhibitor must never be combined with an ACE inhibitor because of severe angioedema."
+ },
+ {
+  "topic": "ARBs & ARNIs",
+  "stem": "A 70-year-old woman with heart failure with reduced ejection fraction is taking sacubitril/valsartan. After surgery her blood pressure is high, and a junior doctor suggests adding ramipril.",
+  "lead": "What is the most important reason not to add ramipril?",
+  "options": [
+   "Risk of hypokalaemia",
+   "Risk of dry cough",
+   "Loss of the benefit of valsartan",
+   "Risk of bradycardia",
+   "Risk of severe angioedema"
+  ],
+  "answer": 4,
+  "explanation": "Combining a neprilysin inhibitor (sacubitril) with an ACE inhibitor causes severe angioedema, because both pathways that break down bradykinin are blocked. RAS blockers cause hyperkalaemia rather than hypokalaemia, and cough, although possible, is a much less serious concern."
+ },
+ {
+  "topic": "What the evidence shows",
+  "stem": "A 66-year-old man had his lisinopril withheld on the morning of a hemicolectomy. On postoperative day 1 he is eating and drinking, his MAP is 85 mmHg without vasopressors, his urine output is good and his creatinine is at baseline.",
+  "lead": "What is the most appropriate plan for his lisinopril?",
+  "options": [
+   "Withhold until discharge",
+   "Withhold until his GP reviews him",
+   "Restart now",
+   "Restart after 1 week",
+   "Switch permanently to a calcium channel blocker"
+  ],
+  "answer": 2,
+  "explanation": "Failure to restart ACE inhibitors and ARBs after surgery is associated with excess mortality, so withheld drugs should be restarted as soon as possible, guided by clear MAP thresholds. He is haemodynamically stable with normal renal function, so there is no reason to delay."
+ },
+ {
+  "topic": "ACEIs",
+  "stem": "A 75-year-old woman taking enalapril for heart failure has a preoperative potassium of 5.9 mmol/L. Her creatinine is stable, and she takes no potassium supplements or potassium-sparing diuretics.",
+  "lead": "Which mechanism best explains her hyperkalaemia?",
+  "options": [
+   "Increased bradykinin causing potassium release from cells",
+   "Reduced aldosterone secretion",
+   "Increased ADH secretion",
+   "Increased renin causing potassium retention",
+   "Increased natriuretic peptide activity"
+  ],
+  "answer": 1,
+  "explanation": "ACE inhibitors reduce angiotensin II formation, and with it AT1-mediated aldosterone secretion, so potassium excretion falls. Rising renin is a consequence of ACE inhibition but does not itself retain potassium, and increased bradykinin explains cough and angioedema rather than hyperkalaemia."
+ }
+]

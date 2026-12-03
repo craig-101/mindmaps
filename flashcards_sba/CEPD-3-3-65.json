@@ -1,0 +1,30 @@
+[
+{"topic": "Aortocaval compression",
+ "stem": "A woman at 39 weeks' gestation has a spinal anaesthetic for elective caesarean section. She is laid flat on the table while the urinary catheter is inserted, and within 2 minutes she becomes nauseated and pale with a BP of 75/40 mmHg.",
+ "lead": "What is the most appropriate immediate action?",
+ "options": ["Head-down tilt", "Left lateral tilt or a wedge under the right hip", "Rapid crystalloid bolus alone", "Atropine", "Convert to general anaesthesia"],
+ "answer": 1,
+ "explanation": "Aortocaval compression reduces venous return and uterine blood flow and is unmasked by neuraxial block, so left tilt or a wedge under the right hip should be applied immediately. Fluid and vasopressor support help, but they will not work fully while the cava remains compressed."
+},
+{"topic": "Respiratory",
+ "stem": "A woman at 37 weeks' gestation needs a category 1 caesarean section under general anaesthesia. Despite preoxygenation, her SpO2 falls from 100% to 88% within a minute of apnoea during a prolonged first attempt at laryngoscopy.",
+ "lead": "Which combination best explains her rapid desaturation?",
+ "options": ["Reduced 2,3-DPG and left-shifted oxyhaemoglobin curve", "Raised PaCO2 and reduced minute ventilation", "Reduced FRC and increased oxygen consumption", "Dilutional anaemia and reduced cardiac output", "Increased closing capacity from airway oedema alone"],
+ "answer": 2,
+ "explanation": "FRC falls by about 20% (with airway closure in half of women supine) while oxygen consumption rises by about 60%, so oxygen stores are smaller and used faster. 2,3-DPG actually rises in pregnancy, shifting the curve to the right, and minute ventilation is increased."
+},
+{"topic": "Acid–base",
+ "stem": "A healthy woman at 34 weeks' gestation has an arterial blood gas taken on air before an elective procedure. It shows pH 7.44, PaCO2 4.1 kPa, PaO2 13.5 kPa and bicarbonate 20 mmol/l.",
+ "lead": "What is the most appropriate interpretation?",
+ "options": ["Normal compensated respiratory alkalosis of pregnancy", "Metabolic acidosis with respiratory compensation", "Acute hyperventilation from anxiety", "Early sepsis with lactic acidosis", "Mixed respiratory and metabolic alkalosis"],
+ "answer": 0,
+ "explanation": "Progesterone-driven hyperventilation lowers PaCO2 to about 4.1 kPa, with renal compensation lowering bicarbonate to 18–26 mmol/l and a near-normal pH. Acute hyperventilation would not show bicarbonate compensation, and the pH excludes a primary acidosis."
+},
+{"topic": "Hepatic",
+ "stem": "A woman at term weighing 92 kg (booking weight 74 kg) needs a rapid sequence induction for an emergency caesarean section. A colleague suggests reducing the suxamethonium dose because plasma cholinesterase activity falls in pregnancy.",
+ "lead": "What is the most appropriate approach to suxamethonium dosing?",
+ "options": ["Halve the dose because cholinesterase is reduced", "Dose by booking weight", "Use rocuronium because suxamethonium is contraindicated", "Dose by ideal body weight minus 25%", "Standard dose by current weight"],
+ "answer": 4,
+ "explanation": "Plasma cholinesterase falls by about 25% in pregnancy, but this barely prolongs suxamethonium's effect, so it is dosed on current weight. Under-dosing risks poor intubating conditions in a woman in whom failed intubation is already seven times more common."
+}
+]

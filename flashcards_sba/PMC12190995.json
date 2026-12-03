@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Trigeminocardiac reflex",
+  "stem": "During retrosigmoid resection of a large vestibular schwannoma under propofol–remifentanil TIVA, the surgeon is dissecting in the cerebellopontine angle. The heart rate suddenly falls from 72 to 38 beats min⁻¹ and MAP from 80 to 55 mmHg.",
+  "lead": "What is the most appropriate immediate action?",
+  "options": [
+   "Increase the remifentanil infusion rate",
+   "Give a bolus of phenylephrine and continue",
+   "Give mannitol to reduce brain retraction pressure",
+   "Ask the surgeon to stop stimulation and give atropine or glycopyrrolate",
+   "Lighten anaesthesia to raise sympathetic tone"
+  ],
+  "answer": 3,
+  "explanation": "A sudden fall of more than 20% in HR and MAP during CPA manipulation is the trigeminocardiac reflex, which can progress to AV block, asystole or VF. The surgeon should be told at once to stop the stimulus, and atropine or glycopyrrolate given. Light anaesthesia increases the risk of the reflex, and a vasopressor alone does not remove the trigger."
+ },
+ {
+  "topic": "Induction and maintenance",
+  "stem": "A 50-year-old woman is having translabyrinthine resection of a vestibular schwannoma with facial nerve EMG monitoring. Two hours into the 10-h procedure she coughs slightly in response to drilling.",
+  "lead": "What is the most appropriate way to maintain immobility for the rest of the case?",
+  "options": [
+   "Increase the remifentanil infusion",
+   "Give a top-up dose of rocuronium",
+   "Start an atracurium infusion titrated to one twitch",
+   "Switch maintenance to desflurane",
+   "Give intermittent boluses of suxamethonium"
+  ],
+  "answer": 0,
+  "explanation": "Facial nerve EMG monitoring is mandatory, so a short-acting neuromuscular blocker is used only at induction and relaxant top-ups are avoided. Immobility is maintained with remifentanil as part of propofol–remifentanil TIVA. Any neuromuscular block would compromise EMG, and desflurane increases PONV."
+ },
+ {
+  "topic": "Positioning and care",
+  "stem": "A patient is about to undergo translabyrinthine vestibular schwannoma surgery. The surgeon plans to harvest an abdominal fat graft at the end of the case to seal the dural defect. The trainee anaesthetist offers to infiltrate local anaesthetic with adrenaline at all incisions at the start.",
+  "lead": "What is the most appropriate approach to local anaesthetic infiltration?",
+  "options": [
+   "Infiltrate all sites, including the abdomen, at the start",
+   "Infiltrate all wounds generously at closure",
+   "Infiltrate the scalp incision only at the start, not the fat graft site or the closure",
+   "Avoid all local anaesthetic because of facial nerve monitoring",
+   "Infiltrate plain local anaesthetic into the dura before closure"
+  ],
+  "answer": 2,
+  "explanation": "Local anaesthetic with adrenaline should be used at the incision only, and not at closure because of the dural breach. It should also not be infiltrated before the abdominal fat graft is taken. Avoiding local anaesthetic altogether is unnecessary, as facial nerve EMG is affected by neuromuscular block, not by wound infiltration."
+ },
+ {
+  "topic": "Emergence and postoperative",
+  "stem": "Four hours after uneventful retrosigmoid resection of a vestibular schwannoma, a 58-year-old man in the neurosurgical HDU becomes drowsy with a GCS of 12 (from 15). His BP has been 170/95 mmHg for the past hour.",
+  "lead": "Which is the most likely cause of his deterioration?",
+  "options": [
+   "Meningitis from CSF leak",
+   "Residual effect of remifentanil",
+   "Trigeminocardiac reflex",
+   "Vertigo and PONV causing dehydration",
+   "Postoperative haematoma in the posterior fossa"
+  ],
+  "answer": 4,
+  "explanation": "Postoperative haematoma is most likely in the first 6 h, and MAP above 110 mmHg increases bleeding risk, so a falling GCS with hypertension at 4 h strongly suggests haematoma needing urgent assessment. GCS and BP monitoring after surgery are aimed at detecting exactly this. Meningitis and CSF leak are less likely to present this early, and the trigeminocardiac reflex is an intraoperative event."
+ }
+]

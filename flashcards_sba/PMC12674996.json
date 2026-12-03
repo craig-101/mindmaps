@@ -1,0 +1,20 @@
+[
+{"topic": "MRI conditionality",
+ "stem": "A 56-year-old woman with a spinal cord stimulator implanted 5 years ago for failed back surgery syndrome now needs a lumbar MRI. Her system was labelled MRI-conditional at implant.",
+ "lead": "What is the most appropriate step before scanning?",
+ "options": ["Proceed, because the system is MRI-conditional", "Explant the system before any MRI", "Switch the stimulator off only", "Check lead impedance, because conditional status may have been lost", "Scan at 3 T to shorten scan time"],
+ "answer": 3,
+ "explanation": "Lead impedance rises over time (43% by 5 years), and MRI-conditional status can be lost. Impedance should therefore be checked before scanning. The risks include torque, induced current and RF heating at the lead tip. Switching the device off does not remove these risks. Explanting the system is not routinely needed."},
+{"topic": "Other targets",
+ "stem": "A 34-year-old man has complex regional pain syndrome confined to his left foot after an ankle fracture. Conservative and pharmacological management have failed, and he is being considered for neuromodulation.",
+ "lead": "Which form of neuromodulation is best supported for focal pain of this kind?",
+ "options": ["Conventional tonic dorsal column SCS", "Dorsal root ganglion stimulation", "Burst SCS at the T8 level", "Intrathecal morphine pump", "Motor cortex stimulation"],
+ "answer": 1,
+ "explanation": "DRG stimulation targets focal pain such as foot CRPS. In ACCURATE, 81% of patients responded with DRG stimulation compared with 57% with conventional SCS. DRG stimulation is technically demanding, with risks of CSF leak and lead migration. Tonic dorsal column stimulation is less reliable for focal distal pain."},
+{"topic": "Hardware",
+ "stem": "An 82-year-old man with moderate dementia and limited mobility, who lives in a care home, is to have a spinal cord stimulator for refractory neuropathic leg pain.",
+ "lead": "Which implantable pulse generator is most appropriate?",
+ "options": ["Rechargeable IPG", "Rechargeable IPG with remote programming", "Wireless system with an external power source", "Rechargeable IPG with closed-loop control", "Primary cell (non-rechargeable) IPG"],
+ "answer": 4,
+ "explanation": "Rechargeable IPGs last longer (median 7.2 years, compared with 3.7 years for a primary cell), but they need the patient to recharge them regularly. A primary cell is preferred for patients with cognitive impairment, disability or limited life expectancy. A wireless system needs an external power source to be worn, which is also unsuitable here."}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Discordant grading",
+  "stem": "An 82-year-old woman with exertional breathlessness has an echo showing aortic valve area 0.8 cm², mean gradient 28 mmHg, peak velocity 3.4 m/s, ejection fraction 62% and stroke volume index 30 ml/m².",
+  "lead": "What is the most appropriate next investigation to confirm severity?",
+  "options": [
+   "Dobutamine stress echo for flow reserve",
+   "CT aortic valve calcium score",
+   "Repeat transthoracic echo in 12 months",
+   "Cardiac catheterisation for coronary angiography",
+   "Routine transoesophageal echo"
+  ],
+  "answer": 1,
+  "explanation": "This is low-flow, low-gradient stenosis with preserved EF (stroke volume index ≤35 ml/m²), typical of the elderly. A CT calcium score helps: severe is likely at ≥1200 in women. Stress echo for flow reserve is for low-flow low-gradient stenosis with low EF, and TOE is no longer routine."
+ },
+ {
+  "topic": "Indications",
+  "stem": "An 84-year-old frail man with symptomatic severe aortic stenosis has a porcelain aorta and previous CABG with patent grafts. His femoral arteries are of good calibre. His life expectancy is judged to be more than 2 years.",
+  "lead": "What is the most appropriate treatment?",
+  "options": [
+   "Surgical aortic valve replacement",
+   "Transapical TAVI",
+   "Transfemoral TAVI",
+   "Medical therapy alone",
+   "Balloon valvuloplasty as definitive treatment"
+  ],
+  "answer": 2,
+  "explanation": "Age ≥75, frailty, previous cardiac surgery, a porcelain aorta and patent grafts all favour TAVI, and transfemoral access is standard when the femoral arteries are suitable. Non-femoral routes such as transapical are reserved for when femoral access is unsuitable. Symptomatic severe AS has a 1-year mortality of about 50% without intervention."
+ },
+ {
+  "topic": "Favour surgery",
+  "stem": "A 72-year-old with symptomatic severe aortic stenosis is discussed by the heart team. CT shows an annulus of 32 mm and low coronary ostia. He also has severe multivessel coronary disease needing revascularisation.",
+  "lead": "What is the most appropriate recommendation?",
+  "options": [
+   "Transfemoral TAVI",
+   "Valve-in-valve TAVI",
+   "Transapical TAVI",
+   "Surgical aortic valve replacement with CABG",
+   "Medical therapy"
+  ],
+  "answer": 3,
+  "explanation": "An annulus outside the TAVI range (over 30 mm), low coronary ostia and coronary disease needing surgery all favour surgical AVR, here combined with CABG. Valve-in-valve is for failed bioprostheses, and a different TAVI access route does not solve anatomical unsuitability."
+ }
+]

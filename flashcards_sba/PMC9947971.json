@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Earth faults",
+  "stem": "A theatre porter touches the metal case of a faulty piece of equipment whose live conductor has come into contact with the case and whose earth connection has failed. He is standing on a dry antistatic floor with an effective resistance of about 20 kΩ. The UK mains supply is 230 V.",
+  "lead": "What current will pass through him?",
+  "options": [
+   "1.15 mA",
+   "4.6 mA",
+   "11.5 mA",
+   "46 mA",
+   "115 mA"
+  ],
+  "answer": 2,
+  "explanation": "By Ohm's law, I = V/R = 230 V ÷ 20,000 Ω = 0.0115 A, or 11.5 mA, which is painful but below the level that causes VF from an external path. With a wet hand on an earthed tap the resistance may fall below 2 kΩ, giving about 115 mA and a risk of VF; 1.15 mA is a decimal slip."
+ },
+ {
+  "topic": "Defibrillator basics",
+  "stem": "A monophasic defibrillator stores its charge in a capacitor of about 80 µF, which is charged to about 2500 V before discharge.",
+  "lead": "What is the approximate stored energy?",
+  "options": [
+   "100 J",
+   "125 J",
+   "200 J",
+   "250 J",
+   "500 J"
+  ],
+  "answer": 3,
+  "explanation": "Stored energy E = ½CV² = 0.5 × 80 × 10⁻⁶ F × (2500 V)² = 0.5 × 80 × 10⁻⁶ × 6.25 × 10⁶ ≈ 250 J. Omitting the ½ gives 500 J, and using V rather than V² gives a value far too small."
+ },
+ {
+  "topic": "Macro vs microshock",
+  "stem": "A patient in cardiac ICU has temporary epicardial pacing wires and a saline-filled central venous catheter. A nurse asks which equipment rating is required for any device connected directly to these.",
+  "lead": "Which equipment type should be used, and why?",
+  "options": [
+   "Type B, because it is earthed",
+   "Type BF, because the applied part is floating",
+   "Class 2, because double insulation removes the need for an earth",
+   "Type CF, because a direct cardiac path can cause VF at microampere currents",
+   "Class 3, because it operates at low voltage"
+  ],
+  "answer": 3,
+  "explanation": "With a direct intracardiac path, VF can occur at around 50 µA (microshock), so only type CF equipment, whose leakage limits are 10% of type B/BF (10 µA vs 100 µA), is suitable for direct cardiac connection. Double insulation or low voltage alone do not guarantee the low leakage current needed."
+ },
+ {
+  "topic": "Monopolar vs bipolar",
+  "stem": "A 78-year-old man with a permanent pacemaker is having a transurethral procedure. The surgeon wants to use diathermy for haemostasis.",
+  "lead": "What is the most appropriate diathermy choice?",
+  "options": [
+   "Monopolar diathermy with the plate on the chest",
+   "Monopolar cutting mode only",
+   "No diathermy, as all forms cause VF via the pacemaker",
+   "Monopolar coagulation mode at maximum power",
+   "Bipolar diathermy"
+  ],
+  "answer": 4,
+  "explanation": "In bipolar diathermy both electrodes are in the forceps, so current does not pass through the body to a plate, avoiding heating or interference with pacemakers and prostheses; it is preferred with pacemakers. Monopolar current spreads to the passive plate and may affect the device. Diathermy currents above 100 kHz burn but do not cause VF."
+ }
+]

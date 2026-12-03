@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Blood pressure",
+  "stem": "A 68-year-old woman with an M1 occlusion is anaesthetised for endovascular thrombectomy. Her baseline mean arterial pressure on arrival was 110 mmHg. The anaesthetist sets haemodynamic targets before recanalisation.",
+  "lead": "What is the most appropriate target range for mean arterial pressure before recanalisation?",
+  "options": [
+   "65–75 mmHg",
+   "88–132 mmHg",
+   "99–121 mmHg",
+   "100–110 mmHg",
+   "110–130 mmHg"
+  ],
+  "answer": 2,
+  "explanation": "Blood pressure should be kept within 10% of baseline: 10% of 110 is 11, giving 99–121 mmHg, with vasopressors ready to prevent hypotension at induction. 88–132 mmHg uses 20%, and a generic target of 65–75 mmHg would risk penumbral ischaemia. Pressure can be lowered after recanalisation."
+ },
+ {
+  "topic": "Sedation vs GA",
+  "stem": "A 72-year-old man is undergoing thrombectomy for a left ICA occlusion under conscious sedation. Midway through, he becomes increasingly agitated and is moving his head, and his GCS falls with snoring respiration.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Increase the sedation infusion",
+   "Insert a nasopharyngeal airway and continue",
+   "Pause the procedure until he settles",
+   "Restrain his head and continue",
+   "Convert to general anaesthesia with tracheal intubation"
+  ],
+  "answer": 4,
+  "explanation": "Either sedation or GA is reasonable for thrombectomy, but agitation or a threatened airway is an indication to convert to GA, which keeps the patient still and protects the airway. Deepening sedation risks airway obstruction and aspiration, and pausing wastes time when outcome is strongly time dependent."
+ },
+ {
+  "topic": "Complications",
+  "stem": "During endovascular thrombectomy under general anaesthesia, as the microcatheter is advanced through the clot, the patient's blood pressure abruptly rises from 140/80 to 210/110 mmHg with a heart rate falling from 80 to 45 beats/min.",
+  "lead": "Which is the most likely cause?",
+  "options": [
+   "Intracranial haemorrhage from vessel perforation",
+   "Light anaesthesia",
+   "Contrast reaction",
+   "Reperfusion of the penumbra",
+   "Groin haematoma"
+  ],
+  "answer": 0,
+  "explanation": "A sudden rise in blood pressure with bradycardia during thrombectomy suggests intracranial haemorrhage, for example from vessel perforation, producing a Cushing-type response. Light anaesthesia causes hypertension with tachycardia, and a contrast reaction or groin haematoma would cause hypotension."
+ },
+ {
+  "topic": "Ventilation",
+  "stem": "A 65-year-old man is ventilated under general anaesthesia for thrombectomy of an M1 occlusion. An arterial blood gas shows PaCO₂ 3.6 kPa and PaO₂ 45 kPa on FiO₂ 0.8.",
+  "lead": "What is the most appropriate ventilatory adjustment?",
+  "options": [
+   "Increase minute ventilation and FiO₂",
+   "Increase minute ventilation and maintain FiO₂",
+   "Leave ventilation unchanged",
+   "Reduce minute ventilation and FiO₂",
+   "Reduce FiO₂ only"
+  ],
+  "answer": 3,
+  "explanation": "Normocapnia (PaCO₂ 4.5–5 kPa) is the target, so minute ventilation should be reduced because hypocapnia causes cerebral vasoconstriction and may worsen penumbral perfusion. Hyperoxia should also be avoided, so FiO₂ should be reduced. Correcting only one variable leaves the other off target."
+ }
+]

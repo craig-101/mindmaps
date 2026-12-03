@@ -1,0 +1,44 @@
+[
+  {
+    "topic": "Thermocouple",
+    "stem": "A temperature probe consists of junctions of copper and constantan wire. One junction is at the measuring site and another is held at a known reference temperature.",
+    "lead": "Which principle does this device use to measure temperature?",
+    "options": [
+      "Differential expansion of two metals",
+      "A voltage generated proportional to the temperature difference between junctions",
+      "Resistance of a semiconductor falling with temperature",
+      "Linear rise in resistance of platinum wire",
+      "Infrared emission from the tissue"
+    ],
+    "answer": 1,
+    "explanation": "This is a thermocouple, using the Seebeck effect: two dissimilar metals generate a voltage proportional to the temperature difference between the measuring and reference junctions. Thermistors use semiconductor resistance, and platinum resistance thermometers rise linearly in resistance."
+  },
+  {
+    "topic": "Thermistor",
+    "stem": "A pulmonary artery catheter measures cardiac output by thermodilution, using a small, fast-responding temperature sensor near its tip.",
+    "lead": "Which characteristic best describes this sensor?",
+    "options": [
+      "Needs a reference junction at a fixed temperature",
+      "Detects infrared radiation",
+      "Resistance falls non-linearly as temperature rises",
+      "Resistance rises linearly with temperature",
+      "Generates a voltage via the Seebeck effect"
+    ],
+    "answer": 2,
+    "explanation": "The thermistor is a semiconductor whose resistance falls non-linearly as temperature rises; it is small, fast and cheap, which suits PA catheters. A linear rise in resistance describes a platinum resistance thermometer, which is accurate but slower and bulkier."
+  },
+  {
+    "topic": "Measurement sites",
+    "stem": "A patient is being actively rewarmed after cardiopulmonary bypass and the temperature is changing rapidly. The team want a site that tracks core temperature closely without a pulmonary artery catheter.",
+    "lead": "Which site is most appropriate?",
+    "options": [
+      "Bladder via a urinary catheter in an oliguric patient",
+      "Rectum",
+      "Axillary skin",
+      "Lower third of the oesophagus",
+      "Forehead skin"
+    ],
+    "answer": 3,
+    "explanation": "The distal (lower third) oesophagus gives a good estimate of core temperature, second only to the pulmonary artery. Rectal and bladder temperatures lag during rapid change, and skin sites do not reflect core temperature."
+  }
+]

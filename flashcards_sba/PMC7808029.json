@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Double-lumen tube",
+  "stem": "A 170 cm tall man is having a left double-lumen tube placed for a right upper lobectomy. Before fibreoptic confirmation, the anaesthetist estimates the expected insertion depth at the teeth using a height-based formula.",
+  "lead": "What is the estimated insertion depth?",
+  "options": [
+   "17 cm",
+   "27 cm",
+   "29 cm",
+   "31 cm",
+   "34 cm"
+  ],
+  "answer": 2,
+  "explanation": "Depth is approximately 12 + height/10 cm, so 12 + 170/10 = 29 cm. 17 cm omits the constant, and 34 cm comes from doubling the height term. Position must still be confirmed clinically and with a fibreoptic bronchoscope, with the blue bronchial cuff just below the carina."
+ },
+ {
+  "topic": "Right DLT needed",
+  "stem": "Several patients require lung isolation for thoracic surgery. The anaesthetist would normally use a left-sided double-lumen tube because of the risk of right upper lobe obstruction with a right-sided tube.",
+  "lead": "Which procedure is most clearly an indication for a right-sided double-lumen tube?",
+  "options": [
+   "Right pneumonectomy",
+   "Right upper lobectomy",
+   "Left lower lobectomy",
+   "Left pneumonectomy",
+   "Video-assisted right pleurodesis"
+  ],
+  "answer": 3,
+  "explanation": "A right DLT is needed when the left main bronchus must be free of tube, as in left pneumonectomy, left lung transplant, left bronchial disruption or a distorted left main bronchus. A right DLT needs a Murphy's eye for the right upper lobe and fibreoptic confirmation. Right-sided and left lobar procedures can be done with a left DLT."
+ },
+ {
+  "topic": "Blockers and SLT",
+  "stem": "A 68-year-old man with limited mouth opening and a known grade 4 laryngoscopy view needs lung isolation for a left video-assisted thoracoscopic wedge resection. He has been intubated awake with a fibreoptic scope using a standard single-lumen tube.",
+  "lead": "What is the most appropriate way to achieve lung isolation?",
+  "options": [
+   "Exchange the single-lumen tube for a double-lumen tube without an exchange catheter",
+   "Advance the single-lumen tube into the right main bronchus",
+   "Place a bronchial blocker through the single-lumen tube under fibreoptic guidance",
+   "Proceed with two-lung ventilation and surgical retraction",
+   "Remove the tube and attempt direct laryngoscopy with a double-lumen tube"
+  ],
+  "answer": 2,
+  "explanation": "Bronchial blockers suit the difficult airway and can be passed through an existing single-lumen tube, with fibreoptic guidance essential. Advancing a single-lumen tube into a bronchus is reserved for emergencies, and removing a secured difficult airway or exchanging it without a catheter risks airway loss."
+ },
+ {
+  "topic": "Hypoxaemia during OLV",
+  "stem": "During one-lung ventilation for a right lobectomy, a patient's SpO₂ gradually falls to 87%. FiO₂ is 1.0, fibreoptic bronchoscopy confirms correct double-lumen tube position, and the ventilated lung has been recruited with PEEP 5 cmH₂O applied. The patient has not received bleomycin.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Increase the tidal volume to 10 ml/kg",
+   "Increase PEEP to the ventilated lung to 15 cmH₂O",
+   "Accept the saturation and continue",
+   "Give a vasodilator to reduce pulmonary artery pressure",
+   "Apply CPAP of 1–5 cmH₂O to the operative lung"
+  ],
+  "answer": 4,
+  "explanation": "After checking tube position, FiO₂, recruitment and PEEP, CPAP of 1–5 cmH₂O to the operative lung improves oxygenation, aiming for SpO₂ ≥ 90%. Larger tidal volumes breach lung-protective targets of 6 ml/kg PBW, and accepting 87% is below the target. Sudden severe desaturation would warrant resuming two-lung ventilation."
+ }
+]

@@ -1,0 +1,20 @@
+[
+  {"topic": "Propofol TIVA",
+   "stem": "A 55-year-old woman is having a mastectomy for breast cancer. She has read that anaesthesia might affect cancer recurrence and asks what can be done. There is no contraindication to any technique.",
+   "lead": "Which anaesthetic approach is best supported by current biological and retrospective evidence?",
+   "options": ["Sevoflurane maintenance with high-dose morphine", "Desflurane maintenance with a remifentanil infusion", "Sevoflurane maintenance with liberal transfusion", "Propofol TIVA with regional analgesia to spare opioids", "Isoflurane maintenance with intrathecal morphine"],
+   "answer": 3,
+   "explanation": "Propofol lowers HIF-1α and preserves NK and Th1 function, with retrospective data suggesting benefit, and regional anaesthesia blunts the stress response and spares opioids and volatiles. Volatiles and opioids may be harmful and transfusion is associated with worse outcomes, although randomised evidence (including a breast RCT of regional anaesthesia) has not shown a difference."},
+  {"topic": "Volatiles",
+   "stem": "Laboratory studies are examining why volatile anaesthetics might promote tumour growth and metastasis after cancer surgery. Cancer cell lines are exposed to sevoflurane under controlled conditions.",
+   "lead": "Which mechanism is most likely to explain a pro-tumour effect?",
+   "options": ["Increased NK cell activity", "Increased Th1/Th2 ratio", "Increased HIF-1α and IGF expression", "Increased tumour cell apoptosis", "Reduced VEGF signalling"],
+   "answer": 2,
+   "explanation": "Volatiles raise HIF-1α, which drives angiogenesis, and IGF, which promotes proliferation, while lowering NK and cytotoxic T-cell activity. Increased NK activity, a higher Th1/Th2 ratio and apoptosis would all be anti-tumour effects, more in keeping with propofol."},
+  {"topic": "Other factors",
+   "stem": "A 68-year-old man is having an open colectomy for colon cancer. His preoperative haemoglobin is satisfactory, and blood loss so far is modest. The team wants to optimise his long-term oncological outcome as well as his recovery.",
+   "lead": "Which perioperative measure is most appropriate?",
+   "options": ["Avoiding unnecessary blood transfusion and keeping him warm", "Transfusing to a high haemoglobin target", "Allowing mild hypothermia to reduce metabolic demand", "Giving high-dose opioids to suppress the stress response", "Delaying mobilisation to reduce surgical stress"],
+   "answer": 0,
+   "explanation": "Blood transfusion is associated with worse cancer outcomes and hypothermia impairs immunity, so unnecessary transfusion should be avoided and the patient kept warm. Opioids suppress NK cells, and ERAS principles speed recovery and an earlier return to intended oncological therapy, which may improve survival."}
+]

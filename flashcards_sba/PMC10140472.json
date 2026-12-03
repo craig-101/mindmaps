@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Haemodynamic goals",
+  "stem": "An 82-year-old frail man with severe secondary mitral regurgitation and LVEF 30% is undergoing transcatheter edge-to-edge repair under general anaesthesia with TOE guidance. After induction his blood pressure is 80/45 mmHg and heart rate 58 beats/min in sinus rhythm.",
+  "lead": "Which is the most appropriate treatment of his hypotension?",
+  "options": [
+   "Phenylephrine bolus",
+   "Crystalloid bolus of 500 ml",
+   "Metaraminol infusion",
+   "Ephedrine bolus",
+   "Vasopressin bolus"
+  ],
+  "answer": 3,
+  "explanation": "The haemodynamic goals in MR are low afterload, a heart rate above 60 and no fluid loading, all of which reduce the regurgitant fraction. Ephedrine raises pressure and rate without a large rise in SVR, whereas pure vasoconstrictors such as phenylephrine increase afterload and worsen MR. Fluid loading dilates the annulus and also worsens MR."
+ },
+ {
+  "topic": "Procedural steps",
+  "stem": "During MitraClip implantation under general anaesthesia, one clip has been placed and TOE shows only trace residual MR with a mean transmitral gradient of 3 mmHg. The patient's blood pressure is 85/45 mmHg, well below his awake baseline of 135/75 mmHg.",
+  "lead": "What is the most appropriate next step before deciding whether a second clip is needed?",
+  "options": [
+   "Raise blood pressure towards awake values and reassess the residual MR",
+   "Release the delivery system, as the result already meets the target",
+   "Place a second clip to reduce MR further",
+   "Give furosemide and reassess after diuresis",
+   "Increase PEEP to 10 cmH₂O and reassess"
+  ],
+  "answer": 0,
+  "explanation": "MR is load-dependent, so the low afterload of anaesthesia can make residual MR look smaller than it will be once the patient is awake. Awake haemodynamics should be restored before judging the result against the target of MR ≤2+ and mean gradient ≤6 mmHg. Adding clips without this risks unnecessary stenosis, and further diuresis or PEEP would mask MR even more."
+ },
+ {
+  "topic": "Complications",
+  "stem": "Three hours after an uneventful transcatheter mitral edge-to-edge repair via the femoral vein, an 80-year-old woman in the step-down unit becomes hypotensive (78/50 mmHg) and tachycardic with a raised jugular venous pressure. The femoral puncture site is soft with no haematoma.",
+  "lead": "What is the most appropriate immediate investigation?",
+  "options": [
+   "CT abdomen for retroperitoneal haemorrhage",
+   "Chest radiograph",
+   "Serum creatinine for acute kidney injury",
+   "12-lead ECG for ischaemia",
+   "Urgent echocardiography"
+  ],
+  "answer": 4,
+  "explanation": "Hypotension after the procedure should prompt consideration of delayed tamponade (after transseptal puncture) or occult retroperitoneal bleeding. A raised JVP points towards tamponade, which needs urgent echocardiography and may need drainage. Retroperitoneal bleeding would cause hypovolaemia with a low JVP."
+ },
+ {
+  "topic": "Making clipping easier",
+  "stem": "During a transcatheter edge-to-edge repair in a patient with secondary MR and LVEF 25%, the operator is struggling to grasp the leaflets because coaptation is poor and the left ventricle is dilated. Blood pressure and heart rate are within target.",
+  "lead": "Which intervention is most likely to make leaflet grasping easier?",
+  "options": [
+   "Phenylephrine infusion to raise SVR",
+   "Fluid bolus to increase LV filling",
+   "Dobutamine infusion at 2–5 µg/kg/min",
+   "Increase tidal volume to 10 ml/kg",
+   "Esmolol to slow the heart rate below 60 beats/min"
+  ],
+  "answer": 2,
+  "explanation": "Reducing LV and annular size helps the clip grasp both leaflets: low-dose dobutamine (or milrinone), furosemide, moderate PEEP and low tidal volumes all help. Fluid and vasoconstrictors dilate the ventricle and increase MR, large tidal volumes move the heart and the target, and bradycardia worsens regurgitation."
+ }
+]

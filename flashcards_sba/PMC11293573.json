@@ -1,0 +1,20 @@
+[
+{"topic": "Donabedian triad",
+ "stem": "A maternity unit wants to improve its labour epidural service. The lead anaesthetist proposes recording the time from a woman's request for an epidural to the start of the procedure for every labouring woman.",
+ "lead": "In the Donabedian framework, which type of measure is this?",
+ "options": ["Structure measure", "Process measure", "Outcome measure", "Patient-reported outcome measure", "Balancing measure"],
+ "answer": 1,
+ "explanation": "Request-to-start time measures how care is delivered, so it is a process measure. Structure covers theatres, staff and equipment, while outcomes include intraoperative pain and satisfaction. It also reflects the timeliness domain of quality."},
+{"topic": "Project type",
+ "stem": "An anaesthetist plans to review 80 random Caesarean sections to find what proportion had accidental dural puncture. She will compare the result against the published RCoA benchmark of less than 1%. No change to patient care is involved.",
+ "lead": "How should this project be classified?",
+ "options": ["Research requiring ethics approval", "Service evaluation", "Quality improvement PDSA cycle", "Clinical audit", "Case series"],
+ "answer": 3,
+ "explanation": "Comparing practice against a set standard is clinical audit, which should be registered with the audit department. A service evaluation has no standard, and research seeks new knowledge and needs ethics approval. A random sample of 50–100 is often enough."},
+{"topic": "Presenting data",
+ "stem": "A department has recorded the monthly rate of conversion from epidural to general anaesthesia for Caesarean section for 2 years. It wants to know whether a recent rise is a real change or normal fluctuation.",
+ "lead": "Which method of presenting the data is most appropriate?",
+ "options": ["Pie chart of monthly conversions", "Single bar chart of the annual totals", "Scatter diagram of conversion against maternal age", "Histogram of block heights", "Run chart with a median line"],
+ "answer": 4,
+ "explanation": "A run chart plots data over time against the median and identifies special-cause variation, separating a real change from random fluctuation. Annual totals hide time trends, and pie charts show proportions at one point in time. Data should be interpreted in context, including staffing, equipment and case mix."}
+]

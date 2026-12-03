@@ -1,0 +1,20 @@
+[
+{"topic": "Theatre preparation",
+ "stem": "A 9-year-old girl with spina bifida who self-catheterises is listed for her eleventh operation, a tendon transfer. Her mother reports facial swelling after blowing up balloons. Specific IgE testing has not been performed and surgery is urgent within the week.",
+ "lead": "What is the most appropriate approach to her anaesthesia?",
+ "options": ["Premedicate with antihistamine and steroid, then proceed normally", "Schedule her first on the list in a theatre cleared of latex items", "Use regional anaesthesia to avoid latex exposure", "Proceed normally, as the history is not confirmed by testing", "Use latex-free gloves for the surgeon only"],
+ "answer": 1,
+ "explanation": "Spina bifida, multiple operations and catheterisation place her at high risk, and the history suggests latex allergy, so she should be first on the list with all latex removed and latex-free gloves for everyone. Premedication does not prevent reactions, and anaesthetic technique (general or regional) does not change the need to avoid exposure."},
+{"topic": "Reactions",
+ "stem": "A 35-year-old nurse undergoes a laparoscopic hysterectomy. Induction with propofol, fentanyl and rocuronium, and intravenous cefuroxime, are uneventful. Forty minutes into the operation she develops widespread flushing, bronchospasm and a blood pressure of 60/30 mmHg.",
+ "lead": "Which is the most likely cause of the reaction?",
+ "options": ["Propofol", "Rocuronium", "Latex", "Cefuroxime", "Fentanyl"],
+ "answer": 2,
+ "explanation": "Reactions to intravenous drugs typically occur within minutes of injection, whereas latex anaphylaxis characteristically begins 20–60 minutes after exposure, as mucosal and peritoneal contact with gloves continues. Healthcare workers are a recognised high-risk group (7–14%)."},
+{"topic": "Testing",
+ "stem": "A 40-year-old theatre nurse describes lip swelling and wheeze after blowing up a rubber glove, and urticaria after eating banana and avocado. A latex-specific IgE (RAST) test is negative. She is listed for elective surgery.",
+ "lead": "How should her latex allergy status be managed?",
+ "options": ["Treat as not allergic because the RAST is negative", "Perform a latex glove challenge test before surgery", "Repeat the RAST and proceed normally if negative", "Treat as allergic only if skin prick testing is positive", "Treat as latex allergic despite the negative test"],
+ "answer": 4,
+ "explanation": "RAST has about 25% false negatives, so a strong history with a negative test should be treated as latex allergy. Challenge tests are hazardous, and skin prick testing should only be done by specialists; a negative result cannot override a convincing history."}
+]

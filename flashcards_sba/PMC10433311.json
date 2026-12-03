@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Monitoring",
+    "stem": "A 9-year-old girl with DKA has been receiving fluids and insulin for 4 hours. Her laboratory sodium is 135 mmol/L and her blood glucose is 40.6 mmol/L.",
+    "lead": "What is her corrected sodium?",
+    "options": [
+      "135 mmol/L",
+      "140 mmol/L",
+      "145 mmol/L",
+      "146.6 mmol/L",
+      "150 mmol/L"
+    ],
+    "answer": 2,
+    "explanation": "Corrected Na = Na + (glucose − 5.6)/3.5 = 135 + (40.6 − 5.6)/3.5 = 135 + 10 = 145 mmol/L. Forgetting to subtract 5.6 gives about 146.6. A falling corrected sodium during treatment indicates a risk of cerebral oedema."
+  },
+  {
+    "topic": "Cerebral oedema",
+    "stem": "A 4-year-old boy with new-onset diabetes and severe DKA (pH 6.95, high urea) has been treated for 6 hours. He now complains of headache; his heart rate has fallen from 140 to 80 beats/min, his blood pressure has risen and his GCS has dropped from 15 to 12.",
+    "lead": "What is the most appropriate immediate management?",
+    "options": [
+      "Arrange an urgent CT scan before any treatment",
+      "Give an intravenous sodium bicarbonate bolus",
+      "Intubate and hyperventilate to a low PaCO₂",
+      "Give hyperosmolar therapy, halve the fluid rate and nurse head-up",
+      "Increase the fluid rate for presumed shock"
+    ],
+    "answer": 3,
+    "explanation": "Headache, falling heart rate, hypertension and reduced GCS indicate cerebral oedema; treatment is hyperosmolar therapy (3% saline or mannitol), halving fluids and 30° head-up, with CT only once stable. Bicarbonate is itself a risk factor, and hyperventilation below 3 kPa should be avoided."
+  },
+  {
+    "topic": "Persisting acidosis",
+    "stem": "A 12-year-old with DKA has been treated for 12 hours with 0.9% saline and insulin. Ketones have fallen below 1 mmol/L but the pH remains 7.25. Sodium is 140 mmol/L and chloride is 115 mmol/L.",
+    "lead": "What is the most likely cause of the persisting acidosis?",
+    "options": [
+      "Insulin not reaching the patient",
+      "Lactic acidosis from under-resuscitation",
+      "Ongoing ketosis from inadequate insulin",
+      "Renal tubular acidosis",
+      "Hyperchloraemic acidosis from saline"
+    ],
+    "answer": 4,
+    "explanation": "The chloride base excess, BE(Cl) = (Na − Cl) − 32 = (140 − 115) − 32 = −7, indicates a hyperchloraemic acidosis from saline, and falling ketones show the insulin is working. Plasma-Lyte or Hartmann's should be used; bicarbonate is not given unless PICU advises."
+  },
+  {
+    "topic": "Insulin and electrolytes",
+    "stem": "A 7-year-old with moderate DKA has received an initial fluid bolus in the emergency department. Her potassium is 2.8 mmol/L. The junior doctor wants to start the insulin infusion immediately.",
+    "lead": "What is the most appropriate plan for insulin?",
+    "options": [
+      "Defer insulin and replace potassium first",
+      "Give subcutaneous rapid-acting insulin instead",
+      "Stop fluids and start insulin",
+      "Start the insulin infusion now as planned",
+      "Give an insulin bolus, then start the infusion"
+    ],
+    "answer": 0,
+    "explanation": "Insulin drives potassium into cells, so it should be deferred if K⁺ is below 3.0 mmol/L until potassium is replaced. Insulin is normally started 1–2 hours after fluids and should never be given as a bolus."
+  }
+]

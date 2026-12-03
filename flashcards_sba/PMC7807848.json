@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Neuraxial blocks",
+  "stem": "A 58-year-old with a spinal cord stimulator (leads at T8–T9) for chronic back and leg pain is having an open hemicolectomy. The surgical team requests a thoracic epidural for analgesia.",
+  "lead": "What is the most appropriate analgesic plan?",
+  "options": [
+   "Thoracic epidural at T8–T9 under fluoroscopy",
+   "Thoracic epidural at a level above the leads",
+   "Rely on the stimulator for postoperative analgesia",
+   "Lumbar epidural catheter threaded up to T8",
+   "Avoid epidural; use non-neuraxial analgesia such as wound catheters or opioids"
+  ],
+  "answer": 4,
+  "explanation": "Thoracic epidural is absolutely contraindicated with an SCS because of lead damage and infection risk, and fibrosis may cause a patchy block. The SCS does not treat acute pain, so postoperative pain must be managed conventionally."
+ },
+ {
+  "topic": "Diathermy",
+  "stem": "A patient with an SCS whose pulse generator is in the left buttock is having a right total knee replacement. The surgeon needs monopolar diathermy.",
+  "lead": "Where is the return plate best placed?",
+  "options": [
+   "Right thigh, far from the generator",
+   "Left buttock over the generator",
+   "Left thigh",
+   "Lower back between the leads and generator",
+   "Left flank"
+  ],
+  "answer": 0,
+  "explanation": "If monopolar diathermy is used, the return plate goes far from the IPG, on the opposite side, with the lowest effective current; the device should be switched off. Plates near the generator or leads allow current to flow through the system."
+ },
+ {
+  "topic": "Cardiac devices",
+  "stem": "A patient with an SCS has a ventricular fibrillation arrest in recovery after hip surgery. A colleague hesitates to defibrillate because of the implanted stimulator.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Withhold shocks and continue CPR until the pain team arrives",
+   "Defibrillate with pads away from the device at the lowest effective energy",
+   "Switch off the SCS before any shock is delivered",
+   "Use internal defibrillation only",
+   "Give amiodarone instead of shocking"
+  ],
+  "answer": 1,
+  "explanation": "Defibrillation must never be withheld because of an SCS; pads are placed as far from the device as possible and the lowest effective energy used. Delaying to switch off the device or call the pain team wastes critical time."
+ },
+ {
+  "topic": "Before surgery",
+  "stem": "A patient with a 2-year-old SCS is listed for elective laparoscopic cholecystectomy. In the anaesthetic room the ECG shows a regular high-frequency artefact.",
+  "lead": "What should have been done before this point?",
+  "options": [
+   "Give extra antibiotic prophylaxis for the device",
+   "Remove the generator under local anaesthesia",
+   "Contact the pain team and switch the device off",
+   "Reposition the leads under fluoroscopy",
+   "Arrange an MRI to confirm lead position"
+  ],
+  "answer": 2,
+  "explanation": "The pain team should be contacted early to interrogate the device and switch it off, which prevents reprogramming by interference and removes ECG artefact. No extra antibiotics are needed for the SCS, and removal, repositioning or MRI are unnecessary."
+ }
+]

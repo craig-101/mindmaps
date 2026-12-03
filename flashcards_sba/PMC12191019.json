@@ -1,0 +1,20 @@
+[
+  {"topic": "Decision trees",
+   "stem": "A vascular team builds a model to decide whether to continue aspirin in patients having infrainguinal bypass. Square nodes represent the choice, circular nodes the uncertain outcomes with probabilities, and each end point has a utility value. Continuing aspirin gives an expected utility of 14.79 and stopping it gives 14.72.",
+   "lead": "Based on this analysis, what decision should be made?",
+   "options": ["Stop aspirin, because the difference is too small to matter", "Continue aspirin, because it has the higher expected utility", "Perform a Markov simulation before any decision", "Stop aspirin, because it reduces bleeding", "Make no recommendation, because the utilities are equal"],
+   "answer": 1,
+   "explanation": "Decision analysis ranks alternatives by maximum expected utility, so continuing aspirin (14.79) is preferred over stopping (14.72). Adding further criteria such as cost could change the answer, but on this model the choice is clear and the utilities are not equal."},
+  {"topic": "Simulation",
+   "stem": "A hospital wants to know whether running parallel induction rooms would increase theatre throughput before committing staff and money. Patient arrivals vary randomly and procedure times follow probability distributions.",
+   "lead": "Which operations research method is most appropriate?",
+   "options": ["Integer linear programming", "Multi-criteria decision-making with fuzzy logic", "Discrete event simulation", "Decision tree analysis", "Reinforcement learning"],
+   "answer": 2,
+   "explanation": "Discrete event simulation models stochastic systems such as patient flow using distributions (e.g. Poisson arrivals, exponential service times) and allows many replications of what-if scenarios cheaply; it showed parallel induction to be more cost-efficient. ILP gives optimal rotas under constraints but does not model random flow, and reinforcement learning needs large datasets for sequential control."},
+  {"topic": "Optimisation",
+   "stem": "A ward manager needs a nurse rota that uses the fewest nurses. Each nurse works 5 consecutive days followed by 2 days off, and a minimum number of nurses must be present each night. Staff numbers must be whole numbers.",
+   "lead": "Which modelling approach is most appropriate?",
+   "options": ["Linear programming with continuous variables", "Monte Carlo simulation", "Markov decision process", "Agent-based simulation", "Integer linear programming"],
+   "answer": 4,
+   "explanation": "This is an optimisation problem with an objective (minimise nurses), constraints (5 on, 2 off; nightly demand) and whole-number decision variables, so integer linear programming is appropriate. Linear programming suits continuous variables such as fluid volume, and simulations predict behaviour rather than prescribing an optimal rota."}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Time, distance, shielding",
+  "stem": "An anaesthetist stands 1 m from the patient during a fluoroscopy-guided procedure. To reduce exposure during the digital subtraction runs, they step back to 2 m from the patient.",
+  "lead": "By approximately what factor is their scatter dose reduced?",
+  "options": [
+   "To one-half",
+   "To one-third",
+   "To one-quarter",
+   "To one-eighth",
+   "No change"
+  ],
+  "answer": 2,
+  "explanation": "Under the inverse square law, doubling the distance reduces the dose to (1/2)², which is one-quarter. Increasing distance is the single most effective protective step. Assuming a linear relationship (one-half) is the usual error."
+ },
+ {
+  "topic": "Practical protection",
+  "stem": "An anaesthetist is managing a patient during a neurointerventional procedure. The C-arm is frequently rotated, and the anaesthetist must stay near the head of the bed to manage the airway.",
+  "lead": "Where should they position themselves to minimise scatter exposure?",
+  "options": [
+   "On the X-ray tube side of the table",
+   "Directly behind the ceiling-mounted shield used by the operator",
+   "As close to the patient as possible to shorten procedures",
+   "On the image-detector side, behind a mobile shield",
+   "At the foot of the table"
+  ],
+  "answer": 3,
+  "explanation": "Scatter is greatest on the X-ray tube side, so standing on the image-detector side reduces dose. Ceiling shields protect the operator rather than the anaesthetist, so a mobile shield should be used. The foot of the bed is not practical for managing the airway."
+ },
+ {
+  "topic": "Regulation (UK)",
+  "stem": "An anaesthetist who works regularly in the cardiac catheter laboratory tells the radiation protection supervisor that she is pregnant. She asks what dose limit now applies to her.",
+  "lead": "What is the applicable dose limit for the fetus for the rest of the pregnancy?",
+  "options": [
+   "1 mSv",
+   "6 mSv",
+   "15 mSv",
+   "20 mSv",
+   "50 mSv"
+  ],
+  "answer": 0,
+  "explanation": "Under IRR17, once pregnancy is declared the dose limit is 1 mSv for the remainder of the pregnancy, because the fetus (especially in the first trimester) is the most radiosensitive. Twenty mSv is the annual whole-body (and lens) limit for staff, and 6 mSv is the threshold for designating a classified worker."
+ }
+]

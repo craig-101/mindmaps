@@ -1,0 +1,20 @@
+[
+{"topic": "Case lessons",
+ "stem": "After induction of anaesthesia, the non-invasive blood pressure fails to record three times. The anaesthetist changes the cuff and asks the surgeon to stop leaning on the arm, but does not palpate a pulse. The actual blood pressure is later found to be 68/50 mmHg.",
+ "lead": "Which cognitive bias best explains this error?",
+ "options": ["Availability bias", "Sunk cost bias", "Confirmation bias", "Commission bias", "Framing effect"],
+ "answer": 2,
+ "explanation": "The anaesthetist sought information supporting an equipment explanation and did not test the dangerous alternative, which is confirmation bias. The lesson is to assume the patient is the problem first when a monitor reading looks wrong."},
+{"topic": "External strategies",
+ "stem": "A department wants to reduce diagnostic errors in theatre and on ICU. Options proposed include a lecture on cognitive biases, encouraging staff to 'slow down', mindfulness training and introducing team-based strategies.",
+ "lead": "Which strategy has the most promising evidence for reducing error?",
+ "options": ["Bias awareness training for all staff", "Encouraging clinicians to slow down before deciding", "Mindfulness training", "Team decision-making with checklists and cognitive aids", "Teaching clinicians to 'consider the opposite'"],
+ "answer": 3,
+ "explanation": "Self-checking strategies ask an imperfect cognitive system to check itself and have weak evidence: bias training improves knowledge without reducing error, and slowing down makes people slower, not more accurate. External strategies such as second opinions, team decisions and checklists are more promising (the surgical checklist reduced complications by 36%)."},
+{"topic": "Common biases (1)",
+ "stem": "A young trauma patient is labelled as having a 'panic attack' on arrival because he is agitated and tachypnoeic. Over the next hour he becomes hypotensive, but the team continues to reassure him and he later dies of an internal injury.",
+ "lead": "Which bias most directly led to the missed deterioration?",
+ "options": ["Anchoring", "Omission bias", "Overconfidence", "Sunk cost bias", "Framing effect"],
+ "answer": 0,
+ "explanation": "Anchoring is over-weighting early information, here the initial 'panic attack' label, so later signs of shock were not given due weight. Considering the dangerous explanation first and asking 'what else could this be?' help counter it."}
+]

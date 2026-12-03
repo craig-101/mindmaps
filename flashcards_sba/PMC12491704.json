@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Ageing physiology",
+  "stem": "An 82-year-old woman on bisoprolol is brought in after a fall down a few stairs. She has left-sided rib fractures and a pelvic fracture. Her HR is 72 beats min⁻¹ and BP 118/70 mmHg (usual BP about 160/90 mmHg). Lactate is 4.2 mmol/L and she has passed little urine.",
+  "lead": "Which interpretation of her haemodynamic state is most appropriate?",
+  "options": [
+   "Occult shock masked by blunted tachycardia and relative hypotension",
+   "Haemodynamically stable, so no further investigation needed",
+   "Hypertension controlled by her medication",
+   "Stress-related hyperlactataemia without hypoperfusion",
+   "Neurogenic shock from spinal injury"
+  ],
+  "answer": 0,
+  "explanation": "Older patients have a blunted tachycardic response, often worsened by β-blockers, and a BP that looks normal may represent significant hypotension relative to their baseline. Raised lactate and low urine output point to occult shock. A lower threshold for suspecting major injury is needed in older patients."
+ },
+ {
+  "topic": "Emergency anaesthesia",
+  "stem": "A frail 85-year-old man (Clinical Frailty Scale 6) needs rapid sequence induction for a damage-control laparotomy after a fall. HR is 90 beats min⁻¹ and BP 95/60 mmHg after resuscitation with blood products.",
+  "lead": "What is the most appropriate induction approach?",
+  "options": [
+   "Standard-dose propofol and fentanyl with rocuronium",
+   "Inhalational induction with sevoflurane",
+   "Full-dose ketamine and high-dose fentanyl to obtund the pressor response",
+   "Thiopental and suxamethonium with direct laryngoscopy",
+   "Reduced-dose ketamine-based RSI with rocuronium, videolaryngoscope first"
+  ],
+  "answer": 4,
+  "explanation": "Ketamine is preferred in elderly trauma, with propofol avoided because of hypotension, and doses of ketamine and fentanyl should be reduced for shock and frailty. A videolaryngoscope should be used first with manual in-line stabilisation and difficulty anticipated. Resuscitation should come before intubation, led by a senior anaesthetist."
+ },
+ {
+  "topic": "Traumatic brain injury",
+  "stem": "A 78-year-old man on warfarin for atrial fibrillation hits his head in a fall at home. He is now slightly more confused than usual according to his wife. CT shows a subdural haematoma and his INR is 3.1.",
+  "lead": "What is the most appropriate immediate treatment for his anticoagulation?",
+  "options": [
+   "Fresh frozen plasma alone",
+   "Vitamin K alone",
+   "Prothrombin complex concentrate plus vitamin K",
+   "Withhold warfarin and recheck INR tomorrow",
+   "Platelet transfusion"
+  ],
+  "answer": 2,
+  "explanation": "Warfarin should be reversed early with prothrombin complex concentrate plus vitamin K, as recommended for older patients with traumatic brain injury. Brain atrophy can conceal large bleeds, so any subtle change from baseline should raise suspicion. Simply withholding warfarin, or using a single agent, does not provide this combined reversal."
+ },
+ {
+  "topic": "Damage-control resuscitation",
+  "stem": "A 79-year-old woman with a bleeding splenic injury after a fall has SBP 92 mmHg and lactate 5 mmol/L. A trainee proposes permissive hypotension with a target SBP of 70 mmHg until surgical control, as for younger patients.",
+  "lead": "What is the most appropriate response?",
+  "options": [
+   "Agree, as permissive hypotension applies to all ages",
+   "Agree, but give large-volume crystalloid",
+   "Disagree, and start a high-dose vasopressor infusion",
+   "Disagree, as hypotensive resuscitation is relatively contraindicated in older patients",
+   "Agree, but use colloid rather than blood"
+  ],
+  "answer": 3,
+  "explanation": "Hypotensive resuscitation is relatively contraindicated in older trauma patients, who compensate poorly for blood loss. Resuscitation should use 1:1 red cells and plasma, then platelets and fibrinogen, with TEG/ROTEM-guided PCC and fibrinogen to limit volume. Large crystalloid volumes should be avoided and vasopressors used only with extreme caution."
+ }
+]

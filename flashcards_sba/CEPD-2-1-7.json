@@ -1,0 +1,20 @@
+[
+{"topic": "Children 3–7",
+ "stem": "A 4-year-old girl is in recovery after a tonsillectomy. She is awake, talking and able to point, but cannot understand numbers well. The nurse wants to assess her pain at regular intervals.",
+ "lead": "Which pain assessment tool is most appropriate?",
+ "options": ["A 100 mm horizontal visual analogue scale", "The short-form McGill Pain Questionnaire", "A 0–10 numerical rating scale", "A faces scale", "Heart rate and blood pressure trends"],
+ "answer": 3,
+ "explanation": "Children aged about 3–7 can use simple 4–5 point verbal scales or a faces scale; a standard VAS suits children over 7 and is hard for the very young. Physiological measures are used for preverbal children up to 3, and a child who can communicate should self-report."},
+{"topic": "Analysing data",
+ "stem": "A trial compares two analgesic regimens after knee arthroplasty. Pain is recorded on a four-point verbal rating scale (none, mild, moderate, severe), and the investigators want to compare the proportion of patients in each category between the groups.",
+ "lead": "Which statistical test is most appropriate?",
+ "options": ["Unpaired Student's t-test", "Chi-squared test", "Paired t-test", "Pearson correlation", "Analysis of variance"],
+ "answer": 1,
+ "explanation": "A verbal rating scale produces ordinal, categorical data, so comparisons of category counts between groups use the χ² test (or an exact test). Parametric tests such as the t-test or ANOVA assume continuous, normally distributed data, which can apply to a VAS but not a VRS."},
+{"topic": "Principle",
+ "stem": "A 60-year-old man has a thoracic epidural after a thoracotomy. On the ward round he reports a pain score of 1/10 while lying still, but he cannot cough effectively and is reluctant to take deep breaths. His SpO2 is 93% on 2 l/min oxygen.",
+ "lead": "What is the most appropriate way to assess whether his analgesia is adequate?",
+ "options": ["Accept the resting score as evidence of good analgesia", "Use his heart rate and blood pressure as the main indicator", "Ask the nurse to estimate his pain", "Use the McGill Pain Questionnaire", "Ask him to score his pain on coughing and deep breathing"],
+ "answer": 4,
+ "explanation": "Postoperative pain should be measured on movement, such as coughing and deep breathing, because functional pain determines recovery and pulmonary complications; a low resting score can hide inadequate dynamic analgesia. Only the patient's own report measures pain, so nurse estimates and physiological signs are poor substitutes."}
+]

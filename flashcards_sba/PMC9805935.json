@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Preoperative",
+  "stem": "A 19-year-old woman with restricting-type anorexia nervosa is listed for elective day-case knee arthroscopy. On the morning of surgery her heart rate is 38 beats/min and BP 78/45 mmHg. Her potassium is 3.0 mmol/L.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Proceed as a day case with atropine drawn up",
+   "Proceed after a 1 L crystalloid bolus",
+   "Postpone surgery and correct her physiological and electrolyte derangement",
+   "Proceed under spinal anaesthesia to avoid GA",
+   "Proceed after intravenous potassium replacement"
+  ],
+  "answer": 2,
+  "explanation": "Elective surgery should be postponed if heart rate is below 40 beats/min or SBP below 80 mmHg, and electrolytes must be corrected first. Day-case surgery is avoided in these patients. A large fluid bolus risks heart failure, and changing technique does not remove the underlying cardiovascular risk."
+ },
+ {
+  "topic": "Airway & ventilation",
+  "stem": "A woman with binge–purge anorexia nervosa is anaesthetised for urgent surgery. Preoperative bloods show a metabolic alkalosis with potassium 3.1 mmol/L. Under volume-controlled ventilation her end-tidal CO₂ is 3.6 kPa.",
+  "lead": "What is the most appropriate ventilator adjustment?",
+  "options": [
+   "Increase the respiratory rate",
+   "Increase the tidal volume",
+   "Add PEEP of 10 cmH₂O",
+   "No change",
+   "Reduce minute ventilation, guided by arterial blood gases"
+  ],
+  "answer": 4,
+  "explanation": "These patients hypoventilate to compensate for metabolic alkalosis from vomiting. Hyperventilation adds a respiratory alkalosis, which worsens hypokalaemia and the risk of arrhythmia. Minute ventilation should be reduced, ideally with pressure-controlled ventilation and frequent ABGs."
+ },
+ {
+  "topic": "Preventing refeeding",
+  "stem": "A 22-year-old woman with severe anorexia nervosa (BMI 13) is admitted to ICU after a laparotomy and is to start nasogastric feeding. Her phosphate, potassium and magnesium are all below the reference range.",
+  "lead": "Which feeding plan is most appropriate?",
+  "options": [
+   "Start feeding at full calculated requirements and replace electrolytes as they fall",
+   "Correct electrolytes and give thiamine, then start feeding at 10–20 kcal/kg/day and increase gradually",
+   "Start a 10% dextrose infusion while waiting to correct electrolytes",
+   "Start feeding at 10–20 kcal/kg/day and check electrolytes after 5 days",
+   "Withhold all nutrition until her BMI rises"
+  ],
+  "answer": 1,
+  "explanation": "Refeeding syndrome is preventable: correct potassium, magnesium and phosphate and give thiamine before calories, start at 10–20 kcal/kg/day and increase by about a third every 1–2 days, checking electrolytes twice daily for 72 h. Dextrose infusions add calories and can precipitate refeeding and reactive hypoglycaemia."
+ },
+ {
+  "topic": "Renal, liver, blood",
+  "stem": "A 24-year-old woman with long-standing anorexia nervosa needs a renally excreted antibiotic after surgery. Her serum creatinine is 58 µmol/L, which the junior doctor interprets as normal renal function.",
+  "lead": "What is the best way to estimate her renal function for drug dosing?",
+  "options": [
+   "Accept the serum creatinine as normal",
+   "Use the laboratory eGFR",
+   "Use serum urea instead",
+   "Calculate Cockcroft–Gault clearance or measure 24 h creatinine clearance",
+   "Use the urine output over the last 6 h"
+  ],
+  "answer": 3,
+  "explanation": "Low muscle mass means serum creatinine and creatinine-based eGFR overestimate GFR, which is reduced in most patients with anorexia nervosa. Renal function should be estimated with Cockcroft–Gault (which includes weight) or a 24 h creatinine clearance. Urea is unreliable because protein intake is poor."
+ }
+]

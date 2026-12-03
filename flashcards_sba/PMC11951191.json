@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Study designs",
+  "stem": "Researchers want to investigate whether prior exposure to general anaesthesia in infancy is associated with a rare paediatric neurodegenerative condition. Only a few hundred cases exist nationally, and exposures will be identified from hospital records.",
+  "lead": "Which study design and effect measure are most appropriate?",
+  "options": [
+   "Prospective cohort study reporting a relative risk",
+   "Cross-sectional study reporting prevalence",
+   "Randomised controlled trial reporting a risk difference",
+   "Case-control study reporting an odds ratio",
+   "Case series describing novel features"
+  ],
+  "answer": 3,
+  "explanation": "Case-control studies select participants by outcome, making them efficient for rare diseases, and they report an odds ratio. Cohort studies select by exposure and report relative risk, but would need an impractically large sample for a rare outcome. Cross-sectional studies give a snapshot of prevalence and cannot establish temporality."
+ },
+ {
+  "topic": "Third variables",
+  "stem": "An observational study examines whether current smoking is associated with postoperative pneumonia. Unplanned critical care admission is caused both by smoking-related lung disease and by pneumonia itself. The analyst proposes adjusting for critical care admission in the regression model.",
+  "lead": "How should critical care admission be classified and handled?",
+  "options": [
+   "Confounder – adjust for it",
+   "Mediator – adjust for it to find the total effect",
+   "Moderator – report the effect only in admitted patients",
+   "Instrumental variable – use it to handle unmeasured confounding",
+   "Collider – do not adjust for it"
+  ],
+  "answer": 4,
+  "explanation": "A variable caused by both the exposure and the outcome is a collider, and adjusting for it introduces bias, so it should not be adjusted for. A confounder is linked to the exposure and causes the outcome, while a mediator lies on the causal pathway. A moderator modifies the size of the effect."
+ },
+ {
+  "topic": "Controlling confounding",
+  "stem": "A registry study compares outcomes after regional versus general anaesthesia for hip fracture. Patients receiving regional anaesthesia were older and frailer. The authors use propensity score matching on age, ASA grade, frailty and comorbidities and conclude that regional anaesthesia causes lower mortality.",
+  "lead": "Which is the most important limitation of this conclusion?",
+  "options": [
+   "Propensity scores only balance measured confounders",
+   "Propensity matching cannot be used with binary outcomes",
+   "Matching always increases selection bias",
+   "Multivariable regression would have removed all confounding",
+   "Mortality is a mediator, not an outcome"
+  ],
+  "answer": 0,
+  "explanation": "Propensity score methods can balance only the confounders that have been measured; unmeasured confounding may remain, so observational results should be interpreted as association rather than causation. Instrumental variable methods can address unmeasured confounding. Multivariable regression shares the same limitation and also depends on sample size."
+ }
+]

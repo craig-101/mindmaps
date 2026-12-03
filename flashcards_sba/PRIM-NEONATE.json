@@ -1,0 +1,20 @@
+[
+{"topic": "Cardiovascular",
+ "stem": "A 2-week-old neonate undergoing pyloromyotomy develops a heart rate of 70 beats/min shortly after induction. SpO₂ is 84% and falling.",
+ "lead": "What is the most appropriate first step?",
+ "options": ["Give intravenous atropine", "Start chest compressions immediately", "Give an intravenous fluid bolus", "Ensure effective oxygenation and ventilation", "Give intravenous adrenaline"],
+ "answer": 3,
+ "explanation": "Neonatal bradycardia should be treated as hypoxia until proven otherwise; correcting oxygenation and ventilation is the priority. Neonatal cardiac output is rate-dependent because the stiff ventricle has little stroke volume reserve, so bradycardia sharply reduces output. Atropine does not address the hypoxic cause."},
+{"topic": "Persistent pulmonary hypertension",
+ "stem": "A term neonate with meconium aspiration becomes hypoxic, acidotic and cold in the first day of life. Pre-ductal SpO₂ is noticeably higher than post-ductal SpO₂.",
+ "lead": "Which mechanism best explains the hypoxaemia?",
+ "options": ["Persistently high pulmonary vascular resistance causing right-to-left shunting through fetal channels", "Premature closure of the ductus arteriosus", "Left-to-right shunting through the foramen ovale", "Reduced fetal haemoglobin oxygen affinity", "Low systemic vascular resistance after cord clamping"],
+ "answer": 0,
+ "explanation": "Hypoxia, acidosis and hypothermia keep PVR high, so blood shunts right to left through the ductus arteriosus and foramen ovale, a return towards fetal circulation; ductal shunting explains the pre/post-ductal difference. Normally, lung expansion lowers PVR and cord clamping raises SVR, closing these shunts."},
+{"topic": "Respiratory",
+ "stem": "An infant born at 30 weeks' gestation, now 46 weeks post-conceptional age, is listed for inguinal hernia repair. The parents ask whether he can go home the same day.",
+ "lead": "What is the most appropriate plan?",
+ "options": ["Day-case discharge after 2 h in recovery", "Day-case discharge if regional anaesthesia is used", "Discharge once feeding, without monitoring", "Postpone surgery until 6 months of chronological age", "Admit for postoperative apnoea monitoring"],
+ "answer": 4,
+ "explanation": "Ex-premature infants younger than 60 weeks post-conceptional age are at risk of postoperative apnoea and need monitoring after surgery. Discharging early relies on criteria that do not apply to this risk group."}
+]

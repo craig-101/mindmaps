@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Sugammadex dosing",
+  "stem": "A 70 kg woman has had rocuronium for a laparoscopic procedure needing deep block. At the end of surgery there is no response to train-of-four, but the post-tetanic count is 3.",
+  "lead": "What is the most appropriate reversal?",
+  "options": [
+   "Neostigmine with glycopyrrolate",
+   "Sugammadex 2 mg/kg",
+   "Sugammadex 4 mg/kg",
+   "Sugammadex 16 mg/kg",
+   "Wait for spontaneous recovery without monitoring"
+  ],
+  "answer": 2,
+  "explanation": "With a post-tetanic count only, deep block needs sugammadex 4–8 mg/kg. 2 mg/kg is for a TOF count of 2, and under-dosing risks recurarisation. Neostigmine needs at least 2 TOF twitches, and 16 mg/kg is reserved for immediate reversal."
+ },
+ {
+  "topic": "Sugammadex structure",
+  "stem": "A 60-year-old with end-stage liver disease has received cisatracurium for a laparotomy. At the end of surgery the TOF count is 1.",
+  "lead": "Which statement best describes the role of sugammadex here?",
+  "options": [
+   "Effective at 2 mg/kg",
+   "Effective at 4 mg/kg because the block is deep",
+   "Effective only if given with glycopyrrolate",
+   "Ineffective, as it does not encapsulate benzylisoquinoliniums",
+   "Contraindicated because it is metabolised by the liver"
+  ],
+  "answer": 3,
+  "explanation": "Sugammadex is a γ-cyclodextrin that encapsulates aminosteroids (highest affinity for rocuronium, then vecuronium) and has no effect on benzylisoquinoliniums such as cisatracurium. The complex is cleared renally, not hepatically. Here, waiting for at least 2 twitches and then giving neostigmine is the usual approach."
+ },
+ {
+  "topic": "Monitoring",
+  "stem": "After neostigmine reversal, a patient has four visually equal twitches with no fade on tactile assessment and sustains a 5-second head lift. A quantitative monitor shows a TOF ratio of 0.75.",
+  "lead": "What is the most appropriate interpretation?",
+  "options": [
+   "Adequate recovery; extubate",
+   "Monitor artefact; trust the clinical tests",
+   "Depolarising block from neostigmine; give suxamethonium",
+   "Adequate recovery as long as the TOF count is 4",
+   "Residual block; do not extubate yet"
+  ],
+  "answer": 4,
+  "explanation": "Extubation needs a quantitatively measured TOFR of at least 0.9; visual or tactile assessment cannot detect fade above about this level and is inadequate. Residual block causes desaturation, airway obstruction, aspiration and reintubation, so the patient is not yet ready."
+ },
+ {
+  "topic": "Neostigmine",
+  "stem": "At the end of a short procedure, a patient given rocuronium 20 minutes earlier has a TOF count of 1. Only neostigmine and glycopyrrolate are available.",
+  "lead": "What is the most appropriate action?",
+  "options": [
+   "Keep the patient anaesthetised and wait for ≥2 twitches before giving neostigmine",
+   "Give neostigmine now and extubate 2 minutes later",
+   "Give double-dose neostigmine to overcome the block",
+   "Give glycopyrrolate alone",
+   "Extubate deep and monitor in recovery"
+  ],
+  "answer": 0,
+  "explanation": "Neostigmine needs at least 2 TOF twitches, takes at least 8 minutes to reach peak effect, and has a ceiling effect; excess can itself cause block. Extubating early or deep risks residual block. Glycopyrrolate only counters neostigmine's muscarinic effects."
+ }
+]

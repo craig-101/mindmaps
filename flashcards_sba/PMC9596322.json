@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Stewart examples",
+  "stem": "A 60-year-old man receives 6 L of 0.9% saline during prolonged surgery. Postoperative bloods show Na⁺ 141, K⁺ 4.0, Cl⁻ 118 and HCO₃⁻ 18 mmol/L, with a normal lactate and albumin.",
+  "lead": "Which mechanism best explains his acid–base disturbance according to the Stewart approach?",
+  "options": [
+   "Reduced strong ion difference from chloride loading",
+   "Increased weak acid concentration from albumin",
+   "Primary loss of bicarbonate as the leading cause",
+   "Raised PCO₂ from hypoventilation",
+   "Accumulation of unmeasured anions such as lactate"
+  ],
+  "answer": 0,
+  "explanation": "0.9% saline has a strong ion difference of zero; large volumes lower plasma SID (here about 141 + 4 − 118 = 27 mEq/L against a normal of about 40), producing a hyperchloraemic acidosis. In the Stewart model bicarbonate is a dependent variable (a follower), and the anion gap of 9 mmol/L is normal, so unmeasured anions are not responsible."
+ },
+ {
+  "topic": "Stewart examples",
+  "stem": "A critically ill patient has a serum albumin of 22 g/L. You want to estimate the effect of the hypoalbuminaemia on the base excess using the formula albumin BE = 0.25 × (42 − albumin in g/L).",
+  "lead": "What is the estimated albumin effect on base excess?",
+  "options": [
+   "−5 mEq/L (acidifying)",
+   "+2.5 mEq/L (alkalinising)",
+   "+10 mEq/L (alkalinising)",
+   "+5 mEq/L (alkalinising)",
+   "+20 mEq/L (alkalinising)"
+  ],
+  "answer": 3,
+  "explanation": "0.25 × (42 − 22) = 0.25 × 20 = +5 mEq/L. Low albumin reduces the weak acid concentration (ATOT) and produces a metabolic alkalosis, which can mask a coexisting metabolic acidosis. +20 forgets the 0.25 factor, and −5 reverses the direction of the effect."
+ },
+ {
+  "topic": "Anion gap",
+  "stem": "A 25-year-old woman with type 1 diabetes is drowsy and vomiting. Bloods show Na⁺ 138, K⁺ 5.0, Cl⁻ 100 and HCO₃⁻ 10 mmol/L. Point-of-care testing is available.",
+  "lead": "What is her anion gap, and what is the most appropriate next test?",
+  "options": [
+   "28 mmol/L; measure β-hydroxybutyrate at the bedside",
+   "33 mmol/L; measure β-hydroxybutyrate at the bedside",
+   "33 mmol/L; repeat the serum chloride",
+   "43 mmol/L; measure the serum albumin",
+   "53 mmol/L; measure the serum albumin"
+  ],
+  "answer": 1,
+  "explanation": "Anion gap = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻) = 143 − 110 = 33 mmol/L, well above the normal 8–16 mmol/L, indicating unmeasured anions such as ketoacids or lactate; point-of-care β-hydroxybutyrate measures the likely culprit directly. 28 mmol/L omits potassium, and 53 mmol/L adds rather than subtracts bicarbonate."
+ }
+]

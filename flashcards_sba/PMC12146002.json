@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Risk scores",
+  "stem": "A 38-year-old woman who does not smoke is having laparoscopic cholecystectomy. She has no previous history of PONV but has motion sickness. Opioids are expected to be needed after surgery.",
+  "lead": "What is her predicted risk of PONV using the Apfel score?",
+  "options": [
+   "10%",
+   "21%",
+   "39%",
+   "61%",
+   "79%"
+  ],
+  "answer": 4,
+  "explanation": "She scores 4 Apfel points: female sex, non-smoker, motion sickness history and postoperative opioids, giving a predicted risk of 79%. A common slip is to forget that motion sickness counts the same as a PONV history, giving 3 points (61%). Laparoscopic surgery is a risk factor but is not part of the Apfel score."
+ },
+ {
+  "topic": "Risk scores",
+  "stem": "A 6-year-old boy is listed for strabismus surgery expected to last 45 minutes. Neither he nor his family has a history of postoperative vomiting.",
+  "lead": "What is his predicted risk of postoperative vomiting using the POVOC score?",
+  "options": [
+   "10%",
+   "30%",
+   "50%",
+   "70%",
+   "79%"
+  ],
+  "answer": 2,
+  "explanation": "POVOC factors are surgery longer than 30 min, age 3 years or older, strabismus surgery and a personal or family history. He has three (duration, age, strabismus), giving a risk of 50%. Missing one factor gives 30%, and 79% is from the adult Apfel score, not POVOC."
+ },
+ {
+  "topic": "Anaesthetic factors (modifiable)",
+  "stem": "A 30-year-old woman with an Apfel score of 4 is having a laparoscopic gynaecological procedure. The anaesthetist wants to change the anaesthetic technique to reduce her baseline PONV risk.",
+  "lead": "Which change is most likely to reduce her risk?",
+  "options": [
+   "Propofol TIVA without nitrous oxide, with sugammadex reversal",
+   "Sevoflurane with nitrous oxide to reduce volatile dose",
+   "Neostigmine instead of sugammadex for reversal",
+   "Longer-acting opioids to limit postoperative pain",
+   "Fluid restriction to reduce gut oedema"
+  ],
+  "answer": 0,
+  "explanation": "Modifiable anaesthetic risk factors include volatile anaesthetics, nitrous oxide, postoperative opioids, neostigmine (compared with sugammadex) and dehydration. Avoiding volatiles and nitrous oxide and using sugammadex addresses several of these. The other options each add a recognised risk factor."
+ },
+ {
+  "topic": "Pathophysiology",
+  "stem": "A 55-year-old man vomits repeatedly after a bowel resection. Investigation of the mechanism shows that serotonin released from enterochromaffin cells in the gut is stimulating afferent nerves that project to the brainstem.",
+  "lead": "Through which pathway is this input carried?",
+  "options": [
+   "Vestibular afferents to the cerebellum",
+   "Cortical pathways mediating anxiety",
+   "Vagal afferents to the nucleus tractus solitarius",
+   "Dopaminergic input to the area postrema via the blood",
+   "Spinal sympathetic afferents to the thalamus"
+  ],
+  "answer": 2,
+  "explanation": "5-HT released from enterochromaffin cells acts on 5-HT3 receptors on vagal afferents, which project to the nucleus tractus solitarius, where emetic inputs are integrated. The chemoreceptor trigger zone in the area postrema detects blood-borne stimuli, and vestibular and cortical inputs are separate pathways."
+ }
+]

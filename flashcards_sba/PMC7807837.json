@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Dosing",
+  "stem": "A 20 kg 6-year-old is having forearm surgery under general anaesthesia. A supraclavicular block and a separate distal nerve block are planned using levobupivacaine 0.25%.",
+  "lead": "What is the maximum total volume of levobupivacaine 0.25% for the combined blocks?",
+  "options": [
+   "6 ml",
+   "8 ml",
+   "12 ml",
+   "20 ml",
+   "30 ml"
+  ],
+  "answer": 2,
+  "explanation": "The combined total should be ≤1.5 mg/kg, which is 30 mg for 20 kg. Levobupivacaine 0.25% contains 2.5 mg/ml, so 30 ÷ 2.5 = 12 ml. 30 ml confuses milligrams with millilitres, and 6 ml uses the distal-nerve dose of 0.5–0.6 mg/kg as if it were the total limit."
+ },
+ {
+  "topic": "Supraclavicular",
+  "stem": "A 10-year-old is having a supraclavicular block for hand surgery. After injecting around the 'cluster of grapes' lateral to the subclavian artery, the block covers most of the hand but spares the little finger.",
+  "lead": "Which modification would most likely have prevented this?",
+  "options": [
+   "Injecting medial to the subclavian artery",
+   "Adding injectate in the 'corner pocket' between the artery and the first rib",
+   "Using an out-of-plane approach from medial to lateral",
+   "Doubling the injected volume superficially",
+   "Adding a musculocutaneous nerve block"
+  ],
+  "answer": 1,
+  "explanation": "Depositing LA in the 'corner pocket' covers the inferior trunk and so the ulnar nerve, which supplies the little finger. An in-plane lateral-to-medial approach with the pleura in view is recommended, and the musculocutaneous nerve supplies the lateral forearm rather than the little finger."
+ },
+ {
+  "topic": "Saphenous & obturator",
+  "stem": "A 14-year-old is having arthroscopic knee surgery as a day case. The surgeon wants analgesia that preserves quadriceps strength for early mobilisation.",
+  "lead": "Which block is most appropriate?",
+  "options": [
+   "Femoral nerve block",
+   "Lateral femoral cutaneous nerve block",
+   "Saphenous nerve block at the apex of the femoral triangle",
+   "Popliteal sciatic block",
+   "Lumbar plexus block"
+  ],
+  "answer": 2,
+  "explanation": "A saphenous block at the apex of the femoral triangle spares the quadriceps, which suits knee surgery with early mobilisation. A femoral block weakens quadriceps, the LFCN supplies the lateral thigh skin only, and a popliteal sciatic block causes foot motor block."
+ },
+ {
+  "topic": "Continuous catheters",
+  "stem": "A 12-year-old has a tunnelled popliteal sciatic catheter after a foot amputation. On day 2 there is some leakage under the transparent dressing, but analgesia remains good and the site is not inflamed.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Remove the catheter immediately",
+   "Double the infusion rate to compensate",
+   "Replace the catheter at a new site",
+   "Continue the catheter and reinforce the dressing",
+   "Start antibiotics"
+  ],
+  "answer": 3,
+  "explanation": "Leakage alone is not a reason to remove a working catheter; complications are mostly minor (failure, leak, infection) and tunnelling, glue and transparent dressings help. Increasing the rate is unnecessary when analgesia is good, and there are no signs of infection."
+ }
+]

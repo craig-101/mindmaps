@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "When to plan ECMO",
+  "stem": "A 56-year-old man with a tracheal tumour is stridulous at rest and can only lie propped up. CT shows a residual tracheal lumen of 4 mm, 3 cm below the cords. Rigid bronchoscopy and debulking are planned. He is haemodynamically stable and there is no vascular compression.",
+  "lead": "What is the most appropriate plan for oxygenation?",
+  "options": [
+   "Elective surgical tracheostomy under local anaesthesia",
+   "Standby VA ECMO with femoral sheaths only",
+   "Awake femorojugular VV ECMO before induction",
+   "Awake fibreoptic intubation past the lesion",
+   "Gas induction maintaining spontaneous ventilation"
+  ],
+  "answer": 2,
+  "explanation": "Elective ECMO is considered for subglottic obstruction with severe symptoms or a tracheal diameter <5 mm. VV ECMO cannulated awake before induction is preferred without SVC, PA or RVOT compression. A tube may not pass the lesion and FONA may sit proximal to it."
+ },
+ {
+  "topic": "VV or VA?",
+  "stem": "A 30-year-old woman with a large anterior mediastinal mass needs a biopsy under general anaesthesia. She has facial swelling and distended neck veins from SVC obstruction, and echo shows compression of the right ventricular outflow tract.",
+  "lead": "Which ECMO strategy is most appropriate?",
+  "options": [
+   "VA ECMO",
+   "No ECMO; rely on rigid bronchoscopy",
+   "VV ECMO via femorojugular cannulation",
+   "VV ECMO via femorofemoral cannulation",
+   "Cardiopulmonary bypass via sternotomy"
+  ],
+  "answer": 0,
+  "explanation": "VA ECMO is indicated with SVC syndrome, PA or RVOT compression, or haemodynamic instability, because VV ECMO does not support the circulation. CPB has been superseded given its greater heparin, prime and bleeding."
+ },
+ {
+  "topic": "Troubleshooting",
+  "stem": "A patient on femorojugular VV ECMO during tracheal resection becomes hypoxic. The pump RPM is unchanged, flow is stable and there is no line chatter. Blood gas from the drainage cannula shows SpO₂ of 88%.",
+  "lead": "What is the most likely cause?",
+  "options": [
+   "Access insufficiency",
+   "Haemolysis",
+   "Differential hypoxaemia",
+   "Oxygenator failure",
+   "Recirculation"
+  ],
+  "answer": 4,
+  "explanation": "A venous drainage saturation above 80% suggests recirculation of oxygenated return blood, treated by separating cannula tips (≥7 cm apart). Access insufficiency causes line chatter, oxygenator failure raises the transmembrane gradient, and differential hypoxaemia is a feature of femoral VA ECMO."
+ },
+ {
+  "topic": "VA and differential hypoxaemia",
+  "stem": "A patient on femoral VA ECMO with a recovering native cardiac output has severe lung disease. A right radial arterial line shows PaO₂ 6.5 kPa while a femoral arterial sample shows PaO₂ 35 kPa.",
+  "lead": "Which change to the circuit best addresses this problem?",
+  "options": [
+   "Reduce pump flow",
+   "Increase the FDO₂ of the oxygenator",
+   "Move the arterial return to the contralateral femoral artery",
+   "Increase the sweep gas flow",
+   "Convert to V-AV with split return to the femoral artery and right internal jugular vein"
+  ],
+  "answer": 4,
+  "explanation": "With femoral VA ECMO, retrograde flow meets native output so the heart and brain receive deoxygenated blood (Harlequin syndrome). Options include draining from the SVC or a V-AV hybrid circuit returning blood to the femoral artery and RIJV."
+ }
+]

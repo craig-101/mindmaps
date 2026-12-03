@@ -1,0 +1,30 @@
+[
+{"topic": "Main mechanisms",
+ "stem": "A 74-year-old man wakes after CABG with a dense right hemiparesis and aphasia. Pre-operative imaging had shown heavily calcified atheroma in the ascending aorta, which was cross-clamped and cannulated in the usual position. Bypass was uneventful with MAP 60–70 mmHg throughout.",
+ "lead": "Which mechanism most likely caused his stroke?",
+ "options": ["Global hypoperfusion", "Watershed infarction", "Systemic inflammatory response", "Air embolism from an open chamber", "Macroembolism of aortic atheroma"],
+ "answer": 4,
+ "explanation": "Proximal aortic atheroma is the strongest risk factor (OR 4.5), and manipulation during cannulation and clamping releases macroemboli that cause focal stroke. Hypoperfusion causes watershed infarcts, and air embolism is mainly a risk in valve (open-chamber) surgery."
+},
+{"topic": "MAP & CO2",
+ "stem": "A 70-year-old woman has a prolonged period of low perfusion pressure (MAP 35–40 mmHg) on bypass. Post-operatively she has cortical blindness, and MRI shows bilateral parieto-occipital infarcts at the boundaries between arterial territories.",
+ "lead": "Which mechanism best explains this pattern?",
+ "options": ["Microembolism", "Hypoperfusion below the autoregulatory range", "Macroembolism from the left atrium", "Hyperthermic injury on rewarming", "Heparin-induced haemorrhage"],
+ "answer": 1,
+ "explanation": "Watershed infarcts in the parieto-occipital region are characteristic of hypoperfusion; her MAP was below the lower limit of autoregulation (50 mmHg). Microemboli cause diffuse injury and macroemboli cause focal infarcts in a single arterial territory."
+},
+{"topic": "Temperature",
+ "stem": "A 65-year-old man is being rewarmed after hypothermic bypass at 32 °C. The perfusionist asks how warm the arterial blood can be made to speed rewarming, and the nasopharyngeal temperature reads 36.5 °C.",
+ "lead": "What is the most appropriate rewarming strategy?",
+ "options": ["Arterial blood up to 39 °C to shorten bypass time", "Exchanger gradient up to 12 °C", "Rewarm to nasopharyngeal 38 °C", "Arterial blood no warmer than 37 °C, gradient no more than 7 °C", "Stop rewarming at 34 °C to protect the brain"],
+ "answer": 3,
+ "explanation": "Hyperthermia on rewarming worsens cerebral injury, so arterial blood should not exceed 37 °C and the exchanger gradient should be no more than 7 °C. The brain is hotter than the nasopharyngeal probe, so aiming for a nasopharyngeal 38 °C risks cerebral hyperthermia."
+},
+{"topic": "Emboli sources",
+ "stem": "A 72-year-old diabetic woman with a previous stroke is listed for CABG. Pre-operative CT shows atheroma in the ascending aorta. The team wants to minimise her risk of peri-operative stroke.",
+ "lead": "Which intra-operative strategy is most appropriate?",
+ "options": ["Epiaortic or TOE scanning to guide cannulation and a higher MAP on bypass", "Thiopental to burst suppression on bypass", "pH-stat blood gas management", "Hyperventilation to PaCO2 4.3 kPa", "Nimodipine infusion throughout bypass"],
+ "answer": 0,
+ "explanation": "Epiaortic or TOE scanning guides cannulation and clamping away from atheroma, and a higher MAP is advisable when atheroma is present. Barbiturates and nimodipine have no proven benefit, alpha-stat is preferred in adults, and lowering PaCO2 reduces CBF by about 30%."
+}
+]

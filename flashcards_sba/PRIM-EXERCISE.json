@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Other functional measures",
+  "stem": "A 68-year-old woman is assessed before major abdominal surgery. Cardiopulmonary exercise testing shows a peak VO₂ of 14 ml/kg/min.",
+  "lead": "Approximately how many metabolic equivalents (METs) does this represent?",
+  "options": [
+   "0.25 METs",
+   "3.5 METs",
+   "4 METs",
+   "10.5 METs",
+   "49 METs"
+  ],
+  "answer": 2,
+  "explanation": "1 MET ≈ 3.5 ml/kg/min, so 14 / 3.5 = 4 METs, roughly equivalent to climbing two flights of stairs. Subtracting gives 10.5, multiplying gives 49, and inverting the division gives 0.25."
+ },
+ {
+  "topic": "Risk thresholds",
+  "stem": "A 74-year-old man is assessed for an oesophagectomy. On incremental cycle ergometry his anaerobic threshold is 9 ml/kg/min and his peak VO₂ is 13 ml/kg/min, with no ischaemic ECG changes.",
+  "lead": "Which is the best interpretation of these results?",
+  "options": [
+   "Normal fitness for his age with low perioperative risk",
+   "Both values are below accepted risk thresholds, indicating increased risk after major surgery",
+   "Only the peak VO₂ is abnormal, so risk is not increased",
+   "The test is invalid because the anaerobic threshold is below peak VO₂",
+   "High risk only if VO₂ max exceeds 35 ml/kg/min"
+  ],
+  "answer": 1,
+  "explanation": "An anaerobic threshold below 11 ml/kg/min (Older) and a peak VO₂ below 15 ml/kg/min both indicate increased risk after major surgery. The anaerobic threshold is always below peak VO₂, so that does not invalidate the test, and 35–40 ml/kg/min is the VO₂ max of fit adults."
+ },
+ {
+  "topic": "Key variables",
+  "stem": "A 70-year-old man undergoes preoperative CPET. As the workload increases, his heart rate continues to rise but his oxygen pulse (VO₂/HR) flattens early and then plateaus, and his peak VO₂ is reduced. Breathing reserve is preserved and SpO₂ does not fall.",
+  "lead": "Which limitation is most likely?",
+  "options": [
+   "Respiratory limitation from ventilatory failure",
+   "Peripheral deconditioning alone",
+   "Impaired gas exchange with desaturation",
+   "Cardiac limitation of stroke volume",
+   "Poor effort with early termination"
+  ],
+  "answer": 3,
+  "explanation": "Oxygen pulse approximates stroke volume × extraction, so an early plateau as heart rate rises suggests that stroke volume cannot increase, a cardiac limitation. Preserved breathing reserve and stable SpO₂ argue against respiratory or gas-exchange limitation."
+ },
+ {
+  "topic": "Oxygen use",
+  "stem": "A healthy 25-year-old athlete with normal lungs performs a maximal exercise test. At peak exercise his arterial saturation remains normal and he has spare ventilatory capacity, but his VO₂ will not rise further.",
+  "lead": "Which factor most limits his VO₂ max?",
+  "options": [
+   "Diffusion capacity of the alveolar membrane",
+   "Maximal minute ventilation",
+   "Haemoglobin oxygen affinity",
+   "Muscle creatine phosphate stores",
+   "Maximal cardiac output"
+  ],
+  "answer": 4,
+  "explanation": "In healthy people VO₂ max is limited by maximal cardiac output rather than ventilation or gas exchange, as shown by preserved saturation and ventilatory reserve. Creatine phosphate supports only short bursts, and the right-shifted dissociation curve in exercise aids rather than limits extraction."
+ }
+]

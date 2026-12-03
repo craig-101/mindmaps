@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Never stop abruptly",
+  "stem": "A 74-year-old man with Parkinson's disease had his levodopa omitted for 36 hours after an emergency laparotomy because of an ileus. He is now rigid, confused and sweating, with temperature 39.5 °C and a markedly raised creatine kinase.",
+  "lead": "Which is the most likely diagnosis?",
+  "options": [
+   "Malignant hyperthermia",
+   "Serotonin syndrome",
+   "Neuroleptic malignant syndrome",
+   "Postoperative sepsis with delirium",
+   "Peak-dose dyskinesia"
+  ],
+  "answer": 2,
+  "explanation": "Abrupt withdrawal of Parkinson's drugs can precipitate a neuroleptic malignant-like syndrome with rigidity, hyperthermia and raised CK, carrying around 10% mortality; treatment is urgent restoration of dopaminergic therapy. Malignant hyperthermia occurs intra-operatively after triggers, and peak-dose dyskinesia reflects excess, not deficient, levodopa."
+ },
+ {
+  "topic": "Apomorphine",
+  "stem": "A 68-year-old woman with Parkinson's disease is nil by mouth for 48 hours after major bowel surgery and cannot absorb enteral drugs. She is becoming increasingly rigid and immobile. The Parkinson's nurse recommends a non-enteral dopaminergic agent.",
+  "lead": "Which drug should be given before starting subcutaneous apomorphine?",
+  "options": [
+   "Metoclopramide",
+   "Prochlorperazine",
+   "Domperidone",
+   "Haloperidol",
+   "Cyclizine"
+  ],
+  "answer": 2,
+  "explanation": "Apomorphine is a subcutaneous dopamine agonist and is started after a challenge test under domperidone cover, which blocks peripheral dopamine receptors without crossing the blood–brain barrier. Metoclopramide, prochlorperazine and haloperidol are central antidopaminergics that worsen Parkinson's disease and must never be given."
+ },
+ {
+  "topic": "Drug interactions",
+  "stem": "A 70-year-old man with Parkinson's disease treated with levodopa and selegiline is in recovery after a total hip replacement. He is in pain and the ward has prescribed intramuscular pethidine as required.",
+  "lead": "What is the most appropriate action regarding this prescription?",
+  "options": [
+   "Give pethidine with an antidopaminergic antiemetic",
+   "Stop selegiline and give pethidine",
+   "Give half-dose pethidine and observe",
+   "Continue pethidine with hourly observations",
+   "Replace pethidine with a different analgesic regimen"
+  ],
+  "answer": 4,
+  "explanation": "Selegiline, an MAO-B inhibitor, interacts with pethidine to cause agitation and rigidity, so pethidine should be avoided and an alternative such as paracetamol, careful NSAIDs or another opioid used. Stopping Parkinson's medication abruptly is dangerous, and antidopaminergic antiemetics must be avoided."
+ },
+ {
+  "topic": "Pre-op assessment",
+  "stem": "A 72-year-old man with Parkinson's disease has an ECG recorded on arrival in the anaesthetic room. It shows an irregular broad-complex trace at an apparent rate of about 250/min, but he is talking and his radial pulse is regular at 70/min. His non-invasive BP readings keep failing.",
+  "lead": "What is the most likely explanation for these findings?",
+  "options": [
+   "Parkinsonian tremor artefact",
+   "Ventricular tachycardia",
+   "Torsades de pointes",
+   "Electrode misplacement",
+   "Atrial flutter with aberrancy"
+  ],
+  "answer": 0,
+  "explanation": "Parkinsonian tremor can mimic ventricular tachycardia on the ECG and also interferes with non-invasive blood pressure measurement. A conscious patient with a regular palpable pulse at 70/min argues against any genuine tachyarrhythmia."
+ }
+]

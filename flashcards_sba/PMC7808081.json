@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Airway & relaxants",
+  "stem": "A 45-year-old woman is having a canal wall down mastoidectomy for cholesteatoma with facial nerve monitoring. She was intubated after a single dose of atracurium. Forty minutes later the surgeon is about to start drilling near the facial nerve and quantitative monitoring shows a train-of-four count of 4.",
+  "lead": "What is the most appropriate neuromuscular management?",
+  "options": [
+   "Give a further dose of atracurium to prevent movement",
+   "Reverse with neostigmine immediately",
+   "Start an atracurium infusion at a low rate",
+   "Switch to suxamethonium boluses",
+   "Give no further neuromuscular blocker"
+  ],
+  "answer": 4,
+  "explanation": "Neuromuscular blockers interfere with facial EMG monitoring, so only a single dose of atracurium is given at induction. A train-of-four count of 3–4 does not hinder monitoring, so no reversal is needed. Further doses or an infusion would compromise detection of facial nerve injury."
+ },
+ {
+  "topic": "Preoperative",
+  "stem": "A 3-year-old boy with congenital profound sensorineural deafness is listed for a cochlear implant. He is otherwise well and has had no previous anaesthetics.",
+  "lead": "Which preoperative investigation is most important?",
+  "options": [
+   "Chest radiograph",
+   "12-lead ECG",
+   "Full blood count",
+   "Cervical spine radiograph",
+   "Echocardiogram"
+  ],
+  "answer": 1,
+  "explanation": "Congenital deafness can be associated with long QT syndrome, so an ECG should be checked before anaesthesia. Cervical spine and airway assessment matter in syndromes such as Klippel–Feil but are not routine here. A chest radiograph or blood count adds little in a well child."
+ },
+ {
+  "topic": "Surgical field",
+  "stem": "A 35-year-old man is having a tympanoplasty under propofol and remifentanil TIVA. The surgeon complains of a bloody field. MAP is already about 80% of his baseline. He is flat on the table with the tube tied around his neck, and PEEP is 10 cmH₂O.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Tilt 10° head-up, remove the tube tie and reduce PEEP",
+   "Lower MAP to 50% of baseline",
+   "Increase PEEP to recruit the lungs",
+   "Hyperventilate to a low ETCO₂",
+   "Give a 500 ml fluid bolus"
+  ],
+  "answer": 0,
+  "explanation": "Hypotension alone does not guarantee a dry field; venous drainage matters, helped by 10° head-up tilt, avoiding tube ties, low PEEP, short inspiration and avoiding overfilling. MAP is already at the usual target of about 80% of baseline, so further reductions add risk. Normocapnia is the ventilation goal."
+ },
+ {
+  "topic": "Agents",
+  "stem": "A 30-year-old woman is having a tympanoplasty with a graft placed under the tympanic membrane. The trainee plans maintenance with a volatile in 50% nitrous oxide.",
+  "lead": "Which is the main reason to avoid nitrous oxide in this case?",
+  "options": [
+   "It increases bleeding from the external carotid branches",
+   "It blocks facial nerve EMG",
+   "It changes middle ear pressure and can displace the graft",
+   "It suppresses the stapedius reflex",
+   "It triggers seizures"
+  ],
+  "answer": 2,
+  "explanation": "Nitrous oxide diffuses into the closed middle ear and alters middle ear pressure, which can lift or displace the graft. It does not block EMG, which is the concern with neuromuscular blockers. Suppression of the stapedius reflex is a property of volatiles, while TIVA preserves it."
+ }
+]

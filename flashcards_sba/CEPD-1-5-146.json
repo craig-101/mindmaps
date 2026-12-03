@@ -1,0 +1,20 @@
+[
+{"topic": "Refer immediately",
+ "stem": "A 67-year-old man is on a surgical ward two days after an emergency laparotomy. He is drowsy but rousable, with a respiratory rate of 30/min, and his oxygen requirement has risen to an FiO₂ above 60%. Arterial blood gas shows PaO₂ 7.4 kPa and PaCO₂ 6.9 kPa.",
+ "lead": "What is the most appropriate action?",
+ "options": ["Immediate referral to the critical care outreach team or ICU", "Increase oxygen and review on the morning ward round", "Repeat observations in 4 hours", "Ask the ward nurse to start a fluid balance chart", "Repeat the blood gas in 2 hours"],
+ "answer": 0,
+ "explanation": "A rising FiO₂ above 60%, PaO₂ below 8 kPa and PaCO₂ above 6.5 kPa are each criteria for immediate referral. Abnormal signs are often recorded but not acted on before cardiac arrest or emergency ICU admission, and delay is a recognised feature of suboptimal ward care."},
+{"topic": "Warning signs",
+ "stem": "A 72-year-old woman is on a medical ward after admission with pneumonia. Her heart rate is 98 beats/min, blood pressure 125/75 mmHg, SpO₂ 95% on 2 l/min oxygen and temperature 37.6°C. Her respiratory rate has risen from 18 to 32/min over 6 hours.",
+ "lead": "Which observation should most prompt escalation?",
+ "options": ["Heart rate", "Blood pressure", "Oxygen saturation", "Temperature", "Respiratory rate"],
+ "answer": 4,
+ "explanation": "Most cardiac arrests are preceded by abnormal physiological signs, and a raised respiratory rate is the commonest. It is frequently recorded but not acted upon; a high respiratory rate should trigger a response even when other observations look acceptable."},
+{"topic": "The gap",
+ "stem": "A 55-year-old man has been on ICU for 6 days after a perforated duodenal ulcer and is now ready to step down. A bed becomes available on the surgical ward at 23:00, and ICU currently has a free bed.",
+ "lead": "What is the most appropriate plan for his discharge?",
+ "options": ["Discharge immediately to free capacity", "Discharge immediately without outreach follow-up", "Keep him on ICU and discharge during the day with outreach follow-up", "Discharge at 03:00 after the night ward round", "Discharge immediately with 4-hourly observations only"],
+ "answer": 2,
+ "explanation": "Night-time discharge from ICU is associated with about a 70% increase in risk of death, and premature discharges feed the gap between ward and critical care. Outreach teams follow up ICU discharges and link wards and ICU, so a daytime discharge with outreach review is best when a bed is not needed."}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "topic": "Topical vasoconstrictors",
+  "stem": "A 40-year-old with ischaemic heart disease is having septorhinoplasty. The surgeon asks for topical Moffett's solution (cocaine) to improve the field.",
+  "lead": "What is the most appropriate alternative?",
+  "options": [
+   "Infiltrate adrenaline in addition to the cocaine",
+   "Use cocaine with a β-blocker",
+   "No vasoconstrictor; rely on hypotensive anaesthesia",
+   "Intravenous phenylephrine infusion",
+   "Use topical phenylephrine (co-phenylcaine) or oxymetazoline"
+  ],
+  "answer": 4,
+  "explanation": "Cocaine is the most cardiotoxic topical vasoconstrictor; phenylephrine (co-phenylcaine) or oxymetazoline are preferred, given 15–30 minutes before surgery. Hypotensive anaesthesia is unsafe with IHD, and infiltration adds nothing to topical adrenaline."
+ },
+ {
+  "topic": "Hypotensive anaesthesia",
+  "stem": "A healthy 28-year-old is having functional endoscopic sinus surgery under propofol and remifentanil TIVA. The surgeon reports a bloody field. BP is 125/75 mmHg and heart rate 88 beats per minute, with 15° head-up tilt.",
+  "lead": "What is the most appropriate intervention?",
+  "options": [
+   "Start a GTN infusion to lower MAP",
+   "Switch to a volatile anaesthetic",
+   "Increase PEEP to 10 cmH₂O",
+   "Hyperventilate to reduce PaCO₂",
+   "Increase remifentanil to lower heart rate to about 60 and MAP towards the agreed target"
+  ],
+  "answer": 4,
+  "explanation": "A heart rate of about 60 gives the best field; reducing heart rate and stroke volume (remifentanil, β-blockers) works better than vasodilators, which may increase mucosal flow and cause reflex tachycardia. TIVA gives a better field than volatile, and CO₂ level made no difference in an RCT."
+ },
+ {
+  "topic": "Emergence & recovery",
+  "stem": "After an uneventful septoplasty with a reinforced LMA, a patient coughs blood-stained fluid and develops sudden airway obstruction during emergence. The oropharynx was suctioned before removal.",
+  "lead": "What is the most likely cause?",
+  "options": [
+   "A coroner's clot behind the soft palate",
+   "Laryngospasm from residual volatile",
+   "Retained throat pack",
+   "Bronchospasm in an asthmatic",
+   "Nasal packs displaced into the oropharynx"
+  ],
+  "answer": 0,
+  "explanation": "A coroner's clot can hide behind the soft palate in the nasopharynx where routine suction does not reach; the pharynx should be inspected and suctioned under direct vision while deep. Routine anaesthetist-placed throat packs are no longer recommended, and laryngospasm would not explain blood-stained material."
+ }
+]

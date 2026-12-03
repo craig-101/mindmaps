@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "LVOT VTI and SV",
+  "stem": "A ventilated adult in intensive care has a focused echocardiogram. There is no aortic stenosis. LVOT diameter, measured in the parasternal long-axis view, is 2.0 cm, and the LVOT velocity–time integral (VTI) from the apical five-chamber view is 20 cm.",
+  "lead": "What is the estimated stroke volume?",
+  "options": [
+   "15.7 ml",
+   "31.4 ml",
+   "62.8 ml",
+   "80 ml",
+   "251 ml"
+  ],
+  "answer": 2,
+  "explanation": "SV = VTI × 0.785 × D² = 20 × 0.785 × 4 = 62.8 ml. Forgetting to square the diameter gives 31.4 ml, and leaving out 0.785 (π/4) gives 80 ml. Because the diameter is squared, any error in measuring it is magnified."
+ },
+ {
+  "topic": "Passive leg raise",
+  "stem": "A 70-year-old woman in septic shock is breathing spontaneously on high-flow nasal oxygen. She is in atrial fibrillation. Averaged over several beats, her LVOT VTI is 18 cm while semirecumbent and 21 cm one minute after a passive leg raise to 45°.",
+  "lead": "How should this result be interpreted?",
+  "options": [
+   "Not fluid responsive, as the rise is below 20%",
+   "Uninterpretable, because PLR is invalid in atrial fibrillation",
+   "Uninterpretable, because she is breathing spontaneously",
+   "Fluid responsive, as VTI rose by more than 12%",
+   "Not fluid responsive, as the rise is below the 15% needed with a real fluid challenge"
+  ],
+  "answer": 3,
+  "explanation": "VTI rose from 18 to 21 cm, an increase of about 17%. A rise of more than 12% with PLR identifies a responder. PLR with LVOT VTI is the recommended technique in arrhythmia and spontaneous breathing, where heart–lung interaction indices are unreliable. The 15% threshold applies to SV after a real 500 ml fluid challenge."
+ },
+ {
+  "topic": "Fluid tolerance (LVEDP)",
+  "stem": "A 65-year-old ventilated man with pneumonia remains hypotensive after 3 litres of crystalloid. He is in sinus rhythm on a tidal volume of 8 ml/kg. Stroke volume variation is 16%. Mitral inflow shows E/A of 2.3 and an E/e′ of 15, and lung ultrasound shows new B-lines.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Give a further 500 ml crystalloid over 10–15 min",
+   "Withhold further fluid, as filling pressures appear high, and consider other haemodynamic support",
+   "Give a mini-challenge of 100 ml colloid and repeat the VTI",
+   "Perform a passive leg raise to confirm responsiveness before giving fluid",
+   "Give fluid, because SVV above 14% has a high positive predictive value"
+  ],
+  "answer": 1,
+  "explanation": "Although his SVV suggests preload responsiveness, an E/A above 2 and an E/e′ above 13 indicate a high LV end-diastolic pressure and a risk of pulmonary oedema. Being fluid responsive does not mean that fluid is needed. Fluid tolerance should be checked before more fluid is given."
+ },
+ {
+  "topic": "Limitations",
+  "stem": "A ventilated patient with severe acute pancreatitis is hypotensive and has a tense, distended abdomen. A passive leg raise produces no change in LVOT VTI, but a subsequent 500 ml crystalloid challenge increases stroke volume by 20%.",
+  "lead": "Which mechanism best explains the misleading passive leg raise?",
+  "options": [
+   "High intra-abdominal pressure impeding venous return from the legs",
+   "Dynamic LVOT obstruction during leg raising",
+   "Low tidal volume ventilation reducing heart–lung interaction",
+   "Right ventricular failure limiting transmission of preload",
+   "Inadequate averaging of VTI because of arrhythmia"
+  ],
+  "answer": 0,
+  "explanation": "Raised intra-abdominal pressure obstructs venous return from the lower limbs, so PLR fails to autotransfuse blood and gives a false negative result. The subsequent real fluid challenge showed a true response (SV up more than 15%). Low tidal volumes affect SVV and pulse pressure variation, not PLR."
+ }
+]

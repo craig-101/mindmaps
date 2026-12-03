@@ -1,0 +1,20 @@
+[
+{"topic": "Functional unit",
+ "stem": "A 65-year-old man has a prolonged period of severe hypotension during a ruptured aortic aneurysm repair. Two days later his transaminases are markedly raised, and a liver biopsy shows necrosis in a specific region of the hepatic acinus.",
+ "lead": "Which region of the liver is most likely to be affected?",
+ "options": ["Zone 3 (centrilobular) hepatocytes", "Zone 1 (periportal) hepatocytes", "Kupffer cells lining the sinusoids", "Bile duct epithelium", "Portal tract connective tissue"],
+ "answer": 0,
+ "explanation": "Zone 3 is furthest from the oxygen-rich portal inflow and contains the most cytochrome P450, so it is the most vulnerable to hypoxia and to paracetamol toxicity. Zone 1 is periportal and oxygen-rich, so it is relatively protected."},
+{"topic": "Drug metabolism",
+ "stem": "A patient receiving an intravenous lidocaine infusion is anaesthetised with a volatile agent and positive pressure ventilation for a long laparoscopic procedure. His liver enzyme function and protein binding are normal, but his plasma lidocaine concentration rises during the case.",
+ "lead": "Which mechanism best explains the rise in lidocaine concentration?",
+ "options": ["Inhibition of phase II conjugation", "Reduced plasma protein binding", "Saturation of hepatic CYP450 enzymes", "Reduced hepatic blood flow limiting clearance of a high-extraction drug", "Reduced renal excretion of unchanged drug"],
+ "answer": 3,
+ "explanation": "Lidocaine is a high-extraction drug, so its clearance depends on hepatic blood flow, which is reduced by volatiles and IPPV. Enzyme capacity and protein binding mainly determine clearance of low-extraction drugs."},
+{"topic": "Synthetic",
+ "stem": "A 50-year-old woman with decompensated cirrhosis needs general anaesthesia for an emergency procedure. She has a prolonged INR, low albumin and is expected to have reduced plasma cholinesterase activity.",
+ "lead": "Which neuromuscular blocking drug is most appropriate?",
+ "options": ["Vecuronium", "Rocuronium", "Pancuronium", "Mivacurium", "Atracurium"],
+ "answer": 4,
+ "explanation": "Atracurium avoids hepatic elimination, so its action is predictable in liver failure. Vecuronium, rocuronium and pancuronium depend partly on hepatic handling, and mivacurium is broken down by plasma cholinesterase, which the liver synthesises."}
+]
