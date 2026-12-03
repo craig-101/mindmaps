@@ -325,7 +325,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .mission{margin:2.4rem auto 0;max-width:640px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.5rem}
 .mission .sig{font-family:var(--serif);font-style:italic;font-size:1.1rem;text-align:right;padding-top:.5rem}
 .mission h2{font-family:var(--serif);font-size:1.35rem;margin:0 0 .6rem}.mission p{margin:0 0 .7rem;line-height:1.6}.mission p:last-child{margin:0}.mission a{color:var(--ink);font-weight:600}
-.tools{list-style:none;margin:2.2rem auto 0;padding:0;max-width:760px;display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;text-align:left}.tools a{display:flex;flex-direction:column;gap:.3rem;height:100%;box-sizing:border-box;padding:.85rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;transition:background-color .15s,color .15s,border-color .15s,transform .15s}.tools svg{width:22px;height:22px;color:var(--accent);transition:color .15s}.tools b{font-size:.95rem;line-height:1.25}.tools span{font-size:.8rem;line-height:1.35;color:var(--muted);transition:color .15s}.tools a:hover,.tools a:focus-visible{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent;transform:translateY(-2px)}.tools a:hover svg,.tools a:hover span,.tools a:focus-visible svg,.tools a:focus-visible span{color:inherit}.tools a:hover span,.tools a:focus-visible span{opacity:.8}@media (max-width:700px){.tools{grid-template-columns:repeat(2,1fr)}}
+.tools{list-style:none;margin:2.2rem auto 0;padding:0;max-width:700px;display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;text-align:left}.tools a{display:flex;flex-direction:column;gap:.3rem;height:100%;box-sizing:border-box;padding:.85rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;transition:background-color .15s,color .15s,border-color .15s,transform .15s}.tools svg{width:22px;height:22px;color:var(--accent);transition:color .15s}.tools b{font-size:.95rem;line-height:1.25}.tools span{font-size:.8rem;line-height:1.35;color:var(--muted);transition:color .15s}.tools a:hover,.tools a:focus-visible{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent;transform:translateY(-2px)}.tools a:hover svg,.tools a:hover span,.tools a:focus-visible svg,.tools a:focus-visible span{color:inherit}.tools a:hover span,.tools a:focus-visible span{opacity:.8}@media (max-width:700px){.tools{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
 
 /* dark-mode details */
@@ -603,8 +603,8 @@ def build_maps_page(maps):
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
 <main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
-<nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a class="hot" href="questions.html">{QUIZ_ICON}Practice test (SBA)</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
-<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a class="hot" href="questions.html">{QUIZ_ICON}Practice test (SBA)</a><a href="progress.html">My revision</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
+<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised · <a href="progress.html">My revision →</a><label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -1469,7 +1469,8 @@ document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change'
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
-if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
+const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
+else if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
 """
 
 
@@ -1564,6 +1565,7 @@ else if((ev.key==='ArrowRight'||ev.key==='Enter'||k==='n')&&$('#tnext')&&!$('#tn
 else if(ev.key==='ArrowLeft'&&T.md==='exam'){ev.preventDefault();go(-1)}});
 $('#tall').onchange=e=>{document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=e.target.checked);paintSetup()};
 document.querySelectorAll('[name=tsec]').forEach(x=>x.onchange=paintSetup);
+{const qs=new URLSearchParams(location.search).get('sec');if(qs&&SECS.some(x=>x[0]===qs))document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=x.value===qs)}
 $('#tgo').onclick=()=>begin();paintSetup()})();
 """
 
@@ -1591,8 +1593,97 @@ def build_test_page(secs):
 <label><input type="checkbox" id="ttimer"> Timed (2 minutes per question)</label></fieldset>
 <div class="tgo"><button type="button" class="fbtn pri" id="tgo">Start test</button><span id="tavail"></span></div></div>
 <div id="thist" class="thist"></div>
-<p class="alt2">Prefer spaced repetition? The same questions are in the <a href="flashcards.html">flashcards</a> under <b>Exam questions (SBA)</b>.</p></div>
+<p class="alt2">Prefer spaced repetition? The same questions are in the <a href="flashcards.html">flashcards</a> under <b>Exam questions (SBA)</b>. Your scores by section are on <a href="progress.html">My revision</a>.</p></div>
 <div id="trun" hidden aria-live="polite"></div></main>
+<footer class="site">{FOOTER}</footer><script>{js}</script>{THEME_JS}</body></html>"""
+
+PROG_JS = r"""
+(()=>{const SECS=__SECS__,OTHER=__OTHER__,K='__KEY__',HK='frca-test-history',RK='__RV__',BK='frca-backup-at',APP='mindmaps-for-the-frca';
+const KEYS=[K,HK,RK,RK+'-hide','frca-cards-mode','frca-theme','frca-dl-sel'];
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+const P=(v,d)=>{try{const x=JSON.parse(v);return x==null?d:x}catch(e){return d}},ld=(k,d)=>P(localStorage.getItem(k),d);
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const isB=k=>k[k.lastIndexOf(':')+1]==='b',pc=(a,b)=>b?Math.round(100*a/b):0,pl=(n,w)=>`${n.toLocaleString()} ${w}${n===1?'':'s'}`;
+const bar=(a,b)=>`<span class="pbar"><i style="width:${b?100*a/b:0}%"></i></span>`;
+const MI={};SECS.forEach(([c,nm,ms])=>ms.forEach(m=>MI[c+':'+m[0]]=[c,nm,...m]));
+function paint(){const S=ld(K,{}),H=ld(HK,[]),R=new Set(ld(RK,[])),t=today(),A={},PM={};let due=0;
+for(const k in S){const v=S[k];if(!Array.isArray(v))continue;const p=k.split(':'),g=p[0]==='m'?`m:${p[1]}:`:p[0]==='e'||p[0]==='d'?p[0]+':':null;if(!g)continue;
+const a=A[g]||(A[g]={s:0,l:0,d:0,bs:0,bo:0});a.s++;if(v[0]>0)a.l++;if(v[1]<=t){a.d++;due++}
+if(p[0]==='m'){if(isB(k)){a.bs++;if(v[0]>0)a.bo++}const o=PM[p[1]+':'+p[2]]||(PM[p[1]+':'+p[2]]={s:0,x:0});o.s++;if(v[0]===0)o.x++}}
+let tn=0,tl=0,mn=0,mr=0;const rows=SECS.map(([c,nm,ms])=>{const a=A[`m:${c}:`]||{s:0,l:0,d:0,bs:0,bo:0},n=ms.reduce((x,m)=>x+m[3],0),rv=ms.filter(m=>R.has(m[1])).length;
+tn+=n;tl+=a.l;mn+=ms.length;mr+=rv;
+return`<tr><th scope="row">${esc(nm)}</th><td>${bar(rv,ms.length)}<small>${rv}/${ms.length}</small></td><td>${bar(a.l,n)}<small>${a.l.toLocaleString()}/${n.toLocaleString()}${a.d?` · <b>${a.d} due</b>`:''}</small></td>`+
+`<td>${a.bs?`<b>${pc(a.bo,a.bs)}%</b> <small>of ${a.bs}</small>`:'<small>–</small>'}</td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(`m:${c}:`)}">Flashcards</a><a href="questions.html?sec=${c}">Test</a></td></tr>`}).join('');
+const orows=OTHER.map(([g,nm,n])=>{const a=A[g]||{l:0,d:0};tn+=n;tl+=a.l;
+return`<tr><th scope="row">${esc(nm)}</th><td><small>–</small></td><td>${bar(a.l,n)}<small>${a.l}/${n}${a.d?` · <b>${a.d} due</b>`:''}</small></td><td><small>–</small></td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(g)}">Flashcards</a></td></tr>`}).join('');
+const last=H.slice(-5),avg=last.length?Math.round(last.reduce((x,r)=>x+r.p,0)/last.length):null;
+$('#ptiles').innerHTML=[[due.toLocaleString(),'cards due today',due?'<a href="flashcards.html">Review now →</a>':'All caught up'],
+[`${pc(tl,tn)}%`,'of flashcards learned',`${tl.toLocaleString()} of ${tn.toLocaleString()}`],
+[`${mr}<small>/${mn}</small>`,'mindmaps marked revised','<a href="maps.html">Browse mindmaps →</a>'],
+[avg===null?'–':avg+'%',avg===null?'practice tests':'average, last '+pl(last.length,'test'),avg===null?'<a href="questions.html">Take a test →</a>':pl(H.length,'test')+' taken']]
+.map(([v,l,s])=>`<li><b>${v}</b><span>${l}</span><small>${s}</small></li>`).join('');
+$('#ptab tbody').innerHTML=rows+`<tr class="psep"><td colspan="5"></td></tr>`+orows;
+const weak=Object.entries(PM).filter(([k,o])=>o.x&&MI[k]).sort((a,b)=>b[1].x/b[1].s-a[1].x/a[1].s||b[1].x-a[1].x).slice(0,8);
+$('#pweak').innerHTML=weak.length?'<ul class="pweak">'+weak.map(([k,o])=>{const[c,sn,pmc,slug,title]=MI[k];
+return`<li><div><a href="m/${slug}.html">${esc(title)}</a><small>${esc(sn)} · missed ${o.x} of ${o.s} last time</small></div><a class="fbtn" href="flashcards.html?sec=${c}&map=${encodeURIComponent(pmc)}&t=${encodeURIComponent(title)}">Drill</a></li>`}).join('')+'</ul>'
+:'<p class="pnone">No weak spots yet. Cards you get wrong in the flashcards or practice tests will show up here so you can go back to them.</p>';
+$('#ptests').innerHTML=H.length?'<ul>'+H.slice(-8).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>'
+:'<p class="pnone">No practice tests yet. <a href="questions.html">Take one →</a></p>';
+$('#pempty').hidden=!!(Object.keys(S).length||H.length||R.size);paintBk()}
+function paintBk(){const b=+localStorage.getItem(BK)||0,d=b?Math.floor((Date.now()-b)/864e5):0;
+$('#blast').textContent=b?`Last backup saved from this browser ${d===0?'today':d===1?'yesterday':d+' days ago'}.`:'You have not saved a backup from this browser yet.'}
+const msg=(h,ok)=>{const m=$('#bmsg');m.innerHTML=h;m.className='bmsg '+(ok?'ok':'bad');m.hidden=false};
+$('#bexp').onclick=()=>{const data={};KEYS.forEach(k=>{const v=localStorage.getItem(k);if(v!=null)data[k]=v});
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:APP,v:1,at:new Date().toISOString(),data})],{type:'application/json'}));
+a.download=`frca-revision-backup-${new Date().toISOString().slice(0,10)}.json`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);
+try{localStorage.setItem(BK,String(Date.now()))}catch(e){}paintBk();msg('Backup downloaded. Keep the file somewhere safe (or send it to your other device) and use <b>Restore from a backup</b> there.',1)};
+$('#bfile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let j=null;try{j=JSON.parse(await f.text())}catch(x){}
+if(!j||j.app!==APP||!j.data||typeof j.data!=='object'){msg('That file is not a Mindmaps for the FRCA backup.');return}
+const D=j.data;let nc=0,nt=0,nr=0;
+if(D[K]){const S=ld(K,{}),B=P(D[K],{});for(const k in B){const b=B[k],a=S[k];if(!Array.isArray(b)||b.length<2)continue;if(!Array.isArray(a)||b[1]>a[1]||(b[1]===a[1]&&b[0]>a[0])){S[k]=b;nc++}}sv(K,S)}
+if(D[HK]){const H=ld(HK,[]),have=new Set(H.map(r=>r.d));P(D[HK],[]).forEach(r=>{if(r&&r.d&&!have.has(r.d)){H.push(r);nt++}});H.sort((a,b)=>a.d-b.d);sv(HK,H.slice(-30))}
+if(D[RK]){const R=new Set(ld(RK,[])),n0=R.size;P(D[RK],[]).forEach(x=>R.add(x));nr=R.size-n0;sv(RK,[...R])}
+KEYS.slice(3).forEach(k=>{if(D[k]!=null&&localStorage.getItem(k)==null)try{localStorage.setItem(k,D[k])}catch(e){}});
+paint();msg(`Restored from the backup of ${new Date(j.at).toLocaleDateString()}: ${pl(nc,'flashcard')} updated, ${pl(nt,'test result')} and ${pl(nr,'revised mindmap')} added. Progress already in this browser was kept.`,1)};
+addEventListener('storage',paint);paint()})();
+"""
+
+
+def build_progress_page(maps, decks):
+    names = {c: n for c, n, _d, _s in SECTIONS}
+    names["OT"] = "Other"
+    secs = []
+    for code in [c for c, *_ in SECTIONS] + ["OT"]:
+        ms = []
+        for m in sorted((m for m in maps if m["sec"] == code), key=lambda m: m["title"].lower()):
+            cs = map_cards(m)
+            ms.append([m["pmc"], m["slug"], m["title"], len(cs)])
+        if ms:
+            secs.append([code, names[code], ms])
+    other = [[d[0], d[1], d[3]] for d in decks if d[0] in ("e:", "d:")]
+    js = (PROG_JS.replace("__SECS__", json.dumps(secs, ensure_ascii=False, separators=(",", ":")))
+          .replace("__OTHER__", json.dumps(other, ensure_ascii=False)).replace("__KEY__", FC_KEY).replace("__RV__", RV_KEY))
+    return head(f"My revision · {SITE_TITLE}", "Your FRCA revision progress across every syllabus section: flashcards learned, cards due, "
+                "practice-test scores and weak spots, with backup and restore.", "", "progress.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div class="intro"><h1>My revision</h1>
+<p>Your progress across the flashcards, practice tests and mindmaps you have marked as revised. It is all stored in this browser only, so <a href="#backup">save a backup</a> now and then, and use it to move your progress to another device.</p></div>
+<div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
+<ul class="ptiles" id="ptiles"></ul>
+<h2>By section</h2>
+<div class="ptwrap"><table class="ptab" id="ptab"><thead><tr><th scope="col">Section</th><th scope="col">Mindmaps revised</th><th scope="col">Flashcards learned</th><th scope="col">Exam questions right <small>(last attempt)</small></th><th scope="col"><span class="vh">Study</span></th></tr></thead><tbody></tbody></table></div>
+<div class="pcols"><section><h2>Weak spots</h2><div id="pweak"></div></section>
+<section class="thist"><h2>Recent tests</h2><div id="ptests"></div></section></div>
+<section class="pbk" id="backup"><h2>Back up and restore</h2>
+<p>Your progress lives only in this browser. Clearing browser data, or switching phone or computer, loses it. Download a backup file and restore it on any device: restoring merges with what is already there, so nothing is overwritten with older progress.</p>
+<div class="bact"><button type="button" class="fbtn pri" id="bexp">{DL_ICON} Download a backup</button>
+<label class="fbtn" for="bfile">Restore from a backup</label><input type="file" id="bfile" accept=".json,application/json" class="vh"></div>
+<p class="blast" id="blast"></p><p id="bmsg" class="bmsg" role="status" hidden></p></section></main>
 <footer class="site">{FOOTER}</footer><script>{js}</script>{THEME_JS}</body></html>"""
 
 
@@ -1620,11 +1711,11 @@ def build_flashcards_page(decks):
 </div></div>
 <main class="page wide"><div id="decks"><div class="intro"><h1>Flashcards</h1>
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
-<p><small>Progress is saved in this browser only: nothing is sent anywhere, and it will not follow you to another device. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
+<p><small>Progress is saved in this browser only: nothing is sent anywhere. See it all, and back it up to move it to another device, on <a href="progress.html">My revision</a>. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
 <div class="fopts"><fieldset class="fmode"><legend>Card type</legend><label><input type="radio" name="fmode" value="all" checked> All</label><label><input type="radio" name="fmode" value="quick"> Quick questions</label><label><input type="radio" name="fmode" value="viva"> Viva scenarios</label><label><input type="radio" name="fmode" value="sba"> Exam questions (SBA)</label></fieldset><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
-<p class="alt2">Want a mock paper? Try a <a href="questions.html">practice test</a>. Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
+<p class="alt2">Want a mock paper? Try a <a href="questions.html">practice test</a>. See your progress on <a href="progress.html">My revision</a>. Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
 <footer class="site">{FOOTER}</footer><script>{js}</script>{THEME_JS}</body></html>"""
 
 
@@ -1741,6 +1832,27 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .fskip{display:flex;justify-content:center;margin:.6rem 0 0}.fbtn.sk{background:none;border-style:dashed;font-weight:600;font-size:.92rem;padding:.45rem 1.1rem}
 .fbar #nmap{flex-basis:100%;text-align:right}@media (min-width:600px){.fbar #nmap{flex-basis:auto}}.fdone h2{font-family:var(--serif)}
 @media (max-width:600px){.fcard{padding:1.1rem 1.1rem 1.3rem}.fbtn{min-width:0;flex:1;padding:.7rem .6rem}}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ptiles{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.ptiles li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.15rem}
+.ptiles b{font-family:var(--serif);font-size:2rem;line-height:1.1}.ptiles b small{font-size:1rem;color:var(--muted)}
+.ptiles span{font-weight:600}.ptiles li>small{color:var(--muted);font-size:.85rem}.ptiles a{color:var(--accent);font-weight:600}
+.ptwrap{overflow-x:auto;margin:0 0 2rem;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.ptab{width:100%;border-collapse:collapse;font-size:.92rem}.ptab th,.ptab td{padding:.55rem .8rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+.ptab thead th{font-size:.8rem;color:var(--muted);font-weight:600}.ptab tbody th{font-weight:600}.ptab tr:last-child>*{border-bottom:0}
+.ptab td small{color:var(--muted);white-space:nowrap}.ptab td small b{color:var(--accent)}.ptab .psep td{padding:0;border-bottom:2px solid var(--line)}
+.pbar{display:block;width:100%;min-width:90px;height:6px;border-radius:9px;background:var(--track);overflow:hidden;margin:0 0 .25rem}.pbar i{display:block;height:100%;background:var(--teal)}
+.pact{white-space:nowrap;text-align:right!important}.pact a{display:inline-block;margin-left:.35rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink);text-decoration:none;transition:background-color .15s,color .15s,border-color .15s}
+.pact a:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}
+.pcols{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:0 0 2rem}
+.pweak{list-style:none;padding:0;margin:0}.pweak li{display:flex;align-items:center;gap:.8rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.pweak li div{flex:1;display:flex;flex-direction:column}.pweak li div a{color:var(--ink);font-weight:600}.pweak small{color:var(--muted)}
+.pweak .fbtn{min-width:0;padding:.35rem .9rem;font-size:.85rem;text-decoration:none}
+.pnone{color:var(--muted)}.pempty{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.5rem}
+.pbk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem}.pbk h2{margin-top:0}
+.bact{display:flex;gap:.6rem;flex-wrap:wrap}.bact .fbtn{flex-direction:row;gap:.4rem}.bact label.fbtn{cursor:pointer}
+.blast{color:var(--muted);font-size:.9rem;margin:.8rem 0 0}.bmsg{margin:.6rem 0 0;padding:.6rem .9rem;border-radius:8px}.bmsg.ok{background:color-mix(in srgb,var(--teal) 14%,transparent)}.bmsg.bad{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+@media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
 """
 
 
@@ -1774,7 +1886,7 @@ def build_pwa(n_maps):
     assets = [rel("assets", "cards", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "cards")))]
     assets += [rel("assets", "sba", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "sba")))]
     assets += [rel("diagrams", f) for f in sorted(os.listdir(os.path.join(OUT, "diagrams"))) if f.endswith(".png")]
-    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "offline.html", "manifest.webmanifest", "assets/style.css",
+    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "progress.html", "offline.html", "manifest.webmanifest", "assets/style.css",
             "assets/mindmap.js", "assets/logo.svg", "assets/search.json", "assets/icon-192.png"]
     hsh = hashlib.md5()
     for x in core[1:] + assets[:40]:
@@ -1797,6 +1909,8 @@ LANDING_TOOLS = [
      _ic("M7 3h13a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-2v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h2V4a1 1 0 0 1 1-1Zm1 5h9a1 1 0 0 1 1 1v5h1V5H8v3Zm-3 2v9h11v-9H5Z")),
     ("questions.html", "", "Practice test", "Timed exam-style SBA questions",
      _ic("M9 2h6v2h4a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4V2Zm-3 4v14h12V6h-3v2H9V6H6Zm4.2 10.6-2.6-2.6 1.4-1.4 1.2 1.2 3.8-3.8 1.4 1.4-5.2 5.2Z")),
+    ("progress.html", "", "My revision", "Your progress, weak spots and backup",
+     _ic("M4 20V11h3v9H4Zm6.5 0V4h3v16h-3ZM17 20v-6h3v6h-3Z")),
     ("exams.html", "", "Exam dates", "Upcoming Primary and Final FRCA sittings",
      _ic("M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 8H5v9h14v-9ZM5 6v2h14V6H5Zm2 6h4v4H7v-4Z")),
     ("links.html", "", "Useful websites", "Hand-picked anaesthesia resources",
@@ -1900,7 +2014,9 @@ def main():
     exam_html, exam_ics = build_exams_page()
     open(os.path.join(OUT, "exams.html"), "w").write(exam_html)
     write_ics({**conf_ics, **exam_ics})
-    open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(build_flashcard_data(maps)))
+    decks = build_flashcard_data(maps)
+    open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(decks))
+    open(os.path.join(OUT, "progress.html"), "w").write(build_progress_page(maps, decks))
     open(os.path.join(OUT, "questions.html"), "w").write(build_test_page(build_test_data(maps)))
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
