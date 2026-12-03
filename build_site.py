@@ -919,7 +919,7 @@ def build_diagrams_page():
 <footer class="site">{FOOTER}</footer><script>{ZIP_JS}</script><script>{DIAG_JS}</script>{THEME_JS}</body></html>"""
 
 
-LINK_ORDER = ["Colleges & official bodies", "National audits & reports", "Journals", "Exam prep & learning",
+LINK_ORDER = ["Colleges & official bodies", "Emergencies", "National audits & reports", "Journals", "Exam prep & learning",
               "FOAMed, blogs & podcasts", "Podcasts", "Specialist societies", "Regional & ultrasound", "Clinical tools & references",
               "Global health", "Wellbeing & careers"]
 LINKS_JS = r"""
