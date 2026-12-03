@@ -8,3 +8,6 @@ services:
       - path: /downloads/*
         name: Content-Disposition
         value: attachment
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache

@@ -13,7 +13,10 @@ else if(h.indexOf('mailto:')===0){const cd=a.closest('.card');gcEvent('report/'+
 else if(/doi\.org|npeu\.ox\.ac\.uk/.test(h))gcEvent('source/'+h.replace(/^https?:\/\//,'').slice(0,80),'Original source');
 else if(a.closest('.lk'))gcEvent('link/'+a.hostname.replace(/^www\./,''),'Useful link')
 else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</script>
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"></head>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></head>
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Mindmaps for the FRCA</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
