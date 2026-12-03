@@ -16,7 +16,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><script>(()=>{const K='frca-exam',P=["PRI", "PHY", "PH", "EQ", "ST"];const get=()=>{try{const v=localStorage.getItem(K);return v==='primary'||v==='final'?v:'mixed'}catch(e){return'mixed'}};const paint=()=>{const m=get();document.querySelectorAll('.exseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===m))};window.frcaExam={get,ok:c=>{const m=get();return m==='mixed'||!c||(m==='primary')===P.includes(c)},set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});document.addEventListener('DOMContentLoaded',paint)})()</script></head>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><script>(()=>{const K='frca-exam',P=["PRI", "PHY", "PH", "EQ", "ST"];const get=()=>{try{const v=localStorage.getItem(K);return v==='primary'||v==='final'?v:'mixed'}catch(e){return'mixed'}};const paint=()=>{const m=get();document.querySelectorAll('.exseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===m))};window.frcaExam={get,ok:c=>{const m=get();return m==='mixed'||!c||(m==='primary')===P.includes(c)},set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});document.addEventListener('DOMContentLoaded',paint);window.frcaSit={get:()=>{try{const v=JSON.parse(localStorage.getItem('frca-sitting')||'null');return v&&v.date?v:null}catch(e){return null}},set:v=>{try{v?localStorage.setItem('frca-sitting',JSON.stringify(v)):localStorage.removeItem('frca-sitting')}catch(e){}dispatchEvent(new Event('frca-sit'))},days:()=>{const v=frcaSit.get();if(!v)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(v.date+'T00:00:00')-t)/864e5)},plan:(unseen,d)=>{const pd=d>21?d-7:Math.max(1,d);return{pd,per:Math.ceil(Math.max(0,unseen)/pd)}},fmt:v=>new Date(v.date+'T00:00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})};addEventListener('storage',e=>{if(e.key==='frca-sitting')dispatchEvent(new Event('frca-sit'))})})()</script></head>
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Mindmaps for the FRCA</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
@@ -29,7 +29,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <label>Questions <select id="tnum"><option>10</option><option selected>20</option><option>30</option><option>50</option><option>100</option><option value="all">All available</option></select></label>
 <label><input type="radio" name="tmode" value="learn" checked> Show the answer after each question</label>
 <label><input type="radio" name="tmode" value="exam"> Exam style: mark at the end</label>
-<label><input type="checkbox" id="ttimer"> Timed (2 minutes per question)</label></fieldset>
+<label><input type="checkbox" id="ttimer"> Timed (2 minutes per question)</label><label><input type="checkbox" id="tconf" checked> Rate my confidence (sure, unsure or guess)</label></fieldset>
 <div class="tgo"><button type="button" class="fbtn pri" id="tgo">Start test</button><button type="button" class="fbtn" id="tmist" hidden title="Every exam question you got wrong last time, from any section">Test my mistakes</button><span id="tavail"></span></div></div>
 <div id="thist" class="thist"></div>
 <p class="alt2">Prefer spaced repetition? The same questions are in the <a href="flashcards.html">flashcards</a> under <b>Exam questions (SBA)</b>. Your scores by section are on <a href="progress.html">My revision</a>.</p></div>
@@ -59,55 +59,68 @@ function paintSetup(){const c=chosen(),n=SECS.filter(s=>c.includes(s[0])).reduce
 $('#tall').checked=c.length===SECS.length;$('#tall').indeterminate=c.length>0&&c.length<SECS.length;
 const mk=mistakes(),mb=$('#tmist');mb.hidden=!mk.length;mb.textContent=`Test my mistakes (${mk.length})`;
 $('#tavail').textContent=n?`${n.toLocaleString()} question${n===1?'':'s'} available`:'Pick at least one section';$('#tgo').disabled=!n;
-const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests <button type="button" class="flink" id="tclr">Clear history</button></h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':'';
+const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests <button type="button" class="flink" id="tclr">Clear history</button></h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct${r.sw?` · <em class="hsw">${r.sw} sure but wrong</em>`:''} · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':'';
 if($('#tclr'))$('#tclr').onclick=()=>{if(confirm('Clear your recent test results? Flashcard progress is not affected.')){try{localStorage.removeItem(HK)}catch(e){}paintSetup()}}}
 async function begin(list,lab){const md=$('[name=tmode]:checked').value,timed=$('#ttimer').checked;
 let pool=list;if(!pool){const c=chosen();pool=(await Promise.all(c.map(load))).flat();const want=$('#tnum').value;pool=shuf(pool.slice());if(want!=='all')pool=pool.slice(0,+want);
 var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=lab||T.label+' (retry)'}
 if(!pool.length)return;
-T={q:pool,a:Array(pool.length).fill(null),i:0,md,label,t0:Date.now(),end:timed?Date.now()+pool.length*120e3:0};
+const conf=$('#tconf').checked;try{localStorage.setItem('frca-test-conf',conf?'1':'0')}catch(e){}
+T={q:pool,a:Array(pool.length).fill(null),cf:Array(pool.length).fill(null),pend:null,conf,i:0,md,label,t0:Date.now(),end:timed?Date.now()+pool.length*120e3:0};
 if(!(history.state&&history.state.t))history.pushState({t:1},'');$('#tsetup').hidden=true;$('#trun').hidden=false;scrollTo(0,0);if(timed){clearInterval(tick);tick=setInterval(clock,1000)}show()}
 function clock(){if(!T||!T.end)return;const left=(T.end-Date.now())/1e3,el=$('#tclock');if(el){el.textContent=fmt(left);el.classList.toggle('low',left<60)}if(left<=0){clearInterval(tick);finish(true)}}
-function show(){const q=T.q[T.i],sel=T.a[T.i],lock=T.md==='learn'&&sel!==null;
+const CF={s:'Sure',u:'Unsure',g:'Guess'};
+function show(){const q=T.q[T.i],sel=T.a[T.i],lock=T.md==='learn'&&sel!==null,cur=sel!==null?sel:T.pend;
 $('#trun').innerHTML=`<div class="fbar"><button type="button" class="flink" id="tquit">← End test</button><b>Question ${T.i+1} of ${T.q.length}</b>${T.end?'<span id="tclock" class="tclock"></span>':`<span>${T.a.filter(x=>x!==null).length} answered</span>`}</div>
 <div class="tprog"><i style="width:${100*(T.i)/T.q.length}%"></i></div>
 <div class="fcard tq"><p class="ftag">${esc(SECS.find(s=>s[0]===q.sec)[1])} · ${esc(q.title)} · ${repA(q.id,q.title,q.slug,qtext(q))}${q.old?`<span class="old" title="Based on a ${q.old} review: check current guidelines">Older guidance · ${q.old}</span>`:''}</p>
 <p class="stem">${esc(q.stem)}</p><p class="lead">${esc(q.lead)}</p>
-<ol class="opts">${q.opts.map((o,j)=>`<li data-j="${j}" class="${lock?(j===q.ans?'right':j===sel?'wrong':'dim'):sel===j?'sel':''}" ${lock?'':'role="button" tabindex="0"'}>${esc(o)}</li>`).join('')}</ol>
+<ol class="opts">${q.opts.map((o,j)=>`<li data-j="${j}" class="${lock?(j===q.ans?'right':j===sel?'wrong':'dim'):cur===j?'sel':''}" ${lock?'':'role="button" tabindex="0"'}>${esc(o)}</li>`).join('')}</ol>
+${T.conf&&!lock&&cur!==null&&cur!==undefined?`<div class="tconf" role="group" aria-label="How sure are you?"><span>${T.md==='learn'?'How sure are you? Choose to see the answer:':'How sure are you?'}</span>${Object.entries(CF).map(([k,v],n)=>`<button type="button" data-c="${k}" class="c${k}" aria-pressed="${T.cf[T.i]===k}">${v} <kbd>${n+1}</kbd></button>`).join('')}</div>`:''}
+${lock&&T.cf[T.i]?`<p class="tcfl">You said: <b class="c${T.cf[T.i]}">${CF[T.cf[T.i]]}</b>${T.cf[T.i]==='s'&&sel!==q.ans?' – worth a close look at the explanation.':''}</p>`:''}
 ${lock?`<div class="fa"><p class="verdict ${sel===q.ans?'ok':'no'}">${sel===q.ans?'Correct':'Not quite: the answer is '+L[q.ans]}</p><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html${q.anc}" target="_blank" rel="noopener">${q.anc&&q.topic?`See “${esc(q.topic)}” on the mindmap`:'Open the mindmap'} ↗</a></p></div>`:''}</div>
 <div class="fctl">${T.md==='exam'?`<button type="button" class="fbtn" id="tprev" ${T.i?'':'disabled'}>← Previous</button>`:''}${T.i<T.q.length-1?`<button type="button" class="fbtn pri" id="tnext" ${T.md==='learn'&&!lock?'disabled':''}>Next →</button>`:''}${T.md==='exam'||T.i===T.q.length-1?`<button type="button" class="fbtn ${T.i===T.q.length-1?'pri':''}" id="tfin">Finish and mark</button>`:''}</div>
 ${T.md==='exam'?`<div class="tnav" aria-label="Jump to question">${T.q.map((_,j)=>`<button type="button" data-j="${j}" class="${j===T.i?'cur ':''}${T.a[j]!==null?'done':''}">${j+1}</button>`).join('')}</div>`:''}`;
 clock();$('#tquit').onclick=()=>{if(confirm('End this test now and mark the questions answered so far?'))finish()};
-document.querySelectorAll('.tq .opts li[role=button]').forEach(li=>li.onclick=()=>pick(+li.dataset.j));
+document.querySelectorAll('.tq .opts li[role=button]').forEach(li=>li.onclick=()=>pick(+li.dataset.j));document.querySelectorAll('.tconf button').forEach(b=>b.onclick=()=>rate(b.dataset.c));
 if($('#tnext'))$('#tnext').onclick=()=>go(1);if($('#tprev'))$('#tprev').onclick=()=>go(-1);if($('#tfin'))$('#tfin').onclick=()=>{const u=T.a.filter(x=>x===null).length;if(T.md==='exam'&&u&&!confirm(`${u} question${u===1?' is':'s are'} unanswered. Finish anyway?`))return;finish()};
-document.querySelectorAll('.tnav button').forEach(b=>b.onclick=()=>{T.i=+b.dataset.j;show()})}
-function pick(j){if(T.md==='learn'&&T.a[T.i]!==null)return;T.a[T.i]=j;show();if(T.md==='learn'){const f=$('.tq .fa');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
-function go(d){const j=T.i+d;if(j<0||j>=T.q.length)return;T.i=j;show();scrollTo(0,0)}
+document.querySelectorAll('.tnav button').forEach(b=>b.onclick=()=>{T.i=+b.dataset.j;T.pend=null;show()})}
+function rate(c){if(T.md==='learn'){if(T.pend===null||T.a[T.i]!==null)return;T.a[T.i]=T.pend;T.pend=null}else if(T.a[T.i]===null)return;T.cf[T.i]=c;show();if(T.md==='learn'){const f=$('.tq .fa');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+function pick(j){if(T.md==='learn'&&T.a[T.i]!==null)return;if(T.conf&&T.md==='learn'){T.pend=j;show();const c=$('.tconf');if(c)c.scrollIntoView({block:'nearest',behavior:'smooth'});return}T.a[T.i]=j;show();if(T.md==='learn'){const f=$('.tq .fa');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+function go(d){const j=T.i+d;if(j<0||j>=T.q.length)return;T.i=j;T.pend=null;show();scrollTo(0,0)}
 function finish(timeout){clearInterval(tick);T.fin=1;const S=ld(K,{}),t=today();let c=0;const by={};
 T.q.forEach((q,j)=>{const a=T.a[j];by[q.sec]=by[q.sec]||[0,0];if(a===null)return;by[q.sec][1]++;const b=(S[q.id]||[0])[0];
-if(a===q.ans){c++;by[q.sec][0]++;S[q.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]]}else S[q.id]=[0,t]});sv(K,S);
+if(a===q.ans){c++;by[q.sec][0]++;S[q.id]=T.cf[j]==='g'?[Math.max(b,1),t+1]:[b+1,t+IV[Math.min(b+1,IV.length-1)]]}else S[q.id]=[0,t]});sv(K,S);
+const CS={s:[0,0],u:[0,0],g:[0,0]};T.q.forEach((q,j)=>{const f=T.cf[j];if(f&&T.a[j]!==null){CS[f][1]++;if(T.a[j]===q.ans)CS[f][0]++}});const sw=CS.s[1]-CS.s[0],lg=CS.g[0];
+const swq=T.q.filter((q,j)=>T.cf[j]==='s'&&T.a[j]!==null&&T.a[j]!==q.ans);
 const n=T.q.length,done=T.a.filter(x=>x!==null).length,p=n?Math.round(100*c/n):0,secs=(Date.now()-T.t0)/1e3;
-const h=ld(HK,[]);h.push({d:Date.now(),n,c,p,s:T.label.slice(0,80)});sv(HK,h.slice(-30));
+const h=ld(HK,[]);h.push(Object.assign({d:Date.now(),n,c,p,s:T.label.slice(0,80)},T.conf?{sw}:{}));sv(HK,h.slice(-30));
 const wrong=T.q.filter((q,j)=>T.a[j]!==q.ans);
 $('#trun').innerHTML=`<div class="tres"><h1>${p}%</h1><p class="tsum">${timeout?'Time is up. ':''}${c} of ${n} correct${done<n?` (${n-done} unanswered)`:''} · ${fmt(secs)} taken</p>
 <table class="tbl"><thead><tr><th>Section</th><th>Correct</th><th>Score</th></tr></thead><tbody>${Object.entries(by).map(([k,v])=>{const tot=T.q.filter(q=>q.sec===k).length;return`<tr><td>${esc(SECS.find(s=>s[0]===k)[1])}</td><td>${v[0]}/${tot}</td><td>${Math.round(100*v[0]/tot)}%</td></tr>`}).join('')}</tbody></table>
-<div class="fctl">${wrong.length?`<button type="button" class="fbtn pri" id="tretry">Retry the ${wrong.length} I got wrong</button>`:''}<button type="button" class="fbtn" id="tnew">New test</button></div>
+${T.conf&&(CS.s[1]+CS.u[1]+CS.g[1])?`<div class="tcal"><h2>How well you judged yourself</h2>${sw?`<p class="tsw"><b>${sw} answer${sw===1?'':'s'} you were sure about ${sw===1?'was':'were'} wrong.</b> These are the dangerous gaps: a confident wrong answer is the hardest kind to fix, so read those explanations carefully.</p>`:CS.s[1]?'<p class="tsw ok">Every answer you were sure about was right.</p>':''}
+<table class="tbl"><thead><tr><th>You said</th><th>Answered</th><th>Right</th></tr></thead><tbody>${Object.entries(CF).filter(([k])=>CS[k][1]).map(([k,v])=>`<tr><td><b class="c${k}">${v}</b></td><td>${CS[k][1]}</td><td>${CS[k][0]} (${Math.round(100*CS[k][0]/CS[k][1])}%)</td></tr>`).join('')}</tbody></table>
+${lg?`<p class="tnote">${lg} lucky guess${lg===1?'':'es'} came out right: ${lg===1?'it':'they'} will come back tomorrow rather than being treated as known.</p>`:''}</div>`:''}
+<div class="fctl">${sw?`<button type="button" class="fbtn pri" id="tretrys">Retry the ${sw} I was sure about</button>`:''}${wrong.length?`<button type="button" class="fbtn ${sw?'':'pri'}" id="tretry">Retry the ${wrong.length} I got wrong</button>`:''}<button type="button" class="fbtn" id="tnew">New test</button></div>
 <p class="tnote">Your answers have been added to your <a href="flashcards.html">flashcard</a> progress: questions you missed will come up again there.</p>
-<div class="trev"><h2>Review <label><input type="checkbox" id="twonly"> Only show questions I got wrong</label></h2>${T.q.map((q,j)=>{const a=T.a[j],ok=a===q.ans;return`<details class="ri ${ok?'ok':'no'}"><summary><b>${j+1}.</b> ${ok?'✓':a===null?'–':'✗'} ${esc(q.lead)} <small>${esc(q.title)}</small></summary>
+<div class="trev"><h2>Review <label><input type="checkbox" id="twonly"> Only show questions I got wrong</label>${sw?'<label><input type="checkbox" id="tswonly"> Only sure but wrong</label>':''}</h2>${T.q.map((q,j)=>{const a=T.a[j],ok=a===q.ans,f=T.cf[j];return`<details class="ri ${ok?'ok':'no'}${f==='s'&&a!==null&&!ok?' sw':''}"><summary><b>${j+1}.</b> ${ok?'✓':a===null?'–':'✗'} ${esc(q.lead)}${f?` <span class="tcb c${f}">${CF[f]}</span>`:''} <small>${esc(q.title)}</small></summary>
 <p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html${q.anc}" target="_blank" rel="noopener">${q.anc&&q.topic?`See “${esc(q.topic)}” on the mindmap`:'Open the mindmap'} ↗</a> · ${repA(q.id,q.title,q.slug,qtext(q))}</p></details>`}).join('')}</div></div>`;
 scrollTo(0,0);$('#tnew').onclick=reset;if($('#tretry'))$('#tretry').onclick=()=>begin(wrong);
-$('#twonly').onchange=e=>document.querySelectorAll('.ri.ok').forEach(d=>d.hidden=e.target.checked)}
+const rf=()=>{const w=$('#twonly').checked,s2=$('#tswonly')&&$('#tswonly').checked;document.querySelectorAll('.ri').forEach(d=>d.hidden=(w&&d.classList.contains('ok'))||(s2&&!d.classList.contains('sw')))};
+$('#twonly').onchange=rf;if($('#tswonly'))$('#tswonly').onchange=rf;if($('#tretrys'))$('#tretrys').onclick=()=>begin(swq)}
 function reset(){if(history.state&&history.state.t){history.back();return}closeTest()}
 addEventListener('popstate',()=>{if($('#trun').hidden)return;if(T&&!T.fin&&T.a.some(x=>x!==null)&&!confirm('Leave this test? Your answers so far will not be marked.')){history.pushState({t:1},'');return}closeTest()});
 function closeTest(){T=null;clearInterval(tick);$('#trun').hidden=true;$('#tsetup').hidden=false;paintSetup();scrollTo(0,0)}
 addEventListener('keydown',ev=>{if(!T||$('#trun').hidden||ev.target.matches('input,select,textarea')||!$('.tq'))return;const k=ev.key.toLowerCase();
 if(k.length===1&&'abcde'.includes(k)){ev.preventDefault();pick('abcde'.indexOf(k))}
+else if(T.conf&&'123'.includes(k)&&k&&$('.tconf')){ev.preventDefault();rate('sug'['123'.indexOf(k)])}
 else if(ev.key==='Enter'&&ev.target.matches('.opts li[role=button]')){ev.preventDefault();ev.target.click()}
 else if((ev.key==='ArrowRight'||ev.key==='Enter'||k==='n')&&$('#tnext')&&!$('#tnext').disabled){ev.preventDefault();go(1)}
 else if(ev.key==='ArrowLeft'&&T.md==='exam'){ev.preventDefault();go(-1)}});
 $('#tall').onchange=e=>{document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=e.target.checked);paintSetup()};
 document.querySelectorAll('[name=tsec]').forEach(x=>x.onchange=paintSetup);
 {const qs=new URLSearchParams(location.search).get('sec');if(qs&&SECS.some(x=>x[0]===qs))document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=x.value===qs);else if(frcaExam.get()!=='mixed')document.querySelectorAll('[name=tsec]').forEach(x=>{x.checked=frcaExam.ok(x.value)})}
+try{if(localStorage.getItem('frca-test-conf')==='0')$('#tconf').checked=false}catch(e){}
 $('#tmist').onclick=beginMistakes;$('#tgo').onclick=()=>begin();paintSetup();{const u=new URLSearchParams(location.search);if(u.get('mistakes'))beginMistakes();else if(u.get('q'))beginSearch(u.get('q'))}})();
 </script><script>(()=>{const b=document.querySelector('.theme'),r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
 const cur=()=>r.dataset.theme||(mq.matches?'dark':'light');const lab=()=>b.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode');
