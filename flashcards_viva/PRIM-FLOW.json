@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old trauma patient needs rapid fluid resuscitation. You have a choice of a long 18G central venous catheter or a short 14G peripheral cannula. Separately, a patient with upper airway obstruction from a tumour is stridulous and the ENT surgeon asks about heliox.",
+    "questions": [
+      "Describe laminar flow and the Hagen–Poiseuille equation.",
+      "Which cannula would you choose and why?",
+      "Describe turbulent flow and the Reynolds number.",
+      "Explain why heliox may help in upper airway obstruction."
+    ],
+    "answer": [
+      {"h": "1. Laminar flow", "points": [
+        "**Smooth, parallel layers, fastest in the centre.**",
+        "**Hagen–Poiseuille: Q = πPr⁴ / 8ηl**, so flow depends on **viscosity** and the **fourth power of the radius**.",
+        "**Halving the radius cuts flow 16-fold.**"
+      ]},
+      {"h": "2. Cannula choice", "points": [
+        "**Short, wide cannulas flow fastest**: flow rises with r⁴ and falls with length.",
+        "So the **short 14G peripheral cannula** is better than the long CVC.",
+        "**Blood viscosity rises with haematocrit and cold**, further reducing flow."
+      ]},
+      {"h": "3. Turbulent flow", "points": [
+        "Turbulent flow has **eddies and is irregular**; flow is **proportional to √P** and depends on **density**.",
+        "It occurs at **high flow, constrictions, bends and rough surfaces**.",
+        "**Reynolds number Re = ρvd / η**: **< 2000 laminar, > 4000 turbulent** (≈ 2000 commonly used as the switch).",
+        "The **critical flow** is the flow above which laminar becomes turbulent."
+      ]},
+      {"h": "4. Heliox", "points": [
+        "Flow through the narrowed airway is **turbulent, so depends on density**.",
+        "**Heliox's low density lowers Re and the resistance to turbulent flow**, reducing work of breathing.",
+        "**Heliox helps in upper airway obstruction.**"
+      ]}
+    ],
+    "followup": "Why does airway resistance rise so steeply with small tracheal tubes?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a bank of rotameters on an anaesthetic machine and a Venturi oxygen mask, and asks you to explain the physics behind each.",
+    "questions": [
+      "Describe how a rotameter works.",
+      "Why does the physics of flow change along the length of the tube?",
+      "What are the sources of error, and where should the O₂ rotameter be?",
+      "Explain the Bernoulli principle and its application in the Venturi mask."
+    ],
+    "answer": [
+      {"h": "1. Rotameter", "points": [
+        "A **tapered tube with a bobbin**: a **variable orifice at constant pressure**.",
+        "As flow increases the bobbin rises into the wider part of the tube, enlarging the orifice."
+      ]},
+      {"h": "2. Flow regimes", "points": [
+        "At **low flow** the gap is tube-like and flow is **laminar, so viscosity matters**.",
+        "At **high flow** the gap behaves as an **orifice: turbulent, so density matters**.",
+        "This is why **rotameters are calibrated for one gas**."
+      ]},
+      {"h": "3. Errors and safety", "points": [
+        "Errors: **static, dirt, tube not vertical, wrong gas**.",
+        "The **O₂ rotameter is placed last (downstream) in the bank**."
+      ]},
+      {"h": "4. Bernoulli and Venturi", "points": [
+        "**At a constriction speed rises and pressure falls.**",
+        "The low pressure **entrains air**, which is the basis of **fixed-performance (Venturi) O₂ masks**: a **fixed FiO₂ with high total flow**.",
+        "**Nebulisers and suction** use the same principle; the **Coanda effect** describes flow attaching to a curved surface."
+      ]}
+    ],
+    "followup": "How does a pneumotachograph measure flow, and why does a Wright respirometer misread at extremes?"
+  }
+]

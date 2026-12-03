@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is admitted with an inferior myocardial infarction. His ECG shows ST elevation in II, III and aVF and his heart rate has fallen to 38 bpm with complete heart block. The cardiologist mentions he is 'right dominant'.",
+    "questions": [
+      "Describe the origin and territories of the coronary arteries.",
+      "Where are the SA and AV nodes, and how is the impulse conducted through the heart?",
+      "Why does an inferior MI often cause heart block?",
+      "He later becomes hypotensive and echo shows a pericardial collection compressing the heart. What has happened, and describe the pericardium."
+    ],
+    "answer": [
+      {"h": "1. Coronary arteries", "points": [
+        "Both coronary arteries **arise from the aortic sinuses just above the aortic valve**.",
+        "The **LAD** supplies the anterior LV and the septum; the **circumflex** supplies the lateral LV.",
+        "The **RCA** supplies the RV, the **inferior LV**, and usually the **SA and AV nodes**."
+      ]},
+      {"h": "2. Conduction system", "points": [
+        "The **SA node** lies at the **junction of the SVC and the right atrium**.",
+        "The **AV node** lies in the **interatrial septum near the coronary sinus**.",
+        "From the AV node the impulse passes down the **bundle of His → left and right bundle branches → Purkinje fibres**."
+      ]},
+      {"h": "3. Why heart block", "points": [
+        "The inferior LV is supplied by the **RCA**, so ST elevation in the inferior leads points to RCA occlusion.",
+        "Because the **RCA usually supplies the AV node**, an inferior MI often involves the AV node and can cause heart block.",
+        "This is a classic link between anatomy and the ECG that examiners expect you to make."
+      ]},
+      {"h": "4. Pericardium and tamponade", "points": [
+        "The pericardium has a **fibrous layer** and a **serous layer** with parietal and visceral parts.",
+        "A pericardial collection compressing the heart is **tamponade**, recognised clinically by **Beck's triad**.",
+        "The heart lies in the **middle mediastinum**, within the pericardium."
+      ]}
+    ],
+    "followup": "Which valve has only two cusps, and which vessels drain into the right atrium?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to insert a chest drain in a patient with a pneumothorax, and later a left internal jugular central line. The examiner asks you to describe the relevant thoracic anatomy.",
+    "questions": [
+      "Describe the structure of an intercostal space and explain where you insert the needle.",
+      "What are the divisions of the mediastinum and their contents?",
+      "Describe the branches of the aortic arch and the formation of the brachiocephalic veins.",
+      "Describe the nerve supply and openings of the diaphragm, and the extent of the pleura."
+    ],
+    "answer": [
+      {"h": "1. Intercostal space", "points": [
+        "There are three muscle layers: **external, internal and innermost intercostals**.",
+        "The **neurovascular bundle runs in the groove under each rib**, in the order **vein, artery, nerve (VAN)** from above down.",
+        "Needles are therefore inserted **just above the rib below**, to avoid the bundle.",
+        "Chest drains are inserted in the **safe triangle**."
+      ]},
+      {"h": "2. Mediastinum", "points": [
+        "The **superior mediastinum** lies above **T4/5** and contains the great vessels, trachea, oesophagus and thymus.",
+        "Below this are the **anterior**, **middle** (containing the heart) and **posterior** mediastinum.",
+        "The posterior mediastinum contains the **descending aorta, oesophagus and thoracic duct**."
+      ]},
+      {"h": "3. Great vessels", "points": [
+        "The aortic arch gives off the **brachiocephalic, left common carotid and left subclavian** arteries.",
+        "The **internal jugular joins the subclavian** to form the brachiocephalic vein on each side.",
+        "The **left brachiocephalic vein crosses anterior to the arch**.",
+        "The **thoracic duct enters at the left subclavian–internal jugular junction**, which is relevant to left-sided neck lines."
+      ]},
+      {"h": "4. Diaphragm and pleura", "points": [
+        "The diaphragm is supplied by the **phrenic nerve, C3–5**: 'C3, 4, 5 keeps the diaphragm alive'.",
+        "Its openings are the **IVC at T8, oesophagus at T10 and aorta at T12**.",
+        "The right lung has **3 lobes**, the left **2** (with the lingula).",
+        "The pleura **extends below the costal margin posteriorly to T12**, so it can be breached by procedures low in the back."
+      ]}
+    ],
+    "followup": "Which valve has three cusps on the right side of the heart, and how much thicker is the LV wall than the RV wall?"
+  }
+]

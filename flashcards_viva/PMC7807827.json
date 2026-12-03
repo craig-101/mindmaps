@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-month-old, 6 kg infant with unrepaired tetralogy of Fallot is listed for an urgent non-cardiac procedure. Resting SpO₂ is 78%. Her parents report occasional blue episodes when she cries. She takes propranolol.",
+    "questions": [
+      "Describe the anatomy and what determines the degree of cyanosis.",
+      "How do you recognise ToF, and is her saturation acceptable?",
+      "How will you plan her anaesthetic?",
+      "What interventions and definitive treatment are available?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy and shunt", "points": [
+        "Four features: **large non-restrictive VSD, RVOT obstruction, overriding aorta and RV hypertrophy**.",
+        "**The degree of RVOT obstruction determines cyanosis**; obstruction is subvalvular (infundibular) in 50%, and this is **dynamic**.",
+        "**Infundibular spasm, low SVR and high PVR all increase the right-to-left shunt.**",
+        "RVH causes diastolic dysfunction, so **avoid tachycardia**."
+      ]},
+      {"h": "2. Recognition", "points": [
+        "Most are **diagnosed antenatally**; it accounts for 7–10% of congenital heart disease, and 15% are syndromic (Down, DiGeorge, Alagille, VACTERL).",
+        "Cyanosis **without distress and no response to oxygen**; CXR boot-shaped heart, ECG right axis deviation and RVH.",
+        "**SpO₂ 75–80% may be normal**, but **SpO₂ below 80% should raise questions**.",
+        "**Anaemic children may not look cyanosed.**"
+      ]},
+      {"h": "3. Anaesthetic plan", "points": [
+        "Do it **in, or liaise with, a cardiac centre**.",
+        "**Avoid low SVR, high PVR and stress**, all of which provoke spells.",
+        "**Ketamine and rocuronium induction** maintains SVR.",
+        "Have **phenylephrine** ready to raise SVR and **avoid air bubbles in IV lines** because of the right-to-left shunt."
+      ]},
+      {"h": "4. Interventions", "points": [
+        "**Prostaglandin if duct dependent**; **propranolol if spells are frequent**.",
+        "Palliation: **PDA or RVOT stent, or modified BT shunt**.",
+        "**Full repair on bypass before 6 months.**"
+      ]}
+    ],
+    "followup": "Why does a fall in SVR worsen cyanosis in tetralogy of Fallot?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "At gas induction the same infant becomes agitated, then deeply cyanosed with SpO₂ falling to 50%.",
+    "questions": [
+      "What is happening and what triggers it?",
+      "How will you treat it?",
+      "What if it does not respond?",
+      "What late problems occur after ToF repair?"
+    ],
+    "answer": [
+      {"h": "1. Cyanotic spell", "points": [
+        "This is a **hypercyanotic spell**: infundibular spasm reduces pulmonary blood flow and increases right-to-left shunting.",
+        "Triggers: **pain, anxiety, crying, feeding**, hot baths and vasodilators.",
+        "Also **hypoxia, hypercarbia, acidosis**, **induction** and sympathomimetics."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "**Calm the child**; knee-to-chest position.",
+        "**High-flow oxygen**, with morphine, fentanyl or ketamine.",
+        "**Fluid bolus.**",
+        "**Raise SVR with phenylephrine or noradrenaline** to reverse the shunt."
+      ]},
+      {"h": "3. Refractory spell", "points": [
+        "**Avoid β-agonists** unless there is collapse: the problem is dynamic infundibular spasm, which experts may instead treat with a β-blocker.",
+        "**Intubate, ventilate and paralyse**, and lower PaCO₂ to reduce PVR.",
+        "**Esmolol** for spasm in expert hands.",
+        "**Urgent shunt or repair** may be required."
+      ]},
+      {"h": "4. After repair", "points": [
+        "Early: **junctional ectopic tachycardia**, residual VSD or RVOT obstruction, restrictive RV and pleural effusions.",
+        "Late: **pulmonary regurgitation and RV dilatation**, leading to right heart failure.",
+        "**Wide QRS indicates arrhythmia and sudden death risk**, so check QRS width before surgery in repaired ToF."
+      ]}
+    ],
+    "followup": "Why are β-agonists avoided in a cyanotic spell?"
+  }
+]

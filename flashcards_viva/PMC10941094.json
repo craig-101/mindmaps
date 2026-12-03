@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 8-month-old, 8 kg infant has a 2-week history of irritability and vomiting. His head circumference has crossed two centiles, the anterior fontanelle is tense, and he has a downward gaze ('setting sun' sign). MRI shows a posterior fossa tumour with hydrocephalus.",
+    "questions": [
+      "How do intracranial dynamics differ in infants, and what are the signs of raised ICP?",
+      "How do cerebral blood flow, metabolism and autoregulation differ from adults?",
+      "How would you induce and maintain anaesthesia?",
+      "What monitoring would you use?"
+    ],
+    "answer": [
+      {"h": "1. Intracranial dynamics and signs", "points": [
+        "Contents are **brain 80%, CSF 10%, blood 10%**; normal ICP <15 mmHg (neonates 2–6 mmHg).",
+        "The posterior fontanelle closes at 2–3 months and the anterior at 12–18 months, so **infants present with rising head circumference**; **ICP can still rise suddenly with an open fontanelle**.",
+        "Infant signs: **tense fontanelle, split sutures, irritability**; also III/VI palsies and the setting sun sign. **Absent papilloedema does not mean normal ICP**.",
+        "**CPP = MAP − ICP** (or CVP if higher); **Cushing's triad heralds herniation**."
+      ]},
+      {"h": "2. CBF, metabolism, autoregulation", "points": [
+        "**CMRO₂ is 5.2 ml/100 g/min in children versus 3.5 in adults**; neonates are 2.3 and tolerate hypoxaemia better.",
+        "CBF: neonate 40, **3–12 years 100**, adult 50 ml/100 g/min.",
+        "**Lower limit of autoregulation is a MAP of ~50–60 mmHg**, lower in neonates; it is immature in preterms (IVH risk).",
+        "**Hypercapnia, hypoxia and hypoglycaemia dilate cerebral vessels**; hyperventilate only for acute ICP crises."
+      ]},
+      {"h": "3. Induction and maintenance", "points": [
+        "**Calm induction**, avoiding crying, hypoxia and hypercapnia.",
+        "If RSI is needed (vomiting): **rocuronium 1.2 mg/kg**.",
+        "**Avoid N₂O** (raises CBV and risks pneumocephalus); sevoflurane <1 MAC is least vasoactive.",
+        "**TIVA is preferred**: stable CPP, lower ICP and better IONM; remifentanil 0.1–0.5 µg/kg/min."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**Arterial line ± CVC** for major craniotomy; a **femoral line** keeps jugular drainage clear.",
+        "**Urinary catheter** for long cases, diabetes insipidus and osmotherapy.",
+        "**Normothermia** to avoid coagulopathy and infection.",
+        "**Glucose monitoring**, since both hypo- and hyperglycaemia worsen brain injury; check ionised Ca and K during major transfusion."
+      ]}
+    ],
+    "followup": "During surgery his ICP rises acutely. What are your options?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old, 20 kg girl is undergoing prone posterior fossa craniotomy in pins. Midway through, the ETCO₂ suddenly falls from 4.8 to 2.5 kPa, BP drops to 60/35 mmHg and she develops an arrhythmia.",
+    "questions": [
+      "What is the likely diagnosis and why are children at risk?",
+      "How would you manage it?",
+      "What positioning hazards apply to prone neurosurgery?",
+      "How will you manage blood loss and postoperative analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Venous air embolism", "points": [
+        "Sudden **↓ETCO₂, hypotension and arrhythmia** suggest venous air embolism.",
+        "Children are at risk because the **head is above the heart, the head is large**, and **veins are non-collapsible**.",
+        "**Paradoxical embolism** can occur via a PFO, ASD or VSD; ask about cardiac shunts preoperatively."
+      ]},
+      {"h": "2. Management", "points": [
+        "**Head down** and ask the surgeon to **flood the field**.",
+        "**FiO₂ 1.0**.",
+        "Support with **fluids, vasopressors and adrenaline**."
+      ]},
+      {"h": "3. Positioning", "points": [
+        "Prone: **free abdomen and no pressure on the eyes**, because **retinal artery thrombosis causes blindness**.",
+        "**Neck flexion** can cause **macroglossia and airway swelling**.",
+        "**Pins risk skull fracture**; give an opioid bolus for the hypertensive response.",
+        "**Secure the tube**: there is no airway access during surgery."
+      ]},
+      {"h": "4. Blood, fluids and after", "points": [
+        "**Isotonic maintenance** (Hartmann's, Plasma-Lyte); cross-match for craniotomy and check clotting if on anticonvulsants.",
+        "**TXA 10 mg/kg then 5 mg/kg/h**.",
+        "**Mannitol 0.25–1 g/kg or 3% saline 3 ml/kg** for raised ICP.",
+        "**HDU** afterwards with **paracetamol and oral morphine**, and **PCA after spine or posterior fossa surgery**."
+      ]}
+    ],
+    "followup": "How would you adapt your anaesthetic to allow intraoperative neuromonitoring (SSEP, MEP)?"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A study of 100 patients after day-case surgery reports postoperative pain scores (0–10), ASA grade, weight and length of hospital stay. Length of stay has a mean of 4.2 days and a median of 2 days.",
+    "questions": [
+      "Classify each of these variables by data type.",
+      "What do the mean and median of length of stay tell you about its distribution?",
+      "How should each variable be summarised and displayed?",
+      "Why is a pain score not treated as continuous data?"
+    ],
+    "answer": [
+      {"h": "1. Data types", "points": [
+        "**Qualitative (categorical)** data may be **nominal** (blood group) or **ordinal** (ASA grade, pain score).",
+        "**Quantitative (numerical)** data may be **discrete** (number of children) or **continuous** (weight).",
+        "Numerical data can be **interval or ratio**; ratio data have a **true zero** (Kelvin, weight)."
+      ]},
+      {"h": "2. Skew", "points": [
+        "With **positive skew the tail is to the right and mean > median**, as typically seen with hospital stay.",
+        "The **mean is pulled towards the tail** because it is **sensitive to outliers**; the **median is robust to skew**.",
+        "A **log transformation may normalise** skewed data."
+      ]},
+      {"h": "3. Summary and display", "points": [
+        "**Normal data: mean and SD; skewed data: median and IQR.**",
+        "**Use median and IQR for ordinal data** such as pain scores; the **mode** suits nominal data.",
+        "Graphs: **histograms, box-and-whisker plots and scatter plots**."
+      ]},
+      {"h": "4. Pain scores", "points": [
+        "**Pain scores are ordinal, not continuous**: they are ranked categories, like ASA grade.",
+        "So the median and IQR, not mean and SD, should be reported."
+      ]}
+    ],
+    "followup": "Sketch a negatively skewed distribution and mark the mean and median."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A sample of 100 adults has a mean systolic blood pressure of 130 mmHg with a standard deviation of 10 mmHg. Blood pressure is approximately normally distributed.",
+    "questions": [
+      "Describe the properties of the normal distribution.",
+      "What proportion of this sample lies between 110 and 150 mmHg?",
+      "Calculate the standard error of the mean and the 95% confidence interval.",
+      "Explain the difference between SD and SEM, and what affects the width of the CI."
+    ],
+    "answer": [
+      {"h": "1. Normal distribution", "points": [
+        "It is **symmetrical, with mean = median = mode**.",
+        "**±1 SD contains ≈ 68%, ±1.96 SD ≈ 95% and ±2.58 SD ≈ 99%** of values.",
+        "**Many biological variables are approximately normal.**"
+      ]},
+      {"h": "2. Proportion", "points": [
+        "110–150 mmHg is **mean ± 2 SD**, which is roughly ±1.96 SD, so ≈ **95%** of the sample lies in this range."
+      ]},
+      {"h": "3. SEM and CI", "points": [
+        "**SEM = SD / √n** = 10 / √100 = **1 mmHg**.",
+        "**95% CI = mean ± 1.96 × SEM** = 130 ± 1.96, i.e. ≈ **128–132 mmHg**.",
+        "The CI is the **range likely to contain the true population value**."
+      ]},
+      {"h": "4. SD vs SEM", "points": [
+        "**SD describes the spread** of the data: it is the square root of the variance, Σ(x − mean)² / (n − 1).",
+        "**SEM describes the precision of the mean** as an estimate of the population mean.",
+        "Because SEM = SD/√n, the **CI narrows with larger samples**."
+      ]}
+    ],
+    "followup": "Which distributions would you use for yes/no outcomes and for counts of rare events?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with COPD is in recovery after an open hernia repair. He received morphine and a sevoflurane anaesthetic. He is drowsy with a respiratory rate of 7/min; SpO₂ is 86% on air and PaCO₂ is 8.5 kPa.",
+    "questions": [
+      "How do opioids affect the control of breathing?",
+      "Why is residual volatile a particular problem in recovery?",
+      "Why might giving him oxygen need care?",
+      "Is there a drug that stimulates breathing, and how does it work?"
+    ],
+    "answer": [
+      {"h": "1. Opioids", "points": [
+        "Opioids **reduce rate more than tidal volume**, matching his slow respiratory rate.",
+        "They **shift the CO₂ response curve to the right and flatten it**, so a higher PaCO₂ is needed to drive the same ventilation.",
+        "Normally ventilation rises linearly by about **15–20 L/min per kPa** rise in PaCO₂; that response is blunted here."
+      ]},
+      {"h": "2. Residual volatile", "points": [
+        "The only hypoxic drive comes from the **carotid bodies**, and it is **abolished by low-dose volatiles (≈ 0.1 MAC)**.",
+        "So **residual volatile in recovery blunts the response to hypoxia**, and he may not increase ventilation despite an SpO₂ of 86%.",
+        "Volatiles also **raise rate, lower tidal volume and depress the CO₂ response**."
+      ]},
+      {"h": "3. COPD and oxygen", "points": [
+        "**COPD retainers rely more on the hypoxic drive**.",
+        "His central drive is already reduced by opioid, and **sleep further reduces responses**.",
+        "Oxygen therefore needs titrating while you address the cause of hypoventilation."
+      ]},
+      {"h": "4. Respiratory stimulant", "points": [
+        "**Doxapram stimulates the carotid bodies**.",
+        "Benzodiazepines and propofol **depress both** CO₂ and hypoxic responses, so avoid adding sedatives."
+      ]}
+    ],
+    "followup": "Why would a patient who has had bilateral carotid endarterectomy be at risk in this situation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a graph of minute ventilation against PaCO₂, then a second graph of ventilation against PaO₂, and to explain the receptors that produce each response.",
+    "questions": [
+      "Where are the respiratory centres and what does each do?",
+      "Describe the central chemoreceptors.",
+      "Describe the peripheral chemoreceptors and the hypoxic response.",
+      "How do hypoxia and hypercapnia interact on the CO₂ response curve?"
+    ],
+    "answer": [
+      {"h": "1. Respiratory centres", "points": [
+        "**Medulla**: dorsal group (inspiration), ventral group (active expiration); the **pre-Bötzinger complex sets the rhythm**.",
+        "**Pons**: the **pneumotaxic centre limits inspiration** and the **apneustic centre prolongs it**.",
+        "**Cortex**: voluntary override, for example breath-holding and speech."
+      ]},
+      {"h": "2. Central chemoreceptors", "points": [
+        "On the **ventral surface of the medulla**.",
+        "They respond to **H⁺ in CSF**: CO₂ crosses the blood–brain barrier but HCO₃⁻ does not, so they effectively sense PaCO₂.",
+        "They provide about **80% of the CO₂ response**.",
+        "They **adapt over 24–48 h** as CSF HCO₃⁻ is corrected."
+      ]},
+      {"h": "3. Peripheral chemoreceptors", "points": [
+        "**Carotid bodies (glossopharyngeal nerve)** are more important than aortic bodies (vagus).",
+        "They have a **very high flow per gram of tissue**, so they sense **PaO₂, not O₂ content**.",
+        "They respond to low PaO₂, raised PaCO₂ and raised H⁺, and are the **only route for the hypoxic drive**, with a fast response.",
+        "The hypoxic response is **hyperbolic: flat until PaO₂ falls below ≈ 8 kPa**, then rises sharply; **hypoxic ventilatory decline** follows after a few minutes."
+      ]},
+      {"h": "4. Interaction", "points": [
+        "Ventilation rises linearly with PaCO₂ at about **15–20 L/min per kPa**.",
+        "**Hypoxia steepens the slope**: the two stimuli act **synergistically**.",
+        "Below the **apnoeic threshold** PaCO₂, breathing stops."
+      ]}
+    ],
+    "followup": "What are J receptors and the Hering–Breuer reflex, and in whom is the latter strong?"
+  }
+]

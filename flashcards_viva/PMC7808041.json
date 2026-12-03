@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old, 16 kg boy with autism and severe anxiety is listed for an MRI scan and dental extractions. At a previous visit separation from his parents was very difficult. You consider dexmedetomidine.",
+    "questions": [
+      "Describe the pharmacology of dexmedetomidine.",
+      "Is it licensed for this use?",
+      "How would you use it as a premedication, and why?",
+      "How could it be used for MRI sedation?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacology", "points": [
+        "A **highly selective α2-agonist acting at the locus coeruleus**, giving sleep-like, rousable sedation and anxiolysis.",
+        "It is **sympatholytic, anaesthetic- and opioid-sparing**, with **no significant respiratory depression**.",
+        "Lipophilic, with a high volume of distribution and protein binding; cleared by **hepatic glucuronidation and CYP2A6**, t½ about 2 h.",
+        "**Neonatal clearance is 42% of adult**, reaching 84% by 1 year, so kinetics change markedly with age."
+      ]},
+      {"h": "2. Licensing", "points": [
+        "FDA licence: adult ICU sedation (≤24 h) and procedural sedation; EU 2011: adult ICU sedation.",
+        "**All paediatric use is off-label**, acceptable if there is no suitable alternative."
+      ]},
+      {"h": "3. Intranasal premedication", "points": [
+        "Bioavailability is **nasal 41%, buccal 81%, oral 16%**.",
+        "Dose **1–2 µg/kg intranasally**, with **peak effect at about 45 minutes**, so give it 45 minutes before you need it.",
+        "**Better than midazolam or ketamine at parental separation.**",
+        "No nasal sting, and it **reduces PONV and rescue analgesia**."
+      ]},
+      {"h": "4. MRI sedation", "points": [
+        "**Boston MRI protocol: 3 µg/kg over 10 min, then 2 µg/kg/h.**",
+        "**No airway interventions were needed, versus 7–8% with propofol.**",
+        "PACU stay was about **25 minutes**.",
+        "Bradycardia occurred in **16%** in an MRI study."
+      ]}
+    ],
+    "followup": "Why is intranasal dexmedetomidine better tolerated than intranasal midazolam?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-week-old ex-preterm infant is listed for inguinal hernia repair. The team wants to avoid intubation and plans dexmedetomidine with a caudal block. During the infusion the heart rate falls from 150 to 105/min; BP and SpO₂ are normal.",
+    "questions": [
+      "What dose regimen would you use for this hernia repair, and why is dexmedetomidine attractive in neonates?",
+      "How will you manage the bradycardia?",
+      "What are the cautions and interactions?",
+      "What other roles does dexmedetomidine have in paediatric anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Neonatal use", "points": [
+        "**3 µg/kg over 20 minutes plus a caudal**, then 0.2–1 µg/kg/h, with **over 90% success**.",
+        "It **avoids intubation in ex-preterm infants**.",
+        "It **may protect against volatile neurotoxicity** (rat data), but long-term data are awaited."
+      ]},
+      {"h": "2. Bradycardia", "points": [
+        "**Bradycardia of up to 30% is expected.**",
+        "**Treat it only if other vital signs are abnormal**; here BP and SpO₂ are normal.",
+        "**Avoid anticholinergics for isolated bradycardia**: glycopyrrolate can cause severe hypertension.",
+        "Large boluses (2–3 µg/kg) can cause transient hypertension."
+      ]},
+      {"h": "3. Cautions", "points": [
+        "**Rapid bolus with high volatile concentration.**",
+        "**Conduction defects and septic shock.**",
+        "Interactions with **digoxin, β-blockers, calcium channel blockers and MAOIs**.",
+        "Chronic hypertension and liver disease."
+      ]},
+      {"h": "4. Other uses", "points": [
+        "**Cardiac**: no bolus, infusion 0.3–0.5 µg/kg/h; linked to early extubation (coarctation, ToF) but junctional arrhythmias 14% vs 6%.",
+        "**ENT/OSA**: spontaneous breathing for rigid bronchoscopy; 0.5–1 µg/kg for adenotonsillectomy gives less opioid and fewer desaturations.",
+        "**Awake craniotomy**: 0.5 µg/kg then 0.1–0.2 µg/kg/h; low doses don't disturb ECoG, but no reliable amnesia.",
+        "**Emergence delirium** 0.3–1 µg/kg; **analgesic adjunct** 0.2–0.5 µg/kg/h, and IV 0.5–1 µg/kg prolongs blocks. Prefer IV over perineural until perineural safety is established."
+      ]}
+    ],
+    "followup": "Why might glycopyrrolate be dangerous when treating dexmedetomidine-induced bradycardia?"
+  }
+]

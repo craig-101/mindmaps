@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner writes Jv = Kf [(Pc − Pi) − σ(πc − πi)] on the board and asks you to explain how fluid moves between the capillaries and the interstitium.",
+    "questions": [
+      "Explain each term of the Starling equation, with normal values where you can.",
+      "What is the revised Starling principle?",
+      "What role do lymphatics play?",
+      "How do capillaries differ between organs?"
+    ],
+    "answer": [
+      {"h": "1. Starling equation", "points": [
+        "**Jv** is net fluid flux; **Kf** is the filtration coefficient.",
+        "**Pc** (capillary hydrostatic pressure) is ≈ **35 mmHg at the arteriolar end and 15 mmHg at the venular end**; Pi is interstitial hydrostatic pressure.",
+        "**πc**, plasma oncotic pressure, is ≈ **25 mmHg**, generated mainly by **albumin**; πi is interstitial oncotic pressure.",
+        "**σ is the reflection coefficient** (≈ 0.9 for albumin in muscle): how well the barrier holds back protein."
+      ]},
+      {"h": "2. Revised Starling principle", "points": [
+        "The **endothelial glycocalyx is the real semipermeable layer**, not the whole capillary wall.",
+        "The **subglycocalyx oncotic pressure is low**, so **πi matters less** than the classic equation suggests.",
+        "There is **little reabsorption in most capillaries**: filtered fluid is returned by lymph instead.",
+        "The glycocalyx is **damaged by sepsis, surgery and hypervolaemia (via ANP)**, so excess fluid worsens leak."
+      ]},
+      {"h": "3. Lymphatics", "points": [
+        "About **4–8 L/day of lymph** is returned to the circulation.",
+        "Lymph returns **protein and fluid**, via the **thoracic duct to the left subclavian vein**.",
+        "Lymph flow **increases with interstitial pressure**, acting as a **safety factor** against oedema."
+      ]},
+      {"h": "4. Capillary types", "points": [
+        "**Continuous**: muscle and brain.",
+        "**Fenestrated**: kidney and gut.",
+        "**Sinusoidal**: liver and marrow.",
+        "**Capillary type explains organ-specific permeability**."
+      ]}
+    ],
+    "followup": "Why does giving excess fluid in a septic patient make tissue oedema worse rather than simply expanding the circulation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Three patients on a surgical ward have peripheral oedema: one with severe heart failure, one with liver cirrhosis and an albumin of 18 g/L, and one with burns to 30% of the body surface.",
+    "questions": [
+      "What are the four main mechanisms of oedema?",
+      "Explain the mechanism in each of these three patients using the Starling equation.",
+      "Which vessels control resistance and which hold most of the blood volume?",
+      "How is local blood flow controlled?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms of oedema", "points": [
+        "**Raised capillary hydrostatic pressure (Pc)**: heart failure, venous obstruction, fluid overload.",
+        "**Reduced plasma oncotic pressure (πc)**: hypoalbuminaemia from liver disease, kidney disease or malnutrition.",
+        "**Increased permeability**: sepsis, burns, anaphylaxis.",
+        "**Lymphatic obstruction**."
+      ]},
+      {"h": "2. The three patients", "points": [
+        "Heart failure raises venous and therefore **capillary hydrostatic pressure**, increasing filtration.",
+        "Cirrhosis with low albumin reduces **πc**, the main force opposing filtration.",
+        "Burns **increase permeability**, so protein leaks and the reflection coefficient effectively falls."
+      ]},
+      {"h": "3. Vessels", "points": [
+        "**Arterioles are the main resistance vessels**, with **precapillary sphincters** controlling capillary flow.",
+        "**Venules and veins hold ≈ 70% of blood volume**: they are capacitance vessels.",
+        "Exchange of gases and small solutes is mainly by **diffusion**; large molecules use **vesicular transport**."
+      ]},
+      {"h": "4. Control of flow", "points": [
+        "**Autoregulation** is both **myogenic and metabolic**.",
+        "Vasodilating metabolites: **raised CO₂, H⁺ and K⁺, adenosine and low O₂**.",
+        "**Sympathetic α₁ vasoconstriction** provides neural control on top of local autoregulation."
+      ]}
+    ],
+    "followup": "Why does lymph flow act as a safety factor against oedema, and when does that safety factor fail?"
+  }
+]

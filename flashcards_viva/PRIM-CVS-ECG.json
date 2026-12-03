@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a ventricular myocyte action potential next to an SA node action potential on the same voltage axis, and then to explain the differences.",
+    "questions": [
+      "Describe the phases of the ventricular action potential and the ionic currents responsible.",
+      "How does the SA node action potential differ, and how does the autonomic nervous system alter heart rate?",
+      "Why can cardiac muscle not be tetanised?",
+      "Relate the action potential to the waves and intervals of the surface ECG."
+    ],
+    "answer": [
+      {"h": "1. Ventricular myocyte", "points": [
+        "**Phase 0**: rapid upstroke from **fast Na⁺ influx**.",
+        "**Phase 1**: early repolarisation from a **transient K⁺ efflux**.",
+        "**Phase 2**: the **plateau**, where **L-type Ca²⁺ influx balances K⁺ efflux**.",
+        "**Phase 3**: repolarisation via the **delayed rectifier K⁺** current.",
+        "**Phase 4**: a stable resting potential of **≈ −90 mV**, maintained by **IK1**."
+      ]},
+      {"h": "2. Pacemaker cells", "points": [
+        "SA node cells have **no stable resting potential**: phase 4 shows **slow depolarisation** due to **If, the 'funny' current**.",
+        "The upstroke is carried by **Ca²⁺, not Na⁺**, so it is slower.",
+        "**Sympathetic** stimulation **steepens phase 4**, reaching threshold sooner and raising heart rate.",
+        "**Vagal** stimulation **flattens phase 4 and hyperpolarises** the cell, slowing the rate."
+      ]},
+      {"h": "3. Refractoriness", "points": [
+        "The **long plateau prevents tetany**.",
+        "The cell passes through an **absolute** then a **relative refractory period**, so a new action potential cannot be generated until the previous contraction is largely over."
+      ]},
+      {"h": "4. The ECG", "points": [
+        "**P wave**: atrial depolarisation; **PR 0.12–0.2 s**.",
+        "**QRS**: ventricular depolarisation, normally **< 0.12 s**.",
+        "**T wave**: ventricular repolarisation.",
+        "**QTc** is normally **< 0.44 s in men and < 0.46 s in women**; many drugs prolong it, so check before giving ondansetron and droperidol."
+      ]}
+    ],
+    "followup": "Why is a nodal upstroke slower than a myocyte upstroke, and what does that mean for conduction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old with chronic renal failure is on the list for an AV fistula. His preoperative ECG shows peaked T waves and a widened QRS. During anaesthesia you use a CM5 lead configuration. Postoperatively he develops intermittent dropped beats, reported by the cardiology registrar as Mobitz II.",
+    "questions": [
+      "What do the ECG changes suggest, and what other electrolyte patterns should you recognise?",
+      "Why use CM5, and which leads look at which coronary territories?",
+      "Classify heart block. What is the significance of his postoperative rhythm?",
+      "What is the normal cardiac axis, and what causes axis deviation?"
+    ],
+    "answer": [
+      {"h": "1. Electrolyte patterns", "points": [
+        "**Hyperkalaemia**: **peaked T waves, wide QRS, loss of P waves**, progressing to a **sine wave**.",
+        "**Hypokalaemia**: **flat T waves, U waves and ST depression**.",
+        "**Hypocalcaemia** gives a **long QT**; **hypercalcaemia** a **short QT**."
+      ]},
+      {"h": "2. Leads and territories", "points": [
+        "**Limb leads** look in the **frontal plane**; **chest leads** in the **horizontal plane**.",
+        "**Inferior** II, III, aVF (**RCA**); **lateral** I, aVL, V5–6 (**circumflex**); **anterior** V1–4 (**LAD**).",
+        "The **CM5 configuration best detects LV ischaemia under anaesthesia**, monitoring the lateral wall well in theatre."
+      ]},
+      {"h": "3. Heart block", "points": [
+        "**First degree**: long PR interval.",
+        "**Mobitz I (Wenckebach)** and **Mobitz II** (dropped beats).",
+        "His rhythm is **Mobitz II**, which carries a **risk of complete heart block**.",
+        "**Third degree** is **AV dissociation**; Mobitz II and complete heart block **need pacing plans**."
+      ]},
+      {"h": "4. Axis", "points": [
+        "Normal axis is **−30° to +90°**.",
+        "**Left axis deviation**: left anterior fascicular block (LAFB), LVH.",
+        "**Right axis deviation**: RVH, pulmonary embolism."
+      ]}
+    ],
+    "followup": "What QTc would concern you before giving ondansetron to a woman, and why?"
+  }
+]

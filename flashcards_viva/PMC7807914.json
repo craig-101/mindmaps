@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old, 15 kg boy is listed for dental extractions. He is shy and withdrawn, has had several previous admissions and screamed through his last induction. His mother is visibly anxious. He has no other medical problems.",
+    "questions": [
+      "Why does preoperative anxiety matter, and what are his risk factors?",
+      "What non-drug strategies would you use?",
+      "Which premedication would you choose, at what dose, and what are its drawbacks?",
+      "How would you give premedication safely?"
+    ],
+    "answer": [
+      {"h": "1. Why it matters", "points": [
+        "Anxiety leads to **more analgesic use and more emergence delirium**.",
+        "It causes **behavioural effects** such as sleep disturbance and enuresis, and is distressing for parents.",
+        "His risk factors: **age <4 years, shy/withdrawn temperament, anxious parent, previous bad experience and many admissions**.",
+        "Toddlers have separation anxiety and strength but cannot be reasoned with; children ≥5 years can respond to explanation."
+      ]},
+      {"h": "2. Non-drug strategies", "points": [
+        "**Information, tours, social stories and play therapy**.",
+        "**Distraction**: bubbles, videos, games.",
+        "**Calm environment and parental presence**; communication passports and Makaton where needed.",
+        "Use these for all children; give **premedication when they fail or are not enough**. Ask what worked (or did not) last time."
+      ]},
+      {"h": "3. Midazolam", "points": [
+        "**Oral 0.25–0.5 mg/kg (max 20 mg)**, onset 30–45 min: here 3.75–7.5 mg; **buccal 0.3 mg/kg (max 10 mg)** has onset in 20 min.",
+        "It gives **anxiolysis, amnesia and less PONV**, but tastes bitter, so mask it in a small flavoured drink.",
+        "**Avoid intranasal midazolam**: painful and causes bleeding.",
+        "**Paradoxical reaction**: brief sedation then agitation, aggression and crying, not settled by parents or more drug; more likely at higher doses, which add little benefit.",
+        "**Flumazenil 10 µg/kg IV over 15 s (max 200 µg)** has reversed paradoxical agitation, but peaks at 6–10 min and re-sedation is likely."
+      ]},
+      {"h": "4. Safe practice", "points": [
+        "Confirm **fasting** and that **surgery will go ahead**, and time the dose with theatre.",
+        "Give it where he is **monitored, on a tilting trolley, with resuscitation kit**.",
+        "Escort with **suction and a bag-valve mask**.",
+        "Be cautious combining midazolam with opioids."
+      ]}
+    ],
+    "followup": "What are the contraindications to sedative premedication?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 7-year-old girl with autism and obstructive sleep apnoea, weighing 45 kg (obese), refuses all oral medicines. She needs an MRI under general anaesthesia and failed to settle with oral midazolam last time.",
+    "questions": [
+      "Which premedication would you choose for her and why?",
+      "Describe the pharmacology and dosing of the α₂-agonists used for premedication.",
+      "How do OSA and obesity influence your choice and dosing?",
+      "What options remain if premedication fails, including ketamine?"
+    ],
+    "answer": [
+      {"h": "1. Choice", "points": [
+        "**Intranasal dexmedetomidine suits children refusing oral drugs**.",
+        "In OSA, **midazolam raises airway resistance**, so **dexmedetomidine or ketamine may be better**.",
+        "After a previous failure: **change route, raise the dose or combine**; GOSH uses midazolam plus intranasal dexmedetomidine."
+      ]},
+      {"h": "2. α₂-agonists", "points": [
+        "**Dexmedetomidine IN/buccal 2 µg/kg (range 1–4; max 200 µg)**, onset 25 min.",
+        "It gives **natural-sleep-like sedation and analgesia without respiratory depression**.",
+        "**Clonidine oral 4 µg/kg (max 200 µg)** is tasteless but slow and long acting.",
+        "Both cause **bradycardia and hypotension**: caution in heart block and with digoxin.",
+        "**Account for atomiser dead space** with intranasal dexmedetomidine."
+      ]},
+      {"h": "3. Obesity and OSA dosing", "points": [
+        "Use **ideal body weight for morphine**.",
+        "Use **adjusted body weight for α₂-agonists**.",
+        "Use **total body weight for midazolam and ketamine loading**.",
+        "Difficult airway and OSA or central apnoea are listed contraindications to premedication, so weigh benefit carefully and monitor closely."
+      ]},
+      {"h": "4. Ketamine and others", "points": [
+        "**Oral ketamine 5–8 mg/kg**, or 3 mg/kg combined with midazolam.",
+        "**IM ketamine 4–5 mg/kg when all else fails**, with an anaesthetist present.",
+        "Side effects: **salivation, hallucinations, emergence reactions and PONV**.",
+        "Temazepam (12–18 years) and morphine 0.2 mg/kg in combination are alternatives; **melatonin evidence is weak**."
+      ]}
+    ],
+    "followup": "What is the risk of giving flumazenil to a child with epilepsy who takes benzodiazepines?"
+  }
+]

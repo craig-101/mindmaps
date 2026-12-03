@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 88-year-old woman with a hip fracture is in fast AF at 130/min, BP 95/50 mmHg. She is frail, takes eight regular medications, and her creatinine is 'normal' at 80 µmol/L. Her room-air PaO₂ is 10.3 kPa.",
+    "questions": [
+      "Why is AF poorly tolerated in older people?",
+      "Is her PaO₂ abnormal? Explain the respiratory changes of ageing.",
+      "Does a normal creatinine mean normal renal function?",
+      "What perioperative issues are particularly important in her?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "Ageing brings **LV hypertrophy and diastolic dysfunction**, so the heart **relies on the atrial kick** to fill.",
+        "**AF removes the atrial kick**, so it is **poorly tolerated with a stiff ventricle**.",
+        "**Stiffer arteries raise SBP, pulse pressure and afterload**; **β-receptor responsiveness and the baroreflex are reduced**.",
+        "**Conduction disease and AF are more common.**"
+      ]},
+      {"h": "2. Respiratory", "points": [
+        "PaO₂ ≈ **13.3 − age/30 kPa**: for 88 years ≈ **10.4 kPa**, so 10.3 kPa is roughly expected.",
+        "**Reduced elastic recoil raises closing capacity and RV.**",
+        "**Chest wall compliance and muscle strength fall.**",
+        "**Hypoxic and hypercapnic responses are blunted** and the **cough is weaker**."
+      ]},
+      {"h": "3. Renal", "points": [
+        "**GFR falls ≈ 1 ml/min/year after 40.**",
+        "**Creatinine stays 'normal' because muscle mass falls**, masking reduced GFR.",
+        "**Concentrating and Na⁺-conserving ability are reduced.**"
+      ]},
+      {"h": "4. Perioperative issues", "points": [
+        "**Frailty predicts complications**; know the frailty scales and use **comprehensive geriatric assessment**.",
+        "**Polypharmacy and interactions.**",
+        "**Impaired thermoregulation.**",
+        "Risk of **postoperative delirium and cognitive dysfunction**."
+      ]}
+    ],
+    "followup": "Which drug classes would you avoid to reduce her delirium risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are inducing anaesthesia in an 85-year-old man. The trainee gives 2 mg/kg propofol, sees no effect after 30 seconds and reaches for more. The examiner asks you to discuss pharmacology in the elderly.",
+    "questions": [
+      "What should the trainee do, and why?",
+      "How does body composition change with age, and how does this affect drug distribution?",
+      "How do clearance and protein binding change?",
+      "How do pharmacodynamics change, including MAC?"
+    ],
+    "answer": [
+      {"h": "1. Wait", "points": [
+        "**Slower arm–brain circulation means induction agents act later**, so **wait longer after induction doses**.",
+        "Giving more risks overdose because older people are **more sensitive to propofol**.",
+        "**Reduce doses and titrate slowly.**"
+      ]},
+      {"h": "2. Body composition", "points": [
+        "**Lean mass and total body water fall; fat increases.**",
+        "**Lipid-soluble drugs: ↑ Vd and longer half-life.**",
+        "**Water-soluble drugs: ↓ Vd and higher peak levels.**"
+      ]},
+      {"h": "3. Pharmacokinetics", "points": [
+        "**Hepatic blood flow and mass fall → ↓ clearance.**",
+        "**Renal clearance falls.**",
+        "**Albumin falls → more free drug.**"
+      ]},
+      {"h": "4. Pharmacodynamics", "points": [
+        "**Increased sensitivity to opioids, benzodiazepines and propofol.**",
+        "**MAC falls ≈ 6% per decade after 40**, reflecting **neuronal loss and reduced neurotransmitters**.",
+        "**Avoid benzodiazepines and anticholinergics** because of delirium risk."
+      ]}
+    ],
+    "followup": "Why is the PaO₂ lower in older people? Relate your answer to closing capacity."
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old girl (20 kg) presents with a new diagnosis of diabetes. She is drowsy, with deep breathing and a capillary refill of 3 s; BP is normal. Venous pH 7.05, HCO₃⁻ 5 mmol/l, glucose 28 mmol/l, ketones 6 mmol/l, K⁺ 4.8 mmol/l.",
+    "questions": [
+      "How is DKA diagnosed and how severe is this episode?",
+      "Describe the pathophysiology.",
+      "How would you prescribe her fluids?",
+      "How would you start insulin and manage potassium and glucose?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and severity", "points": [
+        "DKA: **venous pH <7.3 or HCO₃⁻ <15 mmol/l** with **ketones ≥3 mmol/l**; glucose is usually >11 but may be normal (euglycaemic DKA with SGLT-2 inhibitors).",
+        "Severity: **mild <7.3, moderate <7.2, severe <7.1**, so this is **severe DKA**.",
+        "Exclude **HHS** (glucose >30, little acidosis).",
+        "Young age and new diagnosis are risk factors; **pH <7.1 means one-to-one nursing or HDU**."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "**Insulin deficiency** (or raised need from sepsis or trauma) drives **lipolysis, ketogenesis and gluconeogenesis**.",
+        "Hyperglycaemia causes an **osmotic diuresis with water and electrolyte loss**.",
+        "Mortality is 0.15–0.5%, and **cerebral oedema is a major cause of death**."
+      ]},
+      {"h": "3. Fluids (BSPED 2021)", "points": [
+        "She is not shocked: **10 ml/kg over 30–60 min** (shock would warrant 10 ml/kg boluses up to 40 ml/kg).",
+        "**Hypocapnic vasoconstriction lengthens capillary refill**, so don't over-diagnose shock.",
+        "**Deficit = weight × % dehydration × 10, minus the bolus, replaced over 48 h**, plus **Holliday–Segar maintenance**; use ideal body weight in obesity.",
+        "PECARN showed **faster fluids did not increase cerebral oedema**."
+      ]},
+      {"h": "4. Insulin, K⁺ and glucose", "points": [
+        "**0.05–0.1 units/kg/h, never a bolus**, starting **1–2 h after fluids**.",
+        "**Defer insulin if K⁺ <3.0**; add **KCl 40 mmol/l** to fluids, max 0.5 mmol/kg/h.",
+        "**Add dextrose when glucose <14 mmol/l**; if <6 raise the dextrose, if <4 give 2 ml/kg 10% dextrose (insulin may be paused up to 1 h).",
+        "Continue insulin until **pH >7.3, HCO₃⁻ >15 and ketones <1**."
+      ]}
+    ],
+    "followup": "Why is an insulin bolus avoided in paediatric DKA?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Eight hours into treatment, a 4-year-old boy with severe DKA complains of headache. His heart rate has fallen from 130 to 70/min, his BP has risen and his GCS has dropped to 11. His corrected sodium has been falling.",
+    "questions": [
+      "What is the likely diagnosis and who is at risk?",
+      "How would you manage it immediately?",
+      "Should you intubate him, and if so how?",
+      "What would you do if his acidosis were not improving?"
+    ],
+    "answer": [
+      {"h": "1. Cerebral oedema", "points": [
+        "Occurs in **0.3–0.9% of episodes** with about **25% mortality**.",
+        "Risks: **young age, severe DKA, high urea, low PaCO₂, bicarbonate use**.",
+        "Signs: **headache, falling heart rate, hypertension, reduced GCS**.",
+        "**Falling corrected Na⁺** (Na + (glucose − 5.6)/3.5) signals cerebral oedema risk."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "**3% saline 3–5 ml/kg or mannitol 0.5–1 g/kg**.",
+        "**Halve the fluids** and nurse **head up 30°**.",
+        "**CT once stable**."
+      ]},
+      {"h": "3. Intubation", "points": [
+        "**Avoid if possible**, because a **sudden rise in PaCO₂ dilates cerebral vessels** in a child who has been compensating with hyperventilation.",
+        "If needed, intubate with PICU and **normalise CO₂ slowly**; **don't hyperventilate below 3 kPa**.",
+        "Pass an NG tube if vomiting or obtunded; if a femoral CVC is placed, give thrombosis prophylaxis and remove it early."
+      ]},
+      {"h": "4. Persisting acidosis", "points": [
+        "Check that **insulin is reaching the patient** (line, pump).",
+        "Consider **under-resuscitation or sepsis**; give antibiotics if any sign of infection.",
+        "**Hyperchloraemia**: BE(Cl) = (Na − Cl) − 32; use **Plasma-Lyte or Hartmann's**.",
+        "If ketones are not falling in 4–6 h, increase insulin to **0.1 units/kg/h**. **No bicarbonate** unless PICU advises."
+      ]}
+    ],
+    "followup": "Why does a falling corrected sodium matter during DKA treatment?"
+  }
+]

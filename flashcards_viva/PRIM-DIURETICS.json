@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner gives you a blank diagram of a nephron and asks you to mark where each class of diuretic acts, then explain their electrolyte effects.",
+    "questions": [
+      "Where and how do osmotic diuretics and carbonic anhydrase inhibitors act?",
+      "Describe the site and mechanism of loop and thiazide diuretics.",
+      "How do potassium-sparing diuretics work?",
+      "Summarise the acid–base and electrolyte effects of each class."
+    ],
+    "answer": [
+      {"h": "1. Proximal agents", "points": [
+        "**Mannitol** acts in the **proximal tubule and loop**: it is **freely filtered but not reabsorbed**.",
+        "It causes **initial volume expansion**, so use it with **caution in heart failure**.",
+        "**Acetazolamide** inhibits carbonic anhydrase in the **proximal tubule**, causing **HCO₃⁻ loss and metabolic acidosis**; it is used for glaucoma and altitude sickness."
+      ]},
+      {"h": "2. Loop and thiazide", "points": [
+        "**Loop diuretics** (furosemide, bumetanide) block **NKCC2** in the **thick ascending limb** and are the **most potent**.",
+        "They lower **K⁺, Mg²⁺ and Ca²⁺**, are **ototoxic at high dose**, and cause **venodilation before diuresis**, useful in acute LVF.",
+        "**Thiazides** (bendroflumethiazide, indapamide) block **NCC** in the **distal convoluted tubule** and are used in hypertension.",
+        "Thiazides cause **↓ K⁺, ↓ Na⁺, ↑ Ca²⁺, ↑ glucose and ↑ urate**."
+      ]},
+      {"h": "3. Potassium-sparing", "points": [
+        "**Spironolactone and eplerenone** are **aldosterone antagonists**.",
+        "**Amiloride** **blocks ENaC**.",
+        "They can cause **hyperkalaemia**, which is **worse with ACE inhibitors and renal failure**."
+      ]},
+      {"h": "4. Electrolyte summary", "points": [
+        "**Loop and thiazide**: **hypokalaemic alkalosis**.",
+        "**K⁺-sparing**: **hyperkalaemia**.",
+        "**Acetazolamide**: **hyperchloraemic acidosis**.",
+        "Other agents: **tolvaptan** (ADH antagonist) for hyponatraemia, and **SGLT2 inhibitors** cause a mild osmotic diuresis."
+      ]}
+    ],
+    "followup": "Which diuretic causes a metabolic acidosis rather than an alkalosis, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old woman on furosemide and bendroflumethiazide for heart failure is listed for a hemiarthroplasty. She also takes lithium. Bloods show K⁺ 2.9 mmol/l and her lithium level is above the therapeutic range.",
+    "questions": [
+      "Why is her potassium low, and what other electrolyte should you check?",
+      "What are the anaesthetic implications of her hypokalaemia and diuretic therapy?",
+      "Why is her lithium level high?",
+      "If she had raised intracranial pressure instead, which diuretic might be used and what is the caution in her case?"
+    ],
+    "answer": [
+      {"h": "1. Hypokalaemia", "points": [
+        "Both **loop and thiazide diuretics cause hypokalaemia**, producing a hypokalaemic alkalosis.",
+        "Loop diuretics also lower **Mg²⁺**, so check **K⁺ and Mg²⁺ before surgery** in any patient on diuretics."
+      ]},
+      {"h": "2. Anaesthetic relevance", "points": [
+        "Hypokalaemia causes **arrhythmias**.",
+        "It **potentiates NMBAs**, so neuromuscular block may be prolonged.",
+        "Diuretic therapy can cause **hypovolaemia at induction**."
+      ]},
+      {"h": "3. Lithium", "points": [
+        "**Lithium levels rise with thiazides**, explaining her high level.",
+        "This is an important drug interaction to look for at pre-assessment."
+      ]},
+      {"h": "4. Mannitol", "points": [
+        "**Mannitol** is used for **raised ICP**.",
+        "It causes **initial volume expansion**, so it needs **caution in heart failure**, as in this patient."
+      ]}
+    ],
+    "followup": "Which diuretic would you avoid in a patient on an ACE inhibitor with renal impairment, and why?"
+  }
+]

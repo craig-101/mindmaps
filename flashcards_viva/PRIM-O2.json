@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A man is brought in from a house fire. He is confused with a headache. SpO₂ is 99% on 15 L/min O₂ by mask, PaO₂ is normal, but co-oximetry shows a high carboxyhaemoglobin. His Hb is 150 g/L.",
+    "questions": [
+      "Write the oxygen content equation and calculate normal arterial content.",
+      "Why is his SpO₂ misleading?",
+      "Classify the causes of hypoxia. Which types might he have?",
+      "Why might hyperbaric oxygen help?"
+    ],
+    "answer": [
+      {"h": "1. Oxygen content", "points": [
+        "**CaO₂ = (1.34 × Hb × SaO₂) + (0.023 × PaO₂ in kPa)**; 1.34 ml O₂ per g is the **Hüfner constant** (theoretical 1.39).",
+        "Normal is ≈ **200 ml/L arterial** and **150 ml/L mixed venous**.",
+        "Dissolved O₂ is small, only ≈ **3 ml/L at a PaO₂ of 13 kPa**: almost all O₂ is carried bound to Hb."
+      ]},
+      {"h": "2. Misleading SpO₂", "points": [
+        "Pulse oximetry uses the **660 nm and 940 nm absorbance ratio** and **over-reads with COHb**.",
+        "In CO poisoning **SpO₂ and PaO₂ are normal, but content is low**, because Hb bound to CO cannot carry O₂.",
+        "**Co-oximetry measures each Hb species directly** and is needed for diagnosis.",
+        "CO also **left-shifts** the dissociation curve, impairing unloading in the tissues."
+      ]},
+      {"h": "3. Causes of hypoxia", "points": [
+        "**Hypoxaemic**: low FiO₂, hypoventilation, V/Q mismatch, shunt, diffusion defect.",
+        "**Anaemic**: low or abnormal Hb (CO, MetHb): this applies to him.",
+        "**Stagnant**: low cardiac output or regional flow.",
+        "**Histotoxic**: **cyanide blocks cytochrome oxidase**, which is also possible after a house fire."
+      ]},
+      {"h": "4. Hyperbaric O₂", "points": [
+        "Because dissolved O₂ is normally tiny, raising PaO₂ greatly increases only the dissolved fraction.",
+        "**Hyperbaric O₂ raises dissolved O₂ enough to sustain tissues** even when Hb cannot carry O₂."
+      ]}
+    ],
+    "followup": "What SpO₂ would you expect with significant methaemoglobinaemia, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw the oxygen cascade from air to mitochondria, then the oxyhaemoglobin dissociation curve, and finally to explain why an obese patient desaturates so quickly at induction.",
+    "questions": [
+      "Describe the oxygen cascade with values.",
+      "Explain the shape of the dissociation curve and what shifts it.",
+      "Describe oxygen delivery and consumption.",
+      "Where are the body's oxygen stores and why does preoxygenation help?"
+    ],
+    "answer": [
+      {"h": "1. Oxygen cascade", "points": [
+        "Dry air **21 kPa** → humidified inspired **19.8 kPa** (SVP of water 6.3 kPa) → alveolar **≈ 13.5 kPa** (alveolar gas equation).",
+        "Arterial **≈ 12–13 kPa**; an A–a gradient > 2 kPa suggests **shunt or V/Q mismatch**.",
+        "Capillary **≈ 6 kPa** → mitochondria **≈ 1–1.5 kPa**.",
+        "The **Pasteur point (≈ 0.13 kPa)** is the level below which aerobic metabolism fails."
+      ]},
+      {"h": "2. Dissociation curve", "points": [
+        "HbA has **2α + 2β chains**, each with a haem (Fe²⁺); **cooperative binding** (T → R state) gives the **sigmoid** shape.",
+        "**P50 ≈ 3.5 kPa**; **SpO₂ 90% ≈ PaO₂ 8 kPa**, the shoulder of the curve.",
+        "**Right shift** (unloading): raised CO₂, H⁺, temperature, 2,3-DPG and exercise; the **Bohr effect** favours unloading in tissues.",
+        "**Left shift**: the opposite, plus **HbF** (P50 ≈ 2.5 kPa), CO, MetHb and stored blood."
+      ]},
+      {"h": "3. Delivery and consumption", "points": [
+        "**DO₂ = CO × CaO₂ ≈ 1000 ml/min**.",
+        "**VO₂ ≈ 250 ml/min** (≈ 3.5 ml/kg/min), so the extraction ratio is ≈ 25%.",
+        "**Fick: VO₂ = CO × (CaO₂ − CvO₂)**; below a **critical DO₂**, VO₂ becomes supply-dependent.",
+        "The **heart extracts ≈ 70% at rest**, so increased demand needs increased coronary flow."
+      ]},
+      {"h": "4. Stores and preoxygenation", "points": [
+        "The **FRC is the main usable store**: ≈ **450 ml on air** but ≈ **3000 ml after preoxygenation**.",
+        "Blood holds ≈ 850 ml (mostly bound to Hb); tissues and myoglobin hold little.",
+        "Preoxygenate to an **end-tidal O₂ > 0.9** to extend safe apnoea time.",
+        "**Apnoea time falls with reduced FRC** (obesity, pregnancy, children) and **increased VO₂**, which explains the obese patient."
+      ]}
+    ],
+    "followup": "Why does shunt respond poorly to increasing FiO₂ while V/Q mismatch responds well?"
+  }
+]

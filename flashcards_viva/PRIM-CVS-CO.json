@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man with a failing left ventricle is ventilated on ICU after a laparotomy. His heart rate is 140 bpm, BP 85/50 mmHg, and he has a high SVR. A pulmonary artery catheter is in place.",
+    "questions": [
+      "What determines cardiac output?",
+      "Explain the Frank–Starling relationship and the effect of afterload on this failing heart.",
+      "How does his heart rate and ventilation affect his cardiac output?",
+      "How could you measure his cardiac output?"
+    ],
+    "answer": [
+      {"h": "1. Determinants", "points": [
+        "**CO = HR × SV**, normally about 5 L/min (cardiac index ≈ 2.5–4 L/min/m²).",
+        "Stroke volume depends on **preload, afterload and contractility**.",
+        "At steady state **venous return must equal cardiac output**."
+      ]},
+      {"h": "2. Starling and afterload", "points": [
+        "Preload is **end-diastolic fibre length**, approximated by EDV.",
+        "**Frank–Starling**: ↑ stretch → ↑ force, up to a limit; optimal sarcomere length is about 2.2 µm.",
+        "Afterload is **wall stress during ejection** (Laplace σ = P × r / 2h), approximated clinically by SVR.",
+        "**↑ afterload → ↓ SV, especially in a failing heart**, so his high SVR is harmful."
+      ]},
+      {"h": "3. Rate and ventilation", "points": [
+        "If the heart rate is **too fast, filling falls, so CO falls**.",
+        "**Positive-pressure ventilation** lowers venous return by **raising RAP**.",
+        "By Guyton, **VR = (MSFP − RAP) / resistance to venous return**, so a higher RAP reduces the gradient driving return."
+      ]},
+      {"h": "4. Measurement", "points": [
+        "**Thermodilution** via the PA catheter, using the **Stewart–Hamilton** equation.",
+        "The **Fick principle**: CO = VO₂ / (CaO₂ − CvO₂).",
+        "Others: pulse contour analysis, oesophageal Doppler, echocardiography, indicator or lithium dilution."
+      ]}
+    ],
+    "followup": "Draw a family of Starling curves showing the effect of an inotrope and of heart failure."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a graph of cardiac output and venous return curves plotted against right atrial pressure, crossing at a single point.",
+    "questions": [
+      "What is the significance of the point where the curves cross?",
+      "What is mean systemic filling pressure and what changes it?",
+      "What factors alter contractility?",
+      "How is cardiac output distributed at rest?"
+    ],
+    "answer": [
+      {"h": "1. Operating point", "points": [
+        "The **cardiac output and venous return curves intersect at the operating point**.",
+        "This reflects that at steady state venous return must equal cardiac output.",
+        "Venous return is driven by **MSFP − RAP**, divided by the resistance to venous return."
+      ]},
+      {"h": "2. MSFP", "points": [
+        "**MSFP is about 7 mmHg**.",
+        "It is **↑ by volume and venoconstriction**, shifting the venous return curve and raising output.",
+        "Raising RAP (for example with IPPV) narrows the gradient and reduces return."
+      ]},
+      {"h": "3. Contractility", "points": [
+        "Contractility is the **intrinsic force independent of load**.",
+        "**Increased** by sympathetic stimulation, catecholamines, Ca²⁺, PDE inhibitors.",
+        "**Decreased** by hypoxia, acidosis, ischaemia, β-blockers, Ca²⁺ blockers and volatiles.",
+        "**Bowditch (treppe)**: ↑ HR → ↑ contractility; **Anrep**: ↑ afterload → delayed ↑ contractility."
+      ]},
+      {"h": "4. Distribution", "points": [
+        "Liver/gut ≈ 25%; kidneys ≈ 20%; muscle ≈ 20%.",
+        "Brain ≈ 15%; heart ≈ 5%; skin ≈ 5–10%.",
+        "The **kidneys get 20% of CO for 0.5% of body mass**."
+      ]}
+    ],
+    "followup": "What is the intrinsic rate of the SA node, and why is the resting heart rate lower?"
+  }
+]

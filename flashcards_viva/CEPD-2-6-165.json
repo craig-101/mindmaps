@@ -1,0 +1,144 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 7-year-old girl is listed for elective dental extractions at your district general hospital. She had a Fontan procedure aged 4 for a single-ventricle circulation and takes warfarin. Her mother reports she has become more breathless over the past month. SpO₂ is 92% in air.",
+    "questions": [
+      "How would you categorise her congenital heart disease, and should she be anaesthetised here?",
+      "Explain the physiology of the Fontan circulation and what it needs to work.",
+      "How would you manage her anticoagulation perioperatively?",
+      "If she does proceed, what are the key points of your ventilatory strategy and monitoring?"
+    ],
+    "answer": [
+      {
+        "h": "1. Category and referral",
+        "points": [
+          "Patients fall into five categories: unoperated, corrected without symptoms, corrected with symptoms, palliated and stable, and **palliated with severe or new symptoms**. She is palliated and has new symptoms.",
+          "**All palliated circulations** should be referred for specialist review, as should anyone with new, rapidly progressive or severe symptoms, unless surgery is very urgent.",
+          "Elective dental surgery is not urgent, so she should be discussed with and probably managed by the specialist centre.",
+          "The guiding principle is to **understand the anatomy and physiology before choosing the drugs**."
+        ]
+      },
+      {
+        "h": "2. Fontan physiology",
+        "points": [
+          "Single-ventricle palliation is staged: a **Glenn and then a Fontan**, after which blood flows **passively** into the lungs without a pumping ventricle.",
+          "Passive flow means the circulation depends on a **low pulmonary vascular resistance** and a **good systemic ventricle**.",
+          "Anything that raises PVR or impairs ventricular function reduces pulmonary flow and therefore cardiac output.",
+          "Her new breathlessness suggests the circulation may be failing, which is another reason for specialist referral."
+        ]
+      },
+      {
+        "h": "3. Anticoagulation",
+        "points": [
+          "**Stop warfarin 1–3 days** before surgery and bridge with heparin.",
+          "**Restart heparin within 12 h** after surgery to limit thrombotic risk.",
+          "Endocarditis prophylaxis was given per the BNF in 2002, but **NICE now advises against routine antibiotic prophylaxis**."
+        ]
+      },
+      {
+        "h": "4. Ventilation and monitoring",
+        "points": [
+          "**Keep her breathing spontaneously if possible**, because **IPPV reduces Fontan pulmonary flow** by raising intrathoracic pressure.",
+          "Lower PVR with a **high FiO₂** and maintain hydration.",
+          "Place **air filters on all IV lines** and de-air every line, as paradoxical air embolism is a risk with shunts.",
+          "**ETCO₂ underestimates PaCO₂** when pulmonary blood flow is low, so do not rely on it alone.",
+          "Keep a **low threshold for invasive monitoring**."
+        ]
+      }
+    ],
+    "followup": "Why would positive pressure ventilation be poorly tolerated in a Fontan circulation, and how would you minimise its effect if she needed intubation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-month-old boy with uncorrected tetralogy of Fallot is in the anaesthetic room for an inguinal hernia repair. He becomes distressed and starts crying during cannulation, and his SpO₂ falls from 85% to 60% and he looks deeply cyanosed.",
+    "questions": [
+      "What is happening and what is the mechanism?",
+      "How would you manage this episode?",
+      "What general principles apply to anaesthetising a cyanosed child?",
+      "What are the longer-term issues once Fallot has been repaired?"
+    ],
+    "answer": [
+      {
+        "h": "1. Fallot spell",
+        "points": [
+          "This is a **hypercyanotic (Fallot) spell**: crying triggers **spasm of the right ventricular outflow tract**.",
+          "The obstruction increases **right-to-left shunting** across the VSD, so less blood reaches the lungs and desaturation worsens.",
+          "Anything that lowers SVR relative to pulmonary resistance makes the shunt worse."
+        ]
+      },
+      {
+        "h": "2. Management",
+        "points": [
+          "Give **100% O₂** and a **fluid bolus**.",
+          "Increase SVR to push blood back into the pulmonary circulation: in an awake child **squatting or pressing on the femoral arteries**, and pharmacologically with **phenylephrine**.",
+          "**Morphine** helps settle the spell.",
+          "**β-blockers** are used to prevent further spells."
+        ]
+      },
+      {
+        "h": "3. Cyanosis principles",
+        "points": [
+          "Chronic cyanosis causes **polycythaemia and abnormal haemostasis**, so keep the child **well hydrated**.",
+          "**Maintain SVR** and **lower PVR with a high FiO₂** to **balance Qp:Qs**.",
+          "**De-air all lines**, as any air can cross the shunt to the systemic circulation.",
+          "ETCO₂ underestimates PaCO₂ when pulmonary flow is low."
+        ]
+      },
+      {
+        "h": "4. After repair",
+        "points": [
+          "Repaired Fallot commonly leaves **pulmonary regurgitation**.",
+          "Patched VSD/ASD carries ongoing risks of **endocarditis and arrhythmia**.",
+          "In failure, postpone elective surgery; ventricular ectopics are **ominous**, and an unstable SVT needs **DC shock**."
+        ]
+      }
+    ],
+    "followup": "Why does phenylephrine improve oxygenation during a spell, whereas a drug that drops SVR would make it worse?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are called to the emergency department to see a 3-day-old term baby who has become increasingly cyanosed and is now grey and poorly perfused. The paediatricians suspect a duct-dependent congenital heart lesion and want to start a prostaglandin infusion before transfer to the cardiac centre.",
+    "questions": [
+      "Why has this baby collapsed at a few days old?",
+      "What does prostaglandin do, and what side effect concerns you?",
+      "How would you prepare this baby for transfer?",
+      "A teenage girl with pulmonary hypertension from an uncorrected shunt becomes pregnant. What are the risks and how would you approach labour analgesia?"
+    ],
+    "answer": [
+      {
+        "h": "1. Duct closure",
+        "points": [
+          "The ductus arteriosus **closes functionally within hours** of birth.",
+          "In **duct-dependent lesions** the duct supplies pulmonary or systemic flow, so as it closes the baby **collapses**.",
+          "The baby is therefore a **cyanosed neonate** whose survival depends on restoring ductal flow before definitive treatment at a specialist centre."
+        ]
+      },
+      {
+        "h": "2. Prostaglandin",
+        "points": [
+          "A **prostaglandin infusion reopens the duct**, restoring the circulation that depends on it.",
+          "It **may cause apnoea**, which matters for a baby about to travel.",
+          "Because of this, the infusion and the need for airway support must be planned together rather than starting the drug and transferring a spontaneously breathing baby."
+        ]
+      },
+      {
+        "h": "3. Transfer",
+        "points": [
+          "Because of the apnoea risk, the baby should be **ventilated and then transferred** to the specialist centre.",
+          "Lower PVR with high FiO₂ and maintain SVR to balance Qp:Qs, keep the baby hydrated and de-air all lines.",
+          "Keep a low threshold for invasive monitoring."
+        ]
+      },
+      {
+        "h": "4. Pregnancy and pulmonary hypertension",
+        "points": [
+          "A left-to-right shunt can cause **irreversible pulmonary hypertension**; in **Eisenmenger syndrome the shunt reverses**.",
+          "Maternal **mortality with pulmonary hypertension is about 30%**, and **50% of cyanotic women deteriorate** in pregnancy.",
+          "If regional analgesia is used it should be a **slow incremental epidural** to avoid sudden falls in SVR.",
+          "With **stenotic lesions, GA may be safer**."
+        ]
+      }
+    ],
+    "followup": "Why does a fall in SVR matter so much in a patient with Eisenmenger syndrome?"
+  }
+]

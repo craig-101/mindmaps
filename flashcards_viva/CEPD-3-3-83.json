@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old boy with Down's syndrome is listed for adenotonsillectomy for obstructive sleep apnoea. He had an AVSD repaired at 5 months, and his mother says he snores loudly and has frequent chest infections. He is otherwise well and has no neck symptoms.",
+    "questions": [
+      "What airway problems do you anticipate in Down's syndrome?",
+      "What are the implications of his cardiac history?",
+      "How will you assess and manage the cervical spine?",
+      "How will you plan his postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Airway", "points": [
+        "**OSA occurs in 50–75%**, due to macroglossia, a narrow midface and hypotonia.",
+        "Intubation itself is **rarely difficult**, but **postoperative upper airway obstruction** is common.",
+        "**Subglottic stenosis in 2–6%** may be undiagnosed, so use a **tube 1 mm smaller than predicted** and a leak test is essential.",
+        "Reflux and hypotonia contribute to **chronic lower respiratory tract infection**, and immune dysfunction adds to post-op chest infection risk; reflux also requires aspiration precautions."
+      ]},
+      {"h": "2. Heart", "points": [
+        "Congenital heart disease occurs in **16–60%**: AVSD, ASD, VSD, PDA and Fallot.",
+        "These lesions cause **early, severe pulmonary hypertension**, which is why repair is undertaken **under 6 months**.",
+        "Assess current function with an **echo**.",
+        "After cardiac surgery, post-extubation **stridor occurs in 33–38%**, which supports a smaller tube."
+      ]},
+      {"h": "3. Cervical spine", "points": [
+        "Atlanto-axial instability is **asymptomatic in 10–20% and symptomatic in 1.5%**, due to a lax transverse ligament and odontoid anomalies.",
+        "**Symptoms best predict post-op injury**; routine pre-op cervical X-ray screening is no longer recommended, so assess for symptoms of instability.",
+        "Handle the neck **carefully in all** patients, as atlanto-occipital instability also occurs.",
+        "**Avoid hypotension** to preserve cord perfusion."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**Plan HDU** for postoperative airway obstruction and agitation.",
+        "**Post-op agitation is common**; hypotonia and lax joints also mean careful padding.",
+        "**Any new postoperative neurology must be investigated urgently**, because atlanto-axial instability can cause cord compression after surgery."
+      ]}
+    ],
+    "followup": "Why is routine preoperative cervical spine X-ray no longer recommended, and what would you do instead?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 25-year-old woman with Down's syndrome needs a general anaesthetic for dental extraction and examination of the ears. She lives in supported accommodation and her carer reports she takes levothyroxine.",
+    "questions": [
+      "Outline the genetics and epidemiology of Down's syndrome.",
+      "Which non-cardiac systems are affected and why do they matter?",
+      "Are there any drug considerations?",
+      "What neurological features are relevant to consent and recovery?"
+    ],
+    "answer": [
+      {"h": "1. Genetics and epidemiology", "points": [
+        "**Trisomy 21 in 95%**; the rest are translocation or mosaic forms.",
+        "Incidence is **1 in 700 live births**, rising with maternal age.",
+        "**45% now survive to 60**, so anaesthetists increasingly meet adults with Down's syndrome."
+      ]},
+      {"h": "2. Other systems", "points": [
+        "**Hypothyroidism is common**, so check thyroid function; diabetes is also more common.",
+        "GI: **reflux (aspiration precautions)**, duodenal and oesophageal atresia, Hirschsprung's, gallstones and coeliac disease.",
+        "Haematology: neonatal polycythaemia, transient abnormal myelopoiesis and a **10–20× leukaemia risk**, especially AML-M7.",
+        "Sensory: cataracts, squint, refractive errors and glue ear (**65% need grommets**), relevant to this ENT examination.",
+        "Cervical spine **spondylosis affects 70% by 40 years**, and Klippel–Feil anomaly may make laryngoscopy difficult."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "MAC is **possibly lower**.",
+        "Atropine 'sensitivity' is **doubtful**, and atropine may actually help by supporting heart rate and drying secretions.",
+        "**Dose by size, not age**."
+      ]},
+      {"h": "4. Neurology", "points": [
+        "**IQ ranges from 20 to 80**, so capacity must be assessed individually.",
+        "**Early Alzheimer's** disease and **epilepsy (10%)** occur.",
+        "**Post-op agitation is common**, so plan a calm recovery with HDU if needed.",
+        "Hypotonia and lax joints mean **careful padding and positioning**."
+      ]}
+    ],
+    "followup": "What is the evidence on atropine 'sensitivity' in Down's syndrome, and might you still use it?"
+  }
+]

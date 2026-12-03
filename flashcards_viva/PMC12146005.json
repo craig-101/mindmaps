@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A term baby (2.9 kg) is drooling and chokes with the first feed. An NG tube cannot be passed and the X-ray shows it coiled in the upper pouch, with gas in the stomach. She is in 2 l/min nasal oxygen with SpO₂ 95%. It is 11 pm.",
+    "questions": [
+      "What is the likely diagnosis and how is it classified?",
+      "How would you manage her before surgery, and should she go to theatre tonight?",
+      "What preoperative investigations are needed and why?",
+      "Why would you avoid intubating her for transfer?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "Oesophageal atresia with **distal TOF**: the **coiled NG tube** shows the blind upper pouch, and **gas in the stomach** shows a distal fistula.",
+        "**Gross C (OA + distal TOF) is 85%**; isolated OA 7–8%, H-type 3–4%.",
+        "OA occurs in 1 in 3000–5000 births; **30% are premature and 50% have other anomalies**.",
+        "Antenatal clues: polyhydramnios, small or absent stomach, upper pouch; check the whole abdomen for duodenal atresia."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "It is **rarely an emergency**: **operate in daytime with senior staff**, so not tonight.",
+        "**Nil by mouth, head up**, oxygen as needed, **IV glucose**.",
+        "A **Replogle tube on continuous low-pressure suction** clears the upper pouch to prevent aspiration.",
+        "**Emergency ligation** is only needed if gastric distension causes decompensation."
+      ]},
+      {"h": "3. Workup", "points": [
+        "Associations include **VACTERL**, CHARGE, trisomies 18/21 and DiGeorge.",
+        "**Echo**: VSD, PDA, ToF, ASD and **right-sided arch**.",
+        "**Renal ultrasound**; **vitamin K**, FBC, point-of-care glucose and electrolytes.",
+        "**Cross-match 1 adult unit of red cells**."
+      ]},
+      {"h": "4. Avoid intubation", "points": [
+        "Positive pressure ventilation sends gas **down the fistula into the stomach** and causes **gastric inflation**.",
+        "So **don't intubate for transfer unless essential**."
+      ]}
+    ],
+    "followup": "What determines whether a primary anastomosis is possible?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same baby comes to theatre the next morning for thoracoscopic repair of her oesophageal atresia and distal tracheo-oesophageal fistula.",
+    "questions": [
+      "How would you induce anaesthesia and localise the fistula?",
+      "How would you position the tracheal tube and what are the risks?",
+      "What lines, positioning and intraoperative strategy would you use?",
+      "What are the outcomes and postoperative issues?"
+    ],
+    "answer": [
+      {"h": "1. Induction and bronchoscopy", "points": [
+        "Keep warm; **SpO₂ on the right hand**; NIRS cerebral ± splanchnic.",
+        "**Gas induction with sevoflurane, no N₂O**; topical lidocaine ≤5 mg/kg.",
+        "Maintain **spontaneous ventilation** via a nasopharyngeal tube ± propofol/dexmedetomidine.",
+        "**Rigid or flexible bronchoscopy localises the fistula** before tube placement; a guidewire or catheter can mark it."
+      ]},
+      {"h": "2. Tube position", "points": [
+        "**Blind intubation enters the fistula in up to 74%**.",
+        "Place the **tip beyond the fistula with the bevel facing anteriorly**.",
+        "Carinal or bronchial fistula: **endobronchial tube or 3–4F Fogarty occlusion**, but the **Fogarty can dislodge and block the trachea**.",
+        "Life-threatening gastric distension: **needle decompression of the left upper quadrant**, which must be ready."
+      ]},
+      {"h": "3. Lines and intraoperative", "points": [
+        "Extra large-bore IV; **arterial line in the non-dependent radial**; site the CVC by fistula location (avoid right IJ if supraclavicular).",
+        "Thoracoscopy: **near prone with 30° left tilt** (open: left lateral); watch for tube compression.",
+        "Volatile plus short-acting opioid with regional (caudal or paravertebral); **permissive hypercapnia during one-lung ventilation**.",
+        "**30-minute sit-reps** and **pause at ligation**, abandoning if unstable; a transanastomotic tube is passed via a split 3.0 tracheal tube introducer."
+      ]},
+      {"h": "4. Outcomes and postop", "points": [
+        "Thoracoscopy (not if **<2000 g or unstable**) gives shorter ventilation, less opioid and earlier feeds, with **no difference in total complications**; **leak about 12.5%**.",
+        "Stricture, reflux and recurrent fistula; **30-day mortality 1–2%**.",
+        "ICU/HDU, multimodal analgesia with a regional catheter, **early feeds via the TAT**.",
+        "Early problems: electrolytes, collapse, oedema, stridor; late: **dysmotility and strictures needing dilatation**."
+      ]}
+    ],
+    "followup": "Ventilation suddenly becomes impossible after a Fogarty catheter was placed. What has happened and what will you do?"
+  }
+]

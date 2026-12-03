@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A patient stubs a toe and describes an immediate sharp pain followed by a dull, poorly localised ache. The examiner asks you to trace the pain pathway.",
+    "questions": [
+      "Explain the two types of pain the patient describes.",
+      "What activates nociceptors?",
+      "Describe the dorsal horn and its transmitters.",
+      "Describe the ascending pathways."
+    ],
+    "answer": [
+      {"h": "1. First and second pain", "points": [
+        "**Aδ fibres** are fast: sharp, well-localised **first pain**.",
+        "**C fibres** are slow: dull, poorly localised **second pain**.",
+        "Nociceptors are **free nerve endings**: mechanical, thermal and polymodal."
+      ]},
+      {"h": "2. Nociceptor activation", "points": [
+        "Activated by **H⁺, K⁺, bradykinin, prostaglandins, 5-HT and ATP**.",
+        "This 'inflammatory soup' also **lowers the nociceptor threshold** (peripheral sensitisation)."
+      ]},
+      {"h": "3. Dorsal horn", "points": [
+        "**Aδ → laminae I and V**; **C → laminae I and II (substantia gelatinosa)**.",
+        "Transmitters: **glutamate, substance P, CGRP**.",
+        "**Wide dynamic range neurones** lie in lamina V."
+      ]},
+      {"h": "4. Ascending pathways", "points": [
+        "The **spinothalamic tract crosses within 1–2 segments** and ascends contralaterally.",
+        "**Lateral**: sensory-discriminative; **medial**: affective.",
+        "Spinoreticular and spinomesencephalic tracts also carry pain.",
+        "Thalamus → somatosensory cortex, insula and anterior cingulate."
+      ]}
+    ],
+    "followup": "Why is visceral pain referred to dermatomes?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old having a major amputation has severe preoperative limb pain with allodynia. You plan multimodal analgesia including ketamine, a gabapentinoid, an NSAID and opioids, and a TENS machine is suggested afterwards.",
+    "questions": [
+      "What is central sensitisation and how do ketamine and gabapentinoids help?",
+      "What is peripheral sensitisation and how do NSAIDs help?",
+      "Explain the gate control theory and its clinical uses.",
+      "Describe descending inhibition and the drugs that act on it."
+    ],
+    "answer": [
+      {"h": "1. Central sensitisation", "points": [
+        "**Wind-up**: repeated C-fibre input acts via **NMDA receptors**.",
+        "This produces **secondary hyperalgesia and allodynia**, as in this patient.",
+        "**Ketamine and gabapentinoids act here**; pre-emptive and multimodal analgesia target sensitisation."
+      ]},
+      {"h": "2. Peripheral sensitisation", "points": [
+        "The **inflammatory soup lowers the nociceptor threshold**.",
+        "This causes **primary hyperalgesia** at the injury site.",
+        "**NSAIDs** reduce the prostaglandin component."
+      ]},
+      {"h": "3. Gate control", "points": [
+        "**Aβ (touch) input activates inhibitory interneurones**.",
+        "These **close the 'gate'** to nociceptive transmission in the dorsal horn.",
+        "This is the basis of **rubbing, TENS and spinal cord stimulation**."
+      ]},
+      {"h": "4. Descending inhibition", "points": [
+        "**Periaqueductal grey → rostral ventromedial medulla → dorsal horn**.",
+        "Transmitters: **5-HT, noradrenaline and endogenous opioids**.",
+        "Targets for **tricyclics, SNRIs and opioids**."
+      ]}
+    ],
+    "followup": "Classify the types of pain, and where does neuropathic pain fit?"
+  }
+]

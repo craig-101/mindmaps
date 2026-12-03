@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 10-year-old boy with repaired tetralogy of Fallot is listed for elective orthopaedic surgery. The only echo report in the notes is 3 years old and describes the RV as 'not well seen'. He now reports reduced exercise tolerance.",
+    "questions": [
+      "What contextual information must you check when reading an echo report?",
+      "What are the features of tetralogy and what residual lesions do you look for after repair?",
+      "How is RV function assessed on echo?",
+      "What would make you concerned about pulmonary hypertension?"
+    ],
+    "answer": [
+      {"h": "1. Report context", "points": [
+        "Check the **date**: a report may be **outdated if the condition has changed**, as his symptoms suggest.",
+        "Note the **indication** (complete or focused study) and **image quality**: **'not seen' does not mean 'not present'**.",
+        "Record **height, weight, BP, rhythm, inotropes and whether under GA**, as these affect the findings.",
+        "**Discuss complex cases with the cardiologist**."
+      ]},
+      {"h": "2. Tetralogy", "points": [
+        "**VSD, overriding aorta, RVOTO and RVH**; the **severity of RVOTO sets the degree of cyanosis**.",
+        "After repair, **pulmonary regurgitation is common**.",
+        "Look for a **residual VSD or RVOTO** and **RV dilation**."
+      ]},
+      {"h": "3. RV function", "points": [
+        "The RV has a **complex shape**, so function is **often a visual estimate**.",
+        "**TAPSE**, interpreted with **Z-scores**.",
+        "**Fractional area change > 40%** is normal; **tissue Doppler** works for any chamber shape."
+      ]},
+      {"h": "4. Pulmonary hypertension", "points": [
+        "**RVSP = 4 × TR velocity² + RAP**: **mild 30–40, moderate 40–70, severe > 70 mmHg**.",
+        "**Septal flattening suggests RV pressure > 40 mmHg**.",
+        "A **pericardial effusion in PH suggests RV failure**."
+      ]}
+    ],
+    "followup": "How would you estimate right atrial pressure from the IVC on echo?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are given an echo report for a 4-year-old with a murmur before adenotonsillectomy. It describes situs solitus, concordant connections, a Z-score of +3.1 for the LV end-diastolic dimension, an LV fractional shortening of 34% and an unrestrictive VSD.",
+    "questions": [
+      "What is segmental analysis?",
+      "What is a Z-score and why do we use it in children?",
+      "Interpret the LV findings.",
+      "What does the VSD mean haemodynamically, and how would an ASD differ?"
+    ],
+    "answer": [
+      {"h": "1. Segmental analysis", "points": [
+        "Describes **situs** (solitus, inversus, ambiguus) and **cardiac position vs apex orientation**.",
+        "Then **venous return, atria and septum**; a **persistent left SVC occurs in about 0.5%**.",
+        "Then **AV and VA connections**, which are **concordant or discordant**."
+      ]},
+      {"h": "2. Z-scores", "points": [
+        "**Normal ranges vary with size and age**, so raw dimensions mislead.",
+        "A **Z-score is the number of SDs from the mean for age/size**.",
+        "**Normal is −2 to +2**, so +3.1 means a **dilated LV**."
+      ]},
+      {"h": "3. LV function", "points": [
+        "**Fractional shortening normal 30–45%**, so 34% is normal.",
+        "**Ejection fraction normal 50–80%**; **dP/dt > 1,200 mmHg/s** needs an MR jet.",
+        "**Look at the ventricular response to a lesion**: the LV is dilating in response to the VSD."
+      ]},
+      {"h": "4. VSD vs ASD", "points": [
+        "**VSD is the commonest CHD** and causes **LV volume overload**, explaining the dilated LV.",
+        "An **unrestrictive VSD allows free LV→RV flow**.",
+        "**ASD** (~10% of CHD) causes **RV volume overload**; use a **bubble study if suspected but not seen**.",
+        "Gradients are estimated with the **Bernoulli equation, ΔP = 4V²**."
+      ]}
+    ],
+    "followup": "What are the limitations of paediatric echocardiography that you should bear in mind?"
+  }
+]

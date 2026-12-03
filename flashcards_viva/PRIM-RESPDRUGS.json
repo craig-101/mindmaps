@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old woman with brittle asthma arrives in the emergency department with acute severe asthma. She has had several salbutamol nebulisers and is tremulous and tachycardic; her K⁺ is 3.1 mmol/l and lactate is raised. She takes theophylline and has just started a drug known to be an enzyme inhibitor.",
+    "questions": [
+      "Describe the first- and second-line drug treatment of acute severe asthma.",
+      "Explain the mechanism and side effects of β₂-agonists, relating them to her bloods.",
+      "Why is her theophylline a concern?",
+      "If she needs intubation, which anaesthetic agents would you choose and how would you ventilate her?"
+    ],
+    "answer": [
+      {"h": "1. Treatment", "points": [
+        "First: **O₂, nebulised salbutamol and ipratropium, and steroids** (**hydrocortisone 100 mg IV** or **prednisolone 40–50 mg**).",
+        "**Steroids take hours to act**, so give them early.",
+        "Second line: **IV magnesium 1.2–2 g over 20 min**, which relaxes smooth muscle via **Ca²⁺ antagonism**.",
+        "Then **aminophylline** or a **salbutamol infusion**."
+      ]},
+      {"h": "2. β₂-agonists", "points": [
+        "They **increase cAMP**, causing **bronchial smooth muscle relaxation**.",
+        "Side effects are **tachycardia, tremor, hypokalaemia, hyperglycaemia and lactic acidosis**, which explain her bloods.",
+        "**Ipratropium** adds benefit by **blocking M₃-mediated** (vagal) bronchoconstriction."
+      ]},
+      {"h": "3. Theophylline", "points": [
+        "Theophylline and aminophylline act by **PDE inhibition and adenosine antagonism**.",
+        "They have a **narrow therapeutic index**, and **levels are raised by enzyme inhibitors**.",
+        "Toxicity causes **arrhythmias, seizures and vomiting**, so check her level before giving aminophylline."
+      ]},
+      {"h": "4. Anaesthesia and ventilation", "points": [
+        "**Volatiles (sevoflurane)** and **ketamine** are **bronchodilators**.",
+        "**Avoid histamine releasers** (morphine, atracurium) in brittle asthma.",
+        "Ventilate with a **low rate and long expiratory time** to **avoid gas trapping** and breath stacking."
+      ]}
+    ],
+    "followup": "Why does a long expiratory time matter in a ventilated asthmatic?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to classify the drugs used in chronic airway disease, and then describes a patient with upper airway obstruction from a tumour being given heliox while awaiting surgery.",
+    "questions": [
+      "Classify bronchodilators with examples of short- and long-acting drugs.",
+      "What anti-inflammatory and newer drugs are used in asthma?",
+      "How does heliox help in upper airway obstruction?",
+      "What other drugs act on airway secretions?"
+    ],
+    "answer": [
+      {"h": "1. Bronchodilators", "points": [
+        "**β₂-agonists**: **salbutamol** (short-acting), **salmeterol and formoterol** (long-acting).",
+        "**Anticholinergics**: **ipratropium** (short), **tiotropium** (long); they **block M₃ bronchoconstriction**.",
+        "**Methylxanthines**: **aminophylline and theophylline**.",
+        "**Magnesium** in acute severe asthma."
+      ]},
+      {"h": "2. Anti-inflammatory and biologics", "points": [
+        "**Corticosteroids**: **inhaled for maintenance**, oral or IV in exacerbations.",
+        "**Montelukast**, a **leukotriene antagonist**, is useful in **aspirin-sensitive asthma**.",
+        "**Biologics** for severe asthma: **anti-IgE (omalizumab)** and **anti-IL-5**."
+      ]},
+      {"h": "3. Heliox", "points": [
+        "**Heliox reduces turbulence** in upper airway obstruction.",
+        "This is because of its **low density**, which **improves turbulent flow**."
+      ]},
+      {"h": "4. Mucolytics", "points": [
+        "**Acetylcysteine** is used as a mucolytic."
+      ]}
+    ],
+    "followup": "Why are enzyme inhibitors dangerous in a patient taking theophylline?"
+  }
+]

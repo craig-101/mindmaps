@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman on long-term prednisolone for rheumatoid arthritis has a laparotomy. She missed her morning dose. Postoperatively she is hypotensive and the hypotension does not respond to vasopressors.",
+    "questions": [
+      "What is the likely diagnosis and why has it occurred?",
+      "Describe the zones of the adrenal cortex and their hormones.",
+      "What are the actions of cortisol, and how much is produced normally and under stress?",
+      "How would you prevent this, and how do steroid doses compare?"
+    ],
+    "answer": [
+      {"h": "1. Adrenal crisis", "points": [
+        "**Hypotension resistant to vasopressors** suggests an **adrenal crisis**.",
+        "**Long-term steroids suppress the HPA axis**, so she cannot mount a stress response.",
+        "**Cortisol is permissive for catecholamines**, which explains why vasopressors fail."
+      ]},
+      {"h": "2. Adrenal cortex", "points": [
+        "**Zona glomerulosa**: aldosterone.",
+        "**Fasciculata**: cortisol.",
+        "**Reticularis**: androgens.",
+        "The **medulla** releases adrenaline and noradrenaline."
+      ]},
+      {"h": "3. Cortisol", "points": [
+        "Normal output is **about 20 mg/day**, rising to **100+ mg/day under stress**.",
+        "It drives **gluconeogenesis**, is anti-inflammatory and is **permissive for catecholamine action**.",
+        "Cortisol is one of the **counter-regulatory hormones** that raise glucose in stress."
+      ]},
+      {"h": "4. Steroid cover", "points": [
+        "Give **perioperative hydrocortisone** to avoid adrenal crisis.",
+        "Equivalence: **hydrocortisone 20 mg = prednisolone 5 mg**.",
+        "Most axes, including this one, are controlled by **negative feedback**, which is why exogenous steroids suppress endogenous production."
+      ]}
+    ],
+    "followup": "Why does a phaeochromocytoma need α-blockade before β-blockade?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with type 1 diabetes is fasted for a long morning list. Their K⁺ is 5.8 mmol/l. The examiner asks you to explain the control of blood glucose.",
+    "questions": [
+      "How is insulin released from β cells?",
+      "What are the actions of insulin, including on potassium?",
+      "Which hormones oppose insulin and how?",
+      "What are the perioperative priorities in diabetes?"
+    ],
+    "answer": [
+      {"h": "1. Insulin release", "points": [
+        "Insulin comes from the **β cells of the islets**.",
+        "Release is triggered by **↑ glucose**, which enters via **GLUT2** and leads to **closure of ATP-sensitive K⁺ channels**."
+      ]},
+      {"h": "2. Insulin actions", "points": [
+        "↑ glucose uptake via **GLUT4 in muscle and fat**.",
+        "Promotes **glycogen, fat and protein synthesis**.",
+        "**Drives K⁺ into cells**, so insulin lowers both glucose and K⁺, relevant to this hyperkalaemic patient."
+      ]},
+      {"h": "3. Counter-regulation", "points": [
+        "**Glucagon, adrenaline, cortisol and growth hormone** oppose insulin.",
+        "They raise glucose by **glycogenolysis and gluconeogenesis**.",
+        "Several act together in stress, which is why surgery raises glucose."
+      ]},
+      {"h": "4. Perioperative care", "points": [
+        "**Type 1** diabetes is insulin deficiency and risks **DKA**; type 2 is insulin resistance and risks the **hyperosmolar state**.",
+        "**Avoid hypoglycaemia**.",
+        "Use a **VRIII** when the fast is long, as here."
+      ]}
+    ],
+    "followup": "What are the anaesthetic implications of hypothyroidism?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During a thyroidectomy for hyperthyroidism, the patient becomes tachycardic and hot. The examiner wants to discuss the thyroid and pituitary.",
+    "questions": [
+      "What does the anterior and posterior pituitary secrete, and how are they controlled?",
+      "What are the thyroid hormones and their actions?",
+      "What is the differential diagnosis of this intraoperative event?",
+      "How is plasma calcium regulated?"
+    ],
+    "answer": [
+      {"h": "1. Pituitary", "points": [
+        "**Anterior**: GH, ACTH, TSH, FSH, LH and prolactin, controlled by hypothalamic **portal releasing hormones**.",
+        "**Posterior**: ADH and oxytocin, which are **made in the hypothalamus**.",
+        "Most axes are controlled by **negative feedback loops**."
+      ]},
+      {"h": "2. Thyroid hormones", "points": [
+        "Mostly **T₄**, with **T₃ the active** form; both bound to **TBG**.",
+        "They ↑ metabolic rate, O₂ consumption, heat production and **β-receptor sensitivity**.",
+        "Hyperthyroidism: tachycardia, AF, thyroid storm; hypothyroidism: bradycardia, hypothermia, slow drug metabolism."
+      ]},
+      {"h": "3. Differential", "points": [
+        "**Thyroid storm**, explained by the raised metabolic rate, heat and β-sensitivity.",
+        "**Thyroid storm can mimic malignant hyperthermia**, so both must be considered."
+      ]},
+      {"h": "4. Calcium", "points": [
+        "**PTH ↑ Ca²⁺** via bone, kidney and calcitriol.",
+        "**Calcitriol** increases gut absorption.",
+        "**Calcitonin** has only a minor role in humans, so PTH is the key regulator."
+      ]}
+    ],
+    "followup": "Where are ADH and oxytocin synthesised, and how do they reach the posterior pituitary?"
+  }
+]

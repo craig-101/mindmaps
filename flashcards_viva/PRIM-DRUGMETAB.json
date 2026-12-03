@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old man has suxamethonium for an emergency appendicectomy. At the end of a 30-minute procedure he has no twitches on train-of-four. His brother had a similar problem. He also tells you codeine 'never works' for him.",
+    "questions": [
+      "What is the likely cause of his prolonged paralysis, and how would you confirm it?",
+      "Which other drugs are metabolised by esterases or in plasma?",
+      "Explain why codeine may not work for him.",
+      "List other pharmacogenetic conditions relevant to anaesthesia."
+    ],
+    "answer": [
+      {"h": "1. Suxamethonium apnoea", "points": [
+        "Inherited **plasma cholinesterase variants cause prolonged suxamethonium apnoea**.",
+        "The **dibucaine number identifies cholinesterase variants**, confirming the diagnosis."
+      ]},
+      {"h": "2. Esterases and extrahepatic metabolism", "points": [
+        "Esterases metabolise **suxamethonium, remifentanil, esmolol and atracurium**.",
+        "**Remifentanil's esterase metabolism is organ-independent.**",
+        "**Hofmann degradation** of atracurium and cisatracurium depends on **pH and temperature**.",
+        "Other extrahepatic sites include **lung, kidney and gut wall**."
+      ]},
+      {"h": "3. Codeine", "points": [
+        "Codeine is a **prodrug converted to morphine by CYP2D6**.",
+        "**CYP2D6 poor metabolisers** get little analgesia; **ultra-rapid metabolisers** produce more morphine.",
+        "This is why **codeine is unreliable**."
+      ]},
+      {"h": "4. Other conditions", "points": [
+        "**Malignant hyperthermia (RYR1).**",
+        "**Acute porphyria**, triggered by **thiopental and etomidate**.",
+        "**Glucose-6-phosphate dehydrogenase deficiency.**",
+        "**Slow acetylators**: hydralazine and isoniazid."
+      ]}
+    ],
+    "followup": "Name some other prodrugs used in anaesthetic and perioperative practice."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old woman on warfarin is started on clarithromycin for a chest infection and her INR rises to 6. Her neighbour on the ward takes carbamazepine and needs higher doses of several drugs.",
+    "questions": [
+      "What is the purpose of drug metabolism?",
+      "Describe phase I and phase II reactions with examples.",
+      "Explain enzyme induction and inhibition, with examples.",
+      "What other types of drug interaction are there?"
+    ],
+    "answer": [
+      {"h": "1. Purpose", "points": [
+        "Metabolism makes drugs **more water-soluble for excretion**.",
+        "It **usually inactivates** drugs, but can **activate prodrugs** or produce **toxic metabolites**."
+      ]},
+      {"h": "2. Phases", "points": [
+        "**Phase I alters structure**: oxidation, reduction and hydrolysis, largely by **cytochrome P450 (mainly CYP3A4, 2D6, 2C9, 2C19, 1A2)**.",
+        "**CYP3A4 handles most anaesthetic drugs.**",
+        "**Phase II conjugates**: glucuronidation, sulfation, acetylation, methylation.",
+        "Morphine → **M3G (inactive)** and **M6G (active, renally excreted)**."
+      ]},
+      {"h": "3. Induction and inhibition", "points": [
+        "**Inducers lower drug levels**: rifampicin, carbamazepine, phenytoin, chronic alcohol, smoking (CYP1A2), St John's wort; they **reduce the effect of warfarin, contraceptives and steroids**.",
+        "**Inhibitors raise levels**: erythromycin/clarithromycin, azoles, grapefruit, amiodarone, cimetidine, acute alcohol; they **increase the effect of warfarin, midazolam and fentanyl**.",
+        "Hence clarithromycin raised her INR."
+      ]},
+      {"h": "4. Other interactions", "points": [
+        "**Pharmaceutical**: precipitation, e.g. **thiopental with acidic drugs**.",
+        "**Pharmacokinetic**: **protein binding displacement**.",
+        "**Pharmacodynamic**: **synergy (propofol + opioid)**, serotonin syndrome."
+      ]}
+    ],
+    "followup": "Why is M6G accumulation a concern in renal failure?"
+  }
+]

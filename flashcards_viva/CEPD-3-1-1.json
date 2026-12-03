@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old, 18 kg boy is listed for an open abdominal procedure. He has had nothing to drink for 6 hours. Heart rate is 140/min with cool peripheries; BP is normal.",
+    "questions": [
+      "Calculate his hourly maintenance fluid and his fasting deficit. How will you replace it?",
+      "How do you assess the degree of dehydration in a child?",
+      "What fluid will you give intraoperatively and how much for third-space losses?",
+      "What are your concerns about glucose-containing fluids?"
+    ],
+    "answer": [
+      {"h": "1. Maintenance and deficit", "points": [
+        "**Holliday–Segar (4-2-1)**: 4 ml/kg/h for the first 10 kg plus 2 ml/kg/h for the next 10 kg = 40 + 16 = **56 ml/h**.",
+        "**Starvation deficit = hourly rate × hours starved** = 56 × 6 ≈ 336 ml.",
+        "Give **50% in the first hour and 50% over the next 2 hours**.",
+        "Shorter fasts help: **clear fluids are allowed up to 2 h** before surgery."
+      ]},
+      {"h": "2. Dehydration", "points": [
+        "Mild is 5%, moderate 10% and severe 15%, corresponding to deficits of **50, 100 and 150 ml/kg**.",
+        "**Tachycardia and vasoconstriction appear first**; pulse rate and volume are the best indicators.",
+        "**Hypotension is a late, ominous sign**, so a normal BP does not exclude significant dehydration.",
+        "Young children **cannot respond to thirst** themselves, making them more vulnerable."
+      ]},
+      {"h": "3. Intraoperative fluid", "points": [
+        "Use **isotonic fluids**: hypotonic 0.18% saline is now banned in children (NPSA 2007, NICE 2015).",
+        "Third-space losses for **abdominal surgery are 6–10 ml/kg/h** (thoracic 4–7, superficial/eye/neuro 1–2), replaced with saline or Hartmann's.",
+        "Replace gut losses **1:1 with saline**.",
+        "Blood loss: crystalloid 3:1 or colloid 1:1; **never glucose for volume replacement**."
+      ]},
+      {"h": "4. Glucose", "points": [
+        "**5% dextrose causes hyperglycaemia**, which worsens ischaemic brain injury.",
+        "Pre-op hypoglycaemia is rare, so use **1–2.5% dextrose or check the glucose**.",
+        "Exceptions where glucose is needed: **propranolol** (causes and masks hypoglycaemia), regional blocks and high-dose opioids that blunt the stress response; neonates need 10% dextrose.",
+        "Stored blood is high in glucose."
+      ]}
+    ],
+    "followup": "Why is an infant's maintenance requirement per kg (100 ml/kg/day) so much higher than an adult's (35 ml/kg/day)?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 3 kg neonate with gastroschisis is having surgery. Preoperative Hb corresponds to a haematocrit of 0.50 and you will accept a haematocrit of 0.30. Sodium is 128 mmol/l.",
+    "questions": [
+      "Describe the distribution of body water in neonates compared with adults.",
+      "How are ECF volume and osmolality controlled, and how does renal function differ in the neonate?",
+      "Calculate the allowable blood loss and describe how you would replace losses.",
+      "How would you calculate the sodium deficit?"
+    ],
+    "answer": [
+      {"h": "1. Body water", "points": [
+        "Total body water is **78% in a neonate** (80% preterm) compared with 60% in adults.",
+        "**ECF is 45% of body weight in neonates versus 20% in adults**, so they have a large ECF.",
+        "ECF contains mainly Na⁺, Cl⁻ and HCO₃⁻; ICF mainly K⁺ and Mg²⁺.",
+        "Water moves between ECF and ICF by **osmosis** and across capillaries by **Starling forces**, with lymphatics returning protein."
+      ]},
+      {"h": "2. Control", "points": [
+        "**ECF volume is regulated via sodium**, sensed by baroreceptors and adjusted by the renin–angiotensin–aldosterone system.",
+        "**Osmolality is controlled by ADH and thirst.**",
+        "**Neonatal GFR is only 25–30%** of adult values, reaching 90% by 4 weeks, so the neonate handles fluid and sodium loads poorly."
+      ]},
+      {"h": "3. Allowable blood loss", "points": [
+        "**ABL = weight × EBV × (H0 − H1)/Ha**, where Ha is the average of H0 and H1.",
+        "Here Ha = 0.40, so ABL = 3 × EBV × 0.20/0.40 = **1.5 × EBV** ml; you need to know EBV by age.",
+        "**Plan this before major surgery**; major surgical blood loss always needs replacing.",
+        "Human albumin solution is **best for volume in neonates**; never use glucose.",
+        "Gastroschisis can **lose up to 35 ml/kg/h**, so ongoing losses must be anticipated."
+      ]},
+      {"h": "4. Sodium deficit", "points": [
+        "**Deficit = weight × (desired − measured) × 0.3**.",
+        "Normal requirements are **Na⁺ 3 and K⁺ 2 mmol/kg/day**.",
+        "Dextrose 4–5% in maintenance prevents ketosis; neonates need 10% dextrose."
+      ]}
+    ],
+    "followup": "Why should glucose-containing solutions never be used to replace blood or volume loss?"
+  }
+]

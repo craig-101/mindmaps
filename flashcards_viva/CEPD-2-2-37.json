@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 8-month-old, 8 kg infant has had an open procedure and is in recovery, crying and distressed. A caudal was not possible. Recovery staff ask you to write up postoperative analgesia for the ward.",
+    "questions": [
+      "How will you assess his pain and what are your general principles?",
+      "How does paracetamol work and how will you prescribe it?",
+      "Can he have an NSAID? What are the doses and cautions?",
+      "Is codeine appropriate?"
+    ],
+    "answer": [
+      {"h": "1. Principles", "points": [
+        "**Assess pain with age-specific tools**, because effective management depends on accurate assessment.",
+        "Use **multimodal analgesia**, combining drugs with different actions.",
+        "Account for **immature pharmacology** in infants.",
+        "**No intramuscular injections in an awake child.**"
+      ]},
+      {"h": "2. Paracetamol", "points": [
+        "It acts **centrally** on prostaglandins, 5-HT and NMDA pathways.",
+        "It is a **mild analgesic alone but better combined** with other drugs.",
+        "Maximum **90 mg/kg/day** in infants (60 mg/kg/day in neonates), limiting the course to 5 days or less.",
+        "A **rectal loading dose of 20–40 mg/kg** is worthwhile, but rectal absorption is very variable (25–98%); IV paracetamol is now widely used.",
+        "Toxicity is from **NAPQI**, produced by P450 and cleared by glutathione."
+      ]},
+      {"h": "3. NSAIDs", "points": [
+        "At 8 months he is **old enough: NSAIDs are not used under 6 months**.",
+        "**Ibuprofen 5 mg/kg 6-hourly** or diclofenac 1 mg/kg 8-hourly; IV ketorolac for no more than 2 days.",
+        "**No aspirin**, because of Reye's syndrome.",
+        "Cautions: platelet dysfunction and GI bleeding, renal impairment, asthma and concerns after spinal fusion."
+      ]},
+      {"h": "4. Codeine", "points": [
+        "Codeine is a **prodrug**, and about **10% are poor metabolisers** who get little analgesia.",
+        "It was given as 1 mg/kg orally or rectally, **never IV because it causes hypotension**, and causes constipation.",
+        "**Codeine is now contraindicated in young children**, so it should not be prescribed."
+      ]}
+    ],
+    "followup": "Why is the rectal route for paracetamol unreliable, and how does that influence the loading dose?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 3-week-old neonate, 3.5 kg, is on the neonatal unit after major abdominal surgery and needs opioid analgesia. The nurses ask about morphine nurse-controlled analgesia.",
+    "questions": [
+      "What environment is needed for opioid analgesia in this baby?",
+      "Why do neonates handle morphine differently, and how will you dose it?",
+      "When might you choose fentanyl instead, and what are its problems?",
+      "What adjuncts could you add, and what are their risks?"
+    ],
+    "answer": [
+      {"h": "1. Setting", "points": [
+        "Parenteral opioids should be used **only in a specialist environment** with the knowledge and facilities to manage them.",
+        "**Cardiorespiratory monitoring is mandatory.**",
+        "Anticipate complications and have **naloxone available** to treat them promptly."
+      ]},
+      {"h": "2. Morphine", "points": [
+        "Morphine is the **drug of choice**; it can be given orally, IV, SC or by nurse-controlled analgesia.",
+        "Neonatal elimination is **slow and variable**, so use **lower doses and longer intervals** and watch for accumulation.",
+        "IV infusion is **5–30 µg/kg/h**.",
+        "Neonatal NCA: **bolus 10 µg/kg with a 20-minute lockout**; infant NCA may add a background of 5–20 µg/kg/h."
+      ]},
+      {"h": "3. Fentanyl", "points": [
+        "Fentanyl is about **100 times as potent as morphine**, used at 1–10 µg/kg/h on ICU.",
+        "It is **better in pulmonary hypertension**.",
+        "Problems are **tolerance and chest wall rigidity**."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "**Clonidine** is an α2 agonist acting at the dorsal horn, mostly given caudally with local anaesthetic; oral 4 µg/kg as a premed.",
+        "It causes sedation and hypotension, and **apnoea in neonates**.",
+        "**Ketamine** is an NMDA antagonist, analgesic at low dose (<1 mg/kg); there are more NMDA receptors early in life, but **little infant data**."
+      ]}
+    ],
+    "followup": "Why might fentanyl be preferred to morphine in a neonate with pulmonary hypertension?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-day-old term baby boy is brought to the emergency department grey, tachypnoeic and poorly perfused. He was well at birth. SpO₂ is 70% and does not improve with oxygen. Femoral pulses are absent, the liver is enlarged and a gas shows a metabolic acidosis that has not responded to a fluid bolus.",
+    "questions": [
+      "What are the common causes of a collapsed newborn, and which is most likely here?",
+      "What is your immediate management of the suspected cause?",
+      "What oxygenation and ventilation targets will you use, and why?",
+      "How will you secure his airway safely?"
+    ],
+    "answer": [
+      {"h": "1. Differential", "points": [
+        "Sudden unexpected postnatal collapse affects healthy term babies in the first 7 days; **resuscitate and diagnose together** as a multidisciplinary crisis.",
+        "The commonest causes are **congenital heart disease, sepsis and metabolic disease**; also consider CAH and non-accidental injury.",
+        "**Cyanosis despite oxygen, absent femorals, hepatomegaly and acidosis not responding to fluid** all point to **duct-dependent CHD** (6–8 per 1000)."
+      ]},
+      {"h": "2. Prostaglandin", "points": [
+        "Start **prostaglandin at 5 ng/kg/min if the duct is open**, or **20–100 ng/kg/min if it has closed**.",
+        "Side effects are **apnoea, fever and hypotension**, so be ready to ventilate.",
+        "Still give **antibiotics ± aciclovir within 1 h**, as sepsis cannot be excluded, keep him warm and correct glucose.",
+        "**Avoid femoral lines if TGA** is possible."
+      ]},
+      {"h": "3. Targets", "points": [
+        "For a duct-dependent lesion target **SpO₂ 75–85%**, with **FiO₂ 30–40%**, to **balance Qp:Qs**.",
+        "Keep **PaCO₂ 5–6 kPa**; a baby who is **pink but shocked** suggests **pulmonary overcirculation**.",
+        "Use **pre- and post-ductal probes**.",
+        "By contrast, with sepsis or raised ICP target **SpO₂ > 95%**."
+      ]},
+      {"h": "4. Airway and induction", "points": [
+        "**Resuscitate first**, and anticipate a difficult airway.",
+        "Have **atropine 20 µg/kg** and an **adrenaline 1 µg/kg bolus** ready.",
+        "Use a **Miller size 1** blade and **3.5 tube at term**.",
+        "Induce with **ketamine, fentanyl and a neuromuscular blocker**; the **circulation time is slow**, and he will **desaturate rapidly**, so ventilate gently."
+      ]}
+    ],
+    "followup": "Why might giving this baby 100% oxygen make him worse?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-day-old baby is brought in floppy and mottled with a temperature of 35.5 °C, heart rate 190 and respiratory rate 65. Blood glucose is low. Sodium is 124 mmol/L and potassium 7.1 mmol/L. Examination of the genitalia is ambiguous.",
+    "questions": [
+      "What is your differential diagnosis?",
+      "What investigations would you send?",
+      "How will you manage the circulation?",
+      "What else must you always consider in a collapsed newborn?"
+    ],
+    "answer": [
+      {"h": "1. Differential", "points": [
+        "**Sepsis**: early-onset sepsis is 0.5 per 1000 with **10% mortality**; criteria include **temperature > 38.5 or < 36 °C, HR > 180 or < 100, RR > 50**. Organisms include GBS, Listeria, E. coli and HSV.",
+        "**Congenital adrenal hyperplasia**: a **salt-losing crisis in week 1** gives **low Na⁺, high K⁺ and low glucose**, with **ambiguous genitalia in girls**.",
+        "**Metabolic disease**: hypoglycaemia, lactic acidosis and hyperammonaemia; ask about consanguinity."
+      ]},
+      {"h": "2. Investigations", "points": [
+        "Check a **gas, lactate, glucose and ammonia** to screen for metabolic disease.",
+        "Take cultures but **do not delay antibiotics** for them.",
+        "Electrolytes confirm the CAH picture."
+      ]},
+      {"h": "3. Circulation", "points": [
+        "Access via **IV, IO or umbilical vein**; give **10 ml/kg boluses and reassess** each time.",
+        "Start **adrenaline 0.1–1 µg/kg/min after 40 ml/kg**.",
+        "**Refractory shock: hydrocortisone 2.5 mg/kg**; for CAH, give **saline and hydrocortisone** and correct electrolytes.",
+        "**Hypotension is a late sign** in neonates; target a **MAP of about 40 mmHg at term**."
+      ]},
+      {"h": "4. Non-accidental injury", "points": [
+        "**Always consider NAI**.",
+        "Signs include **subdural and retinal bleeds**, encephalopathy, a **bulging fontanelle and seizures**.",
+        "Have a **low threshold to refer**, and support and inform the parents throughout."
+      ]}
+    ],
+    "followup": "Why is hypotension an unreliable marker of shock in a neonate?"
+  }
+]

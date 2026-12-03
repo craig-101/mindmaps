@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a curve of indicator concentration against time after a bolus injection into the right atrium. The curve rises steeply, decays, and then shows a second small hump before returning to baseline.",
+    "questions": [
+      "State the Fick principle and how it is used to measure cardiac output.",
+      "Explain the Stewart–Hamilton equation and what this curve represents.",
+      "What is the second hump?",
+      "Describe pulmonary artery thermodilution and its sources of error."
+    ],
+    "answer": [
+      {"h": "1. Fick principle", "points": [
+        "**CO = VO₂ / (CaO₂ − CvO₂)**: oxygen uptake divided by the arteriovenous O₂ content difference.",
+        "The **direct Fick** method is the **gold standard** but needs a **mixed venous sample and a measurement of VO₂**.",
+        "An **indirect (CO₂) Fick** method uses **partial rebreathing (NICO)**.",
+        "The Fick principle **underlies thermodilution and other methods**."
+      ]},
+      {"h": "2. Stewart–Hamilton", "points": [
+        "**CO = amount of indicator / ∫ concentration dt**: the dose divided by the **area under the dilution curve**.",
+        "A larger cardiac output dilutes the indicator faster, giving a smaller area and so a higher calculated CO.",
+        "Indicators include **dye (indocyanine green)** and **lithium** (used for LiDCO calibration)."
+      ]},
+      {"h": "3. Recirculation", "points": [
+        "The second hump is the **recirculation hump**, seen with **dye dilution** as indicator returns round the circulation.",
+        "You should be able to **draw a thermodilution curve and its recirculation** in the exam."
+      ]},
+      {"h": "4. Thermodilution", "points": [
+        "**Cold saline** is injected into the **RA** and a **thermistor in the PA** records the temperature change.",
+        "CO is calculated from the **area under the temperature–time curve**.",
+        "Errors arise from **tricuspid regurgitation, shunts and injection technique**: **TR and shunts invalidate PA thermodilution**.",
+        "**Continuous** measurement uses a **heating filament** on the PA catheter; **transpulmonary (PiCCO)** uses a **central venous injection** and a **femoral arterial thermistor**."
+      ]}
+    ],
+    "followup": "Why does tricuspid regurgitation make PA thermodilution unreliable?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old is having an open bowel resection and you are using an oesophageal Doppler probe for goal-directed fluid therapy. The display shows a short corrected flow time and a low peak velocity. Later he develops fast atrial fibrillation, and a colleague suggests switching to an uncalibrated pulse contour device.",
+    "questions": [
+      "Explain the Doppler principle and why the beam angle matters.",
+      "How does the oesophageal Doppler estimate cardiac output, and what do FTc and peak velocity tell you?",
+      "What are the limitations of pulse contour analysis, particularly now?",
+      "How else could you measure CO, and how would you choose a method?"
+    ],
+    "answer": [
+      {"h": "1. Doppler principle", "points": [
+        "The frequency shift is **Δf = 2 f v cos θ / c**, where v is blood velocity and θ the beam angle.",
+        "The angle should be **< 20°**; at 90° **cos θ = 0**, so no shift is detected.",
+        "**Doppler accuracy depends on the beam angle**."
+      ]},
+      {"h": "2. Oesophageal Doppler", "points": [
+        "It measures **descending aorta flow × cross-sectional area**.",
+        "**Corrected flow time (FTc)** reflects **preload**; **peak velocity** reflects **contractility**.",
+        "It is used for **goal-directed fluids**."
+      ]},
+      {"h": "3. Pulse contour analysis", "points": [
+        "The **arterial waveform area relates to stroke volume**.",
+        "Devices may be **calibrated (PiCCO, LiDCO)** or **uncalibrated (FloTrac)**.",
+        "They **need a good trace and a regular rhythm**, so fast AF makes them unreliable."
+      ]},
+      {"h": "4. Alternatives and choice", "points": [
+        "**Echocardiography**: **velocity–time integral × LVOT area = SV**, and it also gives structure, function and filling.",
+        "**Bioimpedance and bioreactance**: thoracic impedance changes with blood volume; **non-invasive but less accurate**.",
+        "Choice balances **accuracy against invasiveness**, and **trend tracking is often more useful than absolute values**."
+      ]}
+    ],
+    "followup": "Why is trend tracking often more useful than the absolute cardiac output value?"
+  }
+]

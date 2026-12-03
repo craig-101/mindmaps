@@ -1,0 +1,63 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital wants to introduce an enhanced recovery pathway for adolescents undergoing colorectal surgery. You are asked to lead the anaesthetic components.",
+    "questions": [
+      "What is ERAS and what is the paediatric evidence?",
+      "What would you change about preoperative fasting and preparation?",
+      "What would your intraoperative fluid and analgesic strategy be?",
+      "What postoperative elements would you include?"
+    ],
+    "answer": [
+      {"h": "1. Concept and evidence", "points": [
+        "ERAS **combines evidence-based elements that work synergistically**; it is patient-centred and multidisciplinary, and grew from Kehlet's 1990s fast-track surgery.",
+        "Paediatric evidence is **low quality** with few prospective or randomised studies; early bundles had **≤6 elements versus >20 in adults**.",
+        "An adolescent colorectal pathway **reduced stay from 5 to 3 days**, with less opioid and intraoperative fluid and faster return to diet; APSA's pathway includes 19 of 21 elements."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "Give **age-appropriate preoperative information**, involving adolescents in planning, to reduce anxiety and improve recovery.",
+        "Allow **clear fluids up to 1 h before (max 3 ml/kg)**, because 2-h rules lead to **6–15 h actual fasts** with no difference in gastric volume or pH.",
+        "**Carbohydrate loading reduces insulin resistance**.",
+        "**Mechanical bowel preparation causes more morbidity in children**, although avoiding it has not been adopted by APSA."
+      ]},
+      {"h": "3. Intraoperative", "points": [
+        "Avoid excess fluid: **fluids above the 90th centile were associated with stay >6 days (OR 8.1)**; don't treat isolated oliguria.",
+        "**Regional anaesthesia** blunts the stress response and insulin resistance and speeds gut recovery; PRAN data (14,917 blocks) showed no lasting harm. Options include TAP, ESP, rectus sheath, QL and paravertebral blocks.",
+        "**Multimodal analgesia**: paracetamol, NSAIDs, gabapentin, clonidine, dexmedetomidine; dexamethasone 0.1 mg/kg with caudal, to reduce opioid and improve gut motility."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**No routine NG tubes**: avoiding them gives faster feeding and discharge.",
+        "**Avoid drains** or remove them early.",
+        "**Early feeding and mobilisation**; prescribe regular paracetamol and ibuprofen.",
+        "Even **partial adoption** of the pathway helps."
+      ]}
+    ],
+    "followup": "Why does a shorter preoperative fast reduce the intraoperative fluid requirement?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy with a family history of PONV is listed for a 45-minute strabismus correction as a day case.",
+    "questions": [
+      "How would you assess his PONV risk?",
+      "What prophylaxis would you give?",
+      "What other ERAS principles apply to this day case?"
+    ],
+    "answer": [
+      {"h": "1. Risk scoring", "points": [
+        "Use the **Eberhart score**: surgery **>30 min**, age **>3 years**, **strabismus surgery**, and a **family history** of PONV.",
+        "He scores **4 points**; 0–4 points corresponds to roughly **10–70% risk**, so he is at the top end."
+      ]},
+      {"h": "2. Prophylaxis", "points": [
+        "Score the risk and **give prophylaxis to match**.",
+        "**Ondansetron 0.1 mg/kg** and **dexamethasone 0.15 mg/kg**.",
+        "Consider **aprepitant** and **TIVA**, and **minimise opioids**."
+      ]},
+      {"h": "3. Other elements", "points": [
+        "**Clear fluids until 1 h** before surgery.",
+        "Regular **paracetamol and ibuprofen** as part of multimodal analgesia to reduce opioid use.",
+        "Age-appropriate preoperative education to reduce child and parent anxiety."
+      ]}
+    ],
+    "followup": "What evidence supports early ad lib feeding in infants after pyloromyotomy?"
+  }
+]

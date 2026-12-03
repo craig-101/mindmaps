@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are shown an anaesthetic machine's gas analyser displaying CO₂, O₂, N₂O and sevoflurane concentrations breath by breath. The examiner asks how each gas is measured.",
+    "questions": [
+      "How does infrared spectroscopy work and which gases can it measure?",
+      "How is oxygen measured breath by breath?",
+      "How does a fuel cell work and what are its drawbacks?",
+      "What other methods of gas analysis do you know?"
+    ],
+    "answer": [
+      {"h": "1. Infrared", "points": [
+        "Molecules with **two or more different atoms absorb infrared**: CO₂, N₂O and volatile agents.",
+        "Each gas absorbs at **specific wavelengths**, selected using a **filter wheel** or measured **photoacoustically**.",
+        "**O₂, N₂, He and Xe do not absorb IR**, so they cannot be measured this way.",
+        "**N₂O collision broadening** affects IR CO₂ readings."
+      ]},
+      {"h": "2. Paramagnetic O₂ analyser", "points": [
+        "O₂ has **unpaired electrons**, so it is **attracted into a magnetic field**.",
+        "A **switched field creates pressure differences** proportional to O₂ concentration, giving a **fast, breath-by-breath** reading.",
+        "Older designs used a **dumbbell with nitrogen spheres**."
+      ]},
+      {"h": "3. Fuel cell", "points": [
+        "A galvanic cell with a **lead anode, gold cathode and KOH electrolyte**.",
+        "It **generates its own current proportional to PO₂**.",
+        "It is **slow** (not breath by breath) and has a **finite life**, because it is consumed as it works."
+      ]},
+      {"h": "4. Other methods", "points": [
+        "**Mass spectrometry** separates gases by mass/charge ratio.",
+        "**Raman scattering**.",
+        "**Piezoelectric quartz crystal**: volatile dissolves in an oil coating.",
+        "**Refractometry**, used to calibrate vaporisers."
+      ]}
+    ],
+    "followup": "Why can the paramagnetic analyser give a breath-by-breath reading when the fuel cell cannot?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old is on cardiopulmonary bypass and cooled to 28 °C. The perfusionist asks whether to manage the blood gases alpha-stat or pH-stat. The examiner asks how a blood gas analyser actually measures pH, PCO₂ and PO₂.",
+    "questions": [
+      "Describe the pH electrode.",
+      "Describe the Severinghaus electrode.",
+      "Describe the Clark electrode.",
+      "Which values are measured and which are derived, and what is the difference between alpha-stat and pH-stat?"
+    ],
+    "answer": [
+      {"h": "1. pH electrode", "points": [
+        "A **glass electrode sensitive to H⁺** paired with a **reference calomel or Ag/AgCl electrode**.",
+        "It produces a potential difference of **≈ 61 mV per pH unit at 37 °C**.",
+        "It is **kept at 37 °C** because the potential depends on temperature."
+      ]},
+      {"h": "2. Severinghaus (PCO₂)", "points": [
+        "**CO₂ diffuses through a membrane into a bicarbonate solution**.",
+        "This **changes the pH**, which is measured by a **glass electrode**.",
+        "It has a **slow response (minutes)** because CO₂ must diffuse and equilibrate."
+      ]},
+      {"h": "3. Clark (PO₂)", "points": [
+        "**Platinum cathode, Ag/AgCl anode**, with a **polarising voltage ≈ 0.6 V**.",
+        "**O₂ is reduced at the cathode**, so the **current is proportional to PO₂**.",
+        "It is **membrane-covered** and **consumes O₂** during measurement."
+      ]},
+      {"h": "4. Derived values and temperature", "points": [
+        "**HCO₃⁻ and base excess are calculated** from pH and PCO₂; **co-oximetry** measures Hb species using multiple wavelengths.",
+        "**Alpha-stat**: values are **uncorrected, measured at 37 °C**; used in **adults on bypass**.",
+        "**pH-stat**: values are **corrected to patient temperature**, which requires **adding CO₂**; used in **paediatric bypass**."
+      ]}
+    ],
+    "followup": "Why does the Severinghaus electrode respond more slowly than the Clark electrode?"
+  }
+]

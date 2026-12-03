@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman with a fractured neck of femur is listed for tomorrow's trauma list. You would like to give a spinal anaesthetic. Her drug chart shows prophylactic enoxaparin given at 20:00 last night, aspirin 75 mg daily and clopidogrel 75 mg daily (last dose yesterday).",
+    "questions": [
+      "How do LMWH and unfractionated heparin work, and how do they differ?",
+      "How do aspirin and clopidogrel affect platelets, and why do their effects last so long?",
+      "Can she have a spinal tomorrow morning? Explain your timing.",
+      "How would you monitor and reverse heparin if needed?"
+    ],
+    "answer": [
+      {"h": "1. Heparins", "points": [
+        "Unfractionated heparin **potentiates antithrombin**, which then **inhibits thrombin and Xa**.",
+        "LMWHs such as **enoxaparin and dalteparin act mainly against Xa**.",
+        "LMWH is **renally excreted**, so accumulation is a concern in renal impairment; **anti-Xa levels** can be measured if needed.",
+        "UFH is monitored with **APTT or ACT**."
+      ]},
+      {"h": "2. Antiplatelets", "points": [
+        "Aspirin causes **irreversible COX-1 inhibition**, so its effect lasts for the **platelet lifespan (≈ 7–10 days)**.",
+        "Clopidogrel, prasugrel and ticagrelor are **P2Y₁₂ ADP receptor blockers**."
+      ]},
+      {"h": "3. Neuraxial timing", "points": [
+        "After **prophylactic LMWH wait 12 h** before a block; after **treatment-dose LMWH wait 24 h**.",
+        "**Clopidogrel should be stopped 7 days** before neuraxial block, so recent clopidogrel is a problem here.",
+        "**Aspirin alone is usually fine.**",
+        "Decisions should **follow current ASRA / joint UK guidance**, so she may be better served by an alternative technique."
+      ]},
+      {"h": "4. Monitoring and reversal", "points": [
+        "UFH: monitor **APTT or ACT**; reverse with **protamine 1 mg per 100 units** of heparin.",
+        "LMWH is only **partially reversed by protamine**.",
+        "**Protamine can cause hypotension and anaphylaxis**, so give it carefully."
+      ]}
+    ],
+    "followup": "A patient on heparin develops a falling platelet count and a new DVT. What is the likely diagnosis and why is it thrombotic rather than haemorrhagic?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 80-year-old man on warfarin for atrial fibrillation presents with a subdural haematoma needing urgent evacuation. INR is 3.4. In the next bed is a patient on dabigatran with impaired renal function who also needs urgent surgery.",
+    "questions": [
+      "How does warfarin work, and which factors does it affect?",
+      "How would you reverse warfarin urgently?",
+      "How do the DOACs differ from warfarin, and how are they reversed?",
+      "What haemostatic drugs might help in surgical bleeding, and how do they work?"
+    ],
+    "answer": [
+      {"h": "1. Warfarin", "points": [
+        "Warfarin **inhibits vitamin K epoxide reductase**, reducing synthesis of the vitamin K-dependent **factors II, VII, IX and X**.",
+        "It is monitored with the **INR** and has **many drug interactions**: enzyme inducers reduce and inhibitors increase its effect."
+      ]},
+      {"h": "2. Reversal", "points": [
+        "Give **prothrombin complex concentrate** for rapid replacement of the missing factors.",
+        "Give **vitamin K** so the liver can resume synthesis of the factors."
+      ]},
+      {"h": "3. DOACs", "points": [
+        "**Rivaroxaban, apixaban and edoxaban are direct Xa inhibitors**, reversed by **andexanet alfa**.",
+        "**Dabigatran is a direct thrombin inhibitor**, reversed by **idarucizumab**.",
+        "**Renal function affects timing, especially for dabigatran**, so his renal impairment will prolong its effect."
+      ]},
+      {"h": "4. Haemostatic drugs", "points": [
+        "**Tranexamic acid is an antifibrinolytic** (CRASH-2, WOMAN trials) and **works best given early, within 3 h**.",
+        "**Desmopressin increases vWF and factor VIII release.**",
+        "**Fibrinogen concentrate, PCC and recombinant VIIa** are further options."
+      ]}
+    ],
+    "followup": "Why does aspirin's effect outlast its plasma half-life?"
+  }
+]

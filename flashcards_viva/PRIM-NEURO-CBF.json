@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man with a traumatic brain injury is intubated in ED. MAP 75 mmHg, ICP monitor reads 25 mmHg, PaCO₂ 3.5 kPa after enthusiastic bagging. His tube is secured with a tight tie and his head is turned to one side.",
+    "questions": [
+      "Calculate his cerebral perfusion pressure. What is your target?",
+      "Explain the Monro–Kellie doctrine and the intracranial pressure–volume curve.",
+      "How does PaCO₂ affect cerebral blood flow, and is his ventilation appropriate?",
+      "What measures would you take to lower his ICP?"
+    ],
+    "answer": [
+      {"h": "1. CPP", "points": [
+        "**CPP = MAP − ICP** (or CVP if higher): 75 − 25 = **50 mmHg**.",
+        "Normal ICP is **5–15 mmHg supine**.",
+        "In TBI the **target CPP is ≥ 60–70 mmHg**, so his CPP is inadequate.",
+        "**Autoregulation is lost in TBI**, so his CBF will follow pressure passively."
+      ]},
+      {"h": "2. Monro–Kellie", "points": [
+        "The skull is rigid and contains **brain (≈ 80%), blood (≈ 10%) and CSF (≈ 10%)**.",
+        "An **increase in one component must be offset by another**.",
+        "Compensation is by **displacing CSF to the spinal canal and venous blood out**.",
+        "Once exhausted there is a **steep rise on the pressure–volume curve**, explaining sudden deterioration."
+      ]},
+      {"h": "3. CO₂", "points": [
+        "CBF changes by ≈ **15 ml/100 g/min per kPa PaCO₂**, linearly between **3 and 10 kPa**.",
+        "**Hyperventilation causes vasoconstriction**, with a **risk of ischaemia** (ischaemia < 20 ml/100 g/min).",
+        "**Brief hyperventilation is only a bridge in herniation**; the aim is **normocapnia**."
+      ]},
+      {"h": "4. Reducing ICP", "points": [
+        "**Head up 30°** and **avoid jugular venous obstruction**: loosen the tube tie and correct head rotation.",
+        "**Normocapnia**, **osmotherapy**, **sedation** and **CSF drainage**.",
+        "Propofol and thiopental **reduce CMRO₂ and CBF**, whereas **volatiles dilate cerebral vessels**."
+      ]}
+    ],
+    "followup": "What is Cushing's response and what does it signify?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a graph of cerebral blood flow against MAP, PaCO₂ and PaO₂ on one set of axes, and then discusses a patient with long-standing hypertension having a carotid endarterectomy.",
+    "questions": [
+      "What are normal values for CBF and CMRO₂?",
+      "Describe each of the three curves.",
+      "How is autoregulation altered in chronic hypertension, and what is the clinical relevance?",
+      "What other factors influence CBF?"
+    ],
+    "answer": [
+      {"h": "1. Normal values", "points": [
+        "CBF ≈ **50 ml/100 g/min (≈ 750 ml/min, 15% of cardiac output)**; grey matter ≈ 80, white matter ≈ 20.",
+        "CMRO₂ ≈ **3.5 ml/100 g/min**, ≈ **20% of total VO₂**.",
+        "**Ischaemia occurs below 20 and infarction below 10 ml/100 g/min.**"
+      ]},
+      {"h": "2. The curves", "points": [
+        "**MAP**: a plateau of constant CBF between **≈ 60 and 160 mmHg**, with wide individual variation.",
+        "**PaCO₂**: a **linear rise between 3 and 10 kPa** (≈ 15 ml/100 g/min per kPa).",
+        "**PaO₂**: flat until CBF **rises sharply below ≈ 6.7 kPa**."
+      ]},
+      {"h": "3. Hypertension", "points": [
+        "The autoregulation curve is **right-shifted in chronic hypertension**.",
+        "So a MAP that is 'normal' for others may fall **below his lower limit**, risking cerebral ischaemia.",
+        "Autoregulation is also **lost with high-dose volatile**."
+      ]},
+      {"h": "4. Other factors", "points": [
+        "**Flow–metabolism coupling.**",
+        "**Temperature**: CMRO₂ falls ≈ **7% per °C**.",
+        "**Viscosity** (haematocrit).",
+        "**Drugs**: volatiles dilate; propofol and thiopental reduce CMRO₂ and CBF."
+      ]}
+    ],
+    "followup": "How is CSF produced and absorbed, and how does its composition differ from plasma?"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman at term needs a spinal anaesthetic for caesarean section. You palpate the iliac crests and choose the interspace on that line. After injection you test the block with ethyl chloride and light touch.",
+    "questions": [
+      "Which interspace have you chosen, and why must you be careful with this landmark?",
+      "List the layers the spinal needle passes through from skin.",
+      "Where do the spinal cord and dura end in an adult, and why does it matter?",
+      "What block height do you need for caesarean section, and describe the key dermatome landmarks."
+    ],
+    "answer": [
+      {"h": "1. Landmark", "points": [
+        "**Tuffier's line** joining the iliac crests is at **≈ L4 or L4/5**.",
+        "It is **unreliable** and **often higher than expected**.",
+        "The **conus medullaris ends at ≈ L1/2 in adults**, so a misjudged high interspace risks the cord."
+      ]},
+      {"h": "2. Layers", "points": [
+        "**Skin → supraspinous ligament → interspinous ligament → ligamentum flavum**.",
+        "**Epidural space → dura → (subdural space) → arachnoid → subarachnoid space**.",
+        "The **epidural space** contains **fat, valveless veins (Batson's plexus), nerve roots and lymphatics**; the **veins engorge in pregnancy**."
+      ]},
+      {"h": "3. Cord and dura", "points": [
+        "The cord ends at **L1/2 in adults** but at **L3 at birth**; below it lie the **cauda equina** and the **filum terminale** to the coccyx.",
+        "The **dura ends at S2** in adults (S3 in infants).",
+        "Total CSF is **≈ 150 ml**, with **≈ 30 ml in the lumbar sac**."
+      ]},
+      {"h": "4. Block height and dermatomes", "points": [
+        "Caesarean section needs a block to **T4 (touch)**.",
+        "Landmarks: **C4 clavicles, T4 nipples, T6 xiphisternum, T10 umbilicus, L1 inguinal ligament**.",
+        "**S2–4** supply the **perineum**."
+      ]}
+    ],
+    "followup": "Why do you need to know where the cord ends at birth when performing a spinal in an infant?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man wakes after an open thoracoabdominal aortic aneurysm repair with bilateral leg weakness and loss of pain and temperature sensation below T10, but with preserved vibration and joint position sense.",
+    "questions": [
+      "Describe the blood supply of the spinal cord.",
+      "What syndrome is this and how do you explain the pattern of deficit?",
+      "Describe the main ascending and descending tracts.",
+      "Describe the vertebral column and its surface landmarks."
+    ],
+    "answer": [
+      {"h": "1. Blood supply", "points": [
+        "**One anterior spinal artery** supplies the **anterior ⅔ of the cord**.",
+        "**Two posterior spinal arteries** supply the remainder.",
+        "The **artery of Adamkiewicz** arises between **T9 and L2**, usually on the **left**."
+      ]},
+      {"h": "2. Anterior spinal artery syndrome", "points": [
+        "This is **anterior spinal artery syndrome**: **motor loss** and **loss of pain and temperature**, with the **dorsal columns spared**.",
+        "The corticospinal and spinothalamic tracts lie in the **anterior two-thirds** supplied by the anterior spinal artery.",
+        "The dorsal columns are supplied by the **posterior spinal arteries**, so vibration and proprioception are preserved."
+      ]},
+      {"h": "3. Tracts", "points": [
+        "**Dorsal columns**: **fine touch, vibration and proprioception**, carried **ipsilaterally**.",
+        "**Spinothalamic**: **pain and temperature**, **contralateral**.",
+        "**Corticospinal**: **motor**, crossing in the **medulla**."
+      ]},
+      {"h": "4. Vertebral column", "points": [
+        "**7 cervical, 12 thoracic, 5 lumbar, 5 sacral (fused) vertebrae and the coccyx**.",
+        "**C7 is the vertebra prominens**; **T7** lies at the **inferior angle of the scapula**.",
+        "The epidural space is **widest at L2 (≈ 5–6 mm)**, narrow in the cervical region, and **ends at the sacral hiatus**, used for the **caudal** approach through the **sacrococcygeal ligament**."
+      ]}
+    ],
+    "followup": "Why might a caudal block risk a dural puncture more in an infant than an adult?"
+  }
+]

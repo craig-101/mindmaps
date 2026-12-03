@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old boy has had adenotonsillectomy under sevoflurane anaesthesia. Ten minutes after arrival in recovery he is kicking, thrashing his head, making no eye contact and does not recognise his mother. He was very anxious at induction.",
+    "questions": [
+      "What is your differential diagnosis and what must you exclude?",
+      "What is emergence delirium and how common is it?",
+      "What are his risk factors and what is thought to cause it?",
+      "How would you treat him now?"
+    ],
+    "answer": [
+      {"h": "1. Exclude first", "points": [
+        "Emergence delirium is a **diagnosis of exclusion**.",
+        "**Pain**: examine and treat it.",
+        "**Hypoxia** and **hypoglycaemia** must be checked, along with other causes of agitation."
+      ]},
+      {"h": "2. Definition and epidemiology", "points": [
+        "A disturbance of **awareness and attention**, with disorientation, hypersensitivity to stimuli and **hyperactive motor behaviour on waking**.",
+        "Reported in 20–80%, with most saying **about 20%**; it is **2–3 times commoner than in adults**.",
+        "It starts **within 30 min** (up to 45 min) and lasts **15–30 min**, rarely up to 2 days.",
+        "Recognised by kicking, head thrusting, no eye contact and being inconsolable; the **PAED scale** (sensitivity 64%, specificity 86%) monitors severity."
+      ]},
+      {"h": "3. Risk factors and mechanism", "points": [
+        "He has several: **preschool age, male, sevoflurane, ENT surgery** and **child anxiety** (parental anxiety also counts).",
+        "**Every 10% rise in anxiety score adds about 10% ED**.",
+        "The cause is unknown, but it is **not just rapid emergence**, because propofol also gives fast emergence with less ED, and it **occurs after painless MRI**.",
+        "It is therefore most likely a **volatile effect on the immature brain**."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "**Treat if there is a risk of self-injury**; one agitated child can upset a whole recovery ward.",
+        "**Propofol 0.5–1 mg/kg IV**.",
+        "**Fentanyl 1–2 µg/kg IV**.",
+        "**Midazolam 0.1 mg/kg IV**, though it may delay discharge."
+      ]}
+    ],
+    "followup": "Why does the occurrence of emergence delirium after painless MRI scans argue against pain as its main cause?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4-year-old girl who had severe emergence delirium after a previous sevoflurane anaesthetic is returning for dental extractions. Her parents are very anxious and ask what can be done differently.",
+    "questions": [
+      "What non-pharmacological measures reduce the risk?",
+      "How would you modify your anaesthetic technique?",
+      "What is the role of alpha-2 agonists?",
+      "What other drugs have been used for prevention?"
+    ],
+    "answer": [
+      {"h": "1. Non-drug measures", "points": [
+        "Reducing anxiety matters because anxiety is a risk factor: the **ADVANCE anxiety-reduction package**.",
+        "**Distraction, video modelling and coaching**.",
+        "**Parental presence and education**, supported by leaflets, films and games."
+      ]},
+      {"h": "2. Anaesthetic technique", "points": [
+        "**Propofol TIVA reduces ED** (meta-analysis).",
+        "If gas induction is used, **limit sevoflurane to induction** only.",
+        "Give **propofol 1 mg/kg at the end** of a sevoflurane anaesthetic.",
+        "A **remifentanil infusion halves the incidence**; a remifentanil 1 µg/kg bolus at the end works but causes more PONV.",
+        "Fentanyl 2 µg/kg or alfentanil 10 µg/kg are also used; oral midazolam premed has **mixed evidence**, while IV midazolam 0.03 mg/kg at the end is an option."
+      ]},
+      {"h": "3. Alpha-2 agonists", "points": [
+        "**Dexmedetomidine 0.3 µg/kg** reduced ED from **47% to 5%**, and is **better than a propofol bolus**.",
+        "It can be given as an **infusion of 0.2–1 µg/kg/h**, but it **prolongs recovery**.",
+        "**Clonidine premedication** is cheap and does not delay PACU discharge."
+      ]},
+      {"h": "4. Other drugs", "points": [
+        "**Intranasal ketamine 2 mg/kg** as premedication, or **ketamine 0.25 mg/kg IV** near the end.",
+        "**Magnesium 30 mg/kg then 10 mg/kg/h**.",
+        "**Dexamethasone 0.2 mg/kg**."
+      ]}
+    ],
+    "followup": "What are the trade-offs between dexmedetomidine and clonidine for preventing emergence delirium in a day-case list?"
+  }
+]

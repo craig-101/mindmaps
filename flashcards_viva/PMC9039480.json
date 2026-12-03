@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 7-year-old boy weighing 45 kg (ideal body weight 23 kg) is listed for adenotonsillectomy. He snores loudly with witnessed apnoeas and is sleepy in class. He has hypertension and recently developed asthma.",
+    "questions": [
+      "How is obesity defined in children, and what comorbidities matter here?",
+      "What preoperative assessment and premedication are appropriate?",
+      "Which weight would you use for dosing common anaesthetic drugs?",
+      "How will you manage his analgesia and disposition after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Definitions and comorbidities", "points": [
+        "WHO 5–19 years: **overweight > 1 SD, obese > 2 SD**; CDC: **obese ≥ 95th centile**.",
+        "Cardiovascular: **5× risk of hypertension**, LVH and diastolic dysfunction (reversible with weight loss).",
+        "**OSAS affects up to 60%** of obese children (vs 1–5%), and **residual OSAS after T&A is 3.7× more likely**.",
+        "**23–27% of new asthma is attributable to obesity**; reduced FRC and compliance cause atelectasis and **rapid desaturation**."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "**PSG for all obese children before adenotonsillectomy**, or **overnight oximetry + McGill score**, so that opioid dosing can be tailored.",
+        "**No echo for obesity alone**; **normal fasting** (clear fluids 1 h).",
+        "**Avoid or reduce midazolam in OSAS**; alternatives are **oral ketamine 5 mg/kg** or **intranasal dexmedetomidine 2–3 µg/kg**.",
+        "Plan **IV access before induction** (ultrasound if needed) and preoxygenate well."
+      ]},
+      {"h": "3. Dosing weight", "points": [
+        "**IBW**: propofol induction, remifentanil, morphine, rocuronium, dexmedetomidine.",
+        "**Adjusted body weight (IBW + 0.4 × excess)**: propofol infusion, oral paracetamol, ibuprofen, gentamicin.",
+        "**Adjusted 0.25**: fentanyl, oxycodone, hydromorphone; cisatracurium 0.2.",
+        "**Total body weight**: suxamethonium, sugammadex, neostigmine, cefazolin, dexamethasone, ondansetron. **Hydrophilic opioids on IBW**."
+      ]},
+      {"h": "4. Analgesia and disposition", "points": [
+        "**Severe OSAS halves opioid requirement**, so favour adjuncts: **dexmedetomidine 0.5–1 µg/kg, dexamethasone 0.3–0.5 mg/kg**.",
+        "**Partial/intracapsular tonsillectomy** causes less pain.",
+        "**Ibuprofen improves desaturations vs morphine** without increased bleeding; discharge on **ibuprofen + paracetamol**.",
+        "**Obesity alone may not mandate admission, but comorbid severe OSAS does**."
+      ]}
+    ],
+    "followup": "Why might his obstruction persist after adenotonsillectomy?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 16-year-old girl weighing 140 kg with type 2 diabetes, NAFLD, polycystic ovary syndrome and severe OSAS on CPAP is listed for laparoscopic sleeve gastrectomy.",
+    "questions": [
+      "What are the causes of childhood obesity?",
+      "Why is bariatric surgery offered to adolescents?",
+      "What are the key intraoperative considerations?",
+      "What postoperative care does she need?"
+    ],
+    "answer": [
+      {"h": "1. Aetiology", "points": [
+        "**Mostly idiopathic**: obesogenic environment, screens and socioeconomic factors, with a **strong genetic component**.",
+        "**Monogenic** causes: **MC4R, leptin, POMC**; **Prader–Willi** syndrome.",
+        "Drugs: **steroids, antipsychotics, antiepileptics**; **endocrine causes are < 1%**."
+      ]},
+      {"h": "2. Bariatric surgery", "points": [
+        "**Sleeve gastrectomy is favoured**, or Roux-en-Y bypass.",
+        "Adolescents show **greater comorbidity resolution than adults** and **durable weight loss**.",
+        "Her comorbidities, including **metabolic syndrome (30% of obese children)**, T2DM and NAFLD (the **commonest childhood liver disease**), are adult diseases arriving early."
+      ]},
+      {"h": "3. Intraoperative", "points": [
+        "Check the **table is rated for her weight**; pad pressure points; Trendelenburg worsens atelectasis.",
+        "Expect **desaturation, difficult mask ventilation and bronchospasm**; use airway adjuncts, but **obesity alone does not mean difficult intubation**.",
+        "Use an **insoluble volatile, short-acting drugs and awake extubation**.",
+        "PONV prophylaxis: **scopolamine patch + ondansetron + dexamethasone**."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Resume CPAP**, although many surgeons wait to day 1.",
+        "**ICU if severe OSAS or on an insulin infusion**.",
+        "**Higher VTE risk**: **mobilise early, SCDs ± LMWH**.",
+        "Use **multimodal and regional analgesia**; day case is often feasible for other procedures."
+      ]}
+    ],
+    "followup": "How would you prevent and manage the rapid desaturation you expect at induction in this patient?"
+  }
+]

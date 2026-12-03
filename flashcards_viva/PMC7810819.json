@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old, 12 kg girl with a central line for chemotherapy presents with fever of 39°C and is drowsy. HR is 180/min, capillary refill 5 s with cool peripheries and narrow pulse pressure. BP is normal. Peripheral access attempts have failed.",
+    "questions": [
+      "How do you define and recognise sepsis and septic shock in children?",
+      "What is your first-hour management?",
+      "What type of shock does she have, and how will you treat it if fluids fail?",
+      "What metabolic targets will you aim for?"
+    ],
+    "answer": [
+      {"h": "1. Definitions and recognition", "points": [
+        "Still defined by **SIRS (2005 consensus)**: SIRS plus infection is sepsis; **cardiovascular dysfunction after ≥40 ml/kg fluid is septic shock**. Mortality is over 10%, up to 17% in PICU.",
+        "Signs: **temperature <36 or >38.5°C, inappropriate tachycardia, altered mental state, capillary refill >3 s or flash <1 s**.",
+        "She is **high risk**: immunocompromised with a central line.",
+        "**Hypotension is a late sign**, so a normal BP is not reassuring."
+      ]},
+      {"h": "2. First hour", "points": [
+        "**100% oxygen**, monitoring with SpO₂, ECG, BP and core temperature; **reassess every 5 minutes** and after each step.",
+        "**IV or IO access within 5 minutes**: don't persist with IV, go IO.",
+        "Take cultures, gas, lactate, glucose and calcium, but **don't delay antibiotics: give broad-spectrum antibiotics within 1 hour**.",
+        "**20 ml/kg pushes of balanced crystalloid**, up to 40–60 ml/kg in the first hour; 5–10 ml/kg if cardiogenic signs. **Reassess after every bolus for hepatomegaly and crackles.**"
+      ]},
+      {"h": "3. Cold shock", "points": [
+        "**Cool peripheries and narrow pulse pressure indicate cold shock** with low cardiac output; warm shock has flash refill, wide pulse pressure and low SVR.",
+        "Fluid-refractory means **no response after 15 minutes of boluses**: start an inotrope peripherally (diluted 10×).",
+        "Cold shock: **adrenaline 0.05–0.3 µg/kg/min**; add noradrenaline or milrinone. Warm shock: noradrenaline, then vasopressin if persistent.",
+        "Catecholamine-resistant: **source control (remove lines)**, exclude tamponade, pneumothorax, raised IAP and bleeding; clindamycin and IVIG for toxic shock; steroids only if adrenal suppression; ECMO."
+      ]},
+      {"h": "4. Metabolic targets", "points": [
+        "**Check glucose early in infants**: treat hypoglycaemia with 10% dextrose 10 ml/kg.",
+        "**Keep glucose below 10 mmol/L.**",
+        "**Correct ionised calcium.**",
+        "Aim for **urine output above 1 ml/kg/h**."
+      ]}
+    ],
+    "followup": "Why is the IO route acceptable for starting inotropes, and when should you not use it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old, 20 kg boy with perforated appendicitis is in septic shock despite 60 ml/kg of fluid and a peripheral adrenaline infusion. He needs laparotomy for source control.",
+    "questions": [
+      "Why is anaesthesia high risk in septic children?",
+      "How will you prepare for induction?",
+      "Which drugs and doses will you use, and why?",
+      "What intraoperative measures will you take?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "**Sepsis accounts for 47% of perioperative cardiac arrests** in children.",
+        "**Resuscitate before intubating**; HFNO or CPAP can bridge while access and fluids are achieved.",
+        "**Haemodynamic stability takes priority over aspiration risk.**"
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Two IVs or a central line**, because IO lines can dislodge.",
+        "**Push-dose pressors drawn up before induction.**",
+        "Call PICU and transport teams early if in a community hospital."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Ketamine 0.25–0.5 mg/kg**: reduced dose because it can act as a myocardial depressant in sepsis.",
+        "**Propofol 0.5–1 mg/kg, given slowly.**",
+        "**Fentanyl 0.5–2 µg/kg**; remifentanil dosing is unchanged.",
+        "**Avoid suxamethonium** and monitor rocuronium block."
+      ]},
+      {"h": "4. Intraoperative", "points": [
+        "**Redose antibiotics about every 4 hours** in theatre.",
+        "Continue to target glucose, calcium and urine output above 1 ml/kg/h.",
+        "Source control is part of managing catecholamine-resistant shock."
+      ]}
+    ],
+    "followup": "How would your vasoactive choice differ if he had warm shock with a wide pulse pressure?"
+  }
+]

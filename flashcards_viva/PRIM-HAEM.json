@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old man has a ruptured spleen after a road traffic collision and has received several units of red cells. He is cold (34.5 °C), pH 7.15, ionised calcium low. Bloods: platelets 60 × 10⁹/L, fibrinogen 0.9 g/L, raised D-dimer, prolonged PT and APTT.",
+    "questions": [
+      "Describe primary haemostasis.",
+      "Interpret his coagulation tests.",
+      "Why are temperature, pH and calcium important?",
+      "How might viscoelastic testing and tranexamic acid help?"
+    ],
+    "answer": [
+      {"h": "1. Primary haemostasis", "points": [
+        "**Vasoconstriction** first.",
+        "**Adhesion**: platelet **GPIb binds von Willebrand factor on collagen**.",
+        "**Activation** by **ADP and thromboxane A₂**, with shape change.",
+        "**Aggregation**: **GPIIb/IIIa binds fibrinogen**, linking platelets."
+      ]},
+      {"h": "2. His tests", "points": [
+        "**PT/INR tests the extrinsic pathway; APTT tests the intrinsic pathway**: both are prolonged.",
+        "Normal **Clauss fibrinogen is ≈ 2–4 g/L**, so 0.9 g/L is very low.",
+        "**DIC shows consumption, ↑ D-dimer and ↓ platelets and fibrinogen**, matching his picture."
+      ]},
+      {"h": "3. The lethal triad", "points": [
+        "**Hypothermia, acidosis and hypocalcaemia impair clotting.**",
+        "So **correct temperature, pH and calcium** in major haemorrhage."
+      ]},
+      {"h": "4. TEG/ROTEM and TXA", "points": [
+        "**Viscoelastic tests (TEG, ROTEM) assess whole clot dynamics** and **guide targeted blood product use**.",
+        "**Plasmin breaks fibrin into D-dimers**; **tranexamic acid blocks plasminogen binding to fibrin**, reducing fibrinolysis."
+      ]}
+    ],
+    "followup": "Why is von Willebrand disease associated with a low factor VIII?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to compare the classic coagulation cascade with the cell-based model, and then asks how the body stops clotting from spreading beyond the site of injury.",
+    "questions": [
+      "Describe the classic cascade and the tests that measure it.",
+      "Describe the three phases of the cell-based model.",
+      "What are the natural anticoagulants?",
+      "Describe fibrinolysis."
+    ],
+    "answer": [
+      {"h": "1. Classic cascade", "points": [
+        "**Extrinsic: VII**, measured by the **PT** (prolonged by warfarin and liver disease).",
+        "**Intrinsic: XII, XI, IX, VIII**, measured by the **APTT** (heparin, haemophilia).",
+        "**Common: X, V, II and fibrinogen.**",
+        "Vitamin K-dependent factors: **II, VII, IX, X (+ proteins C and S)**."
+      ]},
+      {"h": "2. Cell-based model", "points": [
+        "**Initiation**: **tissue factor + VIIa on TF-bearing cells** produce a **small thrombin burst**.",
+        "**Amplification**: thrombin **activates platelets, V, VIII and XI**.",
+        "**Propagation**: **tenase (VIIIa/IXa) and prothrombinase (Va/Xa) on platelets** generate large amounts of thrombin.",
+        "**Thrombin converts fibrinogen to fibrin; XIIIa cross-links** it. The key point is that this **happens on cell surfaces**."
+      ]},
+      {"h": "3. Natural anticoagulants", "points": [
+        "**Antithrombin inhibits thrombin and Xa**, and is **enhanced by heparin**.",
+        "**Proteins C and S inactivate Va and VIIIa.**",
+        "**Tissue factor pathway inhibitor.**",
+        "**Endothelium**: prostacyclin, NO and thrombomodulin."
+      ]},
+      {"h": "4. Fibrinolysis", "points": [
+        "**Plasminogen → plasmin** via **tPA and urokinase**.",
+        "**Plasmin breaks fibrin into D-dimers.**",
+        "**Tranexamic acid blocks plasminogen binding to fibrin.**"
+      ]}
+    ],
+    "followup": "Which factors are deficient in haemophilia A and B, and which test would you expect to be prolonged?"
+  }
+]

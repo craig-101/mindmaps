@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 15-year-old, 50 kg girl with adolescent idiopathic scoliosis (Cobb angle 55°) is listed for posterior spinal fusion with neuromonitoring. She is anxious and worried about pain and sickness after surgery.",
+    "questions": [
+      "What is AIS and when is surgery indicated?",
+      "How will you prepare her preoperatively?",
+      "Describe an anaesthetic technique compatible with neuromonitoring.",
+      "How will you reduce infection risk and blood loss?"
+    ],
+    "answer": [
+      {"h": "1. AIS", "points": [
+        "AIS affects **1–3% of adolescents**, defined by a **Cobb angle >10°** on X-ray; curves over 30° are 5 times more common in females.",
+        "**Surgery is indicated for curves over 45–50°**: posterior spinal fusion with rods, sometimes with skull–femoral traction.",
+        "Neurological injury occurs in about **0.3%**, and blood loss is typically 275–907 ml."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "See her in an **anaesthetic clinic at least 2 weeks before**, discussing the pain and recovery plan.",
+        "This **reduces anxiety and improves satisfaction**.",
+        "**Prewarm with forced air**, which shortens intraoperative hypothermia.",
+        "Give paracetamol preoperatively and plan PONV prophylaxis."
+      ]},
+      {"h": "3. Neuromonitoring-friendly anaesthesia", "points": [
+        "**TIVA with propofol, remifentanil and ketamine**; no volatiles or nitrous oxide during monitoring.",
+        "**Rocuronium 0.2–0.4 mg/kg for intubation only**, avoiding relaxant top-ups so motor potentials are preserved.",
+        "**Ketamine boosts SSEP and MEP amplitude.**",
+        "Use **BIS or raw EEG to guide TIVA depth**.",
+        "Mind prone position risks to **eyes, neck and nerves**."
+      ]},
+      {"h": "4. Infection and blood", "points": [
+        "Surgical site infection is up to **6.7%**: give **cefazolin 40 mg/kg, redosing at 4 h**.",
+        "**Keep temperature 36–38°C.**",
+        "**Tranexamic acid 20–30 mg/kg then 10 mg/kg/h.**",
+        "Use **goal-directed fluids**."
+      ]}
+    ],
+    "followup": "Why should you avoid further doses of muscle relaxant after intubation in this case?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same 15-year-old has had posterior spinal fusion with intrathecal morphine. On the morning of day 1 she reports pain of 8/10 and has been vomiting.",
+    "questions": [
+      "Describe a multimodal analgesic plan for scoliosis surgery.",
+      "Why is her pain worse now, and how will you manage it?",
+      "How do you prevent and treat PONV?",
+      "Outline an accelerated recovery pathway and its outcomes."
+    ],
+    "answer": [
+      {"h": "1. Analgesic plan", "points": [
+        "**Intrathecal morphine 2–19 µg/kg**, lasting about 16 h.",
+        "Intraoperative **remifentanil and ketamine infusions**, magnesium, and gabapentin if continued.",
+        "Day 0: **hydromorphone PCA (bolus only)**, ketorolac and paracetamol; nalbuphine for pruritus.",
+        "**Ketorolac is not linked to non-union.**"
+      ]},
+      {"h": "2. Day 1 pain", "points": [
+        "**Intrathecal morphine is expected to wear off on the morning of day 1.**",
+        "With pain **≥8/10, add ketamine or a basal PCA infusion**.",
+        "Start a **long-acting oral opioid on day 1**."
+      ]},
+      {"h": "3. PONV", "points": [
+        "Prophylaxis: **dexamethasone 0.15 mg/kg (max 8 mg), ondansetron 0.1 mg/kg (max 8 mg)** and aprepitant 40–80 mg orally preop.",
+        "**Triple therapy beats two drugs**: aprepitant adds to dexamethasone and ondansetron.",
+        "Rescue: ondansetron 4–8 mg 8-hourly, dexamethasone, dimenhydrinate, and consider a **fluid bolus of 10–20 ml/kg**.",
+        "Repeat aprepitant if refractory."
+      ]},
+      {"h": "4. Accelerated pathway", "points": [
+        "Day 1: remove urinary catheter, **two physiotherapy sessions**, solid diet.",
+        "Day 2: **stop PCA**, short-acting oral opioid, switch ketorolac to ibuprofen, remove IV lines, walk on the ward, senna plus PEG.",
+        "Discharge at about **3.7 days**, with fewer returns to theatre.",
+        "**Chronic neuropathic pain is common** afterwards."
+      ]}
+    ],
+    "followup": "How does ketamine affect evoked potential monitoring compared with volatile agents?"
+  }
+]

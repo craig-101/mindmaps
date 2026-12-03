@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg (predicted body weight) man with ARDS is ventilated in volume control. The airway pressure alarm sounds: peak pressure has risen to 40 cmH₂O and plateau pressure is 32 cmH₂O with PEEP 8 cmH₂O. His BP has fallen.",
+    "questions": [
+      "How do flow and pressure generators differ, and how does that apply to volume and pressure control?",
+      "Interpret the peak and plateau pressures.",
+      "What is ventilator-induced lung injury, and how would you set the ventilator to protect his lungs?",
+      "Why might his blood pressure have fallen?"
+    ],
+    "answer": [
+      {"h": "1. Generators and modes", "points": [
+        "A **flow generator** delivers the set volume despite compliance change, so **pressure varies**.",
+        "A **pressure generator** delivers constant pressure, so **volume varies** with compliance and resistance.",
+        "In **VCV** the VT is set and airway pressure varies; in **PCV** the pressure is set, VT varies and flow decelerates."
+      ]},
+      {"h": "2. Peak and plateau", "points": [
+        "**Peak pressure rises with resistance; plateau pressure reflects compliance** (it rises as compliance falls).",
+        "The **peak–plateau gap** reflects airway resistance.",
+        "His plateau of 32 cmH₂O exceeds the 30 cmH₂O limit, and his **driving pressure (plateau − PEEP) is 24 cmH₂O**, above 15.",
+        "To find the cause of high pressure, **disconnect and bag**."
+      ]},
+      {"h": "3. Lung protection", "points": [
+        "VILI includes **volutrauma, barotrauma, atelectrauma and biotrauma**.",
+        "Use **low VT (6–8 ml/kg predicted body weight)**, i.e. about 420–560 ml for him.",
+        "Keep **plateau < 30 cmH₂O** and **driving pressure < 15 cmH₂O**.",
+        "In ARDS: low VT, **high PEEP and prone positioning**."
+      ]},
+      {"h": "4. Hypotension", "points": [
+        "IPPV **↑ intrathoracic pressure → ↓ venous return → ↓ CO**.",
+        "It also **↑ RV afterload** (while ↓ LV afterload).",
+        "In obstructive disease, **auto-PEEP** from inadequate expiratory time causes hypotension."
+      ]}
+    ],
+    "followup": "How would you set the ventilator for a patient with severe bronchospasm to avoid auto-PEEP?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to classify ventilators and describe how an anaesthetic bag-in-bottle ventilator differs from a piston ventilator, then to discuss weaning a patient on ICU.",
+    "questions": [
+      "How are ventilators classified?",
+      "What are typical initial settings?",
+      "What are the systemic effects of IPPV beyond the heart?",
+      "How do you assess readiness to wean?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "By **power source**: pneumatic or electric.",
+        "As a **pressure or flow generator**.",
+        "By **cycling**: time, volume, pressure or flow.",
+        "Anaesthetic ventilators may be **bag-in-bottle** or **piston** designs."
+      ]},
+      {"h": "2. Initial settings", "points": [
+        "**VT 6–8 ml/kg predicted body weight**.",
+        "**Rate 10–15/min; I:E 1:2**.",
+        "**PEEP 5+ cmH₂O**; FiO₂ titrated to target SpO₂.",
+        "Other modes include PRVC, SIMV, pressure support and CPAP."
+      ]},
+      {"h": "3. Effects of IPPV", "points": [
+        "**V/Q mismatch**: ventilation goes preferentially to the non-dependent lung.",
+        "**↓ renal and hepatic blood flow** and **↑ ADH**.",
+        "Monitor flow and pressure waveforms, with **disconnection and high-pressure alarms**."
+      ]},
+      {"h": "4. Weaning", "points": [
+        "Use **spontaneous breathing trials**.",
+        "The **rapid shallow breathing index (f/VT) < 105** predicts success.",
+        "A high f/VT means the patient is breathing rapidly with small tidal volumes, suggesting failure."
+      ]}
+    ],
+    "followup": "Why does IPPV increase RV afterload but decrease LV afterload?"
+  }
+]

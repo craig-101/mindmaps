@@ -1,0 +1,93 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old boy (14 kg) with cerebral palsy and an unsafe swallow is listed in interventional radiology for a radiological gastrostomy and a tunnelled central line. His platelets are 60 × 10⁹/l and INR 1.3.",
+    "questions": [
+      "What makes anaesthesia in interventional radiology challenging?",
+      "How would you manage his airway and why?",
+      "What drugs and precautions are specific to these procedures?",
+      "How would you recognise and manage air embolism during line insertion?"
+    ],
+    "answer": [
+      {"h": "1. The IR environment", "points": [
+        "Children are often **ASA 3–4 and urgent**, with little time to optimise.",
+        "The site is **remote with dim lighting**, and access is limited once draped; place monitoring away from the imaging field.",
+        "Check **FBC ± group and save** if bleeding risk, and **echo** if cardiac concerns."
+      ]},
+      {"h": "2. Airway", "points": [
+        "With an **unsafe swallow, intubate**, because of **aspiration risk and shared access to the mouth** during gastrostomy.",
+        "A tunnelled CVC needs an **SAD or ETT**, whereas a PICC alone may be done with **TCI sedation and nasal cannulae**."
+      ]},
+      {"h": "3. Specific drugs and precautions", "points": [
+        "Tunnelled CVC/port requires **platelets >50 × 10⁹/l and INR <1.5**, which he meets.",
+        "**Glucagon 40 µg/kg** aids gastric puncture but causes **tachycardia, hyperglycaemia and PONV**.",
+        "Simple analgesia plus local anaesthetic, and **maintenance fluids until feeding**.",
+        "**Aspirate the heparin lock** before using a line and flush with 20 ml saline after."
+      ]},
+      {"h": "4. Air embolism", "points": [
+        "Give **100% oxygen**.",
+        "**Aspirate** air from the line.",
+        "Position **left lateral, head down**."
+      ]}
+    ],
+    "followup": "Why is glucagon given for radiological gastrostomy, and what side-effects would you anticipate?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 2-year-old with retinoblastoma is listed for intra-arterial chemotherapy in IR. Later on the list, a neonate with a vein of Galen malformation and heart failure needs embolisation.",
+    "questions": [
+      "Describe the anaesthetic technique for retinoblastoma intra-arterial chemotherapy.",
+      "How would you manage an autonomic reaction during it?",
+      "What is the pathophysiology of vein of Galen malformation?",
+      "What are your haemodynamic goals during embolisation?"
+    ],
+    "answer": [
+      {"h": "1. Retinoblastoma IAC", "points": [
+        "**Melphalan is infused into the ophthalmic artery over 20 min**.",
+        "**Intubate, paralyse and ventilate** to allow **breath holds** for imaging; give **heparin 75 IU/kg**.",
+        "Use **dual antiemetics**, and **extubate deep** after femoral arterial access to avoid straining."
+      ]},
+      {"h": "2. Autonomic reaction", "points": [
+        "Signs: **reduced compliance and EtCO₂, bradycardia, hypotension**.",
+        "Treat with **100% O₂, atropine 5–10 µg/kg and fluid**; **adrenaline 1–2 µg/kg** if needed."
+      ]},
+      {"h": "3. Vein of Galen", "points": [
+        "An **intracranial AVM with a huge left-to-right shunt**, causing **heart failure and pulmonary hypertension**.",
+        "**Neonatal mortality is about 25%** with cardiac failure.",
+        "Feeders are embolised over **2–3 procedures**; transduce the **femoral sheath** for arterial pressure."
+      ]},
+      {"h": "4. Haemodynamic goals", "points": [
+        "**Avoid high BP while glue is injected**.",
+        "**Lower BP after closure** to reduce **reperfusion** injury."
+      ]}
+    ],
+    "followup": "Why is the femoral arterial sheath transduced rather than inserting a separate arterial line?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old with a large cervicofacial lymphatic malformation is listed for bleomycin sclerotherapy. A 10-year-old with chronic kidney disease on dialysis is also listed for renal angioplasty.",
+    "questions": [
+      "What are the airway and drug considerations for sclerotherapy?",
+      "How would you prepare the dialysis patient?",
+      "How would you manage analgesia and blood pressure in the renal patient?"
+    ],
+    "answer": [
+      {"h": "1. Sclerotherapy", "points": [
+        "Treats vascular/lymphatic malformations in **2–3 sessions 6–8 weeks apart**, using STS, doxycycline or bleomycin.",
+        "**Minimise FiO₂ with bleomycin**.",
+        "**Head and neck lymphatic malformations: expect a difficult airway**.",
+        "Give **dexamethasone**; **admit if obstructive symptoms**, and the child may need ICU ventilation."
+      ]},
+      {"h": "2. Renal preparation", "points": [
+        "Know the **fluid allowance and timing of last dialysis**, and **correct hyperkalaemia**.",
+        "Expect **platelet dysfunction even with normal coagulation** tests."
+      ]},
+      {"h": "3. Analgesia and BP", "points": [
+        "**Fentanyl or alfentanil are preferred**; **avoid NSAIDs**.",
+        "Renal angioplasty needs **heparin 50 IU/kg**.",
+        "**Keep systolic BP within 20% of normal**."
+      ]}
+    ],
+    "followup": "How would you manage a child for airway balloon dilation, when the balloon briefly occludes the airway completely?"
+  }
+]

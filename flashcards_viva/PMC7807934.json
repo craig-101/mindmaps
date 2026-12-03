@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old (12 kg) with myocarditis is in cardiogenic shock on high-dose inotropes in a specialist cardiac centre. The team is discussing ECMO.",
+    "questions": [
+      "What is ECMO and how does it differ from cardiopulmonary bypass?",
+      "Which mode would you choose for this child and why?",
+      "What are the complications of ECMO?",
+      "What is the anaesthetist's role?"
+    ],
+    "answer": [
+      {"h": "1. ECMO vs CPB", "points": [
+        "ECMO is **conceptually similar to cardiopulmonary bypass**.",
+        "It uses **peripheral cannulation**, runs for **days to weeks rather than hours**, needs **less anticoagulation**, and has **no reservoir or suction**.",
+        "It is **resource intensive**, needing perfusion, surgery, cardiology and 24/7 blood bank and labs, so it is only available in **specialist centres**."
+      ]},
+      {"h": "2. Mode", "points": [
+        "**Cardiac failure needs VA ECMO** (vein to artery), which supports both heart and lungs.",
+        "**VV ECMO** (vein to vein) supports the **lungs only**, is less efficient because of **recirculation**, and is not used with severe pulmonary hypertension.",
+        "VA has a **higher embolic risk** because blood is returned to the arterial side."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Bleeding**, from anticoagulation.",
+        "**Thrombosis and emboli**.",
+        "**Neurological injury**.",
+        "**Infection and limb ischaemia**."
+      ]},
+      {"h": "4. Anaesthetist's role", "points": [
+        "**Airway and ventilation**, with rest lung settings once on ECMO.",
+        "**Anaesthesia for cannulation**.",
+        "**Transfers on ECMO** and **surgery while on ECMO**; coordinate blood products early."
+      ]}
+    ],
+    "followup": "What is recirculation on VV ECMO and why does it reduce efficiency?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-week-old infant has a cardiac arrest on the ward of a cardiac centre and does not achieve return of spontaneous circulation after 10 minutes of good-quality CPR.",
+    "questions": [
+      "What is eCPR and what is the evidence for it?",
+      "What does a hospital need in place to deliver eCPR?",
+      "What are the survival figures for paediatric ECMO?",
+      "Which children do worse?"
+    ],
+    "answer": [
+      {"h": "1. eCPR", "points": [
+        "**ECMO started during CPR** for **refractory arrest**.",
+        "It gives **better survival than CPR alone** and **better neurological outcomes** in refractory in-hospital arrest."
+      ]},
+      {"h": "2. Requirements", "points": [
+        "A **primed circuit ready** to go.",
+        "A **rapid cannulation team**.",
+        "**High-quality CPR** continued meanwhile.",
+        "**Clear activation criteria**."
+      ]},
+      {"h": "3. Survival", "points": [
+        "Overall paediatric survival about **60%**, neonates about **70%**.",
+        "**Neonatal respiratory 75%** versus **neonatal cardiac 41%**.",
+        "Cardiac indications now make up about **50% of ELSO cases**; the ELSO registry has run since 1989."
+      ]},
+      {"h": "4. Worse outcome", "points": [
+        "**Single ventricle** physiology.",
+        "**Weight <3 kg**.",
+        "**High RACHS-1** surgical risk score.",
+        "**Pertussis or malignancy**."
+      ]}
+    ],
+    "followup": "Apart from cardiogenic shock, what are the other indications for ECMO in children?"
+  }
+]

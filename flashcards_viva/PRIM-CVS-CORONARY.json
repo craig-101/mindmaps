@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with severe triple-vessel coronary disease is having a laparotomy. After induction his BP is 85/40 mmHg, heart rate 115 bpm, and his LVEDP is estimated at 20 mmHg. ST depression appears in CM5.",
+    "questions": [
+      "What is his coronary perfusion pressure and why is the left ventricle at risk?",
+      "What determines myocardial oxygen supply and demand?",
+      "Why is tachycardia particularly harmful?",
+      "How would nitrates help, and why might a potent arteriolar vasodilator be harmful?"
+    ],
+    "answer": [
+      {"h": "1. Coronary perfusion pressure", "points": [
+        "**CPP = aortic diastolic BP − LVEDP**, so here 40 − 20 = **20 mmHg**: very low.",
+        "**LV flow occurs mostly in diastole** because the vessels are compressed during systole.",
+        "The **subendocardium is most vulnerable**, and it is perfused only in diastole.",
+        "The RV, by contrast, is perfused in **both systole and diastole**. Protect both terms of the CPP equation."
+      ]},
+      {"h": "2. Supply and demand", "points": [
+        "Supply depends on **diastolic time** (heart rate), **coronary perfusion pressure**, **arterial O₂ content** and **vessel diameter** (stenosis, spasm).",
+        "Demand depends on **heart rate (most important)**, **wall tension** (preload and afterload) and **contractility**.",
+        "O₂ extraction is already **≈ 70% at rest**, so increased demand must be **met mainly by increased flow, not extraction**."
+      ]},
+      {"h": "3. Tachycardia", "points": [
+        "Tachycardia **both increases demand and decreases supply**.",
+        "Faster rates shorten **diastolic time**, which is when the LV is perfused.",
+        "This makes heart rate the **key determinant of the supply/demand balance**: avoid tachycardia in ischaemic heart disease."
+      ]},
+      {"h": "4. Drugs and steal", "points": [
+        "**Nitrates reduce preload and dilate epicardial vessels**, improving the balance.",
+        "**Coronary steal**: vasodilators can **divert flow away from stenosed beds** to normal ones.",
+        "**Adenosine** is a potent coronary vasodilator used in stress testing."
+      ]}
+    ],
+    "followup": "If you could change only one variable to improve this man's oxygen balance, which would you choose and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe the coronary circulation: its anatomy, normal flow and how that flow is controlled.",
+    "questions": [
+      "Describe the coronary anatomy, including dominance and venous drainage.",
+      "What is normal coronary blood flow and how does oxygen extraction compare with other organs?",
+      "Describe the mechanisms of coronary autoregulation.",
+      "What is the effect of the sympathetic nervous system on coronary vessels?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "The **left main** divides into the **LAD and circumflex**; the **right coronary artery** arises separately.",
+        "The **RCA supplies the SA node in ≈ 60%** and the **AV node in ≈ 80–90%**.",
+        "**Dominance** is defined by which artery gives the **posterior descending** artery: **right in ≈ 85%**.",
+        "Venous drainage is via the **coronary sinus, anterior cardiac veins and Thebesian veins**."
+      ]},
+      {"h": "2. Normal flow", "points": [
+        "Flow is **≈ 250 ml/min**, about **5% of cardiac output**, or ≈ **80 ml/100 g/min**.",
+        "**O₂ extraction is ≈ 70% at rest**, which is high.",
+        "Because extraction is near maximal, **supply depends on flow**."
+      ]},
+      {"h": "3. Autoregulation", "points": [
+        "Flow is kept constant over a **MAP of ≈ 60–140 mmHg**.",
+        "**Metabolic** control: **adenosine, NO, H⁺, CO₂, K⁺ and hypoxia** all dilate coronary vessels as demand rises.",
+        "A **myogenic response** also contributes."
+      ]},
+      {"h": "4. Sympathetic effects", "points": [
+        "**α-receptors cause constriction**; **β₂-receptors cause dilation**.",
+        "In practice the **metabolic effect dominates** over the direct sympathetic effect."
+      ]}
+    ],
+    "followup": "Why can the heart not meet increased demand by extracting more oxygen?"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw and label a spirometer trace for a 70 kg adult, then asks which volumes cannot be measured with it.",
+    "questions": [
+      "Label the main lung volumes and give normal values.",
+      "Which volumes can't simple spirometry measure, and how are they measured?",
+      "Why is FRC important, and what happens to it under anaesthesia?",
+      "What is closing capacity and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Lung volumes", "points": [
+        "**Tidal volume ≈ 500 ml** (7 ml/kg).",
+        "**FRC ≈ 2.5–3 L = ERV + RV**.",
+        "**RV ≈ 1.2 L; vital capacity ≈ 4.5 L; TLC ≈ 6 L**."
+      ]},
+      {"h": "2. What spirometry misses", "points": [
+        "Spirometry **cannot measure RV**, and therefore not FRC or TLC.",
+        "FRC is measured by **helium dilution, N₂ washout or body plethysmography**."
+      ]},
+      {"h": "3. FRC", "points": [
+        "**FRC is the oxygen store**.",
+        "It **falls about 20% supine** and further under GA.",
+        "**PEEP restores FRC** and moves ventilation onto the steep part of the P–V curve."
+      ]},
+      {"h": "4. Closing capacity", "points": [
+        "The **volume at which small airways begin to close**.",
+        "It **rises with age**, exceeding FRC **supine at about 44 years** and **standing at about 66 years**.",
+        "When **CC > FRC**, airways close during tidal breathing, causing **shunt and hypoxaemia**.",
+        "Measured by **single-breath N₂ washout (phase IV)**."
+      ]}
+    ],
+    "followup": "Why does airway resistance rise at low lung volumes?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A ventilated premature neonate has stiff lungs from surfactant deficiency, and an adult on ICU has pulmonary fibrosis. You are shown a pressure–volume curve with separate inflation and deflation limbs.",
+    "questions": [
+      "Define compliance and give normal values.",
+      "Explain the role of surfactant using Laplace's law.",
+      "Describe the pressure–volume curve.",
+      "How does the pattern of breathing affect the work of breathing?"
+    ],
+    "answer": [
+      {"h": "1. Compliance", "points": [
+        "**C = ΔV / ΔP**; lung ≈ chest wall ≈ **200 ml/cmH₂O**, total ≈ **100**.",
+        "**Static** compliance is measured with no flow (plateau); **dynamic** includes resistance.",
+        "**↓ by fibrosis**, oedema, ARDS and extremes of lung volume; ↑ by emphysema and age.",
+        "**Specific compliance = C / FRC** corrects for lung size."
+      ]},
+      {"h": "2. Surfactant", "points": [
+        "**Laplace: P = 2T / r**, so small alveoli would need higher pressure and tend to collapse.",
+        "Surfactant (**DPPC**, from **type II pneumocytes**) lowers T **more in small alveoli**.",
+        "It **stabilises alveoli, ↑ compliance, reduces hysteresis and keeps alveoli dry**.",
+        "Deficiency causes **neonatal RDS**, as in this baby."
+      ]},
+      {"h": "3. P–V curve", "points": [
+        "**Hysteresis**: inflation and deflation limbs differ.",
+        "Steepest (**most compliant**) in the mid-range near FRC.",
+        "**Lower inflection point**: recruitment; **upper**: over-distension."
+      ]},
+      {"h": "4. Work of breathing", "points": [
+        "Total work is **elastic** (stored and recovered in expiration) plus **resistive**.",
+        "**Rapid shallow breathing ↑ resistive work; slow deep breathing ↑ elastic work**; the normal rate minimises total work.",
+        "The **O₂ cost of breathing** is < 5% of VO₂ at rest, up to **30% in disease**."
+      ]}
+    ],
+    "followup": "How does a fixed upper-airway obstruction appear on a flow–volume loop compared with a variable one?"
+  }
+]

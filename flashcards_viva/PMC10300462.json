@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old, 20 kg girl is listed for an elective laparotomy expected to last 3 hours. She has been fasted from midnight for an afternoon list. Her parents ask whether she can have a drink.",
+    "questions": [
+      "What are current fasting recommendations and why?",
+      "Which fluid would you use intraoperatively and at what rate?",
+      "Does she need glucose, and how would you provide it?",
+      "What would you prescribe postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Fasting", "points": [
+        "**Aspiration is rare in children (1–10 per 10,000)**.",
+        "**Clear fluids empty from the stomach in under 1 h** (5 ml/kg), so encourage **clear fluids until 1 h before** elective surgery; deficits are then minimal.",
+        "**Long fasts cause ketosis, distress, instability and PONV**, so she should be offered a drink now."
+      ]},
+      {"h": "2. Intraoperative fluid", "points": [
+        "**Balanced isotonic crystalloid (e.g. Plasma-Lyte)** is first line; balanced solutions contain lactate, acetate or gluconate.",
+        "Maintenance by **Holliday–Segar 4/2/1 ml/kg/h**: 4 × 10 + 2 × 10 = **60 ml/h** for 20 kg.",
+        "Add losses: **open abdomen 5–10 ml/kg/h** (superficial surgery 1–2, thoracotomy 4–7); alternatively 10 ml/kg/h covers both.",
+        "**Never use hypotonic maintenance fluid**."
+      ]},
+      {"h": "3. Glucose", "points": [
+        "Glucose is **not needed in most healthy children**.",
+        "It is needed in **neonates, malnutrition, liver failure, mitochondrial disease and with β-blockers**.",
+        "**1–2% glucose prevents hypoglycaemia and ketosis**, whereas **5% causes hyperglycaemia** (30% >11 mmol/l).",
+        "To make 1%, add **10 ml of 50% glucose per 500 ml**; check glucose in long cases without dextrose."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Restart oral intake early**.",
+        "**Plasma-Lyte with 5% dextrose at 4/2/1**.",
+        "**Reduce by 30–50% after major surgery** because ADH is raised.",
+        "Check **electrolytes at least daily**."
+      ]}
+    ],
+    "followup": "Why does the risk of hyponatraemia rise after surgery, and how much does isotonic fluid reduce it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old, 16 kg boy is on the ward on day 1 after appendicectomy. He has been receiving a hypotonic maintenance fluid at full rate. He complains of headache, vomits and becomes lethargic, then has a generalised seizure. Na⁺ is 119 mmol/l.",
+    "questions": [
+      "What is the diagnosis and why has it happened?",
+      "How would you treat him?",
+      "How fast should sodium be corrected and why?",
+      "Which children are at higher risk?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is **hyponatraemic encephalopathy**: headache, vomiting and lethargy are **easily missed**, and it can progress to **respiratory arrest**.",
+        "**ADH is raised by pain, nausea, opioids and surgery**.",
+        "**Hypotonic fluids then cause a free water excess**.",
+        "**Isotonic fluid halves the risk (RR 0.48), NNT 7.5**."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "Give **3% saline 3–5 ml/kg over 15–30 min** (48–80 ml here) and repeat as needed.",
+        "**1 ml/kg of 3% saline raises Na⁺ by about 1 mmol/l**.",
+        "Target **Na⁺ >125 mmol/l or until the seizures stop**.",
+        "**Anticonvulsants do not work**: the sodium must be corrected."
+      ]},
+      {"h": "3. Rate of correction", "points": [
+        "Raise sodium by **no more than 2 mmol/l/h**.",
+        "**Correct sodium slowly** to avoid **demyelination or oedema**."
+      ]},
+      {"h": "4. Higher-risk children", "points": [
+        "**Heart, liver and renal disease** and **SIADH**.",
+        "Any child on hypotonic maintenance fluid, which should never be used."
+      ]}
+    ],
+    "followup": "How would you assess this child's degree of dehydration if he had presented with vomiting before surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 2-year-old, 12 kg, is bleeding during major surgery. He has already received 50 ml/kg of crystalloid and remains tachycardic.",
+    "questions": [
+      "How does body water distribution change with age, and where do different fluids go?",
+      "How would you assess fluid responsiveness?",
+      "What are the consequences of large crystalloid volumes, and what next?",
+      "What is the place of colloids and blood products?"
+    ],
+    "answer": [
+      {"h": "1. Body water", "points": [
+        "**ECF is 60–70% of weight in preterm neonates**; ECF is 40% of TBW at term and 30% in older infants.",
+        "**Dextrose distributes across total body water**.",
+        "**Isotonic crystalloid stays extracellular**, while **colloid stays in plasma**."
+      ]},
+      {"h": "2. Fluid responsiveness", "points": [
+        "**Static signs (HR, CVP) predict poorly** and dynamic indices are inconclusive in children.",
+        "Use **passive leg raise (>5 years)**, Trendelenburg or liver compression.",
+        "Give a **challenge of 10–20 ml/kg crystalloid or 5–10 ml/kg colloid** and watch BP, HR, ETCO₂, urine output and lactate.",
+        "Hypotension is **late and ominous**."
+      ]},
+      {"h": "3. Large volumes", "points": [
+        "**More than 40–60 ml/kg crystalloid** causes **interstitial overload**; he has passed this.",
+        "It also causes **glycocalyx damage and dilutional anaemia**.",
+        "**Colloid 5–10 ml/kg** is the second-line choice."
+      ]},
+      {"h": "4. Colloids and blood", "points": [
+        "**Avoid dextrans**; gelatin is allergenic in adults.",
+        "HES has shown **no renal harm in children** but should still be used with caution.",
+        "**Albumin 4–5% or 20–25%** is safe but costly.",
+        "**Blood products are for anaemia or coagulopathy, not volume**."
+      ]}
+    ],
+    "followup": "What clinical features distinguish mild, moderate and severe dehydration, and what is the most accurate measure?"
+  }
+]

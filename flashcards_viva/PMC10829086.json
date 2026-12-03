@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old, 20 kg girl with a posterior fossa tumour and obstructive hydrocephalus is listed for an endoscopic third ventriculostomy, followed later by craniotomy and tumour resection.",
+    "questions": [
+      "What are the causes and treatment options for hydrocephalus in children?",
+      "What are the anaesthetic considerations for ETV?",
+      "What are the key concerns during posterior fossa craniotomy?",
+      "How would a craniopharyngioma change your management?"
+    ],
+    "answer": [
+      {"h": "1. Hydrocephalus", "points": [
+        "**Congenital** (Chiari, aqueduct stenosis) or **acquired** (IVH, tumour, meningitis); many posterior fossa tumours cause hydrocephalus.",
+        "Options: **VP, VA or pleural shunt, ETV or EVD**; preterm babies may have a Rickham/Ommaya reservoir or subgaleal shunt.",
+        "Shunt failure is from **blockage, infection, displacement or fracture**.",
+        "A VP shunt is done supine, head turned, takes 1–2 h with minimal bleeding; **tunnelling is stimulating, so give extra opioid**."
+      ]},
+      {"h": "2. ETV", "points": [
+        "A **hole is made in the floor of the third ventricle**, so the **patient must be completely still**.",
+        "The **basilar artery lies just below**, so catastrophic bleeding is possible.",
+        "**Blocked irrigation outflow → ICP rise and bradycardia**, so watch the heart rate closely."
+      ]},
+      {"h": "3. Craniotomy", "points": [
+        "Brain tumours are the **second commonest childhood cancer**.",
+        "**Dexamethasone 0.1 mg/kg at induction**; **brief hyperventilation** for brain relaxation.",
+        "**Brainstem handling causes HR/BP swings** and bulbar dysfunction, so **warn the surgeon** when changes occur.",
+        "Plan for **massive haemorrhage, instability, air embolism and positioning injury**; blood loss can be a large share of circulating volume."
+      ]},
+      {"h": "4. Craniopharyngioma", "points": [
+        "Causes **hypothalamic and pituitary dysfunction**: growth failure, visual and thyroid problems.",
+        "**New diabetes insipidus** is treated with fluids, then desmopressin."
+      ]}
+    ],
+    "followup": "Why does a blocked irrigation outflow during ETV cause bradycardia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are covering a paediatric neurosurgical list: a 7 kg infant for hemispherotomy, a 5-year-old with moyamoya for revascularisation, and a 10-year-old having vagal nerve stimulator insertion.",
+    "questions": [
+      "What are the anaesthetic concerns in epilepsy surgery, including hemispherotomy?",
+      "Describe moyamoya disease and your anaesthetic goals.",
+      "What complications follow VNS insertion?",
+      "How do neural tube defects and tethered cord affect your anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Epilepsy surgery", "points": [
+        "**Antiepileptics alter LFTs, blood counts, neuromuscular block and morphine requirements.**",
+        "For grids or SEEG electrodes, use **TIVA to allow EEG recording**.",
+        "**Hemispherotomy causes major bleeding**; children <10 kg are often transfused, so **have cross-matched blood**.",
+        "Surgery makes **60–90% seizure-free**."
+      ]},
+      {"h": "2. Moyamoya", "points": [
+        "**Distal ICA stenosis with fragile collaterals**, causing TIA, stroke and seizures; children are on antiplatelets.",
+        "**Premedicate and keep the child calm**: crying and hyperventilation cause ischaemia.",
+        "**Arterial line; maintain BP and normocapnia.**",
+        "Surgery is direct (STA–MCA) or indirect revascularisation."
+      ]},
+      {"h": "3. VNS", "points": [
+        "Watch for **neck haematoma** and **vocal cord palsy**.",
+        "**Respiratory distress after VNS is haematoma until proven otherwise.**"
+      ]},
+      {"h": "4. NTDs and tethered cord", "points": [
+        "**Open myelomeningocele is closed within 24 h**; intubate lateral or with the defect supported; watch blood, fluid and heat loss and pressure areas.",
+        "**Latex-free**; associated with Chiari and hydrocephalus.",
+        "Tethered cord: progressive leg weakness, scoliosis, incontinence; lipoma raises retethering and bleeding risk.",
+        "Prone with IONM → **TIVA and no neuromuscular block after intubation**; arterial line useful if potentials drop."
+      ]}
+    ],
+    "followup": "How does paediatric head injury differ from adult head injury, and what are your priorities?"
+  }
+]

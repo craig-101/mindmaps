@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old, 10 kg boy is listed for adenotonsillectomy for snoring. His parents describe gasping, laboured breathing with neck extension at night, sweating and poor weight gain. Polysomnography shows an obstructive AHI of 14 with an SpO₂ nadir of 76% and peak CO₂ of 62 mmHg.",
+    "questions": [
+      "Describe the spectrum and causes of sleep-disordered breathing in children.",
+      "How is OSA scored on polysomnography, and how severe is his?",
+      "What are his perioperative risk factors and the risks of anaesthesia?",
+      "How will you plan his anaesthesia and postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Spectrum and causes", "points": [
+        "SDB affects **up to 12% of children**, ranging from **primary snoring → upper airway resistance syndrome → OSA**, plus central SDB with or without hypoventilation.",
+        "OSA means **apnoeas or hypopnoeas with arousal, desaturation and hypercapnia**.",
+        "Simple OSA is from **adenotonsillar hypertrophy**; complex OSA from craniofacial and genetic syndromes (Robin sequence, trisomy 21, MPS, Crouzon/Apert) and obesity.",
+        "Children present with snoring, gasping, sweating, enuresis and inattention or hyperactivity; **daytime sleepiness is less common than in adults**."
+      ]},
+      {"h": "2. Scoring", "points": [
+        "**Apnoea**: >90% flow loss for >2 breaths; **hypopnoea**: ≥30% fall with ≥3% desaturation or arousal.",
+        "Obstructive AHI: **<1 normal, 1–5 mild, 5–10 moderate, >10 severe**, so his OSA is **severe**.",
+        "PSG is the gold standard, recording airflow, effort, SpO₂, CO₂, ECG, video and EEG/EOG/EMG for staging.",
+        "**Obstruction is worst in late REM**, so daytime nap studies miss it; children have high arousal thresholds and obstruct without waking."
+      ]},
+      {"h": "3. Risks", "points": [
+        "Adenotonsillectomy risk factors: **age <3 years, SpO₂ nadir <80%, peak CO₂ >60 mmHg, failure to thrive** and cardiac or airway comorbidity; he has the first four.",
+        "Perioperative risks: **obstruction, laryngospasm, desaturation** and negative-pressure pulmonary oedema.",
+        "Children with SDB are **opioid-sensitive**, risking oversedation.",
+        "Intubation carries about **10× more perioperative respiratory adverse events**; ENT surgery RR 1.5."
+      ]},
+      {"h": "4. Plan", "points": [
+        "**Admit the high-risk child: not day surgery.**",
+        "**Reduce opioid doses.**",
+        "Assess for **cardiovascular effects**: nocturnal hypertension, LVH, pulmonary hypertension, RV dysfunction and cor pulmonale.",
+        "Monitor for obstruction postoperatively; **paradoxical chest/abdominal movement indicates obstruction**."
+      ]}
+    ],
+    "followup": "Why does tonsil size not tell you how severe a child's OSA is?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 5-year-old with trisomy 21 and obesity snores loudly. Formal polysomnography is not available locally. Overnight oximetry shows four dips below 85% and two below 80%.",
+    "questions": [
+      "Which children need a sleep study before surgery?",
+      "What alternatives to polysomnography exist?",
+      "How is overnight oximetry graded by the McGill score, and what is his grade?",
+      "What can you use if no sleep study is available at all?"
+    ],
+    "answer": [
+      {"h": "1. Who needs a study", "points": [
+        "The AAP recommends a study for **regular snoring with features of OSA**.",
+        "**Priority groups: obese, craniofacial and neuromuscular** children; he is in two.",
+        "**Repeat PSG after surgery** in these groups.",
+        "**Tonsil size correlates poorly with severity**, so examination alone is not enough."
+      ]},
+      {"h": "2. Alternatives", "points": [
+        "**Cardiorespiratory study**: no EEG, but paradoxical movement shows obstruction.",
+        "**Home studies** give more natural sleep.",
+        "**Overnight oximetry** when PSG is unavailable, graded by the McGill score using clusters of desaturation."
+      ]},
+      {"h": "3. McGill score", "points": [
+        "Normal/inconclusive: **<3 dips below 90%**.",
+        "Mild: ≥3 below 90% and ≤3 below 85%.",
+        "Moderate: **>3 below 85% and ≤3 below 80%**, which is his grade.",
+        "Severe: **>3 below 80%**."
+      ]},
+      {"h": "4. No study", "points": [
+        "Use the **STBUR questionnaire** when no sleep study is available.",
+        "Neuromuscular children may have **nocturnal hypoventilation**, which sleep studies are needed to diagnose."
+      ]}
+    ],
+    "followup": "Why might a cardiorespiratory study underestimate OSA compared with full polysomnography?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old girl (14 kg) with severe needle phobia is listed for dental extractions. She is screaming and clinging to her mother in the anaesthetic room. She had a cold last week and her parents smoke.",
+    "questions": [
+      "Why is sevoflurane the agent of choice, and what does nitrous oxide add?",
+      "Why is inhalational induction fast in young children?",
+      "How would you prepare the room and conduct the induction?",
+      "She develops laryngospasm as you insert a cannula. How do you manage it?"
+    ],
+    "answer": [
+      {"h": "1. Agents", "points": [
+        "**Sevoflurane is the only practical UK induction agent**: **non-irritant with an acceptable odour**; it acts at GABA-A and glycine receptors, reduces minute volume and SVR, and can cause **emergence agitation**.",
+        "**N₂O** is an NMDA antagonist (MAC 105%); the **concentration and second gas effects speed induction**.",
+        "N₂O causes **PONV, expands air spaces, inactivates B12** and is a **potent greenhouse gas** (> 75% of the anaesthetic gas footprint)."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "A **high alveolar ventilation to FRC ratio** gives fast induction, and **crying speeds uptake**.",
+        "A **high cardiac output slows onset**.",
+        "Young children **desaturate and tire early**, and **bradycardia may be preterminal**."
+      ]},
+      {"h": "3. Preparation and conduct", "points": [
+        "Have **IM suxamethonium up to 4 mg/kg** and **atropine 20 µg/kg** drawn up, a Guedel ready, and a **T-piece** (FGF 2.5–3 × MV, popular < 20 kg).",
+        "A **calm, familiar paediatric team**; **one parent**, escorted out by a non-anaesthetist; play therapists for distraction. **Explain the excitement stage** beforehand.",
+        "**Cradle hold on the parent's lap**; for an **upset preschooler use 8% sevoflurane** rather than incremental.",
+        "**Wait for HR and RR to settle before a Guedel or cannula**."
+      ]},
+      {"h": "4. Laryngospasm", "points": [
+        "It occurs in **1.2% of anaesthetics (APRICOT)** and is the **commonest cause of respiratory cardiac arrest**; her **URTI and smoke exposure** increase risk.",
+        "Call for **help**, give **100% O₂ with CPAP**, and **suction**.",
+        "**Deepen with propofol** or give an **NMBA** (IM suxamethonium if no IV access).",
+        "This is why you **don't instrument the airway until heart and breathing rates settle**."
+      ]}
+    ],
+    "followup": "What would you do if she remained completely uncooperative and her parents asked you to hold her down?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 9-month-old infant (8 kg) is having an inhalational induction for an MRI scan. As he loses consciousness, his chest begins to move paradoxically and the reservoir bag stops moving.",
+    "questions": [
+      "What features of infant airway anatomy predispose to obstruction?",
+      "How would you manage this loss of airway?",
+      "What are the indications and contraindications for inhalational induction?",
+      "Compare the T-piece and circle system for paediatric induction."
+    ],
+    "answer": [
+      {"h": "1. Infant airway", "points": [
+        "**Large occiput and tongue**, a **high larynx (C3–4)** and **floppy epiglottis**; the airway is **narrowest at the cricoid**.",
+        "**Horizontal ribs**, and **FRC only exceeds closing volume from about 12 months**.",
+        "**CPAP reduces work of breathing** and splints the pharynx."
+      ]},
+      {"h": "2. Airway loss", "points": [
+        "**Chin lift and jaw thrust on bone only**, avoiding soft tissue compression.",
+        "**Neutral head position**; a **shoulder roll in preschoolers**.",
+        "Apply **CPAP to splint the pharynx** and **suction a blocked nose**.",
+        "If laryngospasm, give 100% O₂ and deepen with propofol or give an NMBA."
+      ]},
+      {"h": "3. Indications and contraindications", "points": [
+        "Indications: **difficult IV access, needle phobia, an uncooperative child**, and a **potential difficult airway**.",
+        "**Absolute contraindications: refusal by a patient with capacity, and MH**.",
+        "Relative: **full stomach, severe low cardiac output state, severe restrictive or obstructive lung disease**, MH susceptibility."
+      ]},
+      {"h": "4. Breathing systems", "points": [
+        "The **T-piece (Mapleson F)** needs **FGF 2.5–3 × minute volume** and is popular **under 20 kg**; it must be **scavenged**.",
+        "The **circle** produces **lower pollution but higher resistance**.",
+        "**Use low flows** for sustainability."
+      ]}
+    ],
+    "followup": "Why should restraint be avoided, and when is clinical holding acceptable?"
+  }
+]

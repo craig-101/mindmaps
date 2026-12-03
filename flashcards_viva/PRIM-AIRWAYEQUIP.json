@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising an adult for a laparotomy. After induction and neuromuscular blockade, direct laryngoscopy with a Macintosh blade gives a poor view and two attempts at intubation fail. Oxygen saturation is falling slowly despite bag–mask ventilation with a Guedel airway in place.",
+    "questions": [
+      "How do you size an oropharyngeal airway, and when would you avoid a nasopharyngeal airway?",
+      "What laryngoscopes and adjuncts could improve your chances of intubation?",
+      "Intubation still fails. What is the role of a supraglottic airway here, and which type would you choose?",
+      "If you can neither intubate nor oxygenate, describe front of neck access."
+    ],
+    "answer": [
+      {"h": "1. Basic airway adjuncts", "points": [
+        "A Guedel (oropharyngeal) airway is sized from the **angle of the mouth to the angle of the jaw**, so that it sits behind the tongue without pushing it back.",
+        "A nasopharyngeal airway should be **avoided in base of skull fracture**, because of the risk of passing it through the fractured base.",
+        "These adjuncts support face-mask ventilation while you decide on the next step of your plan."
+      ]},
+      {"h": "2. Laryngoscopes and adjuncts", "points": [
+        "The **Macintosh** is a curved blade whose tip goes into the vallecula; the **Miller** is straight and lifts the epiglottis directly, which is mainly used in infants.",
+        "The **McCoy** has a hinged tip that can lift the epiglottis to improve the view.",
+        "**Videolaryngoscopes** give an indirect view and come as hyperangulated or Macintosh-type blades; they **improve the view but not always delivery** of the tube.",
+        "A **bougie or stylet** helps guide the tube when the view is poor; a fibreoptic bronchoscope is used for awake intubation and airway exchange catheters for changing tubes."
+      ]},
+      {"h": "3. Supraglottic airway as rescue", "points": [
+        "A supraglottic airway device is the **rescue device in the difficult airway (DAS plan B)**, to restore oxygenation after failed intubation.",
+        "A **second-generation device** (i-gel, ProSeal, Supreme) is preferred: it has a **gastric drain channel and a higher seal** than a first-generation classic LMA.",
+        "No supraglottic device is **protective against aspiration**, but those with drain tubes are better, which matters in a laparotomy patient.",
+        "This is why you should **have a plan for failed intubation before you start**, working through DAS plans A to D."
+      ]},
+      {"h": "4. Front of neck access", "points": [
+        "The DAS technique is **scalpel–bougie–tube**.",
+        "A **size 6.0 cuffed tube** is passed over the bougie through the **cricothyroid membrane**.",
+        "Placement is then confirmed with a **sustained capnography trace**, as for any tracheal tube."
+      ]}
+    ],
+    "followup": "Why does a sustained capnography trace confirm tracheal placement better than seeing chest movement?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a standard adult PVC tracheal tube with a cuff and pilot balloon, and later a paediatric uncuffed tube. You are asked to talk through their design features and how you would select a tube for a 4-year-old child.",
+    "questions": [
+      "What does the size of a tracheal tube refer to, and what is a Murphy eye for?",
+      "Describe the cuff and the pressure you aim for. What happens to cuff pressure during nitrous oxide anaesthesia?",
+      "How would you choose the size and length of tube for a 4-year-old?",
+      "How do you confirm the tube is in the trachea, and how are airway devices made safe for reuse?"
+    ],
+    "answer": [
+      {"h": "1. Tube design", "points": [
+        "Tubes are made of **PVC** and the size is the **internal diameter in mm**.",
+        "The **Murphy eye** gives an **alternative path for gas if the bevel is blocked**.",
+        "Specialised tubes include RAE, reinforced, microlaryngeal, laser and double-lumen tubes, each designed for particular surgery."
+      ]},
+      {"h": "2. The cuff", "points": [
+        "Modern tubes have **high-volume, low-pressure cuffs**.",
+        "Cuff pressure is kept at **20–30 cmH₂O**, which **protects the tracheal mucosa** while still sealing the airway.",
+        "**N₂O diffuses into the cuff and raises its pressure**, so cuff pressure should be checked during nitrous oxide anaesthesia."
+      ]},
+      {"h": "3. Paediatric sizing (age 4)", "points": [
+        "Uncuffed tube size ≈ **age/4 + 4**, so 4/4 + 4 = **5.0 mm** internal diameter.",
+        "Cuffed tube size ≈ **age/4 + 3.5**, so **4.5 mm**: the smaller size allows for the cuff.",
+        "Oral length ≈ **age/2 + 12 cm**, so about **14 cm**.",
+        "These formulas are worth memorising because they let you prepare the right tube before the child arrives."
+      ]},
+      {"h": "4. Confirmation and cleaning", "points": [
+        "Placement is confirmed by a **sustained capnography trace**, bilateral chest movement and breath sounds, and **direct visualisation** of the tube passing through the cords.",
+        "**Single-use items are preferred**.",
+        "Reusable items need either **sterilisation (autoclave)** or **high-level disinfection**."
+      ]}
+    ],
+    "followup": "Why might a straight Miller blade be chosen for an infant rather than a Macintosh?"
+  }
+]

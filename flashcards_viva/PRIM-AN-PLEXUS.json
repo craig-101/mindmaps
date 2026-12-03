@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A patient is listed for arthroscopic shoulder surgery and another for hand surgery. You plan brachial plexus blocks under ultrasound. The examiner asks you to draw the plexus first.",
+    "questions": [
+      "Describe the structure of the brachial plexus and where each part lies.",
+      "Name the cords and their branches.",
+      "Which block suits each operation, and what are their limitations?",
+      "Which nerve is often missed in an axillary block, and why?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "**Roots C5–T1 → trunks → divisions → cords → branches**.",
+        "Roots lie **between the scalene muscles**; trunks in the **posterior triangle**.",
+        "Divisions lie **behind the clavicle**; cords are arranged **around the axillary artery**."
+      ]},
+      {"h": "2. Cords and branches", "points": [
+        "**Lateral cord**: musculocutaneous and the lateral root of median.",
+        "**Medial cord**: ulnar, medial root of median, medial cutaneous nerves.",
+        "**Posterior cord**: axillary and radial."
+      ]},
+      {"h": "3. Choice of block", "points": [
+        "**Interscalene** for the shoulder: it **spares C8–T1 (ulnar)** and **nearly always blocks the phrenic nerve**.",
+        "**Supraclavicular** blocks the whole arm ('spinal of the arm') but carries a **pneumothorax risk**.",
+        "**Infraclavicular** targets the cords around the axillary artery.",
+        "**Axillary** blocks the terminal nerves and suits hand surgery."
+      ]},
+      {"h": "4. Musculocutaneous nerve", "points": [
+        "At the axilla the musculocutaneous nerve lies **separately, within coracobrachialis**, away from the other terminal nerves.",
+        "So it must be **blocked separately**, otherwise it is often missed."
+      ]}
+    ],
+    "followup": "Why is interscalene block a poor choice for a patient with limited respiratory reserve?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 85-year-old woman with a fractured neck of femur needs analgesia in the emergency department. Later she will need a knee replacement, and a third patient is having foot surgery.",
+    "questions": [
+      "Describe the lumbar and sacral plexuses and their main branches.",
+      "Which block would you use for her hip fracture, and what is the anatomy of the femoral triangle?",
+      "How would you provide analgesia for the knee and foot operations?",
+      "Name the nerves of an ankle block."
+    ],
+    "answer": [
+      {"h": "1. Plexuses", "points": [
+        "**Lumbar plexus (L1–4)**: iliohypogastric and ilioinguinal (L1), genitofemoral (L1–2), lateral cutaneous nerve of thigh (L2–3), **femoral and obturator (L2–4)**.",
+        "The femoral supplies the anterior thigh and quadriceps and gives the **saphenous** branch; the obturator supplies the adductors and medial thigh.",
+        "**Sacral plexus (L4–S4)**: sciatic (L4–S3, dividing into tibial and common peroneal), posterior cutaneous nerve of thigh, pudendal (S2–4)."
+      ]},
+      {"h": "2. Hip fracture", "points": [
+        "A **femoral or fascia iliaca block** helps hip fracture analgesia.",
+        "In the femoral triangle, from lateral to medial: **nerve, artery, vein (NAVY)**.",
+        "The **femoral nerve lies outside the femoral sheath**."
+      ]},
+      {"h": "3. Knee and foot", "points": [
+        "An **adductor canal block** targets the saphenous nerve, giving knee analgesia with **quadriceps sparing**.",
+        "The saphenous is the **only femoral branch below the knee**.",
+        "A **popliteal sciatic** block covers the foot and ankle."
+      ]},
+      {"h": "4. Ankle block", "points": [
+        "**Five nerves**: tibial, deep peroneal, superficial peroneal, sural and saphenous.",
+        "The saphenous is the femoral (L2–4) contribution; the tibial and peroneal nerves are branches of the sciatic."
+      ]}
+    ],
+    "followup": "Describe the nerve injuries producing wrist drop, claw hand and waiter's tip."
+  }
+]

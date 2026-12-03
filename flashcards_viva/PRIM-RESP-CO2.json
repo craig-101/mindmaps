@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a laparoscopic cholecystectomy under GA with controlled ventilation, the ETCO₂ suddenly falls from 5.0 kPa to 2.0 kPa and the blood pressure drops. Ten minutes earlier the ETCO₂ had been slowly rising.",
+    "questions": [
+      "What three processes determine the ETCO₂?",
+      "What are the causes of a sudden fall in ETCO₂?",
+      "What could explain the earlier gradual rise?",
+      "What are the physiological effects of hypercapnia?"
+    ],
+    "answer": [
+      {"h": "1. Determinants of ETCO₂", "points": [
+        "ETCO₂ reflects **CO₂ production**, **delivery to the lungs** (cardiac output) and **elimination** (ventilation).",
+        "So **ETCO₂ is a perfusion monitor as well as a ventilation monitor**.",
+        "At rest CO₂ production is about **200 ml/min** with an RQ of about 0.8."
+      ]},
+      {"h": "2. Sudden fall", "points": [
+        "A **circuit problem** such as disconnection.",
+        "**Embolism**: unperfused lung still ventilated contributes no CO₂ to the expired gas.",
+        "**Low cardiac output**: less CO₂ is delivered to the lungs, which fits the drop in blood pressure.",
+        "A sudden fall with hypotension should be treated as embolism or circulatory collapse until proven otherwise."
+      ]},
+      {"h": "3. Gradual rise", "points": [
+        "**CO₂ insufflation** is absorbed from the peritoneum and adds to the CO₂ load.",
+        "Other causes: **hypoventilation**, **rebreathing**, **malignant hyperthermia** and **sepsis**.",
+        "Because the body holds large CO₂ stores, PaCO₂ changes gradually rather than instantly."
+      ]},
+      {"h": "4. Hypercapnia", "points": [
+        "**Sympathetic stimulation**.",
+        "**Cerebral vasodilation**.",
+        "**Rise in K⁺**."
+      ]}
+    ],
+    "followup": "Why does PaCO₂ rise only about 0.4–0.8 kPa per minute during apnoea?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank graph and asks you to draw the CO₂ dissociation curve for arterial and venous blood, then to explain how CO₂ is carried from the tissues to the lungs.",
+    "questions": [
+      "In what forms is CO₂ carried in arterial blood?",
+      "Describe what happens in the red cell as CO₂ enters it.",
+      "What is the Haldane effect and why does it matter?",
+      "How does the CO₂ dissociation curve differ from the O₂ curve?"
+    ],
+    "answer": [
+      {"h": "1. Forms of carriage", "points": [
+        "**Bicarbonate ≈ 90%**, **carbamino compounds (mainly Hb) ≈ 5%**, **dissolved ≈ 5%** (0.23 mmol/L/kPa).",
+        "But of the **arterio-venous difference**, about **60% is HCO₃⁻, 30% carbamino and 10% dissolved**, so carbamino carriage is more important for exchange than its share of the total suggests.",
+        "CO₂ is about **20× more soluble than O₂**; venous PCO₂ is about 6.1 kPa and arterial about 5.3 kPa."
+      ]},
+      {"h": "2. Red cell events", "points": [
+        "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻; **carbonic anhydrase** in red cells speeds the hydration step.",
+        "The H⁺ produced is **buffered by deoxygenated Hb**, keeping the reaction moving.",
+        "**Chloride shift (Hamburger)**: HCO₃⁻ leaves the cell and Cl⁻ enters to keep electrical balance.",
+        "Water follows, so **venous red cells swell slightly** and the **haematocrit is higher in veins**."
+      ]},
+      {"h": "3. Haldane effect", "points": [
+        "**Deoxygenated Hb carries more CO₂**, because it is a better buffer and forms carbamino compounds more readily.",
+        "It **helps loading in the tissues** (where Hb gives up O₂) and **unloading in the lungs** (where Hb is oxygenated).",
+        "It accounts for **a large part of CO₂ exchange**; contrast it with the Bohr effect, where CO₂ affects O₂ carriage."
+      ]},
+      {"h": "4. Curve shape", "points": [
+        "The CO₂ curve is **almost linear** over the physiological range, unlike the sigmoid O₂ curve.",
+        "It is **steeper**, so CO₂ content changes greatly with small changes in PCO₂.",
+        "The **venous curve lies above the arterial** curve because of the Haldane effect."
+      ]}
+    ],
+    "followup": "Why does hyperventilation lower PaCO₂ quickly, yet PaCO₂ takes longer to recover afterwards?"
+  }
+]

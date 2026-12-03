@@ -1,0 +1,64 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman on sertraline for depression has a laparoscopic cholecystectomy. In recovery she is given tramadol. Two hours later she is agitated, sweating, temperature 38.9 °C, HR 130 and has inducible ankle clonus.",
+    "questions": [
+      "What is the likely diagnosis and why has it occurred?",
+      "How would you manage it?",
+      "How would you distinguish it from neuroleptic malignant syndrome?",
+      "What anaesthetic concerns do tricyclics and MAOIs raise?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Serotonin syndrome**: SSRIs carry a risk when combined with other serotonergic drugs such as **tramadol, pethidine or methylene blue**.",
+        "Features are **hyperthermia, clonus, agitation and autonomic instability**, all of which she shows."
+      ]},
+      {"h": "2. Management", "points": [
+        "**Stop the serotonergic drugs.**",
+        "Give **supportive care**.",
+        "Give **cyproheptadine**."
+      ]},
+      {"h": "3. Versus NMS", "points": [
+        "**Neuroleptic malignant syndrome** follows **D₂ antagonists** such as haloperidol and olanzapine.",
+        "It presents with **rigidity and hyperthermia of slow onset**, whereas serotonin syndrome follows combined serotonergic drugs and features **clonus**."
+      ]},
+      {"h": "4. Other antidepressants", "points": [
+        "**Tricyclics** are anticholinergic and **block Na⁺ channels**; overdose causes a **wide QRS, treated with sodium bicarbonate**.",
+        "With **MAOIs, avoid pethidine and indirect sympathomimetics**.",
+        "**Most psychiatric drugs should be continued perioperatively.**"
+      ]}
+    ],
+    "followup": "Why are metoclopramide and droperidol avoided in Parkinson's disease?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to sedate a 50-year-old man on clarithromycin for an endoscopy using midazolam. The trainee asks why midazolam can be given IV in an aqueous solution yet still acts quickly on the brain.",
+    "questions": [
+      "How do benzodiazepines work, and what effects do they produce?",
+      "Explain the physicochemical behaviour of midazolam.",
+      "Why might his sedation be prolonged, and how would you reverse it?",
+      "Compare dexmedetomidine as an alternative sedative."
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Benzodiazepines **potentiate GABA-A receptors by increasing the frequency of Cl⁻ channel opening**.",
+        "Effects: **anxiolysis, sedation, amnesia, anticonvulsant action and muscle relaxation**."
+      ]},
+      {"h": "2. Midazolam structure", "points": [
+        "Midazolam is **water-soluble at pH 3.5**, so it can be formulated in aqueous solution.",
+        "At **body pH the ring closes** and it becomes **lipid-soluble**, allowing it to cross into the brain."
+      ]},
+      {"h": "3. Prolongation and reversal", "points": [
+        "Midazolam is **metabolised by CYP3A4**, so **inhibitors such as clarithromycin prolong its effect**.",
+        "By contrast **diazepam has active metabolites and a long half-life**.",
+        "**Flumazenil** antagonises benzodiazepines but is **short-acting, so re-sedation can occur**.",
+        "**Flumazenil can precipitate seizures.**"
+      ]},
+      {"h": "4. Dexmedetomidine", "points": [
+        "An **α₂-agonist** giving **cooperative sedation with little respiratory depression**.",
+        "It causes **bradycardia and hypotension**, with **initial hypertension after a bolus**."
+      ]}
+    ],
+    "followup": "Outline the drug sequence for status epilepticus."
+  }
+]

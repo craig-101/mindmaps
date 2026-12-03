@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy with trisomy 21 (24 kg) is listed for adenotonsillectomy. He had an AVSD repaired at 4 months. His parents report loud snoring with pauses, and he had a chest infection 2 weeks ago.",
+    "questions": [
+      "What cardiovascular problems are associated with trisomy 21?",
+      "What airway and respiratory problems would you anticipate?",
+      "How would you assess and prepare him preoperatively?",
+      "How would you manage his induction and airway?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "**CHD in 23–79%**; **AVSD is commonest** (65% of all AVSDs occur in trisomy 21), also ToF and VSD.",
+        "**Early, severe pulmonary hypertension**; PPHN in 1.2–9.7%, and **PH can recur with OSA or infection**.",
+        "Large VSD/AVSD is repaired within 6 months; there may be **silent ventricular dysfunction** on echo."
+      ]},
+      {"h": "2. Airway and respiratory", "points": [
+        "**Macroglossia, midface hypoplasia and big adenotonsils**; **abnormal sleep study in 77%**, with central apnoea too.",
+        "**Trachea 1.3–3.2 mm narrower**, **subglottic stenosis 5.9%**, laryngomalacia; vocal cord palsy in 8–16% after cardiac surgery.",
+        "**More frequent and severe chest infections**."
+      ]},
+      {"h": "3. Preoperative", "points": [
+        "Ask parents **what worked before** and check old records; use play therapy and visual aids, and keep glasses and hearing aids.",
+        "**Recent echo** if CHD or PH; liaise with cardiology; cardiac anaesthetist if significant PH; plan PICU for moderate–high risk.",
+        "**Premedicate with caution given OSA**.",
+        "**Low threshold to postpone with a recent RTI, especially with PH**, as infection can trigger pulmonary hypertension."
+      ]},
+      {"h": "4. Induction and airway", "points": [
+        "**Bradycardia occurs with sevoflurane in 28% vs 9%**: reduce sevoflurane and have an anticholinergic ready.",
+        "Use a **tube 0.5–1 mm smaller than predicted** because of the narrow trachea and subglottic stenosis.",
+        "**Mask ventilation may be hard**: have adjuncts ready; ultrasound helps difficult IV access.",
+        "Keep the **neck neutral**; VL or video-assisted fibreoptic if concerned."
+      ]}
+    ],
+    "followup": "A child with trisomy 21 has had several previous intubations and now has stridor. What should you suspect?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 12-year-old girl with trisomy 21 is listed for dental extractions. Her carer mentions that over recent months she has been tripping more and seems to have neck pain.",
+    "questions": [
+      "What is the cause and prevalence of cervical spine instability in trisomy 21?",
+      "How would you assess her neck preoperatively?",
+      "How would you position her and manage her airway?",
+      "What are your postoperative concerns?"
+    ],
+    "answer": [
+      {"h": "1. Cervical instability", "points": [
+        "Caused by **transverse ligament laxity and C1/C2 bony anomalies**; Down syndrome-associated arthritis adds risk.",
+        "**Instability in 15–30%**, but **only 1–2% are symptomatic**.",
+        "Symptoms: **weakness, gait change, neck pain, torticollis, bladder change**; her gait change and neck pain are concerning."
+      ]},
+      {"h": "2. Assessment", "points": [
+        "Ask about **cord compression symptoms**.",
+        "**Baseline neurological examination** if symptomatic or if extreme positioning is planned.",
+        "**No routine X-rays if asymptomatic**; an **atlantodental interval >4–5 mm is abnormal**, and fixation is considered if symptomatic or ≥10 mm."
+      ]},
+      {"h": "3. Positioning and airway", "points": [
+        "**Neutral head**: **flexion carries the greatest risk**.",
+        "**MILS if instability is suspected**; VL or video-assisted fibreoptic intubation if concerned; SAD or spontaneous ventilation avoids laryngoscopy.",
+        "Use a **doughnut pillow** and **tilt the table, not the head**."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Repeat the neurological examination** if there are neck concerns.",
+        "Upper airway obstruction: **NPA, HFNO, CPAP**; post-extubation stridor: **dexamethasone 0.25 mg/kg** and **nebulised adrenaline**.",
+        "**Regular analgesia**, as she may not express pain; opioid-sparing and regional techniques; reverse NMB fully.",
+        "**HDU/ICU if PH, OSA or obstruction**."
+      ]}
+    ],
+    "followup": "Why are routine cervical spine X-rays not recommended in asymptomatic children with trisomy 21?"
+  }
+]

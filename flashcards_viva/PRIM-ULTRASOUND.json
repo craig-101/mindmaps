@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are performing an ultrasound-guided interscalene block and need to choose a probe. The image of the plexus fades when you tilt the probe, and there is a dark shadow beneath the transverse process.",
+    "questions": [
+      "What is ultrasound and how is it generated?",
+      "Which probe would you choose and why?",
+      "How does ultrasound interact with tissues, and why is gel needed?",
+      "Explain the artefacts you are seeing."
+    ],
+    "answer": [
+      {"h": "1. Basics", "points": [
+        "Ultrasound is sound **> 20 kHz**; clinical frequencies are **2–15 MHz**.",
+        "Speed in soft tissue is about **1540 m/s**, and **v = f × λ**.",
+        "A **piezoelectric crystal** (lead zirconate titanate) deforms with voltage and vice versa, so the **same probe transmits and receives**."
+      ]},
+      {"h": "2. Probe choice", "points": [
+        "**High frequency gives better resolution but poor penetration**, ideal for superficial blocks.",
+        "So choose a **linear high-frequency probe** for superficial structures.",
+        "Low frequency is for deep structures (abdomen, heart); **axial resolution depends on pulse length**."
+      ]},
+      {"h": "3. Tissue interactions", "points": [
+        "**Reflection** occurs at interfaces with different **acoustic impedance**.",
+        "**Attenuation increases with frequency**, which is why high-frequency probes penetrate poorly.",
+        "**Gel removes air**, which has a very high impedance mismatch."
+      ]},
+      {"h": "4. Artefacts", "points": [
+        "**Anisotropy** changes nerve (and tendon) appearance with probe angle.",
+        "**Acoustic shadowing** occurs behind bone and calculi.",
+        "Others: **enhancement** behind fluid, **reverberation** (A-lines in lung), mirror image. Artefacts can help or mislead."
+      ]}
+    ],
+    "followup": "What are the A-, B- and M-modes?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During a focused echo, colour Doppler shows blood flow coloured red near the probe. You try to measure a high-velocity jet with pulsed-wave Doppler and the trace wraps around the baseline.",
+    "questions": [
+      "What is the Doppler effect and how is it used?",
+      "What does the colour indicate?",
+      "Why does the pulsed-wave trace wrap around, and how would you measure the jet?",
+      "Give other clinical uses of ultrasound, including lung ultrasound."
+    ],
+    "answer": [
+      {"h": "1. Doppler", "points": [
+        "A **frequency shift** occurs with moving blood.",
+        "Doppler **measures velocity from the frequency shift**.",
+        "Modes: colour, pulsed-wave and continuous-wave."
+      ]},
+      {"h": "2. Colour", "points": [
+        "**BART: blue away, red towards** the probe.",
+        "So red indicates flow **towards** the probe."
+      ]},
+      {"h": "3. Aliasing", "points": [
+        "Pulsed wave is **localised** but suffers **aliasing at high velocity** beyond the **Nyquist limit**.",
+        "**Continuous wave** measures high velocities but gives **no depth information**.",
+        "So use CW to measure the jet's peak velocity."
+      ]},
+      {"h": "4. Clinical uses", "points": [
+        "**Vascular access** and **regional blocks**.",
+        "**Focused echo** and **lung ultrasound** (B-lines, sliding); **lung sliding excludes pneumothorax at that spot**.",
+        "**Gastric volume assessment**."
+      ]}
+    ],
+    "followup": "Why does attenuation limit the depth you can image with a high-frequency probe?"
+  }
+]

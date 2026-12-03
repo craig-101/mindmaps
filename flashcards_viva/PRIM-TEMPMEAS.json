@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a graph with temperature on the x-axis and three curves: resistance rising in a straight line, resistance falling in a steep curve, and voltage rising with temperature difference. You are asked to identify the devices.",
+    "questions": [
+      "Define temperature and the Kelvin scale.",
+      "Identify each curve and explain the principle of each device.",
+      "What are the advantages and disadvantages of each?",
+      "What non-electrical thermometers do you know?"
+    ],
+    "answer": [
+      {"h": "1. Temperature and scales", "points": [
+        "**Heat** is energy; **temperature** is the **tendency to transfer it**.",
+        "The **Kelvin** is the **SI unit**; **0 K is absolute zero** and the **triple point of water is 273.16 K**.",
+        "**°C = K − 273.15**."
+      ]},
+      {"h": "2. The curves", "points": [
+        "The **straight rising line** is a **platinum resistance thermometer**: resistance **rises linearly** with temperature.",
+        "The **steep falling curve** is a **thermistor**, a **semiconductor** whose resistance **falls non-linearly** as temperature rises.",
+        "The **voltage curve** is a **thermocouple**: the **Seebeck effect** at the junction of **two dissimilar metals (copper and constantan)** gives a **voltage proportional to the temperature difference**."
+      ]},
+      {"h": "3. Pros and cons", "points": [
+        "**Platinum resistance thermometers** are **accurate but slower and bulkier**.",
+        "**Thermistors** are **small, fast and cheap**, used in **PA catheters**, but non-linear.",
+        "**Thermocouples** **need a reference junction**, because they measure a temperature difference."
+      ]},
+      {"h": "4. Non-electrical thermometers", "points": [
+        "**Liquid expansion**: mercury, alcohol.",
+        "**Bimetallic strip**, used for **vaporiser temperature compensation**.",
+        "**Chemical (dot) thermometers**."
+      ]}
+    ],
+    "followup": "What is latent heat, and how does it explain vaporiser cooling?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a patient for a long abdominal procedure with active warming, and you need a reliable core temperature. You have a tympanic infrared thermometer, a rectal probe, a bladder catheter probe and an oesophageal probe available. The patient also has a PA catheter in place.",
+    "questions": [
+      "Rank the measurement sites for core temperature.",
+      "Where would you place an oesophageal probe and why?",
+      "What are the limitations of rectal and tympanic measurement?",
+      "What is specific heat capacity?"
+    ],
+    "answer": [
+      {"h": "1. Sites", "points": [
+        "**Pulmonary artery** temperature is the **gold-standard core** reference: this patient's PA catheter thermistor provides it.",
+        "**Distal oesophagus** is a **good core** site.",
+        "**Nasopharynx, bladder and rectum** are alternatives, the rectum with a **slow lag**.",
+        "**Tympanic, temporal artery and skin** are the least invasive."
+      ]},
+      {"h": "2. Oesophageal probe", "points": [
+        "Place it in the **lower third of the oesophagus**, where it is **close to core** temperature."
+      ]},
+      {"h": "3. Limitations", "points": [
+        "**Rectal temperature lags during rapid change**, such as active warming or cooling.",
+        "**Tympanic** thermometers detect **infrared from the eardrum**: they are **rapid** but **technique-dependent**."
+      ]},
+      {"h": "4. Specific heat capacity", "points": [
+        "**Specific heat capacity** is the **energy needed to raise 1 kg by 1 K**.",
+        "**Latent heat** is the energy to **change state without a temperature change**, which explains **vaporiser cooling and sweat loss**."
+      ]}
+    ],
+    "followup": "Why is a thermistor suitable for use in a pulmonary artery catheter?"
+  }
+]

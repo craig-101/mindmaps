@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "In theatre, a radial arterial line reads 168/52 mmHg while the non-invasive cuff reads 135/60 mmHg; the mean pressures are similar. The trace shows a sharp spike with ringing after each upstroke. Later the patient is sat up and the transducer is left on the table 20 cm below the right atrium.",
+    "questions": [
+      "Describe the components of an invasive arterial pressure system.",
+      "Explain resonance and natural frequency.",
+      "What is wrong with this trace, and how would you confirm it?",
+      "What error does the transducer position introduce?"
+    ],
+    "answer": [
+      {"h": "1. The system", "points": [
+        "**Cannula, saline-filled stiff tubing, transducer and a flush device (3 ml/h)**.",
+        "The transducer is a **strain gauge in a Wheatstone bridge**.",
+        "It must be **zeroed to atmosphere** and **levelled at the right atrium** (phlebostatic axis)."
+      ]},
+      {"h": "2. Resonance", "points": [
+        "By **Fourier analysis** the arterial waveform is a **sum of sine waves**.",
+        "The system's **natural frequency must be > 10× the fundamental** (to include about the 8th–10th harmonic), so it must far exceed the heart rate.",
+        "**Short, stiff, wide tubing raises the natural frequency**."
+      ]},
+      {"h": "3. Underdamping", "points": [
+        "Overshoot with ringing and a high systolic is **underdamping**: **SBP over-reads**.",
+        "**Overdamping** (bubbles, clots, kinks) gives a slurred trace and **under-reads SBP**.",
+        "**MAP stays accurate in both**, which is why the means agree.",
+        "Confirm with a **square-wave flush test**; **optimal damping ≈ 0.64** gives a fast response with little overshoot. Do this on every arterial line.",
+        "**Distal pulse amplification** also makes peripheral SBP higher."
+      ]},
+      {"h": "4. Transducer height", "points": [
+        "The error is **≈ 7.5 mmHg per 10 cm** of height difference.",
+        "A transducer 20 cm below the right atrium will **over-read by ≈ 15 mmHg**.",
+        "This follows from **1 kPa = 7.5 mmHg ≈ 10.2 cmH₂O** and P = ρgh."
+      ]}
+    ],
+    "followup": "What information beyond blood pressure can you obtain from the arterial waveform?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A very obese patient has non-invasive blood pressure measured with a standard adult cuff, and the reading seems high. The examiner also shows you an oxygen cylinder gauge and asks about pressure measurement in general.",
+    "questions": [
+      "Convert between the common units of pressure and define gauge pressure.",
+      "Describe simple pressure measuring devices.",
+      "How does an oscillometric NIBP device work?",
+      "Why is the reading likely to be wrong in this patient, and what other errors occur?"
+    ],
+    "answer": [
+      {"h": "1. Units", "points": [
+        "**1 kPa = 7.5 mmHg ≈ 10.2 cmH₂O**.",
+        "**1 atm = 101.3 kPa = 760 mmHg = 1.013 bar**.",
+        "**Gauge pressure = absolute − atmospheric** pressure."
+      ]},
+      {"h": "2. Simple devices", "points": [
+        "**Manometers** (liquid column): **P = ρgh**.",
+        "**Bourdon gauge**: a **coiled tube straightens** with pressure; used on **cylinders**.",
+        "**Aneroid gauge**: uses **bellows or a capsule**."
+      ]},
+      {"h": "3. Oscillometry", "points": [
+        "The **point of maximum oscillation is the MAP**, which is measured directly.",
+        "**SBP and DBP are calculated** from the oscillation pattern.",
+        "So **oscillometry measures MAP directly**."
+      ]},
+      {"h": "4. Errors", "points": [
+        "Cuff width should be **≈ 40% of arm circumference** (≈ 120% of diameter).",
+        "A **small cuff over-reads** and a **large cuff under-reads**: a standard cuff on a large arm is too small, so the reading is falsely high.",
+        "Other errors: **arrhythmia, movement and extremes of BP**."
+      ]}
+    ],
+    "followup": "What is the normal CVP, and why is it a poor guide to volume status?"
+  }
+]

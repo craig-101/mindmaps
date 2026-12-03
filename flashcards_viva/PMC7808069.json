@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy is listed for strabismus surgery expected to take 45 minutes. He vomited after a previous anaesthetic and gets car sick. He is otherwise fit.",
+    "questions": [
+      "What is his risk of postoperative vomiting and how do you quantify it?",
+      "Why does postoperative vomiting matter?",
+      "How will you reduce his baseline risk?",
+      "Which prophylactic antiemetics will you give, and in what doses?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "The **POVOC score** gives 1 point each for **strabismus surgery, age ≥3 years, surgery >30 min and a history of POV/PONV**: he scores 4.",
+        "He also has **motion sickness**, another patient risk factor.",
+        "Age matters: infants have ~5% and preschool children ~20% incidence; adolescent girls are 2–4× boys.",
+        "Surgery over 30 min carries an **OR of 3.25**."
+      ]},
+      {"h": "2. Consequences", "points": [
+        "**Dehydration and electrolyte upset**.",
+        "**Aspiration (9.3 per 10,000)**.",
+        "Wound dehiscence and delayed mobilisation.",
+        "It causes **2% of unplanned admissions**."
+      ]},
+      {"h": "3. Reduce baseline risk", "points": [
+        "Use **propofol TIVA**, recommended for strabismus and tonsillectomy, avoiding volatiles and N₂O.",
+        "Use **regional anaesthesia to spare opioids**, and minimise neostigmine.",
+        "**Avoid long fasts**: clear fluids up to 1 h preop.",
+        "A **calm induction** reduces anxiety and air swallowing."
+      ]},
+      {"h": "4. Prophylaxis", "points": [
+        "He is high risk, so give **two agents from different classes**.",
+        "**Ondansetron 0.15 mg/kg (max 4 mg)** plus **dexamethasone 0.0625–0.15 mg/kg (max 8 mg)** is a common combination.",
+        "If steroid is unsuitable, **ondansetron + droperidol 25 µg/kg (max 1.25 mg)**.",
+        "**Tell the parents the risk and plan**."
+      ]}
+    ],
+    "followup": "Why should prophylaxis not simply be given to every child regardless of risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 9-year-old girl with acute lymphoblastic leukaemia and a prolonged QT interval needs a tonsillectomy. In recovery after a previous procedure she vomited despite prophylaxis.",
+    "questions": [
+      "Describe the pathways and receptors involved in vomiting.",
+      "Which antiemetics are cautioned or contraindicated for her, and why?",
+      "Which drugs are not recommended in children?",
+      "How would you treat established vomiting, and what other options exist?"
+    ],
+    "answer": [
+      {"h": "1. Pathways", "points": [
+        "The **vomiting centre in the medulla** (ACh, H1) coordinates the act.",
+        "The **chemoreceptor trigger zone in the area postrema** (5HT3, D2) and the **nucleus tractus solitarius** (5HT3, gut afferents) feed in.",
+        "The **vestibular** input acts via H1 and ACh, explaining motion sickness.",
+        "Pre-ejection: sweating, tachycardia, salivation (nausea in older children); ejection: **glottis closes, diaphragm contracts and the gastro-oesophageal sphincter opens**."
+      ]},
+      {"h": "2. Cautions for her", "points": [
+        "**Long QT: avoid ondansetron and droperidol**.",
+        "**Dexamethasone carries a tumour lysis risk**, so avoid it in leukaemia/lymphoma.",
+        "**Dimenhydrinate 0.5 mg/kg** is a first-line drug but is **not for tonsillectomy**.",
+        "This leaves reliance on **reducing baseline risk**: TIVA, regional techniques to spare opioids and short fasts."
+      ]},
+      {"h": "3. Not recommended", "points": [
+        "**Metoclopramide** (and not under 1 year).",
+        "**Cyclizine** and **prochlorperazine**.",
+        "**Dolasetron**, because of arrhythmias."
+      ]},
+      {"h": "4. Established vomiting and others", "points": [
+        "**Ondansetron is the drug of choice** for established POV (if QT allows).",
+        "**P6 acustimulation** is a non-drug option.",
+        "**NK1 antagonists and palonosetron** are used in adults.",
+        "Blanket prophylaxis risks **drug reactions (NAP6)**, so treatment should be targeted."
+      ]}
+    ],
+    "followup": "Which receptor does ondansetron act on, and at which sites in the vomiting pathway?"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old boy (12 kg), born at 29 weeks, is having a 3-hour open abdominal procedure. He had pneumonia 4 weeks ago. After intubation, the ventilator is set to volume control at 120 ml tidal volume, PEEP 3 cmH₂O, FiO₂ 0.8, and his SpO₂ is 100%.",
+    "questions": [
+      "What is his risk of postoperative pulmonary complications?",
+      "Critique the current ventilator settings.",
+      "How would you individualise PEEP and recruit his lungs?",
+      "What are driving pressure and mechanical power, and how would you use them?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Postoperative pulmonary complications occur in **8–35% of children**.",
+        "His risk factors: **abdominal surgery, prematurity, recent preoperative pneumonia and surgery > 60 min**.",
+        "Other risk factors are higher comorbidity, preoperative ventilation, **intraoperative albumin** and **Vt > 8 ml/kg** (though not in 1–3 year olds)."
+      ]},
+      {"h": "2. Current settings", "points": [
+        "120 ml is **10 ml/kg**, at the top of the **safe range of 6–10 ml/kg**; PEMVECC advises **avoiding > 10 ml/kg**.",
+        "**PEEP 3–5 is often used**, but even **≤ 8 may not prevent derecruitment**, because children have a **high closing capacity** causing atelectasis and tidal derecruitment.",
+        "**90% of children become hyperoxaemic**, and a high **FiO₂ does not prevent atelectasis**: avoid unnecessary hyperoxia.",
+        "Practice varies widely and is often **high-energy ventilation**; adult lung-protective data are scarce in children."
+      ]},
+      {"h": "3. Recruitment and PEEP", "points": [
+        "**Recruit, then individualise PEEP** after recruitment.",
+        "Recruit with the **shortest time, lowest pressure and fewest breaths**.",
+        "In one study **Vt 5 ml/kg + PEEP 10** gave the **best compliance**."
+      ]},
+      {"h": "4. Driving pressure and mechanical power", "points": [
+        "**ΔP = Pplat − PEEP**; **> 15 cmH₂O is linked to mortality in ICU**.",
+        "Lower ΔP by **reducing Vt, increasing rate and optimising PEEP**.",
+        "**Mechanical power > 12 J/min** increases complications in adults.",
+        "**Lowering ΔP may raise mechanical power**, so balance both."
+      ]}
+    ],
+    "followup": "How would you monitor CO₂ accurately if this were a shared-airway procedure?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 5-year-old girl is having a laser resection of a laryngeal papilloma via a shared airway. A second child on the list has bronchopulmonary dysplasia and needs ventilation for a hernia repair.",
+    "questions": [
+      "How would you monitor ventilation in a shared-airway case?",
+      "What are the types of high-frequency ventilation and when are they useful?",
+      "How would you ventilate a child with BPD?",
+      "Give lung-protective targets for asthma and ARDS."
+    ],
+    "answer": [
+      {"h": "1. Monitoring", "points": [
+        "**Arterial gas is the gold standard**.",
+        "**EtCO₂ is unreliable in shared airway cases**.",
+        "**Transcutaneous CO₂ agrees well with PaCO₂**, so use it for shared airways."
+      ]},
+      {"h": "2. High-frequency ventilation", "points": [
+        "Delivers a **Vt at or below dead space** to reduce lung injury.",
+        "**HFOV (300–900/min)**: **active expiration** and a **constant high mean pressure**.",
+        "**HFJV**: **passive expiration and lower pressures**, useful for **shared airways**; beware **barotrauma and intrinsic PEEP**."
+      ]},
+      {"h": "3. BPD", "points": [
+        "**PEEP 4–8 and Vt 5–8 ml/kg**.",
+        "**Raise the rate, not the PIP**, to increase ventilation.",
+        "**pH > 7.25 is acceptable**; HFV is **unlikely to help established severe BPD**."
+      ]},
+      {"h": "4. Asthma and ARDS", "points": [
+        "**Asthma**: Vt 5–8 ml/kg, **I:E 1:3–1:4**, **PIP < 40** and **accept hypercapnia**.",
+        "**ARDS**: Vt 6–8 (4–6) ml/kg, **Pplat < 28** and **ΔP < 15**.",
+        "ICU and ARDS data **don't transfer directly to healthy lungs** in theatre."
+      ]}
+    ],
+    "followup": "Why does jet ventilation risk intrinsic PEEP and barotrauma?"
+  }
+]

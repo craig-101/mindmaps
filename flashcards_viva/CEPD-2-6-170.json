@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old girl weighing 16 kg presents to your district general hospital with a purpuric rash, a heart rate of 170/min, cool peripheries and a GCS of 10. She has had 40 ml/kg of fluid in the emergency department and remains shocked. The regional PICU is 90 minutes away and their retrieval team is delayed.",
+    "questions": [
+      "What are your responsibilities as the referring hospital and why is 'scoop and run' not appropriate?",
+      "How would you manage her airway and ventilation before transfer?",
+      "How would you manage her circulation, access and fluids?",
+      "What would you check before departure?"
+    ],
+    "answer": [
+      {"h": "1. Principles of referral", "points": [
+        "UK paediatric intensive care is **centralised**, so the referring hospital must **resuscitate and stabilise** before transport; this is not a 'scoop and run' situation, which is reserved for urgent neurosurgical cases.",
+        "**Specialist transport teams reduce morbidity and adverse events**, so retrieval by the PICU team is preferable where it is achievable.",
+        "Referring hospitals must be able to provide HDU care and **start level 2 care** (ventilation, nurse 1:1) while waiting.",
+        "**Consultant-to-consultant referral** works best, and centralised PICUs need clear referral pathways."
+      ]},
+      {"h": "2. Airway and ventilation", "points": [
+        "With a falling GCS and ongoing shock, the rule is **if in doubt, intubate before transfer**, because the airway is much harder to manage in a moving vehicle.",
+        "Tube size for a child over 1 year is **internal diameter = age/4 + 4**, so 5.0 mm; oral length age/2 + 12 (14 cm), nasal length + 15.",
+        "A **small leak at 20–25 cmH₂O** confirms an appropriate uncuffed tube size, although cuffed tubes are now preferred.",
+        "**Secure the tube before you move**: nasal tubes are easier to fix, humidify with an HME, sedate with morphine and midazolam, and paralyse to avoid accidental extubation.",
+        "Use a **portable ventilator with alarms** rather than prolonged manual ventilation; for oxygen supply assume **100% O₂ for the journey and add 50%** to the estimate."
+      ]},
+      {"h": "3. Circulation", "points": [
+        "Site **two large peripheral cannulae**; go to **intraosseous access early** if IV access is difficult, in the tibia 2–3 cm below the tuberosity, and push IO fluids with a syringe.",
+        "A **femoral CVC is the safest central line** in small children.",
+        "Give **10–20 ml/kg boluses**, saline first then 4.5% albumin; meningococcal sepsis may need **100–150 ml/kg in 24 h**.",
+        "Start **dopamine or dobutamine** via IV or IO, moving to adrenaline or noradrenaline if severe; use dilute solutions peripherally and standard infusion regimens.",
+        "Insert an **arterial line**, as NIBP is unreliable in the shocked child."
+      ]},
+      {"h": "4. Before departure", "points": [
+        "Work through a **checklist**.",
+        "**Confirm CVC position on X-ray** and **treat any pneumothorax first**, as both are much harder to deal with en route.",
+        "Children **cool rapidly**: wrap and warm, remove wet sheets; check and treat glucose; catheterise for fluid balance.",
+        "Monitor ECG, SpO₂ and ETCO₂ with robust battery monitors, remembering that **seizures are hidden by paralysis** and clinical assessment is hard in a moving vehicle."
+      ]}
+    ],
+    "followup": "Which group of children should be transferred quickly, usually by the referring team, rather than waiting for full stabilisation, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 7-year-old boy (25 kg) has been hit by a car. He is intubated in your emergency department for a reduced conscious level and needs transfer to a regional centre. He is agitated as sedation lightens.",
+    "questions": [
+      "How would you manage his cervical spine for transfer?",
+      "How do the levels of paediatric critical care differ in nursing requirement?",
+      "How would you plan oxygen supply and ventilation for the journey?",
+      "What fluids would you use in trauma?"
+    ],
+    "answer": [
+      {"h": "1. Cervical spine", "points": [
+        "**Assume a cervical spine injury in all trauma** victims.",
+        "Immobilise with **collar, blocks and tape**; a **normal X-ray is not enough** to exclude injury in children.",
+        "A **collar alone is used only if the child is combative**, because forcing blocks and tape on a struggling child may cause more harm."
+      ]},
+      {"h": "2. Levels of care", "points": [
+        "**Level 1**: HDU, nurse to patient 0.5:1.",
+        "**Level 2**: ventilated, 1:1.",
+        "**Level 3**: unstable ventilated child, 1.5:1.",
+        "**Level 4**: ECMO or renal replacement therapy, 2:1. These PICS levels have since been replaced by PCCS levels."
+      ]},
+      {"h": "3. Ventilation for transfer", "points": [
+        "Use a **portable ventilator with alarms**; long periods of manual ventilation should be avoided.",
+        "Calculate oxygen requirement **assuming 100% O₂** for the whole journey and then **add 50%** as a safety margin for delays.",
+        "Sedate (morphine, midazolam) and **paralyse to avoid extubation**, and humidify with an HME."
+      ]},
+      {"h": "4. Fluids in trauma", "points": [
+        "Give **10–20 ml/kg boluses** reassessing after each.",
+        "In trauma **blood** is the fluid of choice once it is available, rather than continuing crystalloid or albumin."
+      ]}
+    ],
+    "followup": "Why might an adequately sedated and paralysed child have ongoing brain injury that you cannot detect during transfer?"
+  }
+]

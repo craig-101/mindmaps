@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A baby born at 28 weeks' gestation is now 8 weeks old (36 weeks postmenstrual age), weighs 2.1 kg and is listed for bilateral inguinal hernia repair before discharge from the neonatal unit. He had bronchopulmonary dysplasia and is now in air. His haemoglobin is 85 g/l.",
+    "questions": [
+      "Why is this baby at high perioperative risk?",
+      "What are the options for anaesthesia?",
+      "What do you know about postoperative apnoea and its risk factors?",
+      "How would you monitor him afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "He is **ex-premature** (preterm is <37 weeks) with BPD, so he has a **low FRC, fatigues easily** and needs protective ventilation with PEEP.",
+        "**Postmenstrual age (gestational age + chronological age) is the key apnoea predictor**, and at 36 weeks PMA he is well within the high-risk group.",
+        "His **anaemia is an independent risk factor** for postoperative apnoea.",
+        "Neonatal physiology adds rate-dependent cardiac output, possible **PDA/PFO shunting**, hypoglycaemia risk (give dextrose) and immature glucuronidation; he also has a large occiput and floppy epiglottis.",
+        "Bilateral hernias occur in **up to 50% of preterm infants**."
+      ]},
+      {"h": "2. Anaesthetic options", "points": [
+        "**GA**: sevoflurane and short-acting agents plus a **caudal or ilioinguinal block**, with caution about opioids and residual neuromuscular block.",
+        "**Awake spinal**: L4/5 interspace (the **conus ends at L3–L4** in preterm infants), **bupivacaine 0.5% 1–1.2 mg/kg**; soothe with oral sucrose.",
+        "A spinal lasts about **60 min** and conversion is common, which may be a problem for a bilateral repair.",
+        "**Avoid sedation** with a spinal, because sedation removes the benefit for apnoea.",
+        "The **GAS trial** (spinal vs sevoflurane GA) found no neurodevelopmental difference at 2 years, so a single brief GA is felt safe."
+      ]},
+      {"h": "3. Postoperative apnoea", "points": [
+        "Risk is **inversely related to PMA and gestational age**; most occurs at **<44 weeks PMA**.",
+        "**Anaemia** is an independent risk factor, so check haemoglobin.",
+        "An **awake regional technique cuts early apnoea**.",
+        "**Caffeine** may reduce apnoea; always investigate other causes such as sepsis or IVH."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Infants **<54–60 weeks post-conceptual age** need **overnight monitoring**.",
+        "Monitor until **6–12 apnoea-free hours** have passed.",
+        "Use **SpO₂, ECG and an apnoea monitor**, and watch pre- and post-ductal saturations."
+      ]}
+    ],
+    "followup": "Why does an awake spinal reduce early but not necessarily late postoperative apnoea?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-week-old term baby presents with an irreducible right inguinal swelling and vomiting. The surgeons are considering a laparoscopic repair.",
+    "questions": [
+      "What is the anatomy and incidence of neonatal inguinal hernia?",
+      "How does timing of surgery relate to incarceration risk?",
+      "What are the physiological considerations of laparoscopic repair in an infant?",
+      "What airway options are reasonable?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy and incidence", "points": [
+        "Most are **indirect**, through a **patent processus vaginalis**.",
+        "Distribution is about **60% right, 30% left, 10% bilateral**.",
+        "Incidence is **1–5% in term newborns**, about 11% in preterm and about **40% under 1000 g**; associations include VP shunt, cystic fibrosis and Marfan syndrome."
+      ]},
+      {"h": "2. Timing", "points": [
+        "**Incarceration risk is highest under 6 months**, so repair is usually done sooner rather than later.",
+        "An incarcerated hernia is first **reduced manually**; **failed reduction is an emergency**, as here."
+      ]},
+      {"h": "3. Laparoscopy", "points": [
+        "Keep **intra-abdominal pressure ≤10 mmHg**.",
+        "**CO₂ absorption can be up to 20% of exhaled CO₂**, so use a **cuffed tube** and consider **transcutaneous CO₂** monitoring.",
+        "There is a risk of **shunting** and **gas embolus**, given possible PDA/PFO."
+      ]},
+      {"h": "4. Airway", "points": [
+        "A **supraglottic airway is possible in a healthy term infant** for open repair.",
+        "For laparoscopy or a vomiting infant, a **tracheal tube** is needed to control CO₂ and protect the airway."
+      ]}
+    ],
+    "followup": "Why might a PDA or PFO matter if CO₂ embolism occurs?"
+  }
+]

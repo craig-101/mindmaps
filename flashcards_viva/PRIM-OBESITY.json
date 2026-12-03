@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old man, height 175 cm and weight 140 kg (BMI 46), is listed for laparoscopic cholecystectomy. He snores loudly, is sleepy in the daytime, and has hypertension and type 2 diabetes. After induction his SpO₂ falls rapidly during the first intubation attempt.",
+    "questions": [
+      "Classify his obesity and outline the physiological changes relevant to anaesthesia.",
+      "Why did he desaturate so quickly?",
+      "How would you position and preoxygenate him?",
+      "How would you set the ventilator, and how would you manage his recovery?"
+    ],
+    "answer": [
+      {"h": "1. Classification and physiology", "points": [
+        "**BMI ≥ 30 is obese**, **≥ 40 severe (class III)**; **central (android)** fat carries greater metabolic risk.",
+        "**Cardiovascular**: ↑ blood volume and CO, **hypertension, LVH and heart failure**, and **pulmonary hypertension with OSA**.",
+        "His snoring and sleepiness suggest **OSA**, which is common, as is **obesity hypoventilation syndrome**: screen with **STOP-BANG**.",
+        "Other issues: **type 2 diabetes, fatty liver, GORD with aspiration risk** and **↑ VTE risk**."
+      ]},
+      {"h": "2. Rapid desaturation", "points": [
+        "**FRC falls**, especially **supine and under GA**, so the oxygen store is small.",
+        "**VO₂ and CO₂ production are increased**, so the store is used faster.",
+        "Together these mean **apnoea is poorly tolerated** and desaturation is rapid.",
+        "**Chest wall compliance is reduced** and **work of breathing increased**."
+      ]},
+      {"h": "3. Positioning and airway", "points": [
+        "Use a **ramped position** with the **ear level with the sternal notch**.",
+        "**Preoxygenate head up** and use **high-flow nasal oxygen**.",
+        "**Mask ventilation may be hard**, but **intubation is not always** difficult."
+      ]},
+      {"h": "4. Ventilation and recovery", "points": [
+        "Set **tidal volume from ideal body weight, 6–8 ml/kg**, not actual weight.",
+        "Use **PEEP and recruitment** to counter the low FRC.",
+        "Recover him **head-up**, and **avoid long-acting sedatives and opioids** given his OSA.",
+        "**Thromboprophylaxis doses are weight-adjusted**."
+      ]}
+    ],
+    "followup": "Which screening tool would you use for OSA at pre-assessment, and what complications does OSA bring?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "For the same 140 kg patient, the examiner asks you to calculate doses for induction and maintenance, explaining which weight you use for each drug.",
+    "questions": [
+      "What weight scalars are there and which drugs are dosed by each?",
+      "How does obesity alter drug kinetics?",
+      "Which maintenance agents would you choose and why?"
+    ],
+    "answer": [
+      {"h": "1. Weight scalars", "points": [
+        "**Total body weight (TBW)**: **suxamethonium**.",
+        "**Ideal body weight (IBW)**: **rocuronium** and **tidal volume settings**.",
+        "**Lean body weight (LBW)**: **propofol induction** and **fentanyl**.",
+        "**Adjusted body weight**: **antibiotics** and **maintenance infusions**."
+      ]},
+      {"h": "2. Kinetics", "points": [
+        "**Lipid-soluble drugs** have an **increased volume of distribution**.",
+        "This leads to **prolonged action**.",
+        "Dosing by the **right weight scalar** avoids both under- and overdosing."
+      ]},
+      {"h": "3. Agent choice", "points": [
+        "Use **short-acting agents**: **desflurane, sevoflurane and remifentanil**.",
+        "This limits prolonged action and supports a rapid, head-up recovery.",
+        "Avoid **long-acting sedatives and opioids**, given the high prevalence of OSA."
+      ]}
+    ],
+    "followup": "Which weight scalar would you use for his prophylactic antibiotic and for a maintenance infusion?"
+  }
+]

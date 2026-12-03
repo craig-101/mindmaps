@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman attends pre-assessment before elective hip replacement. Her medications are bisoprolol, ramipril, amlodipine and bendroflumethiazide, and she uses GTN spray for angina. Her BP today is 148/86 mmHg and K⁺ is 3.3 mmol/l.",
+    "questions": [
+      "Explain how each of her antihypertensives works.",
+      "Which would you continue and which would you consider omitting on the day of surgery, and why?",
+      "What is the likely cause of her low potassium, and what other side effects of her drugs matter to you?",
+      "How do nitrates relieve angina, and what interaction must she be warned about?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms", "points": [
+        "**Bisoprolol** is a cardioselective (β₁) blocker: it **reduces heart rate, contractility and renin**, and is antianginal.",
+        "**Ramipril** (ACE inhibitor) **reduces angiotensin II and aldosterone**.",
+        "**Amlodipine** is a dihydropyridine calcium channel blocker causing **arterial dilation**.",
+        "**Bendroflumethiazide** is a thiazide, used first-line in the elderly."
+      ]},
+      {"h": "2. Day of surgery", "points": [
+        "**Continue the β-blocker perioperatively**; the risk lies in **starting a high dose just before surgery**, not in continuing it.",
+        "ACE inhibitors are **often omitted on the day** because they can cause **refractory hypotension at induction**.",
+        "You should know which antihypertensives to continue on the day of surgery: this is a common exam question."
+      ]},
+      {"h": "3. Side effects", "points": [
+        "Thiazides cause **hypokalaemia and hyponatraemia**, the likely cause of her K⁺ of 3.3 mmol/l.",
+        "ACE inhibitors cause **hyperkalaemia and renal impairment**, and a **dry cough and angioedema** through bradykinin.",
+        "β-blockers can cause **bronchospasm, bradycardia** and **mask hypoglycaemia**."
+      ]},
+      {"h": "4. Nitrates", "points": [
+        "GTN and isosorbide are **NO donors** causing **venodilation, which reduces preload**, plus **coronary dilation**.",
+        "Their main antianginal effect is the **fall in preload**.",
+        "Side effects include **headache and tolerance**.",
+        "They must be **avoided with PDE5 inhibitors**."
+      ]}
+    ],
+    "followup": "Why should verapamil not be combined with an intravenous β-blocker?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old with a phaeochromocytoma is listed for adrenalectomy. Separately, a pregnant woman at 36 weeks has severe pre-eclampsia with BP 170/115 mmHg. The examiner wants to discuss vasodilators and α-blockers.",
+    "questions": [
+      "Classify the α-blockers and explain how you would prepare the phaeochromocytoma patient.",
+      "Which drugs treat severe hypertension in pre-eclampsia and how does hydralazine work?",
+      "Describe sodium nitroprusside, including its main toxicity.",
+      "Name the other antianginal drugs and their mechanisms."
+    ],
+    "answer": [
+      {"h": "1. α-blockers and phaeochromocytoma", "points": [
+        "**Doxazosin** is an α₁-blocker; its main side effect is **postural hypotension**.",
+        "**Phenoxybenzamine** is **irreversible** and used for **phaeochromocytoma**.",
+        "**Phentolamine** is a **competitive** α-blocker.",
+        "In phaeochromocytoma, **α-blockade must come before β-blockade**."
+      ]},
+      {"h": "2. Pre-eclampsia", "points": [
+        "**Labetalol and hydralazine** treat severe pre-eclampsia hypertension; labetalol is a mixed α/β-blocker.",
+        "**Hydralazine** causes **arteriolar dilation** with a **reflex tachycardia**.",
+        "**Methyldopa**, a centrally acting drug, is used in pregnancy."
+      ]},
+      {"h": "3. Sodium nitroprusside", "points": [
+        "Nitroprusside dilates **both arteries and veins**.",
+        "It releases **cyanide**, so toxicity is the key risk.",
+        "**Monitor acid–base** during an infusion to detect cyanide toxicity."
+      ]},
+      {"h": "4. Antianginal extras", "points": [
+        "**Nicorandil** is a **K-ATP opener plus a nitrate**.",
+        "**Ivabradine** blocks the **If channel in the SA node**, slowing heart rate.",
+        "**Ranolazine** is another antianginal; **minoxidil** is a K-ATP opener used as a direct vasodilator."
+      ]}
+    ],
+    "followup": "Which calcium channel blockers are rate-limiting, and what is their effect on the AV node?"
+  }
+]

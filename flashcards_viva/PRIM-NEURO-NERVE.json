@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a neuronal action potential with the ion fluxes labelled. Intracellular K⁺ is about 30 times extracellular K⁺.",
+    "questions": [
+      "What sets the resting membrane potential?",
+      "Use the Nernst equation to explain the equilibrium potentials for K⁺ and Na⁺.",
+      "Describe the phases of the action potential.",
+      "What are the refractory periods and why do they matter?"
+    ],
+    "answer": [
+      {"h": "1. Resting potential", "points": [
+        "Neuronal RMP is ≈ **−70 mV**, set **mainly by K⁺ permeability through leak channels**.",
+        "The **Goldman equation combines ions weighted by permeability**, so RMP lies close to EK.",
+        "The **Na⁺/K⁺-ATPase pumps 3 Na⁺ out and 2 K⁺ in** and is **electrogenic**."
+      ]},
+      {"h": "2. Nernst", "points": [
+        "**E = (RT/zF) ln([out]/[in])**: the potential at which an ion's concentration and electrical gradients balance.",
+        "**EK ≈ −90 mV; ENa ≈ +60 mV.**",
+        "RMP (−70 mV) sits nearer EK because the resting membrane is mostly permeable to K⁺."
+      ]},
+      {"h": "3. Action potential", "points": [
+        "Reaching **threshold (≈ −55 mV)** triggers **fast Na⁺ channel opening → depolarisation to ≈ +30 mV**.",
+        "**Na⁺ inactivation plus K⁺ efflux → repolarisation.**",
+        "Then **hyperpolarisation and reset**.",
+        "The response is **all-or-none**."
+      ]},
+      {"h": "4. Refractory periods", "points": [
+        "**Absolute**: Na⁺ channels are inactivated so **no stimulus works**.",
+        "**Relative**: a **stronger stimulus can fire**.",
+        "They **limit firing rate and ensure one-way conduction**."
+      ]}
+    ],
+    "followup": "Why does hyperkalaemia make excitable cells less, rather than more, excitable?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A patient having an axillary brachial plexus block reports that the arm feels warm and pain-free but they can still move their fingers and feel touch. Later, under general anaesthesia, the trainee asks how the anaesthetic drugs actually work at the synapse.",
+    "questions": [
+      "Classify nerve fibres by type and function.",
+      "What determines conduction velocity?",
+      "Explain the order of local anaesthetic block seen here.",
+      "Describe synaptic transmission and the molecular targets of anaesthetic drugs."
+    ],
+    "answer": [
+      {"h": "1. Fibre types", "points": [
+        "**Aα motor, Aβ touch, Aγ muscle spindle, Aδ fast pain**.",
+        "**B: preganglionic autonomic; C: slow pain and postganglionic autonomic.**"
+      ]},
+      {"h": "2. Conduction", "points": [
+        "**Myelinated fibres conduct saltatorily between nodes of Ranvier**, which makes conduction fast.",
+        "Velocity ≈ **6 × diameter (m/s)** for myelinated fibres."
+      ]},
+      {"h": "3. Order of block", "points": [
+        "**Small myelinated fibres (B, Aδ) are blocked first.**",
+        "So **sympathetic (B) block** produces warmth and **fast pain (Aδ)** goes early, while larger **Aα motor and Aβ touch** fibres persist.",
+        "**Fibre classification explains the order of LA block.**"
+      ]},
+      {"h": "4. Synapses and targets", "points": [
+        "**AP → Ca²⁺ entry → vesicle fusion → transmitter release**; postsynaptic receptors are **ligand-gated (fast) or G-protein coupled (slow)**; **EPSPs and IPSPs summate** temporally and spatially.",
+        "**Glutamate** is the main excitatory transmitter (AMPA, NMDA); **GABA** the main inhibitory transmitter in the brain (GABA-A Cl⁻ channel); **glycine** in the spinal cord.",
+        "**GABA-A**: propofol, thiopental, etomidate, benzodiazepines, volatiles.",
+        "**NMDA antagonists**: ketamine, N₂O, xenon; **two-pore K⁺ channels**: volatiles."
+      ]}
+    ],
+    "followup": "Why is conduction in myelinated fibres one-way under normal conditions?"
+  }
+]

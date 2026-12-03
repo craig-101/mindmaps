@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw the sympathetic and parasympathetic pathways from the spinal cord to an effector organ, labelling the transmitters and receptors at each synapse.",
+    "questions": [
+      "Describe the anatomy of the sympathetic and parasympathetic systems.",
+      "Which transmitters and receptors are used at each synapse, and what are the exceptions?",
+      "Draw the catecholamine synthesis pathway and describe how catecholamines are removed.",
+      "Describe the adrenoceptor and muscarinic receptor subtypes and their G-protein coupling."
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "**Sympathetic: thoracolumbar outflow (T1–L2)**, with **short preganglionic fibres to the paravertebral chain** and **long postganglionic fibres** to effectors.",
+        "**Parasympathetic: craniosacral**, via **cranial nerves III, VII, IX, X and S2–4**, with **long preganglionic and short postganglionic fibres near or in the organ**.",
+        "The **vagus carries ≈ 75% of parasympathetic outflow**."
+      ]},
+      {"h": "2. Transmitters", "points": [
+        "**All preganglionic fibres release ACh onto nicotinic receptors.**",
+        "Sympathetic postganglionic fibres release **noradrenaline**; parasympathetic release **ACh onto muscarinic** receptors.",
+        "Exception: **sweat glands are sympathetic but cholinergic (muscarinic)**.",
+        "The **adrenal medulla is a modified ganglion releasing mainly adrenaline (≈ 80%)**."
+      ]},
+      {"h": "3. Catecholamines", "points": [
+        "**Tyrosine → DOPA** by **tyrosine hydroxylase (rate-limiting)**.",
+        "**DOPA → dopamine → noradrenaline → adrenaline** (the last step by **PNMT in the adrenal**).",
+        "Removal is **mainly by reuptake (uptake 1)**, with metabolism by **MAO and COMT**."
+      ]},
+      {"h": "4. Receptors", "points": [
+        "**α₁ (Gq)**: vasoconstriction, mydriasis. **α₂ (Gi)**: presynaptic inhibition, sedation (clonidine, dexmedetomidine).",
+        "**β₁ (Gs)**: ↑ HR, contractility, renin. **β₂ (Gs)**: bronchodilation, muscle vasodilation, uterine relaxation. **β₃**: lipolysis, bladder relaxation.",
+        "**M₁**: CNS, gastric. **M₂ (Gi)**: heart, slows rate. **M₃ (Gq)**: glands, bronchial and vascular smooth muscle."
+      ]}
+    ],
+    "followup": "How do MAOIs and reuptake inhibitors alter the response to indirect sympathomimetics?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old man with a complete T4 spinal cord injury sustained 2 years ago presents for cystoscopy. During a previous procedure he developed severe hypertension and a pounding headache. He also has long-standing type 1 diabetes with gastroparesis.",
+    "questions": [
+      "What is autonomic dysreflexia, and why is he at risk?",
+      "Describe the organ effects of the sympathetic and parasympathetic systems.",
+      "What are the anaesthetic implications of his diabetic autonomic neuropathy?",
+      "If you chose a spinal anaesthetic, what would happen with a block reaching T1–4?"
+    ],
+    "answer": [
+      {"h": "1. Autonomic dysreflexia", "points": [
+        "**Spinal cord injury above T6 causes autonomic dysreflexia.**",
+        "His **T4 lesion is above T6**, which explains the severe hypertension and headache during his previous procedure."
+      ]},
+      {"h": "2. Organ effects", "points": [
+        "**Heart**: sympathetic increases rate and force; the vagus slows rate.",
+        "**Lungs**: sympathetic dilates; the vagus constricts and increases secretions.",
+        "**Eye**: sympathetic mydriasis; parasympathetic miosis and accommodation.",
+        "**Bladder and gut**: parasympathetic increases motility and emptying."
+      ]},
+      {"h": "3. Diabetic autonomic neuropathy", "points": [
+        "**Haemodynamic instability**, because autonomic cardiovascular reflexes are impaired.",
+        "**Gastroparesis.**"
+      ]},
+      {"h": "4. High neuraxial block", "points": [
+        "A high block causes **sympathectomy** and **bradycardia**.",
+        "**Block above T4 can remove the cardiac sympathetic supply (T1–4 cardioaccelerators)**, leaving vagal tone unopposed."
+      ]}
+    ],
+    "followup": "Why is the adrenal medulla described as a modified sympathetic ganglion?"
+  }
+]

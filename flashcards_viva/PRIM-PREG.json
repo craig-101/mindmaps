@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman at 38 weeks' gestation needs a category 1 caesarean section under general anaesthesia. After induction she desaturates rapidly during laryngoscopy, and when lying flat earlier she felt faint with BP 85/40 mmHg. Her arterial gas before induction showed PaCO₂ 4.0 kPa.",
+    "questions": [
+      "Why did she desaturate so quickly?",
+      "Is her PaCO₂ normal? Explain the respiratory changes of pregnancy.",
+      "Why did she become hypotensive lying flat, and how is it prevented?",
+      "What other changes affect your general anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Rapid desaturation", "points": [
+        "**FRC falls ≈ 20% while VO₂ rises ≈ 20%**: a smaller oxygen store used up faster.",
+        "So **low FRC plus high VO₂ means rapid desaturation**."
+      ]},
+      {"h": "2. PaCO₂", "points": [
+        "**Minute ventilation rises ≈ 50%, mainly tidal volume**, driven by **progesterone**.",
+        "**Normal PaCO₂ in late pregnancy is ≈ 4 kPa**, with a **compensatory fall in HCO₃⁻**, so her value is normal."
+      ]},
+      {"h": "3. Aortocaval compression", "points": [
+        "**From ≈ 20 weeks** the uterus compresses the aorta and IVC when supine, causing **supine hypotension**.",
+        "**Always use left lateral tilt or left uterine displacement.**",
+        "**Uterine blood flow (≈ 700 ml/min at term, ≈ 10% CO) is not autoregulated**, so it falls with hypotension."
+      ]},
+      {"h": "4. GA considerations", "points": [
+        "**Airway mucosal oedema**: difficult intubation, **use smaller tubes**.",
+        "**Progesterone reduces LOS tone** and the **uterus displaces the stomach**: give **antacid prophylaxis and use RSI**.",
+        "**MAC falls ≈ 30%.**",
+        "**NMBAs (quaternary) barely cross the placenta**, whereas **lipid-soluble, unionised, low molecular weight** drugs do."
+      ]}
+    ],
+    "followup": "Why does a fetal acidosis increase the transfer of local anaesthetic to the fetus?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman at 36 weeks is having a spinal anaesthetic for elective caesarean section. Her Hb is 105 g/L and creatinine 45 µmol/L. After the spinal her BP falls.",
+    "questions": [
+      "Describe the cardiovascular changes of pregnancy.",
+      "Explain her Hb and creatinine.",
+      "How does pregnancy affect neuraxial anaesthesia, and which vasopressor would you use?",
+      "Describe the haematological and endocrine changes."
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "**CO rises ≈ 40–50% (HR and SV)**, rising further **in labour and immediately after delivery**.",
+        "**SVR falls ≈ 20%** and **BP falls mid-pregnancy**.",
+        "**Blood volume rises ≈ 40%.**"
+      ]},
+      {"h": "2. Her bloods", "points": [
+        "**Plasma volume rises more than red cell mass → dilutional anaemia**, explaining her Hb.",
+        "**RBF and GFR rise ≈ 50%**, so **normal creatinine and urea are lower**.",
+        "**Glycosuria is common.**"
+      ]},
+      {"h": "3. Neuraxial", "points": [
+        "**Increased sensitivity to local anaesthetics.**",
+        "**Engorged epidural veins** make the epidural space smaller, so **lower LA doses** are needed.",
+        "**Phenylephrine maintains uteroplacental flow in spinal hypotension**, which matters because uterine flow is **not autoregulated**."
+      ]},
+      {"h": "4. Haematological and endocrine", "points": [
+        "**Hypercoagulable**: ↑ fibrinogen, VII, VIII and X; **VTE risk is raised throughout and postpartum**.",
+        "**Platelets may fall slightly** (gestational thrombocytopenia).",
+        "**Insulin resistance** from **human placental lactogen**; **thyroid-binding globulin rises**."
+      ]}
+    ],
+    "followup": "When does cardiac output rise further beyond its pregnancy level, and why?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 19-year-old woman is admitted 48 hours after a staggered paracetamol overdose. She is drowsy and confused. Bloods: INR 4.5, glucose 2.8 mmol/L, albumin 26 g/L, bilirubin raised. She needs a central line and may need airway protection.",
+    "questions": [
+      "Describe the liver's blood supply and its functional unit.",
+      "Why is zone 3 damaged in paracetamol toxicity?",
+      "Explain each of her abnormal results.",
+      "How will her liver failure alter your choice and dosing of drugs?"
+    ],
+    "answer": [
+      {"h": "1. Blood supply and acinus", "points": [
+        "Hepatic blood flow is **≈ 1.5 L/min (25% of cardiac output)**.",
+        "The **portal vein gives ≈ 75% of flow but only ≈ 50% of O₂**; the **hepatic artery ≈ 25% of flow and ≈ 50% of O₂**.",
+        "The **hepatic arterial buffer response**: the artery dilates when portal flow falls.",
+        "The **acinus runs from zone 1 (periportal, O₂-rich) to zone 3 (centrilobular)**."
+      ]},
+      {"h": "2. Zone 3", "points": [
+        "Zone 3 has the **most cytochrome P450** and is furthest from the oxygen supply.",
+        "So it is **most vulnerable to hypoxia and paracetamol**."
+      ]},
+      {"h": "3. Her results", "points": [
+        "**INR is a fast marker of synthetic function**: the liver makes **factors II, VII, IX, X (vitamin K-dependent) and fibrinogen**.",
+        "**Hypoglycaemia**: loss of the **glycogen store, gluconeogenesis and glycogenolysis**.",
+        "**Hypoalbuminaemia**: albumin is made at ≈ **12 g/day with a half-life ≈ 20 days**.",
+        "**Encephalopathy**: failure of **deamination and the urea cycle (ammonia → urea)**.",
+        "**Jaundice**: failure to conjugate bilirubin (hepatic jaundice)."
+      ]},
+      {"h": "4. Drug handling", "points": [
+        "Liver failure causes **↑ Vd, ↓ clearance and ↑ sensitivity** to drugs.",
+        "**High-extraction drugs (propofol, lidocaine, morphine)** depend on **liver blood flow**; **low-extraction drugs** depend on **enzyme capacity and protein binding**.",
+        "**Atracurium and remifentanil avoid hepatic elimination**, so are useful choices.",
+        "**Volatiles and IPPV reduce hepatic blood flow.**"
+      ]}
+    ],
+    "followup": "How would you classify jaundice, and how does bilirubin reach the bile?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe the metabolic, synthetic and storage functions of the liver, with examples relevant to anaesthesia.",
+    "questions": [
+      "What are the liver's roles in carbohydrate, fat and protein metabolism?",
+      "Which proteins does it synthesise, and why do they matter to an anaesthetist?",
+      "Describe phase I and phase II drug metabolism.",
+      "What else does the liver store and do?"
+    ],
+    "answer": [
+      {"h": "1. Metabolism", "points": [
+        "**Carbohydrate**: glycogen store, gluconeogenesis, glycogenolysis.",
+        "**Fat**: fatty acid oxidation, **ketone and lipoprotein synthesis**.",
+        "**Protein**: **deamination and the urea cycle**, converting ammonia to urea."
+      ]},
+      {"h": "2. Synthesis", "points": [
+        "**Albumin** (≈ 12 g/day, half-life ≈ 20 days): its long half-life means it is a slow marker, unlike the INR.",
+        "**Clotting factors II, VII, IX, X and fibrinogen.**",
+        "**Plasma cholinesterase**, relevant to suxamethonium; also complement and acute phase proteins."
+      ]},
+      {"h": "3. Drug metabolism", "points": [
+        "**Phase I**: oxidation, reduction, hydrolysis (CYP450).",
+        "**Phase II**: conjugation (glucuronide, sulfate, acetyl) to make drugs **water-soluble**.",
+        "**Kupffer cells** provide reticuloendothelial clearance."
+      ]},
+      {"h": "4. Storage and other roles", "points": [
+        "Stores **vitamins A, D, B12, iron and copper**.",
+        "**Breaks down hormones** (insulin, steroids).",
+        "**Heat production.**",
+        "**Bilirubin conjugation**: haem → biliverdin → unconjugated bilirubin → conjugated in the liver."
+      ]}
+    ],
+    "followup": "Why does propofol clearance fall when liver blood flow falls, and what determines clearance of a low-extraction drug?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you diagrams of a Lack system, a Bain system and an Ayre's T-piece, and asks you to explain why the fresh gas flow requirement differs between spontaneous and controlled ventilation for a 70 kg adult.",
+    "questions": [
+      "Classify the Mapleson systems and give an example of each.",
+      "Which is most efficient for spontaneous breathing, and what FGF does it need?",
+      "Which is best for IPPV, and what FGF does it need?",
+      "When would you use a T-piece, and what are its requirements?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**Mapleson A**: Magill and Lack (Lack is coaxial, with the valve at the machine end).",
+        "**Mapleson B and C**: valve near the patient; **C is used for resuscitation and transfers**.",
+        "**Mapleson D**: Bain, coaxial with **fresh gas in the inner tube**.",
+        "**Mapleson E**: Ayre's T-piece; **F**: Jackson-Rees modification with an open bag."
+      ]},
+      {"h": "2. Spontaneous breathing", "points": [
+        "**Mapleson A is most efficient for spontaneous breathing**: FGF ≈ **alveolar ventilation (≈ 70 ml/kg/min)**.",
+        "It is **inefficient for IPPV**, needing ≈ **3 × minute volume**.",
+        "B and C need ≈ **1.5–2 × MV**."
+      ]},
+      {"h": "3. Controlled ventilation", "points": [
+        "**Mapleson D (Bain) is efficient for IPPV**: FGF ≈ **70 ml/kg/min**.",
+        "During spontaneous breathing it needs ≈ **2–3 × MV**.",
+        "**Disconnection of the Bain inner tube causes rebreathing.**"
+      ]},
+      {"h": "4. T-piece", "points": [
+        "E and F have **low resistance and no valves**, suiting **children under 20 kg**.",
+        "They need an FGF of **2–3 × MV** during spontaneous breathing."
+      ]}
+    ],
+    "followup": "How would you check the integrity of the inner tube of a Bain system?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a long low-flow sevoflurane anaesthetic on a circle system with soda lime, you notice the absorbent has changed colour and end-tidal CO₂ is rising with a non-zero inspired CO₂. Earlier in the week, a machine left with dry absorbent was used with desflurane.",
+    "questions": [
+      "What are the components and advantages of the circle system?",
+      "Describe the chemistry of soda lime.",
+      "What is happening here, and what problems can absorbents cause?",
+      "What are the concerns of running low flows?"
+    ],
+    "answer": [
+      {"h": "1. Circle system", "points": [
+        "Components: **unidirectional valves, CO₂ absorber, reservoir bag, APL valve, fresh gas inlet, Y-piece**, with the **vaporiser outside the circle (VOC)**.",
+        "**Low flow gives economy, heat and moisture conservation and less pollution**.",
+        "It can be **run closed when uptake is known**.",
+        "**Check the unidirectional valves**, since a stuck valve also causes rebreathing."
+      ]},
+      {"h": "2. Soda lime", "points": [
+        "Composition: **Ca(OH)₂ ≈ 80%, NaOH and water**.",
+        "**CO₂ + 2NaOH → Na₂CO₃ + H₂O + heat**, so the reaction produces **water and heat**.",
+        "An **indicator dye changes colour as pH falls**, signalling exhaustion: the cause of the rising inspired CO₂ here.",
+        "**Granule size (4–8 mesh) balances resistance against surface area.**"
+      ]},
+      {"h": "3. Absorbent problems", "points": [
+        "**Dry absorbent with desflurane produces CO.**",
+        "**Sevoflurane produces compound A**, especially with **low flows and dry absorbent**.",
+        "**Newer lithium hydroxide / non-NaOH absorbents reduce these problems.**"
+      ]},
+      {"h": "4. Low-flow concerns", "points": [
+        "**N₂, methane, acetone and CO can accumulate.**",
+        "The **inspired agent concentration differs from the dial setting**, so **monitor gases**."
+      ]}
+    ],
+    "followup": "Why does a Mapleson A become inefficient when you switch to controlled ventilation?"
+  }
+]

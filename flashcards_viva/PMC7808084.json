@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A 12-year-old is having posterior spinal fusion for scoliosis with multimodal intraoperative neuromonitoring. The neurophysiologist asks to discuss your anaesthetic plan in the preoperative huddle.",
+    "questions": [
+      "Why is neuromonitoring used, and what did it replace?",
+      "Describe SEPs and MEPs: what do they monitor and what are the alert criteria?",
+      "How do anaesthetic drugs affect the signals, and what technique will you use?",
+      "What other modalities are used?"
+    ],
+    "answer": [
+      {"h": "1. Why monitor", "points": [
+        "Used for **spinal deformity, cord tumours and dysraphism**.",
+        "It replaced the **wake-up test, which was risky and limited**.",
+        "It monitors **specific at-risk pathways**, although there is no consensus on protocols or thresholds."
+      ]},
+      {"h": "2. SEPs and MEPs", "points": [
+        "**SEPs** travel from peripheral nerve via the dorsal columns to cortex; they need averaging, so feedback is delayed. Alert: **50% fall in amplitude or >10% rise in latency**; highly specific but may be insensitive.",
+        "**MEPs** use a transcranial stimulus recorded as a muscle CMAP, testing **motor tracts in the anterior spinal artery territory**; they change earlier than SEPs with ischaemia.",
+        "MEP warning: **>60% fall** (range 60–100%); loss for more than 40–60 min predicts weakness.",
+        "MEPs are **unreliable under 6 years**, maturing by about 13; a bite block prevents tongue laceration.",
+        "**Use multiple modalities: SEPs alone miss motor injury**, and traction can drop MEPs without changing SEPs."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Volatiles cause dose-related falls in MEPs**, so TIVA with propofol and opioid is preferred; midazolam is compatible.",
+        "**Avoid neuromuscular block.**",
+        "**Ketamine increases SEP and MEP amplitude** but confuses EEG/BIS depth.",
+        "**Dexmedetomidine and clonidine reduce MEPs**, so use α2 agonists cautiously; intrathecal opioids have a marginal effect.",
+        "Watch for **propofol accumulation causing 'anaesthetic fade'** of MEPs, and report any drug or dose change."
+      ]},
+      {"h": "4. EMG and EEG", "points": [
+        "**Free-running EMG**: neurotonic discharges indicate nerve irritation; **triggered EMG** tests pedicle screw position. An absent signal does not exclude transection, and it needs no neuromuscular block.",
+        "**EEG** shows cortical integrity and depth of anaesthesia; **raw EEG is better than BIS in children**; deep anaesthesia shows slow, large delta/theta waves.",
+        "EEG helps prevent propofol 'anaesthetic fade' and allows TIVA titration for prompt emergence."
+      ]}
+    ],
+    "followup": "Why do MEPs change earlier than SEPs with spinal cord ischaemia?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During correction of a thoracic kyphoscoliosis in a 14-year-old, the neurophysiologist reports a 70% fall in MEP amplitude bilaterally. SEPs are unchanged. MAP is 55 mmHg and the surgeon has just applied correction.",
+    "questions": [
+      "Is this significant, and what may be causing it?",
+      "What is your immediate response?",
+      "How do physiological factors affect the signals?",
+      "What will you do after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Significance", "points": [
+        "A **fall of more than 60% in MEPs is a warning**.",
+        "**Traction can drop MEPs without affecting SEPs**, so unchanged SEPs do not reassure.",
+        "The **anterior spinal artery supplies the ventral two-thirds** of the cord; with **MAP below 60 mmHg MEPs degrade**."
+      ]},
+      {"h": "2. Response", "points": [
+        "**Surgeon: check for mechanical injury.**",
+        "**Anaesthetist: raise MAP first**; target MAP about 70 mmHg in children over 6. MEPs recover within 5 minutes of raising BP if hypoperfusion is the cause.",
+        "**Reduce traction or remove implants** if signals do not recover.",
+        "Use a **checklist** and consider steroids; loss for more than 40–60 minutes predicts weakness."
+      ]},
+      {"h": "3. Physiology", "points": [
+        "**Hypoxaemia degrades signals**, so ensure good oxygen carriage.",
+        "**Severe hypocapnia alters cortical SEPs**; hypercapnia has no effect. Aim for normocapnia.",
+        "Check the anaesthetic: volatiles, α2 agonists or propofol accumulation can reduce MEPs."
+      ]},
+      {"h": "4. After surgery", "points": [
+        "**Keep MAP up after surgery in thoracic kyphosis.**",
+        "**Check upper limbs after prone positioning.**",
+        "Titrate TIVA for **prompt emergence** to allow early neurological assessment."
+      ]}
+    ],
+    "followup": "Why can an absent EMG response during pedicle screw testing not exclude nerve root transection?"
+  }
+]

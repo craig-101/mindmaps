@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman is anaesthetised for a hysterectomy. Two minutes after IV teicoplanin and induction with rocuronium, her BP falls to 60/30 mmHg and airway pressures rise. There is no rash. A chlorhexidine-coated central line was placed earlier.",
+    "questions": [
+      "What is the likely diagnosis, and what are the common perioperative triggers?",
+      "Explain the immunological mechanism.",
+      "Describe your immediate management.",
+      "What investigations and follow-up are needed?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and triggers", "points": [
+        "This is **perioperative anaphylaxis**: **hypotension is the most common first sign** and is often the only early sign, so the absence of rash does not exclude it.",
+        "Other features are **bronchospasm, rash and angioedema**, with **cardiac arrest** in severe cases.",
+        "NAP6 triggers: **antibiotics** (teicoplanin, co-amoxiclav), **NMBAs** (rocuronium, suxamethonium, atracurium), **chlorhexidine and patent blue**.",
+        "**Teicoplanin has a high anaphylaxis rate** in NAP6, and **chlorhexidine hides in lines and gels**."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "It is a **type I, IgE-mediated immediate hypersensitivity** reaction.",
+        "**Previous sensitisation** leaves **IgE bound to mast cells and basophils**.",
+        "On re-exposure, **cross-linking** causes **degranulation**, releasing **histamine, tryptase and leukotrienes**.",
+        "**Non-IgE (direct) reactions** are clinically similar."
+      ]},
+      {"h": "3. Immediate management", "points": [
+        "**Stop the trigger, call for help, give 100% O₂**.",
+        "**Adrenaline is first-line**: **IM 0.5 mg** or **IV 50 µg boluses**, then an **infusion**.",
+        "Give **fluids** and **treat bronchospasm**."
+      ]},
+      {"h": "4. Investigations and follow-up", "points": [
+        "Take **tryptase at once, at 1–2 h and at ≥ 24 h**: take serial samples.",
+        "**Refer to an allergy clinic** to identify the culprit.",
+        "**Report and refer every suspected reaction**."
+      ]}
+    ],
+    "followup": "Why does a previous uneventful exposure matter in IgE-mediated anaphylaxis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "After an ABO-incompatible blood transfusion, a patient develops haemolysis. The examiner uses this to open a discussion of the immune system and the Gell and Coombs classification.",
+    "questions": [
+      "Compare innate and adaptive immunity.",
+      "Describe the immunoglobulin classes.",
+      "Describe the Gell and Coombs classification of hypersensitivity, with examples.",
+      "Which type is a haemolytic transfusion reaction?"
+    ],
+    "answer": [
+      {"h": "1. Innate vs adaptive", "points": [
+        "**Innate** immunity includes **barriers, neutrophils, macrophages and NK cells**, plus **complement** (classical, alternative and lectin pathways); it is **rapid, non-specific and has no memory**.",
+        "**Adaptive** immunity is **specific with memory**.",
+        "**B cells → plasma cells → antibodies** (humoral immunity).",
+        "**T cells**: **CD4 helper** and **CD8 cytotoxic** (cell-mediated)."
+      ]},
+      {"h": "2. Immunoglobulins", "points": [
+        "**IgG**: most abundant and **crosses the placenta**.",
+        "**IgM**: the **first response**, a **pentamer**.",
+        "**IgA**: mucosal; **IgE**: allergy and parasites; **IgD** also exists."
+      ]},
+      {"h": "3. Gell and Coombs", "points": [
+        "**Type I**: IgE-mediated immediate, e.g. **anaphylaxis**.",
+        "**Type II**: **antibody against cells**, e.g. **haemolytic transfusion reaction**.",
+        "**Type III**: **immune complex**, e.g. **serum sickness**.",
+        "**Type IV**: **delayed, T-cell** mediated, e.g. **contact dermatitis**."
+      ]},
+      {"h": "4. This patient", "points": [
+        "A haemolytic transfusion reaction is **type II**: antibodies are directed against the transfused cells.",
+        "This contrasts with anaphylaxis (type I), where IgE on mast cells drives the reaction."
+      ]}
+    ],
+    "followup": "Which mediator do you measure to support a diagnosis of anaphylaxis, and when?"
+  }
+]

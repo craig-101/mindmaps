@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to perform a lower limb block and can choose racemic bupivacaine, levobupivacaine or ropivacaine. The examiner asks why single-enantiomer local anaesthetics exist.",
+    "questions": [
+      "Define structural isomerism and stereoisomerism, with anaesthetic examples.",
+      "What is an enantiomer and how are enantiomers named?",
+      "Why might you choose levobupivacaine or ropivacaine?",
+      "Give other clinically important examples of isomerism."
+    ],
+    "answer": [
+      {"h": "1. Isomerism", "points": [
+        "**Structural isomers** have the same formula but a different structure, e.g. **isoflurane and enflurane**.",
+        "**Tautomerism** is a dynamic structural change, e.g. the **ring opening of midazolam**.",
+        "**Stereoisomers** have the same structure but a different spatial arrangement: geometric (cis/trans, e.g. mivacurium isomers) or optical."
+      ]},
+      {"h": "2. Enantiomers", "points": [
+        "Optical isomers are **mirror images around a chiral centre**.",
+        "**R / S** describes absolute configuration (Cahn–Ingold–Prelog rules).",
+        "**d (+) / l (−)** describes the direction of rotation of polarised light.",
+        "A **racemic mixture** is 50:50."
+      ]},
+      {"h": "3. Single-enantiomer LAs", "points": [
+        "Enantiomers can **differ in potency and toxicity**, so a single-enantiomer drug can be safer.",
+        "**Levobupivacaine (S)** is **less cardiotoxic** than racemic bupivacaine.",
+        "**Ropivacaine** is a **pure S enantiomer**."
+      ]},
+      {"h": "4. Other examples", "points": [
+        "**S-ketamine** is more potent with fewer emergence phenomena.",
+        "**Cisatracurium** is one of atracurium's 10 isomers and causes **no histamine release**."
+      ]}
+    ],
+    "followup": "What is the difference between the R/S and d/l naming systems?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A trainee draws up propofol at the start of the list for use in the afternoon. Later, thiopental is injected through the same cannula as an acidic drug and a precipitate forms. The examiner asks about the physicochemical properties of drugs.",
+    "questions": [
+      "What is wrong with each of these practices?",
+      "What is pKa and how does it determine ionisation?",
+      "How do lipid solubility and protein binding affect drug action?",
+      "How can excipients and formulations cause problems?"
+    ],
+    "answer": [
+      {"h": "1. Formulation errors", "points": [
+        "**Propofol is a lipid emulsion** with a risk of bacterial growth, so it must be drawn up aseptically and **used promptly**.",
+        "**Thiopental is an alkaline solution (pH 10.5)**, so it **precipitates with acidic drugs**."
+      ]},
+      {"h": "2. pKa and ionisation", "points": [
+        "**pKa is the pH at which 50% of the drug is ionised**.",
+        "**Weak acids are unionised in acid; weak bases are unionised in alkali**.",
+        "Only the **unionised form crosses membranes**, so pH and pKa together determine how much drug can reach its site."
+      ]},
+      {"h": "3. Lipid solubility and binding", "points": [
+        "Lipid solubility is measured by the **oil:water partition coefficient**.",
+        "Higher solubility → **faster onset across the BBB** and **greater potency** (local anaesthetics).",
+        "**Albumin binds acids; α₁-acid glycoprotein binds bases**.",
+        "**Only free drug is active**."
+      ]},
+      {"h": "4. Excipients", "points": [
+        "Excipients and preservatives can cause **pain, allergy or toxicity**, e.g. metabisulfite, benzyl alcohol.",
+        "**Diazepam** in propylene glycol causes pain on injection; a lipid formulation is an alternative.",
+        "**Etomidate** is formulated in propylene glycol or lipid."
+      ]}
+    ],
+    "followup": "Draw the family tree of isomerism."
+  }
+]

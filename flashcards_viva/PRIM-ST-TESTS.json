@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A trial compares postoperative pain scores (0–10, not normally distributed) between 40 patients given a new block and 40 given standard care. The authors report p = 0.03 using a t-test and a median difference of 0.3 points. They also tested 10 other outcomes.",
+    "questions": [
+      "What is the null hypothesis and what does the P value mean?",
+      "Was the right test used? What would you choose?",
+      "What is the problem with testing many outcomes?",
+      "Is this result clinically important?"
+    ],
+    "answer": [
+      {"h": "1. Null hypothesis and P", "points": [
+        "**H₀: there is no difference between the groups.**",
+        "The **P value is the probability of a result at least this extreme if H₀ is true**; it is not the probability that H₀ is true.",
+        "**p < 0.05** is the conventional significance level (α)."
+      ]},
+      {"h": "2. Test choice", "points": [
+        "Test choice depends on **data type, distribution and pairing**.",
+        "The data are **not normal** and the groups are **unpaired**, so a **Mann–Whitney U** test is appropriate, not Student's t-test.",
+        "If the same patients were measured twice, the non-parametric paired test would be **Wilcoxon signed-rank**; for more than two groups, **Kruskal–Wallis**."
+      ]},
+      {"h": "3. Multiple comparisons", "points": [
+        "**More tests give more chance of false positives** (type I error: rejecting a true H₀).",
+        "A **Bonferroni correction** divides α by the number of tests: with 11 outcomes, 0.05 / 11 ≈ 0.0045, so p = 0.03 would no longer be significant.",
+        "**State the null hypothesis before choosing a test**, to avoid data dredging."
+      ]},
+      {"h": "4. Clinical significance", "points": [
+        "**Statistical significance is not clinical importance**.",
+        "Look at the **effect size and confidence interval**: a 0.3-point difference on a 10-point scale is small.",
+        "Large studies in particular can find **tiny, unimportant differences**."
+      ]}
+    ],
+    "followup": "What is a type II error, and what determines the sample size needed to avoid one?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A department compares a new non-invasive cardiac output monitor with thermodilution in 30 patients. They report a correlation coefficient of 0.92 and conclude the two methods can be used interchangeably. A second study compares the rate of sore throat (yes/no) with two airway devices in 12 patients.",
+    "questions": [
+      "Is correlation the right way to compare two measurement methods?",
+      "How would you analyse the sore throat data?",
+      "Which correlation coefficients exist and what are their limits?",
+      "What is power and why does it matter for the small second study?"
+    ],
+    "answer": [
+      {"h": "1. Comparing methods", "points": [
+        "No: **Bland–Altman, not correlation, compares two methods**.",
+        "A **Bland–Altman plot** is designed for comparing measurement methods; high correlation only shows the values move together.",
+        "For agreement between observers, rather than devices, use **kappa**."
+      ]},
+      {"h": "2. Categorical data", "points": [
+        "Sore throat yes/no is **categorical**, so use a **chi-squared test**.",
+        "With only 12 patients the expected counts are likely **< 5**, so **Fisher's exact test** is appropriate.",
+        "If the same patients had both devices (paired categories), use **McNemar's test**."
+      ]},
+      {"h": "3. Correlation and regression", "points": [
+        "**Pearson** is parametric; **Spearman** is rank-based.",
+        "**Correlation does not imply causation**.",
+        "**Linear, logistic and multiple regression** model relationships between variables."
+      ]},
+      {"h": "4. Power", "points": [
+        "**Power = 1 − β**, usually set at **80–90%**; β is the type II error, a **false negative** that misses a real difference.",
+        "Sample size depends on **α, power, effect size and variability**, and must be **calculated before the study**.",
+        "**Underpowered studies risk type II errors**, so a negative result from 12 patients is weak evidence of no difference."
+      ]}
+    ],
+    "followup": "Which test would you use to compare means across three normally distributed groups, and why not repeated t-tests?"
+  }
+]

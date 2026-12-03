@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old, 12 kg girl with asthma is listed for elective bilateral grommets. She has a green runny nose, a moist cough and a temperature of 38.1°C. Her parents smoke. Her operation has already been cancelled once.",
+    "questions": [
+      "What are perioperative respiratory adverse events and why do they matter?",
+      "What are her risk factors?",
+      "Would you proceed or postpone?",
+      "If you proceed, how will you optimise her and what technique would you use?"
+    ],
+    "answer": [
+      {"h": "1. PRAE", "points": [
+        "PRAE include **laryngospasm, bronchospasm, desaturation <95%**, breath holding, apnoea, obstruction, aspiration and reintubation.",
+        "Incidence is **0.1–15%**.",
+        "They account for **three-quarters of critical incidents and at least a third of paediatric cardiac arrests**, the commonest cause of serious complications."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "Patient: **age <3** (especially <1), **asthma, atopy and passive smoking**; also prematurity, syndromes, neuromuscular, cardiac, obesity and SDB.",
+        "**Fever, green nose and moist cough give about 3× risk**; risk persists about 2 weeks after resolution.",
+        "**Risk factors are synergistic** (APRICOT).",
+        "Anaesthetic factors: an inexperienced anaesthetist, the airway device (**face mask < SAD < tracheal tube**) and airway surgery."
+      ]},
+      {"h": "3. Proceed or postpone", "points": [
+        "Favouring proceeding: **experienced team, prior cancellations**, monitoring available.",
+        "Favouring cancelling: **age <1, asthma/wheeze, smoke exposure**, airway surgery, need for intubation and immunocompromise.",
+        "With several risk factors and a **severe URTI, postpone ≥2 weeks after resolution**.",
+        "A pragmatic approach to timing avoids unnecessary delays."
+      ]},
+      {"h": "4. Optimisation and technique", "points": [
+        "**Salbutamol via spacer 10–30 minutes before** induction.",
+        "**α2-agonist premed rather than benzodiazepine**; experienced paediatric anaesthetist.",
+        "**IV propofol induction rather than gas** for reactive airways; consider TIVA and IV lidocaine; sevoflurane over desflurane.",
+        "**Prefer a SAD to a tube** (5.3× risk under 1 year); remove the device deep unless contraindicated."
+      ]}
+    ],
+    "followup": "Why does the risk of PRAE persist for about 2 weeks after an URTI resolves?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-year-old boy has a positive COVID-19 test with mild coryza. He is listed for elective surgery tomorrow. Separately, a 4-year-old with COVID-19 needs emergency appendicectomy tonight.",
+    "questions": [
+      "How does COVID-19 present in children, and how does it affect perioperative risk?",
+      "How should preoperative testing and timing be managed for the elective case?",
+      "How will you plan the emergency case?"
+    ],
+    "answer": [
+      {"h": "1. COVID-19 in children", "points": [
+        "Children are **1–2% of cases, often asymptomatic**; 94% are asymptomatic, mild or moderate. Symptoms are fever, coryza, cough and GI upset.",
+        "Hospital/ICU admission and death are **highest in 0–4 year olds**, and severe disease is mostly with comorbidity.",
+        "Perioperative hypoxaemia risk is **2.7×, similar to other URTIs**; symptomatic children 3.7× vs asymptomatic; more complications with a tracheal tube.",
+        "Risk is **much lower than in adults** (COVIDSurg)."
+      ]},
+      {"h": "2. Testing and timing", "points": [
+        "**Symptom screen 72 h before surgery**; test only symptomatic or vulnerable contacts.",
+        "**Mild COVID: manage like a common URTI**; don't delay unless isolation demands it.",
+        "Defer **2 weeks after symptoms** if isolation is needed.",
+        "**Severe disease or immunocompromise: defer and review.**"
+      ]},
+      {"h": "3. Emergency case", "points": [
+        "Environment: **anteroom, negative pressure and HEPA filters**.",
+        "PPE: **fit-tested N95, eye protection and gown**, or PAPR.",
+        "**Team huddle** and consider premedication.",
+        "**Good mask seal, limit positive pressure**, and use a **videolaryngoscope with neuromuscular block for first-pass intubation**."
+      ]}
+    ],
+    "followup": "Why is a supraglottic airway preferred to a tracheal tube in a child with a recent URTI?"
+  }
+]

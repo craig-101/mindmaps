@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "An RCT of a new antiemetic reports PONV in 20% of the control group and 15% of the treatment group. The press release says the drug 'reduces PONV by 25%'. 10% of patients in the treatment group stopped the drug, and the authors present a per-protocol analysis.",
+    "questions": [
+      "Calculate the absolute risk reduction, relative risk and NNT.",
+      "Why might the press release be misleading?",
+      "What is the difference between intention-to-treat and per-protocol analysis?",
+      "Which sources of bias does an RCT design aim to reduce, and how?"
+    ],
+    "answer": [
+      {"h": "1. Measures of effect", "points": [
+        "**ARR = control risk − treatment risk** = 0.20 − 0.15 = **0.05 (5%)**.",
+        "**Relative risk = treatment risk / control risk** = 0.15 / 0.20 = **0.75**.",
+        "**NNT = 1 / ARR** = 1 / 0.05 = **20**: twenty patients must be treated to prevent one episode."
+      ]},
+      {"h": "2. Misleading claim", "points": [
+        "The 25% figure is the **relative risk reduction** (1 − 0.75).",
+        "**Relative risk reductions can sound larger than absolute ones**: the absolute benefit is only 5%."
+      ]},
+      {"h": "3. ITT vs per-protocol", "points": [
+        "**Intention-to-treat** analyses patients in the group they were randomised to, which **preserves randomisation**.",
+        "**Per-protocol** analysis only includes those who completed treatment and **may overestimate benefit**.",
+        "So the per-protocol result here should be interpreted with caution."
+      ]},
+      {"h": "4. Bias", "points": [
+        "Types: **selection, allocation, performance, detection, attrition and reporting** bias.",
+        "**Randomisation, allocation concealment and blinding** reduce bias.",
+        "**Confounding** is a third factor linked to both exposure and outcome; randomisation balances confounders, which is why **RCTs are best for testing interventions**."
+      ]}
+    ],
+    "followup": "How would you read a forest plot from a meta-analysis of several such trials, and how would you detect publication bias?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A new bedside test for difficult laryngoscopy is studied in 1000 patients, 100 of whom turn out to be difficult. The test is positive in 80 of the difficult patients and in 90 of the 900 easy ones.",
+    "questions": [
+      "Draw the 2×2 table and calculate sensitivity and specificity.",
+      "Calculate the positive and negative predictive values.",
+      "How would the predictive values change in a population where difficulty is rarer?",
+      "What are likelihood ratios and ROC curves?"
+    ],
+    "answer": [
+      {"h": "1. Sensitivity and specificity", "points": [
+        "TP = 80, FN = 20, FP = 90, TN = 810.",
+        "**Sensitivity = TP / (TP + FN)** = 80 / 100 = **80%**.",
+        "**Specificity = TN / (TN + FP)** = 810 / 900 = **90%**.",
+        "A highly sensitive test **rules out when negative (SnNout)**; a highly specific test **rules in when positive (SpPin)**."
+      ]},
+      {"h": "2. Predictive values", "points": [
+        "**PPV = TP / (TP + FP)** = 80 / 170 ≈ **47%**.",
+        "**NPV = TN / (TN + FN)** = 810 / 830 ≈ **98%**."
+      ]},
+      {"h": "3. Effect of prevalence", "points": [
+        "**Sensitivity and specificity are properties of the test**; **predictive values depend on prevalence**.",
+        "With a rarer condition, there are fewer true positives relative to false positives, so the **PPV falls**."
+      ]},
+      {"h": "4. LR and ROC", "points": [
+        "**LR+ = sensitivity / (1 − specificity)** = 0.8 / 0.1 = **8**.",
+        "Likelihood ratios **convert pre-test to post-test odds** (Bayes).",
+        "A **ROC curve** plots **sensitivity against 1 − specificity** across thresholds; **area under the curve 0.5 is useless and 1.0 perfect**."
+      ]}
+    ],
+    "followup": "When would you choose a case–control study rather than a cohort study, and which measure of effect does each produce?"
+  }
+]

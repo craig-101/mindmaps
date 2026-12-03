@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man is listed for an open midline laparotomy. He wants to avoid an epidural. You plan general anaesthesia with ultrasound-guided bilateral truncal blocks at the end of surgery.",
+    "questions": [
+      "Describe the layers of the anterolateral abdominal wall.",
+      "Which nerves supply the abdominal wall, and where do they run?",
+      "Which block would you choose for this midline incision, and where is the local anaesthetic placed?",
+      "What are the limitations and safety concerns of this approach?"
+    ],
+    "answer": [
+      {"h": "1. Layers", "points": [
+        "Laterally, from superficial to deep: **skin and subcutaneous fat**, then the three muscles **external oblique, internal oblique and transversus abdominis**.",
+        "Deep to the muscles lie **transversalis fascia, extraperitoneal fat and peritoneum**.",
+        "Anteriorly, **rectus abdominis lies in a sheath formed by the aponeuroses of the oblique muscles**, with the **linea alba** in the midline.",
+        "Below the **arcuate line the posterior rectus sheath is absent**, which matters when placing a rectus sheath block low on the abdomen."
+      ]},
+      {"h": "2. Nerve supply", "points": [
+        "The wall is supplied by the **T7–T11 thoracoabdominal (intercostal) nerves**, the **T12 subcostal nerve** and **L1 via the iliohypogastric and ilioinguinal nerves**.",
+        "These nerves **run between internal oblique and transversus abdominis**: this is the transversus abdominis plane (TAP), which is why LA placed there blocks them.",
+        "Dermatome landmarks: **T6 at the xiphoid, T10 at the umbilicus, L1 at the groin**, so a xiphisternum-to-pubis incision spans roughly T6–L1."
+      ]},
+      {"h": "3. Choice of block", "points": [
+        "A **rectus sheath block** suits midline incisions such as umbilical surgery and laparotomy.",
+        "LA is deposited **between the rectus muscle and the posterior rectus sheath**, bilaterally.",
+        "A **subcostal TAP approach** covers the upper abdomen and a **lateral TAP approach (T10–T12)** covers the lower abdomen, so these are alternatives for other incisions.",
+        "An **erector spinae plane block** (LA deep to erector spinae on the transverse process) spreads cranio-caudally over several levels and gives thoracic and abdominal analgesia."
+      ]},
+      {"h": "4. Limitations and safety", "points": [
+        "Truncal blocks give **mostly somatic analgesia with no visceral cover**, so they must be **combined with systemic analgesia** for visceral pain.",
+        "A **quadratus lumborum block** spreads posteriorly towards the paravertebral space and may give **some visceral analgesia**.",
+        "Bilateral blocks need **large volumes, so calculate the LA maximum dose** before starting.",
+        "**Ultrasound guidance reduces the risk of peritoneal puncture.**"
+      ]}
+    ],
+    "followup": "Why does a TAP block give little relief from visceral pain after bowel surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4-year-old boy is having a day-case inguinal hernia repair under general anaesthesia. The surgeon asks you to provide a regional block to avoid opioids.",
+    "questions": [
+      "Which nerves supply the groin, and from which spinal segment?",
+      "Which block would you perform and where?",
+      "What are its indications beyond hernia repair?",
+      "What dermatome supplies the groin, and why does that matter?"
+    ],
+    "answer": [
+      {"h": "1. Nerves", "points": [
+        "The groin is supplied by **L1 via the iliohypogastric and ilioinguinal nerves**.",
+        "Like the other abdominal wall nerves they travel **between internal oblique and transversus abdominis**."
+      ]},
+      {"h": "2. The block", "points": [
+        "An **ilioinguinal / iliohypogastric block** is performed **near the anterior superior iliac spine**.",
+        "**Ultrasound guidance** reduces the risk of peritoneal puncture.",
+        "**Calculate the LA dose** for the child's weight, especially if both sides are blocked."
+      ]},
+      {"h": "3. Indications", "points": [
+        "**Inguinal hernia repair** and **orchidopexy** are the classic indications.",
+        "Because it is a somatic block, add **systemic analgesia** to cover visceral pain."
+      ]},
+      {"h": "4. Dermatomes", "points": [
+        "**L1 supplies the groin, T10 the umbilicus and T6 the xiphoid.**",
+        "Knowing the dermatome tells you which nerves must be blocked and lets you check block extent."
+      ]}
+    ],
+    "followup": "Which plane do the L1 nerves travel in, and which other block exploits that same plane?"
+  }
+]

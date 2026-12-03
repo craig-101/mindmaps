@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows a semi-log plot of plasma concentration against time after an IV bolus. There is an initial steep fall followed by a slower straight-line decline.",
+    "questions": [
+      "Explain the shape of this curve using compartment models.",
+      "Define volume of distribution and clearance.",
+      "How is half-life related to these, and how long until steady state?",
+      "How do you calculate loading and maintenance doses?"
+    ],
+    "answer": [
+      {"h": "1. Compartment models", "points": [
+        "A **one-compartment** model gives a single exponential decline (a straight line on a semi-log plot).",
+        "This curve fits a **two-compartment** model: a **distribution phase then an elimination phase**.",
+        "Movement is described by **rate constants k10, k12, k21** etc.",
+        "These models **underpin TCI** (Marsh, Schnider, Minto, Eleveld) and explain redistribution."
+      ]},
+      {"h": "2. Vd and clearance", "points": [
+        "**Vd = dose / C₀**: it relates dose to concentration.",
+        "**Large Vd**: lipid-soluble or tissue-bound drugs (fentanyl, propofol); **small Vd**: water-soluble or protein-bound (NMBAs, warfarin).",
+        "**CL = rate of elimination / plasma concentration**; hepatic CL = Q × ER; renal CL = (U × V) / P."
+      ]},
+      {"h": "3. Half-life", "points": [
+        "**t½ = 0.693 × Vd / CL**, so half-life depends on **both** Vd and clearance.",
+        "**Steady state is reached after about 4–5 half-lives**.",
+        "Most drugs follow **first-order** kinetics (constant fraction per unit time)."
+      ]},
+      {"h": "4. Dosing", "points": [
+        "**Loading dose = Vd × target C**.",
+        "**Maintenance rate = CL × target C**.",
+        "So Vd sets the loading dose and **clearance determines maintenance dosing**."
+      ]}
+    ],
+    "followup": "Which drugs show zero-order kinetics, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A woman in labour has received pethidine and an epidural top-up with local anaesthetic. The fetus is acidotic. Separately, an ICU patient has been on a fentanyl infusion for three days and is slow to wake.",
+    "questions": [
+      "How does ionisation affect drug distribution, and what is happening in the fetus?",
+      "What determines oral bioavailability?",
+      "Why is the ICU patient slow to wake?",
+      "Which drugs follow zero-order kinetics, and what does that mean?"
+    ],
+    "answer": [
+      {"h": "1. Ion trapping", "points": [
+        "By **Henderson–Hasselbalch**, the **unionised fraction crosses membranes**.",
+        "**Bases are more ionised below their pKa**; acids above.",
+        "In an **acidotic fetus**, basic LA and opioids become ionised and cannot cross back: **ion trapping** causes accumulation."
+      ]},
+      {"h": "2. Bioavailability", "points": [
+        "**F = AUC oral / AUC IV**.",
+        "Reduced by **first-pass metabolism** in gut wall and liver.",
+        "Routes avoiding first pass: **sublingual, rectal (partly), transdermal, IV**.",
+        "Lipid solubility, ionisation (pKa) and formulation also affect uptake."
+      ]},
+      {"h": "3. Context-sensitive half-time", "points": [
+        "CSHT is the **time for plasma level to halve after stopping an infusion of a given duration**.",
+        "It **rises with duration for fentanyl**, much less for remifentanil and propofol.",
+        "For infusions, CSHT is more useful than elimination half-life."
+      ]},
+      {"h": "4. Zero-order kinetics", "points": [
+        "A **constant amount** is eliminated per unit time because elimination is **saturated**.",
+        "Examples: **ethanol, phenytoin, high-dose thiopental**.",
+        "Contrast first-order: a constant fraction per unit time."
+      ]}
+    ],
+    "followup": "Which plasma proteins bind acidic and basic drugs?"
+  }
+]

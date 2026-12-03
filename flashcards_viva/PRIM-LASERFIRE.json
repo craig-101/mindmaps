@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a patient for CO₂ laser resection of a laryngeal lesion. Midway through, the surgeon shouts that there is a flame in the airway.",
+    "questions": [
+      "What is the fire triangle, and which elements are present here?",
+      "How should you have prevented an airway fire?",
+      "How do you manage the fire now?",
+      "Why is the CO₂ laser suited to airway surgery?"
+    ],
+    "answer": [
+      {"h": "1. Fire triangle", "points": [
+        "Fire needs **fuel, oxidiser and ignition**.",
+        "**Fuel**: drapes, alcohol prep, tubes, bowel gas; here the tracheal tube.",
+        "**Oxidiser**: O₂ and N₂O.",
+        "**Ignition**: diathermy, laser, light sources, defibrillator; here the laser."
+      ]},
+      {"h": "2. Prevention", "points": [
+        "Use a **laser-resistant tube** with the **cuff filled with saline (± dye)** rather than air, removing gas from the cuff near the laser.",
+        "Use the **lowest possible FiO₂ (< 0.3)** and **avoid N₂O**, reducing the oxidiser.",
+        "Place **wet swabs** around the field."
+      ]},
+      {"h": "3. Management", "points": [
+        "**Stop the laser and gas flow, and remove the tube**.",
+        "Pour **saline into the airway**.",
+        "**Re-intubate** and perform **bronchoscopy** to assess damage."
+      ]},
+      {"h": "4. CO₂ laser", "points": [
+        "Wavelength **10,600 nm**, **absorbed by water**.",
+        "This makes it good for **cutting and airway surgery**.",
+        "By contrast Nd:YAG (1064 nm) penetrates deeply and is used via fibreoptic; argon, KTP and diode are absorbed by pigment."
+      ]}
+    ],
+    "followup": "Why must alcohol skin preparation be allowed to dry before diathermy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to explain how a laser works and how a theatre using a class 4 surgical laser should be set up.",
+    "questions": [
+      "What does LASER stand for and what are the properties of laser light?",
+      "What are the components of a laser?",
+      "How are lasers classified?",
+      "What safety measures are required?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "**Light Amplification by Stimulated Emission of Radiation**.",
+        "Laser light is **monochromatic, coherent and collimated**."
+      ]},
+      {"h": "2. Components", "points": [
+        "A **lasing medium**.",
+        "An **energy source**.",
+        "An **optical cavity with mirrors**."
+      ]},
+      {"h": "3. Classes", "points": [
+        "From **class 1 (safe)** to **class 4 (surgical)**.",
+        "Class 4 lasers are an **eye, skin and fire hazard**."
+      ]},
+      {"h": "4. Safety", "points": [
+        "A **laser protection supervisor** and a **controlled area**.",
+        "**Wavelength-specific eye protection**: it must match the laser wavelength.",
+        "Warning signs, covered windows and **matt instruments** to avoid reflection.",
+        "**Smoke plume evacuation**."
+      ]}
+    ],
+    "followup": "How are static electricity and explosion risks reduced in theatre, and why were they historically important?"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old woman with severe aortic stenosis and a stiff, hypertrophied left ventricle is anaesthetised for a hip fracture. She suddenly goes into fast atrial fibrillation at 140 bpm and her blood pressure falls sharply. The CVP trace has changed shape.",
+    "questions": [
+      "Describe the phases of the cardiac cycle in the left heart.",
+      "Why has the loss of sinus rhythm caused such a fall in blood pressure?",
+      "How does tachycardia affect the cardiac cycle and myocardial perfusion?",
+      "How will the CVP waveform have changed?"
+    ],
+    "answer": [
+      {"h": "1. Phases", "points": [
+        "**Atrial systole**, then **isovolumetric contraction** (mitral closes → aortic opens).",
+        "**Ejection**: rapid then reduced.",
+        "**Isovolumetric relaxation** (aortic closes → mitral opens).",
+        "**Filling**: rapid filling, diastasis, then the atrial kick."
+      ]},
+      {"h": "2. Loss of atrial kick", "points": [
+        "Atrial systole provides **≈ 20% of filling at rest**, but **more with tachycardia or a stiff LV**.",
+        "**Loss of atrial kick matters in stiff ventricles (AS, HCM)**, so her EDV and stroke volume fall.",
+        "**SV = EDV − ESV**, so less filling means less output."
+      ]},
+      {"h": "3. Tachycardia", "points": [
+        "At 75 bpm systole is ≈ 0.3 s and diastole ≈ 0.5 s.",
+        "**Tachycardia shortens diastole more than systole**.",
+        "This **reduces filling time** and **LV coronary perfusion time**, worsening supply in a hypertrophied ventricle."
+      ]},
+      {"h": "4. CVP waveform", "points": [
+        "The **a wave (atrial contraction) is absent in AF**.",
+        "The c wave reflects tricuspid bulging during isovolumetric contraction; the x descent is atrial relaxation and descent of the base.",
+        "The v wave is venous filling against a closed tricuspid, and the y descent follows tricuspid opening."
+      ]}
+    ],
+    "followup": "What would cause cannon a waves, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you paper and asks you to draw a left ventricular pressure–volume loop for a healthy adult, labelling the valve events and normal values, then to show what happens with changes in preload and afterload.",
+    "questions": [
+      "Draw and label the loop with normal values.",
+      "What do the width, area and boundary lines of the loop represent?",
+      "How does the loop change with increased preload and increased afterload?",
+      "How does a Wiggers diagram relate these events to the ECG and heart sounds?"
+    ],
+    "answer": [
+      {"h": "1. Normal values", "points": [
+        "**LV pressure 120/0–10 mmHg**; aorta 120/80.",
+        "**EDV ≈ 120 ml, ESV ≈ 50 ml, SV ≈ 70 ml**.",
+        "**EF = SV / EDV ≈ 55–70%**.",
+        "The corners mark mitral closure, aortic opening, aortic closure and mitral opening."
+      ]},
+      {"h": "2. Loop features", "points": [
+        "**Width = stroke volume**; **area = stroke work**.",
+        "The **ESPVR slope = contractility (elastance)**, a **load-independent** index.",
+        "The **EDPVR reflects compliance**."
+      ]},
+      {"h": "3. Loading changes", "points": [
+        "**Increased preload: a wider loop** (greater SV).",
+        "**Increased afterload: a taller, narrower loop** (higher pressure, smaller SV)."
+      ]},
+      {"h": "4. Wiggers diagram", "points": [
+        "Aligns **ECG, pressures, volume and sounds against time**.",
+        "The **QRS precedes the LV pressure rise**; the **T wave falls at the end of ejection**.",
+        "The **dicrotic notch = aortic valve closure**.",
+        "**S1 = AV valve closure**; **S2 = aortic then pulmonary closure** (physiological splitting in inspiration); **S3** = rapid filling; **S4** = atrial contraction into a stiff ventricle."
+      ]}
+    ],
+    "followup": "Why is an S3 normal in a young adult but abnormal in an older patient?"
+  }
+]

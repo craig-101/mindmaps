@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman has a laparotomy under propofol TIVA with rocuronium. The next day she reports hearing voices and being unable to move during surgery. She is very distressed.",
+    "questions": [
+      "How common is accidental awareness and which situations carry higher risk?",
+      "Why are clinical signs unreliable in detecting awareness?",
+      "How could this have been prevented?",
+      "How would you manage her now?"
+    ],
+    "answer": [
+      {"h": "1. Incidence and risk", "points": [
+        "NAP5 found awareness in about **1 in 19,000 general anaesthetics**.",
+        "Risk is higher with **TIVA plus neuromuscular blockade**, **obstetrics**, **cardiac** surgery and **RSI**.",
+        "Common causes are **drug errors and gaps in drug delivery**."
+      ]},
+      {"h": "2. Clinical signs", "points": [
+        "Tachycardia, hypertension, sweating and lacrimation are **unreliable** signs of light anaesthesia.",
+        "Guedel's stages were described for **ether** and are now historical.",
+        "With neuromuscular block the patient cannot move to signal awareness."
+      ]},
+      {"h": "3. Prevention", "points": [
+        "**Processed EEG (e.g. BIS) is recommended with TIVA and NMBAs** (NAP5, NICE), targeting **40–60** for general anaesthesia.",
+        "**Check the drip site with TIVA** to ensure the drug is actually reaching her.",
+        "The **isolated forearm technique** (a tourniquet inflated before the NMBA) can detect responsiveness."
+      ]},
+      {"h": "4. Aftermath", "points": [
+        "Awareness can cause **distress and PTSD**, so take her report seriously.",
+        "Her experience can be described using the **Michigan awareness classification**.",
+        "Know the **NAP5 recommendations** for supporting patients after awareness."
+      ]}
+    ],
+    "followup": "If she had received a volatile instead, what end-tidal concentration lowers awareness risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a processed EEG monitor during an anaesthetic. The BIS reads 72 although the patient has a ketamine infusion and is clinically deeply anaesthetised. Later the patient will undergo spinal surgery with motor evoked potential monitoring.",
+    "questions": [
+      "Describe the EEG frequency bands and how anaesthesia changes the EEG.",
+      "How does BIS work and what are its limitations?",
+      "What other depth monitors exist?",
+      "How should anaesthesia be modified for evoked potential monitoring?"
+    ],
+    "answer": [
+      {"h": "1. EEG", "points": [
+        "**Beta (> 13 Hz)**: awake, alert. **Alpha (8–13 Hz)**: relaxed, eyes closed.",
+        "**Theta (4–8 Hz)** and **delta (< 4 Hz)**: sleep and deep anaesthesia.",
+        "Deeper anaesthesia **increases amplitude and lowers frequency**; very deep levels produce **burst suppression**."
+      ]},
+      {"h": "2. BIS", "points": [
+        "Combines **bispectral analysis, burst suppression and frontal EMG** into a number from **0–100**; target **40–60** for GA.",
+        "Limitations: **EMG artefact, diathermy, ketamine and N₂O**.",
+        "**Ketamine raises BIS despite adequate anaesthesia**, and ketamine and N₂O cause little change in processed indices, which explains the reading of 72."
+      ]},
+      {"h": "3. Other indices", "points": [
+        "**Entropy** (state and response entropy).",
+        "**Auditory evoked potentials**.",
+        "**Age-adjusted MAC alarms** for volatile anaesthesia."
+      ]},
+      {"h": "4. Evoked potentials", "points": [
+        "**SSEPs** and **MEPs** are used in spinal surgery.",
+        "**Volatiles reduce amplitude and increase latency**, so **TIVA is preferred for MEPs**.",
+        "**Avoid NMBAs for MEPs**, because a motor response is what is being measured."
+      ]}
+    ],
+    "followup": "Why does TIVA with neuromuscular blockade carry a higher risk of awareness than volatile anaesthesia?"
+  }
+]

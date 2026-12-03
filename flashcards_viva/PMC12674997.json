@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 13-year-old, 30 kg boy with Duchenne muscular dystrophy is listed for posterior spinal fusion for a progressive 70° neuromuscular scoliosis. He is on steroids, has a weak cough with peak cough flow 230 L/min, and uses NIV at night.",
+    "questions": [
+      "How does neuromuscular scoliosis differ from AIS, and why operate?",
+      "How will you assess and optimise him preoperatively?",
+      "What are the key points of induction and maintenance?",
+      "What are the main postoperative issues?"
+    ],
+    "answer": [
+      {"h": "1. Neuromuscular scoliosis", "points": [
+        "Secondary to **CP, DMD, SMA or central core myopathy**; curves appear **earlier, progress faster and are larger** than AIS.",
+        "Causes **restrictive lung disease**, pelvic obliquity, seating problems and pain.",
+        "Surgery aims to **halt progression, protect the lungs**, and improve seating, pain and self-image; single-stage posterior approach is now usual.",
+        "Complications: **respiratory 11.8%, wound infection 13.3%**."
+      ]},
+      {"h": "2. Optimisation", "points": [
+        "**PFTs and sleep studies**, checking NIV need and settings; **cough peak flow <270 L/min → cough augmentation**.",
+        "**Echo ± cardiac MRI**: cardiac MRI is more accurate than echo in DMD; **LVEF <30% or heart failure is highest risk**.",
+        "**MDT clinic** aims for complications <10%, PICU <24 h and stay <7 days; treat anaemia, dietician input, bisphosphonates for osteoporosis.",
+        "He needs **steroid cover**."
+      ]},
+      {"h": "3. Induction and maintenance", "points": [
+        "**Avoid suxamethonium in DMD**; use a **short-acting NMBA and reverse before MEPs**.",
+        "Expect an **exaggerated response to sedative premedication** and difficult access and airway from contractures.",
+        "**TIVA (propofol + opioid) for neuromonitoring**; poor baseline MEPs, so consider a baseline before turning prone.",
+        "**Pre-warm**: high hypothermia risk; pad meticulously; the **prone turn may cause cardiorespiratory instability**, so keep a trolley ready."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "About **72% need PICU**, often ventilated overnight: plan PICU and next-morning extubation.",
+        "**Extubate onto NIV if VC <60% or poor cough.**",
+        "Multimodal analgesia **adjusted for opioid sensitivity and renal function**; carers often assess pain.",
+        "Put him **first on the list to avoid hypoglycaemia**."
+      ]}
+    ],
+    "followup": "Why is cardiac MRI preferred to echocardiography in Duchenne muscular dystrophy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 12-year-old, 25 kg girl with cerebral palsy (GMFCS V), epilepsy and baclofen therapy is having a 14-level posterior fusion. Her BMI is 15. The surgeon expects a 6-hour operation.",
+    "questions": [
+      "What specific problems do different neuromuscular conditions bring?",
+      "Why will she bleed more than an AIS patient, and how will you manage blood loss?",
+      "How will you manage fluids and haemodynamics?"
+    ],
+    "answer": [
+      {"h": "1. Specific conditions", "points": [
+        "**CP (GMFCS IV–V)**: aspiration and subtle chest infection; optimise antiepileptics and baclofen.",
+        "**Myelomeningocele**: skin, UTI, VP shunt and baseline deficits.",
+        "**SMA type 2**: limited mouth opening, bulbar weakness and NIV.",
+        "**Central core myopathy is MH-susceptible: no volatiles or suxamethonium.**"
+      ]},
+      {"h": "2. Blood loss", "points": [
+        "More bleeding than AIS with **>12 levels, BMI <16.8 and surgery >4.4 h**: she has all three.",
+        "**Tranexamic acid** (one institution: 10–15 mg/kg then 4–10 mg/kg/h).",
+        "**Cell salvage** with arterial and central access.",
+        "The team may need to **compromise correction for stability**."
+      ]},
+      {"h": "3. Fluids and haemodynamics", "points": [
+        "**Limit crystalloid.**",
+        "Use an **early low-dose vasopressor**.",
+        "Arterial and central access allow close monitoring during this long operation."
+      ]}
+    ],
+    "followup": "What are growing rods, and when are they used?"
+  }
+]

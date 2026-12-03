@@ -1,0 +1,95 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 15-year-old girl (42 kg) with obesity who takes the combined oral contraceptive pill is admitted for an open reduction of a femoral fracture expected to last 2 hours. She will be immobile afterwards.",
+    "questions": [
+      "How common is paediatric VTE, and why are children relatively protected?",
+      "What is her VTE risk and how should it be assessed?",
+      "What thromboprophylaxis would you prescribe?",
+      "She would benefit from a lumbar epidural. How would you time it around LMWH?"
+    ],
+    "answer": [
+      {
+        "h": "1. Epidemiology and protection",
+        "points": [
+          "VTE occurs in **0.14–0.21 per 10,000 children per year** (5–8 per 10,000 admissions), **peaking under 2 years and in adolescence**.",
+          "**80% are provoked**; only about 5% have no risk factor.",
+          "Children have **few acquired risk factors**, **vitamin K-dependent factors at 50% at birth**, **doubled α2-macroglobulin** and **25% less thrombin generation**."
+        ]
+      },
+      {
+        "h": "2. Risk assessment",
+        "points": [
+          "**Assess on admission and before surgery**, focusing on **children > 13 years with ≥ 1 risk factor**.",
+          "Adolescent risk factors include **OCP, pregnancy, obesity and smoking**, alongside trauma and immobility; she has several.",
+          "**80% of paediatric VTE occurs in children with identifiable risk factors**, which is why assessment targets this group."
+        ]
+      },
+      {
+        "h": "3. Prophylaxis",
+        "points": [
+          "**Mobilise and hydrate everyone**.",
+          "**IPC if > 13 years, > 40 kg and surgery > 60 min**; she meets all three. Stockings and IPC are only for > 40 kg.",
+          "**Enoxaparin 0.5 mg/kg 12-hourly** (for 5–45 kg), aiming for **anti-Xa 0.1–0.4 IU/ml**.",
+          "If HIT develops (**≤ 2.3%**), alternatives are **argatroban, danaparoid or bivalirudin**."
+        ]
+      },
+      {
+        "h": "4. Regional timing",
+        "points": [
+          "Requirements: **INR ≤ 1.5, platelets > 50 and APTT < 45 s**.",
+          "Wait **12 h after prophylactic** or **24 h after therapeutic LMWH** before the block.",
+          "**Remove the catheter ≥ 8 h after a dose**, and give the **next dose ≥ 4 h after** removal; with a **bloody tap delay LMWH 24 h**.",
+          "Do **neuro observations for 24 h** after catheter removal."
+        ]
+      }
+    ],
+    "followup": "How would your timing change if she were on an unfractionated heparin infusion instead?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-month-old infant on PICU with a femoral central venous catheter develops swelling of the left leg and the line no longer aspirates.",
+    "questions": [
+      "What is the role of CVCs in paediatric VTE?",
+      "How would you confirm the diagnosis?",
+      "How would you treat it and for how long?",
+      "What are the outcomes of paediatric VTE?"
+    ],
+    "answer": [
+      {
+        "h": "1. Central lines",
+        "points": [
+          "**CVCs cause two-thirds of paediatric VTE** and **> 90% of neonatal VTE**.",
+          "**Femoral lines carry a 32% risk vs 8% for IJ**, so **prefer IJ lines**.",
+          "Line thrombosis presents as **loss of patency, line sepsis**, or face/neck or limb swelling."
+        ]
+      },
+      {
+        "h": "2. Diagnosis",
+        "points": [
+          "Lower limb: **Doppler ultrasound, repeated at 1 week**; upper limb ultrasound and **MRV for central veins**.",
+          "Send **FBC, clotting and renal function**; take a **family history**.",
+          "**D-dimer is unhelpful** in children, and there is **no routine thrombophilia testing**."
+        ]
+      },
+      {
+        "h": "3. Treatment",
+        "points": [
+          "Start **LMWH**, or **UFH if rapid reversal may be needed**; target **anti-Xa 0.5–1.0 IU/ml at 3–4 h**.",
+          "**Remove the CVC after 3–5 days of treatment**.",
+          "A provoked VTE is treated for **3 months**; unprovoked **≥ 6 months**; recurrent or APS lifelong.",
+          "**No DOACs outside trials**; warfarin only in children > 1 year (target INR 2.5)."
+        ]
+      },
+      {
+        "h": "4. Outcomes",
+        "points": [
+          "**Recurrence 6–8%** and **post-thrombotic syndrome 12%**.",
+          "**Mortality 2.2–8.4%, mostly from PE**.",
+          "PE is rare but consider it if unstable; CTPA first; for **massive PE give tPA with a haematologist**."
+        ]
+      }
+    ],
+    "followup": "When would a V/Q scan be preferred over CTPA in a child with suspected PE?"
+  }
+]

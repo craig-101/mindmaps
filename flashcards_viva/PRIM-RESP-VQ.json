@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old is having a right lobectomy with one-lung ventilation of the left lung under 1.5 MAC sevoflurane. SpO₂ falls to 88% on FiO₂ 1.0. Earlier in the case, after induction with FiO₂ 1.0, the A–a gradient had already widened.",
+    "questions": [
+      "Define shunt and give normal and pathological causes.",
+      "Why does increasing FiO₂ help so little here?",
+      "What is hypoxic pulmonary vasoconstriction and how may the anaesthetic be affecting it?",
+      "Why does gas exchange worsen under general anaesthesia, even with two-lung ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Shunt", "points": [
+        "**Blood reaching the arterial side without passing ventilated alveoli**.",
+        "**Normal shunt ≈ 2–5%**, from **bronchial and Thebesian veins**.",
+        "Pathological: **atelectasis, pneumonia, ARDS, intracardiac R→L**; during one-lung ventilation the unventilated lung is perfused.",
+        "**Qs/Qt = (CcO₂ − CaO₂) / (CcO₂ − CvO₂)**."
+      ]},
+      {"h": "2. Poor response to O₂", "points": [
+        "Shunted blood never meets the added O₂, so **shunt responds poorly to increased FiO₂**.",
+        "The **iso-shunt diagram** shows that **> 30% shunt barely responds**.",
+        "By contrast, **low V/Q units respond to increased FiO₂**."
+      ]},
+      {"h": "3. HPV", "points": [
+        "**Alveolar hypoxia causes pulmonary arteriolar constriction**, **diverting blood to better-ventilated lung** and improving V/Q.",
+        "It is **important in one-lung ventilation**.",
+        "It is **inhibited by volatile agents above 1 MAC**, vasodilators and sepsis, so 1.5 MAC sevoflurane may be worsening his shunt."
+      ]},
+      {"h": "4. Under anaesthesia", "points": [
+        "**Atelectasis forms within minutes in dependent lung**, more so with **high FiO₂**.",
+        "**Shunt rises to ≈ 10%** and **V/Q scatter increases**.",
+        "**Recruitment and PEEP** reduce it."
+      ]}
+    ],
+    "followup": "Why can high V/Q areas not compensate for low V/Q areas for oxygen, when they can for CO₂?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A ventilated patient with a suspected pulmonary embolism has a PaCO₂ of 6.0 kPa and a mixed expired PCO₂ of 3.0 kPa. The examiner asks you to explain dead space and the distribution of ventilation and perfusion in the lung.",
+    "questions": [
+      "Define anatomical, alveolar and physiological dead space, and calculate VD/VT here.",
+      "How do ventilation and perfusion vary down the upright lung?",
+      "Describe the West zones.",
+      "What increases dead space, and how might you detect it clinically?"
+    ],
+    "answer": [
+      {"h": "1. Dead space", "points": [
+        "**Anatomical** ≈ **2 ml/kg (≈ 150 ml)**, measured by **Fowler's method** (single-breath N₂ or CO₂ trace).",
+        "**Alveolar**: ventilated but unperfused alveoli.",
+        "**Physiological = anatomical + alveolar**, calculated by the **Bohr equation**: **VD/VT = (PaCO₂ − PECO₂) / PaCO₂**, normally ≈ 0.3.",
+        "Here (6.0 − 3.0) / 6.0 = **0.5**, a marked increase."
+      ]},
+      {"h": "2. Distribution", "points": [
+        "Both **ventilation and perfusion increase towards the base** (upright).",
+        "Perfusion increases more steeply, so **V/Q is high at the apex (≈ 3) and low at the base (≈ 0.6)**.",
+        "**Overall V/Q ≈ 0.8** (alveolar ventilation 4 L/min, cardiac output 5 L/min).",
+        "The base is better ventilated because it sits **lower on the compliance curve**."
+      ]},
+      {"h": "3. West zones", "points": [
+        "**Zone 1: PA > Pa > Pv**: no flow, **alveolar dead space**; not normally present.",
+        "**Zone 2: Pa > PA > Pv**: flow set by **Pa − PA** (the waterfall).",
+        "**Zone 3: Pa > Pv > PA**: flow set by **Pa − Pv**.",
+        "Zone 1 appears with **hypotension or high airway pressure (PEEP)**."
+      ]},
+      {"h": "4. Increased dead space", "points": [
+        "Causes: **PE, low cardiac output, high PEEP, age and apparatus dead space**.",
+        "A **rising ETCO₂–PaCO₂ gap suggests increased alveolar dead space**.",
+        "CO₂ exchange is less affected by V/Q mismatch than O₂ because its content curve is **linear** and **hyperventilation compensates**."
+      ]}
+    ],
+    "followup": "How does the A–a gradient help separate hypoventilation from V/Q mismatch or shunt?"
+  }
+]

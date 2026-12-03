@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old, 18 kg boy needs an emergency laparotomy. He ate a snack 'some time' this afternoon but his parent is unsure when. Later, after intubation, his SpO₂ falls and air entry seems reduced on the left.",
+    "questions": [
+      "Why are children well suited to ultrasound?",
+      "How can gastric ultrasound help with his uncertain fasting status?",
+      "How can ultrasound confirm tracheal tube position and depth?",
+      "How would you use lung ultrasound to look for a pneumothorax?"
+    ],
+    "answer": [
+      {"h": "1. Why children suit ultrasound", "points": [
+        "Structures are **small and superficial**, with **unossified cartilage and higher body water**.",
+        "There is **no ionising radiation**.",
+        "Challenges are **tiny anatomy, movement and cooperation**.",
+        "POCUS answers **focused yes/no questions** and is not formal imaging."
+      ]},
+      {"h": "2. Gastric POCUS", "points": [
+        "Use it when **fasting status is uncertain and would change the airway plan**, as here.",
+        "Scan the **sagittal epigastric view**: the antrum lies beneath the left lobe of the liver; the **right lateral position is most sensitive**.",
+        "An empty antrum looks like a **'bulls-eye'**, clear fluid is black and thick fluid looks like **'frosted glass'**.",
+        "**Fluid <1.25 ml/kg is normal**; paediatric formulae are needed, and supine or sitting scans should be interpreted cautiously."
+      ]},
+      {"h": "3. Tube position and depth", "points": [
+        "**Capnography remains the gold standard**: confirm intubation with it first.",
+        "A **'railroad sign'** means the tube is in the trachea; a **'double trachea sign'** (usually left) means oesophageal intubation.",
+        "The tip should lie **above the aortic arch, or 0.5–1.5 cm above the right pulmonary artery**.",
+        "A **saline-filled cuff** can be seen at the sternal notch, which flags a risk of pressure injury."
+      ]},
+      {"h": "4. Lung POCUS", "points": [
+        "Use a **linear probe in infants** and curvilinear in larger children; infant ribs barely shadow, giving a continuous pleural line.",
+        "**Lung sliding ('seashore' sign) excludes pneumothorax** at that spot.",
+        "A **'barcode' pattern means no sliding**, but absent sliding alone does not equal pneumothorax; a **'lung point' confirms it**.",
+        "**A-lines** indicate aerated lung; **B-lines** indicate oedema, collapse or fibrosis."
+      ]}
+    ],
+    "followup": "Why should a supine or sitting gastric scan be interpreted cautiously, and what volume of gastric fluid is normal?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 2-year-old is listed for elective surgery and you plan to use ultrasound to select the tracheal tube size. Later that day you are called to a 6-year-old in cardiac arrest on the ward, and to a neonate on NICU with abdominal distension.",
+    "questions": [
+      "How would you scan the airway, and how does ultrasound help with tube sizing?",
+      "Describe cardiac POCUS and its role in arrest and fluid assessment.",
+      "What is the role of POCUS in neonates?",
+      "What are the limits of FAST and the state of training in children?"
+    ],
+    "answer": [
+      {"h": "1. Airway and tube sizing", "points": [
+        "Use a **linear probe 6–15 MHz, depth 1–4 cm**, or a hockey stick probe in small children.",
+        "A sagittal 'scout' scan shows the trachea as a **'chain of pearls'**; transverse views are taken at the trachea, subglottis and thyroid cartilage.",
+        "Measure the **transverse subglottic diameter at the cricoid**: this is **more accurate than age formulae** and leads to **fewer tube changes**.",
+        "The **subcricoid region may be functionally the narrowest** point."
+      ]},
+      {"h": "2. Cardiac POCUS", "points": [
+        "It is used to **rule in or out life-threatening problems**, but is **not a substitute for formal echo**.",
+        "**FATE views**: subcostal, PLAX, PSAX and apical 4-chamber.",
+        "The **subcostal view is used during CPR** and is best for effusion.",
+        "Fluid responsiveness: **VTI variation >15%** and IVC collapse."
+      ]},
+      {"h": "3. Neonatal POCUS", "points": [
+        "**Almost the whole neonate can be scanned**.",
+        "**Cerebral scans** detect intraventricular haemorrhage.",
+        "In **NEC, ultrasound beats X-ray**, showing pneumatosis and portal venous gas.",
+        "Barriers are a **lack of normal data and guidelines**."
+      ]},
+      {"h": "4. FAST and training", "points": [
+        "**Paediatric FAST accuracy is uncertain** and varies with operator.",
+        "**Training standards lag behind adult practice**, and competence guidelines are still developing.",
+        "**UK CACTUS** is the first paediatric accreditation pathway.",
+        "Competence requires **teaching, supervision, a logbook and CPD**."
+      ]}
+    ],
+    "followup": "Which cardiac POCUS view would you use during CPR, and what is it best at detecting?"
+  }
+]

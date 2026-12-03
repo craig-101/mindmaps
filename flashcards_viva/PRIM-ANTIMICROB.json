@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man is having a long laparotomy. His notes say 'penicillin allergy'. The surgeon asks for teicoplanin, gentamicin and metronidazole. He received midazolam and fentanyl at induction and is on a rocuronium infusion; 4 hours in he has lost a large volume of blood.",
+    "questions": [
+      "When should surgical prophylaxis be given and when re-dosed?",
+      "How would you approach his penicillin allergy label?",
+      "How might these antibiotics interact with your anaesthetic?",
+      "What advice applies to metronidazole after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Timing", "points": [
+        "Give prophylaxis **within 60 min before incision**.",
+        "It is usually a **single dose**, but should be **re-dosed for long surgery or major blood loss**, both of which apply here."
+      ]},
+      {"h": "2. Allergy", "points": [
+        "**True penicillin allergy is less common than labelled**, so clarify the history.",
+        "**Cross-reactivity with cephalosporins is low**.",
+        "**Teicoplanin has a high anaphylaxis rate (NAP6)**, and antibiotics are the commonest cause of perioperative anaphylaxis."
+      ]},
+      {"h": "3. Interactions", "points": [
+        "**Aminoglycosides** such as gentamicin (and clindamycin) **potentiate neuromuscular block**, so monitor and expect prolonged rocuronium effect.",
+        "Gentamicin acts on the **30S ribosome** and is nephro- and ototoxic.",
+        "Had clarithromycin or erythromycin been used, they would **↑ midazolam and fentanyl** levels (CYP3A4 inhibition)."
+      ]},
+      {"h": "4. Metronidazole", "points": [
+        "Covers **anaerobes**.",
+        "It causes a **disulfiram-like reaction** with alcohol, so he should avoid alcohol."
+      ]}
+    ],
+    "followup": "Why would giving teicoplanin to avoid a penicillin not necessarily be the safer choice?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with MRSA bacteraemia is started on vancomycin through a central line on ICU. The nurse runs it in quickly and the patient becomes flushed. The examiner moves on to antibiotic mechanisms and resistance.",
+    "questions": [
+      "What has happened, and how should vancomycin be given?",
+      "Classify antibiotics by their site of action, with examples.",
+      "How do bacteria become resistant, and how do we limit it?",
+      "What infection-control measures reduce line infections?"
+    ],
+    "answer": [
+      {"h": "1. Red man syndrome", "points": [
+        "Rapid vancomycin causes **'red man' syndrome**, due to **histamine** release.",
+        "Give it as a **slow infusion**.",
+        "Vancomycin is **nephrotoxic**, so **monitor levels**."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Cell wall synthesis**: β-lactams (penicillins, cephalosporins, carbapenems) and glycopeptides (vancomycin, teicoplanin).",
+        "**Protein synthesis**: aminoglycosides (30S), macrolides (50S), tetracyclines, clindamycin, linezolid.",
+        "**Nucleic acids**: quinolones (DNA gyrase), trimethoprim and sulfonamides (folate synthesis), rifampicin (RNA polymerase), metronidazole.",
+        "Rifampicin is a **potent enzyme inducer** (↓ many drugs); linezolid is a **weak MAOI**."
+      ]},
+      {"h": "3. Resistance", "points": [
+        "Mechanisms: **β-lactamases, ESBL, altered targets (MRSA), efflux pumps**.",
+        "MRSA is an example of an altered target, which is why a glycopeptide is used.",
+        "**Antimicrobial stewardship** limits resistance: right drug, right dose, right duration."
+      ]},
+      {"h": "4. Infection control", "points": [
+        "**Hand hygiene** and aseptic technique.",
+        "**Central line care bundles**.",
+        "Understand the difference between **sterilisation, disinfection and cleaning**."
+      ]}
+    ],
+    "followup": "Which antibiotics would you expect to interact with your neuromuscular blocking drugs?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A term baby with an antenatally diagnosed left-sided congenital diaphragmatic hernia with liver herniation is about to be delivered. You are called to the delivery room.",
+    "questions": [
+      "What is the pathophysiology of CDH?",
+      "How would you manage the baby at delivery?",
+      "What are your ventilation targets and why?",
+      "What features predict a poor prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "CDH affects about **1 in 3600 births in Europe**, is mostly **left-sided (Bochdalek)** and has a mortality of about 30%.",
+        "Severity is driven by **lung hypoplasia and pulmonary hypertension**.",
+        "The **dual-hit hypothesis**: hypoplasia may come first, then herniation worsens one side, but **both lungs are affected**.",
+        "There are abnormal type 2 pneumocytes, **thick pulmonary arteries**, dysregulated **endothelin-1** and a **reactive pulmonary vasculature**."
+      ]},
+      {"h": "2. Delivery room", "points": [
+        "**Intubate at birth and avoid bag-mask ventilation**, which would inflate the herniated gut and further compress the lungs.",
+        "Pass an **NG tube to decompress the gut**.",
+        "Use **gentle ventilation** and target **preductal SpO₂**."
+      ]},
+      {"h": "3. Gentle ventilation", "points": [
+        "**Low pressures with permissive hypercapnia** to avoid barotrauma of hypoplastic lungs.",
+        "**Preductal SpO₂ ≥85% is acceptable**.",
+        "Use **HFOV** if needed.",
+        "Pulmonary hypertension is assessed by echo and treated with **iNO, sildenafil, milrinone**, keeping systemic BP up; **ECMO** if refractory."
+      ]},
+      {"h": "4. Prognosis", "points": [
+        "**Antenatal liver herniation**, early diagnosis and a **large defect** (survival 95% for type A vs 57% for type D, no hemidiaphragm).",
+        "**Cardiac (14%: VSD, ASD) or chromosomal (~10%: T13, 18, 21)** abnormalities.",
+        "**Suprasystemic pulmonary hypertension** and a small contralateral lung.",
+        "Fetal tracheal occlusion (FETO) is used in severe cases."
+      ]}
+    ],
+    "followup": "Why is preductal rather than postductal saturation the target?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 5-day-old baby with CDH has stabilised on conventional ventilation and the MDT has decided to proceed with thoracoscopic repair.",
+    "questions": [
+      "When should CDH be repaired?",
+      "Where and how would you anaesthetise this baby?",
+      "What intraoperative problems do you anticipate?",
+      "The saturation suddenly falls during the case. What do you think of first?"
+    ],
+    "answer": [
+      {"h": "1. Timing", "points": [
+        "**CDH is not a neonatal surgical emergency**: repair once the baby is physiologically stable.",
+        "An **MDT decides** the timing; repair may be thoracoscopic or open."
+      ]},
+      {"h": "2. Anaesthesia", "points": [
+        "Surgery is often done **in NICU if unstable**, avoiding risky transfer.",
+        "**Avoid pulmonary hypertension triggers**: hypothermia, acidosis and pain.",
+        "Use an **opioid-based technique with muscle relaxation**.",
+        "Site an **arterial line** and monitor **pre- and post-ductal SpO₂** to detect ductal shunting."
+      ]},
+      {"h": "3. Intraoperative problems", "points": [
+        "**Pulmonary hypertensive crisis**.",
+        "During thoracoscopy, **CO₂ absorption and acidosis**: convert to open if CO₂ climbs.",
+        "**Contralateral pneumothorax**.",
+        "**Raised intra-abdominal pressure** when the viscera are reduced into the abdomen."
+      ]},
+      {"h": "4. Sudden desaturation", "points": [
+        "Think **contralateral pneumothorax** first in a baby ventilating a single hypoplastic but working lung.",
+        "Also consider a **pulmonary hypertensive crisis**, shown by divergence of pre- and post-ductal saturations."
+      ]}
+    ],
+    "followup": "Why might reducing the viscera into the abdomen worsen ventilation?"
+  }
+]

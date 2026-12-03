@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a log dose–response curve for an agonist, then add the curve in the presence of a competitive antagonist and in the presence of an irreversible antagonist.",
+    "questions": [
+      "Define affinity, efficacy and potency.",
+      "Explain the shapes of the curves you have drawn.",
+      "What is a partial agonist and how can it behave as an antagonist?",
+      "What are quantal dose–response curves and the therapeutic index?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Affinity** is the ability of a drug to **bind** the receptor.",
+        "**Efficacy (intrinsic activity)** is the **response once bound**; affinity and efficacy are **different properties**.",
+        "**Potency** is the **dose needed**, described by the **EC₅₀**."
+      ]},
+      {"h": "2. The curves", "points": [
+        "The **log dose–response curve is sigmoid**; the **Hill equation** describes its steepness.",
+        "A **competitive reversible** antagonist (NMBAs, naloxone) causes a **parallel right shift with the same maximum**, because more agonist overcomes it.",
+        "A **non-competitive or irreversible** antagonist (phenoxybenzamine) **lowers the maximum**.",
+        "**Physiological antagonists** act at **different receptors** to produce opposing effects."
+      ]},
+      {"h": "3. Partial and inverse agonists", "points": [
+        "A **partial agonist** (e.g. **buprenorphine**) cannot produce a full response even when bound.",
+        "In the presence of a **full agonist**, it occupies receptors and lowers the response, so it **can act as an antagonist**.",
+        "An **inverse agonist** produces the opposite effect to the agonist."
+      ]},
+      {"h": "4. Quantal curves", "points": [
+        "Quantal curves plot the **proportion of a population responding** (ED₅₀, LD₅₀).",
+        "**Therapeutic index = LD₅₀ / ED₅₀**, a measure of the **margin of safety**."
+      ]}
+    ],
+    "followup": "Sugammadex reverses rocuronium. What type of antagonist is it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man stopped his long-term propranolol 3 days before surgery and now has a heart rate of 120 bpm and BP 180/100 mmHg. Separately, a spinal cord injured patient from 6 weeks ago is listed for surgery.",
+    "questions": [
+      "Explain his tachycardia in terms of receptor regulation.",
+      "Describe the main receptor types, with examples.",
+      "Describe the G-protein subtypes and their second messengers.",
+      "Which drugs act at non-receptor targets?",
+      "Distinguish tachyphylaxis from tolerance."
+    ],
+    "answer": [
+      {"h": "1. Up-regulation", "points": [
+        "Chronic β-blockade leads to **up-regulation** of receptors; on **β-blocker withdrawal** the increased number of receptors exaggerates the sympathetic response.",
+        "Up-regulation also follows **denervation**, relevant to the spinal cord injured patient.",
+        "The opposite, **down-regulation**, follows **chronic agonist** exposure."
+      ]},
+      {"h": "2. Receptor types", "points": [
+        "**Ligand-gated ion channels**: nicotinic, GABA-A, NMDA, 5-HT₃.",
+        "**G-protein coupled**: adrenergic, muscarinic, opioid.",
+        "**Tyrosine kinase-linked**: insulin.",
+        "**Intracellular (nuclear)**: steroids, thyroid hormone."
+      ]},
+      {"h": "3. G proteins", "points": [
+        "**Gs ↑ cAMP**: β-adrenoceptors.",
+        "**Gi ↓ cAMP**: α₂, M₂, opioid receptors.",
+        "**Gq ↑ IP₃, DAG and Ca²⁺**: α₁, M₃.",
+        "So the **G-protein type predicts the second messenger**."
+      ]},
+      {"h": "4. Non-receptor targets", "points": [
+        "**Enzymes**: NSAIDs, anticholinesterases.",
+        "**Ion channels directly**: local anaesthetics.",
+        "**Transporters**: SSRIs, digoxin on Na⁺/K⁺-ATPase.",
+        "**Physicochemical**: antacids, chelators and **sugammadex**, a chemical (encapsulating) antagonist."
+      ]},
+      {"h": "5. Loss of response", "points": [
+        "**Tachyphylaxis** is a **rapid loss of response**.",
+        "**Tolerance** develops **more slowly** and requires a **higher dose**."
+      ]}
+    ],
+    "followup": "Why does a competitive antagonist not reduce the maximum response?"
+  }
+]

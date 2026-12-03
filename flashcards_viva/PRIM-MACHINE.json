@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a case the oxygen pipeline pressure falls and an alarm whistles. Later, a trainee repeatedly presses the O₂ flush during IPPV to refill the bag.",
+    "questions": [
+      "What is the alarm and how does it work?",
+      "Which other safety features prevent delivery of a hypoxic mixture?",
+      "What are the hazards of the O₂ flush during IPPV?",
+      "How is gas supplied to the machine and its pressure reduced?"
+    ],
+    "answer": [
+      {"h": "1. O₂ failure alarm", "points": [
+        "This is the **Ritchie whistle**.",
+        "It is **powered by O₂** and **sounds when the supply falls**.",
+        "**Reserve cylinders** on the yoke back up the pipeline, and a **self-inflating bag and alternative O₂** must always be available."
+      ]},
+      {"h": "2. Anti-hypoxia features", "points": [
+        "**Hypoxic guard**: a mechanical or electronic link that **prevents < 25% O₂ with N₂O**.",
+        "The **O₂ flowmeter is downstream** in the bank.",
+        "The **O₂ knob is larger and ridged** and colour-coded.",
+        "An **O₂ analyser** is part of minimum monitoring."
+      ]},
+      {"h": "3. O₂ flush", "points": [
+        "Delivers about **35–75 L/min unmetered**.",
+        "It **bypasses the flowmeters and vaporisers**.",
+        "During IPPV this can cause **barotrauma**, and dilutes the agent, causing **awareness**."
+      ]},
+      {"h": "4. Gas supply", "points": [
+        "**Pipelines at about 4 bar**, with reserve cylinders on a yoke with **pin index**.",
+        "**Bourdon gauges** show pipeline and cylinder pressure; **non-return valves** prevent backflow.",
+        "**Pressure regulators** reduce cylinder pressure to about 4 bar; second-stage regulators smooth flow at the flowmeters."
+      ]}
+    ],
+    "followup": "What does the two-bag test check?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You arrive to start a morning list. The examiner asks you to talk through the low-pressure parts of the anaesthetic machine and how you would check it.",
+    "questions": [
+      "Describe the back bar and its safety features.",
+      "What connections and components lie downstream of the common gas outlet?",
+      "What does the AAGBI machine check involve, and when is it done?",
+      "What are the minimum monitoring standards?"
+    ],
+    "answer": [
+      {"h": "1. Back bar", "points": [
+        "Vaporisers are mounted with an **interlock** so only **one is on at a time**.",
+        "A **pressure relief valve at about 35–40 kPa** protects the machine.",
+        "The **common gas outlet** is 22 mm male / 15 mm female."
+      ]},
+      {"h": "2. Breathing system", "points": [
+        "A **circle with absorber, APL valve and bag**.",
+        "A **ventilator with a bag/ventilator switch**.",
+        "The **scavenging connection is 30 mm**."
+      ]},
+      {"h": "3. Machine check", "points": [
+        "A **full check daily** and a check **before every case**.",
+        "Covers power, gas supplies, O₂ analyser, vaporisers, breathing system, ventilator, scavenging and suction.",
+        "The **two-bag test** checks the circle and its valves.",
+        "A **self-inflating bag and alternative O₂** must always be available."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**O₂ analyser, capnography and agent monitoring**.",
+        "**Airway pressure and disconnection alarms**.",
+        "Plus SpO₂, ECG, NIBP and others (AAGBI)."
+      ]}
+    ],
+    "followup": "Why does the O₂ flowmeter sit downstream of the others in the bank?"
+  }
+]

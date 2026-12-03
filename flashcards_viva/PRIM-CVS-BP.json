@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old hypertensive man on ramipril is induced with propofol and maintained on sevoflurane. His BP falls from 160/90 to 75/40 mmHg with little change in heart rate. Earlier, during a Valsalva manoeuvre in pre-assessment, his heart rate response was blunted.",
+    "questions": [
+      "What are the determinants of arterial blood pressure?",
+      "Describe the baroreceptor reflex arc.",
+      "Why has his BP fallen so far, and why has his heart rate not risen?",
+      "How does the renin–angiotensin–aldosterone system defend BP, and how is it affected here?"
+    ],
+    "answer": [
+      {"h": "1. Determinants", "points": [
+        "**MAP = CO × SVR (+ CVP)**; **MAP ≈ DBP + ⅓ pulse pressure**.",
+        "**Pulse pressure depends on SV and arterial compliance.**",
+        "The **pressure wave amplifies peripherally**, so SBP is higher in distal arteries."
+      ]},
+      {"h": "2. Baroreflex", "points": [
+        "**Stretch receptors** in the **carotid sinus (glossopharyngeal nerve)** and **aortic arch (vagus)**, most sensitive **around normal MAP**.",
+        "**↑ BP → ↑ firing → nucleus tractus solitarius → ↑ vagal and ↓ sympathetic outflow.**",
+        "The **medullary vasomotor centre** provides tonic sympathetic outflow to arterioles; **vasodilation occurs mostly by reducing sympathetic tone**.",
+        "The **Valsalva manoeuvre tests the baroreflex** (four phases)."
+      ]},
+      {"h": "3. Why so hypotensive", "points": [
+        "Baroreceptors are **reset in chronic hypertension** and **blunted by volatiles and age**, so the reflex tachycardia is lost.",
+        "**ACE inhibitors and ARBs blunt RAAS, causing hypotension at induction.**"
+      ]},
+      {"h": "4. RAAS", "points": [
+        "**Renin from JG cells** is released for **↓ renal perfusion, ↓ NaCl at the macula densa and β₁ stimulation**.",
+        "**Angiotensin II causes vasoconstriction, aldosterone and ADH release, and thirst.**",
+        "**Aldosterone promotes Na⁺ retention and K⁺ excretion** in the collecting duct.",
+        "Ramipril, an ACE inhibitor, **blunts this response**, removing its support under anaesthesia."
+      ]}
+    ],
+    "followup": "Describe the Bezold–Jarisch reflex and when you might see it."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to explain how blood pressure is controlled over seconds, hours and days, and then asks what happens to BP after a high spinal anaesthetic.",
+    "questions": [
+      "Which reflexes, other than the baroreflex, affect BP and heart rate?",
+      "How do ADH and natriuretic peptides contribute?",
+      "What sets BP in the long term?",
+      "What local factors control vascular tone, and what happens after spinal anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Other reflexes", "points": [
+        "**Bainbridge**: ↑ atrial stretch → ↑ HR.",
+        "**Bezold–Jarisch**: ventricular stretch receptors → bradycardia and hypotension.",
+        "**Cushing**: ↑ ICP → hypertension and bradycardia.",
+        "**Chemoreceptor reflex**: hypoxia → ↑ sympathetic activity."
+      ]},
+      {"h": "2. Hormones", "points": [
+        "**ADH is released for ↑ osmolality or a large fall in volume**; **V₁ causes vasoconstriction, V₂ water reabsorption**.",
+        "**ANP (atria) and BNP (ventricles)** are released by **stretch**, causing **natriuresis, vasodilation and renin inhibition**.",
+        "**RAAS and ADH defend volume and pressure over hours.**"
+      ]},
+      {"h": "3. Long term", "points": [
+        "**Pressure natriuresis**: the kidney **excretes more Na⁺ and water at higher pressure**.",
+        "This is the **main long-term set-point of BP (Guyton)**."
+      ]},
+      {"h": "4. Local control and spinals", "points": [
+        "**Myogenic response** and **metabolic vasodilation**.",
+        "Endothelial **NO, prostacyclin and endothelin**.",
+        "**Spinal anaesthesia removes sympathetic tone below the block**, and because vasomotor tone is largely sympathetic, SVR and BP fall."
+      ]}
+    ],
+    "followup": "Which nerves carry baroreceptor afferents from the carotid sinus and the aortic arch?"
+  }
+]

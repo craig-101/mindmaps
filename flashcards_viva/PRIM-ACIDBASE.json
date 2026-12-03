@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man is on the ICU after a laparotomy. He has received several litres of 0.9% saline. Arterial gas on air: pH 7.28, PaCO₂ 4.0 kPa (30 mmHg), HCO₃⁻ 15 mmol/L, Na⁺ 140, Cl⁻ 118 mmol/L, lactate normal, albumin low.",
+    "questions": [
+      "Interpret this gas using a systematic approach.",
+      "Is the respiratory compensation appropriate?",
+      "What is the likely cause and how does the Stewart approach explain it?",
+      "How should the low albumin change your interpretation?"
+    ],
+    "answer": [
+      {"h": "1. Systematic interpretation", "points": [
+        "Use a **fixed system for every gas**: oxygenation, pH, PaCO₂, HCO₃⁻ / base excess, then anion gap, compensation and other clues (lactate, glucose, Cl⁻).",
+        "pH 7.28 is below the normal 7.35–7.45, so there is an **acidaemia**.",
+        "HCO₃⁻ is low and PaCO₂ is also low, so the primary problem is a **metabolic acidosis** with the lungs compensating.",
+        "The anion gap here (140 − 118 − 15 = 7) is **normal**, which points away from lactate, ketones, renal failure or toxins."
+      ]},
+      {"h": "2. Compensation", "points": [
+        "**Winter's formula**: expected PaCO₂ (mmHg) = 1.5 × HCO₃⁻ + 8 ± 2 = 1.5 × 15 + 8 = 30.5 ± 2 mmHg.",
+        "His PaCO₂ of 30 mmHg sits within that range, so the **respiratory compensation is appropriate** and there is no separate respiratory disorder.",
+        "The lungs change PaCO₂ **within minutes**, but compensation of a metabolic disturbance is **incomplete**: compensation never overcorrects pH, which is why he is still acidaemic."
+      ]},
+      {"h": "3. Cause and Stewart", "points": [
+        "Causes of a **normal anion gap acidosis** include diarrhoea, renal tubular acidosis and saline (hyperchloraemia); the history of large saline volumes and a Cl⁻ of 118 makes saline the likely culprit.",
+        "0.9% saline contains Na⁺ and Cl⁻ in equal amounts, so large volumes cause a **hyperchloraemic acidosis**.",
+        "In the Stewart approach pH is set by three independent variables: **strong ion difference (SID), PaCO₂ and total weak acids** (albumin, phosphate).",
+        "A rise in Cl⁻ relative to Na⁺ **reduces the SID**, and a fall in SID produces acidosis."
+      ]},
+      {"h": "4. Effect of low albumin", "points": [
+        "Albumin is a weak acid, so in Stewart terms **hypoalbuminaemia causes an alkalosis**, which can partly mask an acidosis.",
+        "Albumin also contributes to the unmeasured anions, so you should **correct the anion gap for low albumin**; otherwise a raised-gap acidosis may be missed.",
+        "This is why the other clues (lactate, glucose, Cl⁻) are always part of the systematic interpretation."
+      ]}
+    ],
+    "followup": "Using the Stewart approach, why does hypoalbuminaemia cause an alkalosis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to explain how the body defends its pH. She writes the Henderson–Hasselbalch equation on the board: pH = 6.1 + log(HCO₃⁻ / 0.23 × PaCO₂).",
+    "questions": [
+      "Define pH and give the normal range.",
+      "What are the body's buffer systems and why is bicarbonate so effective?",
+      "How do the kidneys control acid–base balance, and over what time course compared with the lungs?",
+      "A patient with COPD has a raised PaCO₂. How will his HCO₃⁻ differ from a patient with an acute rise?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**pH = −log₁₀[H⁺]**; normal is 7.35–7.45, which corresponds to an [H⁺] of 35–45 nmol/L.",
+        "An **acid is a proton donor** and a **base is a proton acceptor**.",
+        "The Henderson–Hasselbalch equation shows that pH depends on the **ratio of HCO₃⁻ to dissolved CO₂** (0.23 × PaCO₂), not on either value alone."
+      ]},
+      {"h": "2. Buffers", "points": [
+        "**Bicarbonate is the main ECF buffer**; it is powerful because it is an **open system**: the CO₂ produced by buffering is exhaled.",
+        "**Haemoglobin** is the main non-bicarbonate buffer in blood, through its **histidine** residues.",
+        "**Proteins and phosphate** buffer intracellularly.",
+        "**Bone** acts as a chronic buffer."
+      ]},
+      {"h": "3. Renal control", "points": [
+        "The kidney **reabsorbs filtered HCO₃⁻**, mainly in the proximal tubule.",
+        "It **generates new HCO₃⁻** by excreting H⁺ as titratable acid and as NH₄⁺.",
+        "**Ammonia production rises over days** in acidosis, so the renal response is slow.",
+        "The key contrast: **lungs act in minutes, kidneys over days**."
+      ]},
+      {"h": "4. Acute vs chronic respiratory acidosis", "points": [
+        "Respiratory acidosis results from **hypoventilation**, for example opioids, COPD or neuromuscular disease.",
+        "In the acute state there has been no time for renal HCO₃⁻ generation, so HCO₃⁻ rises only a little.",
+        "In chronic disease such as COPD the kidneys have had days to generate new HCO₃⁻, so **HCO₃⁻ rises more when chronic** and pH is closer to normal.",
+        "Even so, **compensation never overcorrects pH**."
+      ]}
+    ],
+    "followup": "How would you distinguish a chloride-responsive from a chloride-resistant metabolic alkalosis, and what causes each?"
+  }
+]

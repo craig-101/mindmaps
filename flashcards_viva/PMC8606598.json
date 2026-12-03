@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the anaesthetist for a category 1 Caesarean section under general anaesthesia for cord prolapse at 38 weeks. The mother had received diamorphine 2 hours earlier. The baby is born floppy, apnoeic and pale, and the midwife asks you to help.",
+    "questions": [
+      "What is your role, and what will you do?",
+      "What preparation and equipment should be in place for a high-risk delivery like this?",
+      "Describe the initial steps and the assessment of the newborn.",
+      "How will you provide ventilation, including settings and oxygen?"
+    ],
+    "answer": [
+      {"h": "1. Your role", "points": [
+        "Guidelines say the **maternal anaesthetist should not resuscitate the baby**: the **mother comes first**, so **call for help** before anything else.",
+        "Only help if the **mother is stable and someone is watching her**.",
+        "Neonates are not small adults, so anaesthetists must keep their skills up to date."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "This baby has several risk factors: **emergency CS, cord prolapse, general anaesthesia and a maternal opioid within 4 h**.",
+        "**Brief the team, assign roles and check the kit**; warmer on full, suction and gas flow on.",
+        "Equipment: **Miller 00–1 blades, tubes 2.5–3.5, SGA size 1, CO₂ detector**.",
+        "**Adrenaline 100 µg/ml** and a **primed 5 Fr UVC** for high-risk deliveries."
+      ]},
+      {"h": "3. Initial steps and monitoring", "points": [
+        "Defer cord clamping **1–2 min if feasible** (RCOG ≥2 min); a term crying baby with good tone goes skin-to-skin.",
+        "**Dry the term baby**, keep the room 23–25 °C and target **36.5–37.5 °C**; suction only for obstruction.",
+        "**Heart rate is the key vital sign** and the main guide to effectiveness of resuscitation.",
+        "Place **preductal SpO₂ on the right hand**; expect ~60% at 1 min rising to 85% at 5 min. ECG is the gold standard in advanced resuscitation."
+      ]},
+      {"h": "4. Ventilation", "points": [
+        "**Ventilation is the most important intervention**: start PPV if **apnoeic or gasping, or HR <100** after drying and stimulation.",
+        "The mask covers **mouth and nose, not eyes**; use a T-piece, flow- or self-inflating bag.",
+        "**First 5 inflations held for 2–3 s**, **PIP 30 cmH₂O at term**, **PEEP ~5 cmH₂O** to help establish FRC; sustained inflation >5 s is not recommended.",
+        "**Start at 21% oxygen at term**, as lower FiO₂ reduces mortality, then titrate to preductal targets."
+      ]}
+    ],
+    "followup": "How do you know your ventilation is effective, and what would you do if it is not?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A baby born at 27 weeks' gestation is apnoeic after delivery. After 30 seconds of effective ventilation through a tracheal tube, the heart rate remains 50 bpm.",
+    "questions": [
+      "How does thermal care and cord management differ for this preterm baby?",
+      "How do PPV settings and oxygen differ from a term baby?",
+      "When and how do you start chest compressions?",
+      "When are drugs and volume indicated, and in what doses?"
+    ],
+    "answer": [
+      {"h": "1. Preterm care", "points": [
+        "Under 32 weeks, **wrap in plastic without drying first**.",
+        "The room should be **above 25 °C for babies under 28 weeks**.",
+        "Deferred cord clamping gives **stability, lower mortality, less IVH and fewer transfusions** in preterm babies.",
+        "**Cord milking may harm very preterm infants**."
+      ]},
+      {"h": "2. PPV and oxygen", "points": [
+        "**PIP 20–25 cmH₂O** for preterm babies, versus 30 at term.",
+        "**Start at 21–30% oxygen if under 35 weeks**, titrated to preductal SpO₂.",
+        "Check **chest rise and a rising heart rate**; use an alternative airway if mask PPV fails, and **tube or SGA before compressions**.",
+        "Use an **SGA if intubation is not possible**."
+      ]},
+      {"h": "3. Compressions", "points": [
+        "Start if **HR <60 after 30 s of effective PPV via an airway**; fix the ventilation first.",
+        "Use the **two-thumb technique from the head**.",
+        "Ratio **3:1** compressions to inflations, and **100% oxygen** once compressions start.",
+        "**Reassess heart rate regularly**."
+      ]},
+      {"h": "4. Drugs and volume", "points": [
+        "Give adrenaline if **HR <60 after 45–60 s of compressions**.",
+        "**IV/IO 10–30 µg/kg every 3 min**, or **tracheal 50–100 µg/kg** if there is no access.",
+        "Give **crystalloid or blood if hypovolaemia is possible**."
+      ]}
+    ],
+    "followup": "Why is ventilation, rather than compressions, the priority in neonatal resuscitation?"
+  }
+]

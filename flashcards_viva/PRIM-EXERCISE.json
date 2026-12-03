@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man is listed for an open aortic aneurysm repair. He says he cannot climb two flights of stairs. CPET shows an anaerobic threshold of 9 ml/kg/min and a peak VO₂ of 13 ml/kg/min, with an O₂ pulse that plateaus early.",
+    "questions": [
+      "How is a CPET performed?",
+      "Define the anaerobic threshold and how it is identified.",
+      "Interpret his results and their implications for surgical risk.",
+      "What other measures of functional capacity exist, and can his fitness be improved?"
+    ],
+    "answer": [
+      {"h": "1. Method", "points": [
+        "An **incremental cycle ergometer test**.",
+        "**Breath-by-breath VO₂ and VCO₂** are measured with **ECG, BP and SpO₂**."
+      ]},
+      {"h": "2. Anaerobic threshold", "points": [
+        "The AT is where **VCO₂ rises faster than VO₂**: CO₂ output rises disproportionately.",
+        "Above it **lactate rises** as muscle relies more on glycolysis.",
+        "It is found using the **V-slope plot** and **ventilatory equivalents** for O₂ and CO₂."
+      ]},
+      {"h": "3. Interpretation", "points": [
+        "**AT < 11 ml/kg/min** (Older) indicates **higher risk after major surgery**: his is 9.",
+        "**Peak VO₂ < 15 ml/kg/min** also indicates increased risk: his is 13.",
+        "**O₂ pulse (VO₂/HR) ≈ stroke volume × extraction**; an **early plateau suggests a cardiac limit**.",
+        "The **pattern helps separate cardiac, respiratory and deconditioning causes**."
+      ]},
+      {"h": "4. Other measures", "points": [
+        "**1 MET ≈ 3.5 ml/kg/min**; **< 4 METs (cannot climb two flights)** indicates poor capacity, which fits his history.",
+        "**DASI questionnaire** and the **6-minute walk test**.",
+        "**Prehabilitation improves fitness before surgery** and can improve CPET results."
+      ]}
+    ],
+    "followup": "In a healthy person, what limits VO₂ max, and what value would you expect in a fit adult?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe what happens to a healthy 25-year-old as she runs up a long hill, from the heart and lungs down to her muscle cells.",
+    "questions": [
+      "Describe the cardiovascular response to exercise.",
+      "Describe the respiratory response.",
+      "How does oxygen extraction increase?",
+      "How does muscle generate ATP as exercise intensity increases?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "**Cardiac output rises up to 4–6×**, through both **heart rate and stroke volume**.",
+        "**Muscle vasodilation** makes **SVR fall**.",
+        "Blood is **redistributed away from gut, kidney and skin** (until skin is needed for heat loss).",
+        "**SBP rises while DBP stays similar**, reflecting higher output with lower SVR."
+      ]},
+      {"h": "2. Respiratory", "points": [
+        "**Minute ventilation rises up to 20×**: **tidal volume first, then rate**.",
+        "**V/Q matching improves**.",
+        "Ventilation **matches CO₂ production until the anaerobic threshold**, after which it rises disproportionately."
+      ]},
+      {"h": "3. Oxygen extraction", "points": [
+        "Extraction rises because the dissociation curve is **right-shifted by heat, acid and CO₂** in working muscle.",
+        "**VO₂ max ≈ 35–40 ml/kg/min** in fit adults.",
+        "In healthy people **VO₂ max is limited by cardiac output**."
+      ]},
+      {"h": "4. Muscle energy", "points": [
+        "Sources are used in sequence: **ATP → creatine phosphate → glycolysis → oxidative** metabolism.",
+        "**Lactate rises above the anaerobic threshold**."
+      ]}
+    ],
+    "followup": "What does a plateau in the O₂ pulse tell you, and why?"
+  }
+]

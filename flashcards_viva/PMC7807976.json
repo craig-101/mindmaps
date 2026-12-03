@@ -1,0 +1,97 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-month-old infant (8 kg) on the paediatric ward with bronchiolitis is found blue and unresponsive. There are no signs of life. You are the first doctor to arrive with a nurse.",
+    "questions": [
+      "What is the likely cause and how does it shape the BLS sequence?",
+      "Describe high-quality chest compressions in an infant.",
+      "The monitor shows asystole. What is your ALS management?",
+      "Which reversible causes are most likely in children?"
+    ],
+    "answer": [
+      {
+        "h": "1. Cause and BLS sequence",
+        "points": [
+          "Arrest in children is **rare and mostly respiratory, not cardiac**, which is why the sequence starts with the airway.",
+          "**Open the airway and give 5 rescue breaths**, each over about 1 s, then continue at **15:2**.",
+          "**Don't rely on a pulse check**: start CPR if unsure within 10 s.",
+          "A lone rescuer does **1 min of CPR before going for help**."
+        ]
+      },
+      {
+        "h": "2. Compressions",
+        "points": [
+          "Compress to **one-third of the chest depth**: about **4 cm in an infant** (5 cm in a child).",
+          "Rate **100–120 per min** with **full recoil**.",
+          "Use the **two-thumb encircling technique**; a lone rescuer uses two fingers.",
+          "**Push hard**: rib fractures are uncommon in children. Rotate compressors every 2 min."
+        ]
+      },
+      {
+        "h": "3. Non-shockable rhythm",
+        "points": [
+          "**Asystole and PEA are the commonest** arrest rhythms.",
+          "Give **adrenaline 10 µg/kg IV/IO** (80 µg) and **repeat every 3–5 min**.",
+          "**High-quality CPR is key**. Use **bag-mask first**; use **IO access if IV fails**.",
+          "Once intubated, ventilate at **10–12 breaths/min**, **avoid hyperventilation**, and use **ETCO₂ and CPR feedback** to judge CPR."
+        ]
+      },
+      {
+        "h": "4. Reversible causes",
+        "points": [
+          "**Hypoxia and hypovolaemia are the commonest** in children.",
+          "Also consider **K⁺ and metabolic disturbance** and **hypothermia**.",
+          "Then **thrombosis, tension pneumothorax, tamponade and toxins**."
+        ]
+      }
+    ],
+    "followup": "How would you use capnography during this resuscitation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4-year-old boy (16 kg) collapses in the recovery room after surgery. The monitor shows ventricular fibrillation. His parents are on the way to the bedside.",
+    "questions": [
+      "How common is VF in children and what are the outcomes of in-hospital arrest?",
+      "Describe your defibrillation strategy including pad choice and placement.",
+      "Which drugs will you give and when?",
+      "How would you manage his airway and access, and how would you handle the parents' wish to be present?"
+    ],
+    "answer": [
+      {
+        "h": "1. Epidemiology and outcomes",
+        "points": [
+          "**VF accounts for only 3.8–19%** of paediatric arrests.",
+          "In-hospital arrest has **ROSC in 77%** and **survival to discharge of 44%**, improved since 2000.",
+          "**High-quality CPR** is the key to these outcomes."
+        ]
+      },
+      {
+        "h": "2. Defibrillation",
+        "points": [
+          "Give **4 J/kg for each shock** (64 J), with **2 min of CPR between** shocks.",
+          "**Charge during compressions** to minimise pauses.",
+          "He is **> 10 kg, so use 8–12 cm pads** (4.5 cm if < 10 kg), placed **antero-laterally**, or antero-posteriorly if the chest is small.",
+          "**AEDs can be used in children**; attenuated pads for ages 1–8 years."
+        ]
+      },
+      {
+        "h": "3. Drugs",
+        "points": [
+          "**After the 3rd shock**: **adrenaline 10 µg/kg** (160 µg) and **amiodarone 5 mg/kg** (80 mg).",
+          "**Repeat amiodarone after the 5th shock**.",
+          "**Lidocaine** is an alternative to amiodarone."
+        ]
+      },
+      {
+        "h": "4. Airway, access and parents",
+        "points": [
+          "Start with **bag-mask ventilation**; **cuffed tubes are acceptable** if he is intubated.",
+          "Use **intraosseous access if IV access fails**.",
+          "Monitor **ETCO₂ and use CPR feedback** to judge the quality of compressions.",
+          "**Accommodate parental presence if requested**."
+        ]
+      }
+    ],
+    "followup": "Why is paediatric resuscitation guidance deliberately kept simple?"
+  }
+]

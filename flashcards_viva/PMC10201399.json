@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are setting up a paediatric preoperative assessment service at your hospital. A 4-year-old boy listed for grommets, a 2-month-old born at 31 weeks for hernia repair, and an 8-year-old autistic girl for dental extractions are referred this week.",
+    "questions": [
+      "How should paediatric preoperative assessment be organised?",
+      "Which of these children need face-to-face assessment, and why?",
+      "What should the history and examination include, and which investigations are needed?",
+      "How can the visit be used for wider health screening?"
+    ],
+    "answer": [
+      {"h": "1. Organisation", "points": [
+        "Follow **APAGBI best practice guidance**: **triage → nurse-led assessment** (virtual or face to face), with **consultant review for complex cases**.",
+        "Assess **at least 2 weeks before admission**; every child needs assessment before the day of surgery.",
+        "A **central contact point cuts URTI cancellations**."
+      ]},
+      {"h": "2. Face-to-face criteria", "points": [
+        "**Ex-preterm < 60 weeks PCA**: the 2-month-old (about 40 weeks PCA) qualifies.",
+        "**Learning difficulty, autism and safeguarding** concerns: the autistic girl qualifies.",
+        "Others: **difficult airway**, poorly controlled chronic illness, **cardiac, renal, liver or metabolic disease, diabetes**, and a **personal or family anaesthetic problem**.",
+        "The boy for grommets, if well, can have a **virtual or nurse-led** assessment."
+      ]},
+      {"h": "3. History, examination and tests", "points": [
+        "History: **birth, immunisations and previous anaesthetics**; **anxiety affects up to 80%**, so plan play therapy and tours early.",
+        "Examination: **height, weight, observations, BP if ≥ 3 years**, **loose teeth**, airway and IV sites, and **auscultate for undiagnosed murmurs**.",
+        "**Well children for minor surgery need no tests**; **FBC + G&S** only for major blood loss or anaemia risk.",
+        "**Coagulation or ECG only after consultant discussion**."
+      ]},
+      {"h": "4. Health screening", "points": [
+        "**About a quarter are overweight or obese**: plot BMI centiles.",
+        "**Dental decay affects 25% of children ≤ 5 years**.",
+        "Address **parental smoking** with **Ask, Advise, Act**; the visit is a **teachable moment for families**."
+      ]}
+    ],
+    "followup": "When would you defer an elective procedure in a child with asthma?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 12-year-old girl with type 1 diabetes on a basal–bolus regimen is listed for elective laparoscopic surgery next week. Her HbA1c is 74 mmol/mol. Her younger brother, aged 6, has sickle cell disease and is listed for an elective tonsillectomy; his Hb is 8.4 g/dl.",
+    "questions": [
+      "How would you plan the girl's diabetes management, and can she proceed?",
+      "How would you prepare the brother with sickle cell disease?",
+      "How would you manage a child with a metabolic disorder or epilepsy?",
+      "What written plans are needed for children on anticoagulants or with cardiac devices?"
+    ],
+    "answer": [
+      {"h": "1. Diabetes", "points": [
+        "Needs **consultant review and an endocrine plan**, and should be **first on the list**.",
+        "**Basal–bolus: continue the basal insulin, halve or omit rapid-acting**; use a **VRII for major surgery** and omit metformin.",
+        "**Postpone if HbA1c > 69 mmol/mol (8.5%)**: her 74 mmol/mol means elective surgery should be postponed."
+      ]},
+      {"h": "2. Sickle cell", "points": [
+        "Sickle cell disease is **not suitable for day case**.",
+        "Aim for **Hb ≥ 10 g/dl**; his is 8.4 g/dl.",
+        "For **high-risk surgery, exchange transfusion to HbS < 30%**.",
+        "**Sickle trait** is usually uneventful."
+      ]},
+      {"h": "3. Metabolic and neurological", "points": [
+        "Metabolic disorders: **first on the list with 10% dextrose**.",
+        "**Epilepsy: continue antiepileptics** and have a **rescue plan**.",
+        "**Neuromuscular disease** carries a **rhabdomyolysis risk under 8 years**; **avoid volatiles and suxamethonium if MH-susceptible** (central core disease).",
+        "Cerebral palsy needs planning for **positioning, access and pain**."
+      ]},
+      {"h": "4. Anticoagulants and devices", "points": [
+        "Provide a **written stop/restart plan**; **continue if bleeding risk is low**; **bridge with heparin if thrombosis risk is high**.",
+        "**ICD: turn off and apply pads**; a **pacing-dependent** child needs **asynchronous** mode.",
+        "**Check MRI compatibility** of devices.",
+        "For cardiac patients, **continue aspirin with shunts**; ACE inhibitors case by case."
+      ]}
+    ],
+    "followup": "Which cardiac lesions carry the highest perioperative risk, and which children should go to a specialist centre?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows a graph of FA/FI against time for nitrous oxide, desflurane, sevoflurane and isoflurane. The N₂O and desflurane curves rise fastest; isoflurane rises slowest.",
+    "questions": [
+      "What does this graph show and why do the curves differ?",
+      "What other factors affect the rate of rise of FA/FI?",
+      "Define MAC and explain what determines potency.",
+      "Which factors alter MAC?"
+    ],
+    "answer": [
+      {"h": "1. FA/FI curves", "points": [
+        "The **speed of rise of FA/FI governs induction speed**.",
+        "A **low blood:gas coefficient → faster rise**: N₂O (0.47) and desflurane (0.42) rise fastest; isoflurane (1.4) slowest; sevoflurane (0.65) in between.",
+        "Blood:gas solubility sets the **speed of onset and offset**."
+      ]},
+      {"h": "2. Other factors", "points": [
+        "**↑ alveolar ventilation → faster** rise.",
+        "**↑ cardiac output → slower**, because more agent is carried away from the alveoli.",
+        "The **concentration effect and second gas effect** (N₂O) speed uptake.",
+        "A **right-to-left shunt slows inhalational induction**, most for insoluble agents.",
+        "The vessel-rich group equilibrates first, then muscle, then fat."
+      ]},
+      {"h": "3. MAC and potency", "points": [
+        "**MAC is the alveolar concentration that stops movement to a surgical incision in 50% of patients**, measured at 1 atm at steady state (the ED50).",
+        "MAC values are **roughly additive**.",
+        "MAC is about not moving, not awareness: **MAC-awake ≈ 0.3–0.5 MAC**; MAC-BAR ≈ 1.5–2 MAC.",
+        "**Meyer–Overton**: potency correlates with **oil:gas solubility**."
+      ]},
+      {"h": "4. Factors altering MAC", "points": [
+        "**↓ MAC**: age (≈ 6% per decade over 40), hypothermia, pregnancy, opioids, α₂-agonists, acute alcohol.",
+        "**↑ MAC**: infants (peak at about 6 months), hyperthermia, chronic alcohol, sympathomimetics.",
+        "**Unaffected**: sex, duration, thyroid status, K⁺."
+      ]}
+    ],
+    "followup": "Why does a right-to-left shunt slow induction more with an insoluble agent?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old needs an inhalational induction, an obese adult is having a long laparoscopic case, and a third patient has a pneumothorax and is due for bowel obstruction surgery. You must choose the agent for each.",
+    "questions": [
+      "Which agent would you use for the child's induction and why?",
+      "What are the advantages and drawbacks of desflurane for the obese patient?",
+      "Why avoid nitrous oxide in the third patient, and what are its other problems?",
+      "What effects do all the volatile agents share?"
+    ],
+    "answer": [
+      {"h": "1. Sevoflurane", "points": [
+        "**Non-irritant**, so it is the agent of choice for inhalational induction; B:G 0.65, MAC ≈ 2.0%.",
+        "About **3.5% is metabolised to fluoride ions**.",
+        "Forms **compound A** with dry soda lime (renal toxicity in rats)."
+      ]},
+      {"h": "2. Desflurane", "points": [
+        "B:G 0.42, MAC ≈ 6%: **fastest offset**, so useful in obesity and long cases.",
+        "**Pungent**: coughing and laryngospasm, and ↑ HR at high concentrations.",
+        "**SVP 88 kPa (boils at 23 °C)**, so it needs a heated, pressurised **Tec 6** vaporiser.",
+        "**High global warming potential**, far higher than sevoflurane; CO with dry absorbent."
+      ]},
+      {"h": "3. Nitrous oxide", "points": [
+        "It is **35× more soluble than N₂**, so it enters air spaces faster than nitrogen leaves and **expands them**: avoid with pneumothorax, bowel obstruction, middle-ear surgery.",
+        "MAC ≈ 104%, so it **cannot be used alone**; it is an analgesic and NMDA antagonist.",
+        "Causes **diffusion hypoxia** at emergence and PONV.",
+        "**Oxidises vitamin B12**, inhibiting methionine synthase."
+      ]},
+      {"h": "4. Shared effects", "points": [
+        "Dose-dependent **↓ SVR and ↓ BP**; ↑ RR, ↓ tidal volume.",
+        "Bronchodilation; **↓ hypoxic pulmonary vasoconstriction**.",
+        "↑ CBF, ↓ CMRO₂ (vasodilate > 1 MAC); uterine relaxation; potentiate NMBAs.",
+        "**All volatiles trigger malignant hyperthermia** (not N₂O)."
+      ]}
+    ],
+    "followup": "What is 'coronary steal' and which agent is it associated with?"
+  }
+]

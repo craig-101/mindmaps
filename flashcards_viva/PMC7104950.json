@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old boy presents with a few hours of high fever. He is sitting forward in a 'sniffing' position, drooling, with inspiratory stridor, and looks toxic. He is not coughing. His immunisation history is uncertain.",
+    "questions": [
+      "What is your differential diagnosis and how does the history help?",
+      "What is the most likely diagnosis and why?",
+      "How will you manage him before theatre?",
+      "How would you induce anaesthesia and what are the arguments for each technique?"
+    ],
+    "answer": [
+      {"h": "1. Differential diagnosis", "points": [
+        "Approach with **APLS ABCDE**. **Stridor suggests laryngeal** obstruction, whereas **stertor suggests supraglottic** obstruction.",
+        "**Sudden onset** points to a foreign body, anaphylaxis or trauma; **infection gives a longer course with fever**.",
+        "Upper airway differentials include uvulitis, epiglottitis, croup and abscess (versus foreign body and anaphylaxis); lower airway causes include tracheitis and bronchiolitis (versus asthma).",
+        "Examine gently: respiratory rate, recession, accessory muscle use, cough character, drooling, ability to swallow and posture."
+      ]},
+      {"h": "2. Epiglottitis", "points": [
+        "Epiglottitis is caused by **Hib**, now rare with vaccination, so uncertain immunisation history matters.",
+        "It has a **rapid onset with drooling, stridor, a sniffing posture, toxicity and no cough**, exactly as here.",
+        "Croup, by contrast, has a coryzal prodrome and a **barking cough**."
+      ]},
+      {"h": "3. Before theatre", "points": [
+        "**Do not upset the child** and **delay cannulation**, because distress can precipitate complete obstruction.",
+        "**Senior anaesthetist and ENT (ready for tracheostomy)** must be present.",
+        "**Imaging and cultures only once the airway is safe**.",
+        "**Secure the airway first, then antibiotics and cultures**.",
+        "**Heliox**, being low density, gives less turbulent flow and can bridge while definitive care is arranged."
+      ]},
+      {"h": "4. Induction", "points": [
+        "Inhalational: **spontaneous ventilation is preserved**, obstruction lightens anaesthesia (a safety feature), no IV is needed first, and it bronchodilates.",
+        "Intravenous: **rapid control of reflexes**, familiar to non-specialists, and **depth is independent of airway patency**.",
+        "There is **no consensus**: choose by context and skills."
+      ]}
+    ],
+    "followup": "Why does airway obstruction during an inhalational induction tend to lighten anaesthesia, and why is that considered protective?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 18-month-old girl has had 2 days of coryza followed by a barking cough, hoarseness and stridor at rest. A week later, a 6-year-old on the same ward develops a rapidly progressive stridor with fever and looks toxic despite treatment for croup.",
+    "questions": [
+      "Describe croup: cause, age group and assessment of severity.",
+      "How is croup treated?",
+      "What is the likely diagnosis in the 6-year-old and how is it managed?",
+      "Describe the features and management of retropharyngeal and peritonsillar abscess."
+    ],
+    "answer": [
+      {"h": "1. Croup", "points": [
+        "Croup is **viral laryngotracheitis**, mainly **parainfluenza 1–3** (also RSV and adenovirus).",
+        "Typical age **6 months to 3 years**: coryza, then barking cough, hoarseness and stridor.",
+        "**Stridor at rest indicates severe** croup, as in this 18-month-old."
+      ]},
+      {"h": "2. Treatment of croup", "points": [
+        "**Dexamethasone 0.15 mg/kg** or **nebulised budesonide 2 mg**.",
+        "**Nebulised adrenaline** gives only a **transient (~2 h) benefit**, so it buys time but needs observation.",
+        "If intubation is required, use a **smaller tube**."
+      ]},
+      {"h": "3. Bacterial tracheitis", "points": [
+        "A toxic child with **rapidly progressive stridor, cough and fever** suggests bacterial tracheitis, most commonly **S. aureus**.",
+        "**Most need intubation and ICU**.",
+        "**Endoscopy** is both diagnostic and allows removal of pseudomembranes.",
+        "Antibiotics: **co-amoxiclav 30 mg/kg or ceftriaxone**."
+      ]},
+      {"h": "4. Deep neck abscesses", "points": [
+        "Polymicrobial: **Group A Strep, S. aureus and anaerobes**.",
+        "Peritonsillar: **unilateral sore throat, trismus and uvular deviation**.",
+        "Retropharyngeal: neck swelling, torticollis and dysphagia, after URTI or trauma.",
+        "CT may help but **not in a distressed child**; treatment is drainage plus antibiotics covering Gram-positives and anaerobes.",
+        "Anatomy is **distorted, so ENT should be present** for the airway."
+      ]}
+    ],
+    "followup": "What is the physical basis for heliox improving flow through a narrowed airway?"
+  }
+]

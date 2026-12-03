@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45 kg, 78-year-old woman is on the ward after a laparotomy. She has asthma that worsened previously with aspirin, takes ramipril, and is oliguric. The surgical team ask you to write up regular paracetamol and ibuprofen.",
+    "questions": [
+      "What dose of paracetamol would you prescribe and why?",
+      "How do NSAIDs work, and what are the roles of COX-1 and COX-2?",
+      "Why are NSAIDs a concern in this patient?",
+      "What other non-opioid options would you consider to build a multimodal regimen?"
+    ],
+    "answer": [
+      {"h": "1. Paracetamol", "points": [
+        "Paracetamol acts by **central COX inhibition** and **serotonergic and cannabinoid** mechanisms.",
+        "The usual dose is **1 g 6-hourly**, but this is **reduced if < 50 kg** or with hepatic risk: **15 mg/kg** gives about 675 mg for her.",
+        "In overdose, **NAPQI depletes glutathione**, causing **zone 3 hepatic necrosis**; treatment is **acetylcysteine**."
+      ]},
+      {"h": "2. NSAID mechanism", "points": [
+        "NSAIDs **inhibit cyclo-oxygenase**, reducing **prostaglandins and thromboxane**.",
+        "**COX-1** is **constitutive**, in **gastric mucosa, platelets and kidney**.",
+        "**COX-2** is **inducible** with inflammation; **coxibs** (parecoxib, celecoxib) are selective for it.",
+        "COX-1 inhibition therefore explains the **gastric, renal and platelet** side effects."
+      ]},
+      {"h": "3. Concerns here", "points": [
+        "**Bronchospasm in aspirin-sensitive asthma**.",
+        "**Renal impairment** through **afferent vasoconstriction**, **worse with hypovolaemia and ACE inhibitors**: she is oliguric and takes ramipril.",
+        "**GI ulceration and bleeding**, and **platelet dysfunction** (irreversible with aspirin).",
+        "Coxibs avoid some COX-1 effects but **increase cardiovascular thrombotic risk**."
+      ]},
+      {"h": "4. Multimodal options", "points": [
+        "**Ketamine** (NMDA antagonist) is **opioid-sparing** and **reduces hyperalgesia**: low-dose infusion **0.1–0.3 mg/kg/h**.",
+        "**IV lidocaine** for bowel surgery analgesia; **dexamethasone** is anti-inflammatory and prolongs blocks.",
+        "**Magnesium** and **nitrous oxide** also act by NMDA antagonism.",
+        "**Combining classes reduces opioid dose and side effects**."
+      ]}
+    ],
+    "followup": "Which mechanism makes NSAIDs harmful to the kidney in a hypovolaemic patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old with chronic post-surgical neuropathic pain takes pregabalin and has been started on clonidine for sedation in critical care. The examiner asks about adjuvant analgesics.",
+    "questions": [
+      "How do gabapentinoids work and what is their main safety concern?",
+      "Describe the effects of α₂-agonists and compare clonidine with dexmedetomidine.",
+      "What happens if clonidine is stopped abruptly?",
+      "How does the WHO analgesic ladder fit with multimodal analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Gabapentinoids", "points": [
+        "**Gabapentin and pregabalin** bind the **α₂δ subunit of Ca²⁺ channels**.",
+        "They are used for **neuropathic pain** and target **central sensitisation**.",
+        "They add **sedation and respiratory depression** when combined with **opioids**."
+      ]},
+      {"h": "2. α₂-agonists", "points": [
+        "**Clonidine and dexmedetomidine** provide **analgesia, sedation and sympatholysis**.",
+        "Side effects are **bradycardia and hypotension**.",
+        "**Dexmedetomidine is more α₂-selective than clonidine**."
+      ]},
+      {"h": "3. Stopping clonidine", "points": [
+        "Stopping clonidine causes **rebound hypertension**.",
+        "It should therefore not be stopped abruptly."
+      ]},
+      {"h": "4. Frameworks", "points": [
+        "**Multimodal analgesia** combines classes to **reduce opioid dose and side effects**.",
+        "The **WHO analgesic ladder** is used for **cancer pain**."
+      ]}
+    ],
+    "followup": "Which non-opioid drugs act at the NMDA receptor?"
+  }
+]

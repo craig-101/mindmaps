@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman has a total thyroidectomy. In recovery, after extubation, she develops inspiratory stridor and increasing respiratory distress. Her voice before surgery was normal.",
+    "questions": [
+      "Describe the nerve supply of the larynx.",
+      "Which intrinsic laryngeal muscle is most relevant here and why?",
+      "Explain the difference between unilateral and bilateral recurrent laryngeal nerve injury.",
+      "If you cannot oxygenate her, describe the anatomy of front-of-neck access."
+    ],
+    "answer": [
+      {"h": "1. Laryngeal innervation", "points": [
+        "Both nerves come from the **vagus (X)**.",
+        "The **superior laryngeal nerve** has an internal branch (sensation **above the cords**) and an external branch supplying **cricothyroid**.",
+        "The **recurrent laryngeal nerve** supplies **all other intrinsic muscles** and sensation **below the cords**.",
+        "So the recurrent laryngeal nerve supplies all intrinsic muscles except cricothyroid."
+      ]},
+      {"h": "2. Posterior cricoarytenoid", "points": [
+        "The **posterior cricoarytenoid is the only abductor** of the vocal cords.",
+        "Lateral cricoarytenoid and the interarytenoids adduct; cricothyroid tenses the cords; thyroarytenoid (vocalis) relaxes them.",
+        "Because the only abductor is supplied by the recurrent laryngeal nerve, losing that nerve removes the ability to **open the glottis**."
+      ]},
+      {"h": "3. Unilateral vs bilateral injury", "points": [
+        "**Unilateral** recurrent laryngeal nerve injury causes **hoarseness**: one cord cannot move but the other keeps an airway.",
+        "**Bilateral** injury causes **stridor and airway obstruction**, because neither cord can be abducted.",
+        "Her stridor and distress after a total thyroidectomy therefore suggest **bilateral** injury, which is an airway emergency."
+      ]},
+      {"h": "4. Front of neck", "points": [
+        "The **cricothyroid membrane** lies between the thyroid and cricoid cartilages.",
+        "The adult larynx sits at C3–C6; the **cricoid is the only complete cartilage ring**.",
+        "The recommended technique for a CICO situation is **scalpel–bougie–tube**.",
+        "In a known difficult airway, **identify the cricothyroid membrane before induction**."
+      ]}
+    ],
+    "followup": "Which nerve would be injured if she could breathe normally but had a weak voice that could not reach high notes, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to place a double-lumen tube for a right-sided thoracotomy and the examiner wants to know about the lower airway. A chest radiograph and bronchoscopy picture of the carina are shown.",
+    "questions": [
+      "Describe the anatomy of the trachea.",
+      "How do the right and left main bronchi differ, and what does this mean clinically?",
+      "Why are right-sided double-lumen tubes more difficult to position?",
+      "Describe the airway generations and where gas exchange begins."
+    ],
+    "answer": [
+      {"h": "1. Trachea", "points": [
+        "Runs from **C6 to the carina at T4/5** (the level of the sternal angle) and is about **10–15 cm long**.",
+        "It has **16–20 C-shaped cartilages** with the **trachealis muscle** posteriorly.",
+        "Blood supply is from the **inferior thyroid and bronchial arteries**."
+      ]},
+      {"h": "2. Main bronchi", "points": [
+        "The **right main bronchus is shorter, wider and more vertical** (about 25° from the vertical).",
+        "The **left main bronchus is about 5 cm long** and leaves at about 45°.",
+        "Because the right is more vertical and wider, a tube advanced too far or an aspirated object more easily enters the **right side**.",
+        "There are **10 bronchopulmonary segments on the right** and **8–10 on the left**."
+      ]},
+      {"h": "3. Right-sided DLTs", "points": [
+        "The **right upper lobe bronchus arises only about 2.5 cm from the carina**.",
+        "A right-sided bronchial cuff can easily occlude it, so **right-sided DLTs need a slot** (side hole) for the right upper lobe.",
+        "The long left main bronchus (about 5 cm) gives far more margin, which is why left-sided tubes are easier to place."
+      ]},
+      {"h": "4. Airway generations", "points": [
+        "There are **23 generations**: **conducting airways (0–16)** then **respiratory zone (17–23)**.",
+        "**Cartilage is lost at the bronchioles**.",
+        "**Gas exchange begins at the respiratory bronchioles**; the conducting zone forms the anatomical dead space."
+      ]}
+    ],
+    "followup": "How does the paediatric airway differ from the adult, and where is its narrowest point traditionally said to be?"
+  }
+]

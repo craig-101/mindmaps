@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-day-old term neonate (3.2 kg) with hypoplastic left heart syndrome is on a prostaglandin E1 infusion awaiting stage 1 palliation. He needs a general anaesthetic for a CT scan. SpO₂ is 85% in air.",
+    "questions": [
+      "Describe the physiology of the unpalliated single ventricle.",
+      "What determines Qp:Qs and what is the optimal balance?",
+      "How will your anaesthetic alter this balance?",
+      "What are the particular vulnerabilities of the neonatal myocardium in HLHS?"
+    ],
+    "answer": [
+      {"h": "1. Physiology", "points": [
+        "**One ventricle feeds both circulations**; HLHS is the commonest single ventricle defect (25%).",
+        "Two shunts are needed: an **atrial shunt for complete mixing** (a restrictive septum, ~6%, needs urgent septostomy) and the **duct linking the parallel circulations**.",
+        "**Prostaglandin E1 keeps the duct open**."
+      ]},
+      {"h": "2. Qp:Qs", "points": [
+        "The balance is **set by relative PVR and SVR**.",
+        "**Low PVR/high SVR** causes pulmonary **overcirculation and poor systemic perfusion**.",
+        "**High PVR/low SVR** causes **cyanosis**.",
+        "**Oxygen delivery is maximal at Qp:Qs just under 1**."
+      ]},
+      {"h": "3. Effect of anaesthesia", "points": [
+        "**Intubation, oxygen and positive pressure ventilation drop PVR sharply**, stealing flow from the systemic circulation, so **avoid high FiO₂ and hyperventilation**.",
+        "**Acidosis raises PVR**.",
+        "**Propofol and volatiles lower SVR and contractility**; **ketamine raises SVR**; milrinone lowers both."
+      ]},
+      {"h": "4. Neonatal myocardium", "points": [
+        "**Little preload reserve** and **poor afterload tolerance**.",
+        "Prone to **vagal bradycardia**, so watch for sudden bradycardia.",
+        "**Hypocalcaemia is poorly tolerated**.",
+        "In HLHS **coronary flow comes via the duct**, so there is an ischaemia risk."
+      ]}
+    ],
+    "followup": "Why does oxygen delivery peak at a Qp:Qs slightly below 1 rather than at higher pulmonary flow?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4-year-old girl who has completed the Fontan pathway for tricuspid atresia presents for dental extractions after a day of vomiting.",
+    "questions": [
+      "Describe the stages of single ventricle palliation.",
+      "What are the anaesthetic goals after a Glenn?",
+      "Explain Fontan physiology and why her vomiting matters.",
+      "What is the long-term outlook for these children?"
+    ],
+    "answer": [
+      {"h": "1. Stages", "points": [
+        "**Stage 1** aims for complete mixing, controlled pulmonary flow and unobstructed systemic outflow: the **Norwood** (DKS neo-aorta, arch reconstruction, septectomy, duct ligated, plus a **BT shunt** with diastolic run-off or a **Sano RV–PA shunt** with better diastolic pressure). Interstage mortality is about 12%.",
+        "**Hybrid stage 1**: duct stent, bilateral PA bands off bypass, septostomy if needed, used for **<2.5 kg or premature** babies.",
+        "**Stage 2 (Glenn)** at 3–6 months: SVC to right PA; the shunt is taken down and the ventricle unloaded.",
+        "**Stage 3 (Fontan)** at 2–5 years: IVC to PA via lateral tunnel or extracardiac conduit, putting the **circulations finally in series**."
+      ]},
+      {"h": "2. Glenn", "points": [
+        "Keep Glenn patients **slightly hypercapnic**, because mild hypercapnia **increases cerebral and hence pulmonary blood flow** (SVC return supplies the lungs).",
+        "Cyanosis increases as the child grows because the **SVC share of venous return falls**."
+      ]},
+      {"h": "3. Fontan", "points": [
+        "**Pulmonary blood flow depends on venous filling** with no subpulmonary pump, so the child is **very sensitive to hypovolaemia**.",
+        "There are **three resistances in series**.",
+        "**Never let a Fontan patient become hypovolaemic**: her vomiting needs correcting before anaesthesia.",
+        "A **fenestration supports output** and is later closed; collaterals may be coiled to adjust saturations."
+      ]},
+      {"h": "4. Outcomes", "points": [
+        "About **31 per 100,000** live births have a single ventricle defect; prenatal detection is 50–60%.",
+        "HLHS transplant-free survival at 6 years is about 60%; about **70% completing the pathway survive to 20 years**.",
+        "**40% need non-cardiac surgery by age 5**."
+      ]}
+    ],
+    "followup": "Without a subpulmonary ventricle, what drives blood through the lungs in a Fontan circulation, and what does that mean for fluid management?"
+  }
+]

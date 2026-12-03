@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a size E oxygen cylinder and a size E nitrous oxide cylinder, both attached to an anaesthetic machine. The O₂ gauge reads 68 bar and the N₂O gauge reads 44 bar.",
+    "questions": [
+      "Why is oxygen stored as a gas but nitrous oxide as a liquid?",
+      "How full is each cylinder, and how do you know?",
+      "What is the filling ratio and why is it lower in the tropics?",
+      "What safety features prevent misconnection and fire?"
+    ],
+    "answer": [
+      {"h": "1. Critical temperature", "points": [
+        "Above its **critical temperature** a gas **cannot be liquefied however great the pressure**.",
+        "**O₂ has a critical temperature of −118 °C**, so at room temperature it is a **gas in the cylinder**.",
+        "**N₂O's critical temperature is 36.5 °C**, so at room temperature it exists as **liquid plus vapour**.",
+        "A **vapour** is a substance below its critical temperature."
+      ]},
+      {"h": "2. Contents", "points": [
+        "A full O₂ cylinder is **≈ 137 bar** and the **gauge falls with contents** (Boyle's law: PV constant at constant T), so 68 bar is about half full.",
+        "The N₂O gauge shows **≈ 44 bar at room temperature**, which is its **SVP**.",
+        "SVP **depends only on temperature**, so the gauge stays at 44 bar until all the liquid has gone: **N₂O contents are measured by weight**."
+      ]},
+      {"h": "3. Filling ratio", "points": [
+        "Filling ratio = **mass of gas / mass of water the cylinder could hold**.",
+        "For N₂O it is **0.75 in temperate** climates and **0.67 in the tropics**.",
+        "The lower ratio in hot climates leaves more room in the cylinder, since pressure rises with temperature (Gay-Lussac: P/T constant)."
+      ]},
+      {"h": "4. Safety", "points": [
+        "Cylinders are made of **molybdenum steel or aluminium** and **tested hydraulically**.",
+        "**Colour coding** on the shoulder: **white O₂, blue N₂O, blue/white Entonox**.",
+        "The **pin index system** prevents the wrong cylinder being connected.",
+        "**Rapid compression heats gas** (adiabatic change), so **oil and grease on valves are a fire risk**: never use grease on cylinder valves."
+      ]}
+    ],
+    "followup": "Why do N₂O and CO₂ cylinder valves ice up during high flows?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On a winter morning a paramedic brings an Entonox cylinder that has been stored outside at −10 °C. Meanwhile the hospital estates team ask you to explain how oxygen reaches your theatre, since a pipeline alarm sounded earlier.",
+    "questions": [
+      "What happens to Entonox in the cold, and what would you do?",
+      "Describe the vacuum-insulated evaporator.",
+      "How is oxygen distributed through pipelines and what safety features exist?",
+      "How does an oxygen concentrator work?"
+    ],
+    "answer": [
+      {"h": "1. Entonox", "points": [
+        "Entonox has a **pseudo-critical temperature of ≈ −5.5 °C**: below this it **separates**.",
+        "Before use, **invert and warm** the cylinder to re-mix it."
+      ]},
+      {"h": "2. Vacuum-insulated evaporator", "points": [
+        "The VIE holds **liquid O₂ at ≈ −160 °C and ≈ 10 bar**, below its critical temperature.",
+        "**Heat leak** into the vessel evaporates the liquid; a **superheater warms the gas** before it enters the pipeline.",
+        "There is a **back-up cylinder manifold** if the supply fails."
+      ]},
+      {"h": "3. Pipelines", "points": [
+        "Pipeline pressure is **≈ 4 bar**; air for surgical tools is **7 bar**.",
+        "**Schrader valves** at the wall use **non-interchangeable connectors**.",
+        "**Colour-coded hoses** with **NIST connectors** attach to the machine, so a hose cannot be connected to the wrong gas."
+      ]},
+      {"h": "4. Oxygen concentrators", "points": [
+        "A **zeolite molecular sieve adsorbs N₂** by **pressure swing**.",
+        "They produce **up to ≈ 95% O₂**.",
+        "**Argon is concentrated** along with the oxygen."
+      ]}
+    ],
+    "followup": "State Dalton's law and the ideal gas equation, and how much volume one mole of gas occupies at STP."
+  }
+]

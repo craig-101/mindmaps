@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 9-month-old girl (7.5 kg) with Pierre Robin sequence and an isolated cleft palate is listed for palate repair. She has a chronic runny nose and snores. Her weight has been tracking along the 9th centile.",
+    "questions": [
+      "What syndromes are associated with clefts and what do they mean for the anaesthetist?",
+      "What is your preoperative assessment, and would you proceed given the rhinorrhoea?",
+      "What is her risk of difficult intubation and how would you manage it?",
+      "How would you secure and protect the tube during surgery?"
+    ],
+    "answer": [
+      {"h": "1. Syndromes", "points": [
+        "Clefts are the **commonest craniofacial anomaly (~1 in 700 UK births)**; 61% are isolated and non-syndromic.",
+        "**Pierre Robin**: micrognathia and glossoptosis, which **gets easier with age**; Treacher Collins and Goldenhar **get harder with age**.",
+        "**22q11 deletion**: cardiac disease and immune deficiency. Van der Woude (commonest syndrome), Stickler and trisomy 21 are also associated."
+      ]},
+      {"h": "2. Assessment", "points": [
+        "Palate is repaired at **6–12 months** (lip at 6 weeks–6 months).",
+        "Look for **CHD (15%)**, URTI, **OSA**, renal anomalies and malnutrition; **delay if not growing well**.",
+        "**Chronic rhinorrhoea from feed reflux is not a URTI**, so it is not by itself a reason to cancel.",
+        "Her snoring suggests OSA, which brings **obstruction risk and opioid sensitivity**."
+      ]},
+      {"h": "3. Difficult airway", "points": [
+        "Difficult laryngoscopy occurs in **7.4%**, failed intubation 1% in ASA 1; risk is **10% in CL ± P but 23% in CP with Pierre Robin**; other risks are age <6 months, bilateral cleft and retrognathia.",
+        "**Keep spontaneous ventilation** and get deep before laryngoscopy.",
+        "If the **blade slips into a wide cleft**, pack it with gauze or use a straight blade with a lateral approach.",
+        "Adjuncts: **bougie, BURP, videolaryngoscope**; SAD as rescue or conduit, fibreoptic, and tracheostomy rarely."
+      ]},
+      {"h": "4. Tube and shared airway", "points": [
+        "A **south-facing oral RAE** fixed in the **midline below the lower lip** so the mouth gag doesn't kink it; check for an endobronchial tip, and a cuffed tube may avoid a throat pack.",
+        "Shared airway risks (**BADD**): blood, access, debris, dislodgement.",
+        "**Neck extension and the Dingman gag move the tube**, and a throat pack can cause extubation, so **recheck the tube after every move**."
+      ]}
+    ],
+    "followup": "Why does airway difficulty in Pierre Robin sequence tend to improve with age, whereas in Treacher Collins it worsens?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4-month-old boy (6 kg) has just had a bilateral cleft lip repair. In recovery he is obstructing intermittently and desaturating.",
+    "questions": [
+      "What analgesic strategy would you have used?",
+      "How should emergence be managed?",
+      "Why is he obstructing, and how would you manage it?",
+      "How long is he at risk?"
+    ],
+    "answer": [
+      {"h": "1. Analgesia", "points": [
+        "Multimodal: **paracetamol, NSAID, fentanyl 1–2 µg/kg, ketamine**.",
+        "**Morphine 20–100 µg/kg titrated carefully**, as postoperative respiratory events can be devastating; dexamethasone and dexmedetomidine as adjuncts.",
+        "**Infraorbital nerve block** for lip surgery (palatine or suprazygomatic for palate)."
+      ]},
+      {"h": "2. Emergence", "points": [
+        "**Inspect and suction under direct vision** to remove blood and debris.",
+        "**Avoid coughing and straining**, which threaten the repair.",
+        "Nasal airway or stents, and a tongue suture in selected cases; **arm restraints protect the repair**."
+      ]},
+      {"h": "3. Obstruction", "points": [
+        "**Infants are obligate nasal breathers**, and the repair alters the nasal and oral airway.",
+        "Position **lateral or prone**, jaw thrust, **CPAP**.",
+        "An **NPA (nostril agreed with the surgeon)** is preferred over an OPA, which could damage the repair.",
+        "**Reintubation is harder**: if there is time, return to theatre."
+      ]},
+      {"h": "4. Duration", "points": [
+        "Risk of obstruction persists **up to 48 h**.",
+        "Palate repairs need close monitoring for **12–24 h**."
+      ]}
+    ],
+    "followup": "Why is a nasopharyngeal airway preferred to an oropharyngeal airway after cleft surgery?"
+  }
+]

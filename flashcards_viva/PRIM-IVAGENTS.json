@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man is brought to the emergency department after a road traffic collision with a closed femoral fracture and abdominal injuries. His HR is 130 bpm and BP 85/50 mmHg. He needs a rapid sequence induction for laparotomy, and he has mild wheeze from asthma.",
+    "questions": [
+      "Which induction agent would you choose, and why?",
+      "Describe the pharmacology of ketamine.",
+      "What are the advantages and disadvantages of etomidate here?",
+      "Why would you be cautious with propofol, and how would you adjust any dose?"
+    ],
+    "answer": [
+      {"h": "1. Choice of agent", "points": [
+        "The agents with the **lowest BP drop are ketamine and etomidate**; **etomidate is the most cardiovascularly stable**.",
+        "**Ketamine is sympathomimetic** and a **bronchodilator**, which suits a shocked asthmatic.",
+        "Whatever agent is chosen, **reduce induction doses in shocked patients**."
+      ]},
+      {"h": "2. Ketamine", "points": [
+        "A **phencyclidine derivative**, available as a **racemic mixture or the S(+) isomer**.",
+        "An **NMDA antagonist** producing **dissociative anaesthesia and analgesia**: it is the **only analgesic** induction agent.",
+        "Dose **1–2 mg/kg IV** or **5–10 mg/kg IM**.",
+        "It **increases HR, BP and CO**, but is a **direct myocardial depressant if catecholamines are depleted**, which may apply after prolonged shock.",
+        "Airway reflexes are **partly preserved**; drawbacks are **emergence phenomena, salivation** and the **ICP debate**."
+      ]},
+      {"h": "3. Etomidate", "points": [
+        "An **imidazole ester** acting at **GABA-A**; dose **0.3 mg/kg**.",
+        "The **most cardiovascularly stable** agent.",
+        "It causes **adrenocortical suppression** by inhibiting **11β-hydroxylase**.",
+        "It also causes **myoclonus, PONV and pain on injection**."
+      ]},
+      {"h": "4. Propofol", "points": [
+        "**Propofol causes the largest fall in BP**: it **reduces SVR** with **little reflex tachycardia**.",
+        "The usual dose is **1.5–2.5 mg/kg**, but this must be **reduced in the elderly, shocked or septic** patient."
+      ]}
+    ],
+    "followup": "Why might ketamine cause hypotension in a patient who has been shocked for a long time?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to compare propofol and thiopental, and then describes a patient in whom thiopental was accidentally injected into the brachial artery.",
+    "questions": [
+      "Describe the physicochemical properties and formulation of propofol and thiopental.",
+      "How do they act and what are their doses?",
+      "How is the effect of each terminated?",
+      "What happens with intra-arterial thiopental, and in whom are thiopental and etomidate contraindicated?",
+      "What are the properties of an ideal induction agent?"
+    ],
+    "answer": [
+      {"h": "1. Formulation", "points": [
+        "**Propofol** is **2,6-diisopropylphenol** in a **1% lipid emulsion** (soya oil, egg lecithin).",
+        "**Thiopental** is a **thiobarbiturate**; its solution has a **pH ≈ 10.5** (with sodium carbonate) and a **pKa of 7.6**."
+      ]},
+      {"h": "2. Action and dose", "points": [
+        "Both act by **GABA-A potentiation**.",
+        "Propofol **1.5–2.5 mg/kg**; thiopental **3–5 mg/kg**, with **rapid onset in one arm–brain time**.",
+        "Thiopental is an **anticonvulsant** and **reduces CMRO₂ and ICP**; propofol is **antiemetic** with a pleasant recovery and is used for TIVA."
+      ]},
+      {"h": "3. Offset", "points": [
+        "**Thiopental offset is by redistribution**, and its elimination becomes **zero-order at high dose**.",
+        "**Propofol has the fastest offset**: it has a **large Vd** and a **high clearance that exceeds liver blood flow**, implying **extrahepatic** metabolism."
+      ]},
+      {"h": "4. Hazards", "points": [
+        "**Intra-arterial thiopental** causes **crystal formation and ischaemia**.",
+        "**Thiopental and etomidate are unsafe in porphyria**.",
+        "Propofol causes **pain on injection**, and **propofol infusion syndrome** with high dose, long infusion: **acidosis, rhabdomyolysis and cardiac failure**."
+      ]},
+      {"h": "5. Ideal agent", "points": [
+        "**Water-soluble and stable**, with **rapid onset and offset**.",
+        "**No cardiorespiratory depression, no pain on injection, no allergy**.",
+        "**Analgesic and antiemetic**, and **cheap**."
+      ]}
+    ],
+    "followup": "Why does thiopental's offset become prolonged after large or repeated doses?"
+  }
+]

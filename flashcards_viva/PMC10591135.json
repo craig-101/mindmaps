@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 13-year-old boy with Duchenne muscular dystrophy is listed for spinal fusion for scoliosis. His lung function report shows a sitting FVC that falls by 25% when supine and a peak cough flow of 230 L/min.",
+    "questions": [
+      "How should paediatric lung function results be interpreted in general?",
+      "What do his sitting and supine results tell you?",
+      "What does his peak cough flow mean for postoperative care?",
+      "What other tests quantify respiratory muscle weakness?"
+    ],
+    "answer": [
+      {"h": "1. General principles", "points": [
+        "Use **age-appropriate reference values**: abnormal is **below the 5th centile (LLN) or above the 95th (ULN)**.",
+        "**Percentage predicted alone is discouraged**.",
+        "Take care in **adolescence**, as the trunk grows after the legs; **interpret serial adolescent results in absolute terms**.",
+        "Testing needs a child-friendly lab, trained staff and animations."
+      ]},
+      {"h": "2. Sitting versus supine", "points": [
+        "A **VC fall of ≥20% from sitting to supine indicates diaphragm weakness**.",
+        "His 25% fall therefore indicates significant diaphragmatic weakness.",
+        "Restriction affects **volume** rather than flow on spirometry."
+      ]},
+      {"h": "3. Peak cough flow", "points": [
+        "**PCF <270 L/min (over 12 years) indicates a weak cough**.",
+        "**Low PCF predicts the need for support after extubation**.",
+        "So **plan cough assist after extubation**."
+      ]},
+      {"h": "4. Other tests", "points": [
+        "**MIP, MEP and SNIP** quantify muscle weakness.",
+        "**MEP tracks cough strength**.",
+        "Multiple breath washout is also **abnormal in DMD and SMA**."
+      ]}
+    ],
+    "followup": "How would plethysmography distinguish a restrictive pattern from gas trapping?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 8-year-old with cystic fibrosis has normal spirometry, but her respiratory team say her lung clearance index has risen by 1.5 units since last year. She also has a raised FeNO and is listed for a general anaesthetic for a dental procedure.",
+    "questions": [
+      "Describe spirometry and reversibility testing in children.",
+      "What is multiple breath washout and what does her result mean?",
+      "What does plethysmography add, and what pattern would you expect in CF?",
+      "How do you interpret FeNO and DLCO?"
+    ],
+    "answer": [
+      {"h": "1. Spirometry", "points": [
+        "Possible **from age 4–5 years**, with three acceptable blows; in preschool children use FEV0.75 or FEV0.5.",
+        "**Obstruction affects flow; restriction affects volume**.",
+        "FEV₁/FVC is 90–95% at 5–6 years, so there is **no fixed cut-off**; **MMEF scooping** indicates small airway obstruction.",
+        "Reversibility: **FEV₁ rise ≥10% and/or ≥200 ml after SABA**; absent in well-controlled asthma and possibly in severe inflammation."
+      ]},
+      {"h": "2. Multiple breath washout", "points": [
+        "Tidal breathing washes out **N₂ or SF₆**.",
+        "**Lung clearance index = number of FRC turnovers to reach 1/40** of the starting concentration.",
+        "It **detects early CF and PCD before spirometry** and is more sensitive than FEV₁ in CF.",
+        "A **rise of 1 unit means deterioration**, so her 1.5-unit rise is significant despite normal spirometry."
+      ]},
+      {"h": "3. Plethysmography", "points": [
+        "Uses **Boyle's law** to measure static volumes.",
+        "Restriction: **VC and TLC below LLN**; gas trapping: **RV above ULN** (asthma).",
+        "**Hyperinflation: TLC above ULN**, as in CF and BPD.",
+        "There are **few reference data under 6 years**."
+      ]},
+      {"h": "4. FeNO and DLCO", "points": [
+        "FeNO marks **eosinophilic inflammation**: <20 ppb excludes, >35 suggests steroid response; NICE uses >40 as diagnostic in 5–16 years.",
+        "**False rises** occur with rhinitis, viruses and nitrate-rich food.",
+        "**DLCO = VA × KCO**; high in shunt, haemorrhage, asthma and obesity.",
+        "Low VA with normal KCO suggests incomplete expansion; normal VA with low DLCO suggests anaemia, PH, PE or vasculitis. Correct for Hb and altitude."
+      ]}
+    ],
+    "followup": "When is a capillary blood gas useful, and which values in bronchiolitis predict PICU admission?"
+  }
+]

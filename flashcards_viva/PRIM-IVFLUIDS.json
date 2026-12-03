@@ -1,0 +1,93 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg man is hypotensive after an emergency laparotomy. He has received 4 litres of 0.9% saline over the day and now has a hyperchloraemic acidosis. A colleague suggests a starch solution.",
+    "questions": [
+      "Compare the composition of 0.9% saline and Hartmann's solution.",
+      "Why has he become acidotic?",
+      "How much of an isotonic crystalloid bolus stays in the circulation, and how should you give fluid now?",
+      "What do you think of the starch suggestion?"
+    ],
+    "answer": [
+      {
+        "h": "1. Composition",
+        "points": [
+          "**0.9% saline**: Na⁺ 154, Cl⁻ 154 mmol/L; osmolarity 308.",
+          "**Hartmann's**: Na⁺ 131, K⁺ 5, Ca²⁺ 2, Cl⁻ 111, lactate 29; slightly hypotonic (≈ 273 mOsm/L).",
+          "**Plasma-Lyte 148** uses acetate and gluconate buffers.",
+          "**Balanced solutions are closer to plasma**."
+        ]
+      },
+      {
+        "h": "2. Acidosis",
+        "points": [
+          "Saline's Cl⁻ of 154 mmol/L is far above plasma, so **large volumes cause hyperchloraemic acidosis**.",
+          "Large volumes also cause **renal vasoconstriction**.",
+          "A balanced solution would have been a better choice."
+        ]
+      },
+      {
+        "h": "3. Distribution and bolus",
+        "points": [
+          "Isotonic crystalloid distributes across the **ECF**, so only **≈ 20–25% stays intravascular** at equilibrium.",
+          "NICE resuscitation: **500 ml crystalloid bolus over < 15 min, then reassess**.",
+          "**Assess fluid responsiveness** before giving more: **passive leg raise** or **pulse pressure variation**.",
+          "Goal-directed therapy can use **stroke volume optimisation with oesophageal Doppler**."
+        ]
+      },
+      {
+        "h": "4. Starches and harms",
+        "points": [
+          "**Starches (HES) cause renal injury and coagulopathy** and have been **withdrawn in many settings**.",
+          "Too much fluid causes **oedema, ileus, glycocalyx damage and poor healing**; too little causes **hypoperfusion and AKI**.",
+          "If he is bleeding, use **red cells** for oxygen-carrying capacity and **plasma and platelets** for coagulopathy."
+        ]
+      }
+    ],
+    "followup": "Why do colloids have a context-sensitive volume effect?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old, 20 kg child is nil by mouth after an appendicectomy. A maintenance prescription of 4% glucose / 0.18% saline has been written. The next morning she is drowsy and her Na⁺ is low.",
+    "questions": [
+      "Why does a glucose solution behave like free water?",
+      "Why has she become hyponatraemic?",
+      "What are her daily maintenance requirements according to NICE?",
+      "What are glucose-containing fluids appropriate for?"
+    ],
+    "answer": [
+      {
+        "h": "1. Glucose as free water",
+        "points": [
+          "**5% glucose provides free water once the glucose is metabolised**.",
+          "That water **distributes through total body water**, not just the ECF.",
+          "So very little of it stays in the circulation."
+        ]
+      },
+      {
+        "h": "2. Hyponatraemia",
+        "points": [
+          "**4% glucose / 0.18% saline carries a hyponatraemia risk in children**.",
+          "Once the glucose is metabolised the solution delivers mostly free water, diluting plasma Na⁺.",
+          "**Children on hypotonic fluids risk hyponatraemia**, which explains her drowsiness."
+        ]
+      },
+      {
+        "h": "3. Maintenance (NICE)",
+        "points": [
+          "Adult maintenance is **25–30 ml/kg/day of water** and **1 mmol/kg/day of Na⁺, K⁺ and Cl⁻**.",
+          "These are **adult** maintenance figures: children need more water per kg, so use a weight-based paediatric regimen rather than scaling the adult numbers.",
+          "**Replacement** fluid should be added to **match ongoing losses**."
+        ]
+      },
+      {
+        "h": "4. Role of glucose solutions",
+        "points": [
+          "Glucose solutions are for **maintenance, not resuscitation**.",
+          "**Glucose solutions are not resuscitation fluids**, because they leave the circulation and distribute through total body water."
+        ]
+      }
+    ],
+    "followup": "Once she is stable, what are the harms of giving too much, and too little, fluid?"
+  }
+]

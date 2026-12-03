@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman, a non-smoker who gets motion sickness, is having laparoscopic gynaecological surgery and will need postoperative opioids. She had severe PONV after a previous anaesthetic.",
+    "questions": [
+      "How would you assess her PONV risk?",
+      "Describe the physiology of nausea and vomiting.",
+      "Which antiemetics would you use, and why combine them?",
+      "How would you modify your anaesthetic technique?"
+    ],
+    "answer": [
+      {"h": "1. Apfel score", "points": [
+        "Apfel risk factors: **female, non-smoker, history of PONV or motion sickness, postoperative opioids**.",
+        "She has **all four**, so she is at high risk.",
+        "Volatiles, N₂O, long surgery and some surgical types add further risk."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "The **vomiting centre** in the **lateral reticular formation of the medulla** coordinates the motor act.",
+        "The **chemoreceptor trigger zone (area postrema)** lies **outside the BBB** and has D₂, 5-HT₃, NK₁ and opioid receptors.",
+        "The **vestibular apparatus** acts via H₁ and muscarinic receptors (motion).",
+        "**Vagal afferents** from the gut act via 5-HT₃ (chemotherapy, surgery); cortex and limbic inputs include anxiety, smell and pain."
+      ]},
+      {"h": "3. Antiemetics", "points": [
+        "5-HT₃: **ondansetron**; D₂: **droperidol, metoclopramide**.",
+        "H₁: **cyclizine**; muscarinic: **hyoscine**.",
+        "NK₁: **aprepitant**; **dexamethasone** (mechanism unclear).",
+        "Use drugs from **different receptor classes together**, because several input pathways converge on vomiting."
+      ]},
+      {"h": "4. Technique", "points": [
+        "Use **TIVA** and **avoid N₂O** in high PONV risk.",
+        "This removes the volatile and N₂O risk factors."
+      ]}
+    ],
+    "followup": "Why can opioids trigger vomiting via the CTZ despite being centrally acting drugs?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A woman in labour needs a general anaesthetic for emergency caesarean section. She has had opioids for pain. You plan a rapid sequence induction with suxamethonium.",
+    "questions": [
+      "What protects against reflux, and what is barrier pressure?",
+      "Which drugs and conditions alter lower oesophageal sphincter tone?",
+      "What determines gastric emptying, and why is she at risk?",
+      "Describe gastric acid secretion."
+    ],
+    "answer": [
+      {"h": "1. Barrier pressure", "points": [
+        "**Barrier pressure = LOS pressure − gastric pressure**.",
+        "A positive barrier pressure **protects against reflux**.",
+        "During swallowing the larynx elevates, the epiglottis folds and the vocal cords close to protect the airway."
+      ]},
+      {"h": "2. LOS tone", "points": [
+        "**↑ tone**: metoclopramide, anticholinesterases, suxamethonium.",
+        "**Suxamethonium raises LOS pressure more than gastric pressure**, so barrier pressure is maintained.",
+        "**↓ tone**: pregnancy, opioids, atropine, propofol and volatiles; she has pregnancy and opioids."
+      ]},
+      {"h": "3. Gastric emptying", "points": [
+        "**Clear fluids empty in about 1 h; solids take several hours**, which is the basis of fasting rules.",
+        "Emptying is **delayed by opioids, pain, labour**, diabetes and trauma.",
+        "She has several of these, so she must be treated as having a full stomach."
+      ]},
+      {"h": "4. Acid secretion", "points": [
+        "About **2–3 L/day** of gastric juice; **parietal cells** secrete HCl and intrinsic factor.",
+        "Acid is produced by the **H⁺/K⁺-ATPase**, stimulated by **ACh, gastrin and histamine (H₂)**.",
+        "Total GI secretions are about **7–9 L/day**, mostly reabsorbed (small intestine: most nutrients and water; colon: water and electrolytes)."
+      ]}
+    ],
+    "followup": "Why is metoclopramide useful before an emergency anaesthetic?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old non-smoking woman is listed for laparoscopic gynaecological surgery. She had severe nausea and vomiting after a previous anaesthetic and gets car sick. She will need postoperative opioids.",
+    "questions": [
+      "Assess her risk of PONV.",
+      "How can you reduce her baseline risk?",
+      "Which prophylactic drugs would you choose and why?",
+      "She vomits in recovery despite prophylaxis. What will you give?"
+    ],
+    "answer": [
+      {"h": "1. Risk assessment", "points": [
+        "The **Apfel score** uses four adult risk factors: **female, non-smoker, previous PONV or motion sickness, postoperative opioids**.",
+        "She has **all four**; each factor adds about 20% risk, so **4 factors ≈ 80%**.",
+        "The number of prophylactic drugs should be matched to this risk."
+      ]},
+      {"h": "2. Reducing baseline risk", "points": [
+        "Use **regional anaesthesia** where possible and/or **TIVA** with propofol.",
+        "**Avoid N₂O and volatiles**, which are emetogenic.",
+        "**Minimise opioids** and ensure **adequate hydration**."
+      ]},
+      {"h": "3. Prophylaxis", "points": [
+        "With high risk, give **several drugs from different classes**: combining classes is more effective than higher doses of one drug.",
+        "**Dexamethasone 4–8 mg** is long-acting (mechanism unclear) and **works best given at induction**.",
+        "A **5-HT₃ antagonist** such as ondansetron or granisetron; side effects are headache, constipation and QT prolongation.",
+        "Other options include an **NK₁ antagonist** (aprepitant, long-acting) and **P6 acupressure**."
+      ]},
+      {"h": "4. Rescue", "points": [
+        "**Rescue with a drug from a different class** from the prophylaxis, because repeating a class whose receptors are already blocked adds little.",
+        "Options include **cyclizine** (H₁ antagonist, also anticholinergic) or a **D₂ antagonist** such as droperidol or prochlorperazine.",
+        "**Cyclizine causes tachycardia on fast injection** and sedation, so give it slowly."
+      ]}
+    ],
+    "followup": "Why is metoclopramide a poor choice as a sole antiemetic, and when is it still useful?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man with Parkinson's disease and a prolonged QT interval on his ECG is having a hip replacement. The examiner asks you to classify antiemetics by receptor and choose safely for him.",
+    "questions": [
+      "Classify antiemetics by the receptor they act on, with examples.",
+      "Which antiemetics should be avoided in Parkinson's disease and why?",
+      "Which drugs need caution with a long QT?",
+      "What would you use for him, and what about hyoscine?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**5-HT₃ antagonists**: ondansetron, granisetron.",
+        "**D₂ antagonists**: metoclopramide (also prokinetic via 5-HT₄), droperidol (butyrophenone), prochlorperazine (phenothiazine), domperidone (does not cross the blood–brain barrier).",
+        "**H₁ antihistamines**: cyclizine, promethazine. **Anticholinergics**: hyoscine.",
+        "**NK₁ antagonists**: aprepitant. Others: dexamethasone, propofol, benzodiazepines."
+      ]},
+      {"h": "2. Parkinson's disease", "points": [
+        "**Avoid D₂ antagonists**, because they block dopamine and worsen the disease; metoclopramide is known for **extrapyramidal effects**.",
+        "The map recommends **ondansetron or cyclizine** instead."
+      ]},
+      {"h": "3. Long QT", "points": [
+        "Use **caution with ondansetron and droperidol**, both of which cause **QT prolongation**.",
+        "So in this patient the 5-HT₃ antagonists are not free of risk either."
+      ]},
+      {"h": "4. Choice for him", "points": [
+        "**Cyclizine** avoids both D₂ blockade and the QT concern listed for ondansetron and droperidol; remember it causes tachycardia and sedation.",
+        "**Dexamethasone 4–8 mg** at induction adds a different class.",
+        "Reduce baseline risk: **regional anaesthesia or TIVA**, avoid N₂O, minimise opioids.",
+        "**Hyoscine** (used as a transdermal patch for motion sickness) causes **confusion in the elderly**, so it is a poor choice in a 70-year-old."
+      ]}
+    ],
+    "followup": "Which risk factors for PONV are used in children, and how do they differ from the adult Apfel score?"
+  }
+]

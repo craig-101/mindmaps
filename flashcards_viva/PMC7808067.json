@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old boy (19 kg) is listed for bilateral strabismus correction as a day case. During traction on the medial rectus his heart rate falls abruptly from 110 to 45/min.",
+    "questions": [
+      "What is happening and what is the mechanism?",
+      "How would you manage it?",
+      "How would you reduce his risk of PONV?",
+      "What other aspects of your anaesthetic technique are specific to squint surgery?"
+    ],
+    "answer": [
+      {"h": "1. Oculocardiac reflex", "points": [
+        "This is the **oculocardiac reflex**, triggered by **globe pressure or extraocular muscle traction**.",
+        "The **afferent limb is trigeminal** and the **efferent limb is vagal**, causing bradycardia."
+      ]},
+      {"h": "2. Management", "points": [
+        "**Ask the surgeon to release traction first**, which usually terminates the reflex.",
+        "Have **atropine 20 µg/kg or glycopyrronium 10 µg/kg** ready; atropine should be drawn up for every squint.",
+        "A **sub-Tenon's block reduces the OCR**."
+      ]},
+      {"h": "3. PONV", "points": [
+        "Risk rises **above age 3** and **squint surgery carries the highest risk**.",
+        "Give **ondansetron plus dexamethasone**; rescue with **droperidol** (not if long QT). Cyclizine is not advised, and dexamethasone is avoided in haematological malignancy.",
+        "**Sub-Tenon's block reduces PONV**, and **morphine helps pain without increasing PONV** in squint surgery."
+      ]},
+      {"h": "4. Technique", "points": [
+        "**Avoid suxamethonium** and **monitor temperature** because of the **malignant hyperthermia link** with strabismus.",
+        "Spontaneous ventilation with an SAD is common given limited head access; remifentanil avoids long-acting opioid effects.",
+        "Aim for a **smooth induction and emergence without coughing**."
+      ]}
+    ],
+    "followup": "Why would you avoid suxamethonium in a child having strabismus surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 10-year-old girl has a penetrating eye injury from a garden cane. She ate lunch 2 hours ago. The ophthalmologists want to repair it today.",
+    "questions": [
+      "How do anaesthetic drugs affect intraocular pressure?",
+      "How would you induce anaesthesia?",
+      "What specific precautions apply to an open globe?",
+      "What are the issues with a sub-Tenon's block in this case?"
+    ],
+    "answer": [
+      {"h": "1. Drugs and IOP", "points": [
+        "**Induction agents lower IOP except ketamine**.",
+        "**Suxamethonium raises IOP by about 8 mmHg for 10 min**.",
+        "**Volatiles lower IOP**; N₂O is neutral unless there is intraocular gas.",
+        "Phenylephrine drops can cause tachycardia and hypertension."
+      ]},
+      {"h": "2. Induction", "points": [
+        "Repair is needed **within 12–24 h**, and the child is often unfasted.",
+        "Perform an **RSI with rocuronium, with sugammadex** available for reversal.",
+        "The risk of **suxamethonium extruding globe contents is mostly theoretical**."
+      ]},
+      {"h": "3. Precautions", "points": [
+        "**Avoid ketamine** (raises IOP).",
+        "**No pressure from the face mask** on the injured eye.",
+        "Maintain **normocapnia**, and ensure a smooth emergence without coughing."
+      ]},
+      {"h": "4. Blocks", "points": [
+        "**Sub-Tenon's is the safest eye block in children**, using <5 ml LA inferonasally with a blunt needle; the globe fills over 50% of the child's orbit (22% in adults).",
+        "It is **avoided in open globe injury**, as well as retinoblastoma and glaucoma."
+      ]}
+    ],
+    "followup": "Why is ketamine used for examination under anaesthesia in glaucoma but avoided in an open globe injury?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 2-year-old with retinoblastoma is listed for intra-arterial chemotherapy in interventional radiology, and an ex-premature infant now 36 weeks postmenstrual age needs laser treatment for retinopathy of prematurity.",
+    "questions": [
+      "What are the key features of anaesthesia for retinoblastoma intra-arterial chemotherapy?",
+      "How would you manage a reflex reaction during the procedure?",
+      "What are the concerns in anaesthetising for ROP treatment?",
+      "What is important after vitreoretinal surgery with a gas bubble?"
+    ],
+    "answer": [
+      {"h": "1. Retinoblastoma IAC", "points": [
+        "Children have **EUA every 4–8 weeks until age 3**, so check old charts before repeat procedures.",
+        "**Intra-arterial melphalan** is given with **heparin 75 IU/kg**.",
+        "Deep extubation is used."
+      ]},
+      {"h": "2. Reflex reaction", "points": [
+        "A reflex reaction occurs in about **40%**, with **bronchospasm and hypotension**.",
+        "Have **adrenaline 1–2 µg/kg** ready."
+      ]},
+      {"h": "3. ROP", "points": [
+        "About **4% need treatment**; laser is first line and anti-VEGF is emerging.",
+        "Attend to **glucose and warming**, with theatre at **≥25°C**.",
+        "There is an **apnoea risk**, so the infant **may need postoperative ventilation**."
+      ]},
+      {"h": "4. Gas bubble", "points": [
+        "Vitrectomy may use **oil or gas**.",
+        "**No N₂O for 12 weeks after a gas bubble**, because it would expand the bubble; record whether gas was used and warn the family."
+      ]}
+    ],
+    "followup": "Why must IOP be measured before the airway is inserted at an EUA for glaucoma?"
+  }
+]

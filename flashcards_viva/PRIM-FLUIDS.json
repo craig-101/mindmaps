@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man becomes confused and drowsy 45 minutes into a transurethral resection of the prostate under spinal anaesthesia. A blood gas shows Na⁺ 118 mmol/l, falling from 138 mmol/l preoperatively.",
+    "questions": [
+      "What is the likely cause, and how do you classify hyponatraemia?",
+      "How would you treat him?",
+      "How fast may chronic hyponatraemia be corrected and why?",
+      "What controls water balance and sodium balance normally?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and classification", "points": [
+        "This is **TURP syndrome**: **absorption of glycine** irrigation fluid during resection, causing dilutional hyponatraemia.",
+        "Hyponatraemia is classified by volume status: **hypovolaemic, euvolaemic** (e.g. SIADH, hypothyroidism) and **hypervolaemic**.",
+        "His sodium fell acutely during surgery and he is symptomatic, which guides the urgency of treatment."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "**Acute symptomatic hyponatraemia** is treated with **3% saline boluses**.",
+        "Because the fall is acute and symptomatic, prompt correction is appropriate here."
+      ]},
+      {"h": "3. Rate of correction", "points": [
+        "**Chronic** hyponatraemia should be corrected by **≤ 10 mmol/l in 24 h**.",
+        "Faster correction carries a risk of **osmotic demyelination**.",
+        "This is why you must distinguish acute from chronic hyponatraemia before choosing a rate."
+      ]},
+      {"h": "4. Normal control", "points": [
+        "**Hypothalamic osmoreceptors** detect a **1–2% change** in osmolality.",
+        "**ADH** from the **posterior pituitary** causes **aquaporin-2 insertion**, so more water is reabsorbed.",
+        "**Thirst is the main defence against hyperosmolality**.",
+        "**Total body Na⁺ determines ECF volume**; Na⁺ excretion is controlled by **RAAS and natriuretic peptides**."
+      ]}
+    ],
+    "followup": "What is the difference between osmolality and tonicity, and why is urea excluded from tonicity?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70 kg man is nil by mouth after surgery and needs maintenance IV fluids. Postoperatively his K⁺ is 6.8 mmol/l after he developed acute kidney injury. The examiner asks you about body fluid compartments and electrolytes.",
+    "questions": [
+      "Describe the distribution of total body water in this man.",
+      "Compare the ionic composition of ECF and ICF and explain how it is maintained.",
+      "What are his daily maintenance requirements?",
+      "List causes of hyperkalaemia and its treatment, and the effects of hypokalaemia.",
+      "What factors lower ionised calcium, and what is magnesium used for?"
+    ],
+    "answer": [
+      {"h": "1. Total body water", "points": [
+        "TBW is about **60% of body weight in men (≈ 42 l)**, ≈ 50% in women and **75–80% in neonates**.",
+        "About **⅔ is intracellular (28 l)** and **⅓ extracellular (14 l)**.",
+        "The ECF divides into **interstitial ≈ 10.5 l** and **plasma ≈ 3.5 l**.",
+        "Blood volume is about **70 ml/kg in adults** and 80–90 ml/kg in neonates."
+      ]},
+      {"h": "2. Ionic composition", "points": [
+        "ECF: **Na⁺ 140, Cl⁻ 105, HCO₃⁻ 24, K⁺ 4 mmol/l**.",
+        "ICF: **K⁺ ≈ 150**, low Na⁺, with phosphate and protein anions.",
+        "The gradient is maintained by the **Na⁺/K⁺-ATPase**.",
+        "Plasma osmolality is ≈ **285–295 mOsm/kg**, calculated as **2Na⁺ + glucose + urea**."
+      ]},
+      {"h": "3. Daily requirements", "points": [
+        "Water **≈ 25–30 ml/kg/day**: about 1.75–2.1 l for 70 kg.",
+        "**Na⁺ and K⁺ ≈ 1 mmol/kg/day each**: about 70 mmol of each.",
+        "**Glucose 50–100 g/day** to **limit starvation ketosis**."
+      ]},
+      {"h": "4. Potassium", "points": [
+        "Causes of hyperkalaemia: **renal failure, suxamethonium, acidosis, cell lysis**.",
+        "Treat with **calcium, insulin–glucose, salbutamol** and **removal** of potassium.",
+        "Hypokalaemia causes **arrhythmias** and **potentiates NMBAs and digoxin**."
+      ]},
+      {"h": "5. Calcium and magnesium", "points": [
+        "Ionised Ca²⁺ is **≈ 1.1–1.3 mmol/l** and **falls with alkalosis and citrate**, so **massive transfusion lowers ionised calcium**.",
+        "Mg²⁺ is a **cofactor for ATPases**.",
+        "Magnesium treats **torsades and eclampsia**."
+      ]}
+    ],
+    "followup": "What is the difference between osmolarity and osmolality?"
+  }
+]

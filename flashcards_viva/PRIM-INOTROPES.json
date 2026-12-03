@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old woman with faecal peritonitis remains hypotensive (MAP 55 mmHg) after fluid resuscitation. She is warm peripherally, HR 115, lactate 5 mmol/L and pH 7.2. Her noradrenaline requirement is rising.",
+    "questions": [
+      "Which vasopressor is first line, and what are its receptor actions?",
+      "What would you add as noradrenaline requirements rise, and why?",
+      "How does adrenaline differ, and what side effects would you expect?",
+      "What other agents are used for refractory vasoplegia?"
+    ],
+    "answer": [
+      {"h": "1. Noradrenaline", "points": [
+        "**Noradrenaline is the first-line vasopressor in septic shock.**",
+        "It acts **mainly on α₁ with some β₁**, raising SVR.",
+        "**Reflex bradycardia** is possible.",
+        "**Give vasopressors through a central line when possible.**"
+      ]},
+      {"h": "2. Vasopressin", "points": [
+        "Vasopressin acts on **V₁ receptors to vasoconstrict** and is **catecholamine-sparing in sepsis**.",
+        "It **adds effect when α-receptors are acidotic or down-regulated**, as in her acidosis."
+      ]},
+      {"h": "3. Adrenaline", "points": [
+        "**α and β agonist**: **β effects at low dose, α at high dose**.",
+        "Uses: **anaphylaxis, cardiac arrest and low cardiac output states**.",
+        "Side effects: **hyperglycaemia, lactate rise (β₂) and arrhythmias**, which may confound her lactate."
+      ]},
+      {"h": "4. Others", "points": [
+        "**Methylene blue** for vasoplegia.",
+        "**Steroids** for relative adrenal insufficiency.",
+        "**Calcium** and **thyroid hormone** are other adjuncts."
+      ]}
+    ],
+    "followup": "Why does 'renal dose' dopamine no longer have a role?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A patient on long-term β-blockers presents with cardiogenic shock after a large MI. Echo shows poor LV function. In a separate case a parturient becomes hypotensive after spinal anaesthesia.",
+    "questions": [
+      "Describe dobutamine and its role in cardiogenic shock.",
+      "Why might a phosphodiesterase III inhibitor or levosimendan be useful here?",
+      "Which agent would you use for spinal hypotension in the obstetric patient, and why?",
+      "Explain why ephedrine shows tachyphylaxis and why indirect agents are avoided with MAOIs."
+    ],
+    "answer": [
+      {"h": "1. Dobutamine", "points": [
+        "A **synthetic, mainly β₁ (some β₂) agonist**: an **inotrope that may reduce SVR**.",
+        "Used in **cardiogenic shock** and **stress echocardiography**."
+      ]},
+      {"h": "2. Beyond the β-receptor", "points": [
+        "**Milrinone and enoximone inhibit PDE III → ↑ cAMP**, giving **inotropy and vasodilation ('inodilator')**.",
+        "They **bypass β-receptors**, useful when these are **down-regulated** or blocked.",
+        "**Levosimendan sensitises troponin C and opens K-ATP channels.**",
+        "**Glucagon bypasses β-receptors in β-blocker overdose.**"
+      ]},
+      {"h": "3. Obstetric spinal hypotension", "points": [
+        "**Phenylephrine is a direct α₁ agonist** used for **obstetric spinal hypotension**.",
+        "It can cause **reflex bradycardia**.",
+        "**Metaraminol** is mainly α₁ with some indirect action."
+      ]},
+      {"h": "4. Ephedrine", "points": [
+        "Ephedrine acts **indirectly by releasing noradrenaline**, plus **direct α and β** effects.",
+        "As stores deplete, repeated doses work less: **tachyphylaxis**.",
+        "**Avoid indirect agents with MAOIs**, because released noradrenaline is not broken down normally."
+      ]}
+    ],
+    "followup": "Which drug would you use as a chronotrope for complete heart block, and on which receptors does it act?"
+  }
+]

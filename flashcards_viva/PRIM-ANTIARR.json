@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "In recovery, a 45-year-old woman develops a regular narrow complex tachycardia at 180 bpm. She is alert with a BP of 125/80 mmHg. She has asthma and takes theophylline.",
+    "questions": [
+      "How would you manage this arrhythmia, and when would you cardiovert?",
+      "How does adenosine work and how is it given?",
+      "What are the concerns with adenosine in this patient?",
+      "Which drug must you avoid if the complexes had been broad, and what would you use instead?"
+    ],
+    "answer": [
+      {"h": "1. Management", "points": [
+        "She is **stable**, so treat medically; if she were unstable, **synchronised DC cardioversion** would be first line.",
+        "For narrow complex tachycardia: **vagal manoeuvres, then adenosine**, then rate control.",
+        "Follow the ALS tachycardia algorithm."
+      ]},
+      {"h": "2. Adenosine", "points": [
+        "Acts on **A₁ receptors** to cause a transient AV block.",
+        "This terminates **AV re-entrant SVT**, because the circuit depends on the AV node; it can also **unmask atrial flutter**.",
+        "Its **half-life is under 10 s**, so it must be given as a **rapid bolus**: 6 mg, then 12 mg."
+      ]},
+      {"h": "3. Concerns here", "points": [
+        "Adenosine can cause **bronchospasm**, a risk in an asthmatic.",
+        "Its effect is **reduced by theophylline**, so a larger dose may be needed or it may fail.",
+        "Conversely, its effect is **enhanced by dipyridamole**."
+      ]},
+      {"h": "4. Broad complex", "points": [
+        "**Avoid verapamil** in broad complex tachycardia.",
+        "A stable broad complex tachycardia is treated with **amiodarone**.",
+        "Torsades de pointes is treated with **magnesium**, correcting K⁺ and pacing."
+      ]}
+    ],
+    "followup": "Why might adenosine 'unmask' atrial flutter rather than terminate it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man on long-term amiodarone and digoxin for AF presents for surgery. He takes warfarin and is on a loop diuretic; his K⁺ is 3.0 mmol/l. The examiner asks you to classify antiarrhythmic drugs.",
+    "questions": [
+      "Outline the Vaughan Williams classification with examples.",
+      "Describe the pharmacology and side effects of amiodarone.",
+      "What are the actions and toxic effects of digoxin?",
+      "Why is this patient's potassium of concern?"
+    ],
+    "answer": [
+      {"h": "1. Vaughan Williams", "points": [
+        "**Class I (Na⁺ channel blockers)**: Ia quinidine, procainamide (↑ AP duration); Ib lidocaine (↓ AP duration; ischaemic, ventricular tissue); Ic flecainide (no change; avoid in structural disease).",
+        "**Class II (β-blockers)**: ↓ SA and AV node activity; esmolol (short-acting, red-cell esterases), metoprolol.",
+        "**Class III (K⁺ channel blockers)**: prolong repolarisation and refractoriness; amiodarone, sotalol (also class II).",
+        "**Class IV (Ca²⁺ channel blockers)**: verapamil, diltiazem slow the AV node.",
+        "Unclassified: adenosine, digoxin, magnesium, atropine."
+      ]},
+      {"h": "2. Amiodarone", "points": [
+        "**Broad spectrum** with class I–IV actions.",
+        "Dose: 300 mg IV in arrest; 5 mg/kg loading over 20–60 min.",
+        "**Long half-life (weeks)** and a large Vd.",
+        "Side effects: thyroid, lung fibrosis, liver, corneal deposits, photosensitivity.",
+        "It **inhibits warfarin and digoxin metabolism**, so both may accumulate in this man."
+      ]},
+      {"h": "3. Digoxin", "points": [
+        "**Na⁺/K⁺-ATPase inhibitor** plus a vagal effect.",
+        "Used for **rate control in AF** and is a positive inotrope.",
+        "**Narrow therapeutic index**; toxicity causes yellow vision, arrhythmias and nausea."
+      ]},
+      {"h": "4. Potassium", "points": [
+        "**Hypokalaemia increases digoxin toxicity**.",
+        "Here this adds to amiodarone's inhibition of digoxin metabolism.",
+        "Many antiarrhythmics are also **proarrhythmic**, so correcting K⁺ matters."
+      ]}
+    ],
+    "followup": "Why is esmolol so short-acting?"
+  }
+]

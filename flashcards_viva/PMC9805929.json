@@ -1,0 +1,101 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old girl (12 kg) is brought in after her mother found an empty remote-control battery compartment. She is drooling and refusing food. She ate breakfast 1 hour ago. The X-ray shows a round radio-opaque object in the upper oesophagus.",
+    "questions": [
+      "Why is a button battery in the oesophagus so dangerous?",
+      "How do you tell a battery from a coin on X-ray, and what are the red flags?",
+      "How urgently must it be removed, and does her recent meal change this?",
+      "How would you anaesthetise her?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism of injury", "points": [
+        "**Hydroxide is generated at the negative pole**, causing a caustic injury.",
+        "**Necrosis occurs within 2 h of lodgement**.",
+        "Late complications include **tracheo-oesophageal fistula and aorto-oesophageal fistula**.",
+        "**Half of US deaths result from misdiagnosis**, often mistaking it for a coin."
+      ]},
+      {"h": "2. Imaging and red flags", "points": [
+        "Image from **neck to abdomen** in any suspected battery ingestion.",
+        "Look for the **double halo sign**, which distinguishes a battery from a coin.",
+        "Red flags: **battery >20 mm, child <4 years, lithium battery**."
+      ]},
+      {"h": "3. Urgency", "points": [
+        "**Any oesophageal button battery must be removed within 2 h**, as must a symptomatic gastric battery, one with a GI abnormality such as a Meckel's, or battery plus magnet co-ingestion.",
+        "**Never delay battery removal for fasting**: treat her as a **full stomach** rather than waiting to starve.",
+        "By contrast, an asymptomatic gastric battery >20 mm can be re-imaged at 48 h, and <20 mm at 10–14 days if not passed."
+      ]},
+      {"h": "4. Anaesthesia", "points": [
+        "**IV RSI is the gold standard** for a full stomach.",
+        "**Inhalational induction is often better in small children**, so it is a reasonable alternative in a frightened 2-year-old.",
+        "**Endoscopy is contraindicated if she is unstable or perforated**.",
+        "Late presentations may need **invasive monitoring and HDU/PICU**."
+      ]}
+    ],
+    "followup": "How would management differ if the X-ray showed a cylindrical battery in the oesophagus?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 15-year-old girl is brought to the emergency department 1 hour after deliberately drinking drain cleaner. She is drooling, has a hoarse voice and mild stridor. SpO₂ is 96% in air.",
+    "questions": [
+      "How do acid and alkali injuries differ?",
+      "What is your immediate management?",
+      "How would you plan her airway?",
+      "What are the longer-term consequences?"
+    ],
+    "answer": [
+      {"h": "1. Caustic injury", "points": [
+        "Caustic ingestion peaks at **ages 1–5 (accidental) and in teenagers (self-harm)**.",
+        "**Alkali causes liquefactive necrosis**, mainly of the **oesophagus**; **acid causes a coagulative eschar**, mainly in the **stomach**.",
+        "**pH <2 or >11** carries a poor prognosis.",
+        "**Symptoms correlate poorly with injury**, so absence of symptoms is not reassuring."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "**Airway first**: symptomatic patients need **early intubation**.",
+        "Give **nebulised adrenaline and IV steroid**, but **don't let them delay** securing the airway.",
+        "**No activated charcoal**; an **NG tube only under direct vision**.",
+        "Check **Toxbase** if poisoning is suspected; **endoscopy within 24 h** if symptomatic."
+      ]},
+      {"h": "3. Airway plan", "points": [
+        "Prepare a **difficult airway plan**, as the airway may be burned and oedematous.",
+        "Have **ENT present** and **plan for tracheostomy**."
+      ]},
+      {"h": "4. Sequelae", "points": [
+        "**Strictures** needing serial dilatations, each with a potentially difficult airway.",
+        "**Steroid may prevent strictures** (grade IIb injury).",
+        "A **1000-fold increase in oesophageal cancer risk**.",
+        "Consider **safeguarding and psychology** input."
+      ]}
+    ],
+    "followup": "Why can a child with no oral burns still have a significant oesophageal injury?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-year-old boy tells his parents he swallowed 'shiny balls' from his brother's desk toy. He has mild abdominal pain. X-ray shows two small round metallic objects in the abdomen, close together.",
+    "questions": [
+      "How do you assess a child after suspected foreign body ingestion?",
+      "Why are multiple magnets dangerous?",
+      "What is the overall outcome of foreign body ingestion in children?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "Histories are often **unwitnessed, delayed and vague**.",
+        "Look for **cough, stridor or wheeze (aspiration)**, mouth ulcers or burns, drooling, dysphagia, odynophagia, GI bleeding, abdominal tenderness and peritonism.",
+        "**X-ray neck, chest and abdomen** for batteries, magnets, sharp or large objects; look for free air or emphysema from perforation.",
+        "Get **two views if multiple magnets are possible**."
+      ]},
+      {"h": "2. Magnets", "points": [
+        "A **single small magnet usually passes**.",
+        "**Two or more neodymium magnets, or a magnet plus metal**, are high risk because they **trap bowel loops between them**, causing necrosis and perforation.",
+        "**Perforation or fistula develops in 2–5 days**.",
+        "He needs **urgent paediatric surgical review**."
+      ]},
+      {"h": "3. Outcome", "points": [
+        "**Most foreign bodies pass spontaneously**.",
+        "**Removal is needed in 10–20%**, and **surgery in <1%**.",
+        "GA is usually needed for endoscopic removal or staging."
+      ]}
+    ],
+    "followup": "Why are two views needed on X-ray when multiple magnets are suspected?"
+  }
+]

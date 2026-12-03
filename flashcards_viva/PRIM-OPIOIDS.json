@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 75-year-old man with chronic renal failure is on a morphine PCA after a laparotomy. On the second day he is drowsy with a respiratory rate of 6/min and pinpoint pupils. You give naloxone and he wakes, but 40 minutes later he is drowsy again.",
+    "questions": [
+      "Why has this happened in a patient with renal failure?",
+      "Explain how opioids cause respiratory depression at the cellular and receptor level.",
+      "Why did he become drowsy again after naloxone, and what should you do?",
+      "Which opioids would you avoid in renal failure, and what other side effects do opioids cause?"
+    ],
+    "answer": [
+      {"h": "1. Renal failure", "points": [
+        "Morphine is **glucuronidated**; its active metabolite **M6G accumulates in renal failure**.",
+        "So his opioid effect has built up despite a 'normal' PCA use."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "All opioid receptors are **Gi-coupled**: they ↓ cAMP, **open K⁺ channels** (hyperpolarise) and **close Ca²⁺ channels** (↓ transmitter release).",
+        "**MOP (μ)** mediates analgesia, **respiratory depression**, euphoria and constipation.",
+        "Respiratory depression is a **↓ rate and ↓ CO₂ response**; miosis and sedation also occur."
+      ]},
+      {"h": "3. Renarcotisation", "points": [
+        "**Naloxone is a competitive, short-acting antagonist**, shorter-acting than many opioids.",
+        "Once it wears off, the opioid effect returns (**renarcotisation**).",
+        "**Re-dose or infuse** naloxone."
+      ]},
+      {"h": "4. Avoid and side effects", "points": [
+        "**Avoid morphine and pethidine in renal failure**; pethidine's metabolite **norpethidine causes seizures**.",
+        "Other effects: nausea and vomiting (CTZ), constipation, urinary retention, **pruritus** (especially neuraxial).",
+        "**Chest wall rigidity** with high-dose fentanyl group drugs.",
+        "Tolerance, dependence and **opioid-induced hyperalgesia**."
+      ]}
+    ],
+    "followup": "Why does pethidine interact dangerously with MAOIs?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are comparing fentanyl, alfentanil and remifentanil for a short procedure, and the examiner presents a graph of context-sensitive half-time against infusion duration for fentanyl and remifentanil.",
+    "questions": [
+      "Why does alfentanil have the fastest onset?",
+      "Explain the context-sensitive half-times on the graph.",
+      "What must you plan for when using remifentanil?",
+      "Describe codeine, tramadol and buprenorphine pharmacology."
+    ],
+    "answer": [
+      {"h": "1. Alfentanil onset", "points": [
+        "Alfentanil has a **low pKa (6.5)**, so at body pH it is **mostly unionised**.",
+        "The unionised form crosses membranes, so it has the **fastest onset**.",
+        "By contrast **morphine** (pKa 8.0) has **low lipid solubility** and is the reference opioid; lipid solubility and pKa govern onset."
+      ]},
+      {"h": "2. CSHT", "points": [
+        "**Fentanyl** is about 100 × morphine and lipid-soluble; its **context-sensitive half-time rises** with infusion duration.",
+        "**Remifentanil** is an **ester** hydrolysed by **plasma esterases**, so its CSHT stays about **3–4 min**.",
+        "**Sufentanil** is the most potent in use."
+      ]},
+      {"h": "3. Remifentanil", "points": [
+        "Because the effect ends within minutes of stopping, it **needs a plan for postoperative analgesia**.",
+        "Without that plan, the patient wakes in pain as soon as the infusion stops."
+      ]},
+      {"h": "4. Other opioids", "points": [
+        "**Codeine and tramadol** are prodrugs activated by **CYP2D6**; tramadol also inhibits **5-HT and NA reuptake**.",
+        "**Buprenorphine** is a **partial agonist with high affinity**.",
+        "**Methadone** has a long half-life and NMDA antagonism; **oxycodone** has good oral bioavailability (oral morphine 10 mg ≈ oxycodone 5 mg)."
+      ]}
+    ],
+    "followup": "What are the effects of κ (KOP) receptor activation?"
+  }
+]

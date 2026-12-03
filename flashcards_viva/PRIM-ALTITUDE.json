@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the doctor on a trekking expedition. At about 5500 m a fit 30-year-old climber, who ascended quickly, complains of headache and nausea. That evening a second climber becomes breathless at rest with a cough. You also carry a drawover anaesthetic kit with a variable bypass vaporiser and rotameters.",
+    "questions": [
+      "What happens to barometric pressure and alveolar oxygen at this altitude?",
+      "Describe the acute physiological responses and how the body acclimatises.",
+      "What altitude illnesses might these climbers have, and how are they treated?",
+      "How does your anaesthetic equipment behave at altitude?"
+    ],
+    "answer": [
+      {"h": "1. Barometric pressure", "points": [
+        "Barometric pressure **halves at about 5500 m** to roughly 50 kPa.",
+        "The **FiO₂ stays 0.21**, so the problem is not the fraction of oxygen but its partial pressure.",
+        "Because PiO₂ falls with barometric pressure, **PAO₂ falls** too; this is best shown with the alveolar gas equation in the viva."
+      ]},
+      {"h": "2. Acute responses and acclimatisation", "points": [
+        "The **hypoxic ventilatory response** increases ventilation, which washes out CO₂ and causes hypocapnia and a respiratory alkalosis.",
+        "Heart rate and cardiac output rise to maintain oxygen delivery.",
+        "**Hypoxic pulmonary vasoconstriction** is generalised, so pulmonary hypertension develops.",
+        "Over **days**, renal HCO₃⁻ excretion corrects the alkalosis; over **weeks**, erythropoietin produces polycythaemia.",
+        "2,3-DPG rises, and capillary density and mitochondria increase."
+      ]},
+      {"h": "3. Altitude illness", "points": [
+        "The first climber most likely has **acute mountain sickness** (headache, nausea); acetazolamide is used.",
+        "The second may have **HAPE**: uneven HPV over-perfuses some capillaries, which suffer **stress failure** and leak. It is non-cardiogenic and treated with nifedipine and descent.",
+        "**HACE** is cerebral oedema and is treated with dexamethasone and descent."
+      ]},
+      {"h": "4. Equipment at altitude", "points": [
+        "A variable bypass vaporiser delivers the **same partial pressure** of agent, so the % on the dial still works clinically.",
+        "Rotameters **under-read** at low gas density because flow at the top of the tube is turbulent, which depends on density."
+      ]}
+    ],
+    "followup": "Why does the vaporiser's dial setting remain clinically valid when the delivered percentage actually rises at altitude?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A diver surfaces rapidly from 30 m and develops joint pain and confusion. He is referred for hyperbaric oxygen therapy at 2–3 atmospheres, and you are asked to accompany him into the chamber.",
+    "questions": [
+      "How does pressure change with depth, and what does Boyle's law predict for gas spaces?",
+      "What problems can occur in diving?",
+      "What is the rationale for hyperbaric oxygen, and what are its indications and hazards?",
+      "What problems does your equipment have under pressure?"
+    ],
+    "answer": [
+      {"h": "1. Pressure and depth", "points": [
+        "Pressure rises by **1 atm (about 100 kPa) per 10 m** of sea water.",
+        "By **Boyle's law**, gas volumes halve at 10 m (2 atm absolute), and re-expand on ascent.",
+        "At 30 m he was at 4 atm, so the gas in his body was greatly compressed and nitrogen was dissolved under pressure."
+      ]},
+      {"h": "2. Diving problems", "points": [
+        "**Barotrauma** affects ears, sinuses and lungs; expanding lung gas on ascent can cause gas embolism.",
+        "**Nitrogen narcosis** occurs beyond 30 m.",
+        "**Oxygen toxicity**: CNS toxicity (seizures) at high PO₂, and pulmonary toxicity with time.",
+        "**Decompression sickness** is caused by N₂ coming out of solution as bubbles on fast ascent, which fits his history."
+      ]},
+      {"h": "3. Hyperbaric oxygen", "points": [
+        "Breathing 100% O₂ at 2–3 atm raises **dissolved O₂ to about 60 ml/L**, a dramatic increase in oxygen carried independent of haemoglobin.",
+        "Uses: **CO poisoning, decompression sickness, gas embolism, gas gangrene and radiation injury**.",
+        "Problems: claustrophobia, ear barotrauma, O₂ toxicity and **fire risk**."
+      ]},
+      {"h": "4. Equipment under pressure", "points": [
+        "Gas **density rises**, so flowmeters **over-read** and flow becomes more turbulent.",
+        "Tube cuffs are **filled with saline**, because air in the cuff would change volume with pressure.",
+        "Defibrillation is restricted in the chamber."
+      ]}
+    ],
+    "followup": "Why do rotameters under-read at altitude but over-read in a hyperbaric chamber?"
+  }
+]

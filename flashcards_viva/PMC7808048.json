@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 9-year-old boy presents with 2 weeks of cough, worse lying flat, and facial swelling. He prefers to sit upright. CXR shows a widened mediastinum and the oncologists suspect lymphoma; they request a general anaesthetic for a lymph node biopsy and bone marrow.",
+    "questions": [
+      "Why are anterior mediastinal masses so dangerous under GA, particularly in children?",
+      "What features in his history and imaging suggest high risk?",
+      "What investigations and alternatives to GA would you consider?",
+      "If GA is unavoidable, how would you plan it?"
+    ],
+    "answer": [
+      {"h": "1. The danger", "points": [
+        "The mass can compress the **airway at any level**, and also the **SVC and heart**.",
+        "In the awake patient **muscle tone keeps the airway open**; GA removes this and can cause **total airway or cardiovascular collapse**.",
+        "Children have a **compliant airway** and a **small lumen, so a small reduction gives a big rise in resistance**; history is hard to obtain and they are overrepresented in bad outcomes."
+      ]},
+      {"h": "2. Warning features", "points": [
+        "Symptoms: **cough or distress supine**, orthopnoea, stridor, wheeze, syncope, **upper body oedema (SVCO)** and a preferred position, all of which he has.",
+        "Imaging: **tracheal area reduced >70%**, carinal or bronchial compression, great vessel compression, pericardial effusion.",
+        "**Never assume a symptom-free child is safe**."
+      ]},
+      {"h": "3. Investigations and alternatives", "points": [
+        "CXR (widened mediastinum), **CT in the position of comfort**, and **echo if cardiovascular symptoms**; CT may underestimate compression under GA.",
+        "Avoid sedation for imaging if very symptomatic.",
+        "Alternatives: **biopsy an effusion, node or marrow under local anaesthesia**, imaging-only diagnosis, or **steroids or radiotherapy first**, decided at an **MDT**."
+      ]},
+      {"h": "4. Plan if GA needed", "points": [
+        "**Senior anaesthetist and surgeon**, **rigid bronchoscope ready**, cardiothoracic and **ECMO options**, with plan B and C agreed.",
+        "**Keep spontaneous breathing**: inhalational or titrated IV induction in the **position of comfort**; **avoid neuromuscular block** until the airway is secured.",
+        "Avoid positive pressure where possible (CPAP may help); use a reinforced tube passed beyond the obstruction if needed.",
+        "With SVCO, site **IV access in the lower limb**; arterial line if cardiovascular risk; consider femoral access for ECMO; do things awake if feasible."
+      ]}
+    ],
+    "followup": "Why should IV access be placed in the lower limb in a child with SVC obstruction?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Shortly after induction of anaesthesia for a mediastinal mass biopsy in a 12-year-old girl, ventilation becomes impossible and her blood pressure falls.",
+    "questions": [
+      "What is happening?",
+      "How would you rescue the situation?",
+      "What postoperative problems would you anticipate?",
+      "How does steroid pretreatment affect timing of surgery?"
+    ],
+    "answer": [
+      {"h": "1. Cause", "points": [
+        "Loss of muscle tone under GA has allowed the mass to **compress the airway and great vessels/heart**, causing combined respiratory and cardiovascular collapse."
+      ]},
+      {"h": "2. Rescue", "points": [
+        "**Reposition**: lateral or prone, to move the mass off the airway; her preferred position may guide this.",
+        "**Rigid bronchoscopy** to stent past the obstruction.",
+        "**Sternotomy to lift the mass**.",
+        "**ECMO or cardiopulmonary bypass**, which is why it must be planned in advance."
+      ]},
+      {"h": "3. After the procedure", "points": [
+        "**Close monitoring in HDU/PICU**.",
+        "**Tumour lysis risk**.",
+        "**Start treatment promptly**.",
+        "**Debrief and document** for future anaesthetics."
+      ]},
+      {"h": "4. Steroids", "points": [
+        "Steroids may shrink the mass but can compromise the diagnosis, so **schedule surgery within 24 h of finishing steroids**."
+      ]}
+    ],
+    "followup": "Why might a CT scan performed awake underestimate the risk under anaesthesia?"
+  }
+]

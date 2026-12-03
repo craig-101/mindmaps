@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old girl with subglottic stenosis after neonatal intensive care has had a tracheostomy for 18 months. She is listed for laryngotracheal endoscopy. She has an uncuffed tracheostomy tube without an inner cannula, and her parents carry an emergency box.",
+    "questions": [
+      "What are the indications for tracheostomy in children and how do they differ from adults?",
+      "What will you assess preoperatively?",
+      "How would you conduct the anaesthetic?",
+      "What are the criteria and steps for eventual decannulation?"
+    ],
+    "answer": [
+      {"h": "1. Indications and paediatric context", "points": [
+        "Indications are **long-term ventilation** (chronic lung or neuromuscular disease), **secretion clearance and aspiration protection**, and **fixed airway obstruction** (stenosis, masses, craniofacial); rarely at EXIT for antenatally diagnosed obstruction.",
+        "**One-third are under 1 year and two-thirds under 4 years**.",
+        "**Up to a quarter have a difficult airway**, and intubation is sometimes impossible.",
+        "Children tolerate prolonged intubation, and paediatric tracheostomies are **more often permanent**; temporary ones stay 1–2 years."
+      ]},
+      {"h": "2. Preoperative assessment", "points": [
+        "Establish the **indication, tube type, size and date of last change**.",
+        "Assess **respiratory state and home ventilation settings**.",
+        "Review comorbidities and **previous upper airway management**.",
+        "**Check the emergency box before induction** and read the bedhead sign before any airway intervention."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "Use an **inhalational induction via the tube**.",
+        "A **large leak** around an uncuffed tube makes induction slow; a mask with the stoma occluded may be needed.",
+        "Options: keep her tube, swap to a **cuffed tracheostomy tube**, or use a **cuffed reinforced ETT** through the stoma.",
+        "**Agree the plan in advance** with ENT and **replace the original tube at the end**."
+      ]},
+      {"h": "4. Decannulation", "points": [
+        "The **underlying cause must be treated** with no further surgery planned.",
+        "**Downsize the tube** and perform endoscopy.",
+        "Undertake a **daytime capping trial and a capped sleep study**.",
+        "Admit for **24–48 h**; some need fistula closure."
+      ]}
+    ],
+    "followup": "Why are most paediatric tracheostomy tubes uncuffed and without an inner cannula?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the ward to a 2-year-old with an established tracheostomy who is suddenly distressed, desaturating to 78% and has poor chest movement. A nurse says the child was well 10 minutes ago.",
+    "questions": [
+      "What are the main causes of death related to tracheostomy?",
+      "Describe the NTSP paediatric emergency algorithm.",
+      "What should the emergency box contain?",
+      "How should suction be performed safely?"
+    ],
+    "answer": [
+      {"h": "1. Complications", "points": [
+        "Complications are reported in **10–58%**.",
+        "Causes of death: **obstruction > misplacement > decannulation**.",
+        "They are more common in **emergencies, the very ill and the young**, and **most are preventable**."
+      ]},
+      {"h": "2. Emergency algorithm", "points": [
+        "Give **high-flow O₂ to the face and stoma** and call for help.",
+        "**Check patency with a suction catheter**.",
+        "If the catheter **cannot pass, remove the tube**; make **up to 3 reinsertion attempts**, the last using a **half-size smaller tube over a suction catheter**.",
+        "Then **oxygenate via the upper airway or the stoma**."
+      ]},
+      {"h": "3. Emergency box and bedhead sign", "points": [
+        "**Same-size and half-size smaller tubes**.",
+        "Scissors, tapes, lubricant, syringe and suction catheter.",
+        "The **bedhead sign** distinguishes a new from an established tracheostomy and becomes the child's **tracheostomy passport**.",
+        "Keep the box **with the child** at all times."
+      ]},
+      {"h": "4. Suction and accessories", "points": [
+        "Suction **no more than 0.5 cm beyond the tube tip**, with a **catheter twice the tracheostomy tube size**; measure and record the depth.",
+        "**Humidification is essential** (HME, nebulisers, humidifier).",
+        "A **speaking valve** is one-way and needs a leak around the tube; so **never use it asleep or with the cuff inflated**."
+      ]}
+    ],
+    "followup": "How does management differ if this were a new tracheostomy only 3 days old?"
+  },
+  {
+    "topic": "Short viva",
+    "stem": "A 9-month-old infant with a craniofacial syndrome and fixed upper airway obstruction is having a surgical tracheostomy.",
+    "questions": [
+      "Describe the surgical technique and how it differs from adults.",
+      "What postoperative care is needed until the first tube change?",
+      "Which tube types and cuff colours should you know about?"
+    ],
+    "answer": [
+      {"h": "1. Insertion", "points": [
+        "Paediatric tracheostomy is an **open procedure**; percutaneous is only for older children.",
+        "**Shoulder roll with neck extended**, and **clear drapes**.",
+        "**Vertical incision through rings 3–4**, with **no cartilage window**.",
+        "Place **stay and maturation sutures**, and obtain a **CXR** afterwards."
+      ]},
+      {"h": "2. After insertion", "points": [
+        "The **stoma matures on days 3–7**.",
+        "The **first change is at about 1 week** by trained ENT staff.",
+        "**Stay sutures are taped to the chest** until then.",
+        "**High-risk patients go to ICU until the first change**."
+      ]},
+      {"h": "3. Tube types", "points": [
+        "Tubes are **sized by internal diameter**; neonatal tubes are shorter.",
+        "Cuffs: **air (blue), water (clear), foam (red)**.",
+        "**Bivona tubes are not MRI-safe**; Shiley PVC tubes are MRI-compatible."
+      ]}
+    ],
+    "followup": "Which tracheostomy tubes are MRI-safe, and why does it matter which cuff type a child has?"
+  }
+]

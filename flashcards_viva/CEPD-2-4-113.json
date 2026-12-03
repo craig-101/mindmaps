@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old is brought into the emergency department after a 2-day respiratory illness. She is unresponsive, cyanosed and making no respiratory effort. You cannot feel a carotid pulse and the monitor shows a slow, broad complex rhythm that becomes asystole.",
+    "questions": [
+      "Why do children usually arrest, and how does this differ from adults?",
+      "What are your first priorities and how will you estimate her weight?",
+      "How will you give drugs and fluids, and in what doses?",
+      "Which reversible causes will you look for and how would you treat them?"
+    ],
+    "answer": [
+      {"h": "1. Why children arrest", "points": [
+        "Paediatric arrest is usually **hypoxic, not primarily cardiac**: respiratory failure leads to bradycardia and then to arrest.",
+        "For this reason the presenting rhythms are mostly **asystole or PEA** (non-VF/VT), which are the commonest arrest rhythms in children.",
+        "A heart rate **below 60 with poor perfusion is treated as asystole**, because by then the myocardium is failing from hypoxia.",
+        "Survival is poor and neurological sequelae can be devastating, which is why **continuous good BLS** with rapid oxygenation is central."
+      ]},
+      {"h": "2. First priorities", "points": [
+        "Give **high-flow oxygen by bag-valve-mask**, which delivers about 90%, because correcting hypoxia addresses the usual cause.",
+        "Attach the monitor/defibrillator; there is **no precordial thump** in children.",
+        "Advanced techniques run alongside, not instead of, effective BLS: rapid oxygenation and effective compressions.",
+        "Estimate weight as **2 × (age + 4)** for ages 1–10: here 2 × (3 + 4) = **14 kg**. A Broselow tape or Oakley chart can also be used."
+      ]},
+      {"h": "3. Access, airway and drugs", "points": [
+        "If IV access fails, use **intraosseous** access (particularly in infants); any IV drug can be given IO.",
+        "**Adrenaline 10 µg/kg IV or IO every 3 min**, which is 0.1 ml/kg of 1:10 000 (about 1.4 ml here).",
+        "Under the 2000 guidelines tracheal adrenaline was 100 µg/kg if there was no vascular access.",
+        "Intubate and **confirm placement with CO₂**; once intubated, ventilation becomes asynchronous with compressions.",
+        "Fluid boluses are **20 ml/kg** for hypovolaemia."
+      ]},
+      {"h": "4. Reversible causes", "points": [
+        "Work through the **4 Hs and 4 Ts** while CPR continues.",
+        "Hypovolaemia: **20 ml/kg boluses**.",
+        "Hypoglycaemia (glucose < 3): **5 ml/kg of 10% dextrose**.",
+        "Give **bicarbonate only for a measured acidosis**, not empirically."
+      ]}
+    ],
+    "followup": "What has changed in the guidance since this 2000-era review, for initial breaths, compression ratio and shock energy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-month-old infant is found collapsed at home by a parent who is alone and is a nurse. Later, in the emergency department, the infant's monitor shows ventricular fibrillation.",
+    "questions": [
+      "Describe infant basic life support: airway, breathing and circulation.",
+      "How should a lone rescuer call for help, and how do compressions differ by age?",
+      "How common is VF in children, and what causes it?",
+      "How would you defibrillate and which antiarrhythmics would you use?"
+    ],
+    "answer": [
+      {"h": "1. Airway, breathing, circulation", "points": [
+        "Open the airway with **head tilt/chin lift**, or jaw thrust if trauma is suspected; **no blind finger sweep**, which may push a foreign body further in.",
+        "If the chest does not rise despite correct technique, **suspect a foreign body**.",
+        "Look, listen and feel for 10 s, then give **2 effective breaths (up to 5 attempts)**; in an infant use **mouth to mouth-and-nose**.",
+        "Breaths should be **slow (1–1.5 s) and low pressure**.",
+        "A healthcare professional checks the **brachial pulse in an infant** (carotid in a child); start CPR if there is no pulse or if HR < 60 with poor perfusion."
+      ]},
+      {"h": "2. Calling for help and compressions", "points": [
+        "A lone rescuer gives **1 minute of CPR first** before going for help, because the arrest is usually hypoxic and early oxygenation matters most.",
+        "An infant can be **carried to the phone** so CPR is barely interrupted.",
+        "Infant compressions: **2 fingers, or the 2-thumb encircling technique**, on the lower third of the sternum at 100/min, ratio **5:1** (2000).",
+        "Under 8 years: heel of one hand, 5:1; 8 years and over: two hands, **15:2**.",
+        "Compressions and breaths are synchronised **until intubated**, then ventilation is asynchronous."
+      ]},
+      {"h": "3. VF in children", "points": [
+        "VF/pulseless VT accounts for **only 7–15%** of paediatric arrests, because most arrests are hypoxic.",
+        "Think of **hypothermia, tricyclic overdose and underlying cardiac disease**."
+      ]},
+      {"h": "4. Defibrillation and drugs", "points": [
+        "The 2000 sequence was **2, 2, 4 J/kg, then 4 J/kg**.",
+        "Use **paediatric paddles under 10 kg**, so this infant needs them.",
+        "**Amiodarone 5 mg/kg** for shock-resistant VF; **lidocaine 1 mg/kg** is the alternative.",
+        "In 2000 adult AEDs were for **8 years and over**; attenuated pads limit the energy delivered. The tip notes AEDs are now used at any age (RCUK 2021)."
+      ]}
+    ],
+    "followup": "Why is a lone rescuer told to perform a minute of CPR before calling for help in a child, when an adult rescuer would call first?"
+  }
+]

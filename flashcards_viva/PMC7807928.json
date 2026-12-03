@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 7-year-old, 22 kg boy with HbSS sickle cell disease is listed for elective laparoscopic cholecystectomy. He takes hydroxyurea, penicillin and folate. He was diagnosed on newborn screening and has needed several transfusions in the past. Hb is 75 g/L.",
+    "questions": [
+      "Explain the pathophysiology of sickle cell disease.",
+      "How will you prepare him for surgery?",
+      "What are the key points of intraoperative management?",
+      "What will you watch for postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "A **valine for glutamate substitution at position 6 of the β-chain** produces HbS.",
+        "HbS **polymerises at low oxygen tension**, causing sickling, with endothelial and platelet activation leading to vaso-occlusion and haemolysis.",
+        "**HbF protects for the first 4–6 months** of life.",
+        "HbSS is sickle cell anaemia; HbSC and HbSβ-thalassaemia also cause disease, while the trait is usually harmless."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "Surgery in a **specialist centre, not as a day case**.",
+        "FBC, HbS %, U&E; no routine preop retest for the diagnosis as he was screened.",
+        "**Crossmatch early**: previous transfusions mean antibodies may make it slow.",
+        "**Top-up transfusion before major surgery to Hb ~100 g/L**, or exchange if HbS is high, discussed with haematology.",
+        "Check he has had **transcranial Doppler within 12 months**; note hydroxyurea may cause neutropenia."
+      ]},
+      {"h": "3. Intraoperative", "points": [
+        "Put him **first on the list** to limit fasting; allow clear fluids freely and start IV maintenance.",
+        "**Avoid hypoxia, cold and acidosis**, which all promote sickling.",
+        "Avoid tourniquets if possible.",
+        "**Laparoscopy may reduce acute chest syndrome** compared with open surgery."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "Vaso-occlusion and **acute chest syndrome are the commonest complications**.",
+        "Give **oxygen and incentive spirometry**, with early mobilisation.",
+        "**Good analgesia avoids hypoventilation**, which predisposes to ACS.",
+        "Monitor closely for ACS: fever, chest signs and a new infiltrate."
+      ]}
+    ],
+    "followup": "Why are hypoxia, hypothermia and acidosis particularly harmful in sickle cell disease?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old with HbSS develops fever, cough and reduced breath sounds on the left two days after an open appendicectomy. Chest X-ray shows a new left lower lobe infiltrate. He is in pain.",
+    "questions": [
+      "What is the diagnosis and how common is it after this operation?",
+      "How will you manage it?",
+      "How will you manage his pain?",
+      "What other life-threatening complications of SCD occur in children?"
+    ],
+    "answer": [
+      {"h": "1. Acute chest syndrome", "points": [
+        "**Fever, chest signs and a new infiltrate** define acute chest syndrome.",
+        "It is **commonest at age 2–4 years**.",
+        "ACS follows **appendicectomy in 8.7%** of cases."
+      ]},
+      {"h": "2. Management", "points": [
+        "Give **oxygen, analgesia and antibiotics**.",
+        "**Transfuse to Hb ~100 g/L**, discussing with haematology.",
+        "**Avoid fluid overload** in ACS.",
+        "Incentive spirometry and mobilisation help prevent progression."
+      ]},
+      {"h": "3. Pain", "points": [
+        "**Assess pain promptly.**",
+        "Use **multimodal analgesia** with paracetamol and an NSAID.",
+        "**Intranasal fentanyl early**, then IV morphine or PCA.",
+        "Good analgesia prevents hypoventilation, which would worsen ACS."
+      ]},
+      {"h": "4. Other complications", "points": [
+        "**Infection**, which is why penicillin is given from 3 months to 5 years with extra vaccines.",
+        "**Splenic sequestration** in infants; parents are taught splenic palpation.",
+        "**Stroke**: 11% by age 20, hence TCD screening from age 2; stroke risk also follows splenectomy.",
+        "**Aplastic crisis** from parvovirus."
+      ]}
+    ],
+    "followup": "Why do infants with sickle cell disease rarely have symptoms before about 4–6 months of age?"
+  }
+]

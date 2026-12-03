@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60 kg woman has bilateral intercostal blocks with 0.5% bupivacaine for rib fractures. Shortly afterwards she complains of perioral tingling and tinnitus, then has a seizure and becomes bradycardic and hypotensive.",
+    "questions": [
+      "What is the maximum safe dose of bupivacaine for her, and why was this site high risk?",
+      "Describe the clinical features of local anaesthetic systemic toxicity.",
+      "How will you manage her?",
+      "Why is bupivacaine particularly cardiotoxic, and are there safer alternatives?"
+    ],
+    "answer": [
+      {"h": "1. Dose and site", "points": [
+        "Maximum **bupivacaine 2 mg/kg**: for 60 kg that is 120 mg, which is only **24 ml of 0.5%**.",
+        "Risk rises with vascular sites: **intercostal > caudal > epidural > brachial plexus**.",
+        "**Adrenaline lowers the peak plasma level** and extends duration."
+      ]},
+      {"h": "2. Features of LAST", "points": [
+        "**CNS toxicity usually comes first**: perioral tingling, tinnitus, seizures, coma.",
+        "**Cardiovascular** effects follow: arrhythmias and **cardiovascular collapse**.",
+        "**Bupivacaine is the most cardiotoxic** local anaesthetic."
+      ]},
+      {"h": "3. Management", "points": [
+        "**Stop injecting, call for help**, secure the airway and give **oxygen**.",
+        "**Treat seizures** with a benzodiazepine or propofol.",
+        "**Lipid emulsion 20%: 1.5 ml/kg bolus then 15 ml/kg/h**; for 60 kg that is 90 ml then 900 ml/h.",
+        "**Prolonged CPR may be needed**; follow the **AAGBI LAST guideline**."
+      ]},
+      {"h": "4. Cardiotoxicity", "points": [
+        "Bupivacaine binds cardiac Na⁺ channels **'fast-in, slow-out'**, so block persists.",
+        "**Levobupivacaine and ropivacaine are chiral (single enantiomer)** and safer than racemic bupivacaine.",
+        "**Ropivacaine** is the S-enantiomer with **less motor block and cardiotoxicity**."
+      ]}
+    ],
+    "followup": "Which local anaesthetic causes methaemoglobinaemia and through which metabolite?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with a dental abscess needs an incision and drainage. The dentist complains that lidocaine 'never works' in infected tissue. The examiner asks you to explain the pharmacology of local anaesthetics.",
+    "questions": [
+      "Describe the structure and classification of local anaesthetics.",
+      "How do local anaesthetics block nerve conduction?",
+      "Which physicochemical properties determine onset, potency and duration?",
+      "Why is the block poor in infected tissue, and how can onset be speeded?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "**Aromatic ring – intermediate chain – tertiary amine**.",
+        "**Esters** (cocaine, procaine, chloroprocaine, tetracaine) are hydrolysed by **plasma esterases**; allergy comes from **PABA** metabolites.",
+        "**Amides** (lidocaine, prilocaine, bupivacaine, levobupivacaine, ropivacaine) are metabolised in the **liver**."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "The **unionised form crosses the nerve membrane**.",
+        "Inside, the **ionised form blocks the Na⁺ channel from the inside**.",
+        "Block is **use-dependent**: the drug binds **open or inactivated channels**."
+      ]},
+      {"h": "3. Properties", "points": [
+        "**pKa determines onset**: the closer to pH 7.4, the more unionised drug and the faster the onset.",
+        "**Lipid solubility determines potency**.",
+        "**Protein binding determines duration**.",
+        "All are **vasodilators except cocaine**, which is a vasoconstrictor."
+      ]},
+      {"h": "4. Effect of pH", "points": [
+        "In **infection or acidosis** more drug is **ionised**, so less crosses the membrane: block is **slower and weaker**.",
+        "**Adding bicarbonate speeds onset** by increasing the unionised fraction.",
+        "This explains the dentist's experience with abscesses."
+      ]}
+    ],
+    "followup": "What are the maximum doses of lidocaine with and without adrenaline, and why does adrenaline allow a higher dose?"
+  }
+]

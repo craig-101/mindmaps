@@ -1,0 +1,99 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-month-old, 4.5 kg infant with critical aortic stenosis and signs of heart failure is listed for balloon aortic valvuloplasty in the cardiac catheterisation laboratory. Echo shows impaired left ventricular function and pulmonary hypertension.",
+    "questions": [
+      "How will you assess and quantify the risk?",
+      "What should be covered in the briefing?",
+      "What are the specific risks of aortic valvuloplasty?",
+      "What are the anaesthetic considerations for technique and anticoagulation?"
+    ],
+    "answer": [
+      {"h": "1. Risk assessment", "points": [
+        "Review the **echo, signs of heart failure and baseline SpO₂**.",
+        "Use a risk score such as **CRISP**: risk ranges from **1% (CRISP 1) to 36.8% (CRISP 5)**.",
+        "**Pulmonary hypertension carries a 1.4% catastrophic event rate**, and infants under 2 kg have 12%.",
+        "Cardiac arrest occurs in **0.8–1.6% of CCL cases**, mostly bradycardia and PEA/asystole."
+      ]},
+      {"h": "2. Briefing", "points": [
+        "Use a **CCL-specific WHO checklist**.",
+        "Agree the **vascular access plan** and previous puncture sites, **anticoagulation and extra equipment**.",
+        "**Plan the postoperative destination early**.",
+        "For high-risk cases, have **ECMO/CPB plans and access agreed**."
+      ]},
+      {"h": "3. Aortic valvuloplasty", "points": [
+        "It **halves the gradient** but causes **aortic regurgitation in up to 28%**.",
+        "There is a **high arrest risk** from ischaemia and arrhythmia, so **be ready for arrest**."
+      ]},
+      {"h": "4. Technique", "points": [
+        "Consider the effects of drugs on **SVR, PVR and shunts**; **IV or gas induction are both safe**.",
+        "**Sedation risks hypercapnia, which raises PVR**, a particular danger with pulmonary hypertension.",
+        "**Heparin 50–100 units/kg**, aiming for **ACT >200 s**.",
+        "**De-air every line**, because shunts make paradoxical embolism likely."
+      ]}
+    ],
+    "followup": "What physiology does the cardiologist need during diagnostic catheterisation, and how would you provide it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 5-year-old, 18 kg, is having device closure of a secundum ASD in the cardiac catheterisation laboratory under general anaesthesia with TOE guidance.",
+    "questions": [
+      "What practical challenges does the CCL environment pose?",
+      "How do you protect yourself and the child from radiation?",
+      "What complications are specific to septal device closure?",
+      "What general complications occur, and how do you manage emergence?"
+    ],
+    "answer": [
+      {"h": "1. Laboratory challenges", "points": [
+        "It is a **remote site with limited access** to a small patient.",
+        "The **arms are above the head**; lines and infusions must be de-aired.",
+        "A **TOE probe may compress the airway or vessels** in small children.",
+        "**Noise and distance**: consider headsets."
+      ]},
+      {"h": "2. Radiation safety", "points": [
+        "Wear a **lead apron, thyroid shield and glasses**, and use screens.",
+        "Apply **time, distance and shielding**, and wear a dosimeter.",
+        "**Children are more radiosensitive** and the dose is cumulative.",
+        "**Cine acquisition gives the highest doses**."
+      ]},
+      {"h": "3. Septal procedures", "points": [
+        "**ASD device closure is possible in 85–90% of secundum defects**.",
+        "**Device embolisation occurs in ~1%**, mostly within 24 h.",
+        "VSD closure is undertaken if **Qp:Qs >1.5**, with a perventricular option; **membranous VSD devices risk heart block**."
+      ]},
+      {"h": "4. General complications and emergence", "points": [
+        "Major adverse events occur in about **7.2% (IMPACT)**.",
+        "**Vascular events up to one-third**, with **arterial thrombus the commonest**.",
+        "Bleeding, tamponade, arrhythmia and air embolus.",
+        "**Deep extubation protects the puncture sites** from coughing."
+      ]}
+    ],
+    "followup": "A newborn with transposition of the great arteries needs a balloon atrial septostomy. What is its purpose?"
+  },
+  {
+    "topic": "Short viva",
+    "stem": "An 11-year-old with repaired Tetralogy of Fallot is listed for percutaneous pulmonary valve replacement, and a 2-week-old with a duct-dependent circulation is listed for a ductal stent.",
+    "questions": [
+      "What are the risks of percutaneous pulmonary valve replacement?",
+      "What are the risks of ductal and vessel interventions?",
+      "What can be done for very small babies?"
+    ],
+    "answer": [
+      {"h": "1. PPVR", "points": [
+        "Risks include **RVOT tear** and **coronary compression**.",
+        "Pulmonary valvuloplasty carries a **mortality of up to 6%**."
+      ]},
+      {"h": "2. Duct and vessels", "points": [
+        "**Ductal stents** are used in duct-dependent circulations; **duct spasm may need emergency surgery**.",
+        "PA angioplasty/stenting has **14% complications**; **rupture causes lung or pleural bleeding**.",
+        "**Stent embolisation up to 6%**; coarctation stents allow later upsizing."
+      ]},
+      {"h": "3. Small babies", "points": [
+        "**PDA closure is now possible under 1 kg**.",
+        "**Hybrid procedures** can treat children previously deemed unsuitable.",
+        "Infants under 2 kg have a **12% catastrophic event rate**, so plan accordingly."
+      ]}
+    ],
+    "followup": "Why do surgeons and cardiologists favour percutaneous procedures over sternotomy and bypass, and what does this mean for the patients the anaesthetist now sees?"
+  }
+]

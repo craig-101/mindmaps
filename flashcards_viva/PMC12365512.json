@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 9-year-old boy with ataxia telangiectasia is listed for bronchoscopy and lavage for recurrent chest infections. He has dysphagia, frequent sinopulmonary infections and is underweight. His mother asks whether he will need a CT scan.",
+    "questions": [
+      "What is ataxia telangiectasia and what are its features?",
+      "What will you assess and optimise preoperatively?",
+      "Outline your anaesthetic technique.",
+      "What are the key postoperative concerns?"
+    ],
+    "answer": [
+      {"h": "1. The condition", "points": [
+        "Caused by the **ATM gene**; incidence 1 in 100,000, with life expectancy about 25 years.",
+        "Features: **ataxia, oculomotor apraxia, chorea and telangiectasia**.",
+        "**Dysphagia leads to aspiration** and **immunodeficiency leads to sinopulmonary infection**.",
+        "There is a risk of **lymphoma and leukaemia** and **radiation sensitivity**."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "**Minimise ionising radiation**: limit X-rays and CT.",
+        "**Screen for infection and diabetes**.",
+        "Consider **immunoglobulin replacement** and **optimise nutrition**.",
+        "Manage in a **specialist centre with the MDT**."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "**IV induction** with an **antisialagogue** and a **cuffed tube**, given the aspiration risk.",
+        "Use a **non-depolarising neuromuscular blocker**; avoid suxamethonium where there is muscle atrophy.",
+        "He is **opioid sensitive**, so titrate carefully."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Awake extubation** because of dysphagia and aspiration risk.",
+        "**Prevent hypothermia**.",
+        "Monitor for **bleeding, infection and ischaemia**."
+      ]}
+    ],
+    "followup": "Why should X-rays and CT be limited in ataxia telangiectasia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 7-year-old girl with Fanconi anaemia is listed for bone marrow harvest preparation and central line insertion before stem cell transplant. Her platelet count is 30 × 10⁹/l and haemoglobin 85 g/l. A second child on the list has Cockayne syndrome.",
+    "questions": [
+      "What are the features of Fanconi anaemia?",
+      "What specific precautions apply to her anaesthetic and blood products?",
+      "What are the airway and cardiovascular concerns in Cockayne syndrome?",
+      "Which principles are common to all DNA repair disorders?"
+    ],
+    "answer": [
+      {"h": "1. Fanconi anaemia", "points": [
+        "**Impaired DNA crosslink repair**; about 3 per million.",
+        "**Skeletal defects, café au lait spots and VACTERL overlap**.",
+        "**Bone marrow failure**: anaemia, thrombocytopenia and infection.",
+        "Endocrine disorders and early cancers; **stem cell transplant is curative**."
+      ]},
+      {"h": "2. Precautions", "points": [
+        "Discuss with haematology: blood must be **irradiated, leucocyte-depleted and not from relatives**.",
+        "**Avoid nasal intubation** because she is thrombocytopenic.",
+        "**Avoid N₂O** and use **caution with high FiO₂**.",
+        "**Neuraxial and deep blocks may be precluded**; use strict asepsis and blood-sparing surgery. Lower limbs may be needed for access and BP measurement."
+      ]},
+      {"h": "3. Cockayne syndrome", "points": [
+        "Caused by **ERCC genes**: progeria with photosensitivity.",
+        "**Retrognathia, prominent incisors and a beak nose** make mask ventilation and intubation difficult; use a **videolaryngoscope first line**.",
+        "Use **smaller cuffed tubes** because of subglottic narrowing.",
+        "**Early cardiovascular and renal disease**: avoid BP swings and hypertensive surges; avoid NSAIDs and long-acting opioids if there is hepatorenal impairment."
+      ]},
+      {"h": "4. Common principles", "points": [
+        "Manage in **specialist centres with the MDT**.",
+        "**Plan for a difficult airway**.",
+        "**Screen for aspiration and infection**.",
+        "Monitor for **bleeding, infection and ischaemia** afterwards."
+      ]}
+    ],
+    "followup": "What are the three requirements for blood products in Fanconi anaemia, and which other perioperative techniques may be precluded by her thrombocytopenia?"
+  }
+]

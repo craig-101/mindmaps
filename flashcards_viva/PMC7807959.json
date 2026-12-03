@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-week-old boy weighing 3.8 kg has had projectile non-bilious vomiting for 4 days and has lost weight. Ultrasound confirms pyloric stenosis. Capillary gas: pH 7.53, BE +9, Cl⁻ 86 mmol/L, K⁺ 2.9 mmol/L. He is lethargic with cool peripheries.",
+    "questions": [
+      "Explain this biochemical picture.",
+      "Why does this matter to the anaesthetist?",
+      "How would you correct his fluids and electrolytes?",
+      "What targets must be met before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Biochemistry", "points": [
+        "Vomiting gastric contents loses **H⁺, Cl⁻, K⁺ and water**, producing a **hypochloraemic, hypokalaemic metabolic alkalosis**.",
+        "As he becomes dehydrated, **aldosterone** conserves sodium but **worsens K⁺ loss**.",
+        "This eventually produces a **paradoxical aciduria** despite the systemic alkalosis."
+      ]},
+      {"h": "2. Apnoea risk", "points": [
+        "**Alkalosis depresses breathing**.",
+        "**CSF pH lags plasma pH by hours**, so respiratory depression can persist after the plasma has been corrected.",
+        "This is why the alkalosis must be **corrected before surgery** and why **all infants are monitored for postoperative apnoea**."
+      ]},
+      {"h": "3. Fluid correction", "points": [
+        "This is a **medical, not a surgical, emergency**.",
+        "He appears shocked, so give a **20 ml/kg isotonic bolus** (76 ml).",
+        "Then **0.45% saline with 5% glucose and KCl at 150 ml/kg/day**, reducing to **100 ml/kg/day** once corrected."
+      ]},
+      {"h": "4. Preoperative targets", "points": [
+        "**pH 7.30–7.45**.",
+        "**Cl⁻ 95–112 mmol/L**.",
+        "**Base excess −4 to +2.5**.",
+        "**K⁺ 3.5–5.5 mmol/L**."
+      ]}
+    ],
+    "followup": "His plasma bicarbonate has normalised but he is still slow to breathe after extubation. Why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same infant is now biochemically corrected and listed for laparoscopic pyloromyotomy. He has a nasogastric tube in situ that has drained very little over the past few hours, and a working IV cannula.",
+    "questions": [
+      "How will you make sure his stomach is empty before induction?",
+      "What are the principles of induction in this infant?",
+      "Describe your induction technique.",
+      "How will you maintain anaesthesia and provide analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Emptying the stomach", "points": [
+        "Check the NG tube is at a **depth > 20 cm and not blocked**; a tube that drains little may be blocked, so **replace it with a 14 Fr OG tube**.",
+        "**Aspirate with the infant supine, left lateral, prone and right lateral** to drain all parts of the stomach.",
+        "**Gastric ultrasound** in the right lateral position can confirm an **empty antrum**."
+      ]},
+      {"h": "2. Principles", "points": [
+        "Achieve **deep anaesthesia and full neuromuscular block before laryngoscopy**, which reduces aspiration risk.",
+        "**Avoid cricoid pressure in infants**.",
+        "Use **gentle mask ventilation**, as infants have a **low FRC** and desaturate quickly, but **avoid gastric inflation**.",
+        "Avoid neck flexion caused by the large occiput. **Awake intubation is no longer advised**."
+      ]},
+      {"h": "3. Technique", "points": [
+        "IV: **propofol 3 mg/kg or ketamine 2 mg/kg**, with **suxamethonium 2 mg/kg**, **atracurium 0.5 mg/kg** or **rocuronium 0.3–0.7 mg/kg**.",
+        "Inhalational: **sevoflurane 4–6% via a T-piece**, but only with a **working IV cannula** first; then atracurium 0.5 mg/kg (onset about 1 min).",
+        "Intubate with a **size 3.0 Microcuff tube**."
+      ]},
+      {"h": "4. Maintenance and analgesia", "points": [
+        "**Sevoflurane or desflurane in air/O₂**; **avoid N₂O**; isoflurane is associated with **more apnoea**.",
+        "For laparoscopy keep **intra-abdominal pressure ≤ 10 mmHg** and watch the CO₂.",
+        "**Rectus sheath block** (open, umbilical), **TAP block or wound infiltration**; **opioids are rarely needed**.",
+        "**Paracetamol 7.5 mg/kg 6-hourly at 36–44 weeks**; **double-check doses in mg and ml**."
+      ]}
+    ],
+    "followup": "Why do we avoid cricoid pressure in infants, and what do you rely on instead to reduce aspiration risk?"
+  }
+]

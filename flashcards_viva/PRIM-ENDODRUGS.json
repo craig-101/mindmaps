@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with type 2 diabetes is listed for a morning laparoscopic cholecystectomy. He takes metformin, gliclazide, dapagliflozin and a weekly GLP-1 agonist injection, plus glargine at night. His HbA1c is high and he is likely to miss more than one meal.",
+    "questions": [
+      "Explain how each of his diabetic drugs works and its main perioperative risk.",
+      "How would you manage his insulin and glucose perioperatively?",
+      "Why is the SGLT2 inhibitor a particular concern?",
+      "What is the anaesthetic relevance of the GLP-1 agonist?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms and risks", "points": [
+        "**Metformin** **reduces hepatic gluconeogenesis**; the risk is **lactic acidosis**, and renal function should be checked with contrast.",
+        "**Gliclazide** (a sulfonylurea) **increases insulin release**, so the risk is **hypoglycaemia** when fasting.",
+        "**Dapagliflozin** (an SGLT2 inhibitor, '-gliflozin') causes **glycosuria**.",
+        "**Glargine** is a **long-acting** basal insulin."
+      ]},
+      {"h": "2. Perioperative plan", "points": [
+        "**Minimise starvation**: put him **first on the list**.",
+        "**Continue basal insulin at a reduced dose** while fasting.",
+        "Use a **variable-rate IV insulin infusion** because he will miss **> 1 meal** and has **poor control**; **short-acting soluble insulin (Actrapid)** is used for IV infusions.",
+        "**Target glucose ≈ 6–10 mmol/l**."
+      ]},
+      {"h": "3. SGLT2 inhibitors", "points": [
+        "They can cause **euglycaemic DKA**, so ketoacidosis may be missed if glucose is normal.",
+        "They should be **stopped before surgery**."
+      ]},
+      {"h": "4. GLP-1 agonists", "points": [
+        "GLP-1 agonists **delay gastric emptying**.",
+        "This creates an **aspiration risk** at induction despite fasting.",
+        "DPP-4 inhibitors ('-gliptins') are a related class."
+      ]}
+    ],
+    "followup": "Name a rapid-acting insulin analogue and an intermediate-acting insulin."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 40-year-old woman with Crohn's disease has taken prednisolone 20 mg daily for 3 months and is listed for a bowel resection. She also has hyperthyroidism treated with carbimazole. The examiner asks about corticosteroids and thyroid drugs.",
+    "questions": [
+      "Compare the relative glucocorticoid and mineralocorticoid potencies of common steroids.",
+      "Is she at risk of adrenal suppression, and how would you provide steroid cover?",
+      "What are the side effects of long-term steroids?",
+      "How do antithyroid drugs work, and how is thyroid storm treated?"
+    ],
+    "answer": [
+      {"h": "1. Relative potencies", "points": [
+        "**Hydrocortisone**: glucocorticoid 1, mineralocorticoid 1.",
+        "**Prednisolone**: glucocorticoid **4**, with some mineralocorticoid activity.",
+        "**Dexamethasone**: glucocorticoid **25–30** with **negligible mineralocorticoid**, so it is a potent pure glucocorticoid.",
+        "**Fludrocortisone** is a **strong mineralocorticoid**."
+      ]},
+      {"h": "2. Adrenal suppression and cover", "points": [
+        "Suppression occurs with **> 5 mg prednisolone for > 4 weeks**, so at 20 mg for 3 months she is at risk.",
+        "**Continue her usual dose**.",
+        "**Add hydrocortisone at induction** and continue for **24–72 h depending on surgical severity**; a bowel resection is major surgery."
+      ]},
+      {"h": "3. Steroid side effects", "points": [
+        "**Hyperglycaemia**.",
+        "**Poor healing** and **infection**, both relevant to bowel surgery.",
+        "**Osteoporosis**."
+      ]},
+      {"h": "4. Thyroid drugs", "points": [
+        "**Carbimazole and propylthiouracil block thyroid hormone synthesis**.",
+        "**Levothyroxine** has a **long half-life**, so one missed day is acceptable.",
+        "**Thyroid storm** is treated with a **β-blocker, antithyroid drugs, iodine, steroids and cooling**."
+      ]}
+    ],
+    "followup": "What are octreotide and desmopressin used for perioperatively?"
+  }
+]

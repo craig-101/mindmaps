@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old boy (18 kg) with acute lymphoblastic leukaemia is listed for insertion of a tunnelled central line, bone marrow aspirate and intrathecal chemotherapy. Bloods: Hb 72 g/l, platelets 8 × 10⁹/l, neutrophils 0.4 × 10⁹/l, K⁺ 5.9 mmol/l, phosphate high, calcium low.",
+    "questions": [
+      "What problems do his blood results raise?",
+      "What is tumour lysis syndrome?",
+      "What tumour-related problem must you exclude before anaesthesia?",
+      "What procedures will he need anaesthesia for during his treatment?"
+    ],
+    "answer": [
+      {"h": "1. Haematology", "points": [
+        "Cancer is **both prothrombotic and a bleeding risk**.",
+        "**Platelets <10 risk spontaneous bleeding**, so transfuse before procedures.",
+        "**Neutrophils <1.5 mean infection risk**: strict asepsis.",
+        "**Anaemia occurs in >90%** of leukaemia and lymphoma."
+      ]},
+      {"h": "2. Tumour lysis", "points": [
+        "**Raised K⁺, raised phosphate, low Ca²⁺ and raised urate**, as his results suggest.",
+        "It is an **oncological emergency**, causing **AKI and arrhythmias**."
+      ]},
+      {"h": "3. Mediastinal mass", "points": [
+        "**Assess for a mediastinal mass before anaesthesia**, as it can compress the airway and great vessels with a **risk of collapse on induction**.",
+        "Plan with **imaging, spontaneous ventilation, rigid bronchoscopy and ECMO backup**.",
+        "Brain tumours may instead cause raised ICP."
+      ]},
+      {"h": "4. Procedures", "points": [
+        "Diagnostic: **MRI/CT, LP, bone marrow, biopsies**.",
+        "**Central venous access** (Hickman, port), nutrition (NG or gastrostomy), tumour surgery.",
+        "**Repeated intrathecal chemotherapy** and **daily radiotherapy**, which needs remote monitoring and quick recovery.",
+        "Leukaemia is the commonest cancer at age 0–14; survival has greatly improved."
+      ]}
+    ],
+    "followup": "When would you involve PICU early in a child with cancer?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 14-year-old girl who had doxorubicin and cyclophosphamide for a sarcoma, followed by head and neck radiotherapy 4 months ago, needs anaesthesia for a biopsy. She is very anxious after many previous anaesthetics.",
+    "questions": [
+      "What are the effects of chemotherapy relevant to anaesthesia?",
+      "What are the effects of radiotherapy?",
+      "How would you address her psychological needs?",
+      "What supportive care issues arise?"
+    ],
+    "answer": [
+      {"h": "1. Chemotherapy", "points": [
+        "**Anthracyclines (doxorubicin) and cyclophosphamide cause cardiomyopathy**, so consider cardiac assessment.",
+        "Nausea, **mucositis**, anorexia and malnutrition.",
+        "**Immunosuppression** and infection.",
+        "**Steroids cause adrenal suppression**."
+      ]},
+      {"h": "2. Radiotherapy", "points": [
+        "**Mucositis, xerostomia and trismus (3–6 months)**, which may make her airway difficult now.",
+        "Impaired bone growth with facial asymmetry; cognitive effects.",
+        "**Late cardiopulmonary effects**: pericarditis, fibrosis, arrhythmia.",
+        "Proton therapy has **no exit dose** but is only in specialised centres."
+      ]},
+      {"h": "3. Psychological", "points": [
+        "Use an **age-appropriate approach**, as an adolescent differs from a toddler.",
+        "**Repeated anaesthetics cause anxiety**: use **play specialists** and a **consistent team**.",
+        "Recognise family distress, and address **consent and assent**."
+      ]},
+      {"h": "4. Supportive care", "points": [
+        "**Early PICU contact if GCS <13 or septic**.",
+        "**Acute pain in about 70%**, with specialist pain team involvement.",
+        "Late effects and surveillance scans."
+      ]}
+    ],
+    "followup": "Why might this patient's airway be more difficult now than at her first anaesthetic?"
+  }
+]

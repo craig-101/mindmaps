@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 14-month-old boy with achondroplasia is listed for an MRI of his craniocervical junction under GA, followed by grommet insertion. He has a large head, mid-face hypoplasia and moderate obstructive sleep apnoea on polysomnography, and uses NIV at night.",
+    "questions": [
+      "What is achondroplasia and why is foramen magnum stenosis so important?",
+      "How will you assess him preoperatively?",
+      "How will you induce anaesthesia and manage his airway?",
+      "How will you manage emergence and recovery?"
+    ],
+    "answer": [
+      {"h": "1. Achondroplasia", "points": [
+        "The **commonest cause of disproportionate short stature** (1 in 20,000–30,000 births); an **FGFR3 variant inhibits bone growth**; vosoritide (a CNP analogue) is a treatment.",
+        "**Foramen magnum stenosis gives a 50× risk of sudden infant death if undetected.**",
+        "**Screening has cut apnoea deaths from 7.5% to almost zero**, which is why children need regular MRI under GA.",
+        "Airway features: **macrocephaly, mid-face hypoplasia, small mouth, macroglossia**; SDB in up to 59%; excess subcutaneous tissue."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "Usually **ASA 2–3**; assess in clinic with parents; elective cases belong in **experienced tertiary centres** with lifelong MDT care.",
+        "**Review imaging for foramen magnum stenosis**: not flexion/extension films.",
+        "Polysomnography; **bring the home NIV device and harness** on the day.",
+        "**Echo if severe OSA**; low threshold to postpone with a respiratory infection."
+      ]},
+      {"h": "3. Induction and airway", "points": [
+        "**Inhalational induction with in-line neck support**; careful premedication; **keep the neck neutral throughout**.",
+        "Oropharyngeal airway; **ultrasound for vascular access**.",
+        "**Intubate with neuromuscular block, hyperangulated videolaryngoscope first.**",
+        "**SAD seal can be poor**; have a bronchoscope and a second anaesthetist available."
+      ]},
+      {"h": "4. Emergence", "points": [
+        "Reverse block; **awake extubation is usually preferred**.",
+        "**Avoid jaw thrust, because neck extension narrows the canal**: use gentle chin lift.",
+        "**Use the child's own NIV after extubation.**",
+        "Consider overnight oximetry if on NIV; day case is possible."
+      ]}
+    ],
+    "followup": "Why are flexion/extension films not used to assess the craniocervical junction in achondroplasia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 3-year-old girl with achondroplasia is having a 3-hour orthopaedic procedure on her lower limbs. She has limb contractures and severe OSA.",
+    "questions": [
+      "What are your concerns about positioning?",
+      "How will you plan her analgesia and maintenance?",
+      "What are the challenges with vascular access and monitoring?"
+    ],
+    "answer": [
+      {"h": "1. Positioning", "points": [
+        "**Pad bony prominences.**",
+        "**Protect the neck and contracted limbs**, keeping the neck neutral because of foramen magnum stenosis.",
+        "Airway, access and positioning are all challenging."
+      ]},
+      {"h": "2. Analgesia and maintenance", "points": [
+        "Use **regional and opioid-sparing analgesia** with **short-acting opioids**, given her sleep-disordered breathing.",
+        "**PONV prophylaxis and multimodal analgesia.**",
+        "**Careful temperature control.**"
+      ]},
+      {"h": "3. Access", "points": [
+        "Use **ultrasound for vascular access**, as excess subcutaneous tissue makes it difficult.",
+        "Plan postoperative respiratory support with her **own NIV**, and an echo preoperatively for severe OSA."
+      ]}
+    ],
+    "followup": "Why is gentle chin lift preferred over jaw thrust to relieve airway obstruction in achondroplasia?"
+  }
+]

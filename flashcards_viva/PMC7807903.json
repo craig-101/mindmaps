@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-day-old term neonate, 3.2 kg, needs a laparotomy for bowel obstruction. She has been nil by mouth, has lost 8% of her birth weight and has a capillary refill of 4 s with a heart rate of 175/min. Blood glucose is 2.2 mmol/L.",
+    "questions": [
+      "Describe the neonate's fluid physiology in the first days of life.",
+      "How will you correct her deficit and what maintenance fluid will you give?",
+      "How will you manage her glucose?",
+      "How will you guide fluid therapy during surgery?"
+    ],
+    "answer": [
+      {"h": "1. Fluid physiology", "points": [
+        "Neonates have a high ECF, especially preterm, which is lost in a **postnatal diuresis mediated by ANP**; term babies lose 5–10% of weight (up to 15% if preterm).",
+        "The kidney has a **low GFR, poor concentrating ability and immature tubules that lose sodium**, so the neonate is easily overloaded or dried out.",
+        "**ADH is high early** and rises further with hypoxia, sepsis and IPPV, so fluids should be restricted after surgery.",
+        "**No sodium is given until the postnatal diuresis** has occurred."
+      ]},
+      {"h": "2. Deficit and maintenance", "points": [
+        "She is dehydrated: give **20 ml/kg isotonic fluid over less than 10 minutes** and **correct before induction**.",
+        "Term day 1 water requirement is **50–60 ml/kg/day, rising to 150–180 ml/kg/day by day 5**.",
+        "**Hypotonic fluids risk hyponatraemia**; balanced isotonic fluids are now favoured.",
+        "Give fluids by **pump or syringe driver** and track with weights and fluid charts; minimise fasting."
+      ]},
+      {"h": "3. Glucose", "points": [
+        "**Hypoglycaemia is common**: keep glucose **above 2.6 mmol/L**, so she needs treatment now.",
+        "Healthy term neonates can have **isotonic fluid with 1–2.5% glucose**; a separate glucose line is common in the UK.",
+        "**Monitor glucose regularly** and never stop TPN or glucose abruptly before surgery."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Use **HR, BP, capillary refill and urine output**.",
+        "Add **lactate and point-of-care tests**.",
+        "**Transoesophageal Doppler** can complement classical monitoring to guide fluids.",
+        "Use a circle system or HME to reduce respiratory water losses."
+      ]}
+    ],
+    "followup": "Why does neonatal ADH secretion lead you to restrict fluids after surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4 kg infant is having major surgery with expected blood loss of more than 40 ml/kg. Preoperative haematocrit is 38%. Midway through, losses are ongoing and platelets are 80 × 10⁹/L with fibrinogen 0.9 g/L.",
+    "questions": [
+      "What is his blood volume, and what is the significance of his preoperative haematocrit?",
+      "How will you replace intraoperative losses before transfusion is needed?",
+      "When and how will you give red cells, and what are the risks?",
+      "How will you manage his coagulation?"
+    ],
+    "answer": [
+      {"h": "1. Blood volume", "points": [
+        "Term neonates have **80–90 ml/kg** (preterm 90–100; infant over 3 months 70–75).",
+        "A **preoperative haematocrit below 40% is associated with higher mortality**.",
+        "With >40 ml/kg loss expected, **consider tranexamic acid and cell salvage**."
+      ]},
+      {"h": "2. Losses", "points": [
+        "The **'third space' concept is now questioned** and a restrictive approach is favoured.",
+        "Use **balanced salt solution until the transfusion trigger** is reached.",
+        "**Albumin is no longer advocated** for volume."
+      ]},
+      {"h": "3. Red cells", "points": [
+        "Transfuse if **acute loss exceeds 10% of blood volume**; BCSH thresholds guide preterm transfusion, depending on context, gestation and baseline state.",
+        "**1 ml/kg packed red cells raises haematocrit by about 1%**.",
+        "Watch **K⁺ and Ca²⁺**, and warm the blood."
+      ]},
+      {"h": "4. Coagulation", "points": [
+        "Keep **platelets above 100 × 10⁹/L for major surgery**: give 10–20 ml/kg.",
+        "**Aim fibrinogen >1 g/L, and >2 g/L if still bleeding**: cryoprecipitate 5–10 ml/kg.",
+        "**FFP 12–15 ml/kg**, but not for volume.",
+        "TEG data are limited in neonates."
+      ]}
+    ],
+    "followup": "Why is FFP not used as a volume expander in neonates?"
+  }
+]

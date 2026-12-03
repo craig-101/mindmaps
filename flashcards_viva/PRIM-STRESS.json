@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is 24 hours after an open anterior resection. His blood glucose is 11 mmol/L despite not being diabetic, urine output is low, serum Na⁺ is 132 mmol/L and CRP is rising. The surgical team asks why.",
+    "questions": [
+      "Describe the neuroendocrine response to surgery.",
+      "What are the metabolic effects?",
+      "Describe the inflammatory and immune changes.",
+      "How can anaesthetists modify the stress response?"
+    ],
+    "answer": [
+      {"h": "1. Neuroendocrine", "points": [
+        "**Hypothalamic activation → ↑ ACTH, cortisol, GH and ADH.**",
+        "**Sympathetic activation → catecholamines and glucagon.**",
+        "**Insulin action falls (insulin resistance).**",
+        "**Aldosterone and ADH cause Na⁺ and water retention**, explaining his low urine output and dilutional hyponatraemia."
+      ]},
+      {"h": "2. Metabolic", "points": [
+        "**Hyperglycaemia**, from counter-regulatory hormones and insulin resistance.",
+        "**Protein catabolism and negative nitrogen balance.**",
+        "**Lipolysis.**"
+      ]},
+      {"h": "3. Inflammatory", "points": [
+        "Cytokines **IL-6 (rises with severity), IL-1 and TNF-α**; **IL-6 tracks the severity of surgical injury**.",
+        "**Acute phase proteins rise (CRP)** and **albumin falls**.",
+        "**Immunosuppression.**"
+      ]},
+      {"h": "4. Modification", "points": [
+        "**Neuraxial block** attenuates it in **pelvic and lower limb surgery**.",
+        "**High-dose opioids** and **minimally invasive surgery**.",
+        "**Early feeding and ERAS pathways**; **carbohydrate loading before surgery reduces insulin resistance**.",
+        "**Etomidate suppresses cortisol** by inhibiting **11β-hydroxylase**."
+      ]}
+    ],
+    "followup": "Why would you check phosphate when restarting nutrition in a malnourished patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60 kg patient has been nil by mouth for 3 days because of a bowel obstruction. The examiner asks you to explain how the body fuels itself during fasting and how to plan feeding.",
+    "questions": [
+      "What is the basal metabolic rate, and what is the energy content of the main fuels?",
+      "Describe the metabolic changes as fasting continues.",
+      "Compare aerobic and anaerobic metabolism.",
+      "What is the respiratory quotient, and how should this patient be fed?"
+    ],
+    "answer": [
+      {"h": "1. Energy", "points": [
+        "**BMR ≈ 1 kcal/kg/h (≈ 25 kcal/kg/day)**, so ≈ 1500 kcal/day for 60 kg.",
+        "**Carbohydrate and protein ≈ 4 kcal/g; fat ≈ 9 kcal/g.**"
+      ]},
+      {"h": "2. Starvation", "points": [
+        "**Glycogen stores last ≈ 24 h.**",
+        "Then **gluconeogenesis** from **amino acids, lactate and glycerol**.",
+        "In **prolonged starvation ketones fuel the brain**, allowing **protein sparing**."
+      ]},
+      {"h": "3. Aerobic vs anaerobic", "points": [
+        "**Glycolysis → pyruvate**, then the **Krebs cycle and oxidative phosphorylation**.",
+        "≈ **30–32 ATP per glucose aerobically**, only **2 anaerobically**.",
+        "**Anaerobic metabolism produces lactate.**"
+      ]},
+      {"h": "4. RQ and nutrition", "points": [
+        "**RQ is the ratio of CO₂ produced to O₂ consumed**: **carbohydrate 1.0, fat 0.7, protein 0.8**.",
+        "**Enteral feeding is preferred and should start early.**",
+        "Beware **refeeding syndrome: ↓ phosphate, K⁺ and Mg²⁺**."
+      ]}
+    ],
+    "followup": "Why does etomidate raise concern in the critically ill?"
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old boy (15 kg) is listed for adenotonsillectomy. His parents say he snores every night loudly enough to be heard through a closed door and they have seen him stop breathing. Overnight oximetry shows an SpO₂ nadir of 76%. He had a cold 2 weeks ago and his father smokes.",
+    "questions": [
+      "What are his risk factors for perioperative respiratory complications?",
+      "What preoperative investigations does he need?",
+      "How would you plan his anaesthetic to protect the airway?",
+      "Is he suitable for day-case surgery? How will you monitor him afterwards?"
+    ],
+    "answer": [
+      {
+        "h": "1. Risk factors",
+        "points": [
+          "**Severe OSA** is defined as **AHI ≥ 10 or SpO₂ nadir < 80%**; his nadir of 76% qualifies. The **SpO₂ nadir and peak CO₂ predict events better than AHI**.",
+          "**Age ≤ 3 years** and ASA > 2 are risk factors.",
+          "**Recent URTI, wheeze, asthma and passive smoke exposure** add risk; a respiratory illness gives **3× more events**.",
+          "High-risk children should get the **most experienced anaesthetist**."
+        ]
+      },
+      {
+        "h": "2. Investigations",
+        "points": [
+          "**None routinely** in healthy children; take a **bleeding history instead of clotting tests**.",
+          "**Overnight oximetry** (McGill score) helps diagnosis and risk stratification.",
+          "**Echo if RV dysfunction, raised BP or SpO₂ < 70%**."
+        ]
+      },
+      {
+        "h": "3. Airway-protective plan",
+        "points": [
+          "**Avoid benzodiazepine premedication in OSA**: **halve midazolam or use parental presence**.",
+          "**Volatiles and propofol most collapse the airway**, whereas **ketamine and α₂ agonists spare airway tone**.",
+          "**NMBs and reversal are associated with more respiratory events**.",
+          "A **semi-sitting position** and a **nasopharyngeal airway** help maintain patency."
+        ]
+      },
+      {
+        "h": "4. Postoperative monitoring",
+        "points": [
+          "Keep him in **PACU for 2–6 h** to catch **sentinel events**: **one event means 60 min more; repeated events mean admission**.",
+          "**Critical events mostly occur in the first 12–24 h**.",
+          "Use **continuous SpO₂** and check sedation; **assess him sleeping on room air before discharge**."
+        ]
+      }
+    ],
+    "followup": "Why are children with OSA both in more pain and more sensitive to opioids?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 7-year-old girl (24 kg) has had a tonsillectomy for recurrent tonsillitis. She has a history of PONV after a previous anaesthetic. In recovery she is in significant pain and her parents ask what pain relief she will have at home.",
+    "questions": [
+      "What is the expected pain course after tonsillectomy, and why is codeine not used?",
+      "Describe a stepwise, opioid-sparing analgesic plan.",
+      "How would you use opioids safely?",
+      "How would you prevent PONV and what discharge analgesia would you give?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pain course",
+        "points": [
+          "Pain is **moderate to severe**, **peaks on days 1–3**, and **50% are still in pain at 1 week**.",
+          "**Pain on swallowing limits eating**.",
+          "**Codeine is contraindicated** because of **CYP2D6** variability; pharmacogenomics shapes post-tonsillectomy pain."
+        ]
+      },
+      {
+        "h": "2. Stepwise analgesia",
+        "points": [
+          "Order: **NSAID → paracetamol → α₂ agonist → low-dose opioid**.",
+          "Premedicate with **celecoxib 6 mg/kg + paracetamol 30 mg/kg**; give **dexamethasone 0.25–0.3 mg/kg**.",
+          "Adjuncts: **ketamine 0.1–0.5 mg/kg** and **dexmedetomidine 0.3–0.5 µg/kg**.",
+          "**Ibuprofen 5–10 mg/kg** is recommended (US); **ketorolac causes excess bleeding**; **celecoxib**, being **COX-2 selective**, is attractive. **Dexamethasone's benefits outweigh bleeding risk**."
+        ]
+      },
+      {
+        "h": "3. Opioids",
+        "points": [
+          "Use **PACU morphine 25–50 µg/kg** titrated, and **avoid sedatives**.",
+          "In OSA **halve initial doses** and **avoid round-the-clock dosing**, because hypoxaemia upregulates µ receptors.",
+          "Children with OSA have **more pain but more respiratory sensitivity**, so dosing must balance analgesia against respiratory depression."
+        ]
+      },
+      {
+        "h": "4. PONV and discharge",
+        "points": [
+          "Her risks: **surgery > 30 min, volatiles, opioids and a PONV history**.",
+          "Give **fluids 10–30 ml/kg**, **ondansetron 150 µg/kg (max 4 mg)** and **dexamethasone 150–300 µg/kg (max 8–10 mg)**.",
+          "Discharge on **regular celecoxib + paracetamol for 7–10 days** with a **limited morphine supply (100–200 µg/kg)**.",
+          "**Check sedation on nights 1 and 2**, give **written advice and phone follow-up**, and teach parents to spot over-sedation."
+        ]
+      }
+    ],
+    "followup": "How would you modify the airway plan if she had asthma or a current URTI?"
+  }
+]

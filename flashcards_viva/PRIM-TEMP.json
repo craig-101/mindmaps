@@ -1,0 +1,95 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 80-year-old woman is having a 3-hour open hemicolectomy under general anaesthesia. Her preoperative temperature was 36.6 °C. One hour after induction her oesophageal temperature is 35.3 °C, and it continues to fall over the next hour before levelling off.",
+    "questions": [
+      "Explain the pattern of temperature change under general anaesthesia.",
+      "How does anaesthesia disrupt thermoregulation?",
+      "What are the consequences of hypothermia for her?",
+      "How should perioperative hypothermia be prevented according to NICE?"
+    ],
+    "answer": [
+      {
+        "h": "1. Three phases",
+        "points": [
+          "**Phase 1: redistribution**: a **1–1.5 °C fall in the first hour** as heat moves from **core to periphery**, which matches her 1.3 °C fall.",
+          "**Phase 2: a linear fall** as **heat loss exceeds production**.",
+          "**Phase 3: a plateau** when **vasoconstriction returns**.",
+          "**Regional anaesthesia** also blocks vasoconstriction in the blocked area."
+        ]
+      },
+      {
+        "h": "2. Effect of anaesthesia",
+        "points": [
+          "The **threshold range widens** from ≈ 0.2 °C awake to **≈ 4 °C**, so responses are triggered much later.",
+          "**Metabolic rate falls by ≈ 20–30%**, reducing heat production.",
+          "**Vasodilation** promotes redistribution and heat loss."
+        ]
+      },
+      {
+        "h": "3. Consequences",
+        "points": [
+          "**Coagulopathy and increased blood loss**, and **wound infection**.",
+          "**Myocardial ischaemia and arrhythmias**.",
+          "**Prolonged drug action (NMBAs)**, **shivering with increased O₂ demand**, and **delayed recovery**."
+        ]
+      },
+      {
+        "h": "4. Prevention (NICE)",
+        "points": [
+          "**Measure temperature before induction and every 30 min**.",
+          "**Forced-air warming** for anaesthesia **> 30 min**; **warm IV fluids**, warm theatre and warm in recovery.",
+          "**Do not start unless core ≥ 36 °C** (unless urgent).",
+          "**Pre-warming reduces redistribution hypothermia**."
+        ]
+      }
+    ],
+    "followup": "Why does pre-warming the patient reduce the temperature fall in the first hour?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A term neonate is brought to theatre for an emergency laparotomy. The examiner asks how body temperature is normally controlled and how the baby will lose and produce heat.",
+    "questions": [
+      "How is body temperature normally regulated?",
+      "What are the routes of heat loss, and which is largest?",
+      "How is heat produced, and what is special about neonates?",
+      "How does the body respond to cold and to heat?"
+    ],
+    "answer": [
+      {
+        "h": "1. Normal control",
+        "points": [
+          "Core temperature is **≈ 37 °C**, with a **threshold range of ≈ 0.2 °C when awake**.",
+          "The **hypothalamus integrates skin and core inputs**.",
+          "There is a **circadian variation of ≈ 0.5 °C**."
+        ]
+      },
+      {
+        "h": "2. Heat loss",
+        "points": [
+          "**Radiation ≈ 40%**: the **largest** route.",
+          "**Convection ≈ 30%**.",
+          "**Evaporation ≈ 15%**, from sweat, respiration and **open wounds**, relevant in a laparotomy.",
+          "**Conduction ≈ 5%**."
+        ]
+      },
+      {
+        "h": "3. Heat production",
+        "points": [
+          "**Basal metabolism**; **shivering** increases production **2–3 times**.",
+          "**Non-shivering thermogenesis** in **brown fat** is important in **neonates**.",
+          "Neonates **rely on brown fat and lose heat fast**.",
+          "**Exercise and dietary thermogenesis** also contribute."
+        ]
+      },
+      {
+        "h": "4. Responses",
+        "points": [
+          "To cold: **vasoconstriction first**, then **behaviour** and **shivering**.",
+          "To heat: **vasodilation** and **sweating**."
+        ]
+      }
+    ],
+    "followup": "Why does shivering in recovery matter in a patient with ischaemic heart disease?"
+  }
+]

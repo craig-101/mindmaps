@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 75-year-old on an ACE inhibitor and regular ibuprofen has a hemicolectomy. He was hypovolaemic and hypotensive for a prolonged period intraoperatively. On day 2 his urine output is 0.3 ml/kg/h and his creatinine has started to rise.",
+    "questions": [
+      "Describe renal blood flow and how it is autoregulated.",
+      "How do his drugs make his kidneys more vulnerable?",
+      "Why is the renal medulla particularly at risk?",
+      "Why is creatinine a poor early marker of falling GFR?"
+    ],
+    "answer": [
+      {"h": "1. Renal blood flow", "points": [
+        "Renal blood flow is **≈ 1.2 L/min (20–25% of cardiac output)**; the **cortex receives most** of it.",
+        "It is **autoregulated for MAP ≈ 75–160 mmHg**.",
+        "Mechanisms are the **myogenic response** and **tubuloglomerular feedback**."
+      ]},
+      {"h": "2. Drug effects", "points": [
+        "**Afferent constriction reduces GFR**, whereas **efferent constriction by angiotensin II raises GFR**.",
+        "An **ACE inhibitor** removes angiotensin II's efferent support of filtration pressure.",
+        "**NSAIDs and ACE inhibitors impair autoregulation in hypovolaemia**, so GFR falls further."
+      ]},
+      {"h": "3. Medullary vulnerability", "points": [
+        "The **medulla has low flow and low PO₂**, making it **vulnerable to ischaemia**.",
+        "The **vasa recta** act as a **countercurrent exchanger**, preserving the medullary gradient but keeping flow low.",
+        "**Medullary hypoxia explains vulnerability to ischaemic injury**."
+      ]},
+      {"h": "4. Creatinine", "points": [
+        "**Creatinine rises late**: a **large fall in GFR is needed** before it changes.",
+        "**Creatinine clearance slightly overestimates GFR** because creatinine is also secreted; **inulin clearance is the gold standard**.",
+        "**Obligatory urine output is ≈ 0.5 ml/kg/h**, so his output is below what is needed to excrete solute."
+      ]}
+    ],
+    "followup": "Write the equation for net filtration pressure and explain each term."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a nephron and asks you to walk through how filtrate is handled from Bowman's capsule to the collecting duct, and where diuretics act.",
+    "questions": [
+      "Describe glomerular filtration and the filtration barrier.",
+      "What does the proximal tubule do?",
+      "How does the loop of Henle concentrate urine?",
+      "What happens in the distal tubule and collecting duct, and where do diuretics act?"
+    ],
+    "answer": [
+      {"h": "1. Filtration", "points": [
+        "**GFR ≈ 125 ml/min (180 L/day)**; **filtration fraction ≈ 0.2**.",
+        "**Net filtration pressure = PGC − PBS − πGC** (glomerular capillary hydrostatic pressure minus Bowman's space pressure minus glomerular oncotic pressure).",
+        "The barrier is **fenestrated endothelium, basement membrane and podocytes**; it is **size and charge selective**, so **albumin is barely filtered**."
+      ]},
+      {"h": "2. Proximal tubule", "points": [
+        "Reabsorbs **≈ 65% of Na⁺ and water**, **iso-osmotically**.",
+        "Reabsorbs **all glucose and amino acids** and **most HCO₃⁻**; the **glucose threshold is ≈ 10–11 mmol/L** plasma.",
+        "**Secretes organic acids and bases**, including drugs."
+      ]},
+      {"h": "3. Loop of Henle", "points": [
+        "The **descending limb is water-permeable**.",
+        "The **thick ascending limb pumps NaCl out via NKCC2** but is **water-impermeable**.",
+        "This **countercurrent multiplier** builds a medullary gradient up to **≈ 1200 mOsm/kg**, helped by **urea recycling**.",
+        "Urine can therefore range from **50–1200 mOsm/kg**; **loop diuretics block NKCC2**."
+      ]},
+      {"h": "4. Distal nephron", "points": [
+        "**DCT**: NaCl reabsorbed via **NCC**, the **thiazide** target.",
+        "**Collecting duct**: **aldosterone** acts on **ENaC** and **K⁺ secretion**; **ADH** inserts **aquaporin-2**.",
+        "These **fine-tune Na⁺, K⁺, H⁺ and water**.",
+        "Endocrine functions: **renin, erythropoietin and calcitriol** (1α-hydroxylation)."
+      ]}
+    ],
+    "followup": "Why does glucose appear in the urine of a patient whose plasma glucose is 15 mmol/L?"
+  }
+]

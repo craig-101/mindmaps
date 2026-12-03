@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a neuromuscular junction and the adult nicotinic acetylcholine receptor, then to describe the sequence of events from nerve action potential to muscle contraction.",
+    "questions": [
+      "Describe the structure of the NMJ.",
+      "Describe neuromuscular transmission.",
+      "Describe the nicotinic receptor and how it differs in fetal or extrajunctional forms.",
+      "Explain excitation–contraction coupling in skeletal muscle."
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "The NMJ comprises the **motor nerve terminal**, a **synaptic cleft of ≈ 50 nm** and the **motor end plate**.",
+        "**Junctional folds** hold the **nicotinic receptors at their crests**.",
+        "**Acetylcholinesterase** lies in the **basement membrane of the cleft**."
+      ]},
+      {"h": "2. Transmission", "points": [
+        "The nerve AP opens **voltage-gated Ca²⁺ channels**, and Ca²⁺ entry triggers **ACh vesicle release**: release is **Ca²⁺-dependent and quantal**.",
+        "Each vesicle (quantum) contains **≈ 5,000–10,000 ACh molecules**.",
+        "ACh must bind **both α subunits**; **Na⁺ influx** produces the **end-plate potential**, which triggers a muscle AP.",
+        "There is a **large safety margin**: **≈ 75% of receptors must be blocked** before twitch height falls."
+      ]},
+      {"h": "3. The receptor", "points": [
+        "A **pentamer**: **2α, β, δ and ε** in the adult, or **γ** instead of ε in **fetal / extrajunctional** receptors.",
+        "**Extrajunctional receptors proliferate after denervation, burns and immobility**, which explains **suxamethonium hyperkalaemia**.",
+        "**Presynaptic receptors** provide **positive feedback on release**; blocking them causes **fade** on train-of-four."
+      ]},
+      {"h": "4. Excitation–contraction coupling", "points": [
+        "The AP spreads down the **T-tubules** to the **DHP receptor**, which activates **RyR1**, releasing **Ca²⁺ from the sarcoplasmic reticulum**.",
+        "Ca²⁺ binds **troponin C**, **tropomyosin moves**, and **cross-bridge cycling** begins.",
+        "**Relaxation** requires **SERCA** to pump Ca²⁺ back into the SR, which is **ATP-dependent**.",
+        "Actin (thin) **slides over myosin (thick)**; the sarcomere runs Z line to Z line and the **A band stays constant**."
+      ]}
+    ],
+    "followup": "Why does hypermagnesaemia potentiate neuromuscular block?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 22-year-old man is anaesthetised with sevoflurane for an appendicectomy. Twenty minutes in, he develops a suspected malignant hyperthermia crisis; his father had a 'reaction to anaesthesia'.",
+    "questions": [
+      "What is the molecular basis of malignant hyperthermia?",
+      "Which drug treats it and how does it act?",
+      "How does calcium handling differ in cardiac muscle?",
+      "How does smooth muscle contraction differ from skeletal muscle?"
+    ],
+    "answer": [
+      {"h": "1. Malignant hyperthermia", "points": [
+        "Malignant hyperthermia is caused by a **RyR1 mutation**.",
+        "The abnormal receptor allows **uncontrolled Ca²⁺ release** from the sarcoplasmic reticulum.",
+        "Normally RyR1 is opened by the DHP receptor when an AP reaches the T-tubules; in MH the Ca²⁺ release is no longer controlled."
+      ]},
+      {"h": "2. Dantrolene", "points": [
+        "**Dantrolene blocks RyR1**, stopping the uncontrolled Ca²⁺ release that drives the crisis."
+      ]},
+      {"h": "3. Cardiac muscle", "points": [
+        "Cardiac muscle uses **calcium-induced calcium release via RyR2**.",
+        "Its **long plateau prevents tetany**.",
+        "**Gap junctions** make it a **functional syncytium**."
+      ]},
+      {"h": "4. Smooth muscle", "points": [
+        "Smooth muscle has **no troponin**: **Ca²⁺–calmodulin activates myosin light chain kinase**.",
+        "The **latch state** maintains **sustained tone with little ATP**.",
+        "It is **single-unit** (gut, uterus) or **multi-unit** (iris, large arteries)."
+      ]}
+    ],
+    "followup": "Compare type I and type II skeletal muscle fibres."
+  }
+]

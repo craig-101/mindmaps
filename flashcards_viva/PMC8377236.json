@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A baby born at 26 weeks' gestation, now 3 weeks old and weighing 850 g, has suspected necrotising enterocolitis and needs a laparotomy. He is ventilated on NICU with a known PDA. Hb is 12 g/dl and glucose 3.2 mmol/L.",
+    "questions": [
+      "Define his prematurity and calculate his postmenstrual age.",
+      "Describe the key physiological differences of the preterm infant relevant to anaesthesia.",
+      "Where should the surgery happen and how will you prepare?",
+      "How will you ventilate and maintain anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "Preterm is < 37 weeks, very preterm < 32 and **extremely preterm < 28 weeks**; **ELBW is < 1000 g**.",
+        "**PMA = gestational age + chronological age** = 26 + 3 = **29 weeks**.",
+        "**NEC affects up to 12% of babies < 1500 g**, with **mortality about 50% if severe**; prematurity gives **5× in-hospital mortality after surgery**."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "Respiratory: **surfactant-deficient stiff lungs**, a **compliant chest wall and fatigable diaphragm**; closing capacity encroaches on FRC.",
+        "Cardiovascular: **fixed stroke volume**, so **maintain heart rate**; a **Ca²⁺-dependent myocardium** needs normocalcaemia; a **PDA reopens with hypoxia and acidosis**.",
+        "Brain: **impaired autoregulation**, so avoid CO₂ and BP extremes and rapid fluid shifts (IVH risk).",
+        "Blood and metabolism: **Hb target 13–15 g/dl** (HbF left-shifts the curve), low clotting factors and platelets, **glucose target 4–8 mmol/L**, and drugs accumulate."
+      ]},
+      {"h": "3. Location and preparation", "points": [
+        "Manage in a **specialist paediatric centre** with MDT and family; **surgery in NICU if on HFOV or iNO**.",
+        "**MSMAIDS**: machine, **suction < 80 mmHg**, **2 SpO₂ probes** (pre- and post-ductal), **straight blades and uncuffed tubes 2.5–3.5**.",
+        "**24 G IV, low-volume lines and glucose-containing fluids**; drugs by weight.",
+        "**Warm the room to 23–26 °C** before arrival and use active warming; thin skin and limited brown fat cause hypothermia."
+      ]},
+      {"h": "4. Ventilation and maintenance", "points": [
+        "Continue NICU settings: **VT 5 ml/kg, rate 30–60, PEEP 6–8**, aiming for normocapnia or mild hypercapnia.",
+        "**SpO₂ 90–95%**, as **oxygen toxicity** contributes to **BPD and ROP**.",
+        "**Sevoflurane MAC is lower than term (3.3%)**; TIVA is possible but models are immature.",
+        "Use **NIRS** and core temperature; **MAP ≥ GA in weeks** is traditional but unproven. Recheck tube position after every repositioning."
+      ]}
+    ],
+    "followup": "Why does the preterm heart depend so heavily on heart rate?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A baby born at 28 weeks is now 10 weeks old (38 weeks PMA) and listed for bilateral inguinal hernia repair. He was diagnosed with bronchopulmonary dysplasia and still has frequent short apnoeas with bradycardia.",
+    "questions": [
+      "Define apnoea of prematurity and BPD. Why are these babies at risk?",
+      "How will you induce anaesthesia and secure the airway?",
+      "What are your analgesic and anaesthetic options for hernia repair?",
+      "What postoperative care does he need?"
+    ],
+    "answer": [
+      {"h": "1. Apnoea and BPD", "points": [
+        "Apnoea is a pause **≥ 20 s, or shorter with bradycardia or cyanosis**; it affects **> 80% of ELBW** babies.",
+        "Preterms have a **blunted CO₂ response** and a **biphasic hypoxic response**.",
+        "**BPD** is an **oxygen requirement at 36 weeks PMA** and carries a **bronchospasm risk**.",
+        "Treatments include **caffeine, CPAP and HFNC**."
+      ]},
+      {"h": "2. Induction and airway", "points": [
+        "**Fentanyl 1–5 µg/kg** with **propofol or ketamine** and an NMBD.",
+        "**Atropine 20 µg/kg** blunts the vagal response.",
+        "**Tube size approximately by weight**; **oral depth = 6 + weight (kg) cm**.",
+        "**Videolaryngoscopy is first line**, as **FONA is virtually impossible** in these babies."
+      ]},
+      {"h": "3. Analgesia and technique", "points": [
+        "An **awake spinal for hernia repair reduces apnoea**; **clonidine 1 µg/kg** may be added.",
+        "**Paracetamol is first line**; opioid infusions must be titrated.",
+        "**Caudal-threaded epidurals, TAP and wound catheters** are options.",
+        "There is a **high risk of local anaesthetic toxicity**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**Monitor for postoperative apnoea up to 50–60 weeks PMA**; he is 38 weeks.",
+        "Continue glucose-containing fluids and **check the sugar**.",
+        "Keep him warm and avoid hypo- and hyperglycaemia."
+      ]}
+    ],
+    "followup": "Why is front-of-neck access virtually impossible in a premature infant, and how does that change your airway plan?"
+  }
+]

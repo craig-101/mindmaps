@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman with pulmonary hypertension (mean PAP 45 mmHg) secondary to mitral stenosis is having an emergency laparotomy. A PA catheter shows PCWP 25 mmHg and cardiac output 4 l/min. During the case she becomes hypoxic and acidotic and her RV starts to fail.",
+    "questions": [
+      "What are normal pulmonary pressures and how is pulmonary hypertension defined?",
+      "Calculate her PVR and explain how PVR normally changes with cardiac output.",
+      "Which factors increase PVR, and why is she deteriorating?",
+      "How could you reduce her PVR?"
+    ],
+    "answer": [
+      {"h": "1. Normal pressures", "points": [
+        "Normal values (mmHg): **RA 0–5, RV 25/0–5, PA 25/10 (mean ≈ 15), PCWP / LA ≈ 8–10**.",
+        "**Pulmonary hypertension** is a **mPAP > 20 mmHg at rest**.",
+        "The circulation is normally **low pressure and low resistance** even though it receives the **entire cardiac output**."
+      ]},
+      {"h": "2. PVR", "points": [
+        "**PVR = (mPAP − LAP) / CO × 80**; normal ≈ **100–200 dyn·s·cm⁻⁵**.",
+        "Here (45 − 25) / 4 × 80 = **400 dyn·s·cm⁻⁵**, about double the upper limit of normal.",
+        "Normally **PVR falls as CO rises** through **recruitment and distension** of thin-walled, compliant vessels."
+      ]},
+      {"h": "3. Factors increasing PVR", "points": [
+        "**Hypoxia (HPV), hypercapnia and acidosis**: hypoxia is the **main physiological pulmonary vasoconstrictor**.",
+        "**High or low lung volumes**; **sympathetic stimulation, thromboxane and endothelin**.",
+        "**PE, mitral stenosis and left heart failure**: the cause of her baseline pulmonary hypertension.",
+        "**The RV fails acutely with a sudden rise in PVR**, so her hypoxia and acidosis have pushed her into RV failure."
+      ]},
+      {"h": "4. Reducing PVR", "points": [
+        "**Avoid hypoxia, hypercapnia and acidosis**: give **O₂** and allow **alkalosis** rather than acidosis.",
+        "**Inhaled nitric oxide** is **selective** because it is **delivered only to ventilated lung**; **prostacyclin** also lowers PVR.",
+        "**PDE5 inhibitors (sildenafil)**, **PDE3 inhibitors (milrinone)** and **endothelin antagonists (bosentan)**.",
+        "Ventilate near **FRC**, where PVR is lowest."
+      ]}
+    ],
+    "followup": "Why is pulmonary vascular resistance lowest at FRC?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw a graph of PVR against lung volume from residual volume to total lung capacity, and then to discuss the non-respiratory functions of the lung.",
+    "questions": [
+      "Describe the shape of the curve and explain it.",
+      "What are the structural features of the pulmonary circulation?",
+      "Describe the metabolic functions of the lung.",
+      "How does pulmonary oedema develop?"
+    ],
+    "answer": [
+      {"h": "1. PVR vs lung volume", "points": [
+        "The curve is **U-shaped**, with **PVR lowest at FRC**.",
+        "At **high lung volumes**, **alveolar vessels are compressed**.",
+        "At **low lung volumes**, **extra-alveolar vessels** are narrowed.",
+        "Total PVR is the sum of the two, so it rises on either side of FRC."
+      ]},
+      {"h": "2. Structure", "points": [
+        "**Thin-walled, compliant vessels** with **little smooth muscle**.",
+        "A **dual supply**: **bronchial arteries** come from the systemic circulation.",
+        "The lung acts as a **filter**, a **reservoir (≈ 500 ml)** and a **metabolic organ**."
+      ]},
+      {"h": "3. Metabolic functions", "points": [
+        "**ACE converts angiotensin I → II**.",
+        "It **inactivates bradykinin, serotonin and (partly) noradrenaline**.",
+        "It has **little effect on adrenaline, dopamine and histamine**.",
+        "It takes up some drugs: **fentanyl and lidocaine** undergo **first-pass** uptake."
+      ]},
+      {"h": "4. Pulmonary oedema", "points": [
+        "Fluid movement is governed by **Starling forces across the pulmonary capillary**.",
+        "**Lymph flow can increase greatly** before oedema forms.",
+        "Oedema is **hydrostatic (cardiogenic)** or due to **increased permeability (ARDS)**."
+      ]}
+    ],
+    "followup": "Why is inhaled nitric oxide a selective pulmonary vasodilator?"
+  }
+]

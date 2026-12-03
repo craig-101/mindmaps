@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 12-year-old, 40 kg girl with dilated cardiomyopathy has a fully implantable continuous-flow left ventricular assist device (HeartWare) as a bridge to transplant. She presents to your local hospital with appendicitis. She is on anticoagulation.",
+    "questions": [
+      "What are the indications for a VAD in children, and what types are used?",
+      "Who do you involve and what do you need to know preoperatively?",
+      "How will you monitor her?",
+      "What are your haemodynamic goals at induction and during surgery?"
+    ],
+    "answer": [
+      {"h": "1. VADs in children", "points": [
+        "Indications: mainly a **bridge to transplant**, also bridge to recovery or destination therapy; VADs are replacing ECMO for long support.",
+        "Underlying causes include **dilated cardiomyopathy**, congenital heart disease and myocarditis; support is usually for the LV.",
+        "**Pulsatile (Berlin Heart)** is the only licensed paediatric VAD: an extracorporeal pneumatic pump, from 3 kg, so those children stay as in-patients in a specialist centre.",
+        "**Continuous-flow** devices are axial or centrifugal, fully implantable with a driveline, for children over 15 kg, so they **may present to local hospitals**."
+      ]},
+      {"h": "2. Team and preparation", "points": [
+        "**Contact the VAD centre early**; a VAD specialist should be present, with perfusion and cardiology input, and you must know the device alarms.",
+        "Record **device settings and flows**, and check the driveline and power.",
+        "Agree an **anticoagulation plan**, planning interruption with haematology.",
+        "**Echo** to assess RV function and filling.",
+        "Keep **power and backup batteries with the patient** at all times."
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "**NIBP may fail** with a continuous-flow VAD because there is little pulsatility.",
+        "An **arterial line is often needed**, inserted under ultrasound.",
+        "**SpO₂ may be unreliable** without a pulse.",
+        "Monitor **device flow and power** as well."
+      ]},
+      {"h": "4. Haemodynamic goals", "points": [
+        "The pump runs at a fixed speed, so it is **preload dependent**: optimise filling.",
+        "**RV function is vital**: support it with inotropes and pulmonary vasodilators and avoid a high PVR.",
+        "**High SVR cuts pump flow** and raises thrombus risk, so control SVR, but **avoid sudden vasodilation at induction**.",
+        "A pulsatile arterial trace means the **native LV is still ejecting**."
+      ]}
+    ],
+    "followup": "During the case the VAD flows fall. What are the likely causes and what will you do first?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-year-old, 18 kg child with congenital heart disease on a continuous-flow VAD is being ventilated for a non-cardiac operation. Partway through the procedure the device alarms with low flow.",
+    "questions": [
+      "How does positive-pressure ventilation affect VAD-supported physiology, and how will you ventilate?",
+      "What are the causes of low VAD flow?",
+      "What are the main complications in children with VADs?"
+    ],
+    "answer": [
+      {"h": "1. Ventilation", "points": [
+        "**IPPV reduces venous return**, and because the VAD is preload dependent this can reduce pump flow.",
+        "**Avoid hypoxia and hypercapnia**, which raise PVR and load the RV.",
+        "Use **moderate PEEP** and watch RV function."
+      ]},
+      {"h": "2. Low flow", "points": [
+        "**Think filling or RV failure first**: the pump can only deliver what reaches it.",
+        "**Underfilling causes suction events**, so give volume to optimise preload.",
+        "**High SVR** also reduces flow, so treat hypertension.",
+        "Check device function, power and the driveline with the VAD specialist."
+      ]},
+      {"h": "3. Complications", "points": [
+        "The balance of **bleeding versus device thrombosis** from anticoagulation.",
+        "**Driveline infection.**",
+        "**Stroke.**",
+        "**Suction events** if the device is underfilled."
+      ]}
+    ],
+    "followup": "Why is a high PVR particularly dangerous in a child with an LVAD?"
+  }
+]

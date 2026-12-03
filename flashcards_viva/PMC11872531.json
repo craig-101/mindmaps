@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old, 16 kg girl with a secundum ASD unsuitable for device closure is listed for surgical repair on cardiopulmonary bypass. Your unit is introducing an enhanced recovery (ERAS) pathway and the cardiac MDT has proposed her for it.",
+    "questions": [
+      "What are the benefits of paediatric cardiac ERAS, and how are patients selected?",
+      "What happens before admission and on the day of surgery?",
+      "Describe the anaesthetic, analgesic and blood conservation strategy.",
+      "What criteria must be met for early extubation?"
+    ],
+    "answer": [
+      {"h": "1. Benefits and selection", "points": [
+        "ERAS gives **shorter stay, lower cost and a better family experience** with **no increase in morbidity or mortality**.",
+        "Selection is by the **MDT at the Joint Cardiac Conference**; the GOSH guide uses **RACHS 1–3 and PRAiS 10–15**.",
+        "Suitable lesions include **ASD, VSD, RV–PA conduit, subaortic stenosis and coarctation**.",
+        "**Deviate from the pathway whenever the course is complicated**, but apply ERAS elements even in excluded children."
+      ]},
+      {"h": "2. Before admission and day of surgery", "points": [
+        "Send **ERAS information at booking**; optimise nutrition and comorbidities.",
+        "A **pre-admission visit** covers anaesthetic assessment, consent, investigations, play preparation and a virtual tour of CICU and ward.",
+        "**Admit on the day**: fasting is food/formula 6 h, breast milk 4 h, **clear fluids 1 h**.",
+        "Give a **carbohydrate drink 1–2 h before** (Pedialyte or apple juice)."
+      ]},
+      {"h": "3. Anaesthesia, analgesia, blood", "points": [
+        "**Avoid long-acting respiratory depressants**; give **rocuronium once, reversed with sugammadex**.",
+        "**TIVA may reduce PONV and emergence agitation**; dexmedetomidine helps.",
+        "**Paracetamol + NSAID at closure**, dexmedetomidine + morphine, and **parasternal or erector spinae plane blocks**; ondansetron + dexamethasone for PONV.",
+        "**Tranexamic acid, haemofiltration, MUF and cell salvage**; **viscoelastic-guided products** and avoid excess protamine."
+      ]},
+      {"h": "4. Early extubation", "points": [
+        "Aim to extubate **in theatre or within 2–4 h in CICU**.",
+        "Requires a **good repair, no bleeding and low-dose vasoactives**.",
+        "**Normal SvO₂, acid–base and urine output**, and **normothermia**.",
+        "The **ACP team drives extubation**."
+      ]}
+    ],
+    "followup": "If you are worried about bleeding, how would you decide whether to give an NSAID?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same child has been extubated in theatre and arrives on CICU. The nurses ask for a plan covering sedation, fluids, feeding, line removal and discharge.",
+    "questions": [
+      "What sedation and drug plan would you use?",
+      "How would you manage fluids and feeding?",
+      "What happens on day 1?",
+      "What are the discharge criteria, and how would you implement and sustain the pathway?"
+    ],
+    "answer": [
+      {"h": "1. Sedation and drugs", "points": [
+        "Under 3 years: **dexmedetomidine + morphine**; older children such as her: **propofol + morphine**.",
+        "**Dexmedetomidine reduces emergence delirium**.",
+        "**Stop inotropes in theatre** and require **4 h free of them before ward transfer**.",
+        "**Furosemide twice daily from midnight**."
+      ]},
+      {"h": "2. Fluids and feeding", "points": [
+        "**Balanced crystalloid with glucose at 70%** of maintenance.",
+        "**Clear oral fluids 2 h after extubation**, 90% at 4 h, 100% next morning and **free fluids by lunch**.",
+        "**Early enteral nutrition**."
+      ]},
+      {"h": "3. Day 1", "points": [
+        "**Arterial line and urinary catheter out after morning bloods**.",
+        "**Pacing wires removed in daytime with surgeons on site**; check drain patency first.",
+        "**Drains out if <0.6 ml/kg/h**, followed by a CXR and 4 h monitoring.",
+        "**CVC out in the afternoon**; mobilise to chair, bathroom and playroom."
+      ]},
+      {"h": "4. Discharge and implementation", "points": [
+        "Discharge on **day 2** if **afebrile, eating, passing urine, low pain and mobile**, after a **pre-discharge echo** and parental education on red flags.",
+        "**Virtual follow-up at 48 h**.",
+        "**Anaesthetists are ideally placed to lead**; educate staff and families, **audit compliance and investigate deviations**.",
+        "Efficacy and long-term outcomes need further study: **PROMs, PREMs and long-term data** are needed."
+      ]}
+    ],
+    "followup": "What are the criteria for removing chest drains on day 1, and what monitoring follows?"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a sevoflurane Tec vaporiser and a desflurane Tec 6, and asks why the same design cannot be used for both agents. SVPs at 20 °C: sevoflurane 21 kPa, isoflurane 32 kPa, desflurane 88 kPa.",
+    "questions": [
+      "Explain the principles of vaporisation: SVP, latent heat and the splitting ratio.",
+      "Describe the design of a plenum (Tec) vaporiser.",
+      "Why does desflurane need a different vaporiser, and how does the Tec 6 work?",
+      "What errors and hazards affect vaporiser output?"
+    ],
+    "answer": [
+      {"h": "1. Principles", "points": [
+        "Each agent has a characteristic **SVP at 20 °C**: sevoflurane 21, isoflurane 32, desflurane 88 kPa.",
+        "**Latent heat of vaporisation cools the liquid, so SVP falls**: vaporisers must compensate.",
+        "The **splitting ratio** divides fresh gas between the **vaporising chamber and the bypass**."
+      ]},
+      {"h": "2. Tec vaporiser", "points": [
+        "**Variable-bypass and agent-specific.**",
+        "**Wicks increase surface area** so the chamber gas is saturated.",
+        "**Temperature compensation by a bimetallic strip**, aided by **high thermal mass and conductivity**.",
+        "Sits **outside the breathing circle**, for use with **positive-pressure gas flow**."
+      ]},
+      {"h": "3. Desflurane", "points": [
+        "Desflurane **boils at ≈ 23 °C**, close to room temperature, so output would be unpredictable in a plenum vaporiser.",
+        "The Tec 6 **heats it to 39 °C at 2 atm**.",
+        "It is a **dual-circuit gas–vapour blender** and **needs power**."
+      ]},
+      {"h": "4. Errors", "points": [
+        "**Pumping effect**: back pressure with IPPV.",
+        "**Tipping**, and **wrong-agent filling**, prevented by **keyed fillers**.",
+        "**Altitude**: the dial setting gives the **same partial pressure**."
+      ]}
+    ],
+    "followup": "How do draw-over vaporisers differ from plenum vaporisers, and where are they used?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man is intubated for a prolonged laparotomy and then transferred to ICU for ventilation. The ICU nurse asks whether he needs an HME or a heated water humidifier, and notes thick secretions in the tube.",
+    "questions": [
+      "Define absolute humidity, relative humidity and dew point.",
+      "Why is humidification of inspired gas important?",
+      "Compare the HME with active humidifiers.",
+      "How can humidity be measured?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Absolute humidity**: mass of water per volume of gas (g/m³).",
+        "**Relative humidity**: actual water content as a percentage of saturation at that temperature.",
+        "**Dew point**: the temperature at which water condenses.",
+        "Gas **fully saturated at 37 °C holds ≈ 44 g/m³**; the **isothermic saturation boundary lies just below the carina**."
+      ]},
+      {"h": "2. Why humidify", "points": [
+        "**Dry gas damages cilia, thickens secretions and causes atelectasis**, consistent with his thick secretions.",
+        "**Heat is lost by evaporation from the airways.**"
+      ]},
+      {"h": "3. Humidifiers", "points": [
+        "**HME**: **passive, ≈ 60–70% efficient**, but adds **dead space and resistance**.",
+        "**Hot water bath**: **active**, but risks **burns, infection and water overload**.",
+        "**Nebulisers** (Venturi, spinning disc, ultrasonic): **ultrasonic nebulisers create very small droplets and can over-humidify**."
+      ]},
+      {"h": "4. Measurement", "points": [
+        "**Hair hygrometer**, **wet and dry bulb**, and **Regnault's hygrometer (dew point)**.",
+        "**Transducers** based on **capacitance or resistance**."
+      ]}
+    ],
+    "followup": "Why does the bimetallic strip in a Tec vaporiser alter the splitting ratio as the liquid cools?"
+  }
+]

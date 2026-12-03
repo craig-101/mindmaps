@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with known COPD and previous hypercapnic respiratory failure arrives on the ward after a hip replacement. He is on a Hudson mask at 10 L/min with SpO₂ 99% and is becoming drowsy. An arterial gas shows a rising PaCO₂.",
+    "questions": [
+      "What SpO₂ target is appropriate for him, and why?",
+      "Why is the FiO₂ from a Hudson mask unpredictable?",
+      "Which device would you switch to, and how does it work?",
+      "What are the other hazards of oxygen therapy?"
+    ],
+    "answer": [
+      {"h": "1. Targets", "points": [
+        "Patients **at risk of hypercapnic failure should target 88–92%**; most acutely ill patients target **94–98%**.",
+        "**Hypercapnia occurs in some COPD patients** given high oxygen, as here.",
+        "**Avoid hyperoxia in MI and stroke without hypoxaemia.**"
+      ]},
+      {"h": "2. Variable performance", "points": [
+        "A **Hudson mask at 5–10 L/min gives ≈ 30–60%**; nasal cannulae at 1–4 L/min ≈ 24–40%; a non-rebreathe mask at 15 L/min ≈ 60–80%.",
+        "**FiO₂ varies with the patient's inspiratory flow and minute ventilation**, because room air is drawn in when demand exceeds supply."
+      ]},
+      {"h": "3. Venturi mask", "points": [
+        "A **fixed-performance** device that **entrains air at a fixed ratio**.",
+        "**Total flow exceeds the patient's peak inspiratory flow (≈ 30 L/min)**, so the FiO₂ does not depend on his breathing pattern.",
+        "**Colour-coded: 24, 28, 31, 35, 40, 60%**; a 24% or 28% mask suits him."
+      ]},
+      {"h": "4. Other hazards", "points": [
+        "**Pulmonary toxicity**: free radicals, tracheobronchitis, ARDS-like changes.",
+        "**CNS toxicity (Paul Bert effect)** at high partial pressures.",
+        "**Absorption atelectasis** at high FiO₂, **retinopathy of prematurity** and **fire risk**."
+      ]}
+    ],
+    "followup": "Why does absorption atelectasis develop so quickly when breathing 100% oxygen?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are planning induction for a patient with a predicted difficult airway. You decide to preoxygenate and use high-flow nasal oxygen at 60 L/min throughout the attempt at intubation.",
+    "questions": [
+      "What is high-flow nasal oxygen, and what are its physiological effects?",
+      "Explain the physiology of apnoeic oxygenation.",
+      "How would you judge adequate preoxygenation?",
+      "What limits the safe apnoea time despite HFNO?"
+    ],
+    "answer": [
+      {"h": "1. HFNO", "points": [
+        "Delivers **up to 60–70 L/min, heated and humidified**, at a **fixed FiO₂ of 0.21–1.0**.",
+        "It **washes out dead space**.",
+        "It gives a **small PEEP (≈ 1 cmH₂O per 10 L/min, mouth closed)**."
+      ]},
+      {"h": "2. Apnoeic oxygenation", "points": [
+        "During apnoea **O₂ uptake continues at ≈ 250 ml/min** while **CO₂ excretion into the alveoli is low**.",
+        "This creates a **net gas flow into the lungs**, drawing oxygen from the pharynx.",
+        "Used at intubation as **THRIVE**, it **prolongs safe apnoea time**."
+      ]},
+      {"h": "3. Preoxygenation", "points": [
+        "**Preoxygenate to ETO₂ > 0.9.**",
+        "Monitor with **SpO₂, arterial gases and ETO₂** in anaesthesia."
+      ]},
+      {"h": "4. Limits", "points": [
+        "**CO₂ still rises** during apnoeic oxygenation, because it is not removed.",
+        "High FiO₂ also causes **absorption atelectasis**."
+      ]}
+    ],
+    "followup": "Why do variable-performance devices deliver a lower FiO₂ when the patient breathes faster?"
+  }
+]

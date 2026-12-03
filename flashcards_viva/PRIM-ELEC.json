@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with a permanent pacemaker is having a transurethral resection under spinal anaesthesia. He also has a central venous catheter. At the end, a small burn is found under the monopolar diathermy return plate.",
+    "questions": [
+      "How does diathermy cut and coagulate tissue without stimulating nerves and muscle?",
+      "What is the difference between monopolar and bipolar diathermy, and which is safer here?",
+      "Why did the burn occur, and what other diathermy hazards exist?",
+      "Why is a central catheter relevant to electrical safety?"
+    ],
+    "answer": [
+      {"h": "1. Diathermy principles", "points": [
+        "Diathermy uses **high-frequency current (≈ 0.5–1 MHz)**, which does **not stimulate nerves or muscle**, unlike 50 Hz mains.",
+        "**Heat comes from high current density** at a small active electrode.",
+        "**Cutting** uses a continuous waveform; **coagulation** uses a pulsed waveform."
+      ]},
+      {"h": "2. Monopolar vs bipolar", "points": [
+        "**Monopolar**: current passes through the patient to a **return plate**, which must have a **large area and good contact** so current density there stays low.",
+        "**Bipolar**: current flows **only between the forceps tips**.",
+        "**Bipolar is safer with pacemakers** and other implanted devices because current does not cross the body."
+      ]},
+      {"h": "3. Burns and hazards", "points": [
+        "**Poor plate contact** reduces contact area, raising current density and causing **burns at the plate**.",
+        "Place the plate **over well-perfused muscle, away from metal**.",
+        "**Alternative earth paths** (ECG electrodes, metal) can cause burns elsewhere.",
+        "Other hazards: **pacemaker interference** and **fires with alcohol prep**."
+      ]},
+      {"h": "4. Microshock", "points": [
+        "Current applied **directly to the heart** via catheters needs only **≈ 100 µA** to cause VF (**microshock**).",
+        "That is why **CF (cardiac) equipment** has the lowest leakage limit: **< 10 µA**, compared with **< 100 µA for BF**."
+      ]}
+    ],
+    "followup": "List the effects of a 50 Hz hand-to-hand current from 1 mA to 100 mA."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you the label on a monitor (a symbol of a heart inside a box) and then a defibrillator, and asks how electrical equipment is made safe and how a defibrillator delivers its shock.",
+    "questions": [
+      "State Ohm's law and the UK mains supply. What is impedance?",
+      "Describe the protection classes of equipment.",
+      "What do the B, BF and CF labels mean?",
+      "Explain how a defibrillator stores and delivers energy."
+    ],
+    "answer": [
+      {"h": "1. Basics", "points": [
+        "**Ohm's law: V = IR**; power = VI = I²R.",
+        "UK mains is **230 V at 50 Hz**.",
+        "**Impedance** is opposition to AC; **capacitors pass high-frequency current** more easily, which is relevant to diathermy and leakage."
+      ]},
+      {"h": "2. Protection classes", "points": [
+        "**Class I**: **earthed casing** with fuses, so a fault drives current to earth and blows the fuse.",
+        "**Class II**: **double insulated**, so no earth is needed.",
+        "**Class III**: **safety extra-low voltage (< 24 V)**.",
+        "Other measures: **isolating transformer**, **equipotential earthing**, **residual current device** and **line isolation monitor**."
+      ]},
+      {"h": "3. Equipment types", "points": [
+        "**B**: body; **BF**: floating (isolated) patient part; **CF**: cardiac.",
+        "**CF leakage must be < 10 µA**, BF < 100 µA.",
+        "CF has the strictest limit because about **100 µA direct to the heart can cause VF**."
+      ]},
+      {"h": "4. Defibrillation", "points": [
+        "A **capacitor stores charge**: **E = ½CV²**.",
+        "An **inductor shapes and prolongs the pulse**.",
+        "**Biphasic** waveforms use **lower energy and are more effective**.",
+        "**Transthoracic impedance is ≈ 50–150 Ω**; pads lower it, so more current reaches the heart."
+      ]}
+    ],
+    "followup": "Why does 100 mA hand to hand cause VF, yet a current a thousand times smaller can do so via a central line?"
+  }
+]

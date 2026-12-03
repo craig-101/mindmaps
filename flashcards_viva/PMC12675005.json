@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 14-year-old girl (50 kg) with adolescent idiopathic scoliosis and a Cobb angle of 62° is listed for posterior spinal fusion with neuromonitoring. She has had back pain for a year and is very anxious about postoperative pain.",
+    "questions": [
+      "Why does analgesia after scoliosis surgery matter?",
+      "What are the problems with opioid-based analgesia, and how does neuromonitoring affect your choices?",
+      "Describe a multimodal, opioid-sparing analgesic plan.",
+      "What role do neuraxial and regional techniques have?"
+    ],
+    "answer": [
+      {"h": "1. Why it matters", "points": [
+        "AIS affects **0.5–5.2% of 10–18 year olds**; surgery is offered when the **Cobb angle exceeds 40°**.",
+        "Pain after posterior fusion is severe, with a **day-1 NRS of about 6.6/10**; poor control **delays mobilisation and lengthens stay**.",
+        "**Up to 52% have pain at 1 year**; risk factors are **preoperative pain** (which she has) and **high day-1 opioid use**.",
+        "Address **anxiety and catastrophising** as part of ERAS."
+      ]},
+      {"h": "2. Opioids and neuromonitoring", "points": [
+        "**Morphine PCA**: load **0.05–0.1 mg/kg**, bolus **0.01–0.03 mg/kg**.",
+        "Opioids cause **PONV in 40%**, pruritus and constipation, and **delay mobilisation**; aim to **switch to oral opioids on day 1**.",
+        "**Volatiles and dexmedetomidine reduce MEPs**, so **TIVA is usual**.",
+        "**Remifentanil** may cause dose-dependent acute tolerance but is better than fentanyl."
+      ]},
+      {"h": "3. Multimodal plan", "points": [
+        "**IV paracetamol 15 mg/kg 6-hourly** reduces opioid use and stay; **ketorolac 0.5 mg/kg 6-hourly** reduces pain and morphine, with **no paediatric evidence of more pseudarthrosis or bleeding**.",
+        "**Gabapentin 15 mg/kg then regular dosing** reduces pain and opioid; a **single preoperative dose is ineffective**.",
+        "**Methadone 0.1–0.25 mg/kg** reduces opioid use (off-label); ketamine (0.5 mg/kg + 2–4 µg/kg/min) showed **no clear benefit in AIS trials**.",
+        "**Postoperative dexmedetomidine** reduces PONV, but avoid it intraoperatively because it reduces MEPs."
+      ]},
+      {"h": "4. Neuraxial and regional", "points": [
+        "**Intrathecal morphine** gives **12–18 h analgesia**, less opioid and shorter stay; dose **1.5–19 µg/kg**, as **> 19 µg/kg adds no benefit but more respiratory depression**.",
+        "**Epidurals** give a small benefit up to 72 h, but **failure is up to 37%**, catheter migration is common and safety evidence is very low.",
+        "**Bilateral bilevel ESP block (T4 and T10) with ropivacaine 0.2%** lowers pain to 48 h, reduces opioid and PONV, has **no effect on neuromonitoring** and improves quality of recovery."
+      ]}
+    ],
+    "followup": "What is the maximum useful intrathecal morphine dose for her, and why not give more?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital's scoliosis service wants to introduce an enhanced recovery pathway. Currently patients receive a morphine PCA, stay 6 days, and many have PONV and are slow to mobilise.",
+    "questions": [
+      "What are the elements of ERAS for spinal fusion?",
+      "Which simple analgesics should be routine?",
+      "What is the evidence for intraoperative infusions?",
+      "Which drugs have no proven role?"
+    ],
+    "answer": [
+      {"h": "1. ERAS elements", "points": [
+        "**Education, multimodal analgesia, day-1 mobilisation and early oral intake**.",
+        "**ERAS shortens stay without more complications**.",
+        "Aim to switch to **oral opioids on day 1** and address anxiety and catastrophising."
+      ]},
+      {"h": "2. Simple analgesics", "points": [
+        "**Paracetamol IV 15 mg/kg 6-hourly** reduces opioid use and length of stay.",
+        "**Ketorolac 0.5 mg/kg 6-hourly** reduces pain and morphine use.",
+        "There is **no paediatric evidence that NSAIDs increase pseudarthrosis or bleeding**, so use them routinely."
+      ]},
+      {"h": "3. Intraoperative infusions", "points": [
+        "**Remifentanil**: possible dose-dependent acute tolerance, but better than fentanyl.",
+        "**Ketamine 0.5 mg/kg + 2–4 µg/kg/min**: no clear benefit in AIS trials.",
+        "**IV lidocaine** is promising in adults but has **little paediatric data**; **methadone** reduces opioid use (off-label)."
+      ]},
+      {"h": "4. Unproven drugs", "points": [
+        "A **single preoperative dose of gabapentin is ineffective**; continue it after surgery instead.",
+        "**Diazepam and baclofen for spasm** have an **unproven analgesic effect**.",
+        "**Head-to-head trials are needed** to define the best combination."
+      ]}
+    ],
+    "followup": "Why are volatile anaesthetics usually avoided during scoliosis surgery?"
+  }
+]

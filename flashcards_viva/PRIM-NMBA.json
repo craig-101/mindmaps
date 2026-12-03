@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man needs a rapid sequence induction for an emergency laparotomy. He suffered extensive burns 3 weeks ago. At the end of surgery the train-of-four shows 2 twitches.",
+    "questions": [
+      "Why would you avoid suxamethonium, and what are its other side effects?",
+      "What dose of rocuronium would you give for RSI?",
+      "How will you reverse the block at TOF 2, and what dose would you need at deeper levels?",
+      "What would you check before extubation and why?"
+    ],
+    "answer": [
+      {"h": "1. Suxamethonium", "points": [
+        "Suxamethonium raises K⁺ by **≈ 0.5 mmol/L** normally, but **much more in burns and denervation**, risking dangerous hyperkalaemia.",
+        "Other effects: **myalgia**, **bradycardia (especially with a second dose)**, raised **IOP, ICP and gastric pressure**.",
+        "It is an **MH trigger** and can cause **anaphylaxis**."
+      ]},
+      {"h": "2. Rocuronium for RSI", "points": [
+        "**Rocuronium 1.2 mg/kg** for RSI (0.6 mg/kg routinely) gives a **fast onset**.",
+        "It is an **aminosteroid** with **liver excretion**.",
+        "Its big advantage is that **sugammadex reverses it from any depth**."
+      ]},
+      {"h": "3. Reversal", "points": [
+        "**Sugammadex 2 mg/kg at TOF 2**; **4 mg/kg at PTC 1–2**; **16 mg/kg for immediate** reversal.",
+        "It is a **γ-cyclodextrin that encapsulates rocuronium** (and vecuronium); the complex is **excreted renally**.",
+        "No muscarinic effects, but it **interacts with hormonal contraceptives**.",
+        "**Neostigmine** is an alternative at TOF 2 but has a **ceiling effect** (ideally TOF ≥ 4) and needs **glycopyrronium or atropine**."
+      ]},
+      {"h": "4. Before extubation", "points": [
+        "Confirm a **quantitative TOF ratio ≥ 0.9**.",
+        "**Residual block increases postoperative pulmonary complications**.",
+        "Remember potentiating factors: **volatiles, aminoglycosides, Mg²⁺, hypothermia, acidosis and hypokalaemia**."
+      ]}
+    ],
+    "followup": "Why does neostigmine have a ceiling effect when sugammadex does not?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A patient with liver and renal failure needs a laparotomy. A previous anaesthetic record after suxamethonium mentions 'prolonged apnoea'. The examiner asks about the classes of NMBA and monitoring.",
+    "questions": [
+      "What causes prolonged suxamethonium apnoea, and how does suxamethonium work?",
+      "Compare the benzylisoquinoliniums. Which would you choose for this patient?",
+      "Describe the patterns of nerve stimulation used to monitor block.",
+      "How does phase II block differ from phase I?"
+    ],
+    "answer": [
+      {"h": "1. Suxamethonium", "points": [
+        "It is **two joined ACh molecules** and is a **depolarising** relaxant.",
+        "Dose **1–1.5 mg/kg**, onset **< 60 s**, offset **≈ 5–10 min** through **plasma cholinesterase**.",
+        "**Prolonged apnoea** occurs with **cholinesterase variants or deficiency**."
+      ]},
+      {"h": "2. Benzylisoquinoliniums", "points": [
+        "**Atracurium**: **Hofmann degradation and ester hydrolysis**; produces **laudanosine** and releases **histamine**.",
+        "**Cisatracurium**: **mainly Hofmann**, **no histamine release**, **organ-independent** elimination.",
+        "**Mivacurium**: broken down by **plasma cholinesterase**, so it is short-acting.",
+        "**Cisatracurium suits renal and hepatic failure**, making it the best choice here."
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "**Train-of-four**: 4 stimuli at 2 Hz; aim for a TOF ratio ≥ 0.9 by quantitative measurement.",
+        "**Post-tetanic count** assesses deep block when there is no TOF response.",
+        "**Double burst stimulation** is easier to judge by feel.",
+        "Sites: **adductor pollicis (ulnar nerve)** or **corrugator (facial nerve)**."
+      ]},
+      {"h": "4. Phase I vs phase II", "points": [
+        "**Phase I** depolarising block shows **no fade**.",
+        "**Phase II** block develops **after large doses** and shows **fade**, resembling a non-depolarising block.",
+        "Non-depolarisers are **competitive antagonists at nicotinic receptors**, which is why they fade."
+      ]}
+    ],
+    "followup": "Why are patients with myasthenia gravis sensitive to non-depolarising relaxants?"
+  }
+]

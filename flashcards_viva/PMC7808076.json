@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are shown a preoperative ECG of a 1-year-old girl with trisomy 21 listed for hernia repair. It shows a rate of 130 bpm, a dominant R wave in V1, inverted T waves in V1 and a superior QRS axis.",
+    "questions": [
+      "How will you approach interpreting a paediatric ECG, including technical checks?",
+      "Which of these findings are normal for her age?",
+      "What does the superior axis suggest in her case?",
+      "What are the normal ranges for rate and intervals in children?"
+    ],
+    "answer": [
+      {"h": "1. Approach and technical checks", "points": [
+        "Check **name, age and lead placement**: a positive aVR or flat limb lead suggests misplaced leads, and **LA/RA reversal mimics dextrocardia**.",
+        "Check **paper speed (standard 25 mm/s)**, because 50 mm/s prolongs intervals.",
+        "Check **gain (standard 10 mm/mV)**; a 5 mm/mV gain can hide LVH. Look at filters last, and spot tremor and mains artefact.",
+        "Always use **age-appropriate reference ranges**; measure axis from leads I and aVF."
+      ]},
+      {"h": "2. Normal for age", "points": [
+        "The **RV is dominant at birth** and up to about 3 years, giving right axis and a **dominant R in V1**, which is normal here.",
+        "**T in V1 is upright only in the first week**, then inverted until adolescence (~8 years+), so an inverted T in V1 is normal.",
+        "**130 bpm** is within the infant/toddler range.",
+        "**Q waves up to 8 mm** are normal under 3 years."
+      ]},
+      {"h": "3. Superior axis", "points": [
+        "A **superior axis (−30 to −180°) is abnormal**.",
+        "**Trisomy 21 with a superior axis suggests AVSD**.",
+        "If the child were cyanosed, a superior axis would suggest **tricuspid atresia**."
+      ]},
+      {"h": "4. Normal ranges", "points": [
+        "Rate: **neonate 90–180, infant 110–160, 1–5 years 100–150, 6–12 years 80–120 bpm**; rate = 1,500 ÷ RR in small squares. Sinus arrhythmia is normal.",
+        "PR upper limit: **neonate 120 ms**, over 12 years 210 ms.",
+        "QRS upper limit: **neonate 70 ms**, over 12 years 100 ms.",
+        "**QTc ≤440 ms in children, ≤490 ms in neonates**; use Bazett, or Fridericia in neonates."
+      ]}
+    ],
+    "followup": "Which ECG features would suggest Tetralogy of Fallot, and why is an upright T wave in V1 significant?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old, 16 kg, in the recovery room develops a narrow complex tachycardia of 260 bpm. He is pale but alert with a palpable pulse and BP 90/55 mmHg. Two days later, on the cardiac ICU, a different child develops a tachycardia after cardiac surgery with cannon waves on the CVP trace.",
+    "questions": [
+      "How do you distinguish types of re-entry SVT on the ECG?",
+      "How would you manage the first child?",
+      "What is the likely diagnosis in the second child and how does it differ?",
+      "How would you manage VT, VF and bradycardia in children?"
+    ],
+    "answer": [
+      {"h": "1. Re-entry SVT", "points": [
+        "**AVNRT**: the P wave is buried in or just after the QRS.",
+        "**AVRT**: the P wave lies midway between complexes.",
+        "**WPW** shows a delta wave and short PR in sinus rhythm."
+      ]},
+      {"h": "2. Managing the stable child", "points": [
+        "He is stable, so start with **vagal manoeuvres, then adenosine 0.1 → 0.2 → 0.3 mg/kg** (1.6, 3.2, 4.8 mg).",
+        "If he becomes unstable, give **synchronised cardioversion at 1–2 J/kg**."
+      ]},
+      {"h": "3. Junctional ectopic tachycardia", "points": [
+        "**JET occurs mostly after cardiac surgery** and causes **cannon waves**.",
+        "Automatic SVTs have a **gradual onset and resist adenosine and DC shock**, unlike re-entrant SVT.",
+        "**Correct electrolytes, hypoxia and acidosis**, and **reduce inotropes**.",
+        "Then **cool, sedate, give dexmedetomidine or amiodarone, and pace**."
+      ]},
+      {"h": "4. VT, VF and bradycardia", "points": [
+        "Pulsed VT: unstable → **1–2 J/kg**; stable → **amiodarone 5 mg/kg**.",
+        "VF: **CPR plus defibrillation at 4 J/kg**; torsade: magnesium, then defibrillate if pulseless.",
+        "**HR < 60 with shock: start compressions**; atropine 20 µg/kg for vagal bradycardia.",
+        "**Neonatal complete heart block: test the mother for anti-Ro/La**."
+      ]}
+    ],
+    "followup": "What ECG changes would you expect with a potassium of 6.8 mmol/l, and with a potassium below 2.5?"
+  },
+  {
+    "topic": "Short viva",
+    "stem": "A 10-year-old boy is listed for elective surgery. His preoperative ECG shows a QTc of 500 ms.",
+    "questions": [
+      "What is the likely diagnosis?",
+      "Which anaesthetic drugs are relevant?",
+      "Which acquired conditions produce characteristic paediatric ECG patterns?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "QTc above **440 ms in a child** is prolonged.",
+        "Congenital long QT syndromes include **Romano–Ward** and **Jervell–Lange-Nielsen**."
+      ]},
+      {"h": "2. Drugs", "points": [
+        "QT-prolonging drugs include **macrolides, droperidol and 5-HT₃ antagonists**, so avoid them.",
+        "If torsade occurs: **magnesium, then defibrillate if pulseless**."
+      ]},
+      {"h": "3. Acquired patterns", "points": [
+        "**ALCAPA**: lateral Q waves and ST changes.",
+        "**Rheumatic fever**: long PR.",
+        "**Pericarditis**: concave ST elevation and PR depression.",
+        "**Pulmonary hypertension**: tall P, RVH and right axis deviation."
+      ]}
+    ],
+    "followup": "Which machine settings could make intervals appear falsely prolonged, or hide LVH?"
+  }
+]

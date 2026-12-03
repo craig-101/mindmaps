@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old man arrives after a motorbike crash with major haemorrhage. His blood group is unknown. He receives many units of red cells and becomes cold, oozy and develops peaked T waves.",
+    "questions": [
+      "What blood products will you give before his group is known, and why?",
+      "Explain the changes that occur in stored red cells.",
+      "What are the complications of massive transfusion and how will you prevent them?",
+      "What does cryoprecipitate contain and when is it useful?"
+    ],
+    "answer": [
+      {"h": "1. Emergency products", "points": [
+        "Give **group O negative red cells**: group O cells carry **no A or B antigens**, so they cannot be attacked by his anti-A or anti-B (universal red cell donor).",
+        "Give **group AB (or A) plasma**: AB plasma contains **no antibodies**, so it cannot attack his red cells (universal plasma donor).",
+        "Send a **group and screen** (ABO, RhD, antibody screen) so that group-specific and crossmatched products can follow."
+      ]},
+      {"h": "2. Storage lesion", "points": [
+        "Red cells are stored for **35–42 days at 4 °C in SAG-M**.",
+        "**2,3-DPG falls**, which **left-shifts** the dissociation curve and impairs O₂ unloading.",
+        "**K⁺ rises and pH falls** in the bag.",
+        "Cell lysis and **microaggregates** also occur."
+      ]},
+      {"h": "3. Massive transfusion", "points": [
+        "**Hypothermia**: warm all blood.",
+        "**Hypocalcaemia** from **citrate**: give calcium.",
+        "**Hyperkalaemia** from stored cells, which explains the peaked T waves.",
+        "**Dilutional coagulopathy and thrombocytopenia**: replace plasma and platelets, **ratio-based first then goal-directed**."
+      ]},
+      {"h": "4. Cryoprecipitate", "points": [
+        "Contains **fibrinogen, factor VIII, von Willebrand factor and factor XIII**.",
+        "Useful when dilution has lowered fibrinogen during massive transfusion.",
+        "FFP is stored at **−25 °C** and given at **15 ml/kg**; platelets are kept **5–7 days at 22 °C, agitated**, which is why they carry the highest **bacterial risk**."
+      ]}
+    ],
+    "followup": "Why are ABO antibodies present without previous exposure, whereas anti-D only appears after sensitisation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An elderly woman with heart failure is given two units of red cells on the ward. Two hours later she is breathless and hypoxic with bilateral crackles. The examiner asks about transfusion reactions.",
+    "questions": [
+      "List the acute complications of transfusion.",
+      "How do you distinguish TACO from TRALI?",
+      "What causes an acute haemolytic reaction and how is it usually avoided?",
+      "Describe the delayed complications and strategies for blood conservation."
+    ],
+    "answer": [
+      {"h": "1. Acute complications", "points": [
+        "**Acute haemolytic reaction** (ABO incompatibility): fever, hypotension, DIC.",
+        "**TRALI** and **TACO**, which are major causes of transfusion harm.",
+        "**Febrile non-haemolytic**, **allergic** reactions and **anaphylaxis** (associated with IgA deficiency).",
+        "**Bacterial contamination**, mainly of platelets."
+      ]},
+      {"h": "2. TACO vs TRALI", "points": [
+        "**TACO** is **circulatory overload** and is the **commonest serious** complication; an elderly patient with heart failure is the typical case.",
+        "**TRALI** is **lung injury within 6 hours** caused by **donor antibodies**, not by volume.",
+        "Her heart failure and crackles after transfusion point towards TACO."
+      ]},
+      {"h": "3. Acute haemolysis", "points": [
+        "ABO antibodies are **naturally occurring IgM** in plasma, so giving incompatible cells causes immediate haemolysis.",
+        "**Most ABO incompatibility comes from identification errors**, so careful bedside checking prevents it.",
+        "Compatibility testing uses group and screen and an **electronic or serological crossmatch**."
+      ]},
+      {"h": "4. Delayed complications and conservation", "points": [
+        "Delayed: **delayed haemolysis**, **transfusion-associated GVHD** (prevented by **irradiated products**), **iron overload** and rarely **infection**.",
+        "Patient blood management **starts before surgery**: **treat anaemia preoperatively**.",
+        "Use **tranexamic acid**, **cell salvage** and **restrictive thresholds (Hb 70–80 g/L)**."
+      ]}
+    ],
+    "followup": "Why can anti-D cause haemolytic disease of the newborn when anti-A and anti-B usually do not?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A man rescued from a house fire is drowsy and breathing 15 L/min O₂ by mask. His SpO₂ reads 99%. Later, on ICU, a patient given methylene blue shows a sudden fall in SpO₂.",
+    "questions": [
+      "How does a pulse oximeter work?",
+      "Why might the SpO₂ be misleading in the fire victim?",
+      "What other factors cause errors in pulse oximetry?",
+      "What does a normal SpO₂ not tell you?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "Based on the **Beer–Lambert law**: absorbance depends on concentration and path length.",
+        "Two wavelengths: **red 660 nm** (deoxyHb absorbs more) and **infrared 940 nm** (oxyHb absorbs more); isobestic points are about 590 and 805 nm.",
+        "The **pulsatile (AC) signal isolates arterial blood**.",
+        "The **ratio of ratios** gives SpO₂ via calibration from volunteers (to about 70–80%)."
+      ]},
+      {"h": "2. Carbon monoxide", "points": [
+        "**COHb reads as oxyHb**, so the oximeter **over-reads**.",
+        "CO poisoning therefore gives a **falsely normal SpO₂**.",
+        "By contrast **MetHb** pulls the reading towards **85%**, and **dyes such as methylene blue read falsely low**, explaining the ICU patient."
+      ]},
+      {"h": "3. Other errors", "points": [
+        "Poor perfusion, movement, ambient light and nail varnish.",
+        "**Lag time**; less accurate **below 80%** (beyond the calibration range).",
+        "**Darker skin may over-read**, causing occult hypoxaemia."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "It does **not measure ventilation**: SpO₂ can be normal with high CO₂ when on oxygen.",
+        "So **SpO₂ is a late sign of hypoventilation on oxygen**.",
+        "It does not measure **oxygen content or delivery**."
+      ]}
+    ],
+    "followup": "Why are the isobestic points important in oximetry?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "After intubation the capnograph shows no trace. In another patient the trace shows a sloping 'shark-fin' plateau, and in a third the baseline does not return to zero.",
+    "questions": [
+      "How does a capnograph measure CO₂?",
+      "Draw and describe the phases of a normal capnogram.",
+      "Interpret these abnormal traces.",
+      "What are the uses of capnography?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "**Infrared absorption by CO₂ at 4.3 µm**.",
+        "**Side-stream** (sampling about 150–200 ml/min) or **main-stream**.",
+        "**Collision broadening** by N₂O can affect the reading."
+      ]},
+      {"h": "2. Normal trace", "points": [
+        "**Phase I**: dead space gas (zero CO₂).",
+        "**Phase II**: rapid rise as dead space and alveolar gas mix.",
+        "**Phase III**: alveolar plateau; ETCO₂ is read at its end.",
+        "**Phase 0**: the inspiratory downstroke. The **ETCO₂–PaCO₂ gap is about 0.5 kPa**."
+      ]},
+      {"h": "3. Abnormal traces", "points": [
+        "**No trace = wrong tube until proven otherwise**, even in cardiac arrest: sudden loss suggests disconnection, oesophageal intubation or arrest.",
+        "A **sloping plateau** indicates bronchospasm or COPD.",
+        "A **raised baseline** means rebreathing, for example from **exhausted absorbent**.",
+        "Other patterns: **curare cleft** (spontaneous effort); gradual fall (hyperventilation, falling CO, PE)."
+      ]},
+      {"h": "4. Uses", "points": [
+        "**Confirms tracheal intubation** with a sustained trace.",
+        "Monitors **CPR quality and ROSC**.",
+        "Monitors **ventilation, metabolism and circulation**."
+      ]}
+    ],
+    "followup": "Why might ETCO₂ fall gradually during surgery, and how would you distinguish the causes?"
+  }
+]

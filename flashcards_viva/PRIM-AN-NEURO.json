@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "During squint surgery on a child, the surgeon pulls on an extraocular muscle and the heart rate suddenly drops. Later that day you see a head-injured adult whose pupil has become dilated, and he has a fracture of the skull base.",
+    "questions": [
+      "Explain the reflex causing the bradycardia.",
+      "Which nerves supply the extraocular muscles?",
+      "Why might the head-injured patient's pupil be dilated?",
+      "Which nerves are at risk with a skull base fracture, and through which foramina do they pass?"
+    ],
+    "answer": [
+      {"h": "1. Oculocardiac reflex", "points": [
+        "This is the **trigeminocardiac (oculocardiac) reflex**.",
+        "The **afferent limb is the trigeminal nerve (V)**.",
+        "The **efferent limb is the vagus (X)**, which supplies the heart, so the heart rate falls."
+      ]},
+      {"h": "2. Eye muscles", "points": [
+        "**III oculomotor**: most eye muscles, levator, and parasympathetic supply to the pupil.",
+        "**IV trochlear**: superior oblique.",
+        "**VI abducens**: lateral rectus."
+      ]},
+      {"h": "3. Pupil", "points": [
+        "Pupil changes after head injury reflect **compression of III**.",
+        "III carries the **parasympathetic supply to the pupil**, so losing it leaves the pupil dilated."
+      ]},
+      {"h": "4. Skull base", "points": [
+        "Skull base fractures can injure the **lower cranial nerves**.",
+        "**Jugular foramen**: IX, X and XI; **hypoglossal canal**: XII.",
+        "Other foramina: optic canal (II), superior orbital fissure (III, IV, V1, VI), rotundum (V2), ovale (V3), spinosum (middle meningeal artery); foramen magnum carries the medulla and vertebral arteries."
+      ]}
+    ],
+    "followup": "What does the glossopharyngeal nerve supply, and why is it relevant to blood pressure control?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are planning an awake fibreoptic intubation and then a neurosurgical case. The examiner asks about the airway sensory supply and the brain's blood supply.",
+    "questions": [
+      "Which cranial nerves supply sensation to the tongue, pharynx and larynx?",
+      "Describe the circle of Willis.",
+      "How does the brain drain venous blood, and how does positioning help?",
+      "Where are the key functional areas of the brain?"
+    ],
+    "answer": [
+      {"h": "1. Airway nerves", "points": [
+        "**IX glossopharyngeal**: sensation to the **posterior ⅓ of the tongue and pharynx** (and carotid sinus).",
+        "**X vagus**: larynx, pharynx, heart, lungs and gut.",
+        "**V trigeminal** supplies sensation to the face; **VII** carries taste from the anterior ⅔.",
+        "These are the nerves to consider blocking for awake fibreoptic intubation."
+      ]},
+      {"h": "2. Circle of Willis", "points": [
+        "Supplied by the **internal carotids and the basilar** artery (from the vertebral arteries).",
+        "Gives the **anterior, middle and posterior cerebral arteries**, joined by **anterior and posterior communicating** arteries.",
+        "It joins carotid and vertebrobasilar supply, but is **complete in only a minority**."
+      ]},
+      {"h": "3. Venous drainage", "points": [
+        "**Dural venous sinuses → internal jugular veins**.",
+        "There are **no valves**, so a **head-up position helps drainage**."
+      ]},
+      {"h": "4. Functional areas", "points": [
+        "Motor cortex: **precentral gyrus**; sensory: **postcentral gyrus**.",
+        "Brainstem: **respiratory and cardiovascular centres**.",
+        "Hypothalamus: temperature, osmolality and endocrine control."
+      ]}
+    ],
+    "followup": "What does the accessory nerve supply, and how would you test it?"
+  }
+]

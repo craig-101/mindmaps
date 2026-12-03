@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 18-month-old, 10 kg child with a genetic syndrome and chronic lung disease has been ventilated on PICU for 6 days for bronchiolitis. He is now on pressure support, FiO₂ 0.35, PEEP 5. The team asks whether he is ready to extubate.",
+    "questions": [
+      "What is the balance in weaning, and what factors affect it?",
+      "Which predictive indices can help?",
+      "How would you test his readiness for extubation?",
+      "What is his risk of extubation failure, and why?"
+    ],
+    "answer": [
+      {"h": "1. The balance", "points": [
+        "Balance **premature extubation against prolonged ventilation**; there are no standard paediatric protocols.",
+        "He needs a **patent airway and to tolerate spontaneous breathing**.",
+        "Factors: **sedation** (target calm and awake, SBS 0; avoid over-sedation in the 24 h before), **diaphragm atrophy within 24 h** and poor nutrition, pulmonary hypertension or cardiac dysfunction, and slowly reversible or chronic disease.",
+        "Most children wean within 2 days; protocols may help **if ventilated >24–48 h**."
+      ]},
+      {"h": "2. Predictive indices", "points": [
+        "**RR <45 and VT >5.5 ml/kg.**",
+        "**RSBI ≤8 breaths/min/ml/kg** (sensitivity 74%, specificity 73%).",
+        "**CROP ≥0.15; VD/VT <0.50** (>0.65 predicts failure).",
+        "CVC 17 ml/kg, PIFR and **MIP 50 cmH₂O: all three met gives 97.9% success**."
+      ]},
+      {"h": "3. Readiness testing", "points": [
+        "**ERT**: pressure support, FiO₂ 0.5, PEEP 5 for 2 h, PPV 87%; RESTORE adds OI ≤6, PPV 92–93%.",
+        "**Pressure support underestimates post-extubation work of breathing**, so in high-risk children **test on CPAP alone or a T-piece**.",
+        "**SBT**: PPV 92%, sensitivity 95%; a T-piece is well tolerated because a small tube isn't a 'straw'.",
+        "The **leak test** is a better predictor over 7 years; no leak below 30 cmH₂O → delay and give steroids."
+      ]},
+      {"h": "4. Failure risk", "points": [
+        "Failure occurs in **2.7–30%, within 24–96 h**.",
+        "He has several risks: **age <24 months, a syndrome and chronic lung disease**.",
+        "**Upper airway obstruction is the commonest cause**; NIF ≤30 cmH₂O gives 14% vs 5.5% reintubation.",
+        "Have **racemic adrenaline and NIV ready** for high-risk infants."
+      ]}
+    ],
+    "followup": "Why does testing on pressure support underestimate the work of breathing after extubation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 4 kg infant is extubated on PICU after 3 days of ventilation. Within 2 hours he develops stridor and increased work of breathing.",
+    "questions": [
+      "What are the risk factors for post-extubation stridor, and how is it treated?",
+      "What is the role of non-invasive ventilation after extubation?",
+      "What longer-term airway complications can occur, and how can they be reduced?"
+    ],
+    "answer": [
+      {"h": "1. Stridor", "points": [
+        "Risks: **age <24 months, weight <5 kg and intubation >36–48 h**; he has all three.",
+        "**Racemic adrenaline** treats stridor.",
+        "**Steroids are unproven** for preventing it."
+      ]},
+      {"h": "2. NIV", "points": [
+        "Options are **HFNC, CPAP and BiPAP**.",
+        "**Elective NIV succeeds in 72.7% vs rescue NIV 68.8%.**",
+        "NIV failure is associated with a **higher PRISM score and chronic disease**.",
+        "Complications occur in about **18%, mostly minor**."
+      ]},
+      {"h": "3. Longer-term complications", "points": [
+        "**Subglottic stenosis occurs in 0.2–11%** and is linked to **undersedation**.",
+        "**Cuffed low-pressure tubes reduce tube changes.**",
+        "Start readiness assessment early, as **many children are ready before weaning begins**."
+      ]}
+    ],
+    "followup": "Why is the leak test a better predictor of post-extubation stridor in older children?"
+  }
+]

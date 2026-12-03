@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old, 15 kg boy is brought to a district general hospital ED after pulling a kettle of boiling water over himself. He has partial-thickness scalds to his face, chest and both forearms, estimated at 20% TBSA. He is crying and tachycardic.",
+    "questions": [
+      "How will you assess him initially?",
+      "How do you estimate the burn size, and does he need transfer?",
+      "Calculate his fluid requirements and describe the endpoints.",
+      "What is fluid creep and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Initial assessment", "points": [
+        "Use an **APLS ABCDE approach** and look for other injuries.",
+        "An enclosed fire raises suspicion of **smoke inhalation**; with an airway burn, **oedema progresses, so intubate early**.",
+        "**Always consider non-accidental injury.**",
+        "Scalds are the commonest childhood burn, and young children's **thinner skin burns faster**."
+      ]},
+      {"h": "2. Size and transfer", "points": [
+        "Classify depth as **superficial, partial or full thickness**.",
+        "Use the **age-adjusted Lund and Browder chart**; palm plus fingers ≈ 1% TBSA; the Mersey Burns app helps calculate TBSA and fluids.",
+        "**TBSA is often overestimated**, and apps improve accuracy.",
+        "He meets **transfer criteria**: over 5% TBSA and burns to the face."
+      ]},
+      {"h": "3. Fluids", "points": [
+        "Over **10% TBSA needs IV fluids** (IO if no access); give a **20 ml/kg crystalloid bolus** if shocked.",
+        "**Parkland: 3–4 ml/kg × %TBSA over 24 h** = 3–4 × 15 × 20 = 900–1200 ml, **half in the first 8 h**; modified Brooke uses 2 ml/kg.",
+        "**Add maintenance fluid**, with glucose if needed.",
+        "Endpoints: **urine output, sensorium, normothermia, age-appropriate haemodynamics and base deficit <2**."
+      ]},
+      {"h": "4. Fluid creep", "points": [
+        "Fluid creep is **over-resuscitation** beyond the calculated volume.",
+        "It causes **ARDS, compartment syndrome and cerebral oedema**.",
+        "**Count drug and electrolyte diluent volumes**, as these add up in small children."
+      ]}
+    ],
+    "followup": "Why does post-burn pyrexia at 24–48 hours not necessarily mean infection, and when would you give antibiotics?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Five days later, the same child returns to theatre for excision and grafting of 15% TBSA. He is hypermetabolic, with HR 160/min. He also needs regular dressing changes on the ward.",
+    "questions": [
+      "What physiological changes affect his anaesthetic?",
+      "How will you manage the airway, temperature and monitoring?",
+      "How will you estimate and reduce blood loss?",
+      "How will you provide analgesia and procedural sedation for dressing changes?"
+    ],
+    "answer": [
+      {"h": "1. Physiology", "points": [
+        "A **hypermetabolic state develops after 24 h and can last up to 2 years**.",
+        "A **catecholamine surge** causes tachycardia and increased oxygen consumption.",
+        "**Induction may cause cardiovascular collapse**, so have inotropes and vasopressors ready."
+      ]},
+      {"h": "2. Airway, temperature, monitoring", "points": [
+        "**Expect a difficult airway**; oedema peaks in the first 48 h. Use a videolaryngoscope with tracheostomy back-up.",
+        "**Theatre at about 35°C** with a core temperature probe; cover untreated areas.",
+        "**Improvise monitoring sites**; arterial line and urinary catheter in major burns; cardiac output monitoring (Doppler, LiDCO).",
+        "Continue RRT or oscillation with the PICU team if needed."
+      ]},
+      {"h": "3. Blood loss", "points": [
+        "**Blood needed ≈ 3 × weight (kg) × % burn** = 3 × 15 × 15 ≈ 675 ml.",
+        "Use **tourniquets and adrenaline-soaked swabs**.",
+        "**Subcutaneous adrenaline 1:100,000**, or clysis with **bupivacaine 0.001% plus adrenaline 1:500,000**."
+      ]},
+      {"h": "4. Analgesia and sedation", "points": [
+        "**Paracetamol plus morphine**; oxycodone in renal failure; caution with NSAIDs; add gabapentin, ketamine or α₂ agonists.",
+        "Procedural sedation should be **multimodal: play, hypnosis and guided imagery**.",
+        "**Ketamine plus a benzodiazepine** to smooth emergence, or **ketamine plus dexmedetomidine**, which works well.",
+        "Dexmedetomidine **0.5–2 µg/kg then 0.2–1 µg/kg/h**."
+      ]}
+    ],
+    "followup": "How does the modified Baux score estimate mortality risk?"
+  }
+]

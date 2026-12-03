@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-day-old term neonate needs surgery. During induction the SpO₂ falls rapidly and the heart rate drops from 140 to 80 bpm. The baby is cold and a blood gas shows acidosis.",
+    "questions": [
+      "Why do neonates desaturate so quickly?",
+      "Why does bradycardia matter so much in a neonate, and how do you treat it?",
+      "Describe the fetal circulation and the changes at birth.",
+      "How could hypoxia, acidosis and cold reverse this transition?"
+    ],
+    "answer": [
+      {"h": "1. Rapid desaturation", "points": [
+        "**VO₂ is about 6–7 ml/kg/min, twice the adult value**.",
+        "Alveolar ventilation per kg is doubled, with a similar tidal volume per kg.",
+        "The compliant chest wall, horizontal ribs and **fatigue-prone diaphragm** limit reserve."
+      ]},
+      {"h": "2. Bradycardia", "points": [
+        "**Neonatal CO is rate-dependent**: a stiff ventricle gives little stroke reserve.",
+        "So **bradycardia → ↓ CO**.",
+        "**Treat neonatal bradycardia as hypoxia until proven otherwise**; normal HR ≈ 120–160, SBP ≈ 60–70 mmHg."
+      ]},
+      {"h": "3. Fetal circulation and birth", "points": [
+        "The placenta oxygenates blood (umbilical vein PO₂ ≈ 4 kPa); **HbF's left-shifted curve** aids O₂ uptake.",
+        "Three shunts: **ductus venosus** bypasses the liver; **foramen ovale** shunts right to left atrium; **ductus arteriosus** links pulmonary artery to aorta.",
+        "At birth, **lung expansion ↓ PVR** and cord clamping ↑ SVR.",
+        "↑ LA pressure closes the foramen ovale (functionally); ↑ PaO₂ and ↓ prostaglandins close the ductus arteriosus."
+      ]},
+      {"h": "4. Persistent pulmonary hypertension", "points": [
+        "**Hypoxia, acidosis and hypothermia keep PVR high**.",
+        "This causes a **return to fetal circulation with shunting**, worsening hypoxia.",
+        "Hence keep neonates warm: theatre temperature, warmers and hats."
+      ]}
+    ],
+    "followup": "Why is a neonate prone to hypothermia and hypoglycaemia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-month-old ex-premature infant, now 52 weeks post-conceptional age, is listed for inguinal hernia repair as a day case. You plan a volatile anaesthetic with suxamethonium available.",
+    "questions": [
+      "Is this child suitable for day surgery?",
+      "How do the airway and respiratory system differ from an adult's?",
+      "How does infant physiology alter drug handling?",
+      "What are the renal and fluid differences?"
+    ],
+    "answer": [
+      {"h": "1. Apnoea risk", "points": [
+        "There is an **apnoea risk in ex-premature infants < 60 weeks post-conceptional age**.",
+        "At 52 weeks he needs **postoperative apnoea monitoring**, so is not suitable for routine day surgery."
+      ]},
+      {"h": "2. Airway and respiration", "points": [
+        "**Obligate nasal breathers** in the early months.",
+        "**Large tongue and high larynx (C3–4)**.",
+        "Compliant chest wall, horizontal ribs and a fatigue-prone diaphragm."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Immature conjugation (glucuronidation)**.",
+        "**Low albumin → ↑ free drug**.",
+        "**Larger Vd for water-soluble drugs**, so the **suxamethonium dose per kg is higher** (larger ECF).",
+        "**MAC is highest at about 6 months**, so this child needs relatively more volatile."
+      ]},
+      {"h": "4. Renal and fluids", "points": [
+        "**TBW ≈ 75–80%**, with a larger ECF proportion.",
+        "**Immature tubules** give limited concentrating ability and poor Na⁺ conservation."
+      ]}
+    ],
+    "followup": "Why does the ductus arteriosus close after birth, and what might reopen it?"
+  }
+]

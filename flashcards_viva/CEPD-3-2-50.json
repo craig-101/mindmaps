@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are anaesthetising a 2-week-old term neonate (3.5 kg) for an inguinal procedure, and a 6-year-old for a dental extraction on the same list. Your trainee asks why the drug doses and responses differ so much between the two.",
+    "questions": [
+      "How does uptake of inhalational agents differ in infants and why?",
+      "How do distribution and protein binding differ in neonates?",
+      "How do drug metabolism and excretion mature over the first year?",
+      "What are the practical implications for prescribing?"
+    ],
+    "answer": [
+      {"h": "1. Inhalational uptake", "points": [
+        "FA/FI reaches 1 in about **25 min in infants versus 60 min in adults**, so inhalational induction is faster.",
+        "This is because the ratio of **alveolar ventilation to FRC is 5:1 in infants versus 1.4:1** in adults, so the lungs wash in quickly.",
+        "Infants also have **lower blood:gas solubility** and direct **more cardiac output to the vessel-rich group**, both speeding the rise in brain partial pressure."
+      ]},
+      {"h": "2. Distribution", "points": [
+        "Blood volume is **90 ml/kg versus 70 ml/kg** in adults, with **more extracellular fluid and less fat and muscle**, so water-soluble drugs have a larger volume of distribution.",
+        "**Less protein binding** means more free drug for a given total concentration.",
+        "The **immature blood–brain barrier** allows greater central penetration of some drugs."
+      ]},
+      {"h": "3. Metabolism and excretion", "points": [
+        "Cytochrome **P450 is immature in the neonate**; phase I reaches adult levels within days and **phase II by 3 months**, then exceeds adult rates by late in the first decade.",
+        "**GFR reaches adult values by 1 month**, clearance by 3 months, and tubular secretion by 5 months.",
+        "Hence **renally excreted drugs should be reduced in neonates**, and reduced clearance may prolong drug duration."
+      ]},
+      {"h": "4. Practice", "points": [
+        "**Children are not small adults**: differences are greatest **under 1 year**, especially in neonates.",
+        "Onset is usually faster, but reduced clearance may prolong duration, so **titrate dose to effect** and dose by age, weight and expected response.",
+        "**Many drugs are unlicensed** in children.",
+        "Absorption differs too: slower gastric emptying in neonates, faster IM onset due to high muscle blood flow, erratic rectal absorption, and intranasal midazolam is distressing."
+      ]}
+    ],
+    "followup": "Why does the 6-year-old potentially metabolise some drugs faster than an adult would?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-week-old infant (3.8 kg) needs an urgent laparotomy. You plan a rapid sequence induction followed by a caudal catheter for postoperative analgesia, and the surgeon asks about morphine infusion afterwards.",
+    "questions": [
+      "How do neonates respond to suxamethonium and non-depolarising relaxants?",
+      "What are the concerns with bupivacaine in this age group?",
+      "How would you dose morphine and what are the risks?",
+      "What issues arise with propofol and sevoflurane in children?"
+    ],
+    "answer": [
+      {"h": "1. Neuromuscular blockers", "points": [
+        "Neonates are **resistant to suxamethonium** because of their larger ECF volume, so the dose is **1–2 mg/kg**.",
+        "Suxamethonium can cause **bradycardia even after one dose**, so give atropine with it in infants; it can cause **hyperkalaemic arrest in muscular dystrophy**.",
+        "Neonates are **more sensitive to non-depolarisers** because of an immature neuromuscular junction, and many agents have a **prolonged half-life**.",
+        "The diaphragm has more type 2 fibres. **Atracurium and mivacurium** behave independently of age; monitor blockade because of accumulation risk."
+      ]},
+      {"h": "2. Bupivacaine", "points": [
+        "The **neonatal half-life is about 7 h** compared with about 3 h later, so infusions accumulate.",
+        "**Low alpha-1 acid glycoprotein** means more free (toxic) drug.",
+        "The **dural sac extends to S3** in the neonate, relevant to caudal needle depth.",
+        "A **test dose is useless under GA**; ropivacaine has a wider safety margin."
+      ]},
+      {"h": "3. Morphine", "points": [
+        "Bolus **100 µg/kg**, infusion **20 µg/kg/h**.",
+        "Clearance is **lowest in premature neonates** and highest in pre-school children, so neonates accumulate it.",
+        "At the **same plasma level, respiratory depression is the same** as in older children: the problem is pharmacokinetic accumulation rather than increased sensitivity."
+      ]},
+      {"h": "4. Propofol and sevoflurane", "points": [
+        "Propofol induction **2.5–3.5 mg/kg** because the central volume is **50% larger and clearance 25% higher**; it causes bradycardia and is not used for ICU sedation under 16 years (CSM).",
+        "Sevoflurane has a **blood:gas coefficient of 0.68** and a pleasant smell; there is **no neonatal MAC peak**.",
+        "Sevoflurane causes **emergence agitation**; tracheal intubation is possible at 1.3 MAC and LMA insertion at 1 MAC."
+      ]}
+    ],
+    "followup": "Why is a bupivacaine test dose unreliable in an anaesthetised child?"
+  }
+]

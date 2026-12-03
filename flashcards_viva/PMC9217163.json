@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old boy (14 kg) with pneumonia is ventilated in PICU. Two days after admission his CXR shows a new right-sided infiltrate, FiO₂ is 0.7 and his oxygenation index (OI) is 18. Echo shows normal cardiac function.",
+    "questions": [
+      "Does he meet the PALICC definition of PARDS, and how would you grade severity?",
+      "Why are children prone to atelectasis and hypoxaemia?",
+      "Describe your lung-protective ventilation strategy.",
+      "What gas exchange targets would you accept?"
+    ],
+    "answer": [
+      {"h": "1. Definition and severity", "points": [
+        "PALICC criteria: onset **within 7 days of a known insult**, **new infiltrate(s) of parenchymal disease, not necessarily bilateral**, not explained by cardiac failure or fluid overload, excluding perinatal lung disease.",
+        "Severity is graded by **oxygenation index (OI) or OSI rather than P/F ratio**.",
+        "An OI of 18 makes this **severe PARDS (OI ≥16 or OSI ≥12.3)**; mild is OI 4–8 (OSI 5–7.5) and moderate OI 8–16 (OSI 7.5–12.3).",
+        "Pneumonia/LRTI causes **67%** of PARDS (mortality 12%)."
+      ]},
+      {"h": "2. Paediatric physiology", "points": [
+        "Small airways: **resistance ∝ 1/r⁴**, so small narrowing has a big effect.",
+        "Horizontal ribs and diaphragmatic breathing; a **compliant chest wall gives a low FRC**.",
+        "**Closing volume exceeds FRC until 6–8 years**, causing atelectasis.",
+        "Limited reserve, so children **benefit from PEEP/CPAP**."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "**No mode is proven superior**.",
+        "**Vt 5–8 ml/kg predicted body weight** (3–6 ml/kg if compliance is poor).",
+        "**Plateau ≤28 cmH₂O** (29–32 if the chest wall is stiff).",
+        "**Moderately raised PEEP (10–15)**, titrated; recruit with slow stepwise PEEP, not sustained inflation."
+      ]},
+      {"h": "4. Targets", "points": [
+        "**SpO₂ 92–97%** when PEEP <10; **88–92% in severe PARDS** with PEEP ≥10.",
+        "**Permissive hypercapnia with pH 7.15–7.30**.",
+        "These do **not apply with raised ICP, pulmonary hypertension or unstable cardiac patients**."
+      ]}
+    ],
+    "followup": "Why are OI and OSI used in children rather than the P/F ratio?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Despite optimal conventional ventilation, an 8-year-old girl (25 kg) with severe PARDS remains hypoxaemic with a plateau pressure of 30 cmH₂O. The team is considering HFOV and other rescue therapies.",
+    "questions": [
+      "How does HFOV achieve gas exchange?",
+      "How would you set up HFOV for her and troubleshoot it?",
+      "Which non-ventilatory therapies are supported?",
+      "When would you refer for ECMO?"
+    ],
+    "answer": [
+      {"h": "1. HFOV principles", "points": [
+        "Used for **refractory hypoxaemia**; consider when **Pplat ≥28**.",
+        "Delivers **tiny tidal volumes (1–3 ml/kg) at 3–20 Hz** around a high mean pressure.",
+        "Gas exchange by **bulk flow, Taylor dispersion, pendelluft, cardiogenic mixing and molecular diffusion**."
+      ]},
+      {"h": "2. Set-up and troubleshooting", "points": [
+        "**MAP 2–4 cmH₂O above conventional**, FiO₂ 1.0 then wean; **6–8 Hz for a child**; ΔP until the wiggle reaches mid-thigh; I:E 1:3; usually neuromuscular block.",
+        "Hypoxia: increase FiO₂, then MAP by 1. Hypercapnia: **increase ΔP, reduce Hz**, check the tube.",
+        "Hypotension: fluids, and reduce MAP if overinflated.",
+        "Wean FiO₂ <0.4, then MAP to about 15, then back to conventional. Adult OSCILLATE/OSCAR were negative."
+      ]},
+      {"h": "3. Non-ventilatory", "points": [
+        "**Steroids not routine** (insufficient data); **surfactant not recommended**.",
+        "**iNO not routine**: for pulmonary hypertension, RV failure, or as a bridge to ECMO.",
+        "**Prone positioning**: consider in severe cases, not routine.",
+        "Neuromuscular block at the **minimal effective dose**; **avoid positive fluid balance** after resuscitation."
+      ]},
+      {"h": "4. ECMO", "points": [
+        "Indications: **P/F <60–80 or OI >40 sustained**, failure of rescue therapies, **MAP >20–25 (conventional) or >30 (HFOV)**, or **pH <7.1 from hypercapnia**.",
+        "Disease must be **reversible** with no contraindication to anticoagulation.",
+        "Survival to discharge about **60%** (ELSO 2019). **Refer early**."
+      ]}
+    ],
+    "followup": "In which patients would you not accept permissive hypercapnia, and why?"
+  }
+]

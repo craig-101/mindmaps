@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old boy (22 kg) is referred for adenotonsillectomy. His parents report loud snoring most nights with witnessed pauses, and his school reports poor concentration. Overnight oximetry gives a McGill score of 3.",
+    "questions": [
+      "How do you distinguish simple snoring from OSA in children?",
+      "What is the pathophysiology of paediatric OSA and why does it matter to the anaesthetist?",
+      "What are the end-organ effects of OSA syndrome?",
+      "When is polysomnography required?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Obstructive sleep-disordered breathing** is snoring and increased effort from airway resistance; **OSA** is its most severe end, and **OSA syndrome** means end-organ effects.",
+        "Prevalence is **1–5%**, rising to **over 50% in some syndromes**.",
+        "Clinically, **snoring ≥3 nights/week with witnessed pauses** suggests OSA; oximetry (McGill score or ODI) can diagnose it.",
+        "Severity by AHI: **mild 1–5, moderate 6–10, severe >10**."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "OSA peaks at **3–10 years** with adenotonsillar growth; endotypes are lymphoid, obesity, craniofacial and neuromuscular.",
+        "**Genioglossus relaxation** in sleep, **blunted arousal** and high loop gain cause obstruction.",
+        "**Hypoxaemia upregulates µ-opioid receptors** and there is systemic inflammation, so these children have **increased opioid sensitivity**.",
+        "Risk groups include ex-premature infants, trisomy 21 and children of African descent."
+      ]},
+      {"h": "3. End-organ effects", "points": [
+        "OSA syndrome is a **multiorgan systemic inflammatory condition**.",
+        "Behaviour: **ADHD and poor school performance**, as in this boy.",
+        "**Hypertension** and atheroma risk; **3.6× risk of severe asthma**; metabolic syndrome.",
+        "**Failure to thrive**; even primary snoring affects quality of life."
+      ]},
+      {"h": "4. Polysomnography", "points": [
+        "PSG is the **gold standard**.",
+        "It is needed if the child is **<2 years, complex, or the diagnosis is uncertain**.",
+        "Use oximetry to **stratify respiratory risk**; children at risk of residual OSA should be followed up with PSG."
+      ]}
+    ],
+    "followup": "Why are children with severe OSA more sensitive to opioids?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 7-year-old girl had a tonsillectomy 6 days ago and re-presents with bleeding from the mouth. The surgeons want to take her back to theatre.",
+    "questions": [
+      "What is the incidence and timing of post-tonsillectomy haemorrhage?",
+      "How does surgical technique affect bleeding and pain?",
+      "What are the other early and late complications of tonsil surgery?",
+      "What do we know about deaths after tonsillectomy?"
+    ],
+    "answer": [
+      {"h": "1. Haemorrhage", "points": [
+        "Bleeding occurs in **4.2% after tonsillectomy versus 1.5% after tonsillotomy**.",
+        "**Secondary bleeding peaks at days 5–7** and can occur up to day 14, so this presentation is typical.",
+        "**One-third of deaths** are from bleeding."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Extracapsular tonsillectomy may be **cold or hot**: **hot causes less bleeding but more pain**.",
+        "No technique, including coblation, is clearly best.",
+        "**Partial (intracapsular) tonsillectomy** causes less pain and bleeding."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "Early: **burns, airway fire, tube dislodgement**, and **major respiratory events in 5.8%**, about **5× higher with OSA**; **post-obstructive pulmonary oedema**.",
+        "Later: **PONV 21%**, pain and dehydration.",
+        "Revisits 12.4% and readmission 2.7%."
+      ]},
+      {"h": "4. Deaths", "points": [
+        "Mortality per 10,000 is **0.6–4 in the USA versus 0.3 in the UK**.",
+        "**Two-thirds are airway-related**, usually **at home within 24 h**, typically in children with **OSA who have received opioids**.",
+        "Surgery normalises PSG in about **83%**, but OSA persists in 33–76% of obese children; residual risk is higher **over 7 years, with severe OSA and Down syndrome**."
+      ]}
+    ],
+    "followup": "Which children are most likely to have residual OSA after adenotonsillectomy, and what follow-up do they need?"
+  }
+]

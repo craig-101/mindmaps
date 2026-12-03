@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-week-old boy, born at 30 weeks' gestation and now 3.5 kg, is listed for inguinal hernia repair. He is otherwise well. The surgeons ask whether he can be done as a day case.",
+    "questions": [
+      "Can he be a day case? Explain your reasoning.",
+      "Why do neonates and infants desaturate so quickly at induction?",
+      "Which features of the infant airway affect how you intubate him?",
+      "How will you prevent hypothermia, and why does it matter so much?"
+    ],
+    "answer": [
+      {"h": "1. Not a day case", "points": [
+        "He is an **ex-preterm baby under 60 weeks postconceptional age**, so he must be an in-patient: the risk of postoperative apnoea is **20–30%**.",
+        "Born at 30 weeks and now 6 weeks old, he is only about 36 weeks postconceptional age, well inside the at-risk group.",
+        "He needs postoperative apnoea monitoring overnight on a ward equipped to respond."
+      ]},
+      {"h": "2. Rapid desaturation", "points": [
+        "**Oxygen consumption is 6–8 ml/kg/min, about twice the adult value**, so oxygen stores are used up quickly.",
+        "The ratio of alveolar ventilation to FRC is **5:1 compared with 1.5:1 in adults**, so the FRC is a small reservoir relative to demand.",
+        "The **compliant chest wall gives a low FRC**, and closing volume encroaches on FRC, so airways close during normal breathing.",
+        "Horizontal ribs, a flat diaphragm and fewer type I fatigue-resistant fibres mean ventilation is increased by rate, not tidal volume, and the muscles tire easily.",
+        "This is why GA in the very young is best managed with **intubation, controlled ventilation and PEEP**."
+      ]},
+      {"h": "3. Airway anatomy", "points": [
+        "A **large head and tongue with a short neck** make mask ventilation and laryngoscopy harder; infants are obligate nose breathers.",
+        "The larynx is high at **C3/4** and the **narrowest point is the cricoid**, so a tube may pass the cords but be tight below them.",
+        "The **long, U-shaped epiglottis** is best lifted with a straight blade.",
+        "The **trachea is only about 5 cm long**, so tube depth must be watched closely because bronchial intubation is easy."
+      ]},
+      {"h": "4. Temperature", "points": [
+        "Infants have a **large surface area and little insulation**, so they lose heat rapidly.",
+        "They generate heat by **non-shivering thermogenesis in brown fat**, which raises oxygen consumption and therefore worsens hypoxia.",
+        "Keep the **theatre at 25–27°C**, use warm air and a humidifier.",
+        "All warming devices should be **thermostatically controlled** to avoid burns."
+      ]}
+    ],
+    "followup": "Why does hypoxia in a neonate cause bradycardia, and why is this so dangerous for cardiac output?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 2-week-old term neonate weighing 3.6 kg needs a laparotomy expected to last several hours. Haemoglobin is 19 g/dl. You are planning drugs, fluids and blood replacement.",
+    "questions": [
+      "What is his circulating blood volume, and what do you calculate before starting?",
+      "How do neonatal pharmacokinetics affect your choice and dosing of drugs?",
+      "How does the neonate respond to volatile agents and muscle relaxants?",
+      "What maintenance fluid and glucose management will you use, and how will you interpret hypotension?"
+    ],
+    "answer": [
+      {"h": "1. Blood volume", "points": [
+        "A newborn's blood volume is **85–90 ml/kg** (falling to 75 ml/kg in infancy), so about 300 ml here.",
+        "Newborn Hb is normally **18–21 g/dl**, falling to 10–12 in infancy.",
+        "**Calculate blood volume and allowable blood loss first**, because a small absolute loss is a large proportion of his circulation."
+      ]},
+      {"h": "2. Pharmacokinetics", "points": [
+        "A **large ECF gives a large volume of distribution** for ionised drugs.",
+        "**Low α1-acid glycoprotein** means more free drug for drugs bound to it.",
+        "**Glucuronidation is immature until about 6 months**, so morphine doses should be reduced; renal secretion matures by about 7 months.",
+        "Neonates are **sensitive to barbiturates and opioids**, so doses must be modified."
+      ]},
+      {"h": "3. Volatiles and relaxants", "points": [
+        "**MAC peaks at about 6 months** and is lower in neonates, especially preterm; sevoflurane MAC is flat then steps down.",
+        "Wash-in is **faster than in adults**, so overdose can develop quickly.",
+        "The **neuromuscular junction is 3× more sensitive to non-depolarising relaxants**, but the larger volume of distribution offsets this, so the initial dose is the same.",
+        "**Slower elimination** means repeat doses should be smaller.",
+        "Suxamethonium dose is **2 mg/kg**, with atropine for bradycardia."
+      ]},
+      {"h": "4. Fluids and glucose", "points": [
+        "Newborn fluid requirement is about **150 ml/kg/day**.",
+        "Neonates need **maintenance with 5% glucose**; older healthy infants can have isotonic non-glucose fluids.",
+        "**Check blood sugar in long cases**, because hyperglycaemia is also harmful.",
+        "The heart has fewer sarcomeres and a **fixed stroke volume**, so output is rate-dependent; **hypotension usually means hypovolaemia**.",
+        "Avoid swings in BP, CO₂ and fluids, particularly in preterm babies at risk of intraventricular haemorrhage."
+      ]}
+    ],
+    "followup": "Why does a neonate need the same initial dose of a non-depolarising relaxant as an older child despite greater sensitivity at the neuromuscular junction?"
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 8-year-old girl (25 kg) with known asthma is in the emergency department. Despite nebulised salbutamol, ipratropium and oral steroids, she is exhausted and drowsy. SpO₂ is 89% on FiO₂ 0.6 and her CO₂ is rising.",
+    "questions": [
+      "Outline the escalation of medical treatment in acute severe asthma.",
+      "What features tell you respiratory failure is imminent?",
+      "How will you prepare for and induce anaesthesia?",
+      "How will you ventilate her after intubation?"
+    ],
+    "answer": [
+      {"h": "1. Medical treatment", "points": [
+        "Asthma affects **1 in 11 children**.",
+        "Give **O₂, nebulised β₂-agonist ± ipratropium and steroids**.",
+        "**IV magnesium is the fastest first IV drug**, followed by **IV salbutamol or aminophylline**; **try NIV**."
+      ]},
+      {"h": "2. Impending failure", "points": [
+        "**Exhaustion, cyanosis and reduced consciousness**.",
+        "**SpO₂ < 92% despite FiO₂ 0.6**.",
+        "**Rising CO₂** and recurrent apnoea.",
+        "These signs need an anaesthetist and usually intubation; she has several."
+      ]},
+      {"h": "3. Preparation and induction", "points": [
+        "Get **senior help**, have **capnography** ready, and draw up **atropine, suxamethonium and adrenaline**; give a **10–20 ml/kg fluid bolus**.",
+        "**Cuffed tube**: (8/4) + 3.5 = **5.5**, at a depth of (8/2) + 12 = **16 cm**; cuffed tubes suit high-pressure lungs.",
+        "**Ketamine** is a **bronchodilator** and gives **cardiovascular stability**; **avoid thiopental in wheeze**, and remember **atracurium releases histamine**.",
+        "**Preoxygenate**, use **gentle mask ventilation** during onset; small children have a short safe apnoea time."
+      ]},
+      {"h": "4. Ventilation", "points": [
+        "Use a **low rate with long expiration**, watching the flow trace for gas trapping.",
+        "**Measure intrinsic PEEP and set PEEP at about 60%** of it.",
+        "Accept **permissive hypercapnia, pH 7.15–7.3**, and continue IV bronchodilators.",
+        "**Pneumothorax occurs in 1–3%**, so suspect it with any sudden deterioration; get a chest X-ray for tube position."
+      ]}
+    ],
+    "followup": "Why do you need a long expiratory time when ventilating a child with severe bronchoconstriction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-week-old baby born at 30 weeks' gestation is admitted with RSV bronchiolitis. He is having recurrent apnoeas despite high-flow nasal oxygen, and the paediatricians ask you to intubate him for retrieval to PICU.",
+    "questions": [
+      "Why is this baby at high risk from bronchiolitis?",
+      "What is the usual supportive management of bronchiolitis?",
+      "Which drugs would you choose for induction and why?",
+      "What are your ventilation targets after intubation?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Bronchiolitis affects **1 in 3 infants**, with **2–3% admitted**, mostly due to **RSV**.",
+        "**Apnoea is a feature in babies < 6 weeks**.",
+        "Risk factors include **prematurity < 32 weeks, CHD and age < 3 months**; he has two."
+      ]},
+      {"h": "2. Supportive care", "points": [
+        "**Suction, O₂ if SpO₂ < 92%, and NG feeds**.",
+        "**CPAP or HFNO** for increasing work of breathing.",
+        "**Recurrent apnoea** is a sign of impending failure requiring intubation."
+      ]},
+      {"h": "3. Induction", "points": [
+        "**Ketamine** gives **cardiovascular stability**; give **atropine 20 µg/kg (max 600 µg)** for ketamine secretions.",
+        "**Reduce propofol if sepsis** is present; **sevoflurane gas induction** is an option.",
+        "Have **IO access** if there is no IV, plus a **fluid bolus of 10–20 ml/kg**.",
+        "Oxygenate first: small children have a **short safe apnoea time**; RSI is debated."
+      ]},
+      {"h": "4. After intubation", "points": [
+        "Pass an **NG tube** and get a **chest X-ray** for tube position and pneumothorax.",
+        "**Tidal volume 5–7 ml/kg**, **plateau < 30 cmH₂O**, **PEEP 5–7**, **SpO₂ > 91–92%**.",
+        "Sedate with **midazolam and morphine** and arrange **early PICU retrieval**. Don't cut the tube too short."
+      ]}
+    ],
+    "followup": "If his plateau pressure exceeds 28 cmH₂O despite these settings, what rescue options exist?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 6-year-old with a long-term tracheostomy for neuromuscular weakness is brought in with increasing respiratory distress. He has had recurrent pneumonias. His saturations are falling and his chest is barely moving.",
+    "questions": [
+      "What chronic conditions predispose children to respiratory distress, and why is he hard to assess?",
+      "How do you manage an acutely blocked tracheostomy?",
+      "If this is pneumonia, what should you consider if he is not improving at 48 h?",
+      "What rescue therapies exist for refractory respiratory failure?"
+    ],
+    "answer": [
+      {"h": "1. Chronic disease", "points": [
+        "**Chronic aspiration** causes **recurrent pneumonia**.",
+        "Children's interstitial lung disease has **mortality of 30%**, worse with pulmonary hypertension; **CLD of prematurity affects 20% born < 30 weeks**.",
+        "A **myopathy hides the work of breathing**, so he may be sicker than he looks."
+      ]},
+      {"h": "2. Tracheostomy", "points": [
+        "**Check patency** by **suction**, and **change the tube** if blocked, following the NTSP approach.",
+        "Give **oxygen to both face and stoma**.",
+        "Tracheostomy problems are a rarer but important cause of respiratory distress, and any sudden deterioration should also raise suspicion of a **pneumothorax**."
+      ]},
+      {"h": "3. Pneumonia", "points": [
+        "Incidence is **14.4 per 10,000**; **under 2 years viral and bacterial causes are 50:50**.",
+        "**No improvement at 48 h: look for empyema**.",
+        "Consider **non-respiratory sepsis and heart disease** as alternatives."
+      ]},
+      {"h": "4. Rescue", "points": [
+        "**HFOV if plateau > 28 cmH₂O**.",
+        "**Inhaled nitric oxide**, the **prone position** and **ECMO**.",
+        "Suspect a **pneumothorax with any sudden deterioration**."
+      ]}
+    ],
+    "followup": "How would you calculate a cuffed tube size and depth for this 6-year-old if you had to intubate orally?"
+  }
+]

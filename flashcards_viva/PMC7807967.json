@@ -1,0 +1,95 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 12-year-old girl with Crohn's disease on oral prednisolone is listed for combined OGD and colonoscopy on a gastroenterology list. She took Klean-Prep bowel preparation yesterday. She weighs 38 kg and is otherwise well with a normal airway.",
+    "questions": [
+      "What specific points will you assess preoperatively?",
+      "What are the options for sedation or anaesthesia, and their pros and cons?",
+      "Describe a native airway TIVA technique.",
+      "After the procedure she complains of abdominal pain. What concerns you?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "Assess **nutrition, reflux and medicines**; 25% of IBD presents in childhood and Crohn's is transmural.",
+        "She is on steroids, so give **hydrocortisone at induction**.",
+        "If immunosuppressed, consider whether **antibiotics** are needed.",
+        "Bowel prep causes **dehydration and hypokalaemia**: Klean-Prep causes hypokalaemia in 15%, so **check potassium**."
+      ]},
+      {"h": "2. Options", "points": [
+        "**IV sedation** (NICE: midazolam ± fentanyl) needs a dedicated sedationist, involves **more restraint and abandoned procedures**, and carries **5× the cardiopulmonary risk of GA**.",
+        "**Native airway TIVA** works well but is not suitable for everyone.",
+        "An **LMA** is possible: OGD can be done through an i-gel, using a smaller size; the LMA Gastro's smallest size is 3 and it is not licensed in children.",
+        "**Always consider whether intubation is needed**."
+      ]},
+      {"h": "3. Native airway TIVA", "points": [
+        "**Propofol TCI** with **nasal cannula oxygen and ETCO₂** monitoring.",
+        "Adjuncts: **remifentanil** and **lidocaine spray**.",
+        "Risks are **apnoea and laryngospasm**; position her **lateral** and ask for the scope out fast if needed.",
+        "**Start only at adequate depth**; abdominal tone and spontaneous breathing help guide depth during colonoscopy."
+      ]},
+      {"h": "4. Pain afterwards", "points": [
+        "**Pain after endoscopy: exclude perforation**.",
+        "Pressing the abdomen to **expel gas** before waking reduces distension-related discomfort."
+      ]}
+    ],
+    "followup": "She mentions an egg allergy. Can you still use propofol?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 8-month-old, 7 kg infant with severe neurological impairment, NG-tube dependent and with gastro-oesophageal reflux, is listed for OGD with biopsy and PEG insertion.",
+    "questions": [
+      "When is reflux in infancy normal, and when is it disease?",
+      "Does this child need intubation? What are the indications?",
+      "Describe the PEG procedure and its anaesthetic implications.",
+      "How will you intubate, and what practical tips apply during OGD?"
+    ],
+    "answer": [
+      {"h": "1. GORD", "points": [
+        "Reflux is **normal in infancy and resolves by 1 year**.",
+        "It is **disease if there are symptoms or complications**, and it is **worst in neurological impairment**.",
+        "**Biopsy even if the scope looks normal**, because the appearance alone is not enough."
+      ]},
+      {"h": "2. Indications for intubation", "points": [
+        "**Under 10 kg or under 1 year**: this infant meets both.",
+        "Difficult airway or OSA; major cardiorespiratory disease.",
+        "**Aspiration risk**, **PEG** and **enteroscopy** are further indications; he has both reflux and a PEG."
+      ]},
+      {"h": "3. PEG", "points": [
+        "PEG is indicated for **NG-tube dependence**.",
+        "Position is checked by **transillumination and finger indentation**; **no indent suggests the colon is in the way**.",
+        "**Intubate, give antibiotics and secure the tube**."
+      ]},
+      {"h": "4. Intubation and OGD tips", "points": [
+        "Intubate **without a neuromuscular blocker**, or with **rocuronium and sugammadex**.",
+        "**Hold the tube during OGD scope withdrawal**, as the scope can drag it out.",
+        "**Press the abdomen to expel gas** before extubation."
+      ]}
+    ],
+    "followup": "What is the role of balloon enteroscopy and capsule endoscopy, and how does anaesthesia differ for each?"
+  },
+  {
+    "topic": "Short viva",
+    "stem": "A 6-year-old with severe constipation is listed for anorectal manometry and suction rectal biopsy to exclude Hirschsprung's disease.",
+    "questions": [
+      "What is the place of dysmotility investigations on a paediatric GI list?",
+      "How should anaesthesia be conducted for manometry?",
+      "Is rectal biopsy painful?"
+    ],
+    "answer": [
+      {"h": "1. Dysmotility", "points": [
+        "**Constipation accounts for a quarter of referrals**.",
+        "**Hirschsprung's is diagnosed by suction rectal biopsy**.",
+        "Chronic intestinal pseudo-obstruction (CIPO) is **obstruction without a structural lesion**."
+      ]},
+      {"h": "2. Manometry", "points": [
+        "**Anorectal manometry is ideally done awake**, or otherwise under light GA.",
+        "Some prefer **propofol TIVA**.",
+        "For colonic manometry **avoid opioids, except remifentanil**."
+      ]},
+      {"h": "3. Rectal biopsy", "points": [
+        "Biopsy **above the dentate line is painless**, so little analgesia is needed."
+      ]}
+    ],
+    "followup": "Which children on a gastroenterology list should be intubated rather than managed with a native airway?"
+  }
+]

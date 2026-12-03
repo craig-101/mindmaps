@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy with hypoplastic left heart syndrome palliated to a Fontan circulation is listed for an elective tooth extraction under general anaesthesia. He is on aspirin. His last cardiology letter reports good ventricular function.",
+    "questions": [
+      "How would you classify his circulation?",
+      "Explain the staged palliation and the physiology of the Fontan circulation.",
+      "How would you assess his perioperative risk and decide where he should be treated?",
+      "Outline your anaesthetic plan."
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "Describe the anatomy with a **segmental approach**: **situs → AV connections → VA connections**.",
+        "Physiologically, circulations are **series** (Qp:Qs 1:1, SpO₂ 100%, e.g. small ASD/VSD), **parallel** (significant shunts, SpO₂ 75–100%, e.g. large VSD, TGA) or **single ventricle** (HLHS, Glenn, Fontan).",
+        "He has a **single-ventricle circulation**, which carries the **highest perioperative risk, including arrest**."
+      ]},
+      {"h": "2. Staged palliation", "points": [
+        "At birth **prostaglandin E1 keeps the duct open**; then **BT shunt → Glenn → Fontan**.",
+        "Before the Fontan, **Qp:Qs is balanced via PVR and SVR**.",
+        "In a Fontan, **pulmonary flow is passive**, so the circulation is **preload-dependent** and you must **avoid high PVR and high IPPV pressures**."
+      ]},
+      {"h": "3. Risk and location", "points": [
+        "CHD is classed as **minor, major or severe**; complications occur in **7% without CHD** and much more with severe CHD.",
+        "Risk score items include **emergency surgery, severe CHD, single ventricle**, recent surgery, inotropes, preoperative CPR, kidney injury and ventilation.",
+        "Stratification decides **staffing, location and whether a cardiac anaesthetist** is needed.",
+        "Look for extracardiac complications such as **protein-losing enteropathy and hepatopathy**."
+      ]},
+      {"h": "4. Anaesthetic plan", "points": [
+        "**MDT planning** and review of **cardiology records**.",
+        "Keep him **well filled** and avoid **high airway pressures**.",
+        "**Ketamine maintains SVR**; **propofol lowers SVR**; sevoflurane's effect is dose-dependent. Titrate induction if function is poor.",
+        "**De-air IV lines**, and give **endocarditis prophylaxis when indicated**. Many such children are suitable for day surgery."
+      ]}
+    ],
+    "followup": "Why do high positive airway pressures reduce cardiac output in a Fontan patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old girl with Williams syndrome is listed for MRI under general anaesthesia. Her echo shows supravalvar aortic stenosis. A second patient, a 3-year-old with trisomy 21, has a previously repaired AV canal defect and pulmonary hypertension with an mPAP of 35 mmHg.",
+    "questions": [
+      "Which syndromes are associated with which cardiac lesions and airway problems?",
+      "Why is Williams syndrome high risk?",
+      "How would you prevent a pulmonary hypertensive crisis in the child with trisomy 21?",
+      "What other high-risk lesions should you know about?"
+    ],
+    "answer": [
+      {"h": "1. Syndromes", "points": [
+        "**Trisomy 21: AV canal**; **22q11: arch anomalies, TOF, truncus**; **Williams: supravalvar AS**; **Turner: CoA and bicuspid aortic valve**.",
+        "Airway problems occur with **trisomy 21, 22q11 and CHARGE**.",
+        "CT/MRI is used to define anatomy; **ventilation strategy affects haemodynamic data**."
+      ]},
+      {"h": "2. Williams syndrome", "points": [
+        "**LVOT obstruction** in Williams syndrome carries an **ischaemia risk**.",
+        "Maintain SVR: **ketamine maintains SVR**, whereas **propofol lowers it**.",
+        "Use a **titrated induction**, with MDT planning and appropriate staffing and location."
+      ]},
+      {"h": "3. Pulmonary hypertension", "points": [
+        "Pulmonary hypertension is **mPAP > 20 mmHg**; hers is 35 mmHg.",
+        "There is a risk of **PH crisis**: **avoid hypoxia, hypercapnia and acidosis**.",
+        "In **Eisenmenger syndrome the shunt reverses**, with **high mortality**."
+      ]},
+      {"h": "4. Other high-risk lesions", "points": [
+        "**Heart failure** is an **independent predictor of risk**.",
+        "**Arrhythmias**: know **pacemaker settings and magnet response**.",
+        "**Cyanosis**: polycythaemia, coagulopathy and **paradoxical embolism**, so de-air IV lines.",
+        "Cardiac catheterisation complications occur **mostly in children < 1 year**."
+      ]}
+    ],
+    "followup": "A child with a murmur and no prior diagnosis needs surgery. How does your approach differ for elective and emergency cases?"
+  }
+]

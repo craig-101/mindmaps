@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are reviewing a day-surgery list. A 4-year-old boy for circumcision has a clear runny nose but no fever. A 3-month-old ex-preterm infant (born at 29 weeks, now 42 weeks postconceptional age) is listed for inguinal hernia repair. A 6-year-old girl lives 90 minutes' drive away and is listed for dental extractions.",
+    "questions": [
+      "What are the benefits of day surgery for children?",
+      "Which medical, surgical and social criteria exclude children from day surgery?",
+      "How do you decide whether to proceed with the boy with a runny nose?",
+      "Which of these children can proceed as day cases?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "Day surgery causes **less psychological upset** and **less hospital-acquired infection**.",
+        "It is **cost effective**, with a target of **75%** of paediatric surgery done as day cases.",
+        "Anaesthetists often lead the service, which needs **unambiguous selection criteria**."
+      ]},
+      {"h": "2. Exclusions", "points": [
+        "Medical: **ex-preterm < 50 weeks PCA** (usually now 60 weeks), complex CHD or an uninvestigated murmur under 1 year, diabetes, sickle cell, sleep apnoea, active infection and poorly controlled disease.",
+        "Surgical: **> 1 hour**, body cavity surgery, major bleeding risk, or pain that needs **more than oral analgesia**.",
+        "Social: **no parental support, no telephone or transport**, **more than 1 hour's drive home**, or very anxious parents."
+      ]},
+      {"h": "3. Runny nose", "points": [
+        "Runny noses affect **20–30% of children**, so cancelling all would be impractical.",
+        "**Proceed if mild**; **postpone if fever, purulent discharge or chest signs**.",
+        "If postponed, defer **2 weeks after an URTI** or **4 weeks after a lower respiratory infection**."
+      ]},
+      {"h": "4. Decisions", "points": [
+        "The boy can proceed as his symptoms are mild with no fever.",
+        "The ex-preterm infant is 42 weeks PCA, below the 50-week cut-off (usually now **60 weeks**), so he is excluded from day surgery and should be admitted.",
+        "The girl's **journey of more than 1 hour** is a **social exclusion**."
+      ]}
+    ],
+    "followup": "Which screening steps before the day of surgery help avoid preventable cancellations?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old boy weighing 20 kg is having a day-case orchidopexy. He is very anxious and will not let anyone near him. His parents ask whether he will be sick afterwards and when he can go home.",
+    "questions": [
+      "What premedication and induction options are there for an anxious child?",
+      "How would you provide analgesia, including regional techniques?",
+      "How would you reduce his risk of PONV?",
+      "What are your discharge criteria?"
+    ],
+    "answer": [
+      {"h": "1. Premedication and induction", "points": [
+        "Most children need **no premedication**, but options include **oral midazolam 0.5 mg/kg** (10 mg for him).",
+        "**EMLA needs 60 min** to work; **Ametop needs 45 min**.",
+        "If he is completely uncooperative, **IM ketamine 2 mg/kg** can be used.",
+        "**Parental presence** helps; induce with **sevoflurane gas** or **propofol up to 4 mg/kg plus lidocaine**. An **LMA** avoids relaxants and stridor."
+      ]},
+      {"h": "2. Analgesia", "points": [
+        "A **caudal with bupivacaine 0.125%** suits this surgery.",
+        "Adjuncts: **clonidine 1–2 µg/kg doubles** the block duration; **ketamine 0.5 mg/kg quadruples** it.",
+        "**Paracetamol load 20 mg/kg orally or 40 mg/kg rectally**; **diclofenac 1 mg/kg** or **ibuprofen 5–10 mg/kg**.",
+        "Give **regular analgesia at home, not PRN**. Codeine is now contraindicated in children (MHRA 2013)."
+      ]},
+      {"h": "3. PONV", "points": [
+        "**Orchidopexy** is a high-risk procedure, along with squint surgery and otoplasty.",
+        "**Avoid long-acting opioids**.",
+        "Give **ondansetron 0.1 mg/kg** and **dexamethasone 0.1 mg/kg**."
+      ]},
+      {"h": "4. Discharge", "points": [
+        "He must be **stable, comfortable and free of nausea**.",
+        "**Drinking is not essential** if he has had IV fluids.",
+        "**Voiding is only required after penile surgery**.",
+        "The benchmark unplanned **admission rate is 1–2%**; audit cancellations, admissions and satisfaction."
+      ]}
+    ],
+    "followup": "How would the caudal adjuncts you mentioned change the duration of analgesia, and what is the trade-off for a day case?"
+  }
+]

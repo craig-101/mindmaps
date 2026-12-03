@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 5-year-old, 20 kg boy with a 3-week history of a runny nose and mild asthma has had an adenotonsillectomy under sevoflurane with a tracheal tube. You are planning extubation.",
+    "questions": [
+      "Why is extubation in children high risk?",
+      "Compare awake and deep extubation: which would you choose here?",
+      "What criteria must be met before awake extubation, and what steps would you follow?",
+      "How would you stratify extubation risk?"
+    ],
+    "answer": [
+      {"h": "1. High risk", "points": [
+        "**Emergence is riskier than induction** (APRICOT).",
+        "There is wide variation in neurodevelopment and comorbidity, and **few evidence-based paediatric guidelines**.",
+        "**Always formulate an extubation plan**, including subsequent airway management."
+      ]},
+      {"h": "2. Awake or deep", "points": [
+        "**Deep extubation reduces coughing** and is useful with **URTI or asthma**, so it suits this child.",
+        "Deep requires **≥1 MAC and no response to suction**, with an adjunct airway or jaw thrust as needed; leave theatre only when no manoeuvres are needed.",
+        "Choose **awake** for difficult mask ventilation or intubation, high aspiration risk, infants, prematurity, <2 kg, obesity and sleep-disordered breathing.",
+        "**Never extubate in stage 2**: go fully deep or fully awake."
+      ]},
+      {"h": "3. Awake extubation", "points": [
+        "Signs: **eye opening, grimace, conjugate gaze, purposeful movement**; end-tidal sevoflurane <0.2%; SpO₂ >97%; VT 5 ml/kg.",
+        "**Laryngeal stimulation test**: a cough then a pause <5 s.",
+        "Reverse block to **TOF >0.9**, FiO₂ 1.0, suction, and a **bite block before emergence** to prevent negative-pressure oedema.",
+        "Give a recruitment breath and **extubate at end-inspiration**; **dexmedetomidine 0.5–1 µg/kg** is the most effective anti-cough adjunct."
+      ]},
+      {"h": "4. Risk stratification", "points": [
+        "**Low**: ASA 1–2, uncomplicated surgery.",
+        "**Intermediate**: lung disease, congenital heart disease, pulmonary hypertension, neuromuscular disease.",
+        "**High**: difficult airway, oedema, malacia, intermaxillary fixation, neck haematoma; have ENT and a rigid bronchoscope immediately available.",
+        "High risk of **both failure and difficult reintubation → stay intubated to PICU**."
+      ]}
+    ],
+    "followup": "Why is extubating during stage 2 so dangerous in a child?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Immediately after extubation in recovery, a 3-year-old has inspiratory stridor, then silent chest movements with paradoxical breathing and SpO₂ falling to 80%. He recently had a cold and lives with smokers.",
+    "questions": [
+      "What is the likely diagnosis and what are the risk factors?",
+      "How will you manage it?",
+      "What other complications may follow extubation?",
+      "How do you recognise and treat negative-pressure pulmonary oedema?"
+    ],
+    "answer": [
+      {"h": "1. Laryngospasm", "points": [
+        "**Laryngospasm is the commonest cause of upper airway obstruction after extubation** and can be life-threatening.",
+        "Incidence is **2–3 times adult**, worse with a URTI in the previous 6 weeks and passive smoking."
+      ]},
+      {"h": "2. Management", "points": [
+        "**Treat within 1 minute: CPAP → Larson → propofol → suxamethonium.**",
+        "Partial: **CPAP up to 30–40 cmH₂O**.",
+        "Complete: **Larson's manoeuvre with bag-mask ventilation**.",
+        "Then **propofol 0.5–0.8 mg/kg**, followed by **suxamethonium 1–2 mg/kg ± atropine**."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "**Bronchospasm**: reactive airways, recent URTI, pneumonia; risk rises as anaesthesia lightens with the tube in. Treat with inhaled β-agonist; severe: adrenaline 1 µg/kg IV ± steroids.",
+        "**Post-extubation stridor** (~1%, mostly <4 years) from subglottic oedema; risks are traumatic intubation, >1 h, tight tube and coughing.",
+        "Treat stridor with **warm humidified oxygen and nebulised racemic adrenaline ± IV steroids**."
+      ]},
+      {"h": "4. Negative-pressure pulmonary oedema", "points": [
+        "Caused by **inspiration against a closed glottis or a bitten tube**.",
+        "Presents with **pink frothy secretions and bilateral oedema on CXR**.",
+        "**Remove the obstruction, give oxygen and CPAP ± a diuretic.**",
+        "Prevent by placing a **bite block before emergence**."
+      ]}
+    ],
+    "followup": "What is the role of an airway exchange catheter in a high-risk paediatric extubation?"
+  }
+]

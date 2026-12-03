@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A theatre nurse is worried about exposure to anaesthetic gases. In her theatre a paediatric list uses gas inductions with N₂O and sevoflurane. The examiner asks you to explain how theatre staff are protected.",
+    "questions": [
+      "Why do we scavenge, and what are the UK exposure limits?",
+      "Describe the components of an active scavenging system.",
+      "What passive systems exist, and what are their limitations?",
+      "What other measures reduce theatre pollution?"
+    ],
+    "answer": [
+      {"h": "1. Why scavenge", "points": [
+        "**Chronic exposure to anaesthetic gases has theoretical health effects.**",
+        "UK limits (8-h time-weighted average): **N₂O 100 ppm, isoflurane and enflurane 50 ppm, halothane 10 ppm**."
+      ]},
+      {"h": "2. Active (AGSS)", "points": [
+        "**Collection (30 mm connector) → transfer → receiver → disposal.**",
+        "A **fan or pump provides high flow at low pressure (≈ 75–130 L/min)**.",
+        "The **receiver has an air-break and pressure relief**, to **prevent suction on the patient circuit**."
+      ]},
+      {"h": "3. Passive", "points": [
+        "The **patient's exhalation drives gas to the outside**, so the **length is limited**.",
+        "**Charcoal canisters do not absorb N₂O**, so they are unsuitable for her list."
+      ]},
+      {"h": "4. Other measures", "points": [
+        "**Air conditioning with ≈ 15 air changes per hour.**",
+        "**Low-flow anaesthesia, TIVA and cuffed tubes.**",
+        "**Avoid spills** and perform **leak checks**."
+      ]}
+    ],
+    "followup": "Why does the receiver need an air-break and pressure relief?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Your department wants to reduce its carbon footprint. An audit shows desflurane is used for most bariatric cases at a fresh gas flow of 2 L/min, and N₂O is supplied by a central manifold even though clinical N₂O use is now low.",
+    "questions": [
+      "Compare the global warming potentials of the common anaesthetic gases.",
+      "What changes would most reduce the department's anaesthetic emissions?",
+      "Why is the N₂O manifold a concern?",
+      "What wider sustainability principles apply?"
+    ],
+    "answer": [
+      {"h": "1. GWP", "points": [
+        "**Desflurane GWP₁₀₀ ≈ 2,500** with a **long atmospheric life**.",
+        "**Sevoflurane GWP₁₀₀ ≈ 130.**",
+        "**N₂O GWP ≈ 270**, with a **long lifetime and ozone depletion**.",
+        "So **desflurane and N₂O have the greatest climate impact**."
+      ]},
+      {"h": "2. Reducing footprint", "points": [
+        "**Switch desflurane to sevoflurane**: a big carbon saving.",
+        "**Use low fresh gas flows**, which **cut both cost and emissions**.",
+        "**TIVA and regional anaesthesia**: **TIVA has a far lower carbon footprint**."
+      ]},
+      {"h": "3. N₂O manifolds", "points": [
+        "**Piped N₂O leaks**, and **manifold leaks can exceed clinical use**.",
+        "The answer is to **fix pipeline leaks** and **decommission manifolds**, and to **avoid N₂O**."
+      ]},
+      {"h": "4. Wider sustainability", "points": [
+        "Hierarchy: **reduce, reuse, recycle, rethink, research**.",
+        "**Reusable equipment where safe**, **reducing waste and recycling**.",
+        "Attention to **propofol waste and disposal**, and **shorter hospital stays with ERAS**."
+      ]}
+    ],
+    "followup": "Why does a charcoal canister not solve the N₂O problem?"
+  }
+]

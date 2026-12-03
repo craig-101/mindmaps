@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old boy, 12 kg, choked on a peanut 6 hours ago and now has a persistent cough and reduced air entry on the right. SpO₂ is 95% in air and he is not in distress. ENT plan rigid bronchoscopy.",
+    "questions": [
+      "What preoperative assessment and investigations are appropriate?",
+      "Would you use spontaneous or positive pressure ventilation, and why?",
+      "How would you induce and maintain anaesthesia?",
+      "How will you prepare the airway before the rigid scope goes in?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative", "points": [
+        "This is a **common emergency in young children** that may present outside a paediatric centre; the risks are **obstruction and hypoxaemia** during a highly stimulating procedure.",
+        "**Build rapport**, allow a parent at induction, and give **midazolam or clonidine premed** if needed.",
+        "Take an **AMPLE history** and family anaesthetic history.",
+        "**Neck/chest X-ray** detects a radio-opaque object."
+      ]},
+      {"h": "2. Ventilation strategy", "points": [
+        "**Usually keep spontaneous breathing**, because **positive pressure may push the object distally**.",
+        "There is **little evidence either way**.",
+        "Spontaneous breathing is also **safe when PPV may be inadequate** through a shared airway."
+      ]},
+      {"h": "3. Induction and maintenance", "points": [
+        "Induce with **sevoflurane in oxygen**, or **fentanyl 0.5 µg/kg + propofol 1 mg/kg** then propofol 0.5 mg/kg increments, or **dexmedetomidine 1 µg/kg IV**.",
+        "Maintain with **TIVA**, which avoids relying on the shared airway for volatile delivery: **propofol ~250 µg/kg/min + remifentanil 0.2 µg/kg/min**.",
+        "**Titrate opioid to half the preoperative respiratory rate**; under-3s tolerate higher doses.",
+        "**Proceed slowly**: too deep and they stop breathing."
+      ]},
+      {"h": "4. Topicalisation and depth", "points": [
+        "Deepen slowly, **then wait a few minutes more**.",
+        "Spray **lidocaine up to 4 mg/kg to the cords**; **concentrated lidocaine via atomiser beats 1%**.",
+        "**If he is still coughing he is not ready for surgery**, because coughing on a rigid scope risks perforation.",
+        "Give **dexamethasone 0.25–0.5 mg/kg** for airway swelling."
+      ]}
+    ],
+    "followup": "How will you judge adequacy of ventilation during the procedure when capnography is unreliable?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During rigid bronchoscopy in a 3-year-old, the surgeon grasps the foreign body and begins to withdraw it through the larynx. SpO₂ has fallen to 84% and is still falling.",
+    "questions": [
+      "How is oxygen delivered during rigid bronchoscopy?",
+      "How do you know ventilation is adequate?",
+      "How do you lead the team, and what will you do now?",
+      "How will you manage emergence and postoperative croup?"
+    ],
+    "answer": [
+      {"h": "1. Oxygenation", "points": [
+        "Connect the circuit to the **22 mm port of the ventilating bronchoscope**.",
+        "Alternatively give O₂ via the **laryngoscope or a nasopharyngeal tube**; **THRIVE may help**.",
+        "There is **no reliable capnography**, and **hypoxia is common** during the shared airway."
+      ]},
+      {"h": "2. Adequacy", "points": [
+        "**Oxygen is being delivered**.",
+        "The **airway is seen open on the surgeon's screen**.",
+        "There is **reasonable respiratory effort**.",
+        "A child who was **profoundly hypoxic on arrival is higher risk**."
+      ]},
+      {"h": "3. Leadership", "points": [
+        "The anaesthetist **'owns' the airway first** and invites ENT to start when ready.",
+        "**Communicate throughout**.",
+        "**Removal through the larynx is high risk**; consider a **propofol bolus before removal**.",
+        "**Ask for scope removal if hypoxia is severe**."
+      ]},
+      {"h": "4. Emergence and croup", "points": [
+        "Use **simple airway support or a SAD**; **intubate if there is swelling, trauma or obstruction**; ICU is rarely needed until swelling settles.",
+        "**Expect a long PACU stay**.",
+        "Treat post-op croup with **nebulised adrenaline 1–5 mg**, involve ENT early; intubation is rarely needed.",
+        "**Review before ward discharge**."
+      ]}
+    ],
+    "followup": "Why might positive pressure ventilation be harmful in a child with an inhaled foreign body?"
+  }
+]

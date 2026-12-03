@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old boy is listed for day-case adenotonsillectomy. He has asthma treated with a low-dose inhaled corticosteroid and uses his salbutamol inhaler about 5 times a week. He had a cold 2 weeks ago. Today he has no wheeze and SpO₂ 98% in air.",
+    "questions": [
+      "How would you assess his asthma control and severity?",
+      "What is his risk of a perioperative respiratory adverse event (PRAE)?",
+      "Would you proceed, and how would you optimise him?",
+      "Describe your anaesthetic technique and analgesia."
+    ],
+    "answer": [
+      {"h": "1. Control and severity", "points": [
+        "**SABA use more than 3 times a week**, or one inhaler a month, indicates **poor control**: he is poorly controlled.",
+        "Mild: symptoms 2–3×/week, FEV₁ ≥80%; moderate: daily symptoms, FEV₁ 60–80%; severe: FEV₁ <60% on high-dose ICS plus a second controller (~5% of patients).",
+        "Review his **written asthma action plan** at preassessment and check inhaler technique: MDI with spacer and mask in toddlers.",
+        "Consider differentials: monophonic localised wheeze in a toddler suggests a foreign body."
+      ]},
+      {"h": "2. PRAE risk", "points": [
+        "He has **age <5 years** and a **URTI within 4 weeks**.",
+        "**Airway surgery** and probable **intubation with PPV** add risk.",
+        "**Poorly controlled asthma is the biggest risk factor** for intraoperative bronchospasm."
+      ]},
+      {"h": "3. Proceed and optimise", "points": [
+        "With **wheeze, distress or abnormal observations: postpone and refer**; he has none today.",
+        "Mild, controlled asthma is suitable for **day case at a DGH**.",
+        "Give **salbutamol before induction**.",
+        "**Steroid cover** is needed only if >15 mg/m² hydrocortisone-equivalent for more than 1 month."
+      ]},
+      {"h": "4. Technique and analgesia", "points": [
+        "**Ketamine, propofol and sevoflurane promote bronchodilation**; avoid thiopental and etomidate, and desflurane is irritant.",
+        "**Avoid instrumentation where possible** (SADs cause less bronchospasm than intubation); ensure **adequate depth before airway manoeuvres**, use a **cuffed tube** if intubating, and ensure full reversal.",
+        "Analgesia: **paracetamol, NSAIDs (unless NSAID-sensitive)** and regional techniques.",
+        "Prefer **synthetic opioids or ketamine over morphine**, which releases histamine; **IV magnesium** is a useful adjunct, while IV lidocaine is controversial and may increase PRAE."
+      ]}
+    ],
+    "followup": "What features in the history would suggest a diagnosis other than asthma in a wheezy child?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 10-year-old, 30 kg girl with severe asthma is intubated for an appendicectomy. Shortly after intubation the peak inspiratory pressure rises sharply, tidal volumes fall, the capnograph shows a shark-fin trace and SpO₂ falls to 88%.",
+    "questions": [
+      "What is happening and what is your differential diagnosis?",
+      "Describe your immediate management.",
+      "What second-line drugs and doses would you use?",
+      "How would you ventilate her?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "Bronchospasm under GA occurs in **0.21–20%**, with **rising PIP, falling VT and a shark-fin or absent ETCO₂**.",
+        "**Exclude a tube problem, pneumothorax and anaphylaxis**.",
+        "Intubation is itself a PRAE risk factor in a child with moderate–severe asthma."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "Give **100% oxygen and hand ventilate**.",
+        "**Deepen anaesthesia with sevoflurane**, which bronchodilates.",
+        "Give **salbutamol via the circuit** by nebuliser or MDI."
+      ]},
+      {"h": "3. Second-line drugs", "points": [
+        "**Ipratropium**.",
+        "**IV salbutamol 15 µg/kg** (over 2 years): 450 µg here.",
+        "**Magnesium 40 mg/kg (max 2 g)**: 1.2 g here.",
+        "**Hydrocortisone** and **adrenaline 1 µg/kg**."
+      ]},
+      {"h": "4. Ventilation", "points": [
+        "Use **full neuromuscular block**, **PEEP 4–5 cmH₂O**, **PIP <40 and plateau <30 cmH₂O**.",
+        "**VT 5–7 ml/kg**, **I:E 1:3–1:4** and a **low rate**, to give a long expiratory time.",
+        "Accept **permissive hypercapnia with pH ≥7.2** and SpO₂ >90%.",
+        "**Watch the flow trace for breath stacking** and make early PICU/retrieval contact."
+      ]}
+    ],
+    "followup": "Why does a long expiratory time matter, and what happens if expiration is incomplete?"
+  },
+  {
+    "topic": "Short viva",
+    "stem": "A 7-year-old with recurrent wheeze is referred to clarify whether he has asthma.",
+    "questions": [
+      "Describe the pathophysiology of paediatric asthma.",
+      "Which tests support the diagnosis?",
+      "Outline stepwise treatment."
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "Asthma is an umbrella term for **chronic airway inflammation, hyperreactivity and reversible obstruction**.",
+        "The **Th2 atopic endotype accounts for >85%** of paediatric asthma.",
+        "**IL-4, IL-5 and IL-13** drive eosinophils, mucus and smooth muscle contraction.",
+        "Host factors: obesity, prematurity and low birth weight."
+      ]},
+      {"h": "2. Tests", "points": [
+        "40% of children wheeze once, and **only 25% with intermittent symptoms have asthma**.",
+        "Spirometry: **FEV₁/FVC <0.8 with reversibility >12%**.",
+        "**FeNO >35 ppb supports asthma** (NICE).",
+        "**Normal spirometry does not exclude it**, and PEFR underestimates severe disease."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "Mild: **low-dose ICS or LTRA plus SABA**.",
+        "Moderate: **ICS plus LTRA or LABA**.",
+        "Severe: ICS + LTRA + LABA, and **biologics (omalizumab, mepolizumab)**.",
+        "Most children achieve control with **regular inhaled corticosteroids**."
+      ]}
+    ],
+    "followup": "Why is morphine less suitable than synthetic opioids in a child with asthma?"
+  }
+]
