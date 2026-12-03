@@ -467,7 +467,7 @@ def load_maps():
         pmc = m.group(1)
         sec = sections.get(pmc, ["OT"])
         maps.append(dict(pmc=pmc, title=d["title"], tagline=d.get("tagline", ""), doi=d.get("doi", ""), url=d.get("url", ""),
-                         source=d.get("source", "BJA Education"), citation=d.get("citation", ""), year=f[:4], pdf=pdf, slug=slug(d["title"], pmc),
+                         source=d.get("source", "BJA Education"), citation=d.get("citation", ""), year=f[:4], file=f, pdf=pdf, slug=slug(d["title"], pmc),
                          sec=sec[0], sub=sec[1] if len(sec) > 1 else "", data=d, words=words(d)))
     return maps
 
@@ -1784,20 +1784,39 @@ def build_landing(n_maps, n_secs, years):
 
 
 def flashcard_todo(maps):
-    """List maps still on auto cards only, so new uploads get Q&As and viva scenarios written."""
+    """Write flashcards_todo.txt: everything still missing hand-written study material, so new uploads get
+    quick questions, viva scenarios and exam questions (see authoring/README.md). Returns {section: [...]}."""
     sid = lambda m: re.sub(r"[^A-Za-z0-9-]", "_", m["pmc"])
+    kinds = (("qa", QA_DIR), ("viva", VIVA_DIR), ("sba", SBA_DIR))
+    skip = {("PMC10874713", "viva"), ("PMC10874713", "sba"), ("PMC10300449", "sba")}  # repeatedly blocked by the safety filter
     todo = {}
     for m in maps:
-        miss = [k for k, d in (("qa", QA_DIR), ("viva", VIVA_DIR)) if not os.path.exists(os.path.join(d, sid(m) + ".json"))]
+        miss = [k for k, d in kinds if not os.path.exists(os.path.join(d, sid(m) + ".json")) and (sid(m), k) not in skip]
         if miss:
-            todo.setdefault(m["sec"], []).append((sid(m), m["title"], miss))
-    lines = [f"# Maps without hand-written flashcards ({sum(map(len, todo.values()))}). Regenerated on every build.", ""]
+            todo.setdefault(m["sec"], []).append((sid(m), m["title"], miss, m["file"]))
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "equations"))
+    import make_equations as meq
+    basic = [f"e-{si}-{re.sub(r'[^a-z0-9]+', '-', nm.lower()).strip('-')}.json  (equation: {nm})"
+             for si, (_s, _c, rows) in enumerate(meq.SECTIONS) for nm, _f, _n in rows]
+    basic += [f"dg-{i}.json  (diagram: {t})" for i, t, _c in json.load(open(os.path.join(ROOT, "site_diagrams.json")))]
+    basic = [b for b in basic if not os.path.exists(os.path.join(BASIC_VIVA_DIR, b.split()[0]))]
+    n = sum(map(len, todo.values()))
+    lines = [f"# Study material still to write: {n} mindmaps, {len(basic)} equations/diagrams. Regenerated on every build.",
+             "# Columns: ID, missing kinds (qa = quick questions, viva = viva scenarios, sba = exam questions), title.",
+             "# How to fill the gaps: authoring/README.md. Map filenames to hand to agents: flashcards_todo_files.txt", ""]
     for sec, rows in sorted(todo.items()):
         lines.append(f"## {sec} ({len(rows)})")
-        lines += [f"{i}\t{'+'.join(miss)}\t{t}" for i, t, miss in rows]
+        lines += [f"{i}\t{'+'.join(miss)}\t{t}" for i, t, miss, _f in rows]
         lines.append("")
+    if basic:
+        lines += [f"## Equation and diagram vivas ({len(basic)}) -> flashcards_viva_basic/", *basic, ""]
     open(os.path.join(ROOT, "flashcards_todo.txt"), "w").write("\n".join(lines))
-    return todo
+    files = {k: [f for rows in todo.values() for _i, _t, miss, f in rows if k in miss] for k, _d in kinds}
+    open(os.path.join(ROOT, "flashcards_todo_files.txt"), "w").write(
+        "".join(f"# missing {k}\n" + "".join(x + "\n" for x in v) for k, v in files.items() if v))
+    return todo, basic
+
 
 def main():
     maps = load_maps()
@@ -1827,10 +1846,11 @@ def main():
     build_pwa(len(maps))
     other = [m["title"] for m in maps if m["sec"] == "OT"]
     print(f"Built {len(maps)} maps in {n_secs} sections -> {OUT}")
-    todo = flashcard_todo(maps)
-    if todo:
-        print(f"Flashcards: {sum(map(len, todo.values()))} maps still on auto cards only "
-              f"({', '.join(f'{k} {len(v)}' for k, v in sorted(todo.items()))}) -> flashcards_todo.txt")
+    todo, basic = flashcard_todo(maps)
+    if todo or basic:
+        print(f"Study material to write: {sum(map(len, todo.values()))} maps"
+              f"{' (' + ', '.join(f'{k} {len(v)}' for k, v in sorted(todo.items())) + ')' if todo else ''}"
+              f"{f', {len(basic)} equations/diagrams' if basic else ''} -> flashcards_todo.txt (see authoring/README.md)")
     if other:
         print("Unassigned (shown under 'Other'):", *other, sep="\n  ")
 
