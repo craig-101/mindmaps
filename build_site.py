@@ -597,7 +597,8 @@ def build_maps_page(maps):
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
 </div></div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
-<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles. Looking for graphs and structures? See the <a href="diagrams.html">must-know diagrams</a>, or browse <a href="links.html">useful links</a>.</p><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
+<nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -1435,6 +1436,10 @@ EXTRA_CSS = r"""
 .ics:hover{background:var(--teal);color:#fff}
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
+.qlinks{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem}
+.qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s}
+.qlinks a:hover{border-color:var(--ink)}
+.qlinks a.hot{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.qlinks a.hot:hover{background:var(--pri-hover)}
 .testme{display:flex;align-items:center;gap:.9rem;margin:1.6rem 0 .4rem;padding:1rem 1.2rem;border-radius:14px;background:var(--pri-bg);color:var(--pri-fg);text-decoration:none;box-shadow:0 8px 24px rgba(20,33,61,.18);transition:transform .15s,box-shadow .15s}
 .testme:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,33,61,.25)}
 .testme svg{width:28px;height:28px;flex:0 0 auto}.testme b{display:block;font-size:1.08rem}.testme small{display:block;opacity:.8;font-size:.86rem;margin-top:.1rem}
