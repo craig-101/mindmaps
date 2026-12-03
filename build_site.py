@@ -325,7 +325,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .mission{margin:2.4rem auto 0;max-width:640px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.5rem}
 .mission .sig{font-family:var(--serif);font-style:italic;font-size:1.1rem;text-align:right;padding-top:.5rem}
 .mission h2{font-family:var(--serif);font-size:1.35rem;margin:0 0 .6rem}.mission p{margin:0 0 .7rem;line-height:1.6}.mission p:last-child{margin:0}.mission a{color:var(--ink);font-weight:600}
-.alt{margin:1.2rem 0 0;color:var(--muted)}.alt a{color:var(--ink);font-weight:600}
+.tools{list-style:none;margin:2.2rem auto 0;padding:0;max-width:760px;display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;text-align:left}.tools a{display:flex;flex-direction:column;gap:.3rem;height:100%;box-sizing:border-box;padding:.85rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;transition:background-color .15s,color .15s,border-color .15s,transform .15s}.tools svg{width:22px;height:22px;color:var(--accent);transition:color .15s}.tools b{font-size:.95rem;line-height:1.25}.tools span{font-size:.8rem;line-height:1.35;color:var(--muted);transition:color .15s}.tools a:hover,.tools a:focus-visible{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent;transform:translateY(-2px)}.tools a:hover svg,.tools a:hover span,.tools a:focus-visible svg,.tools a:focus-visible span{color:inherit}.tools a:hover span,.tools a:focus-visible span{opacity:.8}@media (max-width:700px){.tools{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.mm-hint{display:none}.seg button{padding:.38rem .6rem;font-size:.82rem}.sec>header{flex-wrap:wrap}}
 
 /* dark-mode details */
@@ -1778,6 +1778,32 @@ def build_pwa(n_maps):
     open(os.path.join(OUT, "sw.js"), "w").write(SW_JS.replace("__VERSION__", hsh.hexdigest()[:10]).replace("__CORE__", json.dumps(core)))
 
 
+def _ic(d):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="{d}"/></svg>'
+
+
+LANDING_TOOLS = [
+    ("maps.html?view=mindmap", "", "Giant mindmap", "Explore every topic as one map",
+     _ic("M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6ZM4 2h4v4H4V2Zm12 0h4v4h-4V2ZM4 18h4v4H4v-4Zm12 0h4v4h-4v-4ZM7.4 6.4l2.8 2.8-1 1-2.8-2.8 1-1Zm9.2 0 1 1-2.8 2.8-1-1 2.8-2.8ZM9.2 13.8l1 1-2.8 2.8-1-1 2.8-2.8Zm5.6 0 2.8 2.8-1 1-2.8-2.8 1-1Z")),
+    ("diagrams.html", "", "Diagrams", "Browse the must-know diagrams",
+     _ic("M3 3h2v16h16v2H3V3Zm4 12.6 4.3-5.8 3.4 3 4.6-6.4 1.6 1.2-5.9 8.1-3.4-3-3 4.1L7 15.6Z")),
+    ("downloads/frca-equations.pdf", " download", "Equations", "Download the key FRCA equations (PDF)",
+     _ic("M6 2h9l5 5v15H6V2Zm2 2v16h10V8h-4V4H8Zm2 7h6v2h-6v-2Zm0 4h6v2h-6v-2Z")),
+    ("flashcards.html", "", "Flashcards", "Quick Qs, vivas and SBAs, spaced",
+     _ic("M7 3h13a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-2v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h2V4a1 1 0 0 1 1-1Zm1 5h9a1 1 0 0 1 1 1v5h1V5H8v3Zm-3 2v9h11v-9H5Z")),
+    ("questions.html", "", "Practice test", "Timed exam-style SBA questions",
+     _ic("M9 2h6v2h4a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4V2Zm-3 4v14h12V6h-3v2H9V6H6Zm4.2 10.6-2.6-2.6 1.4-1.4 1.2 1.2 3.8-3.8 1.4 1.4-5.2 5.2Z")),
+    ("exams.html", "", "Exam dates", "Upcoming Primary and Final FRCA sittings",
+     _ic("M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 8H5v9h14v-9ZM5 6v2h14V6H5Zm2 6h4v4H7v-4Z")),
+    ("links.html", "", "Useful websites", "Hand-picked anaesthesia resources",
+     _ic("M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0ZM7.8 21a4.8 4.8 0 0 1-3.4-8.2l2.5-2.5 1.4 1.4-2.5 2.5a2.8 2.8 0 0 0 4 4l2.5-2.5 1.4 1.4-2.5 2.5A4.8 4.8 0 0 1 7.8 21Zm9.3-7.3-1.4-1.4 2.5-2.5a2.8 2.8 0 0 0-4-4l-2.5 2.5-1.4-1.4 2.5-2.5a4.8 4.8 0 0 1 6.8 6.8l-2.5 2.5Z")),
+    ("conferences.html", "", "Conferences", "UK, European and international meetings",
+     _ic("M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm-2.1 2.4A8 8 0 0 0 4.1 11h3.4c.1-2.4.9-4.7 2.4-6.6Zm4.2 0c1.5 1.9 2.3 4.2 2.4 6.6h3.4a8 8 0 0 0-5.8-6.6ZM12 4.4c-1.4 1.8-2.3 4.1-2.5 6.6h5c-.2-2.5-1.1-4.8-2.5-6.6ZM4.1 13a8 8 0 0 0 5.8 6.6c-1.5-1.9-2.3-4.2-2.4-6.6H4.1Zm5.4 0c.2 2.5 1.1 4.8 2.5 6.6 1.4-1.8 2.3-4.1 2.5-6.6h-5Zm7 0c-.1 2.4-.9 4.7-2.4 6.6a8 8 0 0 0 5.8-6.6h-3.4Z")),
+]
+TOOLS_HTML = '<ul class="tools">' + "".join(
+    f'<li><a href="{h}"{dl}>{svg}<b>{t}</b><span>{d}</span></a></li>' for h, dl, t, d, svg in LANDING_TOOLS) + "</ul>"
+
+
 def build_landing(n_maps, n_secs, years):
     return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.") + f"""
 <body class="landing">{THEME_BTN}<main class="hero">
@@ -1786,7 +1812,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations →</a><br>or <a href="flashcards.html">test yourself with flashcards →</a><br>or <a href="questions.html">take a practice test of exam-style questions →</a><br>or <a href="exams.html">check upcoming FRCA exam dates →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming conferences (UK, Europe &amp; international) →</a></p>
+{TOOLS_HTML}
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
