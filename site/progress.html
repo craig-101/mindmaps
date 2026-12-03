@@ -56,7 +56,7 @@ return`<tr><th scope="row">${esc(nm)}</th><td>${bar(rv,ms.length)}<small>${rv}/$
 const orows=OTHER.map(([g,nm,n])=>{const a=A[g]||{l:0,d:0};tn+=n;tl+=a.l;
 return`<tr><th scope="row">${esc(nm)}</th><td><small>–</small></td><td>${bar(a.l,n)}<small>${a.l}/${n}${a.d?` · <b>${a.d} due</b>`:''}</small></td><td><small>–</small></td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(g)}">Flashcards</a></td></tr>`}).join('');
 const last=H.slice(-5),avg=last.length?Math.round(last.reduce((x,r)=>x+r.p,0)/last.length):null;
-$('#ptiles').innerHTML=[[due.toLocaleString(),'cards due today',due?'<a href="flashcards.html">Review now →</a>':'All caught up'],
+$('#ptiles').innerHTML=[[due.toLocaleString(),'cards due today',due?'<a href="flashcards.html?due=1">Review now →</a>':'All caught up'],
 [`${pc(tl,tn)}%`,'of flashcards learned',`${tl.toLocaleString()} of ${tn.toLocaleString()}`],
 [`${mr}<small>/${mn}</small>`,'mindmaps marked revised','<a href="maps.html">Browse mindmaps →</a>'],
 [avg===null?'–':avg+'%',avg===null?'practice tests':'average, last '+pl(last.length,'test'),avg===null?'<a href="questions.html">Take a test →</a>':pl(H.length,'test')+' taken']]

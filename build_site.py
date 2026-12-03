@@ -187,6 +187,7 @@ section.sec{margin-bottom:2.6rem}
 .prog{margin:1rem 0 0;max-width:640px}.prog .pt{display:flex;align-items:center;gap:.4rem;font-size:.93rem;color:var(--muted)}.prog b{color:var(--teal);font-size:1.05rem}
 .prog label{margin-left:auto;display:flex;align-items:center;gap:.4rem;cursor:pointer;color:var(--ink);font-weight:600;font-size:.9rem}
 .prog input{width:17px;height:17px;accent-color:var(--teal)}
+.prog .pt{flex-wrap:wrap}.prog label.yf{font-weight:600}.prog .yf+label{margin-left:.9rem}.prog select{font:inherit;font-size:.88rem;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.2rem .4rem;cursor:pointer}
 .prog .bar{height:8px;border-radius:99px;background:var(--track);margin-top:.45rem;overflow:hidden}.prog .bar i{display:block;height:100%;width:0;background:var(--teal);border-radius:99px;transition:width .3s}
 .acts button.rvb{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--card);font:inherit;font-weight:600;font-size:.92rem;color:var(--ink);cursor:pointer}
 .acts button.rvb:hover{border-color:var(--teal)}.acts button.rvb[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
@@ -359,14 +360,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('.rv');if(!b)retu
 hideRev.addEventListener('change',()=>{try{localStorage.setItem(RK+'-hide',hideRev.checked?'1':'0')}catch(e){}filter()});
 window.addEventListener('storage',e=>{if(e.key===RK){rev=getRev();paintRev();filter()}});
 window.addEventListener('pageshow',()=>{rev=getRev();paintRev();filter()});
-function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;const hr=hideRev.checked;
- cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w))&&!(hr&&rev.has(c.dataset.s));c.classList.toggle('hidden',!ok)});
+const yr=document.getElementById('yr'),yOk=(c,v)=>!v||(v[0]==='s'?+c.dataset.y>=+v.slice(1):v[0]==='b'?+c.dataset.y<+v.slice(1):c.dataset.y===v.slice(1));
+{const y0=new URLSearchParams(location.search).get('y');if(y0&&[...yr.options].some(o=>o.value===y0))yr.value=y0}
+yr.addEventListener('change',()=>{const u=new URL(location.href);yr.value?u.searchParams.set('y',yr.value):u.searchParams.delete('y');history.replaceState(history.state,'',u);filter()});
+function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;const hr=hideRev.checked,yv=yr.value;
+ cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w))&&!(hr&&rev.has(c.dataset.s))&&yOk(c,yv);c.classList.toggle('hidden',!ok)});
  document.querySelectorAll('.sub').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)')));
  document.querySelectorAll('section.sec').forEach(s=>{const n=s.querySelectorAll('.card:not(.hidden)').length;total+=n;
   s.classList.toggle('hidden',!n);s.querySelector('.count').textContent=n+(n===1?' map':' maps');
   const l=document.querySelector('.toc a[href="#'+s.id+'"]');if(l){l.parentElement.classList.toggle('hidden',!n);l.querySelector('.n').textContent=n}});
  empty.classList.toggle('hidden',total>0);clearTimeout(gcT);
- if(t.length&&!total&&idxReady){const term=q.value.trim().toLowerCase().slice(0,60);gcT=setTimeout(()=>gcEvent('search-none/'+term,'Search with no results'),2000)}empty.textContent=hr&&!t.length?'Everything here is revised. Untick “Hide revised” to see them again.':'No mindmaps match your search.'}
+ if(t.length&&!total&&idxReady){const term=q.value.trim().toLowerCase().slice(0,60);gcT=setTimeout(()=>gcEvent('search-none/'+term,'Search with no results'),2000)}empty.textContent=hr&&!t.length&&!yv?'Everything here is revised. Untick “Hide revised” to see them again.':yv&&!t.length?'No mindmaps match this year filter.':'No mindmaps match your search'+(yv?' and year filter.':'.')}
 q.addEventListener('input',filter);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'){q.value='';filter()}});
 const links=[...document.querySelectorAll('.toc a')];
@@ -492,11 +496,26 @@ def src_link(m):
     return f'https://doi.org/{m["doi"]}' if m["doi"] else m["url"]
 
 
+def year_opts(maps):
+    """Options for the year filter on the mindmaps index: recent ranges, older guidance, then each year with its count."""
+    cnt = {}
+    for m in maps:
+        cnt[int(m["year"])] = cnt.get(int(m["year"]), 0) + 1
+    ys, top = sorted(cnt, reverse=True), max(cnt)
+    since = lambda y: sum(n for k, n in cnt.items() if k >= y)
+    o = ['<option value="">Any year</option>',
+         f'<option value="s{top - 1}">{top - 1}–{top} ({since(top - 1)})</option>',
+         f'<option value="s{top - 4}">{top - 4}–{top} ({since(top - 4)})</option>',
+         f'<option value="b{OLD_BEFORE}">Before {OLD_BEFORE} ({sum(n for k, n in cnt.items() if k < OLD_BEFORE)})</option>',
+         '<optgroup label="Single year">']
+    return "".join(o) + "".join(f'<option value="y{y}">{y} ({cnt[y]})</option>' for y in ys) + "</optgroup>"
+
+
 def card(m):
     q = e(f"{m['title']} {m['tagline']} {m['year']}".lower())
     link = src_link(m)
     src = (f'<a href="{e(link)}" target="_blank" rel="noopener" title="{e(m["citation"])}">Source ↗</a>') if link else ""
-    return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}">'
+    return (f'<li class="card" data-q="{q}" data-s="{m["slug"]}" data-y="{m["year"]}">'
             f'<button class="rv" type="button" aria-pressed="false" title="Mark as revised" aria-label="Mark {e(m["title"])} as revised">{CHECK_ICON}</button>'
             f'<a class="map" href="m/{m["slug"]}.html">'
             f'{e(m["title"])}</a> <span class="tag">{e(m["tagline"])}</span> '
@@ -604,7 +623,7 @@ def build_maps_page(maps):
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
 <main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
 <nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a class="hot" href="questions.html">{QUIZ_ICON}Practice test (SBA)</a><a href="progress.html">My revision</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
-<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised · <a href="progress.html">My revision →</a><label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised · <a href="progress.html">My revision →</a><label class="yf">Published <select id="yr" aria-label="Filter by year published">{year_opts(maps)}</select></label><label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -1392,7 +1411,7 @@ inMode=(k,md)=>md==='all'||(md==='viva'?isV(k):md==='sba'?isB(k):!isV(k)&&!isB(k
 const cnt=(d,md)=>md==='viva'?d[5]:md==='sba'?d[6]:md==='quick'?d[3]-d[5]-d[6]:d[3],kOk=(k,md)=>md==='all'||(md==='viva'?k.endsWith(' vv'):md==='sba'?k.endsWith(' sb'):!k.endsWith(' vv')&&!k.endsWith(' sb'));
 const stats=(p,md)=>{let l=0,d=0,s=0,t=today();for(const k in S)if(k.startsWith(p)&&inMode(k,md)){s++;if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d,s]};
 const fmode=()=>(document.querySelector('[name=fmode]:checked')||{}).value||'all';
-function paintDecks(){const md=fmode();document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md);
+function paintDecks(){const md=fmode(),nd=dueKeys(md).length,fd=$('#fdue');if(fd){fd.hidden=!nd;fd.querySelector('b').textContent=`${nd.toLocaleString()} card${nd===1?'':'s'} due`}document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md);
 b.querySelector('.dn').textContent=md==='viva'?(n?`${n} viva scenario${n===1?'':'s'}`:'No viva scenarios'):md==='sba'?(n?`${n} exam question${n===1?'':'s'}`:'No exam questions'):`${n} card${n===1?'':'s'}`;b.classList.toggle('none',!n);b.disabled=!n});
 document.querySelectorAll('.fgrp').forEach(g=>{g.hidden=![...g.querySelectorAll('.deck')].some(b=>!b.disabled)});
 document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md),[l,du,seen]=stats(d[0],md);
@@ -1413,13 +1432,20 @@ const repHref=(id,title,slug,text)=>'mailto:'+RE+'?subject='+encodeURIComponent(
 const repA=(id,title,slug,text)=>`<a class="qrep" href="${esc(repHref(id,title,slug,text))}" title="Email a problem with this question">__ICON__Report a problem</a>`;
 let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
-const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));const t=today(),cram=$('#cram').checked;
+const t=today(),cram=$('#cram').checked;let all;if(f==='*'){const fs=dueFiles('all'),lists=await Promise.all(fs.map(async x=>{try{return cardsFor(x,await load(x))}catch(e){return null}}));
+const okF=fs.filter((x,i)=>lists[i]),ok=new Set(lists.flat().filter(Boolean).map(c=>c.id));let gone=0;for(const k of Object.keys(S))if(okF.includes(fileOf(k))&&!ok.has(k)){delete S[k];gone++}if(gone)save();
+all=lists.flat().filter(c=>c&&S[c.id]&&S[c.id][1]<=t&&kOk(c.kind,mode))}else all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));
 if(!all.length){D={prefix,f,label,only};title=label;$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);finish(mode==='viva'?'No viva scenarios here yet':mode==='sba'?'No exam questions here yet':'No quick questions here',mode==='viva'?'This mindmap has no viva scenario yet. Switch <b>Card type</b> to <b>All</b> to practise its questions.':'Switch <b>Card type</b> to <b>All</b> to practise this deck.');return}
 let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
 Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;D={prefix,f,label,only};
 $('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);
+if(!Q.length&&f==='*'){finish('Nothing due today',`You're up to date. Pick a deck below to learn new cards.`);return}
 if(!Q.length){finish(`Nothing due in ${esc(label)}`,`You're up to date. Come back tomorrow, or tick <b>Practise all cards</b> to go through the whole deck now.`);return}
 show()}
+const FILES=new Set(DECKS.map(d=>d[4])),fileOf=k=>{const p=k.split(':'),f=p[0]==='m'?`m-${p[1]}.json`:p[0]==='e'?'eq.json':p[0]==='d'?'dg.json':null;return FILES.has(f)?f:null};
+const dueKeys=md=>{const t=today();return Object.keys(S).filter(k=>Array.isArray(S[k])&&S[k][1]<=t&&fileOf(k)&&inMode(k,md))};
+const dueFiles=md=>[...new Set(dueKeys(md).map(fileOf))];
+function startDue(){start('','*','All due cards')}
 function nextMap(){if(!D.only||!cache[D.f])return null;const d=cache[D.f],i=d.findIndex(x=>x[0]===D.only);return i>=0&&i+1<d.length?d[i+1]:null}
 function goMap(m){const code=D.f.slice(2,-5);history.replaceState(null,'',`?sec=${code}&map=${encodeURIComponent(m[0])}&t=${encodeURIComponent(m[1])}`);start(`m:${code}:${m[0]}:`,D.f,m[1],m[0])}
 function finish(h,msg){cur=null;const nm=nextMap();
@@ -1463,13 +1489,14 @@ else if(ev.key===' '||ev.key==='Enter'){if($('.fa').hidden&&!isSB()){ev.preventD
 else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)&&$(`#ctl [data-g="${+ev.key-1}"]`)){ev.preventDefault();grade(+ev.key-1)}
 else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();skip()}
 else if(ev.key==='Escape')back()});
+$('#dueGo').addEventListener('click',()=>{history.pushState({fc:1},'');startDue()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];history.pushState({fc:1},'');start(d[0],d[4],d[2])}));
 try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
 document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}paintDecks()}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
-const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
+const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(u.get('due'))startDue();else if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
 else if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
 """
 
@@ -1618,7 +1645,7 @@ return`<tr><th scope="row">${esc(nm)}</th><td>${bar(rv,ms.length)}<small>${rv}/$
 const orows=OTHER.map(([g,nm,n])=>{const a=A[g]||{l:0,d:0};tn+=n;tl+=a.l;
 return`<tr><th scope="row">${esc(nm)}</th><td><small>–</small></td><td>${bar(a.l,n)}<small>${a.l}/${n}${a.d?` · <b>${a.d} due</b>`:''}</small></td><td><small>–</small></td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(g)}">Flashcards</a></td></tr>`}).join('');
 const last=H.slice(-5),avg=last.length?Math.round(last.reduce((x,r)=>x+r.p,0)/last.length):null;
-$('#ptiles').innerHTML=[[due.toLocaleString(),'cards due today',due?'<a href="flashcards.html">Review now →</a>':'All caught up'],
+$('#ptiles').innerHTML=[[due.toLocaleString(),'cards due today',due?'<a href="flashcards.html?due=1">Review now →</a>':'All caught up'],
 [`${pc(tl,tn)}%`,'of flashcards learned',`${tl.toLocaleString()} of ${tn.toLocaleString()}`],
 [`${mr}<small>/${mn}</small>`,'mindmaps marked revised','<a href="maps.html">Browse mindmaps →</a>'],
 [avg===null?'–':avg+'%',avg===null?'practice tests':'average, last '+pl(last.length,'test'),avg===null?'<a href="questions.html">Take a test →</a>':pl(H.length,'test')+' taken']]
@@ -1713,6 +1740,7 @@ def build_flashcards_page(decks):
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
 <p><small>Progress is saved in this browser only: nothing is sent anywhere. See it all, and back it up to move it to another device, on <a href="progress.html">My revision</a>. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
 <div class="fopts"><fieldset class="fmode"><legend>Card type</legend><label><input type="radio" name="fmode" value="all" checked> All</label><label><input type="radio" name="fmode" value="quick"> Quick questions</label><label><input type="radio" name="fmode" value="viva"> Viva scenarios</label><label><input type="radio" name="fmode" value="sba"> Exam questions (SBA)</label></fieldset><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
+<div class="fdue" id="fdue" hidden><div><b></b> across all your decks, from every section you have studied.</div><button type="button" class="fbtn pri" id="dueGo">Review all due</button></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
 <p class="alt2">Want a mock paper? Try a <a href="questions.html">practice test</a>. See your progress on <a href="progress.html">My revision</a>. Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
@@ -1853,6 +1881,7 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .bact{display:flex;gap:.6rem;flex-wrap:wrap}.bact .fbtn{flex-direction:row;gap:.4rem}.bact label.fbtn{cursor:pointer}
 .blast{color:var(--muted);font-size:.9rem;margin:.8rem 0 0}.bmsg{margin:.6rem 0 0;padding:.6rem .9rem;border-radius:8px}.bmsg.ok{background:color-mix(in srgb,var(--teal) 14%,transparent)}.bmsg.bad{background:color-mix(in srgb,var(--accent) 14%,transparent)}
 @media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
+.fdue{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;margin:0 0 1.6rem}.fdue div{flex:1;min-width:14rem;color:var(--muted)}.fdue b{color:var(--ink)}
 """
 
 
