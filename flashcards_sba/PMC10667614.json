@@ -18,11 +18,11 @@
     "stem": "A 70-year-old woman in ICU develops a bloodstream infection. A rapid molecular test detects Klebsiella pneumoniae with an NDM gene.",
     "lead": "Which treatment is most appropriate for this resistance mechanism?",
     "options": [
-      "Meropenem–vaborbactam",
-      "Ceftazidime–avibactam combined with aztreonam",
-      "Ceftolozane–tazobactam",
-      "Meropenem monotherapy",
-      "Piperacillin–tazobactam"
+      "Meropenem–vaborbactam monotherapy",
+      "Ceftazidime–avibactam plus aztreonam",
+      "Ceftolozane–tazobactam monotherapy",
+      "High-dose extended-infusion meropenem",
+      "Piperacillin–tazobactam monotherapy"
     ],
     "answer": 1,
     "explanation": "NDM is a metallo-β-lactamase, which is not inhibited by avibactam or vaborbactam; ceftazidime–avibactam plus aztreonam, or cefiderocol, are options. Meropenem–vaborbactam and ceftazidime–avibactam alone suit KPC, and ceftolozane–tazobactam suits AmpC."
@@ -32,11 +32,11 @@
     "stem": "A 45-year-old previously well woman presents from home with community-acquired pneumonia and sepsis. She has had no antibiotics or hospital admissions in the past year, no MRSA history and no invasive devices.",
     "lead": "What is the most appropriate empirical antibiotic strategy?",
     "options": [
-      "Ceftazidime–avibactam plus aztreonam",
-      "Cefiderocol monotherapy",
-      "First-line agents per local guidance, without routine MRSA cover",
-      "Two Gram-negative agents plus vancomycin",
-      "A carbapenem plus linezolid"
+      "Ceftazidime–avibactam plus aztreonam to cover resistance",
+      "Cefiderocol monotherapy as a broad-spectrum option",
+      "First-line agents per local guidance, without MRSA cover",
+      "Two Gram-negative agents plus vancomycin for MRSA",
+      "A carbapenem plus linezolid as broad empirical cover"
     ],
     "answer": 2,
     "explanation": "Community-acquired infection without risk factors for multidrug resistance should be treated with first-line agents; Surviving Sepsis 2021 recommends MRSA cover only if high risk and two Gram-negative agents only if MDR risk is high. Unnecessarily broad therapy increases mortality, resistance and C. difficile."

@@ -4,11 +4,11 @@
   "stem": "A 29-year-old woman at 9 weeks' gestation presents with clinical and ultrasound features of acute appendicitis. The surgeon suggests treating her with antibiotics and delaying appendicectomy until the second trimester, which is 'safer for the baby'.",
   "lead": "What is the most appropriate management?",
   "options": [
-   "Delay surgery until the second trimester",
+   "Delay surgery until the second trimester for fetal safety",
    "Proceed with appendicectomy now; laparoscopy is acceptable",
-   "Delay surgery until after delivery",
-   "Proceed only by open appendicectomy",
-   "Proceed only under neuraxial anaesthesia"
+   "Delay surgery until after delivery with antibiotics meanwhile",
+   "Proceed now, but only by open appendicectomy to avoid CO₂",
+   "Proceed now, but only under neuraxial anaesthesia"
   ],
   "answer": 1,
   "explanation": "Indicated surgery should never be delayed because of pregnancy; only elective surgery waits until after delivery. The second trimester is traditionally preferred for semi-elective cases, but untreated disease and maternal compromise are the greater fetal risk. Laparoscopy is safe in all trimesters, with pneumoperitoneum ≤15 mmHg."
@@ -32,11 +32,11 @@
   "stem": "A woman at 20 weeks' gestation has had an open laparotomy for ovarian torsion under general anaesthesia with rocuronium. At the end of surgery train-of-four count is 4 with fade. She has no allergies.",
   "lead": "Which is the most appropriate reversal strategy?",
   "options": [
-   "Sugammadex as standard",
-   "Neostigmine alone",
-   "No reversal; extubate when spontaneous breathing resumes",
-   "Edrophonium with atropine",
-   "Neostigmine with glycopyrrolate, extubating when quantitative TOF ratio >0.9"
+   "Sugammadex as standard, for rapid and complete reversal",
+   "Neostigmine alone, extubating when the TOF ratio is >0.9",
+   "No reversal; extubate when spontaneous breathing has fully resumed",
+   "Edrophonium with atropine, extubating once the patient is awake",
+   "Neostigmine with glycopyrrolate, confirming TOF ratio >0.9"
   ],
   "answer": 4,
   "explanation": "Sugammadex is not routine in pregnancy because it may bind progesterone, so neostigmine with glycopyrrolate (or atropine) is used, confirming a quantitative TOF ratio >0.9 before extubation. Neostigmine alone risks bradycardia, and clinical signs alone do not exclude residual block in a patient at increased airway risk."

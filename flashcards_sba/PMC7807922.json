@@ -4,11 +4,11 @@
   "stem": "A 72-year-old man weighing 80 kg has CPET before open colorectal surgery. His anaerobic threshold is reported as an oxygen uptake of 0.8 L/min.",
   "lead": "How should his anaerobic threshold be interpreted?",
   "options": [
-   "1 ml/kg/min: the test is invalid",
-   "8 ml/kg/min: equivalent to 1 MET",
-   "10 ml/kg/min: below 10.2 ml/kg/min, indicating higher risk",
-   "16 ml/kg/min: low risk",
-   "64 ml/kg/min: excellent fitness"
+   "1 ml/kg/min: the test is invalid and should be repeated",
+   "8 ml/kg/min: equivalent to 1 MET and very high risk",
+   "10 ml/kg/min: just below 10.2, indicating higher risk",
+   "16 ml/kg/min: above the threshold, indicating low risk",
+   "64 ml/kg/min: excellent fitness, comparable to an athlete"
   ],
   "answer": 2,
   "explanation": "0.8 L/min is 800 ml/min; divided by 80 kg gives 10 ml/kg/min, just below the 10.2 ml/kg/min threshold associated with higher perioperative risk. 1 ml/kg/min and 64 ml/kg/min come from unit or arithmetic slips. 1 MET is 3.5 ml/kg/min."

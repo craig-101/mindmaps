@@ -4,11 +4,11 @@
     "stem": "A ventilated patient has a PaCO₂ of 6.0 kPa and a mixed expired PCO₂ of 3.0 kPa. The previous day, the values gave a VD/VT of 0.3.",
     "lead": "What is the current physiological dead space fraction, and the most likely cause of the change?",
     "options": [
-      "0.3; no change",
-      "0.5; increased shunt from atelectasis",
-      "0.5; increased alveolar dead space such as from pulmonary embolism",
-      "1.0; increased anatomical dead space",
-      "2.0; hypoventilation"
+      "0.3; no significant change in physiological dead space",
+      "0.5; increased shunt from dependent basal atelectasis",
+      "0.5; more alveolar dead space, as from pulmonary embolism",
+      "1.0; increased anatomical dead space from the breathing circuit",
+      "2.0; alveolar hypoventilation with rising arterial CO₂"
     ],
     "answer": 2,
     "explanation": "Bohr equation: VD/VT = (PaCO₂ − PECO₂)/PaCO₂ = (6.0 − 3.0)/6.0 = 0.5, up from about 0.3. A rise in physiological dead space reflects more ventilated but unperfused alveoli, as with PE, low cardiac output or high PEEP. Dividing by PECO₂ rather than PaCO₂ gives 1.0, and inverting the correct ratio gives 2.0."
@@ -32,11 +32,11 @@
     "stem": "A ventilated patient with ARDS has high PEEP applied and then becomes hypotensive after a sedative bolus. The end-tidal–arterial CO₂ gap widens.",
     "lead": "Which change in West zones best explains this?",
     "options": [
-      "Loss of zone 1 from the apex",
-      "Expansion of zone 3, where flow depends on Pa − Pv",
-      "Conversion of zone 2 to zone 3 throughout the lung",
-      "Expansion of zone 1, where alveolar pressure exceeds arterial pressure",
-      "Expansion of zone 2, increasing shunt"
+      "Loss of zone 1 from the apex as perfusion improves",
+      "Expansion of zone 3, where flow depends on the Pa − Pv difference",
+      "Conversion of zone 2 to zone 3 throughout the whole lung",
+      "Expansion of zone 1, where alveolar exceeds arterial pressure",
+      "Expansion of zone 2, increasing shunt in dependent lung"
     ],
     "answer": 3,
     "explanation": "Zone 1 (PA > Pa > Pv) has no flow and is alveolar dead space; it appears with hypotension or high airway pressure such as PEEP. A widening ETCO₂–PaCO₂ gap suggests increased alveolar dead space, not shunt."

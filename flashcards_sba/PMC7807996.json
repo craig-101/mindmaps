@@ -8,7 +8,7 @@
 {"topic": "Wrong-sided block",
  "stem": "In the block room, a team completes a full surgical safety check and marking review, then performs a left femoral nerve block. The patient is then turned to the lateral position for a second, sciatic block on the same leg. The surgical arrow is now under the drapes and not visible.",
  "lead": "What is the most appropriate action before inserting the second needle?",
- "options": ["Proceed, as the check already done covers all blocks on that limb", "Rely on the side recorded on the theatre list", "Ask the patient which leg is being operated on and proceed", "Mark the block site with a new arrow and proceed", "Repeat Stop Before You Block, confirming the surgical mark and side immediately before the needle"],
+ "options": ["Proceed, as the check already done covers all blocks on that limb", "Rely on the side recorded on the theatre list and the consent form", "Ask the patient which leg is being operated on, then proceed", "Mark the block site with a new arrow, then proceed with the block", "Repeat Stop Before You Block, checking the surgical mark and side"],
  "answer": 4,
  "explanation": "Stop Before You Block must be repeated immediately before every block needle and after any repositioning; repositioning, more than one block and a hidden mark are all risk factors for wrong-sided block. A check done earlier does not cover a later needle, and the only valid mark is the surgeon's arrow, so a new block-site mark does not replace confirming it."},
 {"topic": "Safe injection",
@@ -20,7 +20,7 @@
 {"topic": "Reducing nerve injury",
  "stem": "A 60-year-old woman is having an ultrasound-guided interscalene block for shoulder surgery, with a peripheral nerve stimulator set to 0.2 mA as a safety monitor. As the needle approaches the C5/C6 roots, a clear deltoid twitch appears at 0.2 mA.",
  "lead": "What is the most appropriate response?",
- "options": ["Inject, as a motor response confirms correct placement", "Withdraw the needle slightly before injecting, as the tip may be intraneural or too close to the nerve", "Increase the current to 0.5 mA to confirm the twitch", "Ask the patient whether she feels paraesthesia before injecting", "Inject a larger volume of a more concentrated local anaesthetic"],
+ "options": ["Inject, as a motor response at this low current confirms correct placement", "Withdraw the needle slightly, as the tip may be intraneural or too close", "Increase the current to 0.5 mA to confirm the twitch before injecting", "Ask the patient whether she feels paraesthesia before injecting", "Inject a larger volume of a more concentrated local anaesthetic"],
  "answer": 1,
  "explanation": "When nerve stimulation is used alongside ultrasound at 0.2 mA, no motor response is wanted; a twitch at this low current suggests the needle is intraneural or very close, so reposition before injecting. Paraesthesia is unreliable, and the lowest effective local anaesthetic concentration should be used to reduce injury."}
 ]

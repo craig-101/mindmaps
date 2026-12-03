@@ -4,11 +4,11 @@
   "stem": "A woman with type 1 diabetes is in labour on a variable rate intravenous insulin infusion with substrate fluid. Her capillary blood glucose is 3.2 mmol/L. She is alert.",
   "lead": "What is the most appropriate immediate management?",
   "options": [
-   "Stop the insulin permanently and recheck in 1 hour",
-   "Halve the infusion rate and recheck in 1 hour",
-   "Increase the substrate to 150 ml/h",
-   "Give 20% glucose over 15 minutes, stop the infusion for 20 minutes and recheck after 10 minutes",
-   "Give 50% glucose and restart insulin at double rate"
+   "Stop the insulin infusion permanently and recheck capillary glucose in 1 hour",
+   "Halve the insulin infusion rate and recheck the glucose in 1 hour",
+   "Increase the substrate infusion to 150 ml/h and continue the insulin",
+   "Give 20% glucose over 15 min, pause the infusion for 20 min, recheck at 10 min",
+   "Give 50% glucose, then restart the insulin infusion at double the previous rate"
   ],
   "answer": 3,
   "explanation": "For CBG below 4 mmol/L: 20% glucose over 15 minutes, stop the VRIII for 20 minutes and recheck after 10 minutes. Stopping insulin permanently in type 1 diabetes risks DKA, and simply halving the rate is too slow a response."
@@ -32,11 +32,11 @@
   "stem": "A woman with type 1 diabetes has delivered vaginally on a VRIII. She has just eaten her first meal and plans to breastfeed. There is no individual postnatal plan.",
   "lead": "What is the most appropriate insulin management?",
   "options": [
-   "Restart subcutaneous insulin at 50% of her late-pregnancy dose and stop the VRIII 30–60 minutes after",
-   "Continue the VRIII at the same rate for 24 hours",
-   "Restart subcutaneous insulin at her late-pregnancy dose",
-   "Stop all insulin, as requirements fall after delivery",
-   "Start metformin and stop insulin"
+   "Restart SC insulin at half the late-pregnancy dose; stop VRIII 30–60 min later",
+   "Continue the VRIII at the same rate for 24 hours after the delivery",
+   "Restart subcutaneous insulin at her full late-pregnancy dose and stop the VRIII",
+   "Stop all insulin, as requirements fall rapidly after delivery of the placenta",
+   "Start metformin and stop insulin once she is eating and drinking normally"
   ],
   "answer": 0,
   "explanation": "Insulin needs fall rapidly after birth: halve the VRIII, restart subcutaneous insulin per plan or at 50% of the late-pregnancy dose, and stop the VRIII 30–60 minutes after the first meal. Full late-pregnancy doses risk hypoglycaemia, and stopping insulin in type 1 diabetes risks DKA."

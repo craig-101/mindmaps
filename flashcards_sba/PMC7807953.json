@@ -8,7 +8,7 @@
 {"topic": "Suitable patients",
  "stem": "A multidisciplinary team is reviewing patients with severe emphysema on maximal medical therapy, all of whom have completed pulmonary rehabilitation, for lung volume reduction surgery.",
  "lead": "Which patient is the most suitable candidate?",
- "options": ["Homogeneous emphysema, FEV1 35%, DLCO 30%, RV 170% predicted", "Upper-lobe heterogeneous emphysema, FEV1 30%, DLCO 30%, RV 180% predicted, shuttle walk 200 m", "Upper-lobe heterogeneous emphysema, FEV1 18%, DLCO 25%, RV 200% predicted", "Upper-lobe heterogeneous emphysema, FEV1 30%, DLCO 30%, ejection fraction 30%", "Lower-lobe emphysema with interstitial lung disease, FEV1 40%, DLCO 35%"],
+ "options": ["Homogeneous emphysema, FEV1 35%, DLCO 30%, RV 170%, shuttle walk 200 m", "Upper-lobe heterogeneous emphysema, FEV1 30%, DLCO 30%, RV 180%, shuttle walk 200 m", "Upper-lobe heterogeneous emphysema, FEV1 18%, DLCO 25%, RV 200%, shuttle walk 200 m", "Upper-lobe heterogeneous emphysema, FEV1 30%, DLCO 30%, ejection fraction 30%", "Lower-lobe emphysema with interstitial lung disease, FEV1 40%, DLCO 35%, RV 180%"],
  "answer": 1,
  "explanation": "Suitable patients have heterogeneous (ideally upper-lobe) emphysema, FEV1 below 45%, DLCO 20–40%, RV over 150% predicted and a shuttle walk of at least 150 m after rehabilitation. FEV1 or DLCO below 20% carried a 28.6% 90-day mortality in NETT and is now excluded; homogeneous disease, ILD and an ejection fraction below 40% are also contraindications."},
 {"topic": "Maintenance",
@@ -20,7 +20,7 @@
 {"topic": "Endobronchial valves",
  "stem": "A 66-year-old woman with severe heterogeneous emphysema is being assessed for bronchoscopic lung volume reduction with one-way endobronchial valves to the left upper lobe as a less invasive alternative to surgery.",
  "lead": "Which finding best predicts successful lobar collapse after valve placement?",
- "options": ["Homogeneous emphysema on HRCT", "Large bullae in the target lobe", "Intact fissures with no collateral ventilation on Chartis assessment", "Collateral ventilation between target and adjacent lobes", "DLCO below 20% predicted"],
+ "options": ["Homogeneous emphysema throughout both lungs on HRCT", "Large bullae occupying most of the target lobe", "Intact fissures and no collateral ventilation on Chartis", "Collateral ventilation between target and adjacent lobes", "Very low gas transfer, with DLCO below 20% predicted"],
  "answer": 2,
  "explanation": "One-way valves let air out but not in, so the target lobe collapses only if it is isolated from adjacent lobes; this requires intact fissures and absence of collateral ventilation on Chartis assessment. Collateral ventilation refills the lobe and prevents collapse, and homogeneous disease, large bullae and very low DLCO are features of unsuitable candidates."}
 ]

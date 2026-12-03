@@ -28,7 +28,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <ul class="ptiles" id="ptiles"></ul>
 <h2>By section</h2>
 <div class="ptwrap"><table class="ptab" id="ptab"><thead><tr><th scope="col">Section</th><th scope="col">Mindmaps revised</th><th scope="col">Flashcards learned</th><th scope="col">Exam questions right <small>(last attempt)</small></th><th scope="col"><span class="vh">Study</span></th></tr></thead><tbody></tbody></table></div>
-<div class="pcols"><section><h2>Weak spots</h2><div id="pweak"></div></section>
+<div class="pcols"><section><h2>Weak spots</h2><div id="pweak"></div><a class="fbtn pri pmist" id="pmist" href="questions.html?mistakes=1" hidden></a></section>
 <section class="thist"><h2>Recent tests</h2><div id="ptests"></div></section></div>
 <section class="pbk" id="backup"><h2>Back up and restore</h2>
 <p>Your progress lives only in this browser. Clearing browser data, or switching phone or computer, loses it. Download a backup file and restore it on any device: restoring merges with what is already there, so nothing is overwritten with older progress.</p>
@@ -66,6 +66,7 @@ const weak=Object.entries(PM).filter(([k,o])=>o.x&&MI[k]).sort((a,b)=>b[1].x/b[1
 $('#pweak').innerHTML=weak.length?'<ul class="pweak">'+weak.map(([k,o])=>{const[c,sn,pmc,slug,title]=MI[k];
 return`<li><div><a href="m/${slug}.html">${esc(title)}</a><small>${esc(sn)} · missed ${o.x} of ${o.s} last time</small></div><a class="fbtn" href="flashcards.html?sec=${c}&map=${encodeURIComponent(pmc)}&t=${encodeURIComponent(title)}">Drill</a></li>`}).join('')+'</ul>'
 :'<p class="pnone">No weak spots yet. Cards you get wrong in the flashcards or practice tests will show up here so you can go back to them.</p>';
+{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
 $('#ptests').innerHTML=H.length?'<ul>'+H.slice(-8).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>'
 :'<p class="pnone">No practice tests yet. <a href="questions.html">Take one →</a></p>';
 $('#pempty').hidden=!!(Object.keys(S).length||H.length||R.size);paintBk()}

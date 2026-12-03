@@ -5,10 +5,10 @@
   "lead": "What is the most likely explanation for the high index?",
   "options": [
    "Inadequate anaesthesia with impending awareness",
-   "Ketamine-induced high-frequency activity raising the index",
+   "Ketamine-induced high-frequency EEG activity",
    "Burst suppression misread by the algorithm",
-   "Electrocautery interference only",
-   "Age-related loss of α power"
+   "Electrocautery interference with the sensor",
+   "Age-related loss of α power in the EEG"
   ],
   "answer": 1,
   "explanation": "Ketamine increases β/γ activity, which makes processed indices read high even when anaesthesia is adequate, so chasing the number risks overdose. Burst suppression lowers the index, and loss of α in older patients does not explain high β/γ power."
@@ -32,11 +32,11 @@
   "stem": "An 82-year-old is having sevoflurane anaesthesia at a standard MAC for his age. The spectrogram shows slow-δ power but almost no α band. The trainee wants to deepen anaesthesia.",
   "lead": "What is the best interpretation?",
   "options": [
-   "Light anaesthesia; deepen",
-   "Ketamine effect; reduce the index target",
-   "Dexmedetomidine effect",
-   "Lower α power is common in older patients and does not mean light anaesthesia",
-   "Electrode failure; replace the sensor"
+   "Light anaesthesia; deepen until the index returns to target",
+   "Ketamine effect; accept a higher index target",
+   "Dexmedetomidine effect on EEG spindle activity",
+   "Age-related loss of α power, not light anaesthesia",
+   "Electrode failure; replace the sensor and recheck"
   ],
   "answer": 3,
   "explanation": "α and δ power fall with age, and α can be nearly absent in some people over 60, so this does not mean light anaesthesia. Deepening risks burst suppression, which is associated with postoperative delirium in older patients."
@@ -48,9 +48,9 @@
   "options": [
    "Rocuronium directly suppresses cortical α oscillations",
    "Propofol produces γ bursts that the index ignores",
-   "Paralysis causes burst suppression",
+   "Paralysis itself induces burst suppression on the raw EEG",
    "The index is accurate; the report is likely false",
-   "The algorithm relies partly on β/EMG activity, which paralysis removes"
+   "Paralysis removes the β/EMG activity the index relies on"
   ],
   "answer": 4,
   "explanation": "The index algorithm weights β activity, which includes muscle artefact; paralysis removes this, so awake paralysed volunteers have shown 'anaesthetic' index values. NAP5 found most awareness occurred under neuromuscular block. Rocuronium does not act on the cortex."

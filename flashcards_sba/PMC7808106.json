@@ -18,11 +18,11 @@
   "stem": "An 82-year-old man on warfarin for atrial fibrillation is admitted with a hip fracture. His INR is 2.6. The team would prefer spinal anaesthesia and wants surgery on the next day's list.",
   "lead": "What is the most appropriate management of his anticoagulation?",
   "options": [
-   "Proceed with spinal anaesthesia now",
-   "Stop warfarin and delay surgery for 5 days",
+   "Proceed with spinal anaesthesia now at the current INR",
+   "Stop warfarin and delay surgery for 5 days until INR normalises",
    "Give fresh frozen plasma in theatre and proceed with spinal",
-   "Switch to a DOAC before surgery",
-   "Give vitamin K early and perform spinal anaesthesia once the INR is 1.5 or less"
+   "Switch to a DOAC and proceed with spinal the next day",
+   "Give vitamin K early; perform spinal once INR is 1.5 or less"
   ],
   "answer": 4,
   "explanation": "Spinal anaesthesia is acceptable when the INR is 1.5 or less, so vitamin K should be given early to allow timely surgery. Surgery beyond 24 h is linked to higher 30-day mortality and delay doubles delirium risk, so waiting 5 days is inappropriate, and an INR of 2.6 is too high for neuraxial block."
@@ -46,10 +46,10 @@
   "stem": "An 84-year-old woman is admitted with a hip fracture. On examination she has a previously unrecognised ejection systolic murmur. She has no history of syncope, chest pain or breathlessness. Formal echocardiography is not available for 3 days.",
   "lead": "What is the most appropriate plan?",
   "options": [
-   "Proceed with surgery without delay, with a careful anaesthetic technique",
-   "Delay surgery until formal echocardiography is done",
-   "Cancel surgery and manage conservatively",
-   "Delay surgery for cardiology review",
+   "Proceed without delay, with a careful anaesthetic technique",
+   "Delay surgery until formal echocardiography has been performed",
+   "Cancel surgery and manage the fracture conservatively",
+   "Delay surgery for a formal cardiology review and opinion",
    "Proceed only under general anaesthesia after a 48 h delay"
   ],
   "answer": 0,

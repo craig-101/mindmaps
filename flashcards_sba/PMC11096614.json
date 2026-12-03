@@ -2,7 +2,7 @@
 {"topic": "Limitations",
  "stem": "During mitral valve surgery, a full-volume 3D-TOE dataset is acquired with multi-beat ECG-gated acquisition. The patient is in atrial fibrillation and diathermy is in use. The rendered image shows discontinuities that look like steps across the left ventricle.",
  "lead": "What is the most likely explanation for this appearance?",
- "options": ["Dropout artefact from gain set too low", "Blooming from 3D gain set too high", "Stitching artefact from irregular beats and interference", "Reverberation from a calcified mitral annulus", "Side-lobe artefact from the matrix probe"],
+ "options": ["Dropout artefact from 3D gain set too low during acquisition", "Blooming artefact from 3D gain set too high after rendering", "Stitching artefact from irregular beats and interference", "Reverberation artefact from a heavily calcified mitral annulus", "Side-lobe artefact from the matrix-array probe elements"],
  "answer": 2,
  "explanation": "Multi-beat acquisition stitches subvolumes from consecutive ECG-gated beats. Arrhythmia, breathing and diathermy misalign the subvolumes and cause stitching artefacts. Dropout and blooming are gain-related artefacts that cause loss of detail or thickened structures, not step-like discontinuities. A live single-beat mode avoids stitching."},
 {"topic": "Data acquisition",
@@ -14,7 +14,7 @@
 {"topic": "Optimisation",
  "stem": "A trainee is learning to acquire 3D-TOE images of the aortic valve during cardiac surgery. The rendered images are poor, and the trainee plans to correct them by changing 3D brightness and smoothing after acquisition.",
  "lead": "What is the most important first step to improve image quality?",
- "options": ["Optimise the 2D image, with the region of interest centred", "Raise 3D gain to the maximum before acquiring", "Switch from 3D zoom to full-volume acquisition", "Use high compression to reduce noise", "Acquire in 3D colour mode to outline structures"],
+ "options": ["Optimise the 2D image, with the region of interest centred", "Raise 3D gain to the maximum before acquiring the dataset", "Switch from 3D zoom to multi-beat full-volume acquisition", "Use high compression settings to reduce background noise", "Acquire in 3D colour Doppler mode to outline the valve structures"],
  "answer": 0,
  "explanation": "Good 3D imaging starts with an excellent 2D image, with the region of interest centred and perpendicular to the beam. Mid-range gain and compression are advised: high 3D gain causes blooming and very low gain causes dropout. Post-processing cannot recover information that was not acquired."}
 ]

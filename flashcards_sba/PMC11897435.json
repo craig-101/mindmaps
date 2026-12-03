@@ -46,11 +46,11 @@
   "stem": "A cohort study finds that 50% of patients in one group and 25% in another develop postoperative delirium. The authors report an odds ratio of 3.0 and describe it as 'three times the risk'.",
   "lead": "Which statement best describes this interpretation?",
   "options": [
-   "Correct, because OR and RR are always equal",
-   "Incorrect, because the RR is 2.0 and OR exaggerates RR when events are common",
-   "Correct, because the outcome is binary",
+   "Correct, because OR and RR are always equal in cohort studies",
+   "Incorrect, because the RR is 2.0; OR exaggerates RR in common events",
+   "Correct, because the outcome is binary and was measured prospectively",
    "Incorrect, because an OR cannot be calculated in a cohort study",
-   "Incorrect, because the RR would be 4.0"
+   "Incorrect, because the RR would be 4.0 with these proportions"
   ],
   "answer": 1,
   "explanation": "The RR is 0.50/0.25 = 2.0, while the odds are 1.0 and 0.33, giving an OR of 3.0. OR and RR are similar only when events are rare (<10%) and diverge when outcomes are common, so describing an OR of 3 as 'three times the risk' overstates the effect. ORs can be calculated in cohort studies, but only ORs are valid in case-control studies."

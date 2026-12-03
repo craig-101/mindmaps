@@ -14,13 +14,13 @@
  {"topic": "Gradual hypoxaemia",
   "stem": "A patient with severe COPD develops gradually falling SpO2 during one-lung ventilation. The tube position is confirmed bronchoscopically, there are no secretions and FiO2 is 1.0. The capnograph shows a slowly rising end-expiratory plateau that does not return to baseline, and blood pressure is falling.",
   "lead": "What is the most appropriate next step?",
-  "options": ["Increase the respiratory rate to 25 breaths/min", "Increase tidal volume to 8 ml/kg", "Apply PEEP of 12 cmH2O", "Briefly disconnect the circuit and then reduce the respiratory rate", "Give a β2 agonist infusion"],
+  "options": ["Increase the respiratory rate to 25 breaths/min to wash out the CO2", "Increase tidal volume to 8 ml/kg to improve ventilation", "Apply PEEP of 12 cmH2O to recruit collapsed alveoli", "Briefly disconnect the circuit, then reduce the respiratory rate", "Start an intravenous β2 agonist infusion for bronchospasm"],
   "answer": 3,
   "explanation": "This suggests gas trapping in COPD, managed by disconnecting the circuit to allow exhalation and then slowing the rate. Faster rates or larger volumes worsen trapping, and β2 agonists inhibit HPV."},
  {"topic": "Cardiac output",
   "stem": "During one-lung ventilation, a patient with good oxygenation receives a large fluid bolus and a dobutamine infusion is started for borderline blood pressure. Cardiac output rises well above baseline and PaO2 falls.",
   "lead": "Which mechanism best explains the fall in PaO2?",
-  "options": ["Reduced mixed venous oxygen saturation", "Increased shunt fraction from higher pulmonary blood flow", "Increased dead space in the dependent lung", "Absorption atelectasis from high FiO2", "Reduced cardiac output to the dependent lung"],
+  "options": ["Reduced mixed venous oxygen saturation reaching the lungs", "Increased shunt fraction from higher cardiac output", "Increased dead space in the dependent ventilated lung", "Absorption atelectasis caused by a high FiO2", "Reduced cardiac output to the dependent lung"],
   "answer": 1,
   "explanation": "High cardiac output increases the shunt fraction, whereas low cardiac output lowers SvO2 and PaO2; PaO2 is best at baseline cardiac output. A reduced SvO2 explains hypoxaemia with low, not high, output."}
 ]

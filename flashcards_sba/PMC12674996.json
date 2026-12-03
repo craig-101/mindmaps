@@ -2,7 +2,7 @@
 {"topic": "MRI conditionality",
  "stem": "A 56-year-old woman with a spinal cord stimulator implanted 5 years ago for failed back surgery syndrome now needs a lumbar MRI. Her system was labelled MRI-conditional at implant.",
  "lead": "What is the most appropriate step before scanning?",
- "options": ["Proceed, because the system is MRI-conditional", "Explant the system before any MRI", "Switch the stimulator off only", "Check lead impedance, because conditional status may have been lost", "Scan at 3 T to shorten scan time"],
+ "options": ["Proceed, because the system is labelled MRI-conditional", "Explant the stimulator system before any MRI scan", "Switch the stimulator off, with no other checks", "Check lead impedance, as conditional status may be lost", "Scan at 3 T to shorten the time in the scanner"],
  "answer": 3,
  "explanation": "Lead impedance rises over time (43% by 5 years), and MRI-conditional status can be lost. Impedance should therefore be checked before scanning. The risks include torque, induced current and RF heating at the lead tip. Switching the device off does not remove these risks. Explanting the system is not routinely needed."},
 {"topic": "Other targets",

@@ -32,11 +32,11 @@
   "stem": "On day 7 of ICU admission after cardiac surgery, a patient's platelet count has fallen by more than 50%, there is a new arterial thrombosis and no other cause is apparent, giving a high 4T score. The HIT immunoassay is positive.",
   "lead": "What is the most appropriate interpretation and next step?",
   "options": [
-   "HIT is unlikely because the immunoassay has low specificity",
-   "The high pre-test probability makes HIT likely; confirm with a functional assay",
-   "The result is diagnostic of HIT, and no further testing is needed",
-   "The test should be repeated before any interpretation",
-   "The 4T score is irrelevant once a laboratory test is available"
+   "HIT is unlikely, because the immunoassay has a low specificity and a low PPV",
+   "High pre-test probability makes HIT likely; confirm with a functional assay",
+   "The positive result is diagnostic of HIT, and no further testing is needed",
+   "The immunoassay must be repeated before any interpretation can be made",
+   "The 4T score becomes irrelevant once a laboratory test result is available"
   ],
   "answer": 1,
   "explanation": "The immunoassay's low specificity gives a PPV of only about 1.5% when used unselectively, but a high 4T score raises the prior so that the PPV rises to around 60%. This is still not certain, so the diagnosis is confirmed with a functional assay. Clinical scores are used to raise the prior before testing."

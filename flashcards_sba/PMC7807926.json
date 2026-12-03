@@ -32,11 +32,11 @@
   "stem": "A trial of a new antiemetic reports a lower incidence of PONV than placebo, with p = 0.03. A colleague concludes that there is therefore only a 3% chance that the drug is ineffective.",
   "lead": "Which statement correctly interprets the p-value?",
   "options": [
-   "If the drug truly had no effect, a difference this large or larger would be seen 3% of the time",
-   "There is a 3% probability that the null hypothesis is true",
-   "There is a 97% probability that the drug is effective",
-   "The effect is clinically important because p is below 0.05",
-   "There is a 3% chance that the result is a type II error"
+   "If the null is true, a difference at least this large would occur 3% of the time",
+   "There is a 3% probability that the null hypothesis of no difference is actually true",
+   "There is a 97% probability that the drug genuinely reduces PONV",
+   "The effect must be clinically important, because p is below the 0.05 threshold",
+   "There is a 3% chance that the result represents a type II error"
   ],
   "answer": 0,
   "explanation": "The p-value is P(this result or more extreme | null true). Treating it as the probability that the null is true is 'flipping the conditional': P(data|null) ≠ P(null|data). Statistical significance does not imply clinical significance, and a type II error is failing to detect a real effect."

@@ -16,14 +16,14 @@
 {"topic": "Antibiotics",
  "stem": "A 45-year-old man on day 10 of ventilation for pancreatitis has new fever, rising white cell count, purulent secretions and worsening oxygenation. You suspect ventilator-associated pneumonia.",
  "lead": "What is the most appropriate next step?",
- "options": ["Take lower respiratory samples, then start broad-spectrum high-dose antibiotics", "Await culture results before starting antibiotics", "Start narrow-spectrum Gram-positive cover", "Start antibiotics with added anaerobic cover without sampling", "Begin selective digestive decontamination"],
+ "options": ["Sample lower airway secretions, then start broad-spectrum antibiotics", "Send samples and await culture results before starting antibiotics", "Start narrow-spectrum Gram-positive cover after sending cultures", "Start empirical antibiotics with added anaerobic cover, without sampling", "Begin selective digestive decontamination and await cultures"],
  "answer": 0,
  "explanation": "Early, appropriate antibiotic therapy is key: obtain cultures first, then give empirical broad-spectrum high-dose therapy guided by local resistance, and rationalise when results return. Delaying treatment worsens outcome, VAP is mostly aerobic Gram-negative so narrow Gram-positive cover is inadequate, and anaerobic cover is rarely needed."
 },
 {"topic": "Pathogenesis",
  "stem": "An ICU is reviewing its stress ulcer prophylaxis policy for ventilated patients. Some data suggest that sucralfate is associated with less ventilator-associated pneumonia than H2-receptor antagonists.",
  "lead": "Which mechanism best explains this difference?",
- "options": ["Sucralfate has direct antibacterial activity in the lung", "H2-receptor antagonists impair cough", "H2-receptor antagonists increase salivary fibronectin", "Raised gastric pH allows the stomach to become a bacterial reservoir", "Sucralfate reduces biofilm on the tracheal tube"],
+ "options": ["Sucralfate has direct antibacterial activity in the lower airways", "H2-receptor antagonists impair cough and airway clearance", "H2-receptor antagonists increase salivary fibronectin secretion", "Raised gastric pH lets the stomach become a bacterial reservoir", "Sucralfate reduces biofilm formation on the tracheal tube"],
  "answer": 3,
  "explanation": "Raising gastric pH allows Gram-negative colonisation of the stomach, which then acts as a reservoir for aspiration past the cuff. Sucralfate does not raise gastric pH to the same extent; loss of salivary fibronectin, not an increase, promotes oropharyngeal colonisation."
 }

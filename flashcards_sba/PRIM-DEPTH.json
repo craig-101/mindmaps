@@ -2,7 +2,7 @@
 {"topic": "Processed EEG (BIS)",
  "stem": "A 50-year-old woman is anaesthetised with propofol and remifentanil TIVA and is paralysed with rocuronium. A ketamine infusion is then added for analgesia. Her BIS rises from 45 to 68, although drug delivery is confirmed and her haemodynamics are unchanged.",
  "lead": "What is the most likely explanation for the BIS rise?",
- "options": ["Disconnection of the propofol infusion", "Ketamine increasing the processed EEG index despite adequate anaesthesia", "Burst suppression from excessive depth", "Electromyographic artefact from residual paralysis", "Nitrous oxide accumulation"],
+ "options": ["Disconnection of the propofol infusion from the cannula", "Ketamine raising the index despite adequate anaesthesia", "Burst suppression from excessive anaesthetic depth", "Electromyographic artefact from residual neuromuscular block", "Nitrous oxide accumulation in the breathing circuit"],
  "answer": 1,
  "explanation": "Ketamine raises BIS despite adequate anaesthesia, a recognised limitation of processed EEG monitors. Drug delivery has been confirmed, burst suppression would lower the index, and full paralysis reduces rather than causes EMG artefact."},
 {"topic": "Evoked potentials",

@@ -4,11 +4,11 @@
   "stem": "A 13-year-old with dilated cardiomyopathy is assessed for heart transplant listing. Cardiac catheterisation shows mean pulmonary artery pressure 34 mmHg and pulmonary capillary wedge pressure 14 mmHg.",
   "lead": "How should these haemodynamics be interpreted for listing?",
   "options": [
-   "Transpulmonary gradient 20 mmHg, normal for heart failure",
-   "Transpulmonary gradient 48 mmHg, an absolute contraindication",
-   "Transpulmonary gradient 20 mmHg, above the 15 mmHg threshold and a concern for donor RV failure",
-   "Transpulmonary gradient 14 mmHg, acceptable",
-   "Wedge pressure 14 mmHg excludes pulmonary hypertension"
+   "Transpulmonary gradient 20 mmHg, normal for chronic heart failure",
+   "Transpulmonary gradient 48 mmHg, an absolute contraindication to listing",
+   "Transpulmonary gradient 20 mmHg, above 15 mmHg, risking donor RV failure",
+   "Transpulmonary gradient 14 mmHg, acceptable for transplant listing",
+   "Wedge pressure 14 mmHg excludes significant pulmonary hypertension"
   ],
   "answer": 2,
   "explanation": "Transpulmonary gradient = mPAP − PCWP = 34 − 14 = 20 mmHg, which exceeds the 15 mmHg threshold (alongside PVR above 480 dyn·s/cm⁵) used as a contraindication, because the unconditioned donor RV may fail against high pulmonary resistance. 48 mmHg adds rather than subtracts the pressures. A normal wedge pressure does not exclude a raised gradient."

@@ -4,11 +4,11 @@
   "stem": "At the end of a laparoscopic colectomy, rocuronium was last given 50 minutes ago. With a peripheral nerve stimulator, the anaesthetist sees four strong twitches and no visible fade. A calibrated acceleromyograph at the adductor pollicis shows a TOF ratio of 0.62.",
   "lead": "What is the most appropriate action before extubation?",
   "options": [
-   "Extubate, as there is no visible fade",
-   "Extubate after a sustained 5-second head lift",
-   "Give neostigmine 30 µg/kg and extubate once the TOF ratio is ≥0.95",
-   "Give sugammadex 16 mg/kg",
-   "Extubate, as a TOF ratio above 0.6 is adequate"
+   "Extubate now, as no fade is visible on train-of-four",
+   "Extubate after a sustained 5-second head lift is shown",
+   "Give neostigmine 30 µg/kg; extubate once TOF ratio ≥0.95",
+   "Give sugammadex 16 mg/kg and extubate immediately",
+   "Extubate, as a TOF ratio above 0.6 shows adequate recovery"
   ],
   "answer": 2,
   "explanation": "Fade cannot be detected by eye once the TOF ratio is above 0.4, and clinical tests are unreliable, so residual block is common. With TOFR above 0.4, neostigmine 30 µg/kg works in about 10 minutes. Recovery requires a TOF ratio of at least 0.9 (0.95 with acceleromyography). 16 mg/kg sugammadex is for immediate reversal."
@@ -32,11 +32,11 @@
   "stem": "During laparoscopic surgery under moderate–deep rocuronium block, the patient suddenly coughs and strains against the ventilator. The acceleromyograph at the adductor pollicis shows a TOF count of 0.",
   "lead": "Which explanation best accounts for this?",
   "options": [
-   "The acceleromyograph is miscalibrated",
-   "Rocuronium has been antagonised by a drug interaction",
-   "The adductor pollicis is more resistant than the diaphragm",
-   "Hypothermia has reduced the thumb response",
-   "The diaphragm and larynx are more resistant to block and recover faster than the thumb"
+   "The acceleromyograph is miscalibrated and under-reads the response",
+   "Rocuronium has been antagonised by a drug interaction during surgery",
+   "The adductor pollicis is more resistant than the diaphragm to block",
+   "Hypothermia of the hand has reduced the thumb response to nerve stimulation",
+   "The diaphragm and larynx resist block and recover sooner than the thumb"
   ],
   "answer": 4,
   "explanation": "The diaphragm and larynx are resistant to neuromuscular block and recover quickly, so a patient can cough at a TOF count of 0 at the thumb. Movement under adequate block should prompt deeper anaesthesia rather than reflexly giving more blocker. The adductor pollicis tracks the sensitive pharyngeal muscles, not the diaphragm."
@@ -48,9 +48,9 @@
   "options": [
    "Recovery is confirmed, as facial muscles are the most sensitive",
    "Monitoring the facial nerve underestimates recovery, so extubate early",
-   "Neostigmine is contraindicated after facial monitoring",
-   "Facial monitoring overestimates recovery; check at the ulnar nerve before extubation",
-   "Sugammadex 16 mg/kg is needed"
+   "Neostigmine is contraindicated after facial nerve monitoring is used",
+   "Facial monitoring overestimates recovery; recheck at the ulnar nerve",
+   "Sugammadex 16 mg/kg is needed whatever the facial response"
   ],
   "answer": 3,
   "explanation": "Muscles around the eye are resistant and recover early, so facial monitoring overestimates recovery and carries a fivefold risk of residual block. If the face is used, the ulnar nerve–adductor pollicis response should be checked quantitatively before extubation."

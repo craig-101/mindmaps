@@ -18,11 +18,11 @@
   "stem": "A hospital is considering adopting a commercial AI tool to predict postoperative AKI. It was developed and internally validated using an 80/20 train–test split at a single US centre, with excellent performance.",
   "lead": "What is the most important next step before local clinical use?",
   "options": [
-   "Replace it with a deep learning model",
-   "Deploy immediately and audit outcomes after a year",
-   "Increase the training split to 90%",
-   "External validation in the local population, with recalibration if performance drops",
-   "Retrain the model on the full dataset"
+   "Replace it with a deep learning model trained on the same data set",
+   "Deploy it immediately and audit local outcomes after a year",
+   "Increase the training split to 90% and retest internally",
+   "External validation locally, recalibrating if performance drops",
+   "Retrain the model on the full single-centre dataset"
   ],
   "answer": 3,
   "explanation": "Internal validation overestimates performance; external (temporal then geographical) validation is needed, and performance usually drops, requiring recalibration or retraining. The Epic Sepsis Model is an example of poor external performance."

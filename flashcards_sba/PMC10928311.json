@@ -32,11 +32,11 @@
   "stem": "A patient with severe ARDS has just been established on VV ECMO with good gas exchange. The ventilator is set to tidal volume 6 ml/kg, PEEP 12 cmH₂O, plateau pressure 30 cmH₂O and rate 24 breaths/min.",
   "lead": "Which ventilator change is most appropriate?",
   "options": [
-   "Reduce tidal volume and rate to keep plateau <25 and driving pressure <15 cmH₂O",
-   "Keep current settings because 6 ml/kg is already protective",
-   "Increase PEEP to 20 cmH₂O and keep the rate the same",
-   "Increase the rate to 35 breaths/min to clear CO₂",
-   "Extubate and support on ECMO alone"
+   "Reduce tidal volume and rate: plateau <25, driving pressure <15 cmH₂O",
+   "Keep current settings because 6 ml/kg is already lung protective",
+   "Increase PEEP to 20 cmH₂O and keep the tidal volume and rate the same",
+   "Increase the rate to 35 breaths/min to clear CO₂ more effectively",
+   "Extubate now and support gas exchange on VV ECMO alone"
   ],
   "answer": 0,
   "explanation": "VV ECMO allows ultra-protective ventilation: plateau pressure below 25 cmH₂O, driving pressure below 15 cmH₂O and a rate of 4–15 breaths/min, even if tidal volume falls below 100 ml. Here the driving pressure is 18 cmH₂O and the plateau is 30 cmH₂O. CO₂ clearance comes from sweep gas, so raising the ventilator rate adds injury without benefit."

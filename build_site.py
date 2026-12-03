@@ -1541,15 +1541,19 @@ const qtext=q=>`${q.stem}\n${q.lead}\n${q.opts.map((o,k)=>'ABCDE'[k]+'. '+o).joi
 const fmt=s=>{s=Math.max(0,Math.round(s));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
 let T=null,tick=null;const cache={};
 async function load(code){if(!cache[code])cache[code]=(await (await fetch(`assets/sba/sba-${code}.json`)).json()).map(r=>({sec:code,pmc:r[0],title:r[1],slug:r[2],id:`m:${code}:${r[0]}:${r[3]}`,topic:r[4],stem:r[5],lead:r[6],opts:r[7],ans:r[8],exp:r[9],old:r[10]}));return cache[code]}
+const mistakes=()=>{const S=ld(K,{});return Object.keys(S).filter(k=>{const p=k.split(':');return p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(S[k])&&S[k][0]===0&&SECS.some(x=>x[0]===p[1])})};
+async function beginMistakes(){const ids=new Set(mistakes()),secs=[...new Set([...ids].map(k=>k.split(':')[1]))];let pool=(await Promise.all(secs.map(load))).flat().filter(q=>ids.has(q.id));
+if(!pool.length){paintSetup();return}const want=$('#tnum').value;pool=shuf(pool);if(want!=='all')pool=pool.slice(0,+want);begin(pool,'My mistakes')}
 const chosen=()=>[...document.querySelectorAll('[name=tsec]:checked')].map(x=>x.value);
 function paintSetup(){const c=chosen(),n=SECS.filter(s=>c.includes(s[0])).reduce((a,s)=>a+s[2],0);
 $('#tall').checked=c.length===SECS.length;$('#tall').indeterminate=c.length>0&&c.length<SECS.length;
+const mk=mistakes(),mb=$('#tmist');mb.hidden=!mk.length;mb.textContent=`Test my mistakes (${mk.length})`;
 $('#tavail').textContent=n?`${n.toLocaleString()} question${n===1?'':'s'} available`:'Pick at least one section';$('#tgo').disabled=!n;
 const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests <button type="button" class="flink" id="tclr">Clear history</button></h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':'';
 if($('#tclr'))$('#tclr').onclick=()=>{if(confirm('Clear your recent test results? Flashcard progress is not affected.')){try{localStorage.removeItem(HK)}catch(e){}paintSetup()}}}
-async function begin(list){const md=$('[name=tmode]:checked').value,timed=$('#ttimer').checked;
+async function begin(list,lab){const md=$('[name=tmode]:checked').value,timed=$('#ttimer').checked;
 let pool=list;if(!pool){const c=chosen();pool=(await Promise.all(c.map(load))).flat();const want=$('#tnum').value;pool=shuf(pool.slice());if(want!=='all')pool=pool.slice(0,+want);
-var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=T.label+' (retry)'}
+var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=lab||T.label+' (retry)'}
 if(!pool.length)return;
 T={q:pool,a:Array(pool.length).fill(null),i:0,md,label,t0:Date.now(),end:timed?Date.now()+pool.length*120e3:0};
 if(!(history.state&&history.state.t))history.pushState({t:1},'');$('#tsetup').hidden=true;$('#trun').hidden=false;scrollTo(0,0);if(timed){clearInterval(tick);tick=setInterval(clock,1000)}show()}
@@ -1594,13 +1598,13 @@ else if(ev.key==='ArrowLeft'&&T.md==='exam'){ev.preventDefault();go(-1)}});
 $('#tall').onchange=e=>{document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=e.target.checked);paintSetup()};
 document.querySelectorAll('[name=tsec]').forEach(x=>x.onchange=paintSetup);
 {const qs=new URLSearchParams(location.search).get('sec');if(qs&&SECS.some(x=>x[0]===qs))document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=x.value===qs)}
-$('#tgo').onclick=()=>begin();paintSetup()})();
+$('#tmist').onclick=beginMistakes;$('#tgo').onclick=()=>begin();paintSetup();if(new URLSearchParams(location.search).get('mistakes'))beginMistakes()})();
 """
 
 
 def build_test_page(secs):
     total = sum(n for _c, _n, n in secs)
-    boxes = "".join(f'<label><input type="checkbox" name="tsec" value="{c}" checked> {e(nm)} <small>{n}</small></label>' for c, nm, n in secs)
+    boxes = "".join(f'<label><input type="checkbox" name="tsec" value="{c}" checked><span>{e(nm)} <small>{n}</small></span></label>' for c, nm, n in secs)
     js = (TEST_JS.replace("__SECS__", json.dumps(secs, ensure_ascii=False)).replace("__KEY__", FC_KEY)
           .replace("__EMAIL__", REPORT_EMAIL).replace("__URL__", SITE_URL).replace("__ICON__", MAIL_ICON))
     return head(f"Practice test · {SITE_TITLE}",
@@ -1619,7 +1623,7 @@ def build_test_page(secs):
 <label><input type="radio" name="tmode" value="learn" checked> Show the answer after each question</label>
 <label><input type="radio" name="tmode" value="exam"> Exam style: mark at the end</label>
 <label><input type="checkbox" id="ttimer"> Timed (2 minutes per question)</label></fieldset>
-<div class="tgo"><button type="button" class="fbtn pri" id="tgo">Start test</button><span id="tavail"></span></div></div>
+<div class="tgo"><button type="button" class="fbtn pri" id="tgo">Start test</button><button type="button" class="fbtn" id="tmist" hidden title="Every exam question you got wrong last time, from any section">Test my mistakes</button><span id="tavail"></span></div></div>
 <div id="thist" class="thist"></div>
 <p class="alt2">Prefer spaced repetition? The same questions are in the <a href="flashcards.html">flashcards</a> under <b>Exam questions (SBA)</b>. Your scores by section are on <a href="progress.html">My revision</a>.</p></div>
 <div id="trun" hidden aria-live="polite"></div></main>
@@ -1656,6 +1660,7 @@ const weak=Object.entries(PM).filter(([k,o])=>o.x&&MI[k]).sort((a,b)=>b[1].x/b[1
 $('#pweak').innerHTML=weak.length?'<ul class="pweak">'+weak.map(([k,o])=>{const[c,sn,pmc,slug,title]=MI[k];
 return`<li><div><a href="m/${slug}.html">${esc(title)}</a><small>${esc(sn)} · missed ${o.x} of ${o.s} last time</small></div><a class="fbtn" href="flashcards.html?sec=${c}&map=${encodeURIComponent(pmc)}&t=${encodeURIComponent(title)}">Drill</a></li>`}).join('')+'</ul>'
 :'<p class="pnone">No weak spots yet. Cards you get wrong in the flashcards or practice tests will show up here so you can go back to them.</p>';
+{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
 $('#ptests').innerHTML=H.length?'<ul>'+H.slice(-8).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>'
 :'<p class="pnone">No practice tests yet. <a href="questions.html">Take one →</a></p>';
 $('#pempty').hidden=!!(Object.keys(S).length||H.length||R.size);paintBk()}
@@ -1705,7 +1710,7 @@ def build_progress_page(maps, decks):
 <ul class="ptiles" id="ptiles"></ul>
 <h2>By section</h2>
 <div class="ptwrap"><table class="ptab" id="ptab"><thead><tr><th scope="col">Section</th><th scope="col">Mindmaps revised</th><th scope="col">Flashcards learned</th><th scope="col">Exam questions right <small>(last attempt)</small></th><th scope="col"><span class="vh">Study</span></th></tr></thead><tbody></tbody></table></div>
-<div class="pcols"><section><h2>Weak spots</h2><div id="pweak"></div></section>
+<div class="pcols"><section><h2>Weak spots</h2><div id="pweak"></div><a class="fbtn pri pmist" id="pmist" href="questions.html?mistakes=1" hidden></a></section>
 <section class="thist"><h2>Recent tests</h2><div id="ptests"></div></section></div>
 <section class="pbk" id="backup"><h2>Back up and restore</h2>
 <p>Your progress lives only in this browser. Clearing browser data, or switching phone or computer, loses it. Download a backup file and restore it on any device: restoring merges with what is already there, so nothing is overwritten with older progress.</p>
@@ -1883,6 +1888,7 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .blast{color:var(--muted);font-size:.9rem;margin:.8rem 0 0}.bmsg{margin:.6rem 0 0;padding:.6rem .9rem;border-radius:8px}.bmsg.ok{background:color-mix(in srgb,var(--teal) 14%,transparent)}.bmsg.bad{background:color-mix(in srgb,var(--accent) 14%,transparent)}
 @media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
 .fdue{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;margin:0 0 1.6rem}.fdue div{flex:1;min-width:14rem;color:var(--muted)}.fdue b{color:var(--ink)}
+.pmist{margin-top:1rem;text-decoration:none}
 """
 
 

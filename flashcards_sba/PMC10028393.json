@@ -4,11 +4,11 @@
   "stem": "An ECG recorded in theatre shows a large 50 Hz sinusoidal interference superimposed on the trace. The same mains interference is present at similar amplitude at both recording electrodes.",
   "lead": "Which feature of the monitor is principally responsible for removing this interference?",
   "options": [
-   "A high-pass filter blocking DC drift",
-   "An 8-bit analogue-to-digital converter",
-   "A differential amplifier with a high common-mode rejection ratio",
-   "A Wheatstone bridge balancing the electrodes",
-   "An isolating transformer on the patient side"
+   "A high-pass filter blocking DC drift from the electrodes",
+   "An 8-bit analogue-to-digital converter sampling the signal",
+   "A differential amplifier with high common-mode rejection",
+   "A Wheatstone bridge balancing the two electrode impedances",
+   "An isolating transformer on the patient side of the circuit"
   ],
   "answer": 2,
   "explanation": "A differential amplifier amplifies the difference between two electrodes and rejects signals common to both, such as mains hum; CMRR is the ratio of differential to common-mode gain. Patient isolation protects against shock but does not itself reject common-mode interference."
@@ -46,11 +46,11 @@
   "stem": "An ECG trace is noisy with a wandering baseline. The electrodes are dry and have been placed on unprepared, hairy skin.",
   "lead": "Which change will most improve signal quality?",
   "options": [
-   "Increase the amplifier gain",
-   "Clean and abrade the skin and use fresh silver–silver chloride gel electrodes",
-   "Reduce the amplifier input impedance",
-   "Switch from a differential to a single-ended amplifier",
-   "Lower the ADC bit depth"
+   "Increase the amplifier gain so the ECG complexes are larger",
+   "Clean and abrade the skin and use fresh Ag/AgCl gel electrodes",
+   "Reduce the amplifier input impedance to match the skin electrodes",
+   "Switch from a differential to a single-ended input amplifier",
+   "Lower the ADC bit depth to smooth the displayed trace"
   ],
   "answer": 1,
   "explanation": "Electrode impedance must be much lower than amplifier input impedance, as they form a voltage divider; skin preparation and stable Ag/AgCl electrodes cut impedance, drift and artefact. Reducing amplifier input impedance would worsen signal loss, and increasing gain amplifies noise too."

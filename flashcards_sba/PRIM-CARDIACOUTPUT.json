@@ -14,13 +14,13 @@
 {"topic": "Doppler",
  "stem": "An oesophageal Doppler probe is used to guide fluid therapy. During repositioning, the angle between the ultrasound beam and aortic blood flow increases towards 90°, and the displayed stroke volume falls markedly without any change in haemodynamics.",
  "lead": "Which explanation best accounts for the fall in measured stroke volume?",
- "options": ["The frequency shift falls because it is proportional to cos θ", "Blood velocity genuinely falls as the probe moves", "The speed of sound in tissue changes with angle", "The aortic cross-sectional area falls", "The transmitted frequency is reduced"],
+ "options": ["The frequency shift falls, as it is proportional to cos θ", "Blood velocity genuinely falls as the probe is moved", "The speed of sound in the tissue changes with the beam angle", "The aortic cross-sectional area falls with the change", "The transmitted frequency is reduced by the angle change"],
  "answer": 0,
  "explanation": "In the Doppler equation Δf = 2 f v cos θ / c, the frequency shift falls as θ increases and is zero at 90°, so velocity and stroke volume are underestimated. The angle should be kept below 20°."},
 {"topic": "Pulse contour analysis",
  "stem": "A patient in theatre with an uncalibrated pulse contour cardiac output monitor develops fast atrial fibrillation. The displayed stroke volume and stroke volume variation begin to fluctuate widely from beat to beat.",
  "lead": "What is the best explanation for the unreliable values?",
- "options": ["Pulse contour devices require a mixed venous sample", "The thermistor has been displaced", "Pulse contour analysis needs a regular rhythm and good arterial trace", "AF increases the recirculation hump", "Bioimpedance is affected by the arrhythmia"],
+ "options": ["Pulse contour devices require a mixed venous blood sample", "The thermistor on the femoral arterial catheter has been displaced", "Pulse contour analysis needs a regular rhythm and good trace", "AF increases the recirculation hump on the dilution curve", "Bioimpedance measurement is affected by the arrhythmia"],
  "answer": 2,
  "explanation": "Pulse contour analysis relates the area of the arterial waveform to stroke volume and requires a good trace and a regular rhythm, so values become unreliable in AF. Mixed venous samples and thermistors relate to Fick and thermodilution methods."}
 ]

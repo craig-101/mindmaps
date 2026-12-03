@@ -4,11 +4,11 @@
   "stem": "A 72-year-old man on ramipril is 1 day after a laparotomy. He has been vomiting, his urine output has fallen and his blood pressure is 95/50 mmHg. The surgical team want to add a regular NSAID for analgesia.",
   "lead": "What is the most important reason to avoid an NSAID in this patient?",
   "options": [
-   "Risk of bronchospasm",
-   "Increased cardiovascular thrombotic risk",
-   "Irreversible platelet inhibition",
-   "Risk of zone 3 hepatic necrosis",
-   "Risk of acute kidney injury from loss of prostaglandin-mediated afferent vasodilatation"
+   "Risk of bronchospasm from shunting towards leukotrienes",
+   "Increased cardiovascular thrombotic risk from COX-2 inhibition",
+   "Irreversible platelet inhibition with surgical bleeding",
+   "Risk of zone 3 hepatic necrosis from toxic metabolites",
+   "Risk of acute kidney injury from afferent vasoconstriction"
   ],
   "answer": 4,
   "explanation": "NSAIDs inhibit prostaglandin synthesis, causing afferent arteriolar vasoconstriction; this renal impairment is worse with hypovolaemia and ACE inhibitors. Irreversible platelet inhibition is specific to aspirin, and zone 3 necrosis relates to paracetamol toxicity."
@@ -18,11 +18,11 @@
   "stem": "A patient taking long-term oral clonidine for hypertension is nil by mouth for 2 days after major bowel surgery and his regular medication has been omitted. He becomes agitated, tachycardic and hypertensive at 210/115 mmHg.",
   "lead": "What is the most likely cause?",
   "options": [
-   "Opioid withdrawal",
-   "Malignant hyperthermia",
-   "Serotonin syndrome from paracetamol",
-   "Rebound hypertension after stopping clonidine",
-   "Gabapentinoid toxicity"
+   "Opioid withdrawal from missed regular doses",
+   "Malignant hyperthermia triggered by volatile agents",
+   "Serotonin syndrome caused by paracetamol",
+   "Rebound hypertension from stopping clonidine",
+   "Gabapentinoid toxicity from accumulation"
   ],
   "answer": 3,
   "explanation": "Abrupt cessation of clonidine causes rebound hypertension with sympathetic overactivity. Gabapentinoids cause sedation and respiratory depression rather than hypertension and tachycardia."
@@ -46,11 +46,11 @@
   "stem": "An 80-year-old woman with COPD is started on pregabalin for postoperative neuropathic pain while also using a morphine PCA. Overnight she becomes drowsy with a respiratory rate of 8 breaths/min.",
   "lead": "Which explanation is most likely?",
   "options": [
-   "NSAID-induced bronchospasm",
-   "Rebound hypertension",
-   "Additive sedation and respiratory depression from gabapentinoid and opioid",
-   "α₂-agonist-induced bradycardia",
-   "Paracetamol-induced hepatic encephalopathy"
+   "NSAID-induced bronchospasm causing hypoventilation",
+   "Rebound hypertension from clonidine withdrawal",
+   "Gabapentinoid and opioid additive respiratory depression",
+   "α₂-agonist-induced bradycardia and hypotension",
+   "Paracetamol-induced acute liver failure with encephalopathy"
   ],
   "answer": 2,
   "explanation": "Gabapentinoids bind the α₂δ subunit of calcium channels and add to opioid sedation and respiratory depression, so monitoring of sedation and respiration is essential when combined. The other options do not explain sedation with respiratory depression."

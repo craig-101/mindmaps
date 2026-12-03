@@ -18,10 +18,10 @@
   "stem": "During TAVI, the operator is about to deploy a balloon-expandable valve and asks for rapid ventricular pacing.",
   "lead": "What is the aim of rapid pacing at this stage?",
   "options": [
-   "Reduce stroke volume so systolic pressure falls below 50 mmHg for 5–10 s, stabilising the valve",
+   "Minimise forward flow so the valve is stable as it deploys",
    "Increase cardiac output to improve coronary perfusion",
-   "Prevent complete heart block after deployment",
-   "Suppress ventricular ectopy from the stiff wire",
+   "Prevent complete heart block after valve deployment",
+   "Suppress ventricular ectopy caused by the stiff wire in the LV",
    "Raise diastolic pressure to protect the coronary ostia"
   ],
   "answer": 0,
@@ -32,11 +32,11 @@
   "stem": "Immediately after a valve-in-valve TAVI in a patient with low coronary ostia, the patient develops chest pain, ST elevation and severe hypotension. Echo shows no pericardial effusion and the valve is well seated.",
   "lead": "Which is the most likely cause?",
   "options": [
-   "Annular rupture",
-   "Coronary ostial occlusion by a displaced leaflet",
-   "Complete heart block",
-   "Embolic stroke",
-   "Femoral artery bleeding"
+   "Annular rupture during valve expansion",
+   "Coronary occlusion by a displaced leaflet",
+   "Complete heart block from conduction injury",
+   "Embolic stroke from aortic debris",
+   "Femoral access site arterial bleeding"
   ],
   "answer": 1,
   "explanation": "Coronary occlusion occurs when a leaflet is pushed over the ostium; risk is about three times higher with valve-in-valve and with low ostia, which can be protected with a wire or stent. ST elevation with ischaemia fits occlusion. Annular rupture typically causes effusion or tamponade, and heart block would show on the ECG as a conduction problem."
@@ -46,11 +46,11 @@
   "stem": "A patient with pre-existing right bundle branch block has a self-expanding valve deployed deep in the LVOT. A temporary pacing wire was used during the procedure.",
   "lead": "What is the most appropriate pacing plan?",
   "options": [
-   "Remove the temporary wire at the end of the procedure",
-   "No pacing; conduction problems after TAVI are rare",
-   "Leave a temporary wire, ideally via the internal jugular vein, because permanent pacing is likely",
-   "Pace through the LV guidewire for 48 hours",
-   "Give isoprenaline prophylactically instead of pacing"
+   "Remove the temporary wire at the end of the procedure as routine",
+   "No pacing, because conduction problems after TAVI are rare",
+   "Leave a jugular temporary wire, as permanent pacing is likely",
+   "Pace through the LV guidewire for 48 hours, then reassess",
+   "Give isoprenaline prophylactically instead of leaving a wire"
   ],
   "answer": 2,
   "explanation": "Baseline conduction disease and a deep valve increase the risk of complete heart block needing a permanent pacemaker; an IJ wire is preferred if permanent pacing is likely. The wire is removed only if PR and QRS are normal after TAVI. Pacing via the LV guidewire is an intraprocedural technique only."

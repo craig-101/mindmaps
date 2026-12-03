@@ -14,7 +14,7 @@
 {"topic": "Chronic pain trials",
  "stem": "A meta-analysis of randomised trials of cannabinoids in chronic non-cancer pain reports a number needed to treat of 24 for at least 30% pain relief, with no benefit at the 50% pain relief threshold. A patient asks what this means for her.",
  "lead": "Which interpretation is most accurate?",
- "options": ["About 24 patients must be treated for one additional patient to gain at least 30% pain relief compared with placebo", "24% of treated patients achieve at least 30% pain relief", "One in 24 patients achieves at least 50% pain relief", "Pain scores fall by 24% on average with treatment", "24 patients must be treated for one to suffer an adverse effect"],
+ "options": ["24 patients must be treated for one extra to gain at least 30% relief", "24% of treated patients achieve at least 30% pain relief overall", "One in 24 treated patients achieves at least 50% pain relief", "Pain scores fall by 24% on average with cannabinoid treatment", "24 patients must be treated for one extra patient to suffer an adverse effect"],
  "answer": 0,
  "explanation": "An NNT of 24 means 24 patients must be treated for one extra patient to reach the 30% relief outcome beyond placebo, which is a small effect. There was no benefit at the 50% threshold, and an NNT describes benefit, not harm (that would be a number needed to harm)."},
 {"topic": "Prescribing",

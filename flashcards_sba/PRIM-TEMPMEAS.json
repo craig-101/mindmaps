@@ -4,11 +4,11 @@
     "stem": "A temperature probe consists of junctions of copper and constantan wire. One junction is at the measuring site and another is held at a known reference temperature.",
     "lead": "Which principle does this device use to measure temperature?",
     "options": [
-      "Differential expansion of two metals",
-      "A voltage generated proportional to the temperature difference between junctions",
+      "Differential expansion of two bonded metals in a strip",
+      "Voltage proportional to the junctions' temperature difference",
       "Resistance of a semiconductor falling with temperature",
-      "Linear rise in resistance of platinum wire",
-      "Infrared emission from the tissue"
+      "Linear rise in resistance of a platinum wire with temperature",
+      "Infrared radiation emitted from the tissue surface"
     ],
     "answer": 1,
     "explanation": "This is a thermocouple, using the Seebeck effect: two dissimilar metals generate a voltage proportional to the temperature difference between the measuring and reference junctions. Thermistors use semiconductor resistance, and platinum resistance thermometers rise linearly in resistance."

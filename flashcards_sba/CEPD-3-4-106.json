@@ -2,14 +2,14 @@
 {"topic": "BIS values",
  "stem": "A 45-year-old woman is paralysed and ventilated during a laparotomy under propofol TCI and remifentanil. Her heart rate and blood pressure are unchanged, but her BIS has drifted up to 74 with a good signal quality and a low EMG reading.",
  "lead": "What is the most appropriate interpretation and action?",
- "options": ["Adequate surgical anaesthesia; no change", "Burst suppression; reduce propofol", "Sedated rather than anaesthetised; increase propofol", "Artefact from EMG; ignore", "Excessive opioid; reduce remifentanil"],
+ "options": ["Adequate surgical anaesthesia; no change", "Burst suppression pattern; reduce propofol", "Sedated, not anaesthetised; increase propofol", "EMG artefact; ignore and continue as planned", "Excessive opioid effect; reduce the remifentanil"],
  "answer": 2,
  "explanation": "BIS 60–85 indicates sedation, whereas 40–60 corresponds to surgical anaesthesia and recall is rare below 60, so the hypnotic should be increased. Clinical signs are unreliable under paralysis, and a low EMG reading makes artefact unlikely."
 },
 {"topic": "BIS limitations",
  "stem": "A 30-year-old man is anaesthetised with sevoflurane and no opioid for a hernia repair. His BIS is stable at 45, but he moves his leg when the surgeon makes the skin incision.",
  "lead": "Which explanation best accounts for this?",
- "options": ["The BIS electrode has become detached", "BIS reflects cortical hypnosis, not spinally mediated movement", "He is aware but paralysed", "The BIS value is falsely low from burst suppression", "Sevoflurane is not reflected by BIS"],
+ "options": ["The BIS electrode has become detached from the forehead", "BIS reflects cortical hypnosis, not spinal reflexes", "He is aware but paralysed and unable to signal it", "The BIS value is falsely low from burst suppression", "Sevoflurane hypnotic effect is not reflected by the BIS"],
  "answer": 1,
  "explanation": "BIS reflects the hypnotic effect on the cortical EEG and does not predict movement, which is largely spinally mediated. A BIS of 45 is within the surgical anaesthesia range, and BIS does track volatile hypnotic effect."
 },

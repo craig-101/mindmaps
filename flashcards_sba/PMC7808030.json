@@ -18,11 +18,11 @@
   "stem": "A surgeon tries to incise and drain a large, inflamed perianal abscess after infiltrating lidocaine around it. Ten minutes later the patient still feels sharp pain despite an appropriate dose.",
   "lead": "Which mechanism best explains the poor block?",
   "options": [
-   "Increased protein binding of lidocaine in inflamed tissue",
-   "The acidic tissue increases the ionised fraction, so less drug crosses the nerve membrane",
-   "Rapid hydrolysis by plasma cholinesterase in inflamed tissue",
-   "Use-dependent block is prevented by inflammation",
-   "Inflammation reduces lipid solubility of the drug"
+   "Increased protein binding of lidocaine in inflamed tissue reduces the free drug",
+   "Acidosis raises the ionised fraction, so less drug crosses the nerve membrane",
+   "Rapid hydrolysis by plasma cholinesterase in the inflamed, hyperaemic tissue",
+   "Use-dependent block is prevented by inflammation of the nerve sheath",
+   "Inflammation reduces the lipid solubility of the drug at the nerve"
   ],
   "answer": 1,
   "explanation": "Local anaesthetics are weak bases; in acidic, inflamed tissue more drug is ionised, and only the unionised form crosses the nerve membrane to reach its binding site inside the sodium channel. Lidocaine is an amide metabolised in the liver, not by plasma cholinesterase, and protein binding governs duration rather than onset."
@@ -32,11 +32,11 @@
   "stem": "Two equipotent epidural top-ups are compared for urgent Caesarean section: one of lidocaine and one of bupivacaine. The lidocaine block reaches the required height noticeably faster.",
   "lead": "Which property best explains the faster onset of lidocaine?",
   "options": [
-   "Higher lipid solubility",
-   "Higher protein binding",
-   "Ester linkage",
-   "Lower pKa, giving a larger unionised fraction at physiological pH",
-   "Longer carbon chain"
+   "Higher lipid solubility, allowing faster membrane penetration",
+   "Higher protein binding, retaining more drug near the nerve",
+   "Ester linkage, allowing rapid hydrolysis at the injection site",
+   "Lower pKa, so more drug is unionised at physiological pH",
+   "Longer carbon chain, increasing affinity for the sodium channel"
   ],
   "answer": 3,
   "explanation": "Onset is determined by pKa: lidocaine (pKa 7.8) is closer to physiological pH than bupivacaine (8.1), so more is unionised and crosses the nerve membrane faster. Lipid solubility determines potency and protein binding determines duration; both are higher for bupivacaine, and both drugs are amides."

@@ -4,11 +4,11 @@
   "stem": "A 58-year-old man with a HeartMate 3 LVAD is undergoing laparoscopic cholecystectomy. After repositioning head-up, the controller shows flow falling to 2.2 L/min with low-flow alarms, and runs of ventricular tachycardia appear. TOE shows a small, collapsed left ventricle.",
   "lead": "What is the most appropriate immediate management?",
   "options": [
-   "Reduce pump speed in 200 rpm steps every 30–60 s and give a fluid bolus",
-   "Increase pump speed by 200 rpm",
-   "Give a vasodilator to reduce afterload",
-   "Give a thrombolytic for presumed rotor thrombus",
-   "Start chest compressions"
+   "Reduce pump speed in 200 rpm steps and give a fluid bolus",
+   "Increase pump speed by 200 rpm to restore forward flow",
+   "Give a vasodilator to reduce afterload and improve pump flow",
+   "Give a thrombolytic for presumed pump rotor thrombus",
+   "Start chest compressions and call the cardiac arrest team"
   ],
   "answer": 0,
   "explanation": "Low flow, VT and a collapsed LV indicate a suction event, managed by reducing speed by 200 rpm every 30–60 s and giving fluid. Increasing speed worsens suction; rotor thrombus causes high power with falsely high flow."
@@ -18,11 +18,11 @@
   "stem": "A 64-year-old woman with a continuous-flow LVAD needs an urgent incision and drainage of a buttock abscess under general anaesthesia. The automated non-invasive blood pressure cuff repeatedly fails to obtain a reading and the pulse oximeter trace is poor.",
   "lead": "What is the most appropriate method of blood pressure monitoring?",
   "options": [
-   "Pulse oximeter plethysmography amplitude",
-   "Doppler probe with a manual cuff, or an ultrasound-guided arterial line",
-   "Capillary refill time every 5 minutes",
-   "Manual auscultation with a sphygmomanometer",
-   "Continue repeated NIBP cycling on the other arm"
+   "Pulse oximeter plethysmography amplitude as a surrogate",
+   "Doppler and manual cuff, or ultrasound-guided arterial line",
+   "Capillary refill time and skin perfusion every 5 minutes",
+   "Manual auscultation with a sphygmomanometer and stethoscope",
+   "Continue repeated NIBP cycling, switching to the other arm"
   ],
   "answer": 1,
   "explanation": "Continuous-flow LVADs produce non-pulsatile flow, so NIBP is unreliable and Korotkoff sounds may be absent; a Doppler-derived pressure or arterial line (often needing ultrasound) is used. SpO₂ may struggle, whereas NIRS works."
@@ -46,11 +46,11 @@
   "stem": "At the end of a laparotomy in a patient with an LVAD, the trachea is extubated and the patient is drowsy from opioids. Thirty minutes later in recovery PaCO₂ is 8.5 kPa, LVAD flow has fallen, pulsatility index is low and the CVP has risen. TOE shows a dilated right ventricle with the septum shifted leftward.",
   "lead": "Which is the most likely cause of the low LVAD flow?",
   "options": [
-   "Pump rotor thrombosis",
+   "Pump thrombosis from interrupted anticoagulation",
    "Right ventricular failure precipitated by hypercarbia",
-   "Excessive afterload from hypertension",
-   "Hypovolaemia",
-   "Aortic regurgitation"
+   "Excessive afterload from postoperative hypertension",
+   "Hypovolaemia from ongoing intra-abdominal bleeding",
+   "Aortic regurgitation causing recirculation of pump flow"
   ],
   "answer": 1,
   "explanation": "Hypoventilation and hypercarbia raise pulmonary vascular resistance and precipitate RV failure, which mimics hypovolaemia with low flow and low PI but with a high CVP and dilated RV. Treatment is ventilatory support with dobutamine or milrinone plus noradrenaline."

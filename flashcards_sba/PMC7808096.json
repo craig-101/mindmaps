@@ -4,11 +4,11 @@
   "stem": "A non-inferiority trial compares a cheaper antiemetic with the standard drug. The pre-specified non-inferiority margin is a 5% absolute reduction in the proportion of patients free of PONV. The difference (new minus standard) is −1%, with a 95% confidence interval of −7% to +5%.",
   "lead": "What is the correct conclusion?",
   "options": [
-   "The new drug is non-inferior",
-   "The new drug is inferior",
+   "The new drug is non-inferior within this margin",
+   "The new drug is inferior to the comparator",
    "The result is inconclusive for non-inferiority",
-   "The new drug is equivalent",
-   "The new drug is superior"
+   "The new drug is equivalent to the comparator",
+   "The new drug is superior to the comparator"
   ],
   "answer": 2,
   "explanation": "Non-inferiority is shown only when the whole confidence interval lies above the margin (−5%). Here the lower limit (−7%) crosses the margin, so the trial is inconclusive. The new drug would be inferior only if the whole CI lay below the margin, and equivalence requires the CI to sit within −δ to +δ."
@@ -46,11 +46,11 @@
   "stem": "A small randomised trial compares two induction agents and finds no statistically significant difference in postinduction hypotension (p = 0.40), with a wide confidence interval. The authors conclude that the two drugs are equally safe.",
   "lead": "What is the most appropriate appraisal of this conclusion?",
   "options": [
-   "It is valid because p is above 0.05",
-   "It is valid if the trial was randomised and blinded",
-   "It is valid only if the per-protocol result agrees",
-   "It is not valid, because absence of evidence of a difference is not evidence of no difference",
-   "It is not valid, because a two-sided p-value was used"
+   "It is valid because p is above 0.05, so there is no difference",
+   "It is valid if the trial was properly randomised and blinded",
+   "It is valid only if the per-protocol analysis result agrees",
+   "It is not valid, as absence of evidence is not evidence of absence",
+   "It is not valid, because a two-sided rather than one-sided p was used"
   ],
   "answer": 3,
   "explanation": "A superiority test cannot show sameness: 'no difference' is just one value within the confidence interval, and an underpowered trial gives a wide CI that is compatible with important differences. Showing similarity requires a non-inferiority or equivalence design with a pre-specified margin. A negative superiority trial should not be read as equivalence."

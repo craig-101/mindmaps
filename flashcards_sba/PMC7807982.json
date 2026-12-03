@@ -18,11 +18,11 @@
   "stem": "A 40-year-old man develops anaphylaxis after rocuronium. Despite two boluses of intravenous adrenaline and rapid crystalloid infusion, his non-invasive systolic BP is 45 mmHg. ECG shows a sinus tachycardia and a carotid pulse is difficult to feel.",
   "lead": "What is the most appropriate next step?",
   "options": [
-   "Give chlorphenamine and hydrocortisone",
-   "Give sugammadex to encapsulate the rocuronium",
-   "Start a vasopressin infusion",
-   "Give a third adrenaline bolus and wait 3 min",
-   "Start chest compressions and follow the cardiac arrest algorithm"
+   "Give intravenous chlorphenamine and hydrocortisone",
+   "Give sugammadex to encapsulate the remaining rocuronium",
+   "Start a vasopressin infusion and reassess the pressure",
+   "Give a third adrenaline bolus and reassess after 3 minutes",
+   "Start chest compressions and follow the arrest algorithm"
   ],
   "answer": 4,
   "explanation": "A systolic BP below 50 mmHg in anaphylaxis is an indication to start CPR, managing the patient as grade IV with adrenaline 1 mg every 3–5 min. Antihistamines and steroids have no acute benefit, and sugammadex does not reliably treat rocuronium anaphylaxis. Vasopressin is reserved for refractory hypotension."
@@ -46,11 +46,11 @@
   "stem": "Shortly after a gelatin colloid is started, an anaesthetised 65-year-old man becomes severely hypotensive (BP 55/30 mmHg) and his heart rate falls from 90 to 42 beats per minute. There is no airway problem and the infusion has been stopped.",
   "lead": "What is the most appropriate treatment?",
   "options": [
-   "Atropine 600 µg i.v.",
-   "Glycopyrronium 400 µg i.v.",
-   "External cardiac pacing",
+   "Atropine 600 µg i.v., repeated if needed",
+   "Glycopyrronium 400 µg i.v. then reassess",
+   "External cardiac pacing via transcutaneous pads",
    "Intravenous adrenaline and rapid crystalloid",
-   "Intravenous chlorphenamine"
+   "Intravenous chlorphenamine and hydrocortisone"
   ],
   "answer": 3,
   "explanation": "Paradoxical bradycardia (Bezold–Jarisch reflex) can occur in severe anaphylaxis with profound hypovolaemia. Atropine should be avoided; treatment is adrenaline and fluid to restore venous return. Antihistamines have no acute benefit."

@@ -5,10 +5,10 @@
   "lead": "What is the most appropriate next step?",
   "options": [
    "Discharge home on oral antibiotics per ERAS",
-   "Investigate urgently for anastomotic leak, typically with CT",
-   "Treat as hospital-acquired pneumonia",
-   "Repeat CRP in 48 hours",
-   "Start total parenteral nutrition"
+   "Urgent CT to look for an anastomotic leak",
+   "Treat as a hospital-acquired pneumonia",
+   "Repeat the CRP in 48 hours and observe",
+   "Start total parenteral nutrition for ileus"
   ],
   "answer": 1,
   "explanation": "A CRP above 150 mg/L on day 3–4 with tachycardia and new tachypnoea suggests an anastomotic leak, which needs urgent investigation; CT has a sensitivity of about 70%. Leaks have a median onset around day 7 and are often missed after ERAS discharge. Delaying or treating as pneumonia risks progression to peritonitis."
@@ -46,11 +46,11 @@
   "stem": "A 60-year-old with rectal cancer is seen in pre-assessment 6 weeks before an anterior resection. He smokes 20 a day, has a Hb of 88 g/L from iron deficiency, and has lost 12% of his body weight.",
   "lead": "Which plan best reduces his anastomotic leak risk?",
   "options": [
-   "Plan a perioperative transfusion to Hb >100 g/L",
-   "Delay surgery for 6 months to optimise fully",
+   "Plan a perioperative blood transfusion to keep Hb >100 g/L",
+   "Delay surgery for 6 months to optimise him fully",
    "Start long-term steroids to reduce inflammation",
-   "Plan a routine thoracic epidural",
-   "Prehabilitation with smoking cessation, iron replacement and nutritional support"
+   "Plan a routine thoracic epidural for analgesia",
+   "Prehabilitation with smoking cessation, iron and nutrition"
   ],
   "answer": 4,
   "explanation": "Anaemia (and transfusion), weight loss over 10% and smoking (stop 4–6 weeks before) are modifiable leak risks, best addressed through prehabilitation. Correcting anaemia before surgery is preferred to transfusing. Long-term steroids increase risk, and epidurals have no clear effect on leak."

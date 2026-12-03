@@ -18,11 +18,11 @@
     "stem": "A patient with cardiogenic shock is started on dobutamine. Echocardiography shows improved contraction and faster ventricular relaxation.",
     "lead": "Which mechanism is mainly responsible for the improved relaxation (lusitropy)?",
     "options": [
-      "PKA phosphorylation of phospholamban, relieving inhibition of SERCA2a",
+      "PKA phosphorylation of phospholamban, disinhibiting SERCA2a",
       "Dephosphorylation of cardiac myosin-binding protein C",
-      "Reduced Na⁺/Ca²⁺ exchanger activity",
-      "Increased Ca²⁺ binding to troponin C",
-      "Increased RyR2 calcium release"
+      "Reduced Na⁺/Ca²⁺ exchanger activity at the sarcolemma",
+      "Increased Ca²⁺ binding to troponin C on the thin filament",
+      "Increased RyR2 calcium release from the sarcoplasmic reticulum"
     ],
     "answer": 0,
     "explanation": "β-adrenergic stimulation raises cAMP and activates PKA, which phosphorylates phospholamban; this relieves its inhibition of SERCA2a, speeding Ca²⁺ re-uptake into the SR, the main lusitropic mechanism. Increased RyR2 release and troponin C binding drive contraction, not relaxation, and dephosphorylated cMyBP-C acts as a brake."
@@ -46,10 +46,10 @@
     "stem": "A 65-year-old man with chronic heart failure is studied with myocardial metabolic imaging. Compared with a healthy heart, his myocardium shows increased glucose uptake and reduced fatty acid oxidation.",
     "lead": "Which is the best explanation for this finding?",
     "options": [
-      "Increased CD36-mediated fatty acid transport",
-      "Reduced myocardial oxygen extraction",
-      "A reversion to a fetal metabolic pattern in the failing heart",
-      "Normal ageing of the myocardium",
+      "Increased CD36-mediated fatty acid transport into myocytes",
+      "Reduced myocardial oxygen extraction from coronary blood",
+      "Reversion to a fetal metabolic pattern in heart failure",
+      "Normal age-related change in myocardial metabolism",
       "Insulin resistance preventing fatty acid uptake"
     ],
     "answer": 2,

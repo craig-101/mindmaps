@@ -375,3 +375,4 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .blast{color:var(--muted);font-size:.9rem;margin:.8rem 0 0}.bmsg{margin:.6rem 0 0;padding:.6rem .9rem;border-radius:8px}.bmsg.ok{background:color-mix(in srgb,var(--teal) 14%,transparent)}.bmsg.bad{background:color-mix(in srgb,var(--accent) 14%,transparent)}
 @media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
 .fdue{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;margin:0 0 1.6rem}.fdue div{flex:1;min-width:14rem;color:var(--muted)}.fdue b{color:var(--ink)}
+.pmist{margin-top:1rem;text-decoration:none}

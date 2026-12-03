@@ -4,11 +4,11 @@
     "stem": "A 5-year-old boy is being discharged after adenotonsillectomy. The surgical team suggest regular paracetamol with codeine for breakthrough pain at home.",
     "lead": "What is the main reason codeine should not be used?",
     "options": [
-      "Variable CYP2D6 metabolism makes its effect unpredictable and potentially dangerous",
-      "It interacts with paracetamol",
-      "It causes more PONV than morphine",
-      "It is ineffective for visceral pain",
-      "It increases post-tonsillectomy bleeding"
+      "Variable CYP2D6 metabolism makes its effect unpredictable",
+      "It interacts with paracetamol, increasing hepatotoxicity",
+      "It causes more postoperative nausea and vomiting than morphine",
+      "It is ineffective for visceral pain in young children",
+      "It increases post-tonsillectomy bleeding by impairing platelets"
     ],
     "answer": 0,
     "explanation": "Codeine is contraindicated after paediatric tonsillectomy because it depends on CYP2D6 metabolism to morphine; ultra-rapid metabolisers can develop dangerous respiratory depression and poor metabolisers get little analgesia. Bleeding is a concern with NSAIDs such as ketorolac, not codeine."
@@ -18,11 +18,11 @@
     "stem": "A 4-year-old with severe obstructive sleep apnoea (SpO₂ nadir 76% on overnight oximetry) is in recovery after adenotonsillectomy and is in pain.",
     "lead": "Which statement best guides opioid use in this child?",
     "options": [
-      "Opioid requirements are reduced because chronic hypoxaemia blunts pain",
-      "Recurrent hypoxaemia increases opioid sensitivity, so initial doses should be reduced and titrated",
-      "Round-the-clock opioid dosing gives the most stable analgesia",
-      "Opioids should be avoided entirely",
-      "A benzodiazepine should be added to reduce opioid requirement"
+      "Opioid requirements are reduced because chronic hypoxaemia blunts pain perception",
+      "Hypoxaemia increases opioid sensitivity, so reduce initial doses and titrate",
+      "Round-the-clock opioid dosing gives the most stable analgesia in OSA",
+      "Opioids should be avoided entirely because of the respiratory risk",
+      "A benzodiazepine should be added to reduce the total opioid requirement"
     ],
     "answer": 1,
     "explanation": "Hypoxaemia upregulates µ receptors, so children with OSA may have more pain but are more sensitive to respiratory depression; initial opioid doses should be halved and titrated, without round-the-clock dosing, and sedatives avoided. Opioids are part of stepwise analgesia, so total avoidance is not required."
