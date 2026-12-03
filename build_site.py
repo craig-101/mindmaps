@@ -1452,7 +1452,9 @@ else S[cur.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]];
 if(g)done++;save();
 if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} reviewed in ${esc(title)}. Cards you got right come back after a gap that grows each time: 3, 7, 16, 35, then 90 days.`);return}
 show()}
-function back(){cur=null;$('#study').hidden=true;$('#decks').hidden=false;paintDecks();history.replaceState(null,'',location.pathname)}
+function back(){if(history.state&&history.state.fc){history.back();return}closeDeck()}
+function closeDeck(){cur=null;$('#study').hidden=true;$('#decks').hidden=false;paintDecks();history.replaceState(null,'',location.pathname)}
+addEventListener('popstate',()=>{if(!$('#study').hidden)closeDeck()});
 addEventListener('keydown',ev=>{if($('#study').hidden||!cur||ev.target.matches('input,textarea'))return;
 const k=ev.key.toLowerCase();
 if(isSB()&&$('.fa').hidden&&'abcde'.includes(k)&&k.length===1){ev.preventDefault();pick('abcde'.indexOf(k))}
@@ -1461,7 +1463,7 @@ else if(ev.key===' '||ev.key==='Enter'){if($('.fa').hidden&&!isSB()){ev.preventD
 else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)&&$(`#ctl [data-g="${+ev.key-1}"]`)){ev.preventDefault();grade(+ev.key-1)}
 else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();skip()}
 else if(ev.key==='Escape')back()});
-document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];start(d[0],d[4],d[2])}));
+document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];history.pushState({fc:1},'');start(d[0],d[4],d[2])}));
 try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
 document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}paintDecks()}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
@@ -1521,7 +1523,7 @@ let pool=list;if(!pool){const c=chosen();pool=(await Promise.all(c.map(load))).f
 var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=T.label+' (retry)'}
 if(!pool.length)return;
 T={q:pool,a:Array(pool.length).fill(null),i:0,md,label,t0:Date.now(),end:timed?Date.now()+pool.length*120e3:0};
-$('#tsetup').hidden=true;$('#trun').hidden=false;scrollTo(0,0);if(timed){clearInterval(tick);tick=setInterval(clock,1000)}show()}
+if(!(history.state&&history.state.t))history.pushState({t:1},'');$('#tsetup').hidden=true;$('#trun').hidden=false;scrollTo(0,0);if(timed){clearInterval(tick);tick=setInterval(clock,1000)}show()}
 function clock(){if(!T||!T.end)return;const left=(T.end-Date.now())/1e3,el=$('#tclock');if(el){el.textContent=fmt(left);el.classList.toggle('low',left<60)}if(left<=0){clearInterval(tick);finish(true)}}
 function show(){const q=T.q[T.i],sel=T.a[T.i],lock=T.md==='learn'&&sel!==null;
 $('#trun').innerHTML=`<div class="fbar"><button type="button" class="flink" id="tquit">← End test</button><b>Question ${T.i+1} of ${T.q.length}</b>${T.end?'<span id="tclock" class="tclock"></span>':`<span>${T.a.filter(x=>x!==null).length} answered</span>`}</div>
@@ -1538,7 +1540,7 @@ if($('#tnext'))$('#tnext').onclick=()=>go(1);if($('#tprev'))$('#tprev').onclick=
 document.querySelectorAll('.tnav button').forEach(b=>b.onclick=()=>{T.i=+b.dataset.j;show()})}
 function pick(j){if(T.md==='learn'&&T.a[T.i]!==null)return;T.a[T.i]=j;show();if(T.md==='learn'){const f=$('.tq .fa');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
 function go(d){const j=T.i+d;if(j<0||j>=T.q.length)return;T.i=j;show();scrollTo(0,0)}
-function finish(timeout){clearInterval(tick);const S=ld(K,{}),t=today();let c=0;const by={};
+function finish(timeout){clearInterval(tick);T.fin=1;const S=ld(K,{}),t=today();let c=0;const by={};
 T.q.forEach((q,j)=>{const a=T.a[j];by[q.sec]=by[q.sec]||[0,0];if(a===null)return;by[q.sec][1]++;const b=(S[q.id]||[0])[0];
 if(a===q.ans){c++;by[q.sec][0]++;S[q.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]]}else S[q.id]=[0,t]});sv(K,S);
 const n=T.q.length,done=T.a.filter(x=>x!==null).length,p=n?Math.round(100*c/n):0,secs=(Date.now()-T.t0)/1e3;
@@ -1552,7 +1554,9 @@ $('#trun').innerHTML=`<div class="tres"><h1>${p}%</h1><p class="tsum">${timeout?
 <p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a> · ${repA(q.id,q.title,q.slug,qtext(q))}</p></details>`}).join('')}</div></div>`;
 scrollTo(0,0);$('#tnew').onclick=reset;if($('#tretry'))$('#tretry').onclick=()=>begin(wrong);
 $('#twonly').onchange=e=>document.querySelectorAll('.ri.ok').forEach(d=>d.hidden=e.target.checked)}
-function reset(){T=null;clearInterval(tick);$('#trun').hidden=true;$('#tsetup').hidden=false;paintSetup();scrollTo(0,0)}
+function reset(){if(history.state&&history.state.t){history.back();return}closeTest()}
+addEventListener('popstate',()=>{if($('#trun').hidden)return;if(T&&!T.fin&&T.a.some(x=>x!==null)&&!confirm('Leave this test? Your answers so far will not be marked.')){history.pushState({t:1},'');return}closeTest()});
+function closeTest(){T=null;clearInterval(tick);$('#trun').hidden=true;$('#tsetup').hidden=false;paintSetup();scrollTo(0,0)}
 addEventListener('keydown',ev=>{if(!T||$('#trun').hidden||ev.target.matches('input,select,textarea')||!$('.tq'))return;const k=ev.key.toLowerCase();
 if(k.length===1&&'abcde'.includes(k)){ev.preventDefault();pick('abcde'.indexOf(k))}
 else if(ev.key==='Enter'&&ev.target.matches('.opts li[role=button]')){ev.preventDefault();ev.target.click()}
