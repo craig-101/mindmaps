@@ -1445,6 +1445,7 @@ EXTRA_CSS = r"""
 .offl button{font:inherit;font-weight:650;border:1px solid var(--teal);color:var(--teal);background:var(--card);border-radius:999px;padding:.38rem .9rem;cursor:pointer}
 .offl button:hover{background:var(--teal);color:#fff}.offl button:disabled{opacity:.6;cursor:progress}
 .offl .st{font-weight:600;color:var(--doneink)}.offl small{flex-basis:100%;color:var(--muted)}
+.landing .offl{justify-content:center;text-align:center;margin:1.1rem 0 .4rem}
 .qlinks{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem}
 .qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s}
 .qlinks a:hover{border-color:var(--ink)}
@@ -1587,11 +1588,12 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
+<div id="offl" class="offl" hidden><button type="button" data-label="Save for offline (≈ __OFFLINE_MB__ MB)">Save for offline</button><span class="st"></span><small>Saves every mindmap, flashcard deck and diagram on this device (PDFs excluded). On a phone, use <b>Add to Home Screen</b> to install it as an app.</small></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations →</a><br>or <a href="flashcards.html">test yourself with flashcards →</a><br>or <a href="exams.html">check upcoming FRCA exam dates →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming conferences (UK, Europe &amp; international) →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
-{CAVEAT}</main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
+{CAVEAT}</main><p class="fineprint">{FOOTER}</p>{THEME_JS}<script>{OFFLINE_JS}</script></body></html>"""
 
 
 
@@ -1636,8 +1638,9 @@ def main():
     open(os.path.join(OUT, "index.html"), "w").write(build_landing(len(maps), n_secs, f"{yrs[0]}–{yrs[-1]}"))
     mp = os.path.join(OUT, "maps.html")  # PWA last: it lists and hashes the finished pages
     offline_mb = round(build_pwa(len(maps)) / 1e6)
-    txt = open(mp).read()
-    open(mp, "w").write(txt.replace("__OFFLINE_MB__", str(offline_mb)))
+    for f in (mp, os.path.join(OUT, "index.html")):
+        txt = open(f).read()
+        open(f, "w").write(txt.replace("__OFFLINE_MB__", str(offline_mb)))
     other = [m["title"] for m in maps if m["sec"] == "OT"]
     print(f"Built {len(maps)} maps in {n_secs} sections -> {OUT}")
     todo = flashcard_todo(maps)
