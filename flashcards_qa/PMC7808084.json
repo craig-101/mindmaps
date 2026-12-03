@@ -1,0 +1,14 @@
+[
+  {"q": "What are the indications for intraoperative neuromonitoring in paediatric spinal surgery?", "a": ["Spinal deformity", "Spinal cord tumours", "Spinal dysraphism"], "topic": "Why monitor?"},
+  {"q": "What pathway do somatosensory evoked potentials monitor, and what constitutes an alert?", "a": "Peripheral nerve → dorsal columns → cortex; an alert is a 50% fall in amplitude or >10% increase in latency.", "topic": "SEPs"},
+  {"q": "What are the limitations of SEPs?", "a": ["Need averaging, so feedback is delayed", "Sensitivity may be low despite high specificity", "Miss motor injury if used alone"], "topic": "SEPs"},
+  {"q": "What do motor evoked potentials monitor and why are they valuable?", "a": "Motor tracts in the anterior spinal artery territory via transcranial stimulation and muscle CMAP; they change earlier than SEPs with ischaemia.", "topic": "MEPs"},
+  {"q": "What is the MEP warning criterion and what loss predicts weakness?", "a": "A >60% fall in amplitude (range 60–100%); loss lasting >40–60 minutes predicts weakness.", "topic": "MEP alerts"},
+  {"q": "At what age are MEPs reliable in children?", "a": "They are unreliable under 6 years and mature by about 13 years.", "topic": "MEPs"},
+  {"q": "What is the role of EMG in spinal surgery?", "a": ["Neurotonic discharges indicate nerve irritation", "Triggered EMG tests pedicle screw position", "Absent signal does not exclude transection", "Requires no neuromuscular block"], "topic": "EMG"},
+  {"q": "What MAP should be targeted during paediatric spinal surgery with neuromonitoring and why?", "a": "MEPs degrade with MAP <60 mmHg and recover within 5 minutes of raising BP; target MAP about 70 mmHg in children over 6 years.", "topic": "Cord perfusion"},
+  {"q": "How do anaesthetic agents and adjuncts affect evoked potentials?", "a": ["Volatiles: dose-related reduction in MEPs", "TIVA propofol + opioid preferred; avoid neuromuscular block", "Ketamine increases SEP/MEP amplitude", "Dexmedetomidine and clonidine reduce MEPs"], "topic": "Anaesthetic agents"},
+  {"q": "How do blood gases affect neuromonitoring signals?", "a": ["Hypoxaemia degrades signals", "Severe hypocapnia alters cortical SEPs", "Hypercapnia has no effect", "Aim for normocapnia and good O₂ carriage"], "topic": "Gases"},
+  {"q": "How would you respond to a neuromonitoring alert during spinal surgery?", "a": ["Surgeon checks for mechanical injury", "Anaesthetist raises MAP first", "Reduce traction or remove implants", "Use a checklist; consider steroids"], "topic": "Responding to an alert"},
+  {"q": "Why is raw EEG useful during TIVA for spinal surgery in children?", "a": "Raw EEG is better than BIS in children for depth of anaesthesia and prevents propofol accumulation causing 'anaesthetic fade' of MEPs.", "topic": "EEG"}
+]
