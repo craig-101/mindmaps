@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 37-year-old woman, para 3, BMI 34 and a smoker, presents at 30 weeks' gestation with a swollen, painful left leg and new pleuritic chest pain. SpO₂ is 95% on air and HR 105.",
+    "questions": [
+      "Why is pregnancy a prothrombotic state?",
+      "What are her risk factors and why is diagnosis difficult?",
+      "How will you investigate her?",
+      "Which anticoagulant will you use and how will you monitor it?"
+    ],
+    "answer": [
+      {"h": "1. Virchow's triad", "points": [
+        "**Stasis**: venous dilation and uterine compression of veins.",
+        "**Vessel injury** occurs at delivery, Caesarean section and instrumental delivery.",
+        "**Hypercoagulability**: raised fibrinogen and factors V, VII, VIII, IX, X, XII, with reduced protein C and S and reduced fibrinolysis.",
+        "Pregnancy increases VTE risk **4–5×**; VTE is the **leading cause of direct maternal death** in the UK."
+      ]},
+      {"h": "2. Risk factors and presentation", "points": [
+        "Her risk factors: **age >35, BMI >30, parity ≥3, smoking**.",
+        "Symptoms **mimic normal pregnancy** (swelling, cramps).",
+        "DVT is mostly **left-sided and iliofemoral**; PE causes dyspnoea, pleuritic pain and palpitations.",
+        "**No validated Wells or Geneva score** exists in pregnancy."
+      ]},
+      {"h": "3. Investigations", "points": [
+        "**Start LMWH before tests**: treat first, then investigate.",
+        "ECG and CXR; **D-dimer is not used**.",
+        "With leg symptoms, do a **duplex ultrasound first**.",
+        "If no DVT: V/Q or CTPA, **choosing CTPA if the CXR is abnormal**."
+      ]},
+      {"h": "4. Anticoagulation", "points": [
+        "**LMWH is first choice**, dosed by booking weight.",
+        "UFH if **delivery is likely within 24 h, she is unwell, or renal function is severely impaired**; monitor APTT ratio 1.5–2.5.",
+        "**Warfarin** causes embryopathy and fetal bleeding; DOACs are avoided; fondaparinux if HIT.",
+        "LMWH needs **no routine monitoring**; check anti-Xa at weight extremes or with renal disease. No acute thrombophilia screen."
+      ]}
+    ],
+    "followup": "How would you manage a massive PE in this woman?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 32-year-old woman with a previous DVT has been on prophylactic enoxaparin throughout pregnancy. She weighed 85 kg at booking. She is now 39 weeks, contracting regularly, and requests an epidural. Her last enoxaparin dose was 8 h ago.",
+    "questions": [
+      "What VTE prophylaxis does RCOG recommend in pregnancy?",
+      "What dose of enoxaparin should she be on?",
+      "Can she have an epidural now? What timing rules apply?",
+      "What are your postpartum plans and safety checks?"
+    ],
+    "answer": [
+      {"h": "1. RCOG prophylaxis", "points": [
+        "**Previous VTE**: antenatal LMWH throughout pregnancy.",
+        "**≥4 risk factors**: from the first trimester; **3 risk factors**: from 28 weeks.",
+        "Postnatal prophylaxis for **10 days or 6 weeks** according to risk.",
+        "**Reassess risk at every admission**."
+      ]},
+      {"h": "2. Dose", "points": [
+        "Dose by **booking weight**.",
+        "50–90 kg: **40 mg daily**, so 40 mg for her.",
+        "<50 kg: 20 mg; 91–130 kg: 60 mg; 131–170 kg: 80 mg.",
+        "**Stockings** if LMWH is contraindicated."
+      ]},
+      {"h": "3. Neuraxial timing", "points": [
+        "Prophylactic LMWH must be **>12 h before a block**, so at 8 h she must wait; therapeutic LMWH needs >24 h.",
+        "**Stop LMWH when labour starts**.",
+        "Give LMWH **≥4 h after catheter removal**.",
+        "**No therapeutic LMWH** with a catheter in place."
+      ]},
+      {"h": "4. Postpartum", "points": [
+        "Many VTE events occur **postpartum, especially in the first 6 weeks**.",
+        "**Straight-leg raise check at 4 h** after the block; call the anaesthetist if she cannot.",
+        "**Breastfeeding is safe** with heparin and warfarin."
+      ]}
+    ],
+    "followup": "Which obstetric and transient risk factors would increase her postnatal VTE risk?"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 27-year-old primigravida has just had a vaginal delivery after a prolonged labour. The midwife applied cord traction before the placenta had separated. She now has severe lower abdominal pain, HR 45 and BP 70/35, with an estimated blood loss of only 400 ml. Her labour epidural is still in place.",
+    "questions": [
+      "What is the likely diagnosis and why does she present this way?",
+      "How is uterine inversion graded and what are the risk factors?",
+      "What are your immediate actions?",
+      "How would you provide anaesthesia for replacement?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Bradycardia and hypotension after delivery: think inversion**.",
+        "**Shock out of proportion to blood loss** is due to a **vagal** response.",
+        "Other features: **fundus not palpable, a mass in the vagina** and bleeding from the placental bed.",
+        "It occurs in **1 in 3500 to 1 in 20,000** vaginal deliveries; PPH occurs in 37.7%."
+      ]},
+      {"h": "2. Grades and risk factors", "points": [
+        "**1st**: corpus into the cervix; **2nd**: through the cervix but not to the perineum; **3rd**: fundus to the perineum; **4th**: uterus and vagina beyond the perineum.",
+        "**Fundal pressure or cord traction before separation**, manual removal, and uterotonics before separation.",
+        "Fundal placenta, accreta, short cord, **prolonged labour** and atony.",
+        "Pre-eclampsia, connective tissue disease and uterine anomalies."
+      ]},
+      {"h": "3. Immediate actions", "points": [
+        "**Call for help** and **stop uterotonics** until the uterus is back.",
+        "**Don't remove an attached placenta**; leave it until replaced.",
+        "**Two large-bore cannulae, oxygen and fluids**; **atropine for bradycardia** and vasopressors.",
+        "Arterial line, urine output, cross-match and point-of-care tests; **resuscitate alongside replacement**."
+      ]},
+      {"h": "4. Anaesthesia", "points": [
+        "**Extend the labour epidural**: 2% lidocaine with adrenaline and fentanyl 25–50 µg, covered with vasopressors.",
+        "Or **GA with a volatile**, which relaxes the uterus, especially if manual replacement fails.",
+        "Pain is **often overlooked when unstable**: alfentanil 100–250 µg IV increments."
+      ]}
+    ],
+    "followup": "Why must uterotonics be stopped before replacement but restarted immediately afterwards?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The obstetrician has attempted manual replacement of an inverted uterus without success. A constriction ring appears to be forming. The woman is now haemodynamically stabilised under her epidural.",
+    "questions": [
+      "What tocolytic options can you offer?",
+      "What other methods of replacement exist?",
+      "What do you do once the uterus is replaced?"
+    ],
+    "answer": [
+      {"h": "1. Tocolysis", "points": [
+        "**GTN 800 µg SL or 50 µg IV**.",
+        "**Terbutaline 250 µg IV/SC**.",
+        "**MgSO₄ 4 g over 20 min**.",
+        "**Volatile GA** relaxes the uterus if these fail."
+      ]},
+      {"h": "2. Replacement methods", "points": [
+        "**Manual**: push the fundus up the vaginal axis towards the umbilicus; it **fails in about a third**.",
+        "**Hydrostatic (O'Sullivan)**: 5–6 l of warm saline.",
+        "**Surgical**: Haultain (posterior incision) or Huntington (round ligament traction).",
+        "A **constriction ring forms if replacement is delayed**, which is why speed matters."
+      ]},
+      {"h": "3. After replacement", "points": [
+        "**Restart uterotonics**: oxytocin, ergometrine, carboprost, misoprostol.",
+        "**Consider tranexamic acid**.",
+        "**Watch for reinversion and PPH**, anticipating PPH with uterotonics and blood products."
+      ]}
+    ],
+    "followup": "Which grade of inversion has she got if the fundus is visible at the perineum?"
+  }
+]

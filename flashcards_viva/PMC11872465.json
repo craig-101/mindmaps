@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman at 13 weeks, with two previous second-trimester losses, is listed for a history-indicated transvaginal cervical cerclage as a day case. She is fasted and has no significant medical history.",
+    "questions": [
+      "What is cervical insufficiency, and what are the indications and timing for cerclage?",
+      "What are the surgical approaches, and how do they affect your anaesthetic?",
+      "Would you choose regional or general anaesthesia?",
+      "Which spinal local anaesthetic would you use for rapid discharge?"
+    ],
+    "answer": [
+      {"h": "1. Cervical insufficiency and indications", "points": [
+        "The **cervix cannot retain a second-trimester pregnancy**; incidence ~0.5%, rising to **~8% after a previous second-trimester loss**.",
+        "RCOG timing: **history-indicated 11–14 weeks** (as here); ultrasound-indicated 14–24 weeks; examination-indicated up to 27+6 weeks.",
+        "Management remains **controversial**."
+      ]},
+      {"h": "2. Approach", "points": [
+        "**Transvaginal is most common**.",
+        "**Transabdominal** in the late first/early second trimester or pre-pregnancy, for trachelectomy or failed vaginal cerclage.",
+        "**Laparoscopic abdominal cerclage needs GA with an ETT**; open abdominal can be done under neuraxial.",
+        "Check the **FHR before and after only**: continuous CTG is not used as the fetus is pre-viable."
+      ]},
+      {"h": "3. Regional vs GA", "points": [
+        "Both are safe: **no difference in long-term maternal or fetal outcomes**.",
+        "**Regional is preferred**: it avoids airway instrumentation and aspiration risk, reduces fetal drug exposure and gives better postoperative pain.",
+        "GA gives **faster discharge** but **more analgesia in recovery**; an LMA or natural airway is reasonable if fasted, with ETT based on habitus, airway and fasting status.",
+        "**Spinal is ideal** (easy, dense block); CSE allows top-ups but risks accidental dural puncture."
+      ]},
+      {"h": "4. Spinal drug", "points": [
+        "**Lidocaine has been abandoned** because of transient neurological symptoms.",
+        "**Chloroprocaine ~50–60 mg** (ED90 ~50) gives the **fastest sensory recovery and discharge**.",
+        "**Hyperbaric bupivacaine 7.5–9 mg** is dense and adjustable but slows discharge; **ropivacaine 8–9 mg** gives less motor block with limited data.",
+        "**Bupivacaine 5 mg + 10 ml epidural saline** (epidural volume extension) speeds recovery."
+      ]}
+    ],
+    "followup": "Which intrathecal adjunct would you add, and why are long-acting intrathecal opioids not usually given?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old woman at 21 weeks has an examination-indicated 'rescue' cerclage. She has painless cervical dilation with bulging membranes. She is anxious and asks whether she can be asleep.",
+    "questions": [
+      "What is the specific surgical problem with bulging membranes, and how can you help?",
+      "If she has a GA, how would you manage her airway?",
+      "How would you manage her analgesia afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Bulging membranes", "points": [
+        "With bulging membranes the **uterus needs to be relaxed**.",
+        "Under GA, a **volatile agent relaxes the uterus**.",
+        "Under regional, give **IV GTN** for uterine relaxation if needed.",
+        "Use a spinal unless she **prefers or needs GA**: respect her choice."
+      ]},
+      {"h": "2. Airway under GA", "points": [
+        "An **LMA or natural airway is reasonable if she is fasted**, even in the second trimester.",
+        "Choose an **ETT according to habitus, airway and fasting status**.",
+        "Regional anaesthesia avoids airway instrumentation and aspiration risk altogether."
+      ]},
+      {"h": "3. Analgesia", "points": [
+        "**Cramping is common**: treat with **paracetamol**.",
+        "Intrathecal **fentanyl 10–15 µg** improves block quality and duration if a spinal is used.",
+        "GA patients need **more analgesia in recovery** than regional patients."
+      ]}
+    ],
+    "followup": "Why is the setting and recovery time so important for this procedure?"
+  }
+]

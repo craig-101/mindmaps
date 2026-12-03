@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman at 28 weeks presents with sudden palpitations. HR 190 bpm, regular narrow-complex tachycardia, BP 105/65 mmHg. She had a similar episode before pregnancy and has no known structural heart disease.",
+    "questions": [
+      "Why does pregnancy predispose to arrhythmias?",
+      "How common are arrhythmias in pregnancy, and why do they matter?",
+      "How would you treat her acutely?",
+      "She becomes hypotensive and confused. How would you perform cardioversion?"
+    ],
+    "answer": [
+      {"h": "1. Why pregnancy predisposes", "points": [
+        "**Increased volume, heart rate and stretch** cause early afterdepolarisations and a shorter refractory period.",
+        "**Oestrogen increases L-type Ca²⁺ current** and automaticity.",
+        "**Altered drug kinetics** can leave antiarrhythmics subtherapeutic.",
+        "Substrates include channelopathies, WPW and scar after congenital heart disease repair; triggers include electrolyte disturbance, sepsis, PE and cocaine."
+      ]},
+      {"h": "2. Epidemiology and risk", "points": [
+        "Arrhythmia is the **commonest adverse cardiac event in structural heart disease (9.3%)**; **AF and SVT** are the most common.",
+        "**Sudden arrhythmic death syndrome** accounts for **18% of UK cardiac maternal deaths**.",
+        "Recurrence in pregnancy: **SVT 52%**, AF 50%, VT 27%; mortality OR: AF 13, SVT 6, **VT 41**.",
+        "Exclude structural heart disease, PE, ischaemic heart disease and dissection; investigate with **ECG, echo, electrolytes, TFTs and troponin**."
+      ]},
+      {"h": "3. Drug treatment", "points": [
+        "**Vagal manoeuvres, then adenosine**: adenosine is safe for SVT in pregnancy.",
+        "With pre-excitation, use **flecainide** and **avoid verapamil and digoxin**.",
+        "**Never withhold needed drugs** because of pregnancy (MBRRACE)."
+      ]},
+      {"h": "4. Cardioversion", "points": [
+        "**Synchronised DC cardioversion is safe in all trimesters**: do not delay it.",
+        "**Biphasic 70–150 J**, up to 3 shocks.",
+        "Before 20 weeks sedation is used; **later, as at 28 weeks, consider RSI**.",
+        "Give an **antacid**, use **left tilt** and **check the fetal heart rate**."
+      ]}
+    ],
+    "followup": "How would you manage new atrial fibrillation in pregnancy that has lasted more than 48 hours?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 33-year-old woman with long QT syndrome (QTc 520 ms) and an implantable cardioverter-defibrillator (ICD) is at 36 weeks. The cardio-obstetric team asks you to plan her delivery.",
+    "questions": [
+      "What mode of delivery would you recommend and why?",
+      "What monitoring and anticoagulation issues are there?",
+      "What specific anaesthetic precautions does long QT syndrome require?",
+      "How would you manage her ICD and choose uterotonics and vasopressors?"
+    ],
+    "answer": [
+      {"h": "1. Mode of delivery", "points": [
+        "Plan with a **cardio-obstetric MDT** and shared decision-making; **vaginal birth suits most**.",
+        "**CS is indicated for high-risk LQTS (QTc >500)**, unstable VT and CPVT, so CS is likely here.",
+        "If labouring, an **epidural is recommended**: it blunts pain, Valsalva and catecholamine surges, and can be extended for urgent CS; **avoid pethidine** (tachycardia)."
+      ]},
+      {"h": "2. Monitoring and anticoagulation", "points": [
+        "High risk: **ECG and arterial line** in addition to SpO₂, NIBP and temperature.",
+        "Stop **prophylactic LMWH 12 h** and **therapeutic LMWH 24 h** before a neuraxial block; UFH infusion off **4–6 h**; clopidogrel **5–7 days**.",
+        "Postpartum: **HDU monitoring for 12–24 h**."
+      ]},
+      {"h": "3. Long QT precautions", "points": [
+        "Continue **nadolol**.",
+        "**Avoid ephedrine, ondansetron and suxamethonium**.",
+        "Use **TIVA** if GA is needed, give **prophylactic magnesium**, and **no adrenaline in local anaesthetic**.",
+        "Neuraxial is preferred; avoid hypoxia, acidosis and temperature extremes; if GA, **blunt the pressor response** and use **sugammadex rather than neostigmine**; have **isoprenaline ready** for electrical storm."
+      ]},
+      {"h": "4. Device, uterotonics, vasopressors", "points": [
+        "**Keep the ICD on** if surgery is below the umbilicus; use **bipolar diathermy** with a **magnet and pads ready**; restore device settings afterwards.",
+        "**Oxytocin is first line**; use ergometrine with caution.",
+        "**Phenylephrine for tachyarrhythmias, ephedrine for bradyarrhythmias**: choose to suit the rhythm (but ephedrine is avoided in LQTS)."
+      ]}
+    ],
+    "followup": "What drugs and situations should be avoided in a parturient with Brugada syndrome?"
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman with idiopathic pulmonary arterial hypertension presents at 10 weeks of an unplanned pregnancy. She is WHO functional class II on bosentan and spironolactone. Echo shows a TR velocity of 3.8 m/s.",
+    "questions": [
+      "How is pulmonary hypertension defined and classified?",
+      "What is her risk, and what should she be advised?",
+      "Why does pregnancy physiology threaten her circulation?",
+      "How would her medication and antenatal care be managed?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition",
+        "points": [
+          "PH is **mPAP >20 mmHg** (6th WSPH).",
+          "**Precapillary PH**: PVR >3 Wood units with PAWP <15 mmHg; **PAH is WHO group 1**.",
+          "Pathology: **vasoconstriction, remodelling and microthrombi**.",
+          "On TTE, **TR velocity >3.4 m/s means high probability**; right heart catheterisation is the gold standard, with groups 2–4 excluded by spirometry and V/Q or CTPA."
+        ]
+      },
+      {
+        "h": "2. Risk and advice",
+        "points": [
+          "PAH is **mWHO class IV: pregnancy is discouraged**.",
+          "Pregnancy mortality is now **10–33%** (previously 30–56%); Eisenmenger is highest risk, then IPAH.",
+          "Fetal risks: prematurity, FGR and **0–30% fetal mortality**.",
+          "Care in an **expert centre MDT**; **termination is safest in the first trimester**, so she needs counselling now."
+        ]
+      },
+      {
+        "h": "3. Physiology",
+        "points": [
+          "**Plasma volume rises 50%** and cardiac output rises, but **stiff pulmonary vessels cannot accommodate** the extra flow.",
+          "The most hazardous antenatal period is **20–30 weeks**.",
+          "In labour, **pain and Valsalva raise PVR**.",
+          "Postpartum **autotransfusion of about 500 ml** can overload the failing RV."
+        ]
+      },
+      {
+        "h": "4. Medication and monitoring",
+        "points": [
+          "**Endothelin receptor antagonists (bosentan) and riociguat are teratogenic**; **sildenafil is first-line**.",
+          "**Switch to LMWH**; use **furosemide, not spironolactone**.",
+          "**WHO functional class is the best prognostic marker**; also 6-minute walk test and BNP.",
+          "**TTE at least each trimester**."
+        ]
+      }
+    ],
+    "followup": "Why is the immediate postpartum period the time of greatest risk?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old woman with PAH at 35 weeks is admitted for planned delivery in a tertiary centre. She is on sildenafil and IV prostacyclin. The MDT has recommended Caesarean section.",
+    "questions": [
+      "What are the mode and timing of delivery?",
+      "What are your haemodynamic goals?",
+      "What anaesthetic technique would you use and why?",
+      "How would you use uterotonics and vasoactive drugs?"
+    ],
+    "answer": [
+      {
+        "h": "1. Mode and timing",
+        "points": [
+          "**CS is often recommended**, though evidence is limited; a vaginal delivery uses an epidural, passive second stage and instrumental delivery.",
+          "**Deliver at about 34–37 weeks**, individualised.",
+          "Induction is done **in theatre with ECMO available**; write emergency and elective plans in advance."
+        ]
+      },
+      {
+        "h": "2. Haemodynamic goals",
+        "points": [
+          "**Avoid anything that raises PVR**: hypoxia, hypercapnia, acidosis and pain.",
+          "**Maintain SVR and RV perfusion**.",
+          "**Avoid fluid overload**.",
+          "Arterial and central lines; a PA catheter is controversial."
+        ]
+      },
+      {
+        "h": "3. Anaesthesia",
+        "points": [
+          "An **early, slowly titrated epidural**, or **CSE with ≤5 mg hyperbaric bupivacaine plus epidural top-up**.",
+          "**Avoid a single-shot spinal**; an incremental technique fits the goal of maintaining SVR.",
+          "**GA carries 4× the mortality of regional**.",
+          "**Avoid Entonox and opioid PCA** in labour."
+        ]
+      },
+      {
+        "h": "4. Drugs",
+        "points": [
+          "**Oxytocin as a dilute slow infusion**: the ED90 is only 0.35 IU, so boluses are unnecessary.",
+          "**Avoid carboprost (raises PVR) and ergometrine**.",
+          "**Continue prostacyclin through delivery**.",
+          "Use dobutamine, milrinone, noradrenaline and vasopressin; **avoid phenylephrine**."
+        ]
+      }
+    ],
+    "followup": "What is the role of ECMO in a woman with PAH around delivery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Two hours after Caesarean section, a woman with PAH becomes hypotensive (BP 75/40), tachycardic and hypoxic (SpO₂ 86%). Echo shows a dilated, poorly contracting right ventricle.",
+    "questions": [
+      "What is happening and why now?",
+      "How would you manage a pulmonary hypertensive crisis?",
+      "What postpartum care does she need?"
+    ],
+    "answer": [
+      {
+        "h": "1. Diagnosis",
+        "points": [
+          "This is a **PH crisis with RV failure**, **most likely immediately postpartum**.",
+          "Autotransfusion of about 500 ml overloads the RV against a high PVR."
+        ]
+      },
+      {
+        "h": "2. Management",
+        "points": [
+          "**Correct hypoxia, hypercapnia, acidosis and pain**, all of which raise PVR.",
+          "Pulmonary vasodilators: **nebulised iloprost 10 µg, epoprostenol, inhaled NO**.",
+          "**Inotropes plus noradrenaline or vasopressin**; diuretics.",
+          "**VA-ECMO for refractory RV failure**."
+        ]
+      },
+      {
+        "h": "3. Postpartum care",
+        "points": [
+          "**Highest mortality is in the first month**.",
+          "**ICU for at least 24–48 h**.",
+          "**Thromboprophylaxis, then oral anticoagulation**.",
+          "**Contraception counselling**."
+        ]
+      }
+    ],
+    "followup": "Why is phenylephrine avoided in PAH, and what would you use to support SVR instead?"
+  }
+]

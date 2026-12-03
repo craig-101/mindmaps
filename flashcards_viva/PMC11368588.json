@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 36-year-old woman, para 2, at 35 weeks presents with sudden severe abdominal and back pain and a small amount of vaginal bleeding. She smokes and has chronic hypertension. Her uterus is hard and tender; HR 118 bpm, BP 98/60 mmHg, and the CTG shows recurrent late decelerations.",
+    "questions": [
+      "What is the likely diagnosis, and why can the bleeding be misleading?",
+      "What are the risk factors and pathophysiology?",
+      "How is the diagnosis made, and what investigations would you send?",
+      "How should she be delivered?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Placental abruption**: separation of the placenta before delivery of the fetus, either revealed or **concealed**.",
+        "**Bleeding does not reflect severity**: concealed abruption causes underdiagnosis and underestimated loss.",
+        "**Pain + hypotension + FHR changes** indicate a significant abruption, as here.",
+        "Sher grade II describes a **hypertonic uterus with a live fetus**; grade III is fetal death (a without, b with coagulopathy)."
+      ]},
+      {"h": "2. Risk factors and pathophysiology", "points": [
+        "Incidence **0.4–1%**, and **70% occur in low-risk women**.",
+        "Risk factors include **hypertension, pre-eclampsia and smoking** (both present here), previous abruption (OR 8–12), cocaine/amphetamine (OR 5–10), trauma, multiples and polyhydramnios.",
+        "It results from **rupture of maternal decidual vessels**, either chronic (ischaemic placental disease) or acute shear (trauma, rapid uterine decompression).",
+        "**Tissue factor release → thrombin → uterine hypertonus and DIC**."
+      ]},
+      {"h": "3. Diagnosis and investigations", "points": [
+        "It is **mainly a clinical diagnosis**.",
+        "**Ultrasound** is specific (96%) but **insensitive (24%)**, so a normal scan does not exclude it.",
+        "Send **FBC, clotting, fibrinogen, crossmatch, U&E and LFT**; **Hb may be falsely normal early**.",
+        "**Kleihauer** test in Rh-negative women."
+      ]},
+      {"h": "4. Mode and timing", "points": [
+        "**Maternal instability: deliver immediately at any gestation**.",
+        "**Viable fetus with severe compromise: CS** unless vaginal birth is imminent, which applies to her.",
+        "Chronic, stable abruption: deliver at **~37 weeks**.",
+        "If the fetus has died: **vaginal delivery** unless the mother is compromised."
+      ]}
+    ],
+    "followup": "What is the fetal mortality in abruption, and what degree of separation predicts a poor outcome?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same woman is transferred to theatre for a category 1 Caesarean section. She remains tachycardic, and the fibrinogen result is 1.8 g/L with a normal PT and APTT.",
+    "questions": [
+      "Would you use a neuraxial or general anaesthetic, and how would you conduct it?",
+      "How would you prepare for and manage major haemorrhage?",
+      "How would you interpret and treat her fibrinogen?",
+      "What adjuncts would you use, and what are your postnatal priorities?"
+    ],
+    "answer": [
+      {"h": "1. Anaesthetic technique", "points": [
+        "Neuraxial only if **normovolaemic, stable and without coagulopathy**: she is neither stable nor clotting-normal, so **GA**.",
+        "**RSI with left lateral tilt**; **ketamine for induction** because she is hypovolaemic.",
+        "**Wide-bore access and an arterial line** for monitoring and sampling.",
+        "**TIVA/TCI limits volatile-induced uterine relaxation**; use depth monitoring."
+      ]},
+      {"h": "2. Major haemorrhage", "points": [
+        "**Activate the protocol early**: blood loss is underestimated, and abruption causes **earlier, more rapid coagulopathy and DIC** than other causes of haemorrhage.",
+        "**Cell salvage, rapid infuser, warmed fluids and patient warming**.",
+        "**O-negative blood** if crossmatched blood is not ready.",
+        "**ROTEM/TEG and a blood gas every 30 min**, watching Ca²⁺ and K⁺."
+      ]},
+      {"h": "3. Fibrinogen", "points": [
+        "Normal pregnancy fibrinogen is **4–6 g/L**, and it **falls first**, before PT/APTT, so a normal PT/APTT is not reassuring.",
+        "**<2 g/L predicts severe haemorrhage**: replace if <2 g/L, **FIBTEM A5 <12 mm** or **TEG CFF-MA <16 mm**.",
+        "Give **concentrate 2–6 g** or **cryoprecipitate (15 g/L)**.",
+        "**FFP (2 g/L) dilutes fibrinogen**, though FFP and platelets are more often needed in abruption than in other PPH."
+      ]},
+      {"h": "4. Adjuncts and postnatal care", "points": [
+        "**TXA 1 g if loss >1000 ml**, repeated after 30 min if ongoing; **give fibrinogen after TXA**.",
+        "**Repeat the antibiotic** if loss >1500 ml; uterotonics as needed; fixed-ratio transfusion is not proven.",
+        "**HDU/ICU** care, watching for **rebleeding and coagulopathy**; **check clotting before removing any epidural catheter**.",
+        "**Debrief the patient and family** and arrange psychological follow-up."
+      ]}
+    ],
+    "followup": "What is the mechanism linking abruption to uterine hypertonus and DIC?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old woman with type 1 diabetes, para 0, is admitted at 38 weeks for induction of labour. She uses an insulin pump (CSII) and wants to keep it. Her capillary blood glucose (CBG) is 6.2 mmol/L.",
+    "questions": [
+      "What are the maternal and fetal risks of diabetes in pregnancy?",
+      "What glucose targets would you aim for and how often would you check?",
+      "Can she continue her pump in labour? When would you switch to a variable-rate intravenous insulin infusion (VRIII)?",
+      "Why is neuraxial analgesia particularly useful for her?"
+    ],
+    "answer": [
+      {"h": "1. Risks", "points": [
+        "Diabetes complicates about **5% of UK pregnancies** (GDM commonest, then T1DM, then T2DM).",
+        "Fetal: **macrosomia, birth injury, prematurity, congenital anomalies and a 5× stillbirth rate**.",
+        "Maternal: **more Caesarean delivery**, worsening retinopathy and nephropathy, **pre-eclampsia** and sepsis.",
+        "**Neonatal hypoglycaemia**: maternal hyperglycaemia causes **fetal hyperinsulinism**, and the glucose supply stops at birth."
+      ]},
+      {"h": "2. Targets", "points": [
+        "**Labour: CBG 4–7 mmol/L** (NICE, JBDS); **operative delivery: 5–8 mmol/L**.",
+        "Check **CBG hourly**, and **half-hourly under general anaesthesia**.",
+        "The evidence linking intrapartum control to neonatal outcome is inconsistent, and **tight control raises maternal hypoglycaemia risk**."
+      ]},
+      {"h": "3. Pump vs VRIII", "points": [
+        "**Continuing the pump** in labour gives **better control** and lets her **self-manage**; competent women should be allowed to keep it.",
+        "Switch to VRIII if **CBG >7 mmol/L twice** or **ketones >1.5**, or if she **cannot manage the pump**.",
+        "On VRIII: **continue basal insulin**, with substrate **5% glucose in 0.9% saline + KCl at 50 ml/h**."
+      ]},
+      {"h": "4. Neuraxial analgesia", "points": [
+        "She has a **higher chance of operative delivery**, so an **early epidural avoids GA**.",
+        "Expect **hypotension in about 10%** after initiation.",
+        "Run the **VRIII and substrate through their own cannula**."
+      ]}
+    ],
+    "followup": "What are the hazards of a VRIII in labour, and how is each caused?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 35-year-old woman with type 2 diabetes on insulin and severe pre-eclampsia has just had a Caesarean section. She is on a VRIII, magnesium and labetalol infusions. One hour later her CBG is 3.4 mmol/L.",
+    "questions": [
+      "How would you treat this hypoglycaemia?",
+      "What special considerations does pre-eclampsia add to her fluid and infusion management?",
+      "How do insulin requirements change after delivery, and how would you manage her insulin?",
+      "How would management differ for a woman with gestational diabetes?"
+    ],
+    "answer": [
+      {"h": "1. Hypoglycaemia", "points": [
+        "Hypoglycaemia is **CBG <4 mmol/L**.",
+        "Give **20% glucose over 15 min** and **stop the VRIII for 20 min**.",
+        "**Recheck after 10 min**.",
+        "Keep **20% glucose and a glucometer on the delivery suite**, and prescribe treatment for both hypo- and hyperglycaemia."
+      ]},
+      {"h": "2. Pre-eclampsia", "points": [
+        "There are **many infusions**, so **label every pump**.",
+        "**Fluid restrict to 80 ml/h** because of the **pulmonary oedema risk**.",
+        "Running the **VRIII without substrate** is a **last resort** only, because no substrate causes hypoglycaemia.",
+        "Glucose fluids and oxytocin together risk **hyponatraemia**, so use a sodium-containing substrate."
+      ]},
+      {"h": "3. Postpartum insulin", "points": [
+        "Insulin requirements **fall rapidly** after delivery; target **6–10 mmol/L**.",
+        "**Halve the VRIII** and **stop it 30–60 min after the first meal**.",
+        "Restart subcutaneous insulin **per the plan or at 50% of the late-pregnancy dose**.",
+        "If breastfeeding, she should have a **snack after feeds**."
+      ]},
+      {"h": "4. Gestational diabetes", "points": [
+        "Women on oral agents or with GDM should **stop insulin after delivery**.",
+        "**Restart metformin or glibenclamide** if those were used.",
+        "Up to **50% with GDM develop T2DM within 5 years**, so follow-up matters."
+      ]}
+    ],
+    "followup": "Why is stopping a VRIII early in a woman with type 1 diabetes dangerous?"
+  }
+]

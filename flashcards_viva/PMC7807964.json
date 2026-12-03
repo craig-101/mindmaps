@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman at 39 weeks needs a category 1 Caesarean section for fetal bradycardia. She has no epidural. Her BMI is 32 and she has been in labour for 14 h. You decide on general anaesthesia.",
+    "questions": [
+      "Why is the airway more hazardous in the parturient?",
+      "How would you prepare and preoxygenate her?",
+      "Describe your induction technique.",
+      "What are the fetal considerations of GA?"
+    ],
+    "answer": [
+      {"h": "1. Physiology and risk", "points": [
+        "**FRC falls 20% and O₂ consumption rises 60%**, so she desaturates rapidly when apnoeic.",
+        "**Mucosal oedema** and a Mallampati score that **worsens in labour** make laryngoscopy harder.",
+        "**Lower oesophageal sphincter tone** is reduced and labour and opioids slow gastric emptying, raising aspiration risk.",
+        "Failed intubation occurs in **1 in 390–443**, and mortality after failed intubation is about 1%."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "Follow OAA/DAS: **airway assessment, fasting status and antacids**.",
+        "Use an **obstetric GA checklist** alongside the WHO checklist.",
+        "**Head-up positioning** improves FRC and laryngoscopy.",
+        "**Preoxygenate for ≥3 min to an FeO₂ of 90%**."
+      ]},
+      {"h": "3. Induction", "points": [
+        "**Propofol** is preferred, with **extra doses ready** because NAP5 linked obstetric GA with awareness.",
+        "**Nasal O₂ 5–15 l/min** provides apnoeic oxygenation.",
+        "**Gentle mask ventilation ≤20 cmH₂O** is acceptable.",
+        "**Videolaryngoscope first-line**; suxamethonium vs rocuronium is debated.",
+        "Decide **wake-vs-proceed criteria before induction**."
+      ]},
+      {"h": "4. Fetal considerations", "points": [
+        "**No current agent is teratogenic** at standard doses.",
+        "Neuroapoptosis is seen in animals, but there is **no human evidence after brief GA**.",
+        "The priority is to **avoid maternal hypotension and hypoxaemia**.",
+        "Most drugs cross the placenta; **NMBAs don't**."
+      ]}
+    ],
+    "followup": "Obstetric GA deaths often occur at emergence. What precautions would you take at extubation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You have induced general anaesthesia for a category 1 Caesarean section. The first attempt at intubation with a videolaryngoscope fails; SpO₂ is 94% and falling. Cricoid pressure is applied.",
+    "questions": [
+      "How do you manage the difficult intubation?",
+      "What do you do when intubation has failed?",
+      "If you decide to proceed with surgery, how do you conduct the anaesthetic?",
+      "If you wake her, what happens next?"
+    ],
+    "answer": [
+      {"h": "1. Difficult intubation", "points": [
+        "**Reduce or remove cricoid pressure**, which may be distorting the view.",
+        "**Oxygenate between attempts**.",
+        "The **second attempt by the most senior person with a different device**.",
+        "**Maximum two attempts** (a third only rarely)."
+      ]},
+      {"h": "2. Failed intubation", "points": [
+        "**Declare failed intubation**; the priority is **oxygenation**, not the tube.",
+        "Use a face mask or a **second-generation SAD**.",
+        "Decide wake or proceed using **OAA/DAS Table 1**.",
+        "If **CICO**, perform a surgical cricothyroidotomy (front-of-neck access: 3.4 per 100,000)."
+      ]},
+      {"h": "3. Proceeding", "points": [
+        "**Controlled ventilation via the SAD with an NMBA**.",
+        "Volatile maintenance.",
+        "**Aspirate the stomach through the SAD drain** to reduce aspiration risk.",
+        "Ask the obstetrician to **minimise fundal pressure**."
+      ]},
+      {"h": "4. Waking", "points": [
+        "**Plan delivery with the obstetricians**.",
+        "Options are **regional anaesthesia or awake intubation**, with **two experienced anaesthetists**.",
+        "**Document, incident report, inform the GP and counsel** her."
+      ]}
+    ],
+    "followup": "Why is gentle mask ventilation now considered acceptable before intubation in obstetric GA?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman at 36 weeks with a suspected placenta accreta is listed for Caesarean section. She asks whether she will need to be asleep. You also have a request to anaesthetise a woman at 20 weeks for appendicectomy later today.",
+    "questions": [
+      "How has the use of GA for Caesarean section changed, and what are the risks now?",
+      "In which situations is GA preferred in pregnancy?",
+      "Does accreta mandate GA, and when would you convert from regional?"
+    ],
+    "answer": [
+      {"h": "1. Changing practice", "points": [
+        "GA for Caesarean fell from **35% (1981) to <25% (2011, USA)**; about **6%** of Caesareans now need GA.",
+        "Mortality from obstetric GA has fallen by about 60%.",
+        "Airway death is **2.3 per 100,000 obstetric GAs**, and deaths still occur, **often at emergence**."
+      ]},
+      {"h": "2. When GA is preferred", "points": [
+        "**Non-obstetric surgery** (1–2% of pregnancies): laparoscopic surgery is favoured.",
+        "**Patient refusal of neuraxial**: counsel antenatally.",
+        "**Fetal surgery and EXIT procedures**, where volatiles provide uterine relaxation."
+      ]},
+      {"h": "3. Accreta and conversion", "points": [
+        "**Accreta does not mandate GA**; most are managed regionally.",
+        "**Keeping an epidural in place in coagulopathy appears safe**.",
+        "**Believe intraoperative pain**: supplement or convert to GA.",
+        "**Declining consciousness** (e.g. in major haemorrhage) is a reason to consider GA."
+      ]}
+    ],
+    "followup": "Why do neuromuscular blocking drugs not affect the neonate when most other anaesthetic drugs cross the placenta?"
+  }
+]

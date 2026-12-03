@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman with HbSS sickle cell disease is seen at 34 weeks in the antenatal anaesthetic clinic. She has had two previous episodes of acute chest syndrome. Hb 72 g/l (baseline 80 g/l). She takes aspirin and penicillin V.",
+    "questions": [
+      "Explain the pathophysiology of sickle cell disease.",
+      "What are the risks of pregnancy in sickle cell disease?",
+      "What would your antenatal assessment include?",
+      "What are the indications for transfusion and the pitfalls?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "In HbS, **valine replaces glutamic acid on the β chain**.",
+        "**HbSS (70%) and HbS/β⁰ are most severe**; HbSC also occurs.",
+        "Sickling causes **stasis, hypoxia and more sickling**, a vicious cycle.",
+        "Red cell lifespan is **12 days**, giving chronic haemolytic anaemia."
+      ]},
+      {"h": "2. Pregnancy risk", "points": [
+        "UK maternal mortality is <1%, but worldwide about **6× higher**.",
+        "More **crises, ACS, infection, pre-eclampsia and FGR**.",
+        "Caesarean rate **38% vs 24.8%**.",
+        "**Deliver in a specialist high-risk unit with an MDT**."
+      ]},
+      {"h": "3. Antenatal review (by 36 weeks)", "points": [
+        "**Echo for pulmonary hypertension** (about 10%) if none in the last year.",
+        "Ask about previous ACS, stroke, AVN of the hip, and check renal function.",
+        "Hb, reticulocytes, HbS %, **extended phenotype and antibodies**.",
+        "**Aspirin from 12 weeks, LMWH from 28 weeks**, penicillin V."
+      ]},
+      {"h": "4. Transfusion", "points": [
+        "**Top-up if Hb <50 g/l or a fall >20 g/l from baseline**; no routine prophylactic transfusion, so she does not need one now.",
+        "**Exchange (target HbS <30%) only by haematology**.",
+        "Blood should be **ABO, Rh (C, c, E, e) and Kell matched**, fresh, HbS-negative and CMV-negative; **cross-match early** as extended phenotyping delays blood.",
+        "**Alloimmunisation in 12–29%**; delayed haemolytic reaction at 7–10 days; **hyperhaemolysis** (Hb below pre-transfusion level) is treated with IVIG and methylprednisolone."
+      ]}
+    ],
+    "followup": "Why might a woman with sickle cell disease receive 'least incompatible' blood in a major haemorrhage, and what would you give alongside it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old woman with HbSS at 30 weeks presents with severe pain in her back and legs. She is opioid naive. Over the next 24 h she develops a cough, pleuritic chest pain and SpO₂ 90% on air.",
+    "questions": [
+      "How would you manage her painful crisis?",
+      "What is the likely diagnosis now and how would you treat it?",
+      "Which drugs would you avoid and why?",
+      "What would make you think of a stroke, and how is it managed?"
+    ],
+    "answer": [
+      {"h": "1. Painful crisis", "points": [
+        "Painful crises occur in up to **52%**: give **analgesia within 30 min**.",
+        "Know baseline opioid use and follow an individual pain plan.",
+        "**Morphine 5–10 mg SC** if opioid naive, up to 2-hourly.",
+        "**Fluids 60 ml/kg/day, SpO₂ >94%** and LMWH, to interrupt the cycle of hypoxia and stasis."
+      ]},
+      {"h": "2. Acute chest syndrome", "points": [
+        "Cough, chest pain and hypoxia suggest **ACS (7–20%)**, a **potentially life-threatening** complication.",
+        "Treat rapidly with **antibiotics including a macrolide**, **CPAP/BiPAP** and **exchange transfusion**.",
+        "New chest pain under neuraxial block may also be ACS."
+      ]},
+      {"h": "3. Drugs to avoid", "points": [
+        "**Never give pethidine**: it causes seizures.",
+        "**Avoid NSAIDs in pregnancy**."
+      ]},
+      {"h": "4. Stroke", "points": [
+        "Stroke needs an **urgent CT and exchange transfusion**.",
+        "**No thrombolysis**."
+      ]}
+    ],
+    "followup": "When is the highest-risk period for a painful crisis after delivery, and how would you reduce it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman with sickle cell disease at 38 weeks needs an emergency Caesarean section for failure to progress. She has a working labour epidural. Her temperature is 37.8 °C.",
+    "questions": [
+      "What are your principles of labour care in sickle cell disease?",
+      "How would you conduct the Caesarean section?",
+      "How would you manage uterotonics and haemorrhage?",
+      "What postoperative care does she need?"
+    ],
+    "answer": [
+      {"h": "1. Labour", "points": [
+        "**Deliver before 40 weeks**, with usual obstetric indications.",
+        "Keep her **warm, hydrated and SpO₂ >94%** with strict fluid balance.",
+        "**Early regional analgesia**; avoid prolonged Entonox.",
+        "**IV antibiotics if T >37.5 °C**, so she needs them now; cross-match early."
+      ]},
+      {"h": "2. Caesarean section", "points": [
+        "**Neuraxial is preferred**: good analgesia and no airway risk.",
+        "**Phenylephrine infusion to keep SBP >90% of baseline**.",
+        "If GA: ramp and HFNO; volatiles relax the uterus.",
+        "**Antibiotics <60 min before incision** and maintain normothermia."
+      ]},
+      {"h": "3. Uterotonics and haemorrhage", "points": [
+        "**Oxytocin bolus then infusion**; caution with carbetocin; **avoid ergometrine with pulmonary hypertension or PET**.",
+        "**'Least incompatible' blood with IVIG and steroids** if needed.",
+        "Tranexamic acid as usual; **cell salvage is not recommended**."
+      ]},
+      {"h": "4. Postpartum", "points": [
+        "**Crisis risk up to 25% in the puerperium**: 24–48 h on delivery suite, HDU after surgery.",
+        "Analgesia: **neuraxial opioids, epidural infusion or TAP blocks**.",
+        "**Incentive spirometry, CPAP and early mobilisation**.",
+        "LMWH for **6 weeks after Caesarean** (7 days after vaginal delivery), timed around neuraxial procedures."
+      ]}
+    ],
+    "followup": "Why is cell salvage not recommended in sickle cell disease?"
+  }
+]

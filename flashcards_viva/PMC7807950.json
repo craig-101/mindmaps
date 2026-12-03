@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old primigravida at 40 weeks had a labour epidural sited 7 h ago. Her temperature is now 38.2 °C, HR 110 bpm and RR 22/min, with a raised white cell count. She has no other symptoms and the CTG is reassuring.",
+    "questions": [
+      "How is intrapartum hyperthermia defined, and how common is it with an epidural?",
+      "Can you tell whether this is epidural-related or due to infection?",
+      "How will you manage her and the baby?",
+      "What are the consequences of epidural-related hyperthermia?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition and epidemiology",
+        "points": [
+          "Intrapartum hyperthermia is **≥38 °C once or ≥37.5 °C twice 2 h apart**.",
+          "'Hyperthermia' is preferred to 'fever' because **inflammation is not proven**.",
+          "It occurs in **20% of women with an epidural vs 5% without**; without an epidural it is almost always infection.",
+          "About **75% of cases in women with epidurals are caused by the epidural** itself, and temperature rises steadily (first described at +0.15 °C/h) after insertion."
+        ]
+      },
+      {
+        "h": "2. Distinguishing from infection",
+        "points": [
+          "**It cannot be distinguished from intrapartum infection** clinically.",
+          "Tachycardia, tachypnoea and leucocytosis can all occur **without infection**.",
+          "An epidural **does not increase infection risk**.",
+          "Because hyperthermia alone triggers a sepsis work-up, this leads to **overtreatment of mother and baby**."
+        ]
+      },
+      {
+        "h": "3. Management",
+        "points": [
+          "**Treat any intrapartum fever as infection until proven otherwise**.",
+          "Give **paracetamol, take blood cultures and start IV antibiotics** for the mother.",
+          "The neonate will need **cultures, CRP and empirical antibiotics**.",
+          "**Deliver early only for fetal compromise**, not for the temperature alone."
+        ]
+      },
+      {
+        "h": "4. Consequences",
+        "points": [
+          "Maternal and neonatal **sepsis screens and antibiotics**.",
+          "A **twofold increase in Caesarean and instrumental delivery** for labour arrest, though this may be confounded by labour duration.",
+          "**Possible neonatal brain injury**, with increased resuscitation and seizures."
+        ]
+      }
+    ],
+    "followup": "Why do paracetamol and prophylactic antibiotics fail to prevent epidural-related hyperthermia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 31-year-old woman at 38 weeks asks you during her antenatal anaesthetic consultation whether an epidural will give her a fever, and whether that could harm her baby.",
+    "questions": [
+      "What are the proposed mechanisms of epidural-related hyperthermia?",
+      "What preventive treatments have been tried?",
+      "What would you tell her during consent?",
+      "What research directions might reduce the problem?"
+    ],
+    "answer": [
+      {
+        "h": "1. Mechanisms",
+        "points": [
+          "**Sympathetic block theory**: labour is a heat stress, and normally heat is lost by cholinergic vasodilation and sweating; the epidural blocks these, so less heat is lost.",
+          "This is the **opposite of the thermoneutral elective Caesarean section**, where temperature falls.",
+          "Labour itself increases metabolic rate by 25% **without a temperature rise**, so the epidural tips the balance.",
+          "**Immunomodulation theory**: IL-6 is raised in hyperthermic women, the epidural reduces the IL-1RA/IL-1β ratio (via caspase-1 inhibition), and ropivacaine increases IL-6 and PGE release from trophoblast in vitro.",
+          "**Inflammation may pre-date the epidural**, so the two mechanisms may coexist."
+        ]
+      },
+      {
+        "h": "2. Treatments tried",
+        "points": [
+          "**Paracetamol is ineffective** as prophylaxis.",
+          "**Prophylactic cefoxitin is ineffective**, consistent with a non-infective cause.",
+          "**Methylprednisolone 100 mg 4-hourly reduces hyperthermia**…",
+          "…but **increases neonatal bacteraemia**, so it is not used."
+        ]
+      },
+      {
+        "h": "3. Consent",
+        "points": [
+          "It is reasonable to mention the **risk of a sepsis work-up and antibiotics** for her and the baby.",
+          "Links to **operative delivery and neonatal brain injury are unproven**, but be ready to discuss them if asked.",
+          "**Do not dissuade high-risk women from epidurals**, given their wider benefits."
+        ]
+      },
+      {
+        "h": "4. Research",
+        "points": [
+          "The **timing of epidural insertion** may influence the risk.",
+          "**Cooler labour rooms** are being studied; rooms are often ≥25 °C at present.",
+          "Because **antibiotics and paracetamol do not prevent it**, new preventive strategies such as these are needed."
+        ]
+      }
+    ],
+    "followup": "Why does core temperature behave differently under neuraxial block at elective Caesarean section compared with labour?"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old primigravida at 35 weeks presents with headache and right upper quadrant pain. Her BP is 170/115 mmHg, she has brisk reflexes and 3+ proteinuria, and her urine output over the last 24 h is 350 ml. Bloods show a urate of 420 µmol/L and platelets of 80 × 10⁹/L.",
+    "questions": [
+      "Does she have pre-eclampsia, and is it severe?",
+      "What is the underlying pathophysiology and which organs are affected?",
+      "How will you control her blood pressure and manage her fluids?",
+      "How will you prevent and treat eclampsia?"
+    ],
+    "answer": [
+      {
+        "h": "1. Diagnosis",
+        "points": [
+          "Pre-eclampsia is **hypertension plus proteinuria after 20 weeks**; it affects 2–3% of pregnancies, mostly primigravidae.",
+          "Hypertension is a DBP ≥110 mmHg once or ≥90 mmHg twice 4 h apart, using **Korotkoff V**; automated devices under-read.",
+          "Supporting tests include proteinuria ≥300 mg/24 h and **urate >360 µmol/L**.",
+          "She has **severe features**: SBP >160 or DBP >110, oliguria <400 ml/24 h, cerebral irritability and RUQ pain.",
+          "Low platelets with RUQ pain should prompt a search for **HELLP** (haemolysis, raised LFTs, low platelets)."
+        ]
+      },
+      {
+        "h": "2. Pathophysiology",
+        "points": [
+          "**Deficient placental implantation** leads to placental ischaemia and widespread **endothelial damage**.",
+          "There is an imbalance of **increased thromboxane and reduced prostacyclin**, favouring vasoconstriction.",
+          "Cardiovascular: vasoconstriction, **reduced blood volume** and LVF; neurological: headache, hyper-reflexia, ICH and fits.",
+          "Respiratory: **pulmonary and laryngeal oedema**; also liver rupture, DIC, and fetal IUGR and abruption."
+        ]
+      },
+      {
+        "h": "3. BP and fluids",
+        "points": [
+          "Aim for a **MAP of 100–140 mmHg**, avoiding sudden falls because placental flow depends on pressure.",
+          "Use hydralazine, labetalol or nifedipine acutely; methyldopa long-term; **SNP or GTN in an emergency**.",
+          "She is **volume depleted but oedema-prone**, so give crystalloid at 1–2 ml/kg/h.",
+          "For oliguria, give a **250 ml challenge then consider CVP**; a urine output of 0.25 ml/kg/h rarely causes acute renal failure, and CVP correlates poorly with left heart pressure."
+        ]
+      },
+      {
+        "h": "4. Eclampsia",
+        "points": [
+          "Eclampsia occurs in about 1 in 2000 deliveries: **40% antepartum, 20% intrapartum and 40% postpartum**.",
+          "**Magnesium sulphate 4 g load then 1 g/h**, targeting 2–4 mmol/L.",
+          "Check **reflexes hourly** to detect toxicity.",
+          "Magnesium has **replaced phenytoin and diazepam** as first line."
+        ]
+      }
+    ],
+    "followup": "What features of HELLP syndrome would you look for, and when does it typically present?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman with severe pre-eclampsia at 33 weeks, who has received betamethasone, is on a magnesium infusion. The obstetricians plan delivery by Caesarean section today. Her platelet count is 70 × 10⁹/L with normal clotting.",
+    "questions": [
+      "Can she have a regional technique, and what precautions would you take?",
+      "If general anaesthesia is needed, what are the specific hazards and how will you manage them?",
+      "How will you manage her after delivery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Regional anaesthesia",
+        "points": [
+          "Platelets **<50 × 10⁹/L are an absolute contraindication**; between 50 and 100 a block is reasonable **if clotting is normal**, so she can have one.",
+          "**Spinal or CSE is now acceptable** for Caesarean section in pre-eclampsia.",
+          "Give only a **cautious preload**, as she is oedema-prone.",
+          "Avoid **epinephrine** in the local anaesthetic.",
+          "In labour, epidural analgesia is preferred and **beneficial**."
+        ]
+      },
+      {
+        "h": "2. General anaesthesia",
+        "points": [
+          "**Airway oedema makes intubation more difficult**, so prepare smaller tubes and difficult airway equipment.",
+          "**Obtund the pressor response** to laryngoscopy with magnesium, alfentanil or esmolol.",
+          "Magnesium **prolongs neuromuscular block**, so use a nerve stimulator.",
+          "Perform a **cuff-leak test before extubation** to check for laryngeal oedema."
+        ]
+      },
+      {
+        "h": "3. Post-delivery care",
+        "points": [
+          "Up to **30% are diagnosed postpartum** and **most deaths occur after delivery**, so vigilance must continue.",
+          "Nurse her in **HDU and avoid fluid overload**, given her risk of pulmonary oedema.",
+          "A **diuresis usually occurs by 1–2 days**, signalling recovery.",
+          "HELLP may worsen over 24–48 h and resolve by about 6 days; 20% of HELLP presents postpartum."
+        ]
+      }
+    ],
+    "followup": "How have current NICE recommendations changed since this 2003 review regarding the definition of hypertension and fluid management?"
+  }
+]

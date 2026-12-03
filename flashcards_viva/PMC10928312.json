@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old woman, gravida 4, BMI 36 kg/m², is having an elective Caesarean section under spinal anaesthesia. Her baseline BP is 112/68 mmHg and HR 98 bpm. Five minutes after the spinal, her BP is 78/40 mmHg and she feels nauseated.",
+    "questions": [
+      "What is the mechanism of spinal hypotension, and why does it matter?",
+      "What target would you use, and which predictors of hypotension does she have?",
+      "What is the role of fluids and positioning?",
+      "How would you use phenylephrine?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism and consequences", "points": [
+        "**Preganglionic sympathetic block** causes arterial and venous dilatation.",
+        "**Aortocaval compression** further lowers venous return.",
+        "Consequences are **maternal nausea, fetal acidaemia and collapse**."
+      ]},
+      {"h": "2. Target and predictors", "points": [
+        "There are 15 definitions of hypotension; consensus is to **keep SBP ≥90% of baseline and avoid <80%**.",
+        "Her predictors: **high BMI, gravidity >3, high baseline HR and low SBP**.",
+        "Others: **SVV >7%** (sensitivity 84%, specificity 83%), a **high perfusion index** and **IVC/IJV collapsibility index** (>80% accurate)."
+      ]},
+      {"h": "3. Fluids and position", "points": [
+        "**Withholding fluid worsens hypotension**; colloid preload, colloid coload and crystalloid coload are similar, and **crystalloid preload is least effective**.",
+        "Fluids reduce severity, but **vasopressor infusions are the mainstay**.",
+        "Supine, **cardiac output falls 16% and aortic flow 32%**; **15° left lateral tilt** reduces IVC collapse.",
+        "Keep **left uterine displacement** in non-elective and high-risk cases."
+      ]},
+      {"h": "4. Phenylephrine", "points": [
+        "**First-line**: pure α1 agonist, onset 1 min, lasts 5–10 min.",
+        "**Prophylactic infusion 25–50 µg/min**, with **100 µg boluses**: infusions beat bolus-only with less over- and undershoot.",
+        "Tight SBP control gives **less nausea and better cord pH**.",
+        "**Reflex bradycardia** lowers cardiac output; above **100 µg/min**, check tubing, cannula and cuff and **consider noradrenaline**."
+      ]}
+    ],
+    "followup": "Her heart rate falls to 52 bpm with a low blood pressure before delivery. What would you give?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 27-year-old woman with pre-eclampsia is having a category 2 Caesarean section under spinal anaesthesia. Your department has recently introduced peripheral noradrenaline as an alternative to phenylephrine.",
+    "questions": [
+      "What are the pharmacological differences between noradrenaline and phenylephrine?",
+      "How would you dose noradrenaline, and is it safe peripherally?",
+      "How does pre-eclampsia change your vasopressor dosing?",
+      "What is the role of ephedrine and adrenaline?"
+    ],
+    "answer": [
+      {"h": "1. Noradrenaline vs phenylephrine", "points": [
+        "Noradrenaline has **α plus β1 activity**, so it is **heart rate neutral**.",
+        "**Bradycardia occurs in 18% vs 56%** with phenylephrine.",
+        "It is **~6× more potent**: phenylephrine 50 µg ≈ noradrenaline 4 µg bolus.",
+        "It is **non-inferior for cord pH** in elective cases; phenylephrine remains first-line."
+      ]},
+      {"h": "2. Dosing and safety", "points": [
+        "**ED90 0.08 µg/kg/min** (range 0.02–0.08).",
+        "**Bolus 4–6 µg**.",
+        "**Peripheral use is safe**: extravasation risk <2%.",
+        "It is safe and effective but **needs careful preparation**."
+      ]},
+      {"h": "3. Pre-eclampsia", "points": [
+        "Pre-eclamptic women are **more vasopressor-sensitive**: phenylephrine **ED90 is 34% lower (71 vs 107 µg)**.",
+        "Start **phenylephrine 15–25 µg/min or noradrenaline 0.02–0.04 µg/kg/min**."
+      ]},
+      {"h": "4. Ephedrine and adrenaline", "points": [
+        "Ephedrine is **indirect, slow in onset and crosses the placenta**, causing **fetal acidosis**, so use it **after delivery only** (e.g. 5 mg for bradycardia).",
+        "Before delivery, treat HR <60 with low BP with **glycopyrrolate 200 µg**.",
+        "**Adrenaline 0.01–0.03 µg/kg/min** gave better cord pH than phenylephrine in one study.",
+        "A network meta-analysis found **noradrenaline caused the least acidosis**."
+      ]}
+    ],
+    "followup": "Which non-invasive haemodynamic measurements might predict hypotension or guide management?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old primigravida at 36 weeks has type 1 von Willebrand disease. She wants an epidural in labour. Third-trimester bloods show VWF activity 0.9 IU/ml and FVIII 1.1 IU/ml with normal PT and APTT.",
+    "questions": [
+      "What is von Willebrand disease and how does pregnancy affect it?",
+      "Can she have neuraxial analgesia?",
+      "How would you manage her delivery and postpartum period?",
+      "How would your plan differ if she were a haemophilia carrier?"
+    ],
+    "answer": [
+      {"h": "1. VWD and pregnancy", "points": [
+        "VWD is the **commonest inherited bleeding disorder (~1%)**; VWF normally helps platelets adhere to exposed collagen.",
+        "Type 1 is a **partial deficiency (75%)**, type 2 is qualitative, type 3 a total deficiency.",
+        "**VWF rises 2–3× in pregnancy** but falls by about 7 days postpartum.",
+        "Management needs pre-conception counselling, early haematology review and a **third-trimester MDT delivery plan**."
+      ]},
+      {"h": "2. Neuraxial block", "points": [
+        "Type 1: neuraxial is acceptable if **VWF and FVIII >0.5 IU/ml with normal clotting**, which she meets.",
+        "Types 2 and 3: **avoid neuraxial block even after replacement**.",
+        "**Remove the catheter soon after delivery**, before VWF falls, using the same criteria as for insertion.",
+        "The disorder is **not an absolute bar** to neuraxial block; weigh the risk against general anaesthesia."
+      ]},
+      {"h": "3. Delivery and postpartum", "points": [
+        "PPH risk is high: **primary 15–30%, secondary 25%**.",
+        "Keep **VWF and FVIII >0.5 IU/ml for 3–5 days postpartum**.",
+        "Options: **desmopressin 0.3 µg/kg** (avoid in type 2B and pre-eclampsia; limit fluids to 1 L/24 h), VWF concentrate (target >1.0), and TXA; **avoid NSAIDs**.",
+        "**Avoid ventouse and mid-cavity forceps** if the fetus may be affected."
+      ]},
+      {"h": "4. Haemophilia carrier", "points": [
+        "Haemophilia is X-linked (1 in 5000 males, 80% haemophilia A).",
+        "**FVIII rises in pregnancy but FIX does not**, so haemophilia B carriers are less protected.",
+        "Keep factor levels **>0.5 IU/ml**; desmopressin raises FVIII only.",
+        "With an **affected male fetus**, consider elective Caesarean section."
+      ]}
+    ],
+    "followup": "Why should desmopressin be avoided in type 2B von Willebrand disease?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 32-year-old woman at 38 weeks is in labour and requests an epidural. Her platelet count is 82 × 10⁹/L. At 20 weeks it was 120 × 10⁹/L. Her BP is 150/98 mmHg with 2+ proteinuria.",
+    "questions": [
+      "What are the causes of thrombocytopenia in pregnancy?",
+      "How do gestational thrombocytopenia and ITP differ?",
+      "Can she have neuraxial analgesia? What investigations do you need?",
+      "What would make you more cautious?"
+    ],
+    "answer": [
+      {"h": "1. Causes", "points": [
+        "Thrombocytopenia is **platelets <150 × 10⁹/L**, affecting 7–11% of pregnancies.",
+        "**Gestational thrombocytopenia** is the commonest cause (75%); platelets fall about 17% in normal pregnancy.",
+        "**Pre-eclampsia and HELLP** are the second commonest cause; ITP affects 1 in 1000.",
+        "Her raised BP and proteinuria suggest **pre-eclampsia**, in which platelets can fall rapidly."
+      ]},
+      {"h": "2. GT vs ITP", "points": [
+        "GT: usually **>100 × 10⁹/L**, third trimester, asymptomatic, resolves; below 70 × 10⁹/L investigate other causes.",
+        "ITP: **IgG against platelet glycoproteins**, large platelets, commonest in first and second trimesters.",
+        "Treat ITP if **<30 × 10⁹/L or bleeding**: prednisolone, or IVIg 0.5 g/kg; give platelets only with IVIg.",
+        "ITP can cause **neonatal thrombocytopenia**, so avoid ventouse."
+      ]},
+      {"h": "3. Neuraxial in pre-eclampsia", "points": [
+        ">100 × 10⁹/L carries no extra risk; at **75–100 × 10⁹/L proceed with caution**, checking PT, APTT and fibrinogen.",
+        "The **count and clotting should be within 6 h**; in HELLP, check the count immediately before.",
+        "**Trend the platelet count, not a single value**: a fall from 120 to 82 matters.",
+        "Spinal may be safer than epidural or CSE; haematoma risk is about 0.2% at 70–100 × 10⁹/L."
+      ]},
+      {"h": "4. Caution", "points": [
+        "HELLP occurs in **10–20% of severe pre-eclampsia**, and 15% of HELLP occurs without hypertension or proteinuria.",
+        "**Removing the catheter carries risk too**: apply the same criteria as for insertion.",
+        "Balance neuraxial risk against the **risk of general anaesthesia**.",
+        "For GT/ITP, a stable count >75 × 10⁹/L without bleeding adds no risk; an experienced anaesthetist may consider >50 × 10⁹/L."
+      ]}
+    ],
+    "followup": "What platelet count would you target for delivery itself?"
+  }
+]

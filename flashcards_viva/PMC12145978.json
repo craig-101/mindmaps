@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old woman in established labour at 40 weeks is in severe pain and has received IV opioids. She requests an epidural, but her birth plan states she does not want one. The midwife asks whether she can consent.",
+    "questions": [
+      "What makes consent valid?",
+      "Does she have capacity, and how do you handle her birth plan?",
+      "What information must you disclose?",
+      "How should consent be documented, including in an emergency?"
+    ],
+    "answer": [
+      {"h": "1. Valid consent", "points": [
+        "Consent must be **voluntary, informed and given by a person with capacity**.",
+        "Capacity test: can she **understand, retain, weigh and communicate** the decision.",
+        "Capacity is **presumed at ≥16**; below 16, Gillick competence applies.",
+        "Treating without consent risks **battery, negligence and regulator action**."
+      ]},
+      {"h": "2. Capacity in labour", "points": [
+        "**Labouring women retain capacity in principle**: pain, drugs and fatigue compromise it but **rarely remove it**.",
+        "Capacity is **decision-specific**, on a sliding scale.",
+        "A birth plan records prior wishes, but **she may change her mind**; only if capacity is lost is it treated as an advance decision."
+      ]},
+      {"h": "3. Montgomery", "points": [
+        "Disclose **material risks: those significant to this patient**.",
+        "Discuss **all options, including no treatment** (and neuraxial vs GA).",
+        "Doctors **may guide but not coerce**."
+      ]},
+      {"h": "4. Documentation", "points": [
+        "Consent is **a process**, ideally starting **before labour**.",
+        "**Written consent is not legally required**; document the discussion.",
+        "In an emergency, consent en route and **write it up as soon as possible**; 'Just put it in!' means proceeding on implied consent and recording why.",
+        "**Record times**, and write a **labelled retrospective note** if you couldn't write at the time."
+      ]}
+    ],
+    "followup": "A woman with capacity refuses a category 1 Caesarean section for fetal bradycardia. What is the legal position?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old woman complains of pain during an elective Caesarean section under spinal anaesthesia. Two days after a labour epidural on the same unit, another woman has persistent leg weakness 6 h after the epidural infusion was stopped.",
+    "questions": [
+      "What must a claimant prove in negligence?",
+      "How do you reduce the risk of complaint about pain during Caesarean section?",
+      "What are the risks of nerve injury and how do you minimise needle-related injury?",
+      "How do you manage the woman with persistent weakness?"
+    ],
+    "answer": [
+      {"h": "1. Negligence", "points": [
+        "**Duty of care, breach (Bolam + Bolitho) and causation on the balance of probability (>50%)**.",
+        "Obstetric anaesthesia claims cost **£19 m in damages (2000–10)**.",
+        "**Children can claim until age 21**, with no limit if they lack capacity."
+      ]},
+      {"h": "2. Pain during CS (commonest)", "points": [
+        "**Prepare her for normal sensations** of pushing and pulling.",
+        "**Test the block assuming it is inadequate**: cold to T4, touch to T6; record upper (and lower) levels.",
+        "**Believe her**: stop surgery unless bleeding or the baby is undelivered.",
+        "Treat with opioid, LA infiltration, CSE or GA, and arrange **consultant follow-up**."
+      ]},
+      {"h": "3. Nerve injury (largest payouts)", "points": [
+        "**Obstetric causes (1 in 2000 deliveries) are more common than needle injuries**.",
+        "Neuraxial risks: **temporary 1:1000, permanent 1:13,000, paralysis 1:250,000**.",
+        "The **conus may reach L2** and we usually go **higher than intended**.",
+        "**Paraesthesia → stop and redirect**; need free-flowing CSF; **chlorhexidine 0.5%**, kept apart and allowed to dry."
+      ]},
+      {"h": "4. Persistent weakness", "points": [
+        "**4-h rule**: the block should regress within 4 h of stopping, so this is abnormal.",
+        "**Failure to regress → urgent MRI** to exclude a compressive lesion.",
+        "Epidural **abscess is 1:50,000** and **haematoma 1:170,000**.",
+        "Examine any weakness or pain and **refer to neurology**."
+      ]}
+    ],
+    "followup": "Why are anaesthetists criticised in hypoxic–ischaemic encephalopathy claims, and what response times are expected?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman with a history of severe needle phobia and fluctuating mental illness is booked at 32 weeks. The team anticipate she may refuse intervention in labour and question her capacity. Separately, you are asked about hypotension during spinal anaesthesia for Caesarean section.",
+    "questions": [
+      "What is the legal position if a competent woman refuses treatment?",
+      "What should be done when capacity concerns are foreseeable or arise in an emergency?",
+      "When can restraint be used?",
+      "How should hypotension at Caesarean section be managed, and why is it medicolegally important?"
+    ],
+    "answer": [
+      {"h": "1. Refusal", "points": [
+        "**A competent adult may refuse, even if the fetus is harmed**.",
+        "**The fetus has no legal rights until born**."
+      ]},
+      {"h": "2. Capacity concerns", "points": [
+        "**Predictable issues → court application ≥4 weeks before the EDD**.",
+        "In an emergency with doubt over capacity, go via the **duty manager to the on-call judge** (about 1 h)."
+      ]},
+      {"h": "3. Restraint", "points": [
+        "Restraint must be **necessary, proportionate and brief**.",
+        "If prolonged, a **DoLS** authorisation is needed (7-day urgent)."
+      ]},
+      {"h": "4. Hypotension and HIE", "points": [
+        "There is **no placental autoregulation**, so use **prophylactic phenylephrine, left uterine displacement and coload**.",
+        "**Keep SBP ≥90% of baseline, never <80%**.",
+        "**HIE claims criticise delayed delivery**: duty anaesthetist within 5 min, consultant within 30 min.",
+        "Anaesthetic times: **GA about 5 min, spinal about 8 min, epidural top-up about 11 min**; consider topping up in the delivery room."
+      ]}
+    ],
+    "followup": "What does the Bolitho judgment add to the Bolam test?"
+  }
+]

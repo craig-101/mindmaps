@@ -1,0 +1,90 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman is 4 days after an emergency Caesarean section for prolonged rupture of membranes. She has a tender, red wound and lower abdominal pain. HR 128 bpm, BP 82/45 mmHg, RR 18/min, temperature 37.6 °C, and she is confused. Lactate is 4.5 mmol/L.",
+    "questions": [
+      "How do you define sepsis and septic shock, and why is recognition difficult in obstetric patients?",
+      "What are the likely sources and organisms, and which antibiotics would you choose?",
+      "How will you resuscitate her?",
+      "What source control may she need, and where should she be managed?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definitions and recognition",
+        "points": [
+          "Sepsis is **organ dysfunction from infection**, defined in Sepsis-3 as a SOFA rise of ≥2; **septic shock needs vasopressors to keep MAP ≥65 mmHg with lactate >2 mmol/L**.",
+          "**Pregnancy physiology masks tachycardia, tachypnoea and low BP**, and fever alone is unreliable.",
+          "A **normal recorded RR with severe acidosis is a red flag** and should not be taken at face value.",
+          "**SIRS is sensitive (0.93) but not specific; qSOFA is specific but insensitive and not recommended**; maternal early warning systems (MEOWS, MEWC, MEWT) speed identification, and the CMQCC two-step and UKOSS tools give the fewest false positives."
+        ]
+      },
+      {
+        "h": "2. Sources and antibiotics",
+        "points": [
+          "Postpartum sources are typically **genital tract and surgical site**, including endometritis; her risk factors are CS and PROM.",
+          "Organisms include **E. coli, staphylococci and gram-negatives**, though none are found in a third; **group A strep is uncommon but very virulent**.",
+          "**Antibiotics within 1 h**: mortality doubles if later; take cultures but do not delay treatment.",
+          "For endometritis use **gentamicin plus clindamycin or metronidazole**; for group A strep add clindamycin for **toxin suppression**."
+        ]
+      },
+      {
+        "h": "3. Resuscitation",
+        "points": [
+          "Give **30 ml/kg crystalloid within 3 h**, with caution in cardiomyopathy, heart failure or pre-eclampsia.",
+          "Prefer **dynamic measures** (passive leg raise, stroke volume, echo) to guide fluid.",
+          "Target **MAP, mentation, urine output and lactate**.",
+          "**Noradrenaline first** (safe in pregnancy), adding vasopressin; adrenaline if there is cardiac dysfunction; arterial and central lines and TTE; ECMO for septic LV failure or ARDS."
+        ]
+      },
+      {
+        "h": "4. Source control and location",
+        "points": [
+          "**Source control within 6–12 h** where practical: abscess drainage, debridement, D&E or even hysterectomy.",
+          "Image with **CXR, CT and renal ultrasound** to find the source.",
+          "**ICU is needed for ventilation, mechanical circulatory support, or renal or liver failure**, with transfer within 6 h if indicated.",
+          "Labour ward and ICU each have trade-offs, and the **optimal location needs more research**."
+        ]
+      }
+    ],
+    "followup": "MBRRACE found that most direct infection deaths might have been prevented. What were the recurring failures?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 27-year-old woman at 38 weeks in labour has chorioamnionitis. Temperature 38.8 °C, HR 120 bpm, BP 95/55 mmHg; the CTG shows fetal tachycardia. The obstetricians plan a Caesarean section for failure to progress. She has a BMI of 42.",
+    "questions": [
+      "What antibiotics should she receive, and which drugs should be avoided in pregnancy?",
+      "How can the fetus help in assessing maternal sepsis?",
+      "Would you choose a neuraxial or general anaesthetic, and what precautions apply to each?"
+    ],
+    "answer": [
+      {
+        "h": "1. Antibiotics",
+        "points": [
+          "Treat as an emergency, **within 1 h**, presuming a genitourinary source unless clearly otherwise.",
+          "Chorioamnionitis: **ampicillin plus gentamicin, adding clindamycin for CS**.",
+          "Avoid **tetracyclines, streptomycin and tigecycline**, and no folate antagonists in the first trimester.",
+          "**CS, induction, PROM and obesity** are all risk factors for maternal sepsis, so she is at high risk."
+        ]
+      },
+      {
+        "h": "2. Fetal clues",
+        "points": [
+          "**Fetal tachycardia or an abnormal CTG** can be a presenting sign of maternal sepsis.",
+          "The **CTG reflects placental perfusion**, so it is a resuscitation target.",
+          "**Lactate rises in labour**, so interpret it with caution.",
+          "Preterm labour and contractions can also be the presenting feature."
+        ]
+      },
+      {
+        "h": "3. Anaesthetic choice",
+        "points": [
+          "For neuraxial, she must be **euvolaemic**, with clotting and platelets checked.",
+          "**Epidural abscess is rare (0–13 per million)**; give antibiotics first.",
+          "**Neuraxial may be better than GA in obesity or a difficult airway**, as here.",
+          "For GA, **titrate induction and use ketamine or etomidate**; expect **rapid desaturation and prolonged drug effects**."
+        ]
+      }
+    ],
+    "followup": "Why is SIRS a poor screening tool in obstetric patients despite its high sensitivity?"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "Your clinical director asks you to set up quality measurement for the obstetric anaesthesia service. Several women have complained about long waits for epidurals, and there is no current data collection.",
+    "questions": [
+      "Why is measuring quality in obstetric anaesthesia important now?",
+      "Define a measure, a metric and the different types of indicator.",
+      "How would you structure your metrics using a recognised framework?",
+      "Which published standards could you use?"
+    ],
+    "answer": [
+      {"h": "1. Why now", "points": [
+        "Independent UK **maternity enquiries** and WHO have made it a priority.",
+        "**UK maternal mortality is not improving** and is rising in the USA, with **ethnic disparities in care**.",
+        "There is **no routine national obstetric anaesthesia dataset**; 'we can only improve what we can measure'."
+      ]},
+      {"h": "2. Terminology", "points": [
+        "A **measure** is a number at a point in time; a **metric** is a relationship between measures, such as a percentage.",
+        "A **clinical indicator** becomes a **quality indicator** when compared with a standard, and a **performance indicator** when compared with a target."
+      ]},
+      {"h": "3. Frameworks", "points": [
+        "**Donabedian triad**: **structure** (theatres, staff, equipment), **process** (epidural request-to-start time, analgesia prescribed) and **outcome** (intraoperative pain, satisfaction).",
+        "Quality domains: **safety** (high spinal), **effectiveness** (pain during CS), **patient-centredness**, equity, efficiency and **timeliness** (epidural response).",
+        "Cover the **whole perinatal journey**, not just labour."
+      ]},
+      {"h": "4. Published standards", "points": [
+        "**RCoA Raising the Standards** (90 obstetric metrics) and GPAS; ASA quality metrics; SOAP Centre of Excellence; PROSPECT.",
+        "Epidural response **<30 min (always <1 h)**; epidural adequate at 45 min **>88%**; resite **<15%**.",
+        "**Accidental dural puncture <1%**; satisfaction **>98%**."
+      ]}
+    ],
+    "followup": "Is a project comparing your epidural response times with the RCoA standard an audit, a service evaluation or research, and why does that matter?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You have collected 3 months of data on epidural response times and found that 30% of requests wait more than 30 min. You want to understand the causes and improve the service.",
+    "questions": [
+      "How would you sample and collect the data?",
+      "How would you present the data?",
+      "Which tools would help you understand the problem?",
+      "How would you implement and sustain change?"
+    ],
+    "answer": [
+      {"h": "1. Data and sampling", "points": [
+        "**Useful beats perfect**: collect the minimum and **use routine data where possible**; the goal is better care, not better data.",
+        "A **random sample of 50–100** is often enough: simple, systematic (every nth) or **stratified (e.g. by ethnicity)** to detect inequity.",
+        "**Rapid-cycle small samples** suit PDSA; non-random samples are purposive or convenience."
+      ]},
+      {"h": "2. Presenting data", "points": [
+        "A **run chart with a median** shows special-cause variation over time.",
+        "Histograms, bar charts and scatter diagrams; a **pie chart only for ≥3 categories**.",
+        "**Interpret in context**: staffing, equipment and case mix."
+      ]},
+      {"h": "3. Understanding the problem", "points": [
+        "**Five whys**, Socratic questioning, **process mapping** and the **fishbone diagram**.",
+        "**Pareto principle**: 80% of the effect comes from 20% of causes, so start with those."
+      ]},
+      {"h": "4. Implementing change", "points": [
+        "**Engage stakeholders** and explain the purpose to the team.",
+        "**PDSA cycles** (as used for ERAS after CS).",
+        "**Lean Six Sigma**: define, measure, analyse, improve, control.",
+        "**Re-audit** to confirm improvement."
+      ]}
+    ],
+    "followup": "How would you measure women's recovery after Caesarean section from their own perspective?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your unit wants to know how women themselves experience their recovery and care after birth, not just clinical outcomes.",
+    "questions": [
+      "What is the difference between PROMs and PREMs?",
+      "Describe the ObsQoR-10.",
+      "What types of project could use these data, and which need ethical approval?"
+    ],
+    "answer": [
+      {"h": "1. PROMs and PREMs", "points": [
+        "**PROMs** measure symptoms, function and health-related quality of life.",
+        "**PREMs** measure experience: **compassion, respect and being informed**."
+      ]},
+      {"h": "2. ObsQoR-10", "points": [
+        "Scores **pain, nausea, dizziness and shivering plus 6 recovery items**, each **0–10**.",
+        "**Validated after elective and emergency CS and vaginal birth**."
+      ]},
+      {"h": "3. Project types", "points": [
+        "**Service evaluation**: no standard.",
+        "**Audit**: comparison with a standard.",
+        "**Research**: generates new knowledge and **needs ethics approval**.",
+        "**Register with the audit department**."
+      ]}
+    ],
+    "followup": "Give an example of a structure, a process and an outcome measure for the delivery suite anaesthetic service."
+  }
+]

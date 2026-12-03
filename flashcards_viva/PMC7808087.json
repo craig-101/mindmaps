@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old primigravida at 39 weeks is in established labour and requesting analgesia. She is on therapeutic anticoagulation for a recent DVT, so neuraxial analgesia is contraindicated. The midwife asks whether she can have remifentanil PCA.",
+    "questions": [
+      "When is remifentanil PCA indicated in labour?",
+      "Describe the pharmacology of remifentanil that makes it suitable.",
+      "How would you prescribe it, and what monitoring and staffing are required?",
+      "How effective is it compared with epidural and other systemic opioids?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "Neuraxial analgesia is the **gold standard**, so remifentanil is used when it is unavailable or unsuitable.",
+        "Indications include **coagulopathy or anticoagulants**, local infection at the site and uncorrected hypovolaemia.",
+        "It is also offered when the **woman declines neuraxial** analgesia.",
+        "Its use in labour is **off-label**, which should be explained to her."
+      ]},
+      {"h": "2. Pharmacology", "points": [
+        "It is an **ultrashort-acting opioid with onset in about 1 min**, so a bolus can be timed to a contraction.",
+        "It is **broken down by plasma and tissue esterases**, giving a **context-sensitive half-time of about 3 min** that does not accumulate.",
+        "It **crosses the placenta** (umbilical vein to maternal artery ratio 0.88).",
+        "However, it is **cleared rapidly by the fetus** (umbilical artery to umbilical vein ratio 0.29), which limits neonatal effects."
+      ]},
+      {"h": "3. Prescription and safety", "points": [
+        "**Boluses of 10–50 µg, typically 40 µg, with a 2 min lockout**; a background infusion is rarely used.",
+        "PCA gives **better pain scores than an infusion** (0.05 µg/kg/min).",
+        "**Mandatory 1:1 midwife or nurse in the room** and continuous pulse oximetry, keeping SpO₂ >94–95%.",
+        "**Capnography detects apnoea before desaturation**; supplementary oxygen may mask rather than prevent apnoea.",
+        "The unit needs **oxygen, naloxone and a neonatal trolley**, an available paediatrician and staff trained to manage apnoea."
+      ]},
+      {"h": "4. Effectiveness", "points": [
+        "It is the **most effective non-neuraxial labour analgesic**, but **epidural is better**: VAS 1.9 cm lower at 1 h and 3 cm lower at 2 h.",
+        "13% of women on remifentanil converted to epidural; delivery modes and nausea, vomiting and pruritus were similar.",
+        "It is **better than pethidine in the first hour** with less epidural crossover (RESPITE: 19% vs 41% requested epidural) and more spontaneous vaginal births.",
+        "It is better than fentanyl and N₂O but causes **more sedation**."
+      ]}
+    ],
+    "followup": "Why might supplementary oxygen give false reassurance in a woman using remifentanil PCA?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your unit is introducing remifentanil PCA for labour. The head of midwifery asks you to brief the team on its risks to mother and baby and how satisfied women are with it.",
+    "questions": [
+      "What is the main maternal hazard and how common is it?",
+      "What are the effects on the neonate?",
+      "How satisfied are women with remifentanil PCA?",
+      "What should be in place before a unit offers it?"
+    ],
+    "answer": [
+      {"h": "1. Respiratory depression", "points": [
+        "**Apnoea and SpO₂ <94% are more common** than with other techniques.",
+        "The RemiPCA SAFE Network recorded **26% hypoxaemia**, and reported rates vary widely from 5–93%.",
+        "There have been **cases of respiratory and cardiac arrest**.",
+        "Supplementary oxygen is used far more often (**46% vs 1% with pethidine**), and some advocate routine oxygen."
+      ]},
+      {"h": "2. Neonatal effects", "points": [
+        "**Apgar scores are similar** to epidural and pethidine.",
+        "There are **better neurobehavioural scores than pethidine**.",
+        "There are **fewer non-reassuring FHR traces** than with pethidine.",
+        "One study found **more neonatal resuscitation than with fentanyl**, so neonatal support must be ready."
+      ]},
+      {"h": "3. Satisfaction", "points": [
+        "The RemiPCA SAFE Network has **more than 10,000 uses**, with **82% satisfied or very satisfied**.",
+        "The **benefit is greatest early in labour**, consistent with its efficacy falling behind epidural after 1 h.",
+        "An early pilot was **stopped because of side-effects**, a reminder that safety systems matter."
+      ]},
+      {"h": "4. Unit readiness", "points": [
+        "Only offer it where **1:1 supervision can be guaranteed**, because monitoring does not replace a trained person.",
+        "**Continuous pulse oximetry**, with capnography where available.",
+        "Oxygen, **naloxone and neonatal resuscitation** ready, with a paediatrician available.",
+        "Train staff to manage apnoea and **collect national adverse event data**."
+      ]}
+    ],
+    "followup": "Why are background infusions of remifentanil generally avoided?"
+  }
+]

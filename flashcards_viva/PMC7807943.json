@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the delivery suite where a 34-year-old woman at 36 weeks' gestation, BMI 42, has collapsed and is pulseless shortly after a spinal for Caesarean section. A midwife has started chest compressions on the bed. An oxytocin infusion is running.",
+    "questions": [
+      "How will you modify basic and advanced life support for pregnancy?",
+      "How will you manage her airway and breathing?",
+      "When and where should resuscitative hysterotomy be performed, and why does it help?",
+      "Which causes would you consider and how would you treat them?"
+    ],
+    "answer": [
+      {"h": "1. Modified ALS", "points": [
+        "Compress **≥5 cm deep at 100/min** on a firm surface (a backboard on the mattress), hands on the lower sternum.",
+        "**Manual left uterine displacement** is needed from 20 weeks and is preferred to tilt: pull up and left from her left side, or push up and left from the right.",
+        "Site **large-bore access above the diaphragm** (IO in the humerus), because IVC compression impairs return from below.",
+        "Use **standard ALS drugs** (none contraindicated) and normal defibrillation energies; don't delay for fetal monitors.",
+        "**Stop oxytocin, neuraxial infusions and magnesium** at once."
+      ]},
+      {"h": "2. Airway and breathing", "points": [
+        "Desaturation is rapid due to **reduced FRC and increased O₂ use**.",
+        "Airway oedema means **smaller tubes**; use a **videolaryngoscope first** and confirm with capnography.",
+        "Ventilate with **100% O₂, 500–700 ml at 10 breaths/min**."
+      ]},
+      {"h": "3. Resuscitative hysterotomy", "points": [
+        "Within 5 min, maternal survival is **61% vs 35%** and neonatal survival **96% vs 70%**.",
+        "Perform it **at the site of arrest**: maternal survival 72% vs 36%. Have a scalpel immediately available.",
+        "It **relieves vena caval compression**, improves lung mechanics and reduces oxygen consumption.",
+        "It also gives the **best chance for the fetus**."
+      ]},
+      {"h": "4. Causes", "points": [
+        "Anaesthesia causes **~25% of UK arrests** (airway, high/total spinal), and obesity is common; survival is better with anaesthetic causes.",
+        "**High block**: aggressive vasopressors and airway control.",
+        "**LAST**: lipid emulsion; consider ECMO. **Magnesium toxicity**: calcium chloride 10 ml 10%.",
+        "**Bleeding**: uterotonics, fibrinogen, TXA 1 g and surgery."
+      ]}
+    ],
+    "followup": "How would you decide the gestation is at least 20 weeks if her dates were unknown?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman at 32 weeks' gestation collapses on the antenatal ward with sudden breathlessness and then loses cardiac output. She had been immobile with hyperemesis. Your team includes two anaesthetists, an obstetrician and midwives.",
+    "questions": [
+      "What is the epidemiology of maternal cardiac arrest?",
+      "How would you treat suspected pulmonary embolism or amniotic fluid embolism during the arrest?",
+      "How should the team be organised, and what role does imaging play?",
+      "What is the role of ECMO and what happens after ROSC?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "Maternal arrest occurs in **1 in 12 000–36 000 pregnancies**.",
+        "UK maternal mortality is **9/100 000** (USA 14), and UK survival after BLS is 58%.",
+        "Mortality is **about 3× higher in black women**.",
+        "Survival is lower with haemorrhage, VTE, sepsis, AFE and dissection than with anaesthetic causes."
+      ]},
+      {"h": "2. PE and AFE", "points": [
+        "**PE**: heparin, with **thrombolysis in arrest**.",
+        "**AFE**: CPR, ECMO, TOE, and **prepare for coagulopathy**.",
+        "The 'A-OK' regimen (atropine, ondansetron, ketorolac) is **unproven**.",
+        "Call **interventional radiology or cardiac surgery** early."
+      ]},
+      {"h": "3. Team and imaging", "points": [
+        "The **leader stays in an oversight role** rather than doing tasks.",
+        "Use **closed-loop communication**.",
+        "Regular **in-situ drills cut the time to CPR and delivery**.",
+        "**TOE** can find the cause and confirm the compression site."
+      ]},
+      {"h": "4. ECMO and after ROSC", "points": [
+        "**ECPR** is for cardiopulmonary causes such as PE or AFE.",
+        "Use **caution in massive haemorrhage or DIC**.",
+        "High-risk patients should be **delivered at ECMO centres**.",
+        "After ROSC: **close the hysterotomy, secure haemostasis**, and transfer to ICU."
+      ]}
+    ],
+    "followup": "Why is manual displacement preferred to tilting the patient during CPR?"
+  }
+]

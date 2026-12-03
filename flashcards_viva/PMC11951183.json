@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 37-year-old woman, para 3, with three previous Caesarean sections and an anterior placenta praevia, is found on ultrasound and MRI at 30 weeks to have placenta increta. She is referred to the regional placenta accreta spectrum (PAS) centre.",
+    "questions": [
+      "What is PAS, how is it graded, and what are her risk factors?",
+      "Why is haemorrhage so hard to control, with reference to the uterine blood supply?",
+      "How should her delivery be planned?",
+      "What interventional radiology options exist, and what is the evidence?"
+    ],
+    "answer": [
+      {"h": "1. PAS and risk factors", "points": [
+        "PAS is **abnormal placentation**. FIGO grades: **1 accreta** (villi adhere to myometrium), **2 increta** (invade myometrium), **3 percreta** (a serosa, b bladder, c other pelvic organs).",
+        "Her risks: **previous CS, with risk rising steeply when combined with praevia**, plus **age ≥35 and parity ≥2**.",
+        "Others: curettage, IVF and previous uterine artery embolisation; UK incidence **1.7/10 000** and rising with the global CS rate.",
+        "PAS is the **leading cause of peripartum hysterectomy**."
+      ]},
+      {"h": "2. Blood supply", "points": [
+        "Term uterine flow is **up to 700 ml/min (10% of cardiac output)** with **no autoregulation**.",
+        "The uterine and vaginal arteries arise from the **anterior internal iliac**.",
+        "The **ovarian arteries** (from the aorta) carry ~35% of flow and are the source of ~12% of PAS bleeds.",
+        "**Extensive collaterals** (lumbar, median sacral, IMA, iliolumbar, external iliac) mean the **uterine artery alone is not enough** to target."
+      ]},
+      {"h": "3. Planning", "points": [
+        "**Antenatal diagnosis by ultrasound ± MRI** and referral to a **specialist PAS MDT centre**.",
+        "Deliver at **34–36 weeks**, with an **MDT meeting ≥1 week before**.",
+        "**Declare major obstetric haemorrhage early**."
+      ]},
+      {"h": "4. Options and evidence", "points": [
+        "Options: **internal iliac balloons (PBOIIA), aortic balloon (PBOAA/REBOA), multivessel embolisation** and surgical artery ligation.",
+        "Evidence is **mostly small, retrospective and single-centre**.",
+        "A meta-analysis found **PBOAA had the lowest blood loss, complications and radiation**; embolisation reduces blood loss and hysterectomy.",
+        "**Artery ligation** is an emerging alternative (uterine better than internal iliac)."
+      ]}
+    ],
+    "followup": "What are the risks of internal iliac balloon occlusion, and why may it fail to control bleeding?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 35-year-old woman with moderate–severe placenta percreta is scheduled for Caesarean hysterectomy in a hybrid theatre with prophylactic aortic balloon occlusion (PBOAA). You are the lead anaesthetist.",
+    "questions": [
+      "How would you anaesthetise her?",
+      "What are the key points about the aortic balloon?",
+      "How would this differ for a less severe case with internal iliac balloons?",
+      "What are the challenges of working in an IR suite or hybrid theatre?"
+    ],
+    "answer": [
+      {"h": "1. Anaesthesia for PBOAA", "points": [
+        "**CSE then GA**: video laryngoscopy, **sevoflurane with BIS**.",
+        "**Arterial line, CVC and MAC catheter**.",
+        "A **time-out for each stage** and **ROTEM**-guided resuscitation.",
+        "**Rectus sheath catheters** for analgesia and **level 2–3 care** afterwards."
+      ]},
+      {"h": "2. Aortic balloon", "points": [
+        "Placed in **zone 3** (lowest renal artery to bifurcation), with depth taken from MRI.",
+        "It gives a **dry field** because it **captures the collaterals**.",
+        "Inflate for **up to 60 min**; **deflate slowly** with fluids and pressors ready, to prepare for **reperfusion**.",
+        "Risks: **limb emboli, visceral ischaemia, aortic injury and hypertension**."
+      ]},
+      {"h": "3. Internal iliac balloons", "points": [
+        "**Awake CSE to T4** (hyperbaric bupivacaine + opioid); **2 × 16G and an arterial line**; TXA 1 g, cell salvage and rapid infuser.",
+        "**Phenylephrine infusion**, warming and left uterine displacement; **uterotonics are usually avoided**.",
+        "Balloons are **inflated after cord clamping** (5 min on, 10 s off), with Gelfoam embolisation at the end.",
+        "**Epidural analgesia for 24 h** and **level 2 care**."
+      ]},
+      {"h": "4. IR suite and hybrid theatre", "points": [
+        "A **remote site**: plan staff, Resuscitaire, drugs and blood.",
+        "A **large team in a small space**: define roles and positions and **brief everyone before starting**.",
+        "**Radiation**: lead gowns and essential staff only.",
+        "A **team leader with situational awareness**."
+      ]}
+    ],
+    "followup": "What are the advantages and rare complications of multivessel embolisation?"
+  }
+]

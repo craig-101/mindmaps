@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman at 38 weeks' gestation needs a category 1 Caesarean section under general anaesthesia because her spinal has failed. She has had heartburn throughout pregnancy. Her Hb is 118 g/L and platelets are 145 × 10⁹/L; her clotting screen is normal.",
+    "questions": [
+      "What respiratory and airway changes of pregnancy affect your induction?",
+      "Why is she at increased risk of aspiration and how will you reduce it?",
+      "How do the cardiovascular changes of pregnancy influence your management?",
+      "Interpret her blood results in the context of pregnancy."
+    ],
+    "answer": [
+      {"h": "1. Airway and breathing", "points": [
+        "**Mucosal oedema and engorgement** mean a smaller tube is needed and instrumentation may cause bleeding; breasts also hinder laryngoscopy.",
+        "**Failed intubation is 7× more common** than in the non-pregnant population.",
+        "FRC falls by 20% and airway closure occurs in 50% when supine, while **O₂ consumption rises by 60%**, so desaturation is rapid.",
+        "Preoxygenate for **3–5 min**; current guidance (OAA/DAS 2015) supports high-flow nasal oxygen and videolaryngoscopy first-line.",
+        "Progesterone increases minute ventilation, so her normal PaCO₂ is about **4.1 kPa**."
+      ]},
+      {"h": "2. Aspiration risk", "points": [
+        "Reflux affects **80% at term** because of reduced lower oesophageal sphincter tone.",
+        "Gastric emptying is normal until labour, but **opioids delay emptying**.",
+        "Prophylaxis: an **H₂ antagonist, sodium citrate and rapid sequence induction**.",
+        "GI function returns to normal **24–48 h postpartum**."
+      ]},
+      {"h": "3. Cardiovascular", "points": [
+        "SVR falls by 20% while HR and stroke volume each rise by 25%, giving a **cardiac output 50% higher by term**.",
+        "**Aortocaval compression** after 20 weeks (consider from 12) reduces venous return and uterine blood flow; it is unmasked by GA and neuraxial block.",
+        "Use **left tilt or a wedge under the right hip**.",
+        "**Signs of hypovolaemia may be masked**, so blood loss can be underestimated."
+      ]},
+      {"h": "4. Blood results", "points": [
+        "Plasma volume rises 45% but red cell mass only 20%, so Hb falls from about 150 to **120 g/L by dilution**; 118 g/L is close to expected.",
+        "**Platelets fall in pregnancy but function is normal.**",
+        "Pregnancy is **hypercoagulable** (raised fibrinogen and factors except XI and XIII), so a **normal clotting screen hides hypercoagulability**; TEG is useful.",
+        "Plasma cholinesterase falls by 25%, but suxamethonium is dosed by current weight and its effect is **barely prolonged**."
+      ]}
+    ],
+    "followup": "Why does airway closure within tidal breathing matter more in the supine pregnant woman?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old woman at 34 weeks' gestation is reviewed in a pre-assessment clinic. Her arterial blood gas on air shows pH 7.44, PaCO₂ 4.1 kPa and HCO₃⁻ 20 mmol/L. Her urea and creatinine are lower than the laboratory reference range, ALP is raised and urine dipstick shows glycosuria.",
+    "questions": [
+      "Explain her acid–base results.",
+      "How does pregnancy change oxygen carriage?",
+      "Explain her renal and hepatic results.",
+      "What endocrine changes occur, and what are the implications for the neonate?"
+    ],
+    "answer": [
+      {"h": "1. Acid–base", "points": [
+        "This is a **compensated respiratory alkalosis**, normal in pregnancy.",
+        "**Progesterone increases minute ventilation**, lowering PaCO₂ to about 4.1 kPa.",
+        "Renal compensation lowers HCO₃⁻ into the range **18–26 mmol/L**.",
+        "In labour, pain causes further hyperventilation and a **left shift**, and lactic acidosis can develop."
+      ]},
+      {"h": "2. Oxygen carriage", "points": [
+        "2,3-DPG rises by **30%**.",
+        "The oxyhaemoglobin dissociation curve shifts to the right, with **P50 rising from 3.5 to 4 kPa**.",
+        "Maternal **O₂ consumption rises by 60%** and FRC falls by 20%, so desaturation is rapid."
+      ]},
+      {"h": "3. Renal and hepatic", "points": [
+        "**Renal plasma flow and GFR increase**, so urea, creatinine and urate are lower than non-pregnant values; a 'normal' laboratory value may therefore be abnormal for pregnancy.",
+        "**Glycosuria occurs in 40%** of pregnancies.",
+        "Ureteric dilatation predisposes to **urinary tract infection**.",
+        "**ALP rises 3-fold** because of placental production; spider naevi and palmar erythema are normal findings. Gallstones are more common because of a reduced CCK response."
+      ]},
+      {"h": "4. Endocrine", "points": [
+        "Human placental lactogen causes **insulin resistance** and an **exaggerated glucose rise**.",
+        "**Insulin does not cross the placenta.**",
+        "**Maternal hyperglycaemia leads to neonatal hypoglycaemia** after delivery."
+      ]}
+    ],
+    "followup": "When do blood volume and gastrointestinal function return to normal after delivery?"
+  }
+]

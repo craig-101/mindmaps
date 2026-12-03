@@ -1,0 +1,97 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman at 26 weeks with influenza pneumonia has severe ARDS. She is ventilated on ICU with a PaO₂ of 7.5 kPa on FiO₂ 1.0 despite prone positioning. The intensivist asks whether she is a candidate for ECMO.",
+    "questions": [
+      "What are the indications for peripartum ECMO and is she a candidate?",
+      "How does pregnancy physiology affect ECMO management?",
+      "What are your respiratory targets on ECMO?",
+      "Would delivering the baby help her?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**VV ECMO** for ARDS, pneumonia, aspiration, asthma and pulmonary haemorrhage, so she is a VV candidate.",
+        "**VA ECMO** for peripartum or septic cardiomyopathy, PE, AFE, PAH and heart failure; **ECPR** for arrest without sustained ROSC.",
+        "**EOLIA criteria excluded pregnancy**, so use more liberal criteria: almost no pregnant patient is excluded, so **call early**."
+      ]},
+      {"h": "2. Cardiovascular physiology", "points": [
+        "**CO rises up to 50% by 12 weeks and 150% after delivery**, so she may need **higher flows and bigger cannulae**.",
+        "**SVR falls about 30%**.",
+        "**Aortocaval compression after 20 weeks**: 15–30° left tilt aids cannulation and flow.",
+        "The highest-risk hours are **after delivery** (autotransfusion)."
+      ]},
+      {"h": "3. Respiratory targets", "points": [
+        "Normal pregnant values: **PaCO₂ 3.8–4.2 kPa, PaO₂ 13.3–14 kPa**; reduced FRC and raised VO₂ mean poor tolerance of hypoxia.",
+        "**Keep PaO₂ ≥9.3–9.5 kPa for the fetus**.",
+        "**PaCO₂ 4.0–4.3 kPa via the sweep gas**, avoiding a >50% fall in the first 24 h."
+      ]},
+      {"h": "4. Delivery", "points": [
+        "**<28 weeks, termination doesn't help the mother**; at 28–32 weeks delivery may improve PaO₂ but not ventilation duration.",
+        "**Aim to continue to 30–32 weeks**; at ≥32 weeks a controlled delivery is reasonable.",
+        "Keep a **delivery kit at the bedside** with a clear plan."
+      ]}
+    ],
+    "followup": "How would you monitor the fetus on ECMO, and what would you change if the fetal heart rate was abnormal?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman at 33 weeks on VA-ECMO for peripartum cardiomyopathy is on an unfractionated heparin infusion. The MDT decides she should be delivered.",
+    "questions": [
+      "How is anticoagulation managed on peripartum ECMO?",
+      "What mode of delivery and anaesthetic would you choose?",
+      "How do ECMO and pregnancy affect drug dosing and uterotonic choice?",
+      "What blood products would you have available?"
+    ],
+    "answer": [
+      {"h": "1. Anticoagulation", "points": [
+        "Pregnancy is **hypercoagulable**, with gestational thrombocytopenia.",
+        "**UFH is first line because it does not cross the placenta**; monitor with standard aPTT or anti-Xa.",
+        "The circuit **can run without anticoagulation if flow >3 l/min**.",
+        "**Reduce or stop around delivery**; heparin-coated circuits and a **backup circuit ready**."
+      ]},
+      {"h": "2. Mode and anaesthesia", "points": [
+        "**Obstetric indications decide mode**; CS bleeds more.",
+        "**Neuraxial is rarely possible** because of circuit coagulopathy and anticoagulation.",
+        "**GA CS is most common**: pre-correct volume, left tilt; **IV anaesthesia preferred** as volatiles are unreliable, with processed EEG.",
+        "For vaginal delivery, **pushing alters flows**, so assist the second stage."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Larger volume of distribution and circuit sequestration**: higher, slower doses.",
+        "**Oxytocin first**; ergot raises afterload; PGF2α causes bronchospasm.",
+        "**Tranexamic acid reduces bleeding deaths**."
+      ]},
+      {"h": "4. Blood", "points": [
+        "In theatre: **6 RBC, 4–6 FFP, cryoprecipitate and platelets**."
+      ]}
+    ],
+    "followup": "Why should the ECMO team be warned antenatally about certain women, and which conditions would prompt this?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 35-year-old woman at 37 weeks has a witnessed cardiac arrest on the labour ward following a suspected amniotic fluid embolism. CPR is in progress with no sustained return of circulation.",
+    "questions": [
+      "How does ECPR fit into maternal cardiac arrest?",
+      "What outcomes can be expected from peripartum ECLS?",
+      "What team and system structures are needed?"
+    ],
+    "answer": [
+      {"h": "1. ECPR", "points": [
+        "**CPR with manual uterine displacement**.",
+        "**Perimortem hysterotomy at 4 min**.",
+        "Aim for **full ECLS within 60 min**, so **alert the ECMO team early** in maternal codes."
+      ]},
+      {"h": "2. Outcomes", "points": [
+        "Survival: **respiratory 70–84%, cardiac 60–72%, ECPR 53–60%**, better than non-obstetric patients (58%, 46%, 30%).",
+        "**Fetal survival about 65–68%**; preterm birth 43–52%.",
+        "Bleeding 9–33%, neurological 5–15%, VTE 3–5%, but these are **not a contraindication**."
+      ]},
+      {"h": "3. Team and systems", "points": [
+        "MDT: ICU, maternal–fetal medicine, neonates, **obstetric and cardiac anaesthesia**, surgery, pharmacy.",
+        "**24-h ECMO specialists**.",
+        "Use levels of maternal care and **transfer early to ECMO centres**.",
+        "Cardiovascular disease is the **leading cause of maternal death** and peripartum ECMO use has risen sharply since H1N1 (2009)."
+      ]}
+    ],
+    "followup": "Why might a pregnant patient on ECMO need higher circuit flows than a non-pregnant adult?"
+  }
+]

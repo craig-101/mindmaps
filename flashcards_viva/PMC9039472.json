@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman, 2 days after a vaginal delivery with epidural analgesia, complains of a severe frontal-occipital headache. The anaesthetic record notes a difficult insertion with two attempts but no recognised dural puncture. She is breastfeeding.",
+    "questions": [
+      "How would you assess her?",
+      "What are the differential diagnoses of postpartum headache?",
+      "What features support post-dural puncture headache (PDPH)?",
+      "How would you manage her conservatively?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "History of **neuraxial technique, accidental dural puncture (ADP)** and risk factors.",
+        "**Full neurological and cranial nerve examination**.",
+        "**Red flags**: a change in nature, ↓GCS, seizures or focal signs → **urgent imaging and neurology**.",
+        "Consider other diagnoses before calling it PDPH."
+      ]},
+      {"h": "2. Differentials", "points": [
+        "**Primary**: migraine (aura, 4–72 h, missed prophylaxis) and tension headache ('tight band').",
+        "**Vascular**: SAH (thunderclap → CT within 6 h), subdural, intracerebral haemorrhage, **CVST**, stroke and dissection.",
+        "**PRES, RCVS** ('string of beads') and pituitary apoplexy (retro-orbital pain, visual field loss; give steroids for adrenal crisis).",
+        "**Pre-eclampsia** (may present postpartum), IIH, pneumocephalus, meningitis, sinusitis and drugs (nifedipine, caffeine withdrawal)."
+      ]},
+      {"h": "3. PDPH features", "points": [
+        "**ADP is unrecognised in up to a third**, so a difficult insertion is relevant.",
+        "Onset is typically **24–72 h** (IHS: within 5 days).",
+        "**A postural feature is no longer required** for diagnosis.",
+        "PDPH follows **75–85% of epidural-needle ADPs** but only **1–10%** after spinal needles (lower with pencil-point)."
+      ]},
+      {"h": "4. Conservative management", "points": [
+        "**Daily anaesthetic review**: MBRRACE deaths have involved poor follow-up.",
+        "**Short bed rest only**, considering VTE prophylaxis; oral fluids; paracetamol and NSAID; **opioids <72 h**.",
+        "**Caffeine ≤24 h, max 900 mg**, but **200 mg if breastfeeding**, as she is.",
+        "Sphenopalatine block was **no better than placebo** in an RCT; occipital nerve block, epidural saline and drugs such as triptans are unproven."
+      ]}
+    ],
+    "followup": "What complications of untreated PDPH are you trying to avoid?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 31-year-old woman has a PDPH after a recognised Tuohy (epidural) needle dural puncture 3 days ago. Conservative treatment has failed and she cannot care for her baby.",
+    "questions": [
+      "When would you offer an epidural blood patch (EBP), and how effective is it?",
+      "How would you perform it?",
+      "What would you do after the procedure?",
+      "Ten days later she represents with a different, persistent headache. What concerns you?"
+    ],
+    "answer": [
+      {"h": "1. Indication and efficacy", "points": [
+        "Offer EBP when the headache **affects daily life or baby care**.",
+        "EBP is the **most effective treatment**; conservative treatment often fails.",
+        "Relief is **50–80% after epidural-needle ADP**.",
+        "It works **better if performed >48 h after puncture**; she is at 3 days."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Take **written consent**.",
+        "Site it at the **same space or one below** the puncture.",
+        "Aim for **20 ml** of blood, but **stop if she develops back pain**."
+      ]},
+      {"h": "3. Afterwards", "points": [
+        "A **second EBP** if relief is partial and the diagnosis is sure.",
+        "Give **written discharge advice** and **inform the GP**.",
+        "Arrange follow-up."
+      ]},
+      {"h": "4. A changed headache", "points": [
+        "A changed headache after PDPH may be **CVST or subdural haematoma**, both recognised complications.",
+        "CVST may follow PDPH and is investigated with **MR venography**.",
+        "Refer to **other specialists** rather than repeat the patch."
+      ]}
+    ],
+    "followup": "What clinical features distinguish pneumocephalus from PDPH?"
+  }
+]

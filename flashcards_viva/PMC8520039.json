@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman at 38 weeks has been in labour for 16 h and received IV opioid analgesia. She now needs a category 3 Caesarean section, but her epidural has failed and GA is being considered. She says she last ate 6 h ago.",
+    "questions": [
+      "Why is fasting time an unreliable guide to aspiration risk in her?",
+      "How would you perform a gastric ultrasound scan in a pregnant woman?",
+      "Describe the ultrasound appearances of different gastric contents.",
+      "How would the findings alter your plan?"
+    ],
+    "answer": [
+      {"h": "1. Why scan", "points": [
+        "**Fasting time ignores delayed emptying**, and labour causes gastroparesis.",
+        "Pregnancy brings **LOS relaxation and raised intra-abdominal pressure**.",
+        "RSI and awake intubation carry their own risks, so the scan helps decide **GA vs sedation and the need for RSI**."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Use a **low-frequency curvilinear probe**.",
+        "**Never supine in the third trimester** (aortocaval compression): scan **45° semirecumbent, then right lateral semirecumbent**.",
+        "Sagittal epigastric scan **just right of midline**; the antrum lies **deep and inferior to the left lobe of the liver**, displaced cephalad and right.",
+        "The aorta landmark is less obvious; ask for a **breath-hold on inspiration** and straighten the legs."
+      ]},
+      {"h": "3. Appearances", "points": [
+        "**Empty**: collapsed 'bullseye' 2–3 cm.",
+        "**Clear fluid**: anechoic and distended; **effervescent fluid** shows punctate echoes.",
+        "**Solids**: heterogeneous, with a **'frosted glass'** appearance from air."
+      ]},
+      {"h": "4. Effect on plan", "points": [
+        "**Solids on scan: plan RSI regardless of fasting time**.",
+        "Perlas grade 0–1 is low risk; grades 2–3 are high risk."
+      ]}
+    ],
+    "followup": "Why is the right lateral semirecumbent view used for measurement?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You scan a 33-year-old woman at 37 weeks before an urgent procedure. In the 45° semirecumbent position the antrum appears to contain anechoic fluid, and fluid is also seen in the right lateral semirecumbent position.",
+    "questions": [
+      "Describe the Perlas grading system and grade this scan.",
+      "How can gastric volume be quantified?",
+      "What pregnancy-specific models exist?",
+      "How accurate is gastric ultrasound in pregnancy?"
+    ],
+    "answer": [
+      {"h": "1. Perlas grade", "points": [
+        "**Grade 0**: empty in both positions, low risk.",
+        "**Grade 1**: fluid only in right lateral, usually <100 ml.",
+        "**Grade 2**: fluid in both positions, usually >100 ml, **high risk**; this is her grade.",
+        "**Grade 3**: thick fluid or solids, high risk."
+      ]},
+      {"h": "2. Quantification", "points": [
+        "Measure **antral cross-sectional area in the right lateral semirecumbent** position, where fluid pools in the antrum.",
+        "Free-trace, or ellipse formula **D1 × D2 × π / 4**.",
+        "Baseline secretions are **<1.5 ml/kg**; **>1.5 ml/kg means increased aspiration risk**."
+      ]},
+      {"h": "3. Pregnancy models", "points": [
+        "**Arzola**: volume = 327.1 + 215.2 × log CSA (cm²).",
+        "**Roukhomovsky**: volume = 0.24 × CSA (mm²) − 54.9.",
+        "Validated in the **third trimester at 45° semirecumbent**; CSA correlates strongly with volume."
+      ]},
+      {"h": "4. Accuracy", "points": [
+        "Content correctly identified in **87.5%** when blinded.",
+        "About **100% before the third trimester** and about **88% after 36 weeks**, as the gravid uterus distorts the anatomy.",
+        "**Perlas grading is valid in pregnancy**."
+      ]}
+    ],
+    "followup": "What anatomical changes in late pregnancy make the antrum harder to find?"
+  }
+]

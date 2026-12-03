@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old primigravida at 40 weeks has had a labour epidural for 8 hours, needing three unscheduled top-ups for breakthrough pain over the last 2 hours. The CTG now shows a prolonged deceleration and the obstetrician declares a category 1 Caesarean section.",
+    "questions": [
+      "What are the national standards for this delivery and for conversion to GA?",
+      "What features in her history predict failure of the epidural top-up?",
+      "Would you top up the epidural or proceed to GA?",
+      "Where would you give the top-up, and how do you confirm the catheter's location?"
+    ],
+    "answer": [
+      {"h": "1. Standards", "points": [
+        "The RCoA standard is decision-to-delivery **≤30 min for category 1** and **≤75 min for category 2**.",
+        "Conversion to GA should be **<15% for category 1** and **<5% for categories 1–3**.",
+        "Reported failed conversion rates range from **0–21%**."
+      ]},
+      {"h": "2. Predictors of failure", "points": [
+        "**More unscheduled labour top-ups (OR 3.2)**: she has had three.",
+        "**More pain in the 2 h before CS**.",
+        "A **non-obstetric anaesthetist (OR 4.6)**.",
+        "The **urgency of the CS (OR 40.4)**, the strongest predictor."
+      ]},
+      {"h": "3. Top-up or GA?", "points": [
+        "An epidural top-up gives a **decision-to-delivery time comparable to GA** (mean 19 vs 17 min).",
+        "But a **poor labour epidural will not work for CS**, and hers has needed repeated top-ups.",
+        "**Be ready to induce GA**; if the top-up is attempted, never give more than half the dose without a bilateral block.",
+        "Ideally, poor epidurals are **spotted early and resited**, reassessing when labour progress or the CTG cause concern."
+      ]},
+      {"h": "4. Location and confirmation", "points": [
+        "**Delivery room**: faster decision-to-delivery. **Theatre**: better monitoring for high block or local anaesthetic toxicity (LAST).",
+        "A compromise is a **test dose in the delivery room, then transfer**, with the **anaesthetist staying with the patient**.",
+        "**Aspirate for blood or CSF** (sensitivity 98%) and **check the catheter has not migrated**.",
+        "**Treat every top-up as a test dose**: multicompartment, subdural or migrated catheters are risks; adrenaline 10–15 µg raises HR by 10 bpm within 1 min if intravascular.",
+        "Give **¼–⅓ of the dose, then check every 3–5 min**."
+      ]}
+    ],
+    "followup": "Why is the GA after a failed neuraxial block associated with the most critical incidents?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 34-year-old woman with a well-functioning labour epidural needs a category 2 Caesarean section for failure to progress. You are preparing to extend the block in theatre.",
+    "questions": [
+      "Which local anaesthetic solution would you choose, and why?",
+      "What are the pros and cons of adding sodium bicarbonate?",
+      "How would you test the block before surgery?",
+      "The block is inadequate at T8 after the full dose. What are your options?"
+    ],
+    "answer": [
+      {"h": "1. Drug choice", "points": [
+        "**Lidocaine 2% with adrenaline 5 µg/ml** has the **fastest onset**.",
+        "Adding **fentanyl 50–75 µg** speeds onset by **>2 min**.",
+        "**Ropivacaine 0.75%** needs the **least intraoperative supplementation**.",
+        "**Bupivacaine or levobupivacaine 0.5%** is the least effective option."
+      ]},
+      {"h": "2. Bicarbonate", "points": [
+        "Alkalinising lidocaine speeds onset by about **4.5 min**: **2 ml 8.4% to 20 ml lidocaine**.",
+        "It **precipitates with bupivacaine and ropivacaine**, so it is only used with lidocaine.",
+        "Drawbacks are **extra mixing time and the risk of drug error**."
+      ]},
+      {"h": "3. Testing the block", "points": [
+        "**Loss of light touch to T5** is the most reliable predictor of a pain-free section (sensitivity 98%, specificity 53%).",
+        "**Cold to T4** is only **12% sensitive**.",
+        "Levels differ by modality (**cold > pinprick > touch**), and the relationship varies between individuals.",
+        "Check **sacral (S1)** cover; use lack of awareness, not just absent cold; assess motor block with **Bromage or straight leg raise**."
+      ]},
+      {"h": "4. Failed top-up", "points": [
+        "There is **no agreed best management** of a failed top-up.",
+        "**Withdraw the catheter and redose**: works in **>80%**.",
+        "A **spinal** risks a **high block** and CSF may be hard to obtain: sit her up, **reduce the dose by ~20%** and delay lying supine.",
+        "A **CSE** allows a **lower intrathecal dose** to be extended.",
+        "GA remains the fallback, with risks of **awareness, aspiration and failed intubation**."
+      ]}
+    ],
+    "followup": "What would you cover when you follow her up after delivery?"
+  }
+]

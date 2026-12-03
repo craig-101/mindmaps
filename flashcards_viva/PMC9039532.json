@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman, BMI 38 with obstructive sleep apnoea, is booked for an elective Caesarean section at 39 weeks under spinal anaesthesia. She is anxious about pain afterwards and plans to breastfeed.",
+    "questions": [
+      "Why does good analgesia after Caesarean section matter?",
+      "Which intrathecal opioid and dose would you choose, and why?",
+      "How will you monitor for respiratory depression?",
+      "What is your postoperative analgesic plan, considering breastfeeding?"
+    ],
+    "answer": [
+      {"h": "1. Importance", "points": [
+        "Pain **impairs bonding and breastfeeding** and may contribute to **postnatal depression**.",
+        "Pain has **visceral and somatic** components, so a multimodal opioid-sparing approach is used.",
+        "Measure it with tools such as **BPI-SF and ObsQoR-10**."
+      ]},
+      {"h": "2. Neuraxial opioid", "points": [
+        "Neuraxial anaesthesia with opioid is the **gold standard**.",
+        "**Diamorphine**: 34% reaches the dorsal horn; dose 300 µg IT.",
+        "**Morphine** is hydrophilic with cephalad spread; 50–150 µg IT with fentanyl 15 µg; **100 µg is a reasonable default**.",
+        "**Low-dose ITM gives similar analgesia with less PONV**; higher doses cause more pruritus.",
+        "Fentanyl alone is limited because only **8% reaches the receptors**."
+      ]},
+      {"h": "3. Respiratory depression", "points": [
+        "Incidence is about **1.1–1.6 per 10 000** at contemporary doses.",
+        "**She is high risk** (OSA); other risk factors are pre-eclampsia, MgSO₄, chronic opioids and GA.",
+        "High risk: **RR and sedation hourly for 12 h, then 2-hourly to 24 h**; standard is 2-hourly for 12 h."
+      ]},
+      {"h": "4. Postoperative plan", "points": [
+        "**IV paracetamol 1 g plus an NSAID intraoperatively**, then paracetamol 1 g 6–8-hourly and ibuprofen 400–600 mg 6-hourly; regular dosing is synergistic and better than on demand.",
+        "Breakthrough: **oral morphine 10–20 mg 4-hourly** or dihydrocodeine 30 mg 6-hourly.",
+        "Prescribe an **antiemetic, antipruritic and laxative**.",
+        "**Avoid codeine** in breastfeeding because of ultra-rapid metabolisers; UK practice allows dihydrocodeine or tramadol with infant monitoring."
+      ]}
+    ],
+    "followup": "Is there any intrathecal adjunct you would add routinely to improve analgesia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old woman has a category 1 Caesarean section under general anaesthesia for fetal bradycardia. No neuraxial opioid has been given. In recovery she is in severe pain despite IV morphine.",
+    "questions": [
+      "How common is GA for Caesarean section and how does it affect pain?",
+      "What is the role of the TAP block, and how would you perform it?",
+      "How does the quadratus lumborum block compare, and what other options are there?",
+      "When would plane blocks not add benefit?"
+    ],
+    "answer": [
+      {"h": "1. GA and pain", "points": [
+        "GA is used for about **8% of UK Caesarean sections**.",
+        "It is associated with **worse postoperative pain**.",
+        "After GA, use **PCA plus a wound or plane block**."
+      ]},
+      {"h": "2. TAP block", "points": [
+        "The **posterior approach is better than lateral**.",
+        "It helps only **without long-acting IT opioid**, which fits her situation, and can rescue breakthrough pain.",
+        "**20 ml of 0.25% bupivacaine per side** is enough.",
+        "Large bilateral volumes risk **local anaesthetic systemic toxicity**."
+      ]},
+      {"h": "3. QLB and others", "points": [
+        "QLB **reduces 48 h opioid use** when ITM has not been given.",
+        "In network meta-analysis **QLB ≈ TAP**.",
+        "Wound infiltration or catheters are **comparable to TAP** and useful in low-resource settings.",
+        "ESP, rectus sheath and ilioinguinal/iliohypogastric blocks have **limited evidence**."
+      ]},
+      {"h": "4. When blocks add little", "points": [
+        "Plane blocks give **no added benefit when IT opioid** has been given.",
+        "Therefore **reserve TAP/QLB for GA or rescue**.",
+        "Wound techniques are superior to placebo only **without ITM**."
+      ]}
+    ],
+    "followup": "What neuraxial opioid doses would you use if surgery were done via a labour epidural catheter?"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old para 3 has a vaginal delivery after a long induced labour. Twenty minutes later she has a boggy uterus and ongoing bleeding; quantitative blood loss is 1800 ml. HR 125 bpm, BP 85/50 mmHg. She weighs 52 kg and has an epidural in situ.",
+    "questions": [
+      "How do you define and classify this haemorrhage, and what is the likely cause?",
+      "What are your immediate resuscitation steps?",
+      "Which uterotonics would you use and what are their cautions?",
+      "How will you guide blood product replacement, including fibrinogen and tranexamic acid?",
+      "Bleeding continues despite drugs. What are the mechanical and surgical options, and how will you anaesthetise her?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition and cause",
+        "points": [
+          "This is a **primary PPH** (within 24 h); the RCOG classes **1000–2000 ml as moderate major PPH** and >2000 ml as severe.",
+          "**Atony causes about 80% of primary PPH**, consistent with a boggy uterus; other causes are trauma, retained or invasive placenta and coagulopathy.",
+          "**Visual estimates underestimate loss**, so quantitative measurement (as in OBS Cymru) is used.",
+          "**Smaller women decompensate sooner**, and an initial Hb may be falsely normal because of the expanded blood volume."
+        ]
+      },
+      {
+        "h": "2. Resuscitation",
+        "points": [
+          "**Call for help and activate the massive transfusion protocol**, with a senior clinician leading.",
+          "Give **100% oxygen**, site two wide-bore cannulae and give warmed fluid with active warming.",
+          "Send bloods, **crossmatch 4 units** and use TEG/ROTEM to guide products.",
+          "Insert an **arterial line**; 4 units of O-negative blood are always available."
+        ]
+      },
+      {
+        "h": "3. Uterotonics",
+        "points": [
+          "**Oxytocin is first line**, max 5 IU IV bolus in the UK, **given slowly** because it causes hypotension and tachycardia in a hypovolaemic woman; it is also antidiuretic, causing hyponatraemia.",
+          "**Carboprost 250 µg IM**, up to 8 doses; never IV and avoid in asthma.",
+          "**Ergometrine 200–500 µg**, but not if she is hypertensive.",
+          "**Misoprostol 400–600 µg** or carbetocin 100 µg slow IV are alternatives."
+        ]
+      },
+      {
+        "h": "4. Blood products",
+        "points": [
+          "**Transfuse on clinical grounds**, not waiting for Hb.",
+          "**Keep fibrinogen ≥2 g/L**: baseline at term is 4–6 g/L, so a low value signals major consumption; cryoprecipitate contains ~15 g/L vs FFP 2 g/L, and fibrinogen concentrate is small-volume but costly.",
+          "Give **TXA 1 g over 10 min, repeated at 30 min** if needed; WOMAN showed 20% fewer bleeding deaths when given within 3 h.",
+          "Give **platelets if <75 × 10⁹/L**; FFP early in abruption or AFE; cell salvage is acceptable with a leucocyte filter.",
+          "Deaths follow **inadequate volume and uncorrected coagulopathy**."
+        ]
+      },
+      {
+        "h": "5. Mechanical, surgical and anaesthesia",
+        "points": [
+          "**Bimanual compression**, then **balloon tamponade (Bakri), about 97% effective**.",
+          "Compression sutures, uterine artery ligation and **interventional radiology** (balloon occlusion, embolisation, REBOA); **hysterectomy is a last resort**.",
+          "Use **GA if she is unstable, has a low GCS or is coagulopathic**; otherwise her epidural may allow procedures without GA.",
+          "Use a **cardiostable induction such as ketamine**, invasive monitoring and HDU/ICU care afterwards, keeping the baby with her if possible."
+        ]
+      }
+    ],
+    "followup": "What oxytocin regimens would you use at elective and at intrapartum Caesarean section?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 29-year-old woman at 32 weeks has an ultrasound suggesting placenta accreta spectrum after two previous Caesarean sections. She is a Jehovah's Witness. You are asked to contribute to her delivery plan.",
+    "questions": [
+      "What physiological changes of pregnancy affect haemorrhage?",
+      "How should units and individuals prepare for major obstetric haemorrhage?",
+      "What special considerations arise because she may refuse blood?"
+    ],
+    "answer": [
+      {
+        "h": "1. Physiology",
+        "points": [
+          "The **uterus receives 25% of cardiac output at term**, so bleeding can be torrential.",
+          "**Blood volume rises by 50%**, causing physiological anaemia and allowing compensation that masks loss.",
+          "About **500 ml is autotransfused** after delivery.",
+          "**Baseline fibrinogen is 4–6 g/L**, so a 'normal' non-pregnant value is already low."
+        ]
+      },
+      {
+        "h": "2. Preparation",
+        "points": [
+          "**Match the woman to the unit**; placenta accreta spectrum needs an MDT plan, and its incidence is increasing.",
+          "**Correct antenatal anaemia** beforehand.",
+          "**Rehearse the local massive transfusion protocol**, with a senior clinician leading from the outset.",
+          "Remember that **most women who bleed have no risk factors**, so every unit must be ready."
+        ]
+      },
+      {
+        "h": "3. Refusal of blood",
+        "points": [
+          "**Identify women refusing blood** in advance so that the plan is agreed by the MDT before bleeding starts.",
+          "**Cell salvage is acceptable** (with a leucocyte filter) and should be discussed with her.",
+          "Give **TXA early, within 3 h**: WOMAN showed 20% fewer bleeding deaths.",
+          "Know the **mechanical and surgical options** (balloon tamponade, compression sutures, interventional radiology, hysterectomy as a last resort), which do not depend on transfusion."
+        ]
+      }
+    ],
+    "followup": "How would you define a massive antepartum haemorrhage?"
+  }
+]

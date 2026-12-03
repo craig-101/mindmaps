@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are siting a labour epidural for a 28-year-old primiparous woman at term, 5 cm dilated. As you advance the Tuohy needle using loss of resistance, clear fluid flows freely from the hub. She is distressed by contractions and asks whether the epidural can still go ahead.",
+    "questions": [
+      "How do you confirm what has happened?",
+      "What are your immediate management options?",
+      "How will this affect her labour and delivery plan?",
+      "What follow-up will you arrange?"
+    ],
+    "answer": [
+      {"h": "1. Recognition", "points": [
+        "This is most likely an **accidental dural puncture (ADP)**: CSF flowing from the Tuohy needle is the classic sign.",
+        "CSF can be distinguished from saline because it is **warm and glucose positive**.",
+        "Other ways ADP declares itself are CSF aspirated from the catheter, or an unexpectedly **high block after the test dose**.",
+        "The incidence is 0.2–4%, and units should **aim for a rate below 1%**."
+      ]},
+      {"h": "2. Immediate options", "points": [
+        "Follow the **unit plan**: document the event and inform the patient, so that she understands any later headache and the team is alerted.",
+        "Either thread an **intrathecal catheter** or re-site the epidural at another space.",
+        "An intrathecal catheter **may reduce the incidence of PDPH**.",
+        "If an intrathecal catheter is used, the **anaesthetist gives all doses**, so the catheter is never mistaken for an epidural."
+      ]},
+      {"h": "3. Labour and delivery", "points": [
+        "**Elective assisted delivery is not needed** just because of the dural puncture.",
+        "A **prolonged second stage should be avoided**, so the obstetric team should be made aware.",
+        "Prevention lessons for the future: **loss of resistance to saline causes fewer punctures than air**, and the Tuohy needle should not be rotated in the epidural space."
+      ]},
+      {"h": "4. Follow-up", "points": [
+        "Post-dural puncture headache (PDPH) follows **60–90% of Tuohy punctures**, so she needs active follow-up.",
+        "Obstetric patients notice PDPH more because they are **mobile**, whereas surgical patients are often immobile.",
+        "Give her **contact details at discharge** so she can return if a headache develops.",
+        "Review her in clinic **until she has recovered**, and arrange follow-up before discharge."
+      ]}
+    ],
+    "followup": "Which needle technique factors reduce the risk of accidental dural puncture?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 31-year-old woman, day 2 after a vaginal delivery with an epidural that was complicated by a dural tap, complains of a severe headache. It is worse when she sits up and eases when she lies flat. She has photophobia and some neck stiffness, and says she cannot care for her baby. BP is 125/75 mmHg and she is afebrile.",
+    "questions": [
+      "What features support a diagnosis of PDPH, and what else must you consider?",
+      "What conservative and pharmacological treatments are available?",
+      "Describe how you would perform an epidural blood patch.",
+      "What outcomes and complications would you discuss with her?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "PDPH is characterised by its **postural nature**: worse upright and eased lying, starting hours to days after the puncture.",
+        "Associated features include **photophobia, neck stiffness, diplopia and tinnitus**, as well as low mood and inability to care for the baby.",
+        "**Exclude pre-eclampsia and other serious causes first**: subarachnoid haemorrhage and cortical vein thrombosis.",
+        "Other differentials are meningitis, migraine and sinusitis; her normal BP and lack of fever are reassuring but do not replace careful assessment."
+      ]},
+      {"h": "2. Conservative and drug treatment", "points": [
+        "PDPH is **self-limiting**. Keep her hydrated, but **overhydration gives no benefit**, and bed rest only delays the headache.",
+        "Simple analgesia: paracetamol and NSAIDs; codeine with a **laxative to avoid straining**; strong opioids only as a temporary measure.",
+        "Adjuvants include **caffeine 500 mg IV over 1 h** or oral caffeine 150–300 mg 6–8-hourly, and sumatriptan 6 mg SC; theophylline, ergotamine and ACTH have also been used.",
+        "A 60 ml epidural saline bolus raises CSF pressure and opposes the leak, but its effect is variable and it may need repeating. Abdominal binders are out of favour.",
+        "Untreated PDPH can rarely cause **subdural haematoma or cranial nerve palsy**, which is why ongoing severe symptoms justify definitive treatment."
+      ]},
+      {"h": "3. Epidural blood patch", "points": [
+        "The **epidural blood patch (EBP) is the gold standard**, ideally 24–48 h after the dural puncture.",
+        "Use **full asepsis** and exclude fever and infection beforehand; send blood for culture with the patch.",
+        "Inject **5–20 ml of blood slowly**, and stop if injection becomes painful.",
+        "Afterwards she should **lie still for 2 h** and avoid lifting for 1 week."
+      ]},
+      {"h": "4. Outcomes", "points": [
+        "First patch success is **70–90%**; a single EBP at 24–48 h may work in up to 90%.",
+        "If it fails, a **repeat patch** can be performed.",
+        "**Back pain** occurs in up to 35%.",
+        "A previous EBP is **not a contraindication** to future neuraxial anaesthesia."
+      ]}
+    ],
+    "followup": "Why does a prophylactic epidural saline bolus help, and why is its effect often short-lived?"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman, para 1, at 39 weeks is listed for an elective (grade 4) repeat Caesarean section. She is fit and well, with a normal airway. She asks whether she can be awake for the birth.",
+    "questions": [
+      "How will you reduce her risk of aspiration?",
+      "Describe your spinal technique, including the level and drugs.",
+      "How will you prevent and treat hypotension?",
+      "What block will you accept before surgery, and what will you do if she feels pain?"
+    ],
+    "answer": [
+      {"h": "1. Aspiration prophylaxis", "points": [
+        "Standard fasting: **6 h for food and 2 h for clear fluids** before an elective section.",
+        "Give **ranitidine 150 mg** beforehand to reduce gastric acidity and volume.",
+        "Give **sodium citrate before every section**, whatever the technique, to neutralise residual acid.",
+        "A high regional block can itself **obtund protective airway reflexes**, so prophylaxis still matters with a spinal."
+      ]},
+      {"h": "2. Spinal technique", "points": [
+        "Spinal is the **most popular** technique; a **pencil-point needle** keeps the post-dural puncture headache rate at ≤0.5%.",
+        "Insert **no higher than L3/4**, to keep the needle away from the spinal cord.",
+        "Use **heavy (hyperbaric) bupivacaine 0.5%**, adding intrathecal fentanyl, diamorphine or morphine for intra- and postoperative analgesia.",
+        "Less local anaesthetic is needed in **preterm** women."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "**Crystalloid preload is ineffective** at preventing spinal hypotension.",
+        "Colloid works but carries an **anaphylaxis risk**.",
+        "**Avoid aortocaval compression**, as it reduces venous return and worsens hypotension.",
+        "**Phenylephrine** gives a **better fetal pH than ephedrine**, so it is the preferred vasopressor (current OAA/NICE guidance favours a phenylephrine infusion)."
+      ]},
+      {"h": "4. Block and intraoperative pain", "points": [
+        "Loss of **light touch to T5** predicts a pain-free section, so test this before surgery starts.",
+        "**Record the block height and the modality** used to test it.",
+        "If she feels pain, options include **alfentanil, Entonox or isoflurane**, and conversion to **GA** if these fail.",
+        "A competent woman may refuse treatment, so discuss options with her and respect her choice."
+      ]}
+    ],
+    "followup": "Why might a CSE be chosen over a single-shot spinal, and what is the drawback of the needle-through-needle technique?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old primigravida at 34 weeks with severe pre-eclampsia needs a grade 1 Caesarean section for fetal bradycardia. Her blood pressure is 170/110 mmHg, she is receiving magnesium sulphate, and there is no time for a regional block.",
+    "questions": [
+      "What are the indications for general anaesthesia at Caesarean section?",
+      "How would you modify a standard rapid sequence induction for pre-eclampsia?",
+      "How does magnesium affect your anaesthetic?",
+      "What are the airway concerns at induction and at extubation?"
+    ],
+    "answer": [
+      {"h": "1. Indications for GA", "points": [
+        "**Grade 1 emergencies**, when there is no time for a regional block.",
+        "When regional anaesthesia **fails or is contraindicated**.",
+        "In 1997, **78% of UK sections were under regional and 22% under GA**, so GA is now the exception.",
+        "Pre-eclampsia itself is **not a contraindication to spinal**; here it is the urgency that drives the choice."
+      ]},
+      {"h": "2. Neuroanaesthetic induction", "points": [
+        "The classic technique is **thiopental, suxamethonium and intubation**.",
+        "Pre-eclampsia needs a **neuroanaesthetic induction** to protect the brain from hypertensive surges.",
+        "Give **alfentanil 10 µg/kg or remifentanil** to blunt the pressor response.",
+        "**Avoid light anaesthesia**; sevoflurane or desflurane are fine for maintenance, with **agent monitoring**."
+      ]},
+      {"h": "3. Magnesium", "points": [
+        "Magnesium **potentiates non-depolarising muscle relaxants (NDMRs)**, so reduce doses and monitor neuromuscular block.",
+        "This matters at reversal and extubation, when residual block could compromise the airway.",
+        "**Rocuronium 0.6 mg/kg** has been suggested as an alternative to suxamethonium (suxamethonium anaphylaxis deaths), though the drawback is that **you cannot wake her if intubation fails**."
+      ]},
+      {"h": "4. Airway", "points": [
+        "**Laryngeal oedema** is a feature of pre-eclampsia, so expect a more difficult airway.",
+        "The **ProSeal LMA** is a promising rescue device if intubation fails.",
+        "Give **labetalol before extubation** to blunt the hypertensive surge on emergence.",
+        "Postoperatively, use NSAIDs **only if renal function is good and there is no bleeding**; a postoperative epidural helps in severe pre-eclampsia."
+      ]}
+    ],
+    "followup": "Why is a continuous spinal technique useful for a woman with aortic stenosis having a Caesarean section?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman, para 2, with two previous Caesarean sections, is booked for elective Caesarean section at 37 weeks for an anterior placenta praevia.",
+    "questions": [
+      "Why is she high risk?",
+      "Would you use regional or general anaesthesia?",
+      "What technique would you choose if surgery may be prolonged, and why?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "**Anterior praevia with a previous Caesarean section** is **high risk**.",
+        "Surgery may be **long**, so plan the technique accordingly and consider **ICU**."
+      ]},
+      {"h": "2. Regional vs GA", "points": [
+        "Regional anaesthesia is associated with **less blood loss than GA**.",
+        "In the highest-risk cases, **consider GA and ICU** from the outset.",
+        "If regional is used, be ready to convert to GA."
+      ]},
+      {"h": "3. CSE", "points": [
+        "A **CSE** is useful when surgery may be long: a small intrathecal dose is extended with epidural top-ups.",
+        "CSE has **not been proven better than spinal** for routine cases.",
+        "With needle-through-needle CSE the **catheter cannot be tested** after the spinal, so its position is uncertain until needed.",
+        "A **separate-needle technique** avoids this problem."
+      ]}
+    ],
+    "followup": "Why is an epidural top-up associated with more conversion to GA than a spinal, and which local anaesthetic would you use?"
+  }
+]

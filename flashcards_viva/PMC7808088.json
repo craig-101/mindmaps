@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old woman in her second pregnancy is being induced at 39 weeks with oxytocin. During labour she suddenly becomes agitated, then hypotensive with BP 60/30 mmHg and SpO₂ 82%. The CTG shows a prolonged fetal bradycardia. Ten minutes later there is oozing from her cannula sites.",
+    "questions": [
+      "What is your differential diagnosis, and why is amniotic fluid embolism likely?",
+      "Describe the pathophysiology of amniotic fluid embolism.",
+      "How will you manage her airway and circulation?",
+      "How will you manage the coagulopathy?"
+    ],
+    "answer": [
+      {"h": "1. Differential", "points": [
+        "**Amniotic fluid embolism (AFE)** is likely: hypotension and fetal distress are present in **100%** of cases, and coagulopathy in 83%.",
+        "Her risk factors include **induction of labour, oxytocin, and age >35**.",
+        "Differentials: **PE, local anaesthetic systemic toxicity, high spinal, anaphylaxis and haemorrhage**.",
+        "Diagnosis is **clinical and by exclusion** (UKOSS criteria); **do not delay treatment** while the diagnosis is uncertain."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "Mechanical theory: amniotic fluid containing **fetal squames, vernix, lanugo and meconium** enters the circulation through uterine or cervical trauma.",
+        "Immune theory: a reaction to fetal antigens with **complement activation (low C3, C4)** and mast cell degranulation in the lungs; hence the term 'anaphylactoid syndrome'.",
+        "**Tissue factor drives DIC.** The two theories are thought to act in sequence.",
+        "Phase 1 (about 30 min): **high pulmonary artery pressure and acute RV failure** with hypotension; phase 2: LV failure, capillary leak and DIC."
+      ]},
+      {"h": "3. Airway and circulation", "points": [
+        "**Early intubation** with lung-protective ventilation, as pulmonary oedema/ARDS occurs in 93%.",
+        "Fluids, **vasopressors and inotropes**, guided by invasive and cardiac output monitoring.",
+        "**Echocardiography** shows RV failure and pulmonary hypertension and supports the diagnosis.",
+        "ECMO or IABP where available; **mobilise senior MDT and critical care early**."
+      ]},
+      {"h": "4. Bleeding and DIC", "points": [
+        "Activate the **massive haemorrhage protocol**.",
+        "Expect **low fibrinogen and prolonged PT/APTT**; use TEG/ROTEM to guide replacement.",
+        "Give **fibrinogen or cryoprecipitate** and tranexamic acid.",
+        "Treat atony with uterotonics, bimanual massage and a balloon; proceed to **early hysterectomy** if bleeding continues."
+      ]}
+    ],
+    "followup": "Why is serum tryptase not helpful in confirming amniotic fluid embolism?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 36-year-old woman with twins and a placenta praevia has an elective Caesarean section. Shortly after delivery she complains of feeling 'something is wrong', then loses consciousness and has a cardiac arrest.",
+    "questions": [
+      "How common is AFE, and how does it compare with other causes of maternal death?",
+      "When does AFE typically occur, and what are its clinical features?",
+      "How does cardiac arrest management differ in this setting?",
+      "Which investigations help, and which do not?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "UKOSS incidence is **1.7 per 100 000 maternities**; reviews give a mean of 5.5 per 100 000.",
+        "UK case fatality is **19%**.",
+        "It is the **5th direct cause of maternal death** and remains a leading cause.",
+        "Her risk factors include **Caesarean delivery, multiple pregnancy, praevia and age >35**."
+      ]},
+      {"h": "2. Timing and features", "points": [
+        "**70% occur during labour**, 19% at Caesarean section and 11% just after vaginal delivery.",
+        "**Premonitory symptoms**, like her sense that something is wrong, may precede collapse.",
+        "Cardiac arrest occurs in **87%**, and arrest carries a worse outcome.",
+        "Seizures occur in 48%."
+      ]},
+      {"h": "3. Cardiac arrest", "points": [
+        "Standard **ALS with uterine displacement** if the uterus is still occupied.",
+        "If there is **no ROSC by 4 min, deliver**, aiming for perimortem delivery by 5 min; here the baby is already delivered.",
+        "Call **senior MDT help immediately**.",
+        "Anticipate DIC and haemorrhage: massive haemorrhage protocol, fibrinogen and tranexamic acid."
+      ]},
+      {"h": "4. Investigations", "points": [
+        "**No laboratory test confirms the diagnosis**; tests guide management.",
+        "Coagulation: **low fibrinogen, long PT/APTT**, with TEG/ROTEM to guide therapy.",
+        "Low C3/C4 and IGFBP-1 are **research tools**; **tryptase is not helpful**.",
+        "At post-mortem, **fetal squames** may be found. Report all cases to UKOSS."
+      ]}
+    ],
+    "followup": "How would you explain the transition from right to left ventricular failure in AFE?"
+  }
+]

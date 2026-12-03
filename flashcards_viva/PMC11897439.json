@@ -1,0 +1,89 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman at 34 weeks with a previous pregnancy-related PE is on prophylactic LMWH once daily. She attends the antenatal anaesthetic clinic to discuss labour analgesia and is planning a vaginal birth. Her BMI is 38.",
+    "questions": [
+      "Why is she anticoagulated, and what is the scale of VTE risk in pregnancy?",
+      "Why is LMWH preferred, and what other anticoagulants might pregnant women take?",
+      "What advice and plan will you give her in clinic?",
+      "What time intervals apply before and after a neuraxial block?"
+    ],
+    "answer": [
+      {
+        "h": "1. VTE risk",
+        "points": [
+          "VTE causes **10–14% of maternal deaths** in the UK and USA.",
+          "Risk is **5 times higher in pregnancy and 20 times higher postpartum**, due to hypercoagulability, immunomodulation and venous stasis.",
+          "It occurs in about 2/1000 deliveries (80% DVT, 20% PE); **after a previous VTE, recurrence is up to 10% without prophylaxis**.",
+          "Other indications include **thrombophilia**, recurrent pregnancy loss, mechanical valves and AF; obesity, CS, age, pre-eclampsia and multiples add risk."
+        ]
+      },
+      {
+        "h": "2. Anticoagulant choice",
+        "points": [
+          "**Heparins do not cross the placenta**; LMWH is preferred because it is predictable, once daily and causes less HIT.",
+          "UFH is used in **renal failure or LMWH allergy**, and its dose rises through pregnancy.",
+          "**Warfarin is teratogenic at weeks 6–12** and used for mechanical valves, switching to LMWH by 36 weeks; **DOACs are avoided** in pregnancy and breastfeeding.",
+          "Fondaparinux (t½ 17 h) only on haematology advice; argatroban if there is a history of HIT; aspirin 75–150 mg from 12 weeks for pre-eclampsia risk."
+        ]
+      },
+      {
+        "h": "3. Clinic plan",
+        "points": [
+          "**Agree a stop/bridge plan with obstetrics and haematology**, giving her dates and times to withhold doses.",
+          "**Stop the anticoagulant when regular contractions start**; stop LMWH at labour onset or 24 h before planned delivery.",
+          "**Planned induction may help neuraxial access**; if high risk (difficult airway, preterm, operative delivery), switch LMWH to UFH at about 36 weeks, since UFH gives the most flexibility near delivery.",
+          "Discuss alternatives if a block is not possible: **N₂O, remifentanil PCA or GA**. Higher LMWH doses make more women ineligible for neuraxial (39% vs 19%)."
+        ]
+      },
+      {
+        "h": "4. Timing rules",
+        "points": [
+          "Before a block: **prophylactic LMWH 12 h; therapeutic LMWH 24 h**.",
+          "Low-dose UFH (5000 U) 4–6 h or check coagulation; IV UFH stop 4–6 h and check aPTT; **check platelets if on heparin >4 days**.",
+          "After the block: **prophylactic LMWH 12 h after placement and 4 h after catheter removal**; therapeutic LMWH 24 h after placement, 4 h after removal; UFH 1 h after placement or removal.",
+          "**Withhold NSAIDs while the catheter is in** if she is on prophylaxis; restart anticoagulation 4–6 h after vaginal or 6–12 h after CS delivery."
+        ]
+      }
+    ],
+    "followup": "What are the timing intervals before a neuraxial block for fondaparinux, warfarin and DOACs?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman on therapeutic LMWH had a labour epidural sited 20 h after her last dose because of a difficult airway, after a shared decision. She delivered vaginally and the catheter was removed. Four hours after the last top-up she cannot perform a straight leg raise.",
+    "questions": [
+      "How common is neuraxial haematoma in obstetrics, and how does it present?",
+      "What is your immediate management?",
+      "When is it reasonable to perform a block outside the guidelines, and how can risk be reduced?"
+    ],
+    "answer": [
+      {
+        "h": "1. Incidence and presentation",
+        "points": [
+          "Obstetric risk is about **1:150,000–250,000**, mostly **after epidurals rather than spinals**.",
+          "It presents with **progressive motor or sensory block and sphincter loss**; back pain occurs only in a minority.",
+          "An alert is **inability to lift the heel in labour**, or **no straight leg raise 4 h after the last local anaesthetic**.",
+          "Her therapeutic LMWH given within 24 h is a **relative contraindication**, raising suspicion."
+        ]
+      },
+      {
+        "h": "2. Immediate management",
+        "points": [
+          "Get an **urgent MRI**.",
+          "**Decompress within 8 h**; outcomes are worse if delayed beyond 12 h.",
+          "Withhold further **therapeutic LMWH**: it should not restart until at least 4 h after catheter removal anyway."
+        ]
+      },
+      {
+        "h": "3. Blocks outside the guidelines",
+        "points": [
+          "A **recent dose is a relative contraindication**, not absolute.",
+          "A **difficult airway may outweigh the haematoma risk**, so make a shared decision.",
+          "Use the **most experienced operator** and consider ultrasound.",
+          "Use **low-concentration local anaesthetic**, with **close neurological follow-up**."
+        ]
+      }
+    ],
+    "followup": "For a woman with a mechanical heart valve on IV heparin, how would you manage anticoagulation around delivery?"
+  }
+]

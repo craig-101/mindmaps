@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 27-year-old woman at 10 weeks' gestation presents with an acutely inflamed appendix and the surgeons want to operate today. She is worried that the anaesthetic will harm her baby and asks if surgery could wait until after delivery.",
+    "questions": [
+      "How would you answer her question about delaying surgery?",
+      "What are the fetal concerns in the first trimester, and which drugs can you use?",
+      "What maternal physiological factors must you avoid to protect the fetus?",
+      "What fetal monitoring is appropriate?"
+    ],
+    "answer": [
+      {"h": "1. Timing", "points": [
+        "**Non-elective surgery should never be denied** in pregnancy; appendicitis needs surgery now.",
+        "Only **elective surgery is postponed**, until 6 weeks postpartum.",
+        "The **second trimester is preferred** for necessary but non-urgent surgery because preterm risk is lowest and access is better.",
+        "Involve the **obstetric and neonatal teams**: there are two patients at once."
+      ]},
+      {"h": "2. First trimester", "points": [
+        "The first trimester is the period of **organogenesis**.",
+        "However, **no anaesthetic agent has been proven teratogenic**.",
+        "**Benzodiazepines and opioids are safe** to use, so she can be reassured."
+      ]},
+      {"h": "3. Avoiding fetal harm", "points": [
+        "Avoid **maternal hypoxaemia** and **hypercarbia**.",
+        "Avoid **hypotension**, which reduces fetal perfusion; the fetal heart rate is a guide to maternal perfusion.",
+        "Avoid **prolonged hypo- or hyperthermia**.",
+        "Target **ETCO₂ 3.7–4.3 kPa**, reflecting the lower PaCO₂ of pregnancy."
+      ]},
+      {"h": "4. Fetal monitoring", "points": [
+        "ACOG advises **Doppler FHR before and after surgery**.",
+        "If the fetus is **viable**, add contraction monitoring; at 10 weeks it is not.",
+        "Intraoperative monitoring is decided **per patient and local policy**.",
+        "**Reduced variability after anaesthesia is common** and should not be over-interpreted."
+      ]}
+    ],
+    "followup": "What drug restrictions apply if surgery is needed in the third trimester?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 31-year-old woman at 24 weeks' gestation needs a laparoscopic cholecystectomy for recurrent biliary colic. She has mild reflux. She hopes to breastfeed after delivery.",
+    "questions": [
+      "What airway and respiratory issues will you plan for?",
+      "How do circulation and renal changes affect your management?",
+      "What is your anaesthetic technique, including aspiration risk, laparoscopy and reversal?",
+      "What advice would you give about breastfeeding and the postpartum period?"
+    ],
+    "answer": [
+      {"h": "1. Airway and breathing", "points": [
+        "**Mucosal oedema**: avoid nasal intubation; use a smaller tube, a videolaryngoscope and the OAA/DAS algorithm.",
+        "FRC falls by 20%, so she **desaturates in 2–3 min**; preoxygenate well.",
+        "Target **ETCO₂ 3.7–4.3 kPa**."
+      ]},
+      {"h": "2. Circulation and renal", "points": [
+        "**Cardiac output rises 50%** by the end of the second trimester; echo if there is cardiac disease.",
+        "**Left uterine displacement of 15° from ~18 weeks** (earlier with twins or obesity).",
+        "GFR rises by 65%, so a **raised creatinine needs investigation**."
+      ]},
+      {"h": "3. Technique", "points": [
+        "Gastric emptying is normal before labour, so **standard fasting** applies; LOS tone is lowest at 36 weeks.",
+        "**RSI if nausea, pain, reflux, hiatus hernia or a full stomach**: her reflux supports RSI.",
+        "Regional, sedation or GA are all acceptable; **MAC is reduced**.",
+        "Insufflation **12–15 mmHg**; maintain baseline PaCO₂ and BP; phenylephrine or ephedrine are both safe.",
+        "SOAP advises **avoiding sugammadex unless CICV** because it binds progesterone; use **neostigmine with atropine**."
+      ]},
+      {"h": "4. Postpartum", "points": [
+        "There is **no need to discard breast milk** after anaesthesia.",
+        "Avoid **codeine and pethidine**; use caution with tetracycline and amiodarone.",
+        "Cardiac output is up to **150% early postpartum**, normal by 24 weeks; gastric function is normal by 18 h."
+      ]}
+    ],
+    "followup": "In the third trimester, what would you discuss with the obstetrician before surgery?"
+  }
+]

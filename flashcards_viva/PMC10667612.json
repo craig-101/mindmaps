@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 36-year-old woman of African descent, 3 weeks after a twin delivery complicated by pre-eclampsia, presents with breathlessness, orthopnoea and paroxysmal nocturnal dyspnoea. HR 115 bpm, BP 125/80 mmHg, SpO₂ 92% on air. Her NT-proBNP is markedly raised.",
+    "questions": [
+      "What is peripartum cardiomyopathy and what are her risk factors?",
+      "How would you confirm the diagnosis, and what must you exclude?",
+      "What features suggest a poor prognosis?",
+      "How would you manage acute decompensation?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition and risk",
+        "points": [
+          "PPCM is **idiopathic LV systolic dysfunction with EF <45%** in late pregnancy or the months after delivery, with no other cause: a **diagnosis of exclusion**.",
+          "It affects about **1 in 1000 births** (1:102 in Nigeria); **two-thirds present after delivery** and two-thirds have EF <36%.",
+          "Her risk factors are **African descent, older age, multiple pregnancy and pre-eclampsia**; others include IVF, hypertension, obesity and multiparity.",
+          "Mechanisms include **oxidative stress producing a 16 kDa prolactin fragment**, sFLT-1 (shared with pre-eclampsia) and genetic overlap with dilated cardiomyopathy."
+        ]
+      },
+      {
+        "h": "2. Diagnosis",
+        "points": [
+          "**Orthopnoea and PND**, not just breathlessness, should prompt investigation; diagnosis is often delayed because symptoms are non-specific.",
+          "**BNP/NT-proBNP** is used to exclude heart failure.",
+          "The ECG is non-specific, but a **long QTc suggests EF <35%**.",
+          "**Transthoracic echo is the gold standard** (mean EF 30%); exclude PE, AFE, pre-eclampsia, MI and takotsubo."
+        ]
+      },
+      {
+        "h": "3. Poor prognosis",
+        "points": [
+          "**African ethnicity** and a previous episode of PPCM.",
+          "**EF <30%** and LVEDD >60 mm.",
+          "**RV dysfunction** or LV thrombus.",
+          "**Diagnosis delayed by more than 1 week**."
+        ]
+      },
+      {
+        "h": "4. Acute decompensation",
+        "points": [
+          "Give **diuretics, and GTN if SBP >110 mmHg**.",
+          "Support breathing with **oxygen, NIV or intubation**.",
+          "Use **inotropes and vasopressors** as needed.",
+          "Consider **early mechanical circulatory support**: IABP, Impella or VA-ECMO; if antepartum and still unstable, urgent delivery."
+        ]
+      }
+    ],
+    "followup": "What is her long-term outlook, and what would you advise about future pregnancy?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman at 37 weeks with PPCM diagnosed at 34 weeks has an EF of 32%. She is on a β-blocker and LMWH and is stable. The team plans induction of labour in a centre with ECMO available.",
+    "questions": [
+      "Which drugs are safe in pregnancy and which must be avoided?",
+      "What are your haemodynamic goals, and how will you provide labour analgesia?",
+      "She needs a Caesarean section. What anaesthetic technique would you use?",
+      "What are the specific risks after delivery and how will you manage the third stage?"
+    ],
+    "answer": [
+      {
+        "h": "1. Drug therapy",
+        "points": [
+          "Safe: **β-blockers, nitrates/hydralazine and digoxin**; loop diuretics with care for placental perfusion.",
+          "**No ACE inhibitors, ARBs or ARNI** in pregnancy.",
+          "**LMWH is preferred and DOACs are avoided**; plan induction around anticoagulation.",
+          "**Bromocriptine** may be considered, with anticoagulation during its use."
+        ]
+      },
+      {
+        "h": "2. Goals and labour analgesia",
+        "points": [
+          "She is **mWHO III (EF 30–45%)**; vaginal delivery is preferred, with an assisted second stage to reduce effort.",
+          "Avoid **increased afterload from pain**, increased preload from autotransfusion or fluid, and **bradycardia** from a high block or phenylephrine.",
+          "Site an **early epidural with an arterial line**, load with incremental bupivacaine 0.0625–0.125%, and use **fentanyl 50 µg rather than an adrenaline test dose**.",
+          "Maintain with **bupivacaine 0.0625% plus fentanyl 2 µg/ml**, without routine fluid boluses; treat mild hypotension with phenylephrine 50–100 µg, and use ephedrine or noradrenaline with severe LV dysfunction."
+        ]
+      },
+      {
+        "h": "3. Caesarean section",
+        "points": [
+          "**Neuraxial is preferred even with severe dysfunction**.",
+          "Use a **titrated epidural top-up**, or a **low-dose CSE** (bupivacaine ≤5 mg) then epidural extension.",
+          "**Noradrenaline 5 µg/ml can be run peripherally**.",
+          "If GA is needed, use an **arterial line and remifentanil or alfentanil** to limit haemodynamic swings."
+        ]
+      },
+      {
+        "h": "4. After delivery",
+        "points": [
+          "**Autotransfusion raises the risk of decompensation**.",
+          "Give **oxytocin slowly: 2 IU over 10 min**.",
+          "**Avoid carboprost** (raises PVR) **and ergometrine**; misoprostol and TXA are acceptable.",
+          "Give **thromboprophylaxis**."
+        ]
+      }
+    ],
+    "followup": "When would she need an implantable cardioverter defibrillator, and why might transplant be delayed?"
+  }
+]

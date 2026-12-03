@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman, para 1, with a BMI of 52 kg/m² is referred to the anaesthetic clinic at 28 weeks. She snores heavily, has reflux and gestational diabetes. Her previous delivery was a Caesarean section under GA after a failed epidural.",
+    "questions": [
+      "Why is maternal obesity important to anaesthetists?",
+      "What would your antenatal assessment involve?",
+      "What logistical arrangements are needed for her delivery?",
+      "What would you advise about labour analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Scale and risk", "points": [
+        "**23.1% of the UK antenatal population is obese**, and **34% of maternal deaths** (2015–17) were in obese women.",
+        "Obesity brings **GDM, pre-eclampsia, OSA, VTE and PPH**.",
+        "There are **more instrumental and Caesarean deliveries**, so she is likely to need an anaesthetist."
+      ]},
+      {"h": "2. Antenatal assessment", "points": [
+        "**BMI >40** warrants an anaesthetic consultation **early in the third trimester**.",
+        "Screen for **OSA, cardiac disease, reflux and diabetes**, with a **low threshold for ECG and echo**.",
+        "**Examine the airway and spine**, and **pre-scan with ultrasound**."
+      ]},
+      {"h": "3. Logistics", "points": [
+        "**BMI >35**: deliver in a **consultant-led unit**.",
+        "**Rated beds, tables and lifts**, and hover mattresses.",
+        "**Long needles** and a right-size or forearm BP cuff.",
+        "Consider **labouring in or near theatre**."
+      ]},
+      {"h": "4. Labour analgesia", "points": [
+        "**Offer neuraxial analgesia early**: placement is hard and failure more common.",
+        "Sit flexed; use **ultrasound for midline and depth**; start with a standard needle and use a long one if needed; **tape the catheter after she sits up straight**.",
+        "**CSE or dural puncture epidural (DPE)**: CSF confirms the midline and failure is lower than with a plain epidural; accidental dural puncture is **4% vs 1%** and PDPH still occurs in **40–45%** of those.",
+        "An **intrathecal catheter** is an elective option if **BMI >50 with a difficult airway**; **reassess catheters regularly and replace early**."
+      ]}
+    ],
+    "followup": "Why should opioid-based analgesia be used with care in this woman?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 34-year-old woman with a BMI of 48 kg/m² needs a category 1 Caesarean section for cord prolapse. She has no epidural in situ.",
+    "questions": [
+      "How would you prepare and position her in theatre?",
+      "How would you conduct a general anaesthetic?",
+      "How would you dose the drugs?",
+      "How would you manage emergence and postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Theatre set-up", "points": [
+        "**Ramp** her with **left uterine displacement**, whatever the technique.",
+        "**Panniculus retraction** can cause **hypotension and breathing difficulty**.",
+        "**Protect pressure points**; cefazolin dosing for >120 kg is unclear."
+      ]},
+      {"h": "2. GA conduct", "points": [
+        "**Two anaesthetists, including a senior**.",
+        "Ramped and head-up; **preoxygenate to FeO₂ >90%**, with CPAP and **nasal O₂ 5–15 L/min**.",
+        "Use a **videolaryngoscope first**, with an **OAA/DAS failed intubation plan**.",
+        "**Awareness risk is increased (NAP5)**."
+      ]},
+      {"h": "3. Drug dosing", "points": [
+        "**Induction agent by lean body weight**.",
+        "**Suxamethonium by total body weight**.",
+        "**Non-depolarising relaxants by ideal body weight**."
+      ]},
+      {"h": "4. Emergence and postpartum", "points": [
+        "**Extubate awake and head up**; CPAP if she has OSA.",
+        "Without neuraxial opioid, use **TAP or quadratus lumborum blocks or wound infiltration**.",
+        "**PCA only with closer monitoring**.",
+        "**Stockings, early mobilisation and LMWH** for VTE."
+      ]}
+    ],
+    "followup": "What non-neuraxial options are there for labour analgesia in an obese parturient, and what are their limitations?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman with a BMI of 62 kg/m² and a predicted difficult airway is booked for elective Caesarean section. The obstetrician plans a supraumbilical incision.",
+    "questions": [
+      "Which neuraxial techniques are suitable?",
+      "How would you cover a supraumbilical incision?",
+      "How would you manage neuraxial morphine postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Technique", "points": [
+        "Neuraxial anaesthesia is **preferred unless contraindicated**.",
+        "**Prolonged surgery** needs a **catheter technique**.",
+        "For super obesity, a **CSE with a titrated low dose**; a single-shot spinal dose is reduced only if BMI >50.",
+        "An **intrathecal catheter** is useful for an emergency with a bad airway."
+      ]},
+      {"h": "2. Supraumbilical incision", "points": [
+        "**Add a thoracic epidural**.",
+        "A **double-catheter technique** also gives postoperative analgesia."
+      ]},
+      {"h": "3. Neuraxial morphine", "points": [
+        "Use a **low dose**.",
+        "**Monitor breathing for 24 h** afterwards."
+      ]}
+    ],
+    "followup": "Why does a CSE or dural puncture epidural have a lower failure rate than a plain epidural in obese women?"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 27-year-old primigravida with epilepsy, taking lamotrigine, is in labour at 39 weeks. She has missed a dose because of vomiting. She then has a generalised tonic–clonic seizure on the labour ward. BP 135/85.",
+    "questions": [
+      "What is your immediate working diagnosis and management?",
+      "How does pregnancy affect epilepsy and its drug treatment?",
+      "What are your anaesthetic considerations for labour and delivery?",
+      "Which drugs would you avoid and why?"
+    ],
+    "answer": [
+      {
+        "h": "1. Immediate management",
+        "points": [
+          "**Treat any intrapartum seizure as eclampsia until proven otherwise**, even in a known epileptic.",
+          "Give **MgSO₄ 4 g then 1 g/h**.",
+          "Investigate promptly once she is stable."
+        ]
+      },
+      {
+        "h": "2. Epilepsy in pregnancy",
+        "points": [
+          "Epilepsy is the **commonest neurological disorder** in pregnancy; **two-thirds remain seizure-free**.",
+          "**Lamotrigine and levetiracetam are safest**; **valproate carries a 9–10% risk of defects**.",
+          "**Continue antiepileptic drugs in labour**, IV if needed, so missed doses like this are avoided."
+        ]
+      },
+      {
+        "h": "3. Labour and delivery",
+        "points": [
+          "An **early epidural** reduces stress and sleep loss in labour.",
+          "Agree the anaesthetic plan **before labour**."
+        ]
+      },
+      {
+        "h": "4. Drugs to avoid",
+        "points": [
+          "**Avoid pethidine and etomidate** in women with epilepsy.",
+          "**Enzyme-inducing AEDs shorten NMBA action**, so monitor neuromuscular block if GA is needed."
+        ]
+      }
+    ],
+    "followup": "A woman develops a thunderclap headache 5 days postpartum. What cerebrovascular diagnoses would you consider?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman with myasthenia gravis on pyridostigmine is at 36 weeks. She has mild generalised weakness. The obstetricians are planning an elective Caesarean section. A separate 30-year-old with multiple sclerosis on the same list asks whether a spinal will make her MS worse.",
+    "questions": [
+      "How does pregnancy affect myasthenia and what is your anaesthetic plan?",
+      "How does myasthenia alter your use of neuromuscular blockers?",
+      "Which other drugs may worsen weakness, and what are the neonatal implications?",
+      "How would you answer the woman with MS?"
+    ],
+    "answer": [
+      {
+        "h": "1. Myasthenia and plan",
+        "points": [
+          "MG affects **1 in 5000**; in pregnancy **one-third worsen and one-third improve**.",
+          "**Continue pyridostigmine**; avoid mycophenolate and methotrexate.",
+          "For CS use a **CSE with a low-dose spinal**; in labour an early epidural.",
+          "Watch for a **high block causing respiratory weakness** in an already weak patient."
+        ]
+      },
+      {
+        "h": "2. Neuromuscular blockers",
+        "points": [
+          "Non-depolarising relaxants at **one-tenth of the usual dose**, with **sugammadex titrated** for reversal.",
+          "**Resistant to suxamethonium**: up to 2 mg/kg may be needed."
+        ]
+      },
+      {
+        "h": "3. Other drugs and the neonate",
+        "points": [
+          "**MgSO₄, opioids and aminoglycosides worsen weakness**.",
+          "**Neonatal MG occurs in up to 20%**, so the neonatal team must know and review the baby."
+        ]
+      },
+      {
+        "h": "4. Multiple sclerosis",
+        "points": [
+          "**Neuraxial is not linked to relapse** (PRIMS study) and is not contraindicated.",
+          "Relapses **fall in the third trimester and rise postpartum**, so a relapse after delivery should not be blamed on the block.",
+          "**Document deficits antenatally** before any neuraxial block.",
+          "Avoid suxamethonium (hyperkalaemia); response to non-depolarisers is variable."
+        ]
+      }
+    ],
+    "followup": "A woman with myotonic dystrophy is booked for Caesarean section. What are your main concerns?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 25-year-old woman at 34 weeks attends the antenatal anaesthetic clinic. She had a myelomeningocele repaired as a baby and has a ventriculoperitoneal shunt. She wants an epidural in labour.",
+    "questions": [
+      "What are the problems with neuraxial anaesthesia after open dysraphism?",
+      "How would you distinguish shunt failure from pre-eclampsia, and why does it matter?",
+      "What features suggest closed dysraphism, and how would you proceed?",
+      "What is the significance of haemorrhagic stroke in pregnancy for the anaesthetist?"
+    ],
+    "answer": [
+      {
+        "h": "1. Open dysraphism",
+        "points": [
+          "After repair the **epidural space may be absent**, so an epidural may fail.",
+          "**Spinal above the repair only with a recent MRI**.",
+          "**Chiari malformation and shunts are common**."
+        ]
+      },
+      {
+        "h": "2. Shunt failure vs pre-eclampsia",
+        "points": [
+          "Both may present with headache and neurological symptoms, so **shunt failure must be distinguished from pre-eclampsia**.",
+          "New postpartum neurology should be **investigated promptly**."
+        ]
+      },
+      {
+        "h": "3. Closed dysraphism",
+        "points": [
+          "Look for **skin signs: hair tuft, lipoma, naevus** over the lower back.",
+          "The cord may be **low-lying, tethered or posterior**, so a needle could injure it.",
+          "**MRI before neuraxial**; an epidural may be patchy, so **titrate carefully**."
+        ]
+      },
+      {
+        "h": "4. Haemorrhagic stroke",
+        "points": [
+          "Haemorrhage causes **>50% of pregnancy strokes**, and about half of these women had PET/HELLP.",
+          "**Pregnancy does not increase aneurysm rupture**; treat early. AVM bleed risk rises (up to 8.1%).",
+          "For GA use **TIVA and blunt BP spikes at laryngoscopy and extubation**."
+        ]
+      }
+    ],
+    "followup": "What are the anaesthetic implications of cerebral venous thrombosis in the postpartum period?"
+  }
+]

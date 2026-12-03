@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are siting a labour epidural for a 27-year-old primigravida at 39 weeks in established labour. At 5 cm you get a free flow of CSF from the Tuohy needle. The CTG is non-reassuring and she is distressed.",
+    "questions": [
+      "What are the advantages of threading an intrathecal catheter (ITC) now?",
+      "When might you resite the epidural instead?",
+      "Does an ITC reduce the risk of post-dural puncture headache?",
+      "How would you establish and maintain labour analgesia through the ITC?"
+    ],
+    "answer": [
+      {"h": "1. Why an ITC", "points": [
+        "ITC failure rates are **similar to epidurals**.",
+        "It **avoids further attempts** and the risk of a **repeat accidental dural puncture**.",
+        "There is **no delay** in establishing analgesia, important when the **fetal trace is non-reassuring**."
+      ]},
+      {"h": "2. Resite instead?", "points": [
+        "When **staff are unfamiliar with ITCs**.",
+        "When a **long labour is expected** (e.g. early induction).",
+        "A resited epidural **allows a prophylactic blood patch**.",
+        "But beware **epidural local anaesthetic crossing the dural hole**, causing an unexpectedly high block."
+      ]},
+      {"h": "3. Headache prevention", "points": [
+        "The catheter **may plug the dural hole**, and may reduce PDPH and the need for blood patch.",
+        "A **longer dwell may help**, possibly through local inflammation.",
+        "The **evidence is conflicting and mostly retrospective**."
+      ]},
+      {"h": "4. Labour dosing", "points": [
+        "Initial: **bupivacaine 0.25% 0.5–1 ml + fentanyl 10–20 µg**.",
+        "Top-ups: **0.25% 0.5–2 ml ± fentanyl 15–20 µg**, or sufentanil 5 µg; **monitor closely for high block**.",
+        "Infusion: **0.05–0.125% bupivacaine + fentanyl 2–5 µg/ml at 0.5–3 ml/h**.",
+        "Or PCIA **0.125% + fentanyl 2 µg/ml**, 1–2 ml/h with 1 ml boluses and a **20–30 min lockout**; programmed intermittent bolus dosing is not described."
+      ]}
+    ],
+    "followup": "If you are unsure whether the catheter is intrathecal or epidural, how would you manage it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A woman with an intrathecal catheter sited 6 hours ago for labour needs a category 2 Caesarean section. The midwife is about to give a standard epidural top-up from the delivery room drug cupboard.",
+    "questions": [
+      "What are the main risks of an intrathecal catheter?",
+      "How should the catheter be identified and protected?",
+      "How would you dose the ITC for Caesarean section?",
+      "How would you modify this in a category 1 emergency?"
+    ],
+    "answer": [
+      {"h": "1. Risks", "points": [
+        "An **epidural dose given intrathecally** causes a **high spinal**: stop the midwife.",
+        "**Wrong-drug errors**: intrathecal **tranexamic acid** has caused seizures, VF and death.",
+        "**Infection** is theoretical; none has been reported in obstetrics.",
+        "**Hypotension and motor block**."
+      ]},
+      {"h": "2. Identification and protection", "points": [
+        "**Label the catheter, tubing and pump 'INTRATHECAL'**, put a sign on the labour room door, and record it on the anaesthetic chart and ward board.",
+        "**Brief midwives and obstetricians at huddles** and teach staff.",
+        "Use **filtered needles and an inline filter**; **minimise disconnections** by giving boluses from the pump.",
+        "**Knot or cap securely** if left in postpartum."
+      ]},
+      {"h": "3. Caesarean dosing", "points": [
+        "Use **bupivacaine 0.5% plain or 0.75% hyperbaric**; hyperbaric may not reach T4–T6 supine, so **head-down tilt** aids spread.",
+        "**Titrate**: plain 0.5% 1 ml then 0.5 ml boluses, or hyperbaric 0.75% 0.5 ml then 0.3 ml, in 0.2–0.5 ml increments checking the level (~10 min to T4).",
+        "Giving the **full ED95 at once risks a high spinal**, because the direction of the catheter tip is unknown.",
+        "Add **fentanyl 15–20 µg** and **morphine 0.05–0.3 mg**; allow for dead space (**filter 0.6–1 ml, catheter 0.2 ml**) and **flush after opioids**."
+      ]},
+      {"h": "4. Category 1", "points": [
+        "Give about **half the ED95 first**.",
+        "**Re-dose intraoperatively** as needed."
+      ]}
+    ],
+    "followup": "The ITC block becomes low and one-sided in labour. How would you troubleshoot it?"
+  }
+]

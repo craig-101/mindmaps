@@ -1,0 +1,92 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old primigravida at 37 weeks has a breech presentation. The obstetrician plans an external cephalic version and asks whether you can provide a neuraxial block to improve the chance of success. She is otherwise well.",
+    "questions": [
+      "What is ECV and what are its risks?",
+      "How might neuraxial block improve the success of ECV?",
+      "What is the evidence that it works?",
+      "Where should ECV be performed and why?"
+    ],
+    "answer": [
+      {"h": "1. ECV", "points": [
+        "ECV **turns a breech to cephalic** presentation to allow vaginal delivery.",
+        "Pooled success is about **59%** and complications about **6%**.",
+        "Risks include **abnormal fetal heart rate, bleeding, abruption and emergency Caesarean**."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "Neuraxial block gives **less maternal pain and better tolerance** of the manoeuvre.",
+        "It **relaxes the abdominal wall muscles**, making manipulation easier.",
+        "The **force applied to the fetus appears lower**.",
+        "The only extra complication is **maternal hypotension**."
+      ]},
+      {"h": "3. Evidence", "points": [
+        "A meta-analysis of **6 RCTs**: success **59.7% vs 37.6% (RR 1.58)**, with a **number needed to treat of 5**.",
+        "**All trials used tocolysis**.",
+        "Epidural RR 1.91 vs spinal RR 1.46, but the **confidence intervals overlap**, and there is no head-to-head trial, so the optimal modality and dose are unknown."
+      ]},
+      {"h": "4. Location", "points": [
+        "ECV should be done **where a prompt Caesarean is possible**, because abruption, bleeding or fetal heart rate abnormalities may need immediate delivery."
+      ]}
+    ],
+    "followup": "Why do all of the trials using tocolysis matter when you apply this evidence to your own practice?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The obstetrician asks you to provide a spinal for a 33-year-old multiparous woman at 38 weeks having ECV. She asks what dose you will use and what happens if the ECV fails or the baby becomes distressed.",
+    "questions": [
+      "What spinal dose would you choose?",
+      "How does the dose relate to what may happen next?",
+      "What are the practical pathways for providing anaesthesia for ECV?",
+      "What is the main side-effect and how would you manage it?"
+    ],
+    "answer": [
+      {"h": "1. Dose", "points": [
+        "Studied doses are **spinal bupivacaine 2.5–7.5 mg with fentanyl**.",
+        "**Doses above 2.5 mg added no benefit to ECV success**.",
+        "**All doses gave a T6 block** and abdominal wall relaxation."
+      ]},
+      {"h": "2. Dose and next steps", "points": [
+        "**Pick the dose for what comes next: discharge or Caesarean**.",
+        "A **larger dose allows emergency Caesarean** without further anaesthesia.",
+        "A low dose suits a woman expected to go home after a successful version."
+      ]},
+      {"h": "3. Practical pathways", "points": [
+        "First attempt at the **bedside ± remifentanil**; next attempt **in theatre under spinal, proceeding to CS if it fails**.",
+        "Or a **first attempt with low-dose spinal or epidural**.",
+        "**CSE**: low spinal dose for the ECV, with the **epidural available for prompt CS**."
+      ]},
+      {"h": "4. Hypotension", "points": [
+        "**Maternal hypotension is the main side-effect**.",
+        "**Treat it promptly**, as it is the only extra complication neuraxial block adds."
+      ]}
+    ],
+    "followup": "Her first ECV without anaesthesia has failed. What would you offer for a second attempt, and what difference does it make?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman at 37 weeks with a breech presentation is booked for ECV. She has a platelet count that contraindicates neuraxial block, but she is anxious about pain and asks what else is available.",
+    "questions": [
+      "What systemic analgesic options are there for ECV?",
+      "Describe the remifentanil regimen and its effectiveness.",
+      "Is nitrous oxide useful?"
+    ],
+    "answer": [
+      {"h": "1. Options", "points": [
+        "**Remifentanil** is useful **when neuraxial is contraindicated**.",
+        "Nitrous oxide has been studied but is **not supported** by current data."
+      ]},
+      {"h": "2. Remifentanil", "points": [
+        "Regimen: **0.1 µg/kg/min with 0.1 µg/kg boluses**.",
+        "It gives **lower pain scores** and success of **56.5% vs 39.5%**.",
+        "It is **less effective than spinal (83% vs 64%)**, so it is a second choice."
+      ]},
+      {"h": "3. Nitrous oxide", "points": [
+        "**No overall improvement in success**.",
+        "Benefit was seen **only in a multiparous subgroup**.",
+        "**Pain scores were unchanged**, so current data don't support its use."
+      ]}
+    ],
+    "followup": "If she later had a neuraxial block for a repeat attempt, how much would that be expected to reduce her chance of Caesarean?"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman with HIV at 36 weeks attends the anaesthetic clinic. She has had poor adherence to antiretroviral therapy (including a protease inhibitor) and her latest viral load is 4,000 copies/ml. She has mild peripheral neuropathy and her platelets are 110 × 10⁹/L.",
+    "questions": [
+      "What factors increase the risk of mother-to-child transmission?",
+      "What obstetric plan is appropriate given her viral load?",
+      "Is neuraxial anaesthesia suitable and what precautions would you take?",
+      "Which antiretroviral drug interactions are relevant to anaesthesia?"
+    ],
+    "answer": [
+      {
+        "h": "1. Transmission risk",
+        "points": [
+          "Untreated mother-to-child transmission is **15–30%, plus 5–15% via breastfeeding**; with treatment it is <1% in high-income countries.",
+          "Risk rises with **high viral load, poor ART adherence and low CD4**.",
+          "Also with **chorioamnionitis, invasive procedures and preterm birth**.",
+          "The **second stage** exposes the baby to secretions and blood; breastfeeding without suppression carries up to 20% risk."
+        ]
+      },
+      {
+        "h": "2. Obstetric plan",
+        "points": [
+          "With **viral load >1,000 copies/ml, a Caesarean section at 38 weeks with IV zidovudine (AZT)** is indicated.",
+          "If viral load were ≤1,000, vaginal birth would be acceptable, **avoiding scalp electrodes and instrumental delivery**.",
+          "The neonate starts **ART within 6–12 h for 6 weeks**, and she should **not breastfeed unless virally suppressed**.",
+          "Antiemetics may improve adherence, and **intrapartum prophylaxis helps even without antenatal ART**."
+        ]
+      },
+      {
+        "h": "3. Neuraxial",
+        "points": [
+          "Neuraxial is the **technique of choice**: the CNS is infected early in the disease anyway, so this is not a reason to avoid a block.",
+          "With **strict asepsis** there is no extra infection risk.",
+          "Check **platelets and clotting** in advanced disease, as thrombocytopenia (ITP-like) is common; avoid if there is an intracranial mass or raised ICP.",
+          "**Document her pre-existing neuropathy**, and expect exaggerated hypotension if she has autonomic neuropathy."
+        ]
+      },
+      {
+        "h": "4. Drug interactions",
+        "points": [
+          "**Protease inhibitors inhibit CYP450**, potentiating opioids and benzodiazepines, but **speed methadone metabolism**, risking withdrawal.",
+          "PIs **exaggerate vasoconstriction**, so avoid methylergometrine.",
+          "**NNRTIs induce CYP450**, so midazolam and fentanyl are less effective; nevirapine can cause SJS and hepatic failure.",
+          "**AZT causes marrow suppression** and NRTIs lactic acidosis."
+        ]
+      }
+    ],
+    "followup": "If she developed a post-dural puncture headache, would an epidural blood patch be safe?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A woman of unknown HIV status arrives in advanced labour. During a category 1 Caesarean section under general anaesthesia, your trainee sustains a needlestick injury from a hollow needle.",
+    "questions": [
+      "How is HIV screened for in pregnancy, and what would you do for this woman?",
+      "What systemic manifestations of HIV are relevant to the anaesthetist?",
+      "Is general anaesthesia safe, and what investigations are needed in known HIV?",
+      "How do you manage the needlestick injury?"
+    ],
+    "answer": [
+      {
+        "h": "1. Screening",
+        "points": [
+          "**Opt-out testing** is offered pre-pregnancy and early in pregnancy, repeated by 36 weeks if high risk.",
+          "**1 in 7 people with HIV are unaware** of their infection.",
+          "If status is unknown on the labour ward, a **rapid test gives a result in 30 min**.",
+          "Globally 38.4 million people live with HIV (2021), 1.3 million of them pregnant."
+        ]
+      },
+      {
+        "h": "2. Systemic manifestations",
+        "points": [
+          "Neurological: **meningitis, neuropathy, myelopathy, autonomic neuropathy and IRIS**.",
+          "Cardiovascular: cardiomyopathy and pulmonary hypertension; **DVT is 10 times more common**.",
+          "Respiratory: **PJP (CD4 <200) and TB**; renal: HIVAN, AKI and CKD.",
+          "Haematological: **anaemia (up to 90%)** and ITP-like thrombocytopenia."
+        ]
+      },
+      {
+        "h": "3. General anaesthesia",
+        "points": [
+          "**GA is safe**: it causes no meaningful immunosuppression.",
+          "Check **FBC, LFTs and electrolytes, ± CXR**.",
+          "Consider **ART drug interactions** with opioids, benzodiazepines and vasoconstrictors."
+        ]
+      },
+      {
+        "h": "4. Needlestick",
+        "points": [
+          "Prevention: **universal precautions, double gloves and no recapping**.",
+          "Transmission risk after needlestick is about **0.3%**.",
+          "**Wash the wound and report immediately**.",
+          "**PEP with ≥3 drugs, ideally within 8 h, for 4 weeks**, with testing from 72 h to 4–6 months."
+        ]
+      }
+    ],
+    "followup": "Which antiretroviral is considered safe after 7 weeks' gestation and during lactation?"
+  }
+]

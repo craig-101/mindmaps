@@ -1,0 +1,84 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old primigravida at term is having a category 1 Caesarean section under general anaesthesia for fetal distress. After a rapid sequence induction with suxamethonium and cricoid pressure, you cannot see the larynx and your second attempt with a bougie fails. Her SpO₂ is starting to fall.",
+    "questions": [
+      "What are your immediate actions?",
+      "You cannot ventilate her with a facemask. What do you do next?",
+      "Oxygenation is restored. Do you continue with surgery or wake her?",
+      "If you decide to continue, how will you conduct the anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Declare failed intubation", "points": [
+        "**Recognise failure early and limit attempts**: repeated laryngoscopy wastes time while she desaturates.",
+        "A **second dose of suxamethonium will not help** and only prolongs the problem.",
+        "Keep cricoid pressure on, keep her supine with tilt, and ventilate with **oxygen by facemask**, using a four-handed technique if needed.",
+        "**Maternal oxygenation overrides all other considerations**, including the urgency of delivery.",
+        "If cricoid pressure is obstructing the airway, ease it; avoid nasal airways because they cause bleeding, and do not tilt her head-down."
+      ]},
+      {"h": "2. Can't intubate, can't ventilate", "points": [
+        "This is rare, about **1 in 5–10,000**, but must be rehearsed.",
+        "Insert a **size 4 LMA**: release cricoid pressure briefly to allow insertion, then reapply it to protect against aspiration.",
+        "If the LMA fails to allow oxygenation, proceed to a **transtracheal cannula** (cricothyroid puncture).",
+        "This is why every suite needs a cricothyrotomy kit and why cricoid puncture should be practised on mannequins."
+      ]},
+      {"h": "3. Continue or wake?", "points": [
+        "Ideally this decision is **made before induction** as part of the airway assessment and plan.",
+        "**Continue only for maternal cardiac arrest or life-threatening haemorrhage**; in arrest, delivery proceeds without anaesthesia.",
+        "Otherwise **wake her** and use a regional technique, for example a CSE with a reduced spinal dose.",
+        "If regional anaesthesia is contraindicated, an **awake fibreoptic intubation** is the alternative."
+      ]},
+      {"h": "4. If continuing", "points": [
+        "Through the LMA, a **fibreoptic-guided 6.0 tube** can be passed to secure the airway.",
+        "If only a facemask airway is possible, maintain **deep sevoflurane in oxygen** with spontaneous breathing.",
+        "Ask the obstetrician to use **forceps rather than fundal pressure**, which increases the risk of regurgitation.",
+        "Use an **oxytocin infusion** for uterine tone, and confirm any tube placement with capnography."
+      ]}
+    ],
+    "followup": "After delivery, how will you extubate her and what follow-up does she need?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are the new consultant lead for obstetric anaesthesia. The general anaesthesia rate in your unit is low and trainees have little experience of obstetric intubation. You are asked to reduce the risk of airway disasters on the labour ward.",
+    "questions": [
+      "How common is failed intubation in obstetrics and why is it a growing concern?",
+      "What equipment should be available?",
+      "How would you organise training and communication?",
+      "What practical steps improve your view at laryngoscopy in a pregnant woman?",
+      "What should happen after a failed intubation?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "Failed intubation is roughly **10 times more common than in general surgery**, at about 0.33–0.4% of obstetric general anaesthetics.",
+        "Although there were no deaths from it in two recent CEMDs (at the time of the review), **fewer general anaesthetics mean less trainee experience**.",
+        "Airway tests have **poor positive predictive value**, so every airway must be assessed and an alternative plan to RSI made.",
+        "The decision whether to continue or wake her if intubation fails should be **made before induction**."
+      ]},
+      {"h": "2. Equipment", "points": [
+        "A **difficult intubation trolley in each delivery suite**, stocked with familiar, essential equipment.",
+        "A **short-handled laryngoscope** and a McCoy blade.",
+        "Bougie, LMA sizes 3–4 and small tracheal tubes.",
+        "A **cricothyrotomy kit** and access to a fibreoptic scope."
+      ]},
+      {"h": "3. Training and communication", "points": [
+        "Every school of anaesthesia needs an **airway training programme**, including cricothyroid puncture on mannequins.",
+        "Run **mock failed intubation drills** with the ODP and midwife; an algorithm provides a shared framework.",
+        "Midwives and obstetricians should give **early alerts about obese and pre-eclamptic women**, and these women can be seen in an antenatal anaesthetic clinic.",
+        "Encourage an **early epidural in labour** so that operative delivery can avoid general anaesthesia, with clear guidelines for calling senior help."
+      ]},
+      {"h": "4. Optimising laryngoscopy", "points": [
+        "Position in the **sniffing position with arms by her side**.",
+        "Use a **short handle if the breasts obstruct** insertion of the laryngoscope.",
+        "**Wait for fasciculations to stop** before laryngoscopy.",
+        "Use BURP, a McCoy blade or a bougie, and a **7.0 tube**."
+      ]},
+      {"h": "5. Afterwards", "points": [
+        "**Extubate awake in the left lateral, head-down position** to protect the airway.",
+        "Recover her in HDU if needed, with a senior review.",
+        "**Tell the patient** what happened so she can inform future anaesthetists.",
+        "Provide an **alert bracelet and a letter to the GP**."
+      ]}
+    ],
+    "followup": "Why is maintaining cricoid pressure potentially harmful during attempts at facemask ventilation?"
+  }
+]

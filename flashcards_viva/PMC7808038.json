@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman at 39 weeks' gestation is having an elective Caesarean section under spinal anaesthesia. Her ward BP was 112/70 mmHg, HR 85. In theatre her first BP reading is 130/80 mmHg. Three minutes after the spinal her BP is 85/50 mmHg and she feels nauseated.",
+    "questions": [
+      "Why does spinal anaesthesia cause hypotension in this patient?",
+      "Which baseline should you use, and how do you define hypotension?",
+      "Why does hypotension matter?",
+      "Which vasopressor will you use and why?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Sympathetic block **reduces SVR, mainly through arterial dilation**.",
+        "In pregnancy HR, stroke volume and cardiac output are **already raised**, so there is less reserve to compensate.",
+        "**Aortocaval compression** further reduces venous return."
+      ]},
+      {"h": "2. Baseline and definition", "points": [
+        "Use the **pre-theatre (ward) baseline**: the theatre reading is often 15–20 mmHg falsely high.",
+        "Hypotension is SAP **<80–100 mmHg or a fall from baseline**.",
+        "SAP falls below 75% of baseline in about **38%**; it is common without a robust strategy.",
+        "Display the **90% and 80% values** (here about 101 and 90 mmHg) where everyone can see them."
+      ]},
+      {"h": "3. Consequences", "points": [
+        "Hypotension **reduces placental perfusion**.",
+        "Historically it caused **fetal acidosis and low Apgar scores**.",
+        "Now the main issue is **maternal nausea and vomiting**: 40% if SAP is kept at ≥80% of baseline vs 4% at ≥100%."
+      ]},
+      {"h": "4. Vasopressor", "points": [
+        "**Phenylephrine is standard**: a pure α-agonist with the best evidence.",
+        "**Ephedrine crosses the placenta** and causes fetal acidaemia.",
+        "Phenylephrine causes **reflex maternal bradycardia**.",
+        "Metaraminol and noradrenaline **preserve cardiac output**; noradrenaline carries an extravasation risk."
+      ]}
+    ],
+    "followup": "How do crystalloid preload, crystalloid co-load and colloid preload compare in preventing spinal hypotension?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are anaesthetising a 27-year-old woman for an elective Caesarean section under spinal anaesthesia. Her ward baseline SAP is 120 mmHg. You plan a prophylactic vasopressor strategy.",
+    "questions": [
+      "Describe your prophylactic strategy, including adjuncts.",
+      "How will you manage hypotension with bradycardia?",
+      "What happens after delivery?",
+      "How would you adapt your approach in special situations?"
+    ],
+    "answer": [
+      {"h": "1. Prophylaxis", "points": [
+        "Start **phenylephrine immediately after the spinal**: 100 µg/ml at 15–30 ml/h (25–50 µg/min).",
+        "**Aim for SAP ≥90% of baseline** (108 mmHg); give a 100 µg bolus if SAP falls below 80% (96 mmHg).",
+        "**Left uterine displacement ≥15°**.",
+        "A **1 L free-flowing crystalloid co-load**; colloid preload works but is rarely used in the UK."
+      ]},
+      {"h": "2. Bradycardia", "points": [
+        "Low HR with SAP **<90%**: ephedrine 3–6 mg.",
+        "SAP **<80% with HR <60**: glycopyrrolate or atropine.",
+        "This treats the reflex bradycardia that phenylephrine causes."
+      ]},
+      {"h": "3. After delivery", "points": [
+        "**Wean phenylephrine over about 5 min** after delivery.",
+        "**Oxytocin or carbetocin may drop the BP**.",
+        "Hypotension after delivery should prompt a search for **hidden bleeding**."
+      ]},
+      {"h": "4. Special situations", "points": [
+        "Bolus-only: **phenylephrine 50–100 µg, ephedrine 10 mg**, metaraminol 0.5 mg, adrenaline 10 µg.",
+        "**Labouring women have less hypotension**; don't delay a category 1 section for vasopressor set-up.",
+        "In **pre-eclampsia** use a lower phenylephrine dose."
+      ]}
+    ],
+    "followup": "What are the advantages of metaraminol or noradrenaline over phenylephrine?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 39-year-old woman, para 0, with an IVF dichorionic diamniotic (DCDA) twin pregnancy is seen in the anaesthetic clinic at 34 weeks. Twin A is cephalic and twin B breech. She plans a vaginal birth.",
+    "questions": [
+      "How do the physiological changes of pregnancy differ with twins?",
+      "What maternal and fetal complications are more common?",
+      "When and how should she be delivered?",
+      "What would you advise about labour analgesia, and where should she deliver?"
+    ],
+    "answer": [
+      {"h": "1. Exaggerated physiology", "points": [
+        "Blood volume rises **~400 ml more** than in a singleton, with **greater dilutional anaemia**.",
+        "**Higher HR, stroke volume and contractility**, leaving **less cardiac reserve**.",
+        "**More aortocaval compression** and a **lower FRC**, so faster desaturation when supine."
+      ]},
+      {"h": "2. Complications", "points": [
+        "Maternal mortality is up to **3×**; **pre-eclampsia ~9.5%** (earlier, atypical, HELLP), so **aspirin from 12 weeks**.",
+        "**Abruption 1–2%**, praevia 40% higher, and **atonic PPH** (~900 ml after twin vaginal birth).",
+        "Fetal: **prematurity in >50% of twins**, congenital anomaly 6–15%, vasa praevia, IUGR and ≥20% discordance.",
+        "Twin numbers are rising with **assisted reproduction and maternal age**."
+      ]},
+      {"h": "3. Delivery planning", "points": [
+        "**DCDA twins: 38–39 weeks** (MCDA 34–36; MCMA 32–34).",
+        "**Twins alone are not an indication for CS** (Twin Birth Study); CS is indicated for MCMA, a non-vertex twin A or triplets (NICE).",
+        "Twin A is cephalic, so vaginal birth is reasonable: success is about **74%**; **no ECV for twin B**."
+      ]},
+      {"h": "4. Labour analgesia and location", "points": [
+        "**Early neuraxial analgesia is strongly encouraged**; NICE says offer an epidural for twins and triplets.",
+        "It helps with **instrumental delivery and breech extraction** of twin B.",
+        "**CSE or dural puncture epidural** confirms placement; use **low-concentration LA + opioid**.",
+        "Twin B needs **emergency CS in ~9.5%** and **27% need anaesthetic intervention**, so deliver **in theatre or a delivery room with rapid access**, based on local risk stratification."
+      ]}
+    ],
+    "followup": "Why might a multiple pregnancy be expected to increase the spread of neuraxial local anaesthetic, and what does the evidence show?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 36-year-old woman with monochorionic monoamniotic (MCMA) twins is booked for elective Caesarean section at 33 weeks. Her haemoglobin is 98 g/L.",
+    "questions": [
+      "Why is she being delivered by Caesarean section at this gestation?",
+      "What anaesthetic technique would you use?",
+      "How would you manage hypotension?",
+      "What haemorrhage preparations would you make?"
+    ],
+    "answer": [
+      {"h": "1. Indication and timing", "points": [
+        "**MCMA twins are an indication for CS** (NICE), delivered at **32–34 weeks**.",
+        "MCMA pregnancies are **100% preterm** with **9.3% mortality**."
+      ]},
+      {"h": "2. Technique", "points": [
+        "**Neuraxial is preferred**; **spinal has been used up to quadruplets**.",
+        "An **epidural or CSE allows longer surgery**.",
+        "Increased **progesterone makes nerves more sensitive to local anaesthetic**, but the twin **ropivacaine ED50/90 is similar to singletons**.",
+        "Repeat the airway assessment and check for cardiorespiratory decompensation at preassessment."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "There is a **severe hypotension risk**, worsened by **more aortocaval compression**.",
+        "Use a **prophylactic phenylephrine infusion**."
+      ]},
+      {"h": "4. Haemorrhage", "points": [
+        "Expect **atonic PPH**, and she starts with **greater dilutional anaemia**.",
+        "Have **uterotonics and blood ready**.",
+        "Pre-eclampsia, abruption and praevia are also more common in multiples."
+      ]}
+    ],
+    "followup": "What anaesthetic options are there for fetoscopic laser surgery for twin–twin transfusion syndrome?"
+  }
+]

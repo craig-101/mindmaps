@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman, 2 days after Caesarean section, becomes acutely breathless and hypotensive (BP 82/50 mmHg, HR 125 bpm, SpO₂ 90% on air). You are trained in focused echocardiography and have a portable machine on the labour ward.",
+    "questions": [
+      "What is your initial approach, and why does early recognition matter?",
+      "What is the difference between a focused and a full echocardiogram?",
+      "Which views would you obtain, and what does each tell you?",
+      "What differential diagnoses could focused echo help separate in this woman?"
+    ],
+    "answer": [
+      {"h": "1. Initial approach", "points": [
+        "**Cardiac disease is the top cause of maternal death**; sepsis, VTE, amniotic fluid embolism and haemorrhage also feature.",
+        "**Delayed recognition** of the sick obstetric patient contributes to harm.",
+        "Start with an **ABCDE assessment, careful observations and basic investigations** before echo."
+      ]},
+      {"h": "2. Focused vs full echo", "points": [
+        "Focused echo is an **abbreviated point-of-care scan** that answers **yes/no questions**.",
+        "It detects **gross abnormalities only**.",
+        "A **normal focused scan does not mean a normal echo**, so refer gross findings for a full study."
+      ]},
+      {"h": "3. Views", "points": [
+        "**Parasternal short axis (PSAX)**: volume status and **all coronary territories**.",
+        "**Apical four-chamber (A4C)**: compares **RV with LV size**.",
+        "**Parasternal long axis (PLAX)**: **effusion and dissection**.",
+        "She is postpartum, so **subcostal and IVC views** are available; these are only usable postpartum.",
+        "**Choose the views to answer the clinical question.**"
+      ]},
+      {"h": "4. Differentials", "points": [
+        "**Pulmonary embolism**: a **dilated RV** with poor function, possibly visible thrombus.",
+        "**Hypovolaemia**: an **underfilled LV**.",
+        "**Peripartum cardiomyopathy** or myocardial ischaemia: **poor LV function**.",
+        "**Sepsis**, or other embolism (air, amniotic fluid), and **effusion or tamponade**."
+      ]}
+    ],
+    "followup": "What is the ROSE scan, and what does it include that a non-obstetric focused scan does not?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 38-year-old woman at 36 weeks with severe pre-eclampsia has been oliguric for 4 hours and is short of breath. The obstetric team asks whether she should have a fluid bolus. You perform a focused echo in left lateral tilt.",
+    "questions": [
+      "What normal pregnancy changes must you be aware of when interpreting the scan?",
+      "What practical issues affect image acquisition antenatally?",
+      "What might focused echo show in pre-eclampsia, and how can it guide fluids?",
+      "What training and governance are needed to provide this service?"
+    ],
+    "answer": [
+      {"h": "1. Normal pregnancy findings", "points": [
+        "**SVR falls and cardiac output rises**, with a **larger stroke volume and LV mass**.",
+        "**Mild tricuspid and mitral regurgitation** are normal.",
+        "**Small pericardial effusions** are common at term and should not be over-interpreted."
+      ]},
+      {"h": "2. Acquisition", "points": [
+        "Scan in **left lateral tilt**.",
+        "The heart sits **higher**, so parasternal windows are often good.",
+        "**Subcostal and IVC views are not available antenatally**, only postpartum.",
+        "**Large breasts** may limit apical views; **differentiate fetal from maternal heart rate**."
+      ]},
+      {"h": "3. Pre-eclampsia", "points": [
+        "Pre-eclampsia may cause **pulmonary oedema with a preserved ejection fraction (HFpEF)**.",
+        "The **LV may look normal on PSAX**, so a **diastolic assessment** is needed.",
+        "Echo can **guide fluids in oliguria**, avoiding fluid that would worsen pulmonary oedema."
+      ]},
+      {"h": "4. Training and governance", "points": [
+        "**Supervised training with a logbook**, and accreditation (as in the UK and Australia).",
+        "**Interpretation is the hard part**; know common misinterpretations.",
+        "Maintain competence with **≥50 scans a year**; practise on elective obstetric patients with consent.",
+        "**Store images electronically**, write a report in the notes with operator details, and attend quality-assurance meetings."
+      ]}
+    ],
+    "followup": "In a pregnant woman in cardiac arrest, what yes/no questions can focused echo answer?"
+  }
+]

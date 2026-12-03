@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman at 22 weeks' gestation presents with acute cholecystitis that has failed to settle. The surgeons propose laparoscopic cholecystectomy. She asks whether the anaesthetic could harm her baby's brain development.",
+    "questions": [
+      "What are the maternal and fetal risks of surgery in pregnancy?",
+      "How would you address her concern about anaesthetic drugs?",
+      "Is laparoscopy appropriate, and how would you prepare?",
+      "What physiological targets will you aim for intraoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Risks", "points": [
+        "Non-obstetric surgery occurs in **~1% of pregnancies**; maternal mortality is **0.4% vs 0.3%** non-pregnant and morbidity is similar.",
+        "Miscarriage is **~3× more likely after abdominal surgery**; preterm birth rises ~50% in the third trimester.",
+        "It is unclear whether harm comes from **disease, surgery or anaesthesia**.",
+        "The **biggest fetal risk is maternal hypoxia or hypotension**."
+      ]},
+      {"h": "2. Drugs and the fetus", "points": [
+        "**No current agent is teratogenic at clinical doses**; the diazepam–cleft lip link was disproved.",
+        "The **FDA 2016 warning** concerns neurodevelopment, but there is **no evidence to change technique**.",
+        "Regional anaesthesia and **shorter exposure may help**.",
+        "**Indicated surgery is the safest option**; don't use an unfamiliar technique because she is pregnant."
+      ]},
+      {"h": "3. Laparoscopy and preparation", "points": [
+        "**Laparoscopy is safe in all trimesters**; keep pneumoperitoneum ≤15 mmHg, with open entry late in pregnancy.",
+        "**No extra tests** just for pregnancy; plan for a difficult airway.",
+        "Plan **fetal monitoring and possible Caesarean** with obstetrics, and involve neonatology if viable.",
+        "Use **15–30° left tilt** from 18–20 weeks; document FHR before and after."
+      ]},
+      {"h": "4. Targets", "points": [
+        "Keep **BP at 80–100% of baseline**, because the uterus does not autoregulate; phenylephrine is preferred over ephedrine.",
+        "If hypotensive, **tilt left first**.",
+        "**Ventilate to the pregnancy PaCO₂** by increasing rate; avoid both hypo- and hypercapnia.",
+        "Keep her **normothermic**."
+      ]}
+    ],
+    "followup": "Would you use a rapid sequence induction at 22 weeks? Justify your answer."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman at 26 weeks' gestation needs an open reduction and internal fixation of a fractured ankle after a fall. She last ate 8 h ago and has a BMI of 24.",
+    "questions": [
+      "Which anaesthetic technique would you choose and what are the considerations?",
+      "If you give a general anaesthetic, what are the key points?",
+      "How do neuromuscular blockers and other drugs behave in pregnancy?",
+      "What is your postoperative plan?"
+    ],
+    "answer": [
+      {"h": "1. Technique", "points": [
+        "Choose what suits the operation; **regional gives less fetal exposure and better analgesia**.",
+        "**LAST risk is increased in pregnancy**, so watch doses.",
+        "If neuraxial: **co-load plus prophylactic phenylephrine**.",
+        "Aspiration risk is **low if fasted and not obese**, as she is."
+      ]},
+      {"h": "2. General anaesthesia", "points": [
+        "GA is the **most common technique**.",
+        "FRC falls **30–40%**, so desaturation is fast: preoxygenate to **FeO₂ >80%**.",
+        "**RSI from 15–18 weeks** is common but debated; failed intubation is ~1:533 at Caesarean.",
+        "Avoid **nasal airways** because of friable mucosa."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**NMBAs don't cross the placenta**.",
+        "**Sugammadex is not routine** because it binds progesterone; use **neostigmine with glycopyrrolate or atropine**, aiming for quantitative TOF >0.9 before extubation.",
+        "Volatiles **may reduce uterine tone**.",
+        "**Avoid ketamine**, which increases uterine tone."
+      ]},
+      {"h": "4. After surgery", "points": [
+        "**Good analgesia matters because pain triggers preterm labour**.",
+        "Use regional, paracetamol and wound infiltration; opioids short-term.",
+        "**NSAIDs only as short courses** in the second or early third trimester.",
+        "**Thromboprophylaxis for all**."
+      ]}
+    ],
+    "followup": "When is intraoperative fetal heart rate monitoring indicated, and who decides?"
+  }
+]

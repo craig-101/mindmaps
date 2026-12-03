@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are teaching a new obstetric anaesthesia trainee. She asks why we add opioids to the local anaesthetic in labour epidurals and spinals for Caesarean section, and which doses to use.",
+    "questions": [
+      "Why use adjuncts, and what would the ideal adjunct be like?",
+      "How do neuraxial opioids work, and how do lipophilic and hydrophilic opioids differ?",
+      "What epidural opioid doses would you use in labour and after Caesarean section?",
+      "What intrathecal opioid doses would you use, and what are the side effects?"
+    ],
+    "answer": [
+      {"h": "1. Why adjuncts", "points": [
+        "Higher LA doses cause **hypotension, motor block, instrumental delivery and LAST**; adjuncts reduce the LA dose without losing quality.",
+        "**None are FDA-approved** for neuraxial use; most are used off-label.",
+        "The ideal adjunct is **preservative-free**, has a known mechanism, is LA-compatible and works epidurally and intrathecally.",
+        "It gives **long analgesia without prolonged motor block**, with minimal systemic effects and no neurotoxicity."
+      ]},
+      {"h": "2. Opioid mechanism", "points": [
+        "Opioids act at **MOP receptors in the substantia gelatinosa**, causing hyperpolarisation.",
+        "They give **faster onset, better quality and longer duration**, and are LA-sparing.",
+        "**Hydrophilic morphine** spreads more cranially, causing **respiratory depression**.",
+        "**Lipophilic** fentanyl, sufentanil and diamorphine spread less; LA + lipophilic opioid is the gold standard for labour."
+      ]},
+      {"h": "3. Epidural opioids", "points": [
+        "Labour standard: **fentanyl 1–3 µg/ml or sufentanil 0.3–0.75 µg/ml**, reducing motor block, breakthrough pain and instrumental delivery.",
+        "**Morphine is not used for labour** because it is slow and cumulative.",
+        "After Caesarean: **morphine 2–4 mg or diamorphine 1–3 mg**.",
+        "**Tramadol** causes too much PONV."
+      ]},
+      {"h": "4. Intrathecal opioids", "points": [
+        "Caesarean: **fentanyl 15–20 µg or sufentanil 2–2.5 µg**.",
+        "**Morphine 50–100 µg or diamorphine 300 µg** give ~24 h analgesia; diamorphine also gives intraoperative analgesia.",
+        "**Pruritus occurs in almost 90%**; respiratory depression is 0.06% with morphine, so monitor especially in obesity or with sedatives.",
+        "In labour CSE, **sufentanil >5 µg or fentanyl >25 µg** causes fetal heart rate changes through uterine hypertonus."
+      ]}
+    ],
+    "followup": "How does adrenaline improve neuraxial block, and what are its drawbacks?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old primigravida in labour with an occipito-posterior baby has a working epidural with a sensory block to T10, but she has severe breakthrough back pain despite two top-ups of low-dose bupivacaine and fentanyl.",
+    "questions": [
+      "Which non-opioid adjuncts could help, and how do α₂ agonists work?",
+      "What is the role of epidural neostigmine?",
+      "Which adjuncts are not recommended and why?",
+      "What is the role of dexamethasone?"
+    ],
+    "answer": [
+      {"h": "1. α₂ agonists", "points": [
+        "α₂ agonists **block HCN channels**, inhibiting Aδ and C fibres.",
+        "**Epidural clonidine 50–100 µg** helps hard labour pain such as OP position; **75 µg for breakthrough pain**.",
+        "**Intrathecal clonidine is not recommended**: hypotension, sedation and fetal acidosis.",
+        "**Epidural dexmedetomidine 0.3–0.6 µg/ml** reduces pain with slight sedation, but its **bradycardia is resistant to atropine**."
+      ]},
+      {"h": "2. Neostigmine", "points": [
+        "An **acetylcholinesterase inhibitor** that does not cross the dura.",
+        "**Epidural 500–750 µg (± clonidine 75 µg)** for breakthrough pain with a working catheter.",
+        "**Check the catheter works** before adding adjuncts: here the T10 block confirms that.",
+        "**Intrathecal neostigmine** causes bradycardia, PONV and agitation, so avoid it."
+      ]},
+      {"h": "3. Not recommended", "points": [
+        "**Ketamine**: limited data, preservative neurotoxicity and psychomimetic effects.",
+        "**Magnesium**: longer analgesia but possible neurotoxicity.",
+        "**Bicarbonate**: speeds onset by 2–5 min but has no preservative-free form.",
+        "Only **preservative-free preparations** should be given neuraxially."
+      ]},
+      {"h": "4. Dexamethasone", "points": [
+        "**Intrathecal dexamethasone** prolongs block and reduces shivering.",
+        "**IV dexamethasone** gives similar benefit with fewer concerns.",
+        "**IV 4–16 mg** (authors suggest 0.1 mg/kg) is preferred."
+      ]}
+    ],
+    "followup": "Why is morphine not used in labour epidurals?"
+  }
+]

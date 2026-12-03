@@ -1,0 +1,128 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman at 23 weeks is referred to a fetal medicine centre. Her fetus has an open myelomeningocele with the lesion at L4, and she is a candidate for open fetal repair. She is otherwise well.",
+    "questions": [
+      "Why intervene on the fetus, and what are the three classes of fetal procedure?",
+      "What is the evidence for myelomeningocele repair and who qualifies?",
+      "What would your preoperative assessment include?",
+      "Describe your anaesthetic for open fetal surgery."
+    ],
+    "answer": [
+      {
+        "h": "1. Why and how",
+        "points": [
+          "Aims: **prevent fetal demise** (hydrops signals the need), **improve postnatal quality of life** (MMC), and **ease transition to extrauterine life** (EXIT).",
+          "Maternal mirror syndrome: treating the fetus saves the mother.",
+          "Classes: **minimally invasive/fetoscopic** (no hysterotomy), **open** (laparotomy and hysterotomy, pregnancy continues), and **EXIT** (hysterotomy, fetus delivered at the end)."
+        ]
+      },
+      {
+        "h": "2. Myelomeningocele",
+        "points": [
+          "The **MOMS trial** showed better neurological outcome, but **more preterm birth, abruption and uterine dehiscence**.",
+          "NHS England commissioned it in 2018.",
+          "Criteria: **19⁺⁰–25⁺⁶ weeks, lesion below T1**, so she qualifies.",
+          "**Fetoscopic repair allows vaginal delivery**."
+        ]
+      },
+      {
+        "h": "3. Preoperative",
+        "points": [
+          "Ask about **supine hypotension and back pain**; examine airway and spine.",
+          "Group and screen; **cross-match for open or EXIT** procedures.",
+          "Psychosocial evaluation and counselling; **steroids if at a viable gestation**."
+        ]
+      },
+      {
+        "h": "4. Open fetal surgery",
+        "points": [
+          "**Low thoracic epidural** and two large-bore cannulas; **RSI** and arterial line; phenylephrine or ephedrine for BP.",
+          "**Volatile at 1.5–2 MAC for uterine relaxation**, vital for operating conditions and fetal perfusion; SIVA (propofol + remifentanil) lowers desflurane need.",
+          "**Restrict crystalloid to 500–1000 ml** because of the risk of **maternal pulmonary oedema**.",
+          "Tocolysis: **MgSO₄ 6 g at hysterotomy closure, then 2–4 g/h**."
+        ]
+      }
+    ],
+    "followup": "During the repair the fetal heart rate falls. What is your stepwise response?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During open fetal surgery at 24 weeks, ultrasound shows the fetal heart rate falling to 80 bpm. Maternal BP is 85/45 on 2 MAC sevoflurane. The surgeons have the fetus partly exposed.",
+    "questions": [
+      "What is your first priority?",
+      "What fetal anaesthesia and monitoring is used?",
+      "What fetal resuscitation drugs would you give and at what doses?"
+    ],
+    "answer": [
+      {
+        "h": "1. Mother first",
+        "points": [
+          "**Fix maternal haemodynamics first**: optimise the mother, because fetal perfusion depends on her BP.",
+          "**Check for cord compression**.",
+          "Warm Ringer's lactate keeps the fetus **buoyant and warm**."
+        ]
+      },
+      {
+        "h": "2. Fetal anaesthesia and monitoring",
+        "points": [
+          "IM **fentanyl 20 µg/kg, vecuronium 0.2 mg/kg and atropine 20 µg/kg** to the fetus.",
+          "Monitor with **ultrasound heart rate, progressing to continuous echo**."
+        ]
+      },
+      {
+        "h": "3. Fetal rescue",
+        "points": [
+          "**Atropine 20 µg/kg** and **adrenaline 10 µg/kg**.",
+          "**Calcium gluconate 50 mg/kg**.",
+          "**O-negative blood** prepared in advance."
+        ]
+      }
+    ],
+    "followup": "What maternal risks does open fetal myelomeningocele repair carry for the rest of this pregnancy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A fetus at 34 weeks has congenital high airway obstruction syndrome (CHAOS). The team plans an EXIT procedure at term. You are the obstetric anaesthetist.",
+    "questions": [
+      "What other conditions are treated by fetal intervention?",
+      "How does anaesthesia for EXIT differ from open fetal surgery?",
+      "What happens after the cord is clamped?",
+      "How would you plan and prepare for an EXIT procedure?"
+    ],
+    "answer": [
+      {
+        "h": "1. Conditions",
+        "points": [
+          "Fetal anaemia: **intrauterine transfusion**; TTTS: **fetoscopic laser** of anastomoses; TRAP: radiofrequency ablation of the cord.",
+          "CDH: **fetoscopic tracheal occlusion (FETO)**; aortic stenosis/HLHS: balloon valvuloplasty.",
+          "Lung masses, urinary obstruction (vesicoamniotic shunt), and SCT, whose **steal causes high-output failure**.",
+          "**CHAOS: decompress the trachea, EXIT at term**."
+        ]
+      },
+      {
+        "h": "2. EXIT vs open",
+        "points": [
+          "EXIT involves hysterotomy with the **fetus delivered at the end**, so pregnancy does not continue.",
+          "**No magnesium and no fluid restriction** in EXIT.",
+          "It still needs uterine relaxation, and a **NICU team and second theatre**."
+        ]
+      },
+      {
+        "h": "3. After cord clamp",
+        "points": [
+          "**Cut the volatile and start oxytocin**: switch quickly from relaxation to uterotonics to prevent haemorrhage."
+        ]
+      },
+      {
+        "h": "4. Planning",
+        "points": [
+          "**32% of EXITs occur early and 18% at night**, so a plan must be ready in advance.",
+          "**Simulate and plan resources across three teams** and rehearse with all of them.",
+          "Prepare fetal resuscitation drugs and blood in advance."
+        ]
+      }
+    ],
+    "followup": "What anaesthetic would you use for a minimally invasive fetoscopic laser procedure for TTTS?"
+  }
+]

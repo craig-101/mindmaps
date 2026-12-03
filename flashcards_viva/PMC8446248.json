@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 33-year-old woman with a BMI of 48 is booked for elective Caesarean section at 39 weeks. Her spinous processes are impalpable. You plan a spinal anaesthetic and decide to scan her back first.",
+    "questions": [
+      "Why use ultrasound for neuraxial blocks in obstetrics?",
+      "Describe how you would perform the pre-procedural scan.",
+      "How accurate is palpation at identifying the level, and why does it matter?",
+      "What adjustments are needed in obesity, scoliosis and previous spinal surgery?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "There are **>270,000 obstetric neuraxial procedures** a year in the UK, many in obese or pre-eclamptic women or for time-critical CS.",
+        "**General anaesthesia is high risk** in obstetrics, so a reliable block matters.",
+        "In obese CS, ultrasound improved **first-attempt success to 92% vs 44%**, with fewer punctures, levels and redirections.",
+        "**NICE has recommended ultrasound for epidurals since 2008**."
+      ]},
+      {"h": "2. Scanning technique", "points": [
+        "Use a **low-frequency (2–5 MHz) curvilinear probe**.",
+        "**Paramedian sagittal oblique view**: 1–3 cm lateral, angled medially; over the sacrum then up, the laminae form a 'saw sign', so **count up from L5–S1** and mark levels.",
+        "**Transverse view**: the articular and transverse processes form a 'flying bat', and the posterior and anterior complexes an **'equal sign'** at the interspace.",
+        "Mark the midline and interspace, **freeze and measure depth**, and hold the needle at the **same angle as the probe** gave the best image."
+      ]},
+      {"h": "3. Level identification", "points": [
+        "Palpation is **wrong in 71%, usually too high**; palpated Tuffier's line lies at or above L4–5 in term women.",
+        "The **conus ends between T12 and L3**, below L1 in many, so a high puncture risks cord injury.",
+        "Ultrasound identifies L3–4 in about **71–76%**.",
+        "Stay **below L3** ('Reynolds' zone')."
+      ]},
+      {"h": "4. Difficult anatomy", "points": [
+        "In obesity ultrasound **predicts depth within about 1 cm**.",
+        "**Press lightly** when measuring depth: compressing tissue underestimates it.",
+        "In scoliosis, **rotate the probe until structures are symmetrical**.",
+        "After previous surgery, **find a preserved interspace**."
+      ]}
+    ],
+    "followup": "What does ultrasound show you about the ligamentum flavum and dura, and how does that help needle insertion?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are the training lead for obstetric anaesthesia. A colleague argues that ultrasound for neuraxial blocks is unnecessary because experienced anaesthetists rarely fail with landmarks.",
+    "questions": [
+      "What does the meta-analysis evidence show?",
+      "What role does ultrasound have in training?",
+      "What are the barriers to routine use, and how would you answer your colleague?"
+    ],
+    "answer": [
+      {"h": "1. Evidence", "points": [
+        "Ultrasound **increases first-pass success without lengthening total procedure time**.",
+        "The **greatest benefit is when difficulty is predicted**.",
+        "It **reduces failed blocks and bloody taps**, as well as back pain and headache.",
+        "With a transverse approach, success is about **92%, with 74% needing no redirection**, plus less insertion pain and more complete analgesia."
+      ]},
+      {"h": "2. Training", "points": [
+        "It improves success during a **trainee's first 60 epidurals**, so consider it a first-line teaching tool for novices.",
+        "Learning takes about **20 supervised scans**, with 30–40 for competence.",
+        "**90% accuracy** is reached after 22–36 procedures.",
+        "It **speeds up learning** of the underlying anatomy."
+      ]},
+      {"h": "3. Barriers and response", "points": [
+        "Experts have a **low baseline failure rate**, and benefit is mixed when landmarks are easy.",
+        "However, **routine use is needed to stay competent** for difficult cases, so scan easy backs too.",
+        "**Palpable spines may hide mild scoliosis**, which ultrasound reveals.",
+        "Landmark palpation is **inaccurate, especially in pregnancy**, which matters for level selection."
+      ]}
+    ],
+    "followup": "Why does palpation tend to place the chosen interspace too high in term pregnant women?"
+  }
+]

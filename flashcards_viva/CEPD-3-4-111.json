@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old primigravida of short stature had a prolonged labour with an epidural and a rotational forceps delivery of a 4.3 kg baby. The next day she has a left foot drop. The midwife asks you to review her because 'the epidural has damaged a nerve'.",
+    "questions": [
+      "How common is neurological dysfunction after delivery, and what is the usual cause?",
+      "What are the likely lesions causing her foot drop, and how would you distinguish them?",
+      "How would you distinguish an obstetric palsy from nerve root trauma caused by the block?",
+      "What is the expected recovery?"
+    ],
+    "answer": [
+      {"h": "1. Incidence and cause", "points": [
+        "Post-partum neurological dysfunction occurs in **up to 20%** of women, but is **clinically important in about 1 in 500**.",
+        "Neurological complications attributed to epidurals range from **0–36 per 10 000**, and about **35 per 10 000** for spinals.",
+        "Most post-partum neurology is **obstetric, not caused by the block**: risk factors are **prolonged labour and forceps**.",
+        "A **peripheral** pattern of deficit points to an obstetric cause."
+      ]},
+      {"h": "2. Foot drop", "points": [
+        "**Lumbosacral trunk (L4–5)** compression on the **sacral ala** by the fetal head, typically in a **short mother with a large baby**, as here.",
+        "**Common peroneal nerve** compression in **lithotomy**.",
+        "**Nerve conduction studies** localise the lesion and so separate these causes."
+      ]},
+      {"h": "3. Obstetric palsy vs root trauma", "points": [
+        "Root trauma follows **needle or catheter injury or intraneural local anaesthetic**.",
+        "There is often **paraesthesia on insertion**, so check the anaesthetic record and ask her.",
+        "Root damage gives a **dermatomal** sensory loss, whereas obstetric palsies follow a **peripheral nerve** distribution.",
+        "**Bilateral signs or loss of bladder function** suggest a central cause and are an **emergency**."
+      ]},
+      {"h": "4. Recovery and follow-up", "points": [
+        "Obstetric palsies are usually **neurapraxia** and recover by **3 months**.",
+        "**Axonotmesis** may take **up to 3 years** to recover.",
+        "Root trauma recovers over **weeks to months** and needs **follow-up**.",
+        "**Follow up all prolonged blocks** so that serious causes are not missed."
+      ]}
+    ],
+    "followup": "Which nerve is affected in meralgia paraesthetica, and what are its features?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman had an epidural for labour that was left in for 3 days after a Caesarean section for postoperative analgesia. A week later she presents with severe back pain, local tenderness and a fever of 38.6 °C, and now describes shooting pains down one leg.",
+    "questions": [
+      "What is the most likely diagnosis and how does it progress?",
+      "What is the likely organism and the main risk factor?",
+      "How does this differ from an epidural haematoma, and how would you investigate and treat both?",
+      "How can bacterial meningitis after spinal anaesthesia be prevented?"
+    ],
+    "answer": [
+      {"h": "1. Epidural abscess", "points": [
+        "Classic features are **back pain, tenderness and fever**.",
+        "It progresses from **root pain → weakness → paralysis**, so the radicular pain here is a warning sign.",
+        "It is rare: **<4 per 100 000**.",
+        "Serious neuraxial sequelae are rare but **need urgent review and early treatment**."
+      ]},
+      {"h": "2. Organism and risk", "points": [
+        "The usual organism is **Staphylococcus aureus**.",
+        "Risk **increases with catheter duration**, relevant here as the catheter stayed in for 3 days."
+      ]},
+      {"h": "3. Haematoma vs abscess", "points": [
+        "Haematoma presents as a **block that persists >8 h after the last dose**, rather than with fever.",
+        "Prevent it by **no block within 10 h of LMWH** (in this 2003 review; now 12 h for prophylactic and 24 h for treatment doses); **platelets >80** are usually acceptable.",
+        "Both need **urgent MRI and decompression**: treat early to limit permanent damage.",
+        "NAP3 (2009) gives permanent harm after obstetric blocks of **2–4 per 100 000**."
+      ]},
+      {"h": "4. Meningitis", "points": [
+        "Occurs in up to **1.5 per 10 000 spinals**.",
+        "The usual organism is **Streptococcus viridans** from the **operator's mouth**, so **wear a face mask**.",
+        "A **chemical meningitis** can follow chlorhexidine contamination.",
+        "**Treat empirically** while the cause is established."
+      ]}
+    ],
+    "followup": "Why is it unsafe to assume that a spinal at the 'L3/4' space is below the conus medullaris?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Five days after an accidental dural puncture during labour epidural insertion, a 28-year-old woman complains of double vision when looking to one side.",
+    "questions": [
+      "Which cranial nerve is most likely affected and why?",
+      "What is the prognosis and can it be prevented?",
+      "What other rare neuraxial complications should you know about?"
+    ],
+    "answer": [
+      {"h": "1. Cranial nerve palsy", "points": [
+        "Cranial nerve palsies follow **CSF leak**; the **VI nerve is the commonest**.",
+        "This causes **diplopia**.",
+        "**Facial palsy** in pregnancy can also occur, related to **oedema**, and is not due to the block."
+      ]},
+      {"h": "2. Prognosis and prevention", "points": [
+        "Cranial nerve palsy usually **recovers in weeks**.",
+        "An **early blood patch may prevent** it by stopping the CSF leak."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "**Anterior spinal artery syndrome** is associated with **hypotension**.",
+        "**Cauda equina syndrome** gives saddle anaesthesia and bladder dysfunction; it has been linked to **5% lidocaine**.",
+        "**Arachnoiditis** is progressive with a **poor prognosis**; use **no preservative-containing drugs** neuraxially.",
+        "**Label epidural lines clearly** to prevent wrong-route injection."
+      ]}
+    ],
+    "followup": "How would you distinguish a femoral from an obturator nerve injury after delivery?"
+  }
+]

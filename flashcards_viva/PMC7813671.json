@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old primigravida with chronic hypertension and a BMI of 34 attends booking at 10 weeks. She takes ramipril. She asks what her risk of pre-eclampsia is and what can be done to reduce it.",
+    "questions": [
+      "How are the hypertensive disorders of pregnancy defined?",
+      "What are her risk factors for pre-eclampsia?",
+      "What measures reduce her risk?",
+      "How should her antihypertensive treatment be changed, and what is the BP target?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "Hypertension is **≥140/90 mmHg on two occasions ≥4 h apart**.",
+        "**Chronic hypertension** is present before 20 weeks (including white-coat hypertension); **gestational hypertension** is new after 20 weeks without pre-eclampsia features.",
+        "**Pre-eclampsia (ISSHP)** is new hypertension at ≥20 weeks plus at least one feature: proteinuria (PCR ≥30 mg/mmol or ACR ≥8), AKI (creatinine ≥90 µmol/L), ALT ≥70, neurological features, platelets <150 or uteroplacental dysfunction.",
+        "**25% of chronic or gestational hypertension progresses to pre-eclampsia**; HELLP is a severe form."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "Strong: **previous pre-eclampsia, chronic hypertension, BMI >30, diabetes**, APS/SLE and CKD.",
+        "Moderate: **primiparity, age ≥40**, twins, IVF, family history, new partner and a pregnancy gap >5 years.",
+        "She has **strong risk factors** (chronic hypertension, BMI >30) and moderate ones (primiparity)."
+      ]},
+      {"h": "3. Prevention", "points": [
+        "**Aspirin 75–150 mg from 12 weeks** if she has a high risk factor, or ≥2 moderate risk factors.",
+        "ASPRE showed pre-eclampsia rates of **1.6% vs 4.3%** with aspirin.",
+        "**Calcium >1 g/day** if dietary intake is low.",
+        "**Exercise helps; high-dose folic acid does not**."
+      ]},
+      {"h": "4. BP treatment", "points": [
+        "**Stop ACE inhibitors, ARBs and thiazides**, so her ramipril must be changed; avoid atenolol.",
+        "Use **labetalol first, then nifedipine, then methyldopa**.",
+        "Treat at ≥140/90 and **target ≤135/85 mmHg**.",
+        "The main aim is to **prevent haemorrhagic stroke**."
+      ]}
+    ],
+    "followup": "What long-term follow-up does a woman with a hypertensive disorder of pregnancy need, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 31-year-old woman at 36 weeks with pre-eclampsia has a BP of 168/114 mmHg sustained for 20 min, with a headache and visual disturbance. Platelets are 95 × 10⁹/L. Shortly afterwards she has a generalised seizure.",
+    "questions": [
+      "What makes this severe pre-eclampsia, and how will you treat the hypertension?",
+      "How will you manage the seizure and subsequent magnesium therapy?",
+      "How will you manage her fluids, and what if she develops pulmonary oedema?",
+      "How can PlGF-based testing help in suspected pre-eclampsia?"
+    ],
+    "answer": [
+      {"h": "1. Severe features and acute BP control", "points": [
+        "Severe features include **SBP ≥160 or DBP ≥110**, platelets ≤100, refractory headache and visual disturbance.",
+        "A **hypertensive emergency is ≥160/110 for ≥15 min**, managed in HDU.",
+        "**Labetalol 20 mg IV**, in increments up to 80 mg.",
+        "Or **hydralazine 5–10 mg** ± 500 ml crystalloid, or **oral nifedipine 10 mg then 20 mg** (not with magnesium)."
+      ]},
+      {"h": "2. Eclampsia", "points": [
+        "**Magnesium sulphate is first line** to treat and prevent eclamptic seizures.",
+        "Give **4–6 g over 20–30 min, then 1–2 g/h for 24 h**; recurrent seizures need a further 2–4 g bolus.",
+        "Target **2–4 mmol/L**, monitoring reflexes and respiratory rate.",
+        "Treat toxicity with **10 ml of 10% calcium gluconate**."
+      ]},
+      {"h": "3. Fluids and pulmonary oedema", "points": [
+        "**Restrict fluids to 80 ml/h** when severe features are present.",
+        "**Most pulmonary oedema occurs after delivery**, so restriction continues postpartum.",
+        "Treat with a **GTN infusion 5–100 µg/min and furosemide 20–60 mg**.",
+        "Use **oxytocin for the third stage and avoid ergometrine**, which raises BP."
+      ]},
+      {"h": "4. Prediction tests", "points": [
+        "**PlGF <12 pg/ml** suggests delivery within 14 days is likely.",
+        "PlGF has an **NPV of 98%**; an sFlt-1/PlGF ratio ≤38 has an NPV of 99.3%, so they are good at ruling out.",
+        "NICE recommends use **from 20 to 35 weeks** to rule out pre-eclampsia.",
+        "**PREP-S (≤34 weeks) and fullPIERS** predict maternal risk only."
+      ]}
+    ],
+    "followup": "When should delivery be planned for a woman with pre-eclampsia after 37 weeks?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old woman with severe pre-eclampsia at 38 weeks is on magnesium and needs a Caesarean section. Her platelet count from 8 h ago was 110 × 10⁹/L.",
+    "questions": [
+      "Is neuraxial anaesthesia appropriate, and what checks are needed first?",
+      "If she needs general anaesthesia, how will you obtund the pressor response?",
+      "What are the specific airway and neuromuscular considerations?"
+    ],
+    "answer": [
+      {"h": "1. Neuraxial", "points": [
+        "An epidural **helps control BP and can be topped up for CS**.",
+        "Check a **platelet count within 6 h**, sooner in HELLP, so hers needs repeating.",
+        "**Haematoma risk is <0.2% if platelets are >70**.",
+        "If neuraxial is contraindicated in labour, **remifentanil PCA** is an alternative."
+      ]},
+      {"h": "2. Pressor response", "points": [
+        "Laryngoscopy can cause a surge in BP, and **stroke is the big risk**.",
+        "Use **alfentanil 25 µg/kg or remifentanil 1 µg/kg**.",
+        "**Keep MAP <110 mmHg**."
+      ]},
+      {"h": "3. Airway and paralysis", "points": [
+        "Use a **videolaryngoscope and a smaller tube (5.5–6.5 mm)** for the oedematous airway.",
+        "**Magnesium potentiates non-depolarising muscle relaxants**.",
+        "Use **rocuronium 1.2 mg/kg with sugammadex** available for reversal."
+      ]}
+    ],
+    "followup": "What are the signs of magnesium toxicity and how would you treat it?"
+  }
+]

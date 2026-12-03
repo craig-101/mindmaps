@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman with a mechanical mitral valve is referred to the anaesthetic clinic at 26 weeks. She has been on warfarin 7 mg daily, switched to LMWH between 6 and 12 weeks, and is now back on warfarin. She is in sinus rhythm and asymptomatic.",
+    "questions": [
+      "What are the risks to her and her baby?",
+      "Compare the anticoagulant options in pregnancy and explain her regimen.",
+      "What will your anaesthetic assessment include?",
+      "Outline the plan for planned delivery, including neuraxial timing."
+    ],
+    "answer": [
+      {"h": "1. Maternal and fetal risk", "points": [
+        "She is **mWHO class III**, with adverse events in about 40% of these pregnancies.",
+        "Maternal mortality is **0.9–2.9%**, thromboembolic complications 2.7–11.2% and major bleeding 1.3–11%.",
+        "Preterm birth occurs in about **27%** and SGA in about 26%.",
+        "Her **mitral position** raises thrombotic risk, as does increased anticoagulant clearance in pregnancy."
+      ]},
+      {"h": "2. Anticoagulation", "points": [
+        "**Vitamin K antagonists give the lowest thromboembolic (2.7%) and mortality (0.9%) rates**, with INR targets of 2.5–3.5 mitral and 2–3 aortic.",
+        "But VKAs cause embryopathy/fetopathy, miscarriage and an anticoagulated fetus; the **fetal risk is dose-dependent**, with warfarin ≤5 mg much safer.",
+        "**Heparins do not cross the placenta**: LMWH BD (peak anti-Xa 0.8–1.2 IU/ml, trough >0.6) gives 92% live births but thromboembolism 8.7% and mortality 2.9%; UFH carries the highest maternal risk.",
+        "As her dose is **>5 mg, a sequential regimen** (heparin weeks 6–12 then VKA) or LMWH throughout is recommended, chosen by shared decision-making, with regimen switches done in hospital."
+      ]},
+      {"h": "3. Anaesthetic assessment", "points": [
+        "Care belongs in a **cardio-obstetric team in a specialist centre**, with anaesthetic review by 28 weeks and a documented peripartum plan.",
+        "Establish **valve type, position and number**, AF and any previous stroke, plus symptoms of dyspnoea, syncope or palpitations.",
+        "**Loss of the valve click or a new murmur suggests thrombosis** and needs urgent echo.",
+        "Echo assesses gradient, valve area and thrombus or pannus; check **NT-proBNP**."
+      ]},
+      {"h": "4. Planned delivery", "points": [
+        "**Vaginal birth is preferred**.",
+        "**Stop the VKA at 36 weeks** (ESC) and convert to LMWH or IV UFH; convert LMWH to IV UFH **≥36 h before delivery**.",
+        "**Stop IV UFH 4–6 h before delivery**; a block needs UFH stopped ≥4 h with a normal aPTT, therapeutic LMWH ≥24 h, or an INR ≤1.4 on a VKA.",
+        "An **epidural is preferred** because it avoids GA for emergency delivery; without a block, offer Entonox, IM opioid or remifentanil PCA."
+      ]}
+    ],
+    "followup": "When and how would you restart anticoagulation after delivery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman with a mechanical aortic valve at 34 weeks presents in established preterm labour. She is still taking warfarin and her INR is 2.8.",
+    "questions": [
+      "How should she be delivered and why?",
+      "How will you reverse her anticoagulation?",
+      "How will you manage anticoagulation after delivery?",
+      "How would you recognise and manage suspected valve thrombosis?"
+    ],
+    "answer": [
+      {"h": "1. Mode of delivery", "points": [
+        "A woman in labour on warfarin needs **Caesarean delivery**, because the **fetus is also anticoagulated** and vaginal birth risks fetal bleeding.",
+        "With an INR above 1.4 a **neuraxial block is contraindicated**, so this will be **under general anaesthesia**.",
+        "This is why emergency anaesthesia must be **planned in advance**, as anticoagulation may prevent a block."
+      ]},
+      {"h": "2. Reversal", "points": [
+        "Reverse with **4-factor PCC plus vitamin K**.",
+        "**Protamine is rarely used** because of the thrombosis risk.",
+        "Protamine is in any case **ineffective for LMWH**.",
+        "Know the **current regimen and time of the last dose** before any procedure."
+      ]},
+      {"h": "3. Postpartum anticoagulation", "points": [
+        "Start **IV UFH 4–6 h after delivery**, aiming for an aPTT of 50–70 s then 55–85 s.",
+        "Prophylactic LMWH can be given **4 h after a block or catheter removal**.",
+        "**Delay therapeutic LMWH for up to 24 h** given the PPH risk.",
+        "**Switch back to warfarin at about 7 days**."
+      ]},
+      {"h": "4. Valve thrombosis and stroke", "points": [
+        "Suspect it with a **muffled valve click or new murmur**; get an **urgent echo**.",
+        "**tPA is used for right-sided thrombosis**, with surgery if she is unstable.",
+        "For stroke, involve **neurology and neuroradiology early**.",
+        "The **anaesthetist leads resuscitation and transfer**."
+      ]}
+    ],
+    "followup": "If she needed a termination of pregnancy earlier in gestation, which method is preferred?"
+  }
+]

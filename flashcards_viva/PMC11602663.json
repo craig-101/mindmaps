@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman, para 2, has a 2000 ml postpartum haemorrhage after vaginal delivery, mainly from uterine atony. She is tachycardic and still bleeding. The laboratory fibrinogen will take an hour; a ROTEM machine is available on the labour ward.",
+    "questions": [
+      "How does haemostasis change in pregnancy?",
+      "Why is fibrinogen so important in PPH?",
+      "How does viscoelastic testing help you?",
+      "How would you replace fibrinogen and other blood products?"
+    ],
+    "answer": [
+      {"h": "1. Haemostasis in pregnancy", "points": [
+        "Pregnancy is **hypercoagulable**: most clotting factors rise (not XI or XIII); **fibrinogen is 3.5–6.5 g/L at term**.",
+        "**Protein S falls** and **fibrinolysis is reduced** (lower t-PA), but **fibrinolysis surges at delivery**.",
+        "Blood volume rises **40–50%**, causing dilutional anaemia and gestational thrombocytopenia.",
+        "**PPH is the leading cause of maternal death** (up to 27%), and **~79% is due to atony**."
+      ]},
+      {"h": "2. Fibrinogen", "points": [
+        "**Fibrinogen <2 g/L has a PPV of 100%** for severe PPH; **>4 g/L has an NPV of 79%**.",
+        "Because term levels are high, **2 g/L in a parturient is dangerously low**.",
+        "**Dilutional coagulopathy** occurs only with very large volume resuscitation."
+      ]},
+      {"h": "3. Viscoelastic testing", "points": [
+        "ROTEM gives results in **~10 min vs ~60 min** for laboratory fibrinogen.",
+        "**FIBTEM** removes the platelet contribution (cytochalasin D), isolating fibrinogen function.",
+        "**FIBTEM A5 12 mm ≈ fibrinogen 2 g/L**; **A5 <10 mm** is linked to prolonged bleeding.",
+        "It also **detects hyperfibrinolysis** and guides targeted therapy."
+      ]},
+      {"h": "4. Replacement", "points": [
+        "Target **fibrinogen >2 g/L or FIBTEM A5 >12 mm** (higher if bleeding); OBS2 supports giving it **only if FIBTEM A5 <12 mm** and FIB-PPH and FIDEL showed **no benefit from empirical fibrinogen**.",
+        "**Concentrate**: fast, exact dose, viral inactivation but costly. **Cryoprecipitate**: also contains vWF, FVIII and FXIII but has a variable dose and needs thawing.",
+        "**FFP contains only 2–2.5 g/L fibrinogen**, so it may dilute pregnant levels; use it for overt coagulopathy **after fibrinogen**, keeping PT/APTT <1.5×.",
+        "**Platelets**: keep >50 ×10⁹/L, transfusing at 75 in active PPH; products carry risks of TRALI, TACO, reactions and platelet sepsis."
+      ]}
+    ],
+    "followup": "What is the evidence for tranexamic acid in PPH, and how would you dose it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old woman with known type 1 von Willebrand disease has ongoing bleeding at Caesarean section despite uterotonics and tranexamic acid. The haematologist is on the phone.",
+    "questions": [
+      "What is the role of desmopressin here, and what are its risks?",
+      "What is the evidence for tranexamic acid, including prophylaxis?",
+      "What is the place of PCC and recombinant factor VIIa?",
+      "What topical haemostatic agents could the surgeons use?"
+    ],
+    "answer": [
+      {"h": "1. Desmopressin", "points": [
+        "It **releases stored vWF**, so is used for **type 1 vWD with PPH**, as here.",
+        "It has **little use in types 2 and 3** and is **contraindicated in type 2B**.",
+        "It causes **hyponatraemia**, so **restrict free water for 24 h**; **tachyphylaxis** limits repeat doses."
+      ]},
+      {"h": "2. Tranexamic acid", "points": [
+        "**1 g IV in PPH, repeated at 30 min** if bleeding continues.",
+        "**WOMAN trial**: reduced death from bleeding, best **within 3 h** (NNT ~271), with **no increase in thromboembolism**.",
+        "Prophylaxis at **vaginal birth: no benefit**; at **CS: ~100 ml less blood loss** but no change in transfusion."
+      ]},
+      {"h": "3. PCC and rFVIIa", "points": [
+        "**PCC has no current role in PPH**; it is for warfarin reversal.",
+        "**rFVIIa** was EMA-approved in 2022 for **refractory PPH**; a survey reported **>80% response but thrombotic events**.",
+        "Outcomes are **worse in amniotic fluid embolism**.",
+        "RCOG: use only for **life-threatening PPH, with haematology input**."
+      ]},
+      {"h": "4. Topical agents", "points": [
+        "**Flowable gelatin + thrombin** (Floseal, Surgiflo) **work despite factor deficiency**.",
+        "**Fibrin sealants** (Tisseel, Evicel) are absorbed in ~14 days.",
+        "Discuss them with the surgeons during operative PPH."
+      ]}
+    ],
+    "followup": "Which obstetric conditions cause consumptive coagulopathy or DIC, and why should you expect it early?"
+  }
+]

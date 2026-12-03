@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old primigravida at 37 weeks has a meningioma found earlier in pregnancy. An MRI 4 weeks ago shows no midline shift and open basal cisterns. She is neurologically intact and now in early labour requesting an epidural.",
+    "questions": [
+      "What is the key risk of neuraxial block with intracranial pathology?",
+      "How do pregnancy and labour affect intracranial physiology?",
+      "Which conditions contraindicate dural puncture and which are usually safe?",
+      "How will you reduce risk if you proceed?"
+    ],
+    "answer": [
+      {"h": "1. Key risk", "points": [
+        "The question is not 'raised ICP?' but **'could a dural leak cause herniation?'**",
+        "**Dural puncture → CSF leak → pressure gradient → herniation**.",
+        "Accidental dural puncture with an epidural occurs in **0.5–1.5%**, and a 17G hole is larger.",
+        "**Epidural boluses transiently raise ICP**, and spinal hypotension lowers CPP, so give a prophylactic vasopressor."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "**CPP = MAP − ICP**, target 60–70 mmHg; normal ICP is 7–15 mmHg.",
+        "**Contractions raise CSF pressure by ~30 mmHg** and second-stage pushing by up to 53 mmHg; good analgesia limits these pain-related surges.",
+        "Uterine blood flow is **not autoregulated**, so it is BP-dependent.",
+        "Normal PaCO₂ is ~4 kPa; target 3.3–4.0 kPa and avoid extreme hypocapnia, which causes **uterine vasoconstriction**."
+      ]},
+      {"h": "3. Avoid vs usually safe", "points": [
+        "**Avoid dural puncture** with obstructive hydrocephalus, tumour with significant mass effect, or a decompensating neurological state.",
+        "**Usually safe**: tumour without mass effect or raised ICP (as here), communicating hydrocephalus, stable AVM, and pre-eclampsia without an acute neurological event.",
+        "**Idiopathic intracranial hypertension** is not a contraindication: there is no gradient and LP is therapeutic.",
+        "Consult neurosurgery if mass effect is **small or localised**."
+      ]},
+      {"h": "4. Reducing risk", "points": [
+        "**Imaging within 2 months** of delivery (MRI) and an **MDT plan** with obstetrics, neurosurgery and anaesthesia.",
+        "A **senior operator** with neuraxial ultrasound; for spinals a **small atraumatic needle (≤25G pencil point)**.",
+        "Keep **BP within 10–15% of baseline**, with left uterine displacement.",
+        "**Hourly neuro checks**; consider 1:1 nursing or ICU."
+      ]}
+    ],
+    "followup": "Why is neuraxial analgesia actually beneficial for a woman with a stable AVM?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 26-year-old woman at 38 weeks with obstructive hydrocephalus from a posterior fossa tumour needs a Caesarean section. Neurosurgeons advise that dural puncture must be avoided. She has headache but a normal GCS.",
+    "questions": [
+      "What are the risks of general anaesthesia in this patient?",
+      "What physiological targets will you aim for?",
+      "What signs suggest raised ICP, and how would you treat deterioration?",
+      "How will you provide analgesia and what postpartum care is needed?"
+    ],
+    "answer": [
+      {"h": "1. GA risks", "points": [
+        "Obstetric airway: **difficult intubation 1:49, failed 1:808**, aspiration and rapid desaturation.",
+        "**Volatiles relax the uterus and raise cerebral blood flow**.",
+        "**Awareness in 1 in 212**.",
+        "**Blunt the laryngoscopy response** and ensure a smooth emergence to avoid ICP surges."
+      ]},
+      {"h": "2. Targets", "points": [
+        "**BP within 10–15% of baseline**, keeping CPP 60–70 mmHg.",
+        "**SaO₂ >92%, Hb >7 g/dl, Na⁺ 135–145 mmol/L**.",
+        "**Glucose 6.1–8.3 mmol/L**, temperature <37.5°C, normovolaemia.",
+        "**PaCO₂ 3.3–4.0 kPa**: avoid extreme hypocapnia as it causes uterine vasoconstriction."
+      ]},
+      {"h": "3. Raised ICP", "points": [
+        "Clinical signs: **reduced consciousness, seizures, focal deficit, papilloedema, unequal pupils**.",
+        "Imaging: **midline shift, effaced cisterns, compressed ventricles**; ultrasound shows a wide optic nerve sheath.",
+        "For deterioration: **head-up, hyperventilate, mannitol 0.25–0.5 g/kg**; hypertonic saline is an option.",
+        "**Call neurosurgery**."
+      ]},
+      {"h": "4. Analgesia and postpartum", "points": [
+        "**TAP or QL blocks** after Caesarean under GA.",
+        "**Minimise opioids**, since hypercapnia from opioids raises ICP.",
+        "Cardiac output **peaks after delivery**, with a haemorrhage risk.",
+        "**Watch closely for 48 h**."
+      ]}
+    ],
+    "followup": "If she were in labour instead, what would be the issues with remifentanil PCA or nitrous oxide?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman with an incidental type 1 Chiari malformation, no syrinx and no symptoms, has a labour epidural. The Tuohy needle causes an accidental dural puncture.",
+    "questions": [
+      "Is neuraxial block acceptable in type 1 Chiari, and when would you recommend Caesarean section?",
+      "How will you manage the accidental dural puncture?",
+      "How would spontaneous intracranial hypotension change your thinking?"
+    ],
+    "answer": [
+      {"h": "1. Chiari", "points": [
+        "Type 1 Chiari is seen in **0.8% on imaging** and is rarely symptomatic.",
+        "There is **no reported herniation after neuraxial block** in Chiari.",
+        "Recommend **Caesarean section if there is a syrinx, symptoms or crowding at the foramen magnum**."
+      ]},
+      {"h": "2. Accidental DP", "points": [
+        "Nurse her **supine with left uterine displacement**.",
+        "Consider an **epidural saline bolus or an intrathecal catheter**.",
+        "**Follow up for ≥1 week**; a blood patch decision is **individualised**.",
+        "Continue **hourly neuro checks**."
+      ]},
+      {"h": "3. Intracranial hypotension", "points": [
+        "In spontaneous intracranial hypotension, **CSF is already leaking**.",
+        "**Obstruction or mass effect**, not the ICP value itself, is the real red flag when deciding on neuraxial block.",
+        "**Neuraxial is safer than GA** for most stable lesions."
+      ]}
+    ],
+    "followup": "What are the components of the intracranial contents in the Monro–Kellie doctrine, and in what proportions?"
+  }
+]

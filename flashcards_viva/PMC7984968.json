@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman at 32 weeks with severe pneumonia is on the labour ward requiring FiO₂ 0.6. She is tiring, and the critical care team decide to intubate her and admit her to ICU. Her BMI is 38.",
+    "questions": [
+      "Which women need maternal critical care and where should she be cared for?",
+      "How would you intubate her safely?",
+      "What are your ventilation targets and why?",
+      "How would you manage her circulation?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology and location", "points": [
+        "**2.24 per 1000 deliveries** are admitted to critical care; infection, haemorrhage and pre-eclampsia cause **>60%**.",
+        "It is more common with **black ethnicity, older age and BMI >35**.",
+        "**FiO₂ >0.5 or vasopressors** mark her as high risk; she needs **senior critical care–maternity collaboration**.",
+        "Near term, consider delivery before ICU transfer."
+      ]},
+      {"h": "2. Intubation", "points": [
+        "**Assume a full stomach**: H2RA or PPI and sodium citrate.",
+        "She **desaturates fast**, so preoxygenate with **HFNO**.",
+        "Use a **short-handled laryngoscope and a ramp**, with an OAA–DAS plan.",
+        "In pre-eclampsia, control BP and use alfentanil."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "Targets: **PaO₂ ≥9 kPa, PaCO₂ 4.0–4.5 kPa** (the normal pregnant range).",
+        "**PaCO₂ <4 kPa reduces uterine blood flow**.",
+        "Delivery gives only a **modest oxygenation gain**, so it is not a rescue therapy for hypoxia.",
+        "**Prone up to 34 weeks**; ECMO has about 75% maternal survival."
+      ]},
+      {"h": "4. Circulation", "points": [
+        "**First displace the uterus**: full left lateral or 15–30° tilt.",
+        "**Fluids easily cause pulmonary oedema**.",
+        "**Noradrenaline is first line**; vasopressin is a uterotonic.",
+        "**Passive leg raise is unreliable in the third trimester**."
+      ]}
+    ],
+    "followup": "Which sedative and analgesic drugs would you use or avoid in a pregnant ICU patient, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman at 30 weeks has been ventilated on ICU for 3 days with influenza pneumonia. The midwife on the morning round reports a reduced-variability CTG. The obstetrician raises the possibility of delivery in the next few days.",
+    "questions": [
+      "How is the fetus monitored and resuscitated on ICU?",
+      "What would you prepare so the unit is ready for birth?",
+      "What platelet thresholds apply?",
+      "Should she be transferred elsewhere?"
+    ],
+    "answer": [
+      {"h": "1. The fetus", "points": [
+        "**CTG twice daily**; a poor trace means **optimise the mother** first.",
+        "Fetal resuscitation: **stop oxytocin, left lateral**, tocolysis, fluids and oxygen.",
+        "**Steroids at 24+0 to 33+6 weeks**, so she qualifies at 30 weeks."
+      ]},
+      {"h": "2. Birth readiness", "points": [
+        "A **perimortem CS plan and tray** in ICU.",
+        "**Resuscitaire, uterotonics and a side room**.",
+        "**Neonatal and obstetric teams know where she is**; consultant obstetric review within 12 h of admission."
+      ]},
+      {"h": "3. Platelets", "points": [
+        "**Platelets >50** for birth, and **>80 for neuraxial** anaesthesia."
+      ]},
+      {"h": "4. Transfer", "points": [
+        "If **ventilated >48 h, consider a specialist unit**.",
+        "**Confirm neonatal cot capacity** before transfer.",
+        "Use a structured handover and outreach follow-up."
+      ]}
+    ],
+    "followup": "Why is it inappropriate to withhold a chest X-ray or CT from this woman?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 33-year-old woman was admitted to ICU on the day of birth after a massive postpartum haemorrhage. She is now extubated on day 2. Her baby is on the neonatal unit and she wants to breastfeed.",
+    "questions": [
+      "What would you look for on examining a recently delivered woman?",
+      "What care bundles should be in place?",
+      "How would you support her psychologically?",
+      "Which drugs need care because she is breastfeeding or recently pregnant?"
+    ],
+    "answer": [
+      {"h": "1. Examination", "points": [
+        "The **uterus should be firm and central, at the umbilicus by 1 h** after birth.",
+        "**Lochia is red to day 4**; **foul-smelling lochia suggests infection**.",
+        "**Don't withhold imaging**: a CXR is <0.01 mGy; MRI is safe but avoid gadolinium."
+      ]},
+      {"h": "2. Care bundles", "points": [
+        "**VTE risk persists for 6 weeks**: weight-based LMWH.",
+        "Give LMWH **≥4 h after neuraxial puncture or catheter removal**.",
+        "PPI or H2RA are both acceptable; dietitian input; prokinetics are safe."
+      ]},
+      {"h": "3. Psychological care", "points": [
+        "She is at risk of **PTSD from both birth trauma and ICU**.",
+        "**Keep mother and baby together**; use FaceTime if separated.",
+        "Diaries and photos (the **mother's property**).",
+        "Support her to **express milk 8–10 times a day**."
+      ]},
+      {"h": "4. Drugs", "points": [
+        "**No codeine when breastfeeding**.",
+        "**No NSAIDs after 30 weeks** of pregnancy (relevant if still pregnant).",
+        "Propofol or midazolam for sedation; midazolam can cause **neonatal withdrawal** if given before delivery."
+      ]}
+    ],
+    "followup": "How would you support the ICU staff after a maternal critical care admission like this?"
+  }
+]

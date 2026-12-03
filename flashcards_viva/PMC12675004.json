@@ -1,0 +1,101 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman at 34 weeks' gestation with poorly controlled asthma presents with increasing breathlessness. She uses inhaled corticosteroid and LABA. RR 26, SpO₂ 93% on air. Arterial gas: PaCO₂ 4.5 kPa, HCO₃⁻ 20 mmol/L. WCC 14 × 10⁹/L.",
+    "questions": [
+      "What respiratory changes of pregnancy help you interpret her results?",
+      "How do you assess breathlessness in pregnancy?",
+      "What are the implications of asthma for pregnancy and delivery?",
+      "If she needs a Caesarean section, what is your anaesthetic plan?"
+    ],
+    "answer": [
+      {"h": "1. Physiology", "points": [
+        "Minute ventilation rises **40–50% (via tidal volume)** and O₂ consumption by 20%.",
+        "Normal PaCO₂ is **3.7–4.2 kPa** with HCO₃⁻ 18–22: a compensated respiratory alkalosis; her **4.5 kPa is therefore high** for pregnancy.",
+        "FRC falls **~20% at term**, causing rapid desaturation at induction.",
+        "**Spirometry, lung compliance and DLCO are unchanged**, so abnormal values indicate disease."
+      ]},
+      {"h": "2. Assessing dyspnoea", "points": [
+        "**75% are breathless on exertion by 30 weeks**, but should still manage a flight of stairs.",
+        "Investigate **sudden, nocturnal or limiting** dyspnoea.",
+        "WCC is normally up to ~15 (25–30 in labour), so 14 is unremarkable; **procalcitonin is unaffected**.",
+        "**CXR, CTPA and V/Q are well below the fetal risk threshold**: don't withhold imaging. POCUS is useful."
+      ]},
+      {"h": "3. Asthma", "points": [
+        "**Asthma is the commonest** respiratory disease in pregnancy (3–8%).",
+        "**Poor control is linked to pre-eclampsia and preterm birth**.",
+        "ICS + LABA are first line, **prednisolone if needed**.",
+        "**Avoid carboprost and labetalol**, which cause bronchospasm."
+      ]},
+      {"h": "4. Anaesthetic plan", "points": [
+        "**Neuraxial is preferred**; titrate epidural or CSE to avoid a high block.",
+        "**Early labour epidural** if delivery may be operative.",
+        "If GA is needed, **ketamine** is the induction agent for asthma.",
+        "Plan **HDU/ICU peripartum** for severe disease; pregnancy must not delay appropriate treatment."
+      ]}
+    ],
+    "followup": "How would you approach the anaesthetic for a pregnant woman with an anterior mediastinal mass?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 33-year-old woman at 29 weeks' gestation with influenza is admitted to ICU with worsening hypoxaemia. Chest imaging shows bilateral infiltrates consistent with ARDS. SpO₂ is 88% on a face mask.",
+    "questions": [
+      "How does viral infection behave in pregnancy and how would you support her oxygenation?",
+      "What ventilatory strategy and rescue therapies would you use if she is intubated?",
+      "What does the ICU need to prepare, and should she be delivered?",
+      "What other embolic causes of acute respiratory deterioration in pregnancy should you consider?"
+    ],
+    "answer": [
+      {"h": "1. Infection and support", "points": [
+        "Viral illness such as **SARS-CoV-2 and H1N1 is more severe** in pregnancy; ARDS risk is increased.",
+        "**NIV for mild–moderate ARDS**; HFNO if a mask is not tolerated.",
+        "**Early MDT involvement** is crucial."
+      ]},
+      {"h": "2. Ventilation", "points": [
+        "**Lung-protective ventilation** with **higher O₂ targets**.",
+        "**Limit permissive hypercapnia**.",
+        "**Prone positioning is feasible**; ECMO improves survival.",
+        "**Steroids** in moderate–severe ARDS."
+      ]},
+      {"h": "3. ICU preparation and delivery", "points": [
+        "Have a **Caesarean tray, neonatal resuscitaire and obstetric input** available.",
+        "**Optimise oxygenation before delivering** for hypoxaemia alone when <32 weeks, as she is.",
+        "**Pregnancy must not delay appropriate treatment**."
+      ]},
+      {"h": "4. Embolic causes", "points": [
+        "**Thromboembolism** is the leading direct cause of maternal death (16%); a negative D-dimer can help exclude PE (ESC). Treat with LMWH for ≥6 weeks postpartum and ≥3 months total; if unstable, POCUS for RV strain and consider thrombolysis or embolectomy.",
+        "**AFE** (~1.7 per 100 000): sudden collapse, hypoxia and DIC; supportive care, avoid fluid overload, consider ECMO.",
+        "**Air embolism at Caesarean**: sudden fall in EtCO₂; treat with left lateral head-down position, 100% O₂ and flooding the field with saline."
+      ]}
+    ],
+    "followup": "Would you withhold a CTPA in this woman because of fetal radiation risk?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman with myotonic dystrophy is 37 weeks pregnant and attends the anaesthetic clinic. Her friend in the clinic, also pregnant, has cystic fibrosis with an FEV₁ of 45% predicted.",
+    "questions": [
+      "What are the anaesthetic concerns in myotonic dystrophy and myasthenia gravis in pregnancy?",
+      "How would you manage the woman with cystic fibrosis?",
+      "What issues arise with skeletal disorders such as scoliosis and osteogenesis imperfecta?"
+    ],
+    "answer": [
+      {"h": "1. Neuromuscular disease", "points": [
+        "**Myotonic dystrophy**: risk of hypoventilation, so monitor for **≥24 h**; **avoid suxamethonium**.",
+        "**Myasthenia**: adjust pyridostigmine, **reduce NMBA doses**, and use neuraxial labour analgesia.",
+        "Neuraxial is generally preferred, titrated to avoid a high block."
+      ]},
+      {"h": "2. Cystic fibrosis", "points": [
+        "Needs **MDT care, nutritional support and CFTR modulators**.",
+        "**Avoid GA if FEV₁ ≤50%**, so she should have a neuraxial technique.",
+        "Plan **HDU/ICU peripartum** for severe disease."
+      ]},
+      {"h": "3. Skeletal disorders", "points": [
+        "**Scoliosis**: echo and PFTs; neuraxial preferred; **ultrasound if Cobb angle ≥25°**.",
+        "**Cerebral palsy**: contractures, latex allergy and hypothermia.",
+        "**Osteogenesis imperfecta**: fragile bones and airway; consider an arterial line and **TIVA**.",
+        "Restrictive ILD: **LAM worsens in pregnancy** (pneumothorax); stratify by FVC/DLCO and echo for pulmonary hypertension."
+      ]}
+    ],
+    "followup": "What extra precautions are needed if a woman with interstitial lung disease is on long-term steroids?"
+  }
+]

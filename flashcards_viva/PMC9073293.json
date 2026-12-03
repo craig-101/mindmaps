@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to teach the junior trainees about maternal mortality using the latest MBRRACE-UK report. A trainee asks how maternal deaths are classified and what the main causes are in the UK and worldwide.",
+    "questions": [
+      "How are maternal deaths defined and classified?",
+      "What are the main global and UK causes and trends?",
+      "What do we know about racial disparities?",
+      "What are the key lessons for anaesthetists around the airway and neuraxial techniques?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "Maternal death: during pregnancy or **within 42 days**, from a related cause.",
+        "**Direct**: from obstetric complications or their treatment; **indirect**: pre-existing disease aggravated by pregnancy.",
+        "**Late**: 42 days to 1 year.",
+        "**MMR** is deaths per 100 000 live births."
+      ]},
+      {"h": "2. Epidemiology", "points": [
+        "Global MMR in 2017 was **211** (~295 000 deaths): haemorrhage 27%, hypertension 14%, sepsis 11%; SDG 3.1 will be missed.",
+        "UK 2016–18: **217 deaths** (295 in 2003–05); 42% direct, led by **thromboembolism**; 58% indirect, with **cardiac disease the commonest overall**.",
+        "Anaesthesia caused **1 death**.",
+        "US MMR is **rising** (17.4 → 20.1) with more obesity and chronic disease."
+      ]},
+      {"h": "3. Racial disparity", "points": [
+        "UK Black women have **more than 4× the risk**; in the US 3–4×.",
+        "This is **independent of age and income**.",
+        "Factors operate at patient, community, provider and system levels, including **structural racism** ('Five X More')."
+      ]},
+      {"h": "4. Airway and neuraxial lessons", "points": [
+        "**Failed intubation is rarely the cause of death**; beware fixation error and step back.",
+        "The **largest obstetric ETT is 7.0**; assess individual aspiration risk and use antacids.",
+        "After dural puncture, deaths have occurred from **subdural haematoma and CVST**: don't assume persistent headache is a CSF leak.",
+        "**Total spinal causes half of anaesthetic arrests**; apply the same monitoring standards as main theatre."
+      ]}
+    ],
+    "followup": "How does the lifetime risk of maternal death vary across the world, and will the SDG target be met?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old woman, 2 days after Caesarean section, complains of severe chest pain needing IV morphine. The team attributes it to indigestion. Earlier, after the Caesarean, she bled 1.5 L; her point-of-care Hb at that time was 115 g/L. She weighs 50 kg.",
+    "questions": [
+      "What lessons from MBRRACE apply to her chest pain?",
+      "What lessons apply to the management of her haemorrhage?",
+      "What prescribing and thromboprophylaxis lessons apply after Caesarean section?",
+      "If she arrested, what resuscitation lessons apply?"
+    ],
+    "answer": [
+      {"h": "1. Chest pain", "points": [
+        "**Cardiac disease is the leading cause** of maternal death in the UK and US.",
+        "**Most cases are not known beforehand**, and symptoms are misattributed to anxiety or dyspepsia.",
+        "**Chest pain needing IV opioids is a red flag**: investigate as if she were not pregnant."
+      ]},
+      {"h": "2. Haemorrhage", "points": [
+        "**An early normal point-of-care Hb can mislead**; use trends, lactate and base deficit.",
+        "In **small women**, blood loss is underestimated relative to their blood volume.",
+        "**Correct everything before extubation**.",
+        "Use **intraosseous access** if IV access is difficult."
+      ]},
+      {"h": "3. Prescribing and systems", "points": [
+        "Pregnancy lowers creatinine, so **beware NSAIDs** when renal function may be impaired.",
+        "Give **LMWH 6–8 h postpartum** and ≥4 h after spinal or catheter removal; don't delay thromboprophylaxis.",
+        "Get an early **senior 'helicopter view'**; critical care wherever needed, with **ICU admission within 4 h**."
+      ]},
+      {"h": "4. Resuscitation", "points": [
+        "**Manual uterine displacement** if still pregnant.",
+        "**Perimortem CS within 5 min of arrest** beyond 20 weeks: start by 4 min; don't delay for a fetal check or transfer.",
+        "**Start CPR if systolic BP <50 mmHg**.",
+        "**Compressions may help in air embolism**."
+      ]}
+    ],
+    "followup": "How are maternal deaths reviewed differently in the USA compared with the UK?"
+  }
+]

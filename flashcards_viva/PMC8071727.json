@@ -1,0 +1,136 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman is admitted to ICU 2 h after a Caesarean section complicated by major obstetric haemorrhage. She has had a B-Lynch suture. HR 120, SBP 95 mmHg, and her point-of-care Hb is 105 g/L. The nurse reports increasing blood in the abdominal drain.",
+    "questions": [
+      "How do you assess the severity of her bleeding?",
+      "What are the causes of major obstetric haemorrhage and the treatment options?",
+      "What specific issues are important once she is in ICU?",
+      "What later complications can follow massive haemorrhage?"
+    ],
+    "answer": [
+      {
+        "h": "1. Severity",
+        "points": [
+          "Uterine blood flow is **600–900 ml/min at term**, so bleeding can be torrential.",
+          "Her **shock index (HR/SBP) is >1**, which is a warning sign and helps spot concealed PPH.",
+          "PPH, rather than APH, **drives morbidity**.",
+          "Increasing drain blood means **calling the obstetrician** urgently."
+        ]
+      },
+      {
+        "h": "2. Causes and treatment",
+        "points": [
+          "The **4 Ts**: tone, trauma, tissue, thrombin.",
+          "Uterotonics: **oxytocin 5 U then infusion**; ergometrine 250–500 µg; **carboprost 250 µg IM** (up to 8×); misoprostol 600 µg.",
+          "**Tranexamic acid** and **ROTEM-guided** blood products.",
+          "Surgical/IR: balloon, B-Lynch, interventional radiology, hysterectomy; REBOA is emerging.",
+          "Avoid **ergometrine in pre-eclampsia and heart disease**."
+        ]
+      },
+      {
+        "h": "3. In ICU",
+        "points": [
+          "Know **exactly what was done** and whether the uterus is in situ.",
+          "**Plan for rebleeding**, with access to theatre or IR.",
+          "A **rising fundus or drain blood** should prompt immediate obstetric review."
+        ]
+      },
+      {
+        "h": "4. Complications",
+        "points": [
+          "**Sheehan's syndrome**.",
+          "**Acute kidney injury**.",
+          "**Type II myocardial infarction**."
+        ]
+      }
+    ],
+    "followup": "How would your haemorrhage management differ if she also had pre-eclampsia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 24-year-old woman at 34 weeks' gestation is referred to critical care with BP 172/115 mmHg, headache, right upper quadrant pain and platelets 85 × 10⁹/L. She is short of breath with crackles at both bases.",
+    "questions": [
+      "How is pre-eclampsia defined and what makes it severe?",
+      "How will you manage her blood pressure and seizure prophylaxis?",
+      "What are the life-threatening complications and how do you manage them?",
+      "What other conditions should you consider in a deteriorating pregnant woman?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition",
+        "points": [
+          "Pre-eclampsia affects **5–7% of pregnancies**: new hypertension after 20 weeks.",
+          "Severe features: **SBP ≥160, CNS symptoms, RUQ pain, platelets <100**; she has all of these.",
+          "**Make a diagnosis** rather than just excluding pre-eclampsia."
+        ]
+      },
+      {
+        "h": "2. BP and magnesium",
+        "points": [
+          "Treat at **≥160/110 and aim for SBP <140**.",
+          "Use **labetalol, hydralazine or nifedipine MR**.",
+          "**MgSO₄ 4 g load then 1–2 g/h**, **halved in AKI**.",
+          "**Blunt the pressor response** to intubation if GA is needed."
+        ]
+      },
+      {
+        "h": "3. Complications",
+        "points": [
+          "**Pulmonary oedema** occurs in 9.5% of severe cases, so **restrict fluids** and keep her relatively dry.",
+          "**Liver rupture** carries up to 50% mortality.",
+          "HELLP: **delivery changes the course**.",
+          "Neurological: PRES and RCVS cause seizures and haemorrhage; **control systolic BP urgently** and have a low threshold for CT/MRI."
+        ]
+      },
+      {
+        "h": "4. Other causes",
+        "points": [
+          "**Always consider non-obstetric causes**: delivery changes the course of obstetric disorders but not medical ones.",
+          "**Peripartum cardiomyopathy**: EF <45%, late pregnancy to 5 months postpartum; treat heart failure, anticoagulate, consider bromocriptine.",
+          "**TTP**: ADAMTS-13 deficiency treated with plasma exchange.",
+          "**Acute fatty liver**: Swansea criteria (≥6 of 14), hypoglycaemia, coagulopathy, encephalopathy; deliver, NAC, vitamin K, liver unit."
+        ]
+      }
+    ],
+    "followup": "How would you manage a sub-massive PE in a pregnant woman on ICU?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman, 3 days after a vaginal delivery, is admitted to ICU with fever, HR 130, BP 80/45 mmHg and new confusion. She has a widespread erythematous rash. Lactate is 5 mmol/L.",
+    "questions": [
+      "How does sepsis present differently in pregnancy and the puerperium?",
+      "How will you resuscitate her, and which organisms will you cover?",
+      "What renal and metabolic problems may need attention in maternal critical care?"
+    ],
+    "answer": [
+      {
+        "h": "1. Recognition",
+        "points": [
+          "**Normal labour mimics SIRS**, so physiological criteria are less specific.",
+          "**Delirium is ominous** and her new confusion is a red flag.",
+          "Major haemorrhage, sepsis and pre-eclampsia are the **commonest reasons for maternal ICU admission**."
+        ]
+      },
+      {
+        "h": "2. Resuscitation and antimicrobials",
+        "points": [
+          "Give fluids in **500 ml steps, not 30 ml/kg**, reassessing after each.",
+          "Work closely with **critical care, specialist and maternity teams**.",
+          "Cover **Group A Streptococcus and E. coli**.",
+          "Her rash raises concern for **toxic shock**, for which **IVIG** may be used."
+        ]
+      },
+      {
+        "h": "3. Renal and metabolic",
+        "points": [
+          "The AKI bundle uses **creatinine >77 µmol/L**, as pregnancy lowers normal values; exclude obstruction, NSAIDs and HUS/TTP.",
+          "Antenatally, **urea 17–20 mmol/L** should prompt an offer of RRT.",
+          "**Starvation ketosis** is common, so check ketones; **DKA: stabilise, don't deliver**.",
+          "**Transient DI** can result from placental vasopressinase; in water intoxication correct Na⁺ by ≤10 mmol/L per 24 h."
+        ]
+      }
+    ],
+    "followup": "What PaCO₂ in a pregnant asthmatic would suggest she is tiring?"
+  }
+]
