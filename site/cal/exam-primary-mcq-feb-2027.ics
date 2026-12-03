@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mindmaps for the FRCA//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:primary-mcq-feb-2027-close@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Applications close 5pm: Primary FRCA MCQ
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/primary-frca-examination/frca-prima
+ ry-mcq-examination
+DESCRIPTION:RCoA applications close at 5pm\; late applications are not acce
+ pted. Confirm on the RCoA website.
+END:VEVENT
+BEGIN:VEVENT
+UID:primary-mcq-feb-2027-exam@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Primary FRCA MCQ
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/primary-frca-examination/frca-prima
+ ry-mcq-examination
+DESCRIPTION:Friday 26 February 2027. Confirm on the RCoA website.
+END:VEVENT
+BEGIN:VEVENT
+UID:primary-mcq-feb-2027-results@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Results: Primary FRCA MCQ
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/primary-frca-examination/frca-prima
+ ry-mcq-examination
+END:VEVENT
+END:VCALENDAR

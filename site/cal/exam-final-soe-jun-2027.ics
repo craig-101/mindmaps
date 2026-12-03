@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mindmaps for the FRCA//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:final-soe-jun-2027-open@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Applications open: Final FRCA SOE
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/frca-examination-information/examin
+ ation-calendars
+DESCRIPTION:RCoA applications open at 9am. Confirm on the RCoA website.
+END:VEVENT
+BEGIN:VEVENT
+UID:final-soe-jun-2027-close@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Applications close 5pm: Final FRCA SOE
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/frca-examination-information/examin
+ ation-calendars
+DESCRIPTION:RCoA applications close at 5pm\; late applications are not acce
+ pted. Confirm on the RCoA website.
+END:VEVENT
+BEGIN:VEVENT
+UID:final-soe-jun-2027-exam@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Final FRCA SOE
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/frca-examination-information/examin
+ ation-calendars
+DESCRIPTION:Week commencing 21 June 2027. Confirm on the RCoA website.
+END:VEVENT
+END:VCALENDAR

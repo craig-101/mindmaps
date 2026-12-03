@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mindmaps for the FRCA//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:primary-osce-soe-feb-2027-close@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Applications close 5pm: Primary FRCA OSCE & SOE
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/primary-frca-examination/primary-fr
+ ca-osce
+DESCRIPTION:RCoA applications close at 5pm\; late applications are not acce
+ pted. Confirm on the RCoA website.
+END:VEVENT
+BEGIN:VEVENT
+UID:primary-osce-soe-feb-2027-exam@mindmaps-for-the-frca
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Primary FRCA OSCE & SOE
+TRANSP:TRANSPARENT
+URL:https://www.rcoa.ac.uk/examinations/primary-frca-examination/primary-fr
+ ca-osce
+DESCRIPTION:Week commencing 1 February 2027. Confirm on the RCoA website.
+END:VEVENT
+END:VCALENDAR

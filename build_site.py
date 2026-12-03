@@ -306,8 +306,8 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .caveat{background:#3a1f1f;border-color:#6e3530;border-left-color:#d9776c;color:#f5d9d5}
 :root:not([data-theme="light"]) .caveat h2,:root:not([data-theme="light"]) .caveat a{color:#f4b0a8}}
 .cmon{margin:0 0 1.6rem}.cmon h2{font-family:var(--serif);font-size:1.4rem;margin:0 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
-.cf a{display:flex;gap:.9rem;height:100%;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.7rem .9rem;text-decoration:none;transition:box-shadow .15s,transform .15s}
-.cf a:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}
+.cf a.cc{display:flex;gap:.9rem;height:100%;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.7rem .9rem;text-decoration:none;transition:box-shadow .15s,transform .15s}
+.cf a.cc:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}
 .cf .dt{flex:0 0 auto;min-width:4.2rem;text-align:center;font-weight:700;line-height:1.15;color:var(--accent)}.cf .dt small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;margin-top:.2rem}
 .cf b{display:block;font-weight:650;line-height:1.3}.cf .o{display:block;color:var(--muted);font-size:.87rem;margin-top:.15rem}
 .cf .pl{display:block;font-size:.84rem;margin-top:.3rem}.cf .rg{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--teal);margin-top:.35rem}
@@ -756,6 +756,7 @@ def build_map_pages(maps):
 <p class="bymeta">{e(m["source"])} · {m["year"]}</p>
 <div class="acts"><a class="pri" href="../maps/{m["slug"]}.pdf" target="_blank" rel="noopener">{DL_ICON}A4 PDF</a>
 {f'<a href="{e(link)}" target="_blank" rel="noopener">Original source ↗</a>' if link else ""}
+<a href="../flashcards.html?sec={m["sec"]}&amp;map={quote(m["pmc"])}&amp;t={quote(m["title"])}">Flashcards</a>
 <a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a>
 <button class="rvb" type="button" aria-pressed="false">{CHECK_ICON}<span>Mark as revised</span></button></div>
 <div class="hub"><div>{e(centre[0])}{f"<small>{e(centre[1])}</small>" if len(centre) > 1 and centre[1] else ""}</div></div>
@@ -777,7 +778,7 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    urls = ["", "maps.html", "diagrams.html", "links.html", "conferences.html"] + [f"m/{m['slug']}.html" for m in seq]
+    urls = ["", "maps.html", "diagrams.html", "links.html", "conferences.html", "exams.html", "flashcards.html"] + [f"m/{m['slug']}.html" for m in seq]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
@@ -927,7 +928,8 @@ def build_diagrams_page():
 <main class="page wide"><div class="intro"><h1>Must-know diagrams</h1>
 <p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them. Tick the box on any diagrams you want, then download just those as a ZIP or a PDF.</p>
 <div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a>
-<a href="downloads/frca-equations.pdf" download>{DL_ICON}Key FRCA equations (PDF) · {eq_mb}</a></div></div>
+<a href="downloads/frca-equations.pdf" download>{DL_ICON}Key FRCA equations (PDF) · {eq_mb}</a>
+<a href="flashcards.html">Practise as flashcards</a></div></div>
 <div class="dtools"><div class="chips" role="group" aria-label="Filter by subject">{chips}</div>
 <label class="search">{search_icon}<input id="dq" type="search" aria-label="Search diagrams" placeholder="Search diagrams…" autocomplete="off"></label>
 <span id="dcount" class="dcount" aria-live="polite"></span></div>
@@ -1013,6 +1015,7 @@ def build_conferences_page():
             return f"{a.day}–{b.day}", f"{a:%b %Y}"
         return f"{a.day} {a:%b}–{b.day} {b:%b}", f"{b:%Y}"
 
+    icsfiles = conference_ics(data, evs)
     months, order = {}, []
     for ev in evs:
         k = dt.date.fromisoformat(ev["start"]).strftime("%B %Y")
@@ -1020,10 +1023,11 @@ def build_conferences_page():
             months[k] = []; order.append(k)
         d1, d2 = when(ev["start"], ev["end"])
         months[k].append(
-            f'<li class="cf" data-end="{ev["end"]}"><a href="{e(ev["url"])}" target="_blank" rel="noopener">'
+            f'<li class="cf" data-end="{ev["end"]}"><a class="cc" href="{e(ev["url"])}" target="_blank" rel="noopener">'
             f'<span class="dt">{e(d1)}<small>{e(d2)}</small></span><span><b>{e(ev["name"])} <span aria-hidden="true">↗</span></b>'
             f'<span class="o">{e(ev["org"])}</span><span class="pl">{e(ev["place"])}</span>'
-            f'<span class="rg">{e(ev["region"])}</span></span></a></li>')
+            f'<span class="rg">{e(ev["region"])}</span></span></a>'
+            f'<a class="ics" href="cal/{ev["ics"]}" download aria-label="Add {e(ev["name"])} to calendar">{CAL_ICON}Add to calendar</a></li>')
     body = "".join(f'<section class="cmon"><h2>{e(k)}</h2><ul class="lgrid">{"".join(months[k])}</ul></section>' for k in order)
     tba = "".join(f'<li><a href="{e(t["url"])}" target="_blank" rel="noopener">{e(t["name"])}</a><span>{e(t["when"])}</span></li>'
                   for t in data["tba"])
@@ -1037,11 +1041,359 @@ def build_conferences_page():
 </div></div>
 <main class="page wide"><div class="intro"><h1>Upcoming conferences</h1>
 <p>Major UK and European meetings in anaesthesia, intensive care, pain and resuscitation, run by the colleges and societies on the <a href="links.html">useful links</a> page, plus the biggest international congresses (marked <em>International</em>). Meetings drop off this list automatically once they have finished. <span id="ccount"></span></p>
-<p><small>Dates last checked {e(data["checked"])}. Always confirm dates, venue and registration on the organiser's website before booking. Know of a meeting that is missing? Email {MAILTO}.</small></p></div>
+<p><small>Dates last checked {e(data["checked"])}. Always confirm dates, venue and registration on the organiser's website before booking. Know of a meeting that is missing? Email {MAILTO}.</small></p>
+<p class="allics"><a class="ics" href="cal/conferences-all.ics" download>{CAL_ICON}Add all {len(evs)} to calendar</a></p></div>
 {body}<p id="cnone" class="cnone" hidden>No upcoming meetings are listed right now. Check back soon.</p>
 <section class="lsec"><h2>Dates not yet announced</h2><p>These regular meetings had not published their next dates when this list was last checked.</p><ul class="tba">{tba}</ul></section>
 </main>
-<footer class="site">{FOOTER}</footer><script>{CONF_JS}</script>{THEME_JS}</body></html>"""
+<footer class="site">{FOOTER}</footer><script>{CONF_JS}</script>{THEME_JS}</body></html>""", icsfiles
+
+
+CAL_ICON = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 8H5v9h14v-9ZM5 6v2h14V6H5Zm6 5h2v2.5h2.5v2H13V18h-2v-2.5H8.5v-2H11V11Z"/></svg>'
+
+
+def _ics_esc(s):
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def _ics_fold(line):
+    """Fold a content line at 75 octets (RFC 5545), never splitting a UTF-8 character."""
+    b, out, limit = line.encode(), [], 75
+    while len(b) > limit:
+        cut = limit
+        while cut and (b[cut] & 0xC0) == 0x80:
+            cut -= 1
+        out.append(b[:cut])
+        b, limit = b[cut:], 74
+    out.append(b)
+    return b"\r\n ".join(out).decode()
+
+
+def ics_events(events, stamp):
+    """events: dicts with uid, summary, start, end (ISO dates, inclusive) and optional location, url, desc."""
+    import datetime as dt
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:-//{SITE_TITLE}//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
+    for ev in events:
+        s = dt.date.fromisoformat(ev["start"])
+        f = dt.date.fromisoformat(ev["end"]) + dt.timedelta(days=1)
+        lines += ["BEGIN:VEVENT", f"UID:{ev['uid']}@mindmaps-for-the-frca", f"DTSTAMP:{stamp}T000000Z",
+                  f"DTSTART;VALUE=DATE:{s:%Y%m%d}", f"DTEND;VALUE=DATE:{f:%Y%m%d}", f"SUMMARY:{_ics_esc(ev['summary'])}",
+                  "TRANSP:TRANSPARENT"]
+        if ev.get("location"):
+            lines.append(f"LOCATION:{_ics_esc(ev['location'])}")
+        if ev.get("url"):
+            lines.append(f"URL:{ev['url']}")
+        if ev.get("desc"):
+            lines.append(f"DESCRIPTION:{_ics_esc(ev['desc'])}")
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_ics_fold(x) for x in lines) + "\r\n"
+
+
+def write_ics(files):
+    """files: {name: text}. Writes site/cal/*.ics and removes stale ones."""
+    dest = os.path.join(OUT, "cal")
+    os.makedirs(dest, exist_ok=True)
+    for n, t in files.items():
+        with open(os.path.join(dest, n), "w", newline="") as fh:
+            fh.write(t)
+    for f in os.listdir(dest):
+        if f not in files:
+            os.remove(os.path.join(dest, f))
+
+
+def _stamp(checked):
+    import datetime as dt
+    return dt.datetime.strptime(checked, "%d %B %Y").strftime("%Y%m%d")
+
+
+def conference_ics(data, evs):
+    stamp, files, allev = _stamp(data["checked"]), {}, []
+    for ev in evs:
+        sl = re.sub(r"[^a-z0-9]+", "-", ev["name"].lower()).strip("-")[:50].rstrip("-")
+        if ev["start"][:4] not in sl:
+            sl += "-" + ev["start"][:4]
+        x = dict(uid=f"conf-{sl}", summary=ev["name"], start=ev["start"], end=ev["end"], location=ev["place"], url=ev["url"],
+                 desc=f'{ev["org"]}. Confirm dates and registration at {ev["url"]} (listed on {SITE_URL}/conferences.html)')
+        ev["ics"] = f"conf-{sl}.ics"
+        files[ev["ics"]] = ics_events([x], stamp)
+        allev.append(x)
+    files["conferences-all.ics"] = ics_events(allev, stamp)
+    return files
+
+
+EXAMS_JS = r"""
+(()=>{const t=new Date();t.setHours(0,0,0,0);const D=s=>new Date(s+'T00:00:00'),days=s=>Math.round((D(s)-t)/864e5);
+const f=s=>D(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),pl=n=>n+(n===1?' day':' days');
+document.querySelectorAll('.ex').forEach(c=>{const d=c.dataset;if(D(d.end)<t){c.remove();return}
+const st=c.querySelector('.st');let h='',k='';
+if(d.open&&days(d.open)>0){h='Applications open '+f(d.open)+' ('+pl(days(d.open))+')';k='soon'}
+else if(d.close&&days(d.close)>=0){const n=days(d.close);h='Applications open now · close '+f(d.close)+' at 5pm ('+(n?pl(n)+' left':'today')+')';k=n<=14?'urgent':'open'}
+else if(days(d.start)>0){h='Applications closed · exam in '+pl(days(d.start));k='closed'}
+else{h='Exam in progress';k='closed'}
+st.textContent=h;st.className='st '+k});
+const n=document.querySelectorAll('.ex').length,c=document.getElementById('xcount');if(c)c.textContent=n+(n===1?' upcoming sitting':' upcoming sittings');
+if(!n)document.getElementById('xnone').hidden=false})();
+"""
+
+
+def build_exams_page():
+    import datetime as dt
+    data = json.load(open(os.path.join(ROOT, "exams.json")))
+    today, stamp = dt.date.today(), _stamp(data["checked"])
+    exs = sorted((x for x in data["exams"] if dt.date.fromisoformat(x["end"]) >= today), key=lambda x: x["start"])
+    fd = lambda s: f"{dt.date.fromisoformat(s):%-d %b %Y}"
+    files, cards = {}, []
+    for x in exs:
+        evs = []
+        if x.get("apps_open"):
+            evs.append(dict(uid=f'{x["id"]}-open', summary=f'Applications open: {x["name"]}', start=x["apps_open"], end=x["apps_open"], url=x["url"],
+                            desc="RCoA applications open at 9am. Confirm on the RCoA website."))
+        if x.get("ra_deadline"):
+            evs.append(dict(uid=f'{x["id"]}-ra', summary=f'Reasonable adjustments deadline: {x["name"]}', start=x["ra_deadline"], end=x["ra_deadline"], url=x["url"]))
+        if x.get("apps_close"):
+            evs.append(dict(uid=f'{x["id"]}-close', summary=f'Applications close 5pm: {x["name"]}', start=x["apps_close"], end=x["apps_close"], url=x["url"],
+                            desc="RCoA applications close at 5pm; late applications are not accepted. Confirm on the RCoA website."))
+        evs.append(dict(uid=f'{x["id"]}-exam', summary=x["name"], start=x["start"], end=x["end"], url=x["url"], desc=f'{x["when"]}. Confirm on the RCoA website.'))
+        if x.get("results"):
+            evs.append(dict(uid=f'{x["id"]}-results', summary=f'Results: {x["name"]}', start=x["results"], end=x["results"], url=x["url"]))
+        evs = [v for v in evs if dt.date.fromisoformat(v["end"]) >= today]
+        files[f'exam-{x["id"]}.ics'] = ics_events(evs, stamp)
+        rows = []
+        if x.get("apps_open"):
+            rows.append(("Applications", f'{fd(x["apps_open"])} – {fd(x["apps_close"])}'))
+        if x.get("ra_deadline"):
+            rows.append(("Reasonable adjustments by", fd(x["ra_deadline"])))
+        if x.get("results"):
+            rows.append(("Results", fd(x["results"])))
+        dl = "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in rows)
+        warn = "" if x.get("verified") else '<p class="unv">From a third-party listing: confirm with the RCoA.</p>'
+        note = f'<p class="xn">{e(x["note"])}</p>' if x.get("note") else ""
+        cards.append(
+            f'<li class="ex {x["part"].lower()}" data-start="{x["start"]}" data-end="{x["end"]}" data-open="{x.get("apps_open", "")}" data-close="{x.get("apps_close", "")}">'
+            f'<span class="pt">{e(x["part"])}</span><h2><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])} <span aria-hidden="true">↗</span></a></h2>'
+            f'<p class="wh">{e(x["when"])}</p><p class="st"></p><dl>{dl}</dl>{note}{warn}'
+            f'<a class="ics" href="cal/exam-{x["id"]}.ics" download>{CAL_ICON}Add dates to calendar</a></li>')
+    changes = "".join(f"<p>{e(c)}</p>" for c in data["changes"])
+    return head(f"FRCA exam dates · {SITE_TITLE}",
+                "Upcoming Primary and Final FRCA exam dates and application windows, with countdowns and calendar downloads.",
+                "", "exams.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div class="intro"><h1>FRCA exam dates</h1>
+<p>Upcoming Primary and Final FRCA sittings with their application windows. The countdowns update each day, and sittings drop off once they have finished. Use <b>Add dates to calendar</b> to save the application deadlines and exam days to your phone or computer. <span id="xcount"></span></p>
+<p><small>Dates last checked {e(data["checked"])}. The <a href="https://www.rcoa.ac.uk/examinations/frca-examination-information/examination-calendars" target="_blank" rel="noopener">RCoA examination calendars</a> are the only authoritative source: always check there before applying. Applications open at 9am and close at 5pm on the dates shown. Spotted a wrong date? Email {MAILTO}.</small></p></div>
+<ul class="exgrid">{"".join(cards)}</ul>
+<p id="xnone" class="cnone" hidden>No upcoming sittings are listed right now. Check the RCoA website.</p>
+<section class="xchg"><h2>New exam formats from 2027</h2>{changes}<p><a href="{e(data["changes_url"])}" target="_blank" rel="noopener">RCoA: 2027 launch of the new FRCA exams ↗</a></p></section>
+<p class="alt2">Revising? Try the <a href="flashcards.html">flashcards</a>, or see <a href="conferences.html">upcoming conferences</a>.</p>
+</main>
+<footer class="site">{FOOTER}</footer><script>{EXAMS_JS}</script>{THEME_JS}</body></html>""", files
+
+
+FC_KEY = "frca-cards-v1"
+
+
+def build_flashcard_data(maps):
+    """Writes per-deck JSON for the flashcards page; returns the deck list (key, group, label, count, file)."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "equations"))
+    import make_equations as meq
+    dest = os.path.join(OUT, "assets", "cards")
+    os.makedirs(dest, exist_ok=True)
+    keep, decks = set(), []
+
+    def dump(name, obj):
+        keep.add(name)
+        json.dump(obj, open(os.path.join(dest, name), "w"), ensure_ascii=False, separators=(",", ":"))
+
+    eq = []
+    for si, (sname, _col, rows) in enumerate(meq.SECTIONS):
+        for nm, f, nt in rows:
+            eq.append([f"e:{si}:{re.sub(r'[^a-z0-9]+', '-', nm.lower()).strip('-')}", sname, nm, f.replace("   ·   ", '<span class="sep"></span>'), nt])
+    dump("eq.json", eq)
+    decks.append(("e:", "Key equations", "All equations", len(eq), "eq.json"))
+    for si, (sname, _c, rows) in enumerate(meq.SECTIONS):
+        decks.append((f"e:{si}:", "Key equations", sname, len(rows), "eq.json"))
+
+    dg = [[f"d:{c}:{i}", c, t, i] for i, t, c in sorted(json.load(open(os.path.join(ROOT, "site_diagrams.json"))), key=lambda x: (x[2], x[1].lower()))]
+    dump("dg.json", dg)
+    decks.append(("d:", "Must-know diagrams", "All diagrams", len(dg), "dg.json"))
+    for c in sorted({x[1] for x in dg}):
+        decks.append((f"d:{c}:", "Must-know diagrams", c, sum(1 for x in dg if x[1] == c), "dg.json"))
+
+    names = {c: n for c, n, _d, _s in SECTIONS}
+    names["OT"] = "Other"
+    for code in [c for c, *_ in SECTIONS] + ["OT"]:
+        ms = [m for m in maps if m["sec"] == code]
+        if not ms:
+            continue
+        out, n = [], 0
+        for m in sorted(ms, key=lambda m: m["title"].lower()):
+            d = m["data"]
+            br = [[b.get("h", ""), b.get("items", [])] for b in d.get("left", []) + d.get("right", []) if b.get("items")]
+            kp = d.get("keyPoints", [])
+            out.append([m["pmc"], m["title"], m["slug"], br, kp])
+            n += len(br) + (1 if kp else 0)
+        dump(f"m-{code}.json", out)
+        decks.append((f"m:{code}:", "Mindmaps by section", names[code], n, f"m-{code}.json"))
+    for f in os.listdir(dest):
+        if f not in keep:
+            os.remove(os.path.join(dest, f))
+    return decks
+
+
+FC_JS = r"""
+(()=>{const K='__KEY__',DECKS=__DECKS__,IV=[1,3,7,16,35,90],NEW=20;
+const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+let S;try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const stats=p=>{let l=0,d=0,t=today();for(const k in S)if(k.startsWith(p)){if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d]};
+function paintDecks(){document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],[l,du]=stats(d[0]),seen=Object.keys(S).filter(k=>k.startsWith(d[0])).length;
+const nw=Math.max(0,d[3]-seen);b.querySelector('.ds').textContent=`${l}/${d[3]} learned · ${du} due · ${nw} new`;
+b.querySelector('.bar i').style.width=(d[3]?100*l/d[3]:0)+'%'})}
+const cache={};async function load(f){if(!cache[f]){const r=await fetch('assets/cards/'+f);cache[f]=await r.json()}return cache[f]}
+function cardsFor(f,data,only){const out=[];
+if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt])=>out.push({id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
+else if(f==='dg.json')data.forEach(([id,c,t,img])=>out.push({id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
+else{const code=f.slice(2,-5);data.forEach(([pmc,title,slug,br,kp])=>{if(only&&pmc!==only)return;
+br.forEach(([h,items],i)=>out.push({id:`m:${code}:${pmc}:${i}`,kind:'mm',tag:title,link:`m/${slug}.html`,q:esc(h),hint:`Recall ${items.length} point${items.length===1?'':'s'}`,a:'<ul>'+items.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>'}));
+if(kp.length)out.push({id:`m:${code}:${pmc}:k`,kind:'mm',tag:title,link:`m/${slug}.html`,q:'Key points',hint:`Recall ${kp.length} key points`,a:'<ol>'+kp.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>'})})}
+return out}
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let Q=[],cur=null,done=0,title='';
+async function start(prefix,f,label,only){const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix));const t=today(),cram=$('#cram').checked;
+let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
+Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;
+$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);
+if(!Q.length){$('#study').innerHTML=`<div class="fdone"><h2>Nothing due in ${esc(label)}</h2><p>You're up to date. Come back tomorrow, or tick <b>Practise all cards</b> to go through the whole deck now.</p><button type="button" class="fbtn" id="back">Back to decks</button></div>`;$('#back').onclick=back;return}
+show()}
+function show(){cur=Q.shift();const st=$('#study');
+st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span></div>
+<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}</p><h2 class="fq">${cur.q}</h2>
+<p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
+<div class="fctl" id="ctl"><button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button></div>`;
+$('#back').onclick=back;$('#flip').onclick=flip;$('#fc').focus({preventScroll:true})}
+function flip(){if(!cur||!$('.fa')||!$('.fa').hidden)return;$('.fa').hidden=false;$('.fh').hidden=true;
+const b=(S[cur.id]||[0])[0],nx=IV[Math.min(b+1,IV.length-1)];
+$('#ctl').innerHTML=`<button type="button" class="fbtn again" data-g="0">Again <kbd>1</kbd></button><button type="button" class="fbtn hard" data-g="1">Hard <kbd>2</kbd><small>1 day</small></button><button type="button" class="fbtn good" data-g="2">Got it <kbd>3</kbd><small>${nx} day${nx===1?'':'s'}</small></button>`;
+$('#ctl').querySelectorAll('button').forEach(x=>x.onclick=()=>grade(+x.dataset.g))}
+function grade(g){const t=today(),b=(S[cur.id]||[0])[0];
+if(g===0){S[cur.id]=[0,t];Q.splice(Math.min(3,Q.length),0,cur)}
+else if(g===1)S[cur.id]=[Math.max(b,1),t+1];
+else S[cur.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]];
+if(g)done++;save();
+if(!Q.length){$('#study').innerHTML=`<div class="fdone"><h2>Session complete</h2><p>${done} card${done===1?'':'s'} reviewed in ${esc(title)}. Cards you got right come back after a gap that grows each time: 3, 7, 16, 35, then 90 days.</p><button type="button" class="fbtn pri" id="back">Back to decks</button></div>`;$('#back').onclick=back;cur=null;return}
+show()}
+function back(){cur=null;$('#study').hidden=true;$('#decks').hidden=false;paintDecks();history.replaceState(null,'',location.pathname)}
+addEventListener('keydown',ev=>{if($('#study').hidden||!cur||ev.target.matches('input,textarea'))return;
+if(ev.key===' '||ev.key==='Enter'){if($('.fa').hidden){ev.preventDefault();flip()}}
+else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)){ev.preventDefault();grade(+ev.key-1)}
+else if(ev.key==='Escape')back()});
+document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];start(d[0],d[4],d[2])}));
+$('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
+paintDecks();
+const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
+if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
+"""
+
+
+def build_flashcards_page(decks):
+    groups, body = {}, []
+    for i, (key, g, label, n, f) in enumerate(decks):
+        groups.setdefault(g, []).append(
+            f'<li><button type="button" class="deck{" all" if label.startswith("All ") else ""}" data-i="{i}"><b>{e(label)}</b>'
+            f'<span class="dn">{n} cards</span><span class="ds"></span><span class="bar"><i></i></span></button></li>')
+    intro = {"Key equations": "Recall each formula from its name.",
+             "Must-know diagrams": "Sketch each diagram from its title, then compare.",
+             "Mindmaps by section": "Each card is one branch of a mindmap: recall its points from the heading. You can also start flashcards from any mindmap page."}
+    for g, items in groups.items():
+        body.append(f'<section class="fgrp"><h2>{e(g)}</h2><p>{e(intro[g])}</p><ul class="dgrid2">{"".join(items)}</ul></section>')
+    js = FC_JS.replace("__KEY__", FC_KEY).replace("__DECKS__", json.dumps(decks, ensure_ascii=False))
+    total = sum(n for _k, _g, label, n, _f in decks if label.startswith("All ")) + sum(n for _k, g, _l, n, _f in decks if g == "Mindmaps by section")
+    return head(f"Flashcards · {SITE_TITLE}",
+                "Free FRCA flashcards with spaced repetition: key equations, must-know diagrams and every mindmap branch.",
+                "", "flashcards.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div id="decks"><div class="intro"><h1>Flashcards</h1>
+<p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
+<p><small>Progress is saved in this browser only: nothing is sent anywhere, and it will not follow you to another device. Keys: <kbd>Space</kbd> to flip, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to answer, <kbd>Esc</kbd> to go back.</small></p>
+<div class="fopts"><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
+{"".join(body)}</div>
+<div id="study" hidden aria-live="polite"></div>
+<p class="alt2">Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
+<footer class="site">{FOOTER}</footer><script>{js}</script>{THEME_JS}</body></html>"""
+
+
+EXTRA_CSS = r"""
+.cf{position:relative}.cf a.cc{padding-bottom:2.3rem}
+.ics{display:inline-flex;align-items:center;gap:.3rem;font-size:.78rem;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.15rem .6rem;background:var(--card);white-space:nowrap}
+.ics:hover{background:var(--teal);color:#fff}
+.cf .ics{position:absolute;right:.75rem;bottom:.6rem}
+.allics{margin:.2rem 0 1.4rem}
+.intro .ics{color:var(--teal)}.intro .ics:hover{color:#fff}
+.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
+.exgrid{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:.9rem}
+.ex{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:12px;padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;align-items:flex-start}
+.ex.final{border-top-color:var(--accent)}
+.ex .pt{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--teal)}.ex.final .pt{color:var(--accent)}
+.ex h2{font-size:1.12rem;margin:.2rem 0 .1rem;line-height:1.3}.ex h2 a{text-decoration:none}.ex h2 a:hover{text-decoration:underline}
+.ex .wh{margin:0;font-weight:600}
+.ex .st{margin:.6rem 0 .2rem;font-size:.86rem;font-weight:650;padding:.3rem .65rem;border-radius:8px;background:var(--soft)}
+.ex .st:empty{display:none}.ex .st.open{background:var(--donebg);color:var(--doneink)}
+.ex .st.urgent{background:#fdecea;color:#8a2c22}.ex .st.soon{background:var(--tipbg)}
+:root[data-theme="dark"] .ex .st.urgent{background:#3a1f1f;color:#f4b0a8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ex .st.urgent{background:#3a1f1f;color:#f4b0a8}}
+.ex dl{display:grid;grid-template-columns:auto 1fr;gap:.15rem .8rem;margin:.5rem 0;font-size:.88rem}.ex dt{color:var(--muted)}.ex dd{margin:0}
+.ex .xn{font-size:.85rem;color:var(--muted);margin:.2rem 0}.ex .unv{font-size:.8rem;color:var(--accent);margin:.2rem 0;font-weight:600}
+.ex .ics{margin-top:auto}.ex dl+.ics,.ex p+.ics{margin-top:.7rem}
+.xchg{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:.9rem 1.2rem;max-width:760px}
+.xchg h2{font-family:var(--serif);font-size:1.25rem;margin:0 0 .3rem}.xchg p{margin:.45rem 0;font-size:.93rem}
+.alt2{margin-top:2rem;color:var(--muted)}
+.fopts{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;font-size:.92rem;margin-top:.6rem}
+.flink{background:none;border:0;padding:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer}
+.fgrp{margin:0 0 2rem}.fgrp h2{font-family:var(--serif);font-size:1.45rem;margin:0 0 .2rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+.fgrp>p{color:var(--muted);margin:.4rem 0 .8rem;font-size:.92rem}
+.dgrid2{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.6rem}
+.deck{width:100%;height:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem;display:flex;flex-direction:column;gap:.15rem;transition:box-shadow .15s,transform .15s}
+.deck.all{border-left-color:var(--accent)}
+.deck:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}.deck:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.deck b{font-weight:650;line-height:1.3}.deck .dn,.deck .ds{font-size:.8rem;color:var(--muted)}
+.deck .bar{display:block;height:5px;border-radius:9px;background:var(--track);margin-top:.35rem;overflow:hidden}.deck .bar i{display:block;height:100%;width:0;background:var(--teal)}
+#study{max-width:760px;margin:0 auto}
+.fbar{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;margin:0 0 1rem}.fbar span{margin-left:auto;color:var(--muted);font-size:.88rem}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem 1.6rem 1.8rem;min-height:300px;box-shadow:0 10px 30px rgba(20,33,61,.08);outline:none}
+.ftag{margin:0;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}.ftag a{text-transform:none;letter-spacing:0;color:var(--teal)}
+.fq{font-family:var(--serif);font-size:clamp(1.4rem,4vw,1.9rem);line-height:1.25;margin:.5rem 0 .4rem}
+.fh{color:var(--muted);font-style:italic;margin:0}
+.fa{border-top:1px dashed var(--ring);margin-top:1rem;padding-top:1rem;font-size:1.02rem}
+.fa ul,.fa ol{margin:0;padding-left:1.3rem}.fa li{margin:.3rem 0}
+.fa img{display:block;max-width:100%;max-height:62vh;margin:0 auto;background:#fff;border-radius:8px}
+.feq{font-family:"Times New Roman",Times,serif;font-size:1.45rem;text-align:center;padding:.6rem 0}
+.feq sub,.feq sup{font-size:70%}.feq .sep{display:block;height:.5rem}.feq .rt{font-size:190%;vertical-align:middle;line-height:1}
+.feq .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px}
+.feq .fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}.feq .fr>span:last-child{padding:1px 3px 0}
+.feq .ov{border-top:1.5px solid currentColor;padding:0 2px}
+.fnote{color:var(--muted);font-size:.93rem;margin:.6rem 0 0}
+.fctl{display:flex;gap:.6rem;justify-content:center;margin:1.1rem 0 0;flex-wrap:wrap}
+.fbtn{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.7rem 1.3rem;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;min-width:7.5rem;line-height:1.2}
+.fbtn small{font-weight:500;color:var(--muted);font-size:.74rem}.fbtn kbd{display:none}
+.fbtn.pri{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent;flex-direction:row;gap:.5rem}
+.fbtn.again{border-color:#d9776c}.fbtn.good{border-color:var(--teal);background:var(--donebg);color:var(--doneink)}
+.fbtn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(20,33,61,.12)}
+@media (hover:hover) and (pointer:fine){.fbtn kbd{display:inline;font-size:.7rem;opacity:.65;font-family:inherit}}
+kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 .3rem;background:var(--card)}
+.fdone{text-align:center;padding:3rem 1rem}.fdone h2{font-family:var(--serif)}
+@media (max-width:600px){.fcard{padding:1.1rem 1.1rem 1.3rem}.fbtn{min-width:0;flex:1;padding:.7rem .6rem}}
+"""
 
 
 def build_landing(n_maps, n_secs, years):
@@ -1052,7 +1404,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming conferences (UK, Europe &amp; international) →</a></p>
+<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="flashcards.html">test yourself with flashcards →</a><br>or <a href="exams.html">check upcoming FRCA exam dates →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming conferences (UK, Europe &amp; international) →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
@@ -1063,7 +1415,7 @@ def main():
     maps = load_maps()
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     open(os.path.join(OUT, "assets", "logo.svg"), "w").write(LOGO_SVG)
-    open(os.path.join(OUT, "assets", "style.css"), "w").write(CSS.strip() + "\n")
+    open(os.path.join(OUT, "assets", "style.css"), "w").write(CSS.strip() + EXTRA_CSS.rstrip() + "\n")
     shutil.copy(os.path.join(ROOT, "site_mindmap.js"), os.path.join(OUT, "assets", "mindmap.js"))
     shutil.copy(os.path.join(ROOT, "vendor", "pdf-lib.min.js"), os.path.join(OUT, "assets", "pdf-lib.min.js"))  # MIT, see vendor/pdf-lib-LICENSE.md
     copy_pdfs(maps)
@@ -1071,7 +1423,12 @@ def main():
     build_map_pages(maps)
     open(os.path.join(OUT, "diagrams.html"), "w").write(build_diagrams_page())
     open(os.path.join(OUT, "links.html"), "w").write(build_links_page()[0])
-    open(os.path.join(OUT, "conferences.html"), "w").write(build_conferences_page())
+    conf_html, conf_ics = build_conferences_page()
+    open(os.path.join(OUT, "conferences.html"), "w").write(conf_html)
+    exam_html, exam_ics = build_exams_page()
+    open(os.path.join(OUT, "exams.html"), "w").write(exam_html)
+    write_ics({**conf_ics, **exam_ics})
+    open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(build_flashcard_data(maps)))
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "maps.html"), "w").write(page)
