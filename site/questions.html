@@ -47,7 +47,8 @@ const chosen=()=>[...document.querySelectorAll('[name=tsec]:checked')].map(x=>x.
 function paintSetup(){const c=chosen(),n=SECS.filter(s=>c.includes(s[0])).reduce((a,s)=>a+s[2],0);
 $('#tall').checked=c.length===SECS.length;$('#tall').indeterminate=c.length>0&&c.length<SECS.length;
 $('#tavail').textContent=n?`${n.toLocaleString()} question${n===1?'':'s'} available`:'Pick at least one section';$('#tgo').disabled=!n;
-const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests</h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':''}
+const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests <button type="button" class="flink" id="tclr">Clear history</button></h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':'';
+if($('#tclr'))$('#tclr').onclick=()=>{if(confirm('Clear your recent test results? Flashcard progress is not affected.')){try{localStorage.removeItem(HK)}catch(e){}paintSetup()}}}
 async function begin(list){const md=$('[name=tmode]:checked').value,timed=$('#ttimer').checked;
 let pool=list;if(!pool){const c=chosen();pool=(await Promise.all(c.map(load))).flat();const want=$('#tnum').value;pool=shuf(pool.slice());if(want!=='all')pool=pool.slice(0,+want);
 var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=T.label+' (retry)'}

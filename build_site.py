@@ -1505,7 +1505,8 @@ const chosen=()=>[...document.querySelectorAll('[name=tsec]:checked')].map(x=>x.
 function paintSetup(){const c=chosen(),n=SECS.filter(s=>c.includes(s[0])).reduce((a,s)=>a+s[2],0);
 $('#tall').checked=c.length===SECS.length;$('#tall').indeterminate=c.length>0&&c.length<SECS.length;
 $('#tavail').textContent=n?`${n.toLocaleString()} question${n===1?'':'s'} available`:'Pick at least one section';$('#tgo').disabled=!n;
-const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests</h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':''}
+const h=ld(HK,[]);$('#thist').innerHTML=h.length?'<h2>Recent tests <button type="button" class="flink" id="tclr">Clear history</button></h2><ul>'+h.slice(-6).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>':'';
+if($('#tclr'))$('#tclr').onclick=()=>{if(confirm('Clear your recent test results? Flashcard progress is not affected.')){try{localStorage.removeItem(HK)}catch(e){}paintSetup()}}}
 async function begin(list){const md=$('[name=tmode]:checked').value,timed=$('#ttimer').checked;
 let pool=list;if(!pool){const c=chosen();pool=(await Promise.all(c.map(load))).flat();const want=$('#tnum').value;pool=shuf(pool.slice());if(want!=='all')pool=pool.slice(0,+want);
 var label=c.length===SECS.length?'All sections':c.map(x=>SECS.find(s=>s[0]===x)[1]).join(', ')}else{pool=shuf(pool.slice());label=T.label+' (retry)'}
@@ -1619,9 +1620,8 @@ EXTRA_CSS = r"""
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
 .qlinks{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem}
-.qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s}
-.qlinks a:hover{border-color:var(--ink)}
-.qlinks a.hot{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.qlinks a.hot:hover{background:var(--pri-hover)}
+.qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s,border-color .15s}
+.qlinks a:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}
 .testme{display:flex;align-items:center;gap:.9rem;margin:1.6rem 0 .4rem;padding:1rem 1.2rem;border-radius:14px;background:var(--pri-bg);color:var(--pri-fg);text-decoration:none;box-shadow:0 8px 24px rgba(20,33,61,.18);transition:transform .15s,box-shadow .15s}
 .testme:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,33,61,.25)}
 .testme svg{width:28px;height:28px;flex:0 0 auto}.testme b{display:block;font-size:1.08rem}.testme small{display:block;opacity:.8;font-size:.86rem;margin-top:.1rem}
@@ -1696,6 +1696,7 @@ EXTRA_CSS = r"""
 .tsecs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.35rem .9rem}.tsecs label{display:flex;gap:.45rem;align-items:baseline}.tsecs small{color:var(--muted)}
 .trow{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;align-items:center}.trow select{font:inherit;padding:.25rem .4rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-left:.3rem}
 .tgo{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.tgo span{color:var(--muted)}.fbtn:disabled{opacity:.45;cursor:default}
+.thist h2{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}.thist h2 .flink{font-size:.85rem;font-weight:500}
 .thist ul{list-style:none;padding:0;margin:0}.thist li{display:flex;gap:.6rem;padding:.35rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}.thist li span{margin-left:auto;color:var(--muted);font-size:.9rem}
 .tprog{height:5px;background:var(--line);border-radius:3px;margin:.2rem 0 1rem;overflow:hidden}.tprog i{display:block;height:100%;background:var(--teal)}
 .tclock{font-variant-numeric:tabular-nums;font-weight:700}.tclock.low{color:#dc2626}
