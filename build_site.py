@@ -443,7 +443,15 @@ EXAM_JS = ("<script>(()=>{const K='frca-exam',P=" + json.dumps(PRIMARY_SECS) + "
            "days:()=>{const v=frcaSit.get();if(!v)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(v.date+'T00:00:00')-t)/864e5)},"
            "plan:(unseen,d)=>{const pd=d>21?d-7:Math.max(1,d);return{pd,per:Math.ceil(Math.max(0,unseen)/pd)}},"
            "fmt:v=>new Date(v.date+'T00:00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})};"
-           "addEventListener('storage',e=>{if(e.key==='frca-sitting')dispatchEvent(new Event('frca-sit'))})})()</script>")
+           "addEventListener('storage',e=>{if(e.key==='frca-sitting'||e.key==='frca-daily')dispatchEvent(new Event('frca-sit'))});"
+           "const DK='frca-daily',td=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),seen=new Set();"
+           "const ld=()=>{try{return JSON.parse(localStorage.getItem(DK)||'{}')||{}}catch(e){return{}}};"
+           "window.frcaDay={today:()=>ld()[td()]||[0,0],"
+           "tally:(id,old)=>{if(seen.has(id))return;seen.add(id);const D=ld(),t=td(),c=D[t]||[0,0];c[old?1:0]++;D[t]=c;"
+           "for(const k in D)if(+k<t-120)delete D[k];try{localStorage.setItem(DK,JSON.stringify(D))}catch(e){}},"
+           "streak:()=>{const D=ld();let t=td(),n=0;if(!D[t])t--;while(D[t]&&D[t][0]+D[t][1]>0){n++;t--}return n},"
+           "load:(per,pd)=>{const off=[1,4,11,27,62,152];let k=0;off.forEach(o=>{if(o<=pd)k++});"
+           "const rev=Math.round(per*k*1.2);return{rev,min:Math.round((per*40+rev*20)/60)}}}})()</script>")
 EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revising for?"><span>Revising for</span>'
             '<button type="button" data-x="primary" aria-pressed="false">Primary</button>'
             '<button type="button" data-x="final" aria-pressed="false">Final</button>'
@@ -1453,10 +1461,14 @@ inMode=(k,md)=>md==='all'||(md==='viva'?isV(k):md==='sba'?isB(k):!isV(k)&&!isB(k
 const cnt=(d,md)=>md==='viva'?d[5]:md==='sba'?d[6]:md==='quick'?d[3]-d[5]-d[6]:d[3],kOk=(k,md)=>md==='all'||(md==='viva'?k.endsWith(' vv'):md==='sba'?k.endsWith(' sb'):!k.endsWith(' vv')&&!k.endsWith(' sb'));
 const stats=(p,md)=>{let l=0,d=0,s=0,t=today();for(const k in S)if(k.startsWith(p)&&inMode(k,md)){s++;if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d,s]};
 const fmode=()=>(document.querySelector('[name=fmode]:checked')||{}).value||'all';
-function paintSit(){const el=$('#fsit'),v=frcaSit.get(),d=frcaSit.days();if(!v||d===null||d<0){el.hidden=true;return}el.hidden=false;
-if(d===0){el.innerHTML=`Good luck in ${esc(v.name)} today!`;return}const tot=DECKS.filter(x=>x[0]==='e:'||x[0]==='d:'||(x[0].startsWith('m:')&&frcaExam.ok(x[0].split(':')[1]))).reduce((a,x)=>a+x[3],0);
-const seen=Object.keys(S).filter(k=>fileOf(k)&&secOk(k)).length,{per}=frcaSit.plan(tot-seen,d);
-el.innerHTML=`<b>${d} day${d===1?'':'s'}</b> to ${esc(v.name)}${tot>seen?`: aim for about <b>${per} new card${per===1?'':'s'} a day</b> plus your due cards`:''}. <a href="progress.html#exam">See your plan →</a>`}
+let PER=0;
+function paintSit(){const el=$('#fsit'),v=frcaSit.get(),d=frcaSit.days(),[tn,tr]=frcaDay.today(),st=frcaDay.streak(),tb=$('#todayGo');PER=0;
+const tally=`Today: <b>${tn}</b> new · <b>${tr}</b> reviewed${st>1?` · ${st}-day streak`:''}`;
+if(!v||d===null||d<0){el.hidden=!(tn+tr);el.innerHTML=tally;tb.hidden=true;return}el.hidden=false;
+if(d===0){el.innerHTML=`Good luck in ${esc(v.name)} today!`;tb.hidden=true;return}const tot=DECKS.filter(x=>x[0]==='e:'||x[0]==='d:'||(x[0].startsWith('m:')&&frcaExam.ok(x[0].split(':')[1]))).reduce((a,x)=>a+x[3],0);
+const seen=Object.keys(S).filter(k=>fileOf(k)&&secOk(k)).length,{per}=frcaSit.plan(tot-seen,d);PER=tot>seen?per:0;const left=Math.max(0,PER-tn),nd=dueKeys('all').length;
+el.innerHTML=`<b>${d} day${d===1?'':'s'}</b> to ${esc(v.name)}${PER?`: target <b>${PER} new card${PER===1?'':'s'} a day</b> plus your due cards`:''}. ${tally}. <a href="progress.html#exam">Your plan →</a>`;
+tb.hidden=!(left||nd);tb.textContent=`Start today's session (${nd} due + ${left} new)`}
 function paintDecks(){paintSit();const md=fmode(),nd=dueKeys(md).length,fd=$('#fdue');if(fd){fd.hidden=!nd;fd.querySelector('b').textContent=`${nd.toLocaleString()} card${nd===1?'':'s'} due`}document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md);
 b.querySelector('.dn').textContent=md==='viva'?(n?`${n} viva scenario${n===1?'':'s'}`:'No viva scenarios'):md==='sba'?(n?`${n} exam question${n===1?'':'s'}`:'No exam questions'):`${n} card${n===1?'':'s'}`;const xo=!d[0].startsWith('m:')||frcaExam.ok(d[0].split(':')[1]);b.closest('li').hidden=!xo;b.classList.toggle('none',!n);b.disabled=!n||!xo});
 document.querySelectorAll('.fgrp').forEach(g=>{g.hidden=![...g.querySelectorAll('.deck')].some(b=>!b.disabled)});
@@ -1493,6 +1505,9 @@ const secOk=k=>{const p=k.split(':');return p[0]!=='m'||frcaExam.ok(p[1])};
 const dueKeys=md=>{const t=today();return Object.keys(S).filter(k=>Array.isArray(S[k])&&S[k][1]<=t&&fileOf(k)&&inMode(k,md)&&secOk(k))};
 const dueFiles=md=>[...new Set(dueKeys(md).map(fileOf))];
 function startDue(){start('','*','All due cards')}
+async function startToday(){const md=fmode(),t=today(),fs=ALLF.filter(f=>!f.startsWith('m-')||frcaExam.ok(f.slice(2,-5)));const all=(await Promise.all(fs.map(async f=>{try{return cardsFor(f,await load(f))}catch(e){return[]}}))).flat().filter(c=>kOk(c.kind,md));
+const ids=new Set(),u=all.filter(c=>{if(ids.has(c.id))return false;ids.add(c.id);return true}),due=u.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=shuf(u.filter(c=>!S[c.id])).slice(0,Math.max(0,PER-frcaDay.today()[0]));
+Q=shuf(due).concat(nw);done=0;title="Today's session";D={prefix:'',f:'?',label:title};$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);if(!Q.length){finish('All done for today','You have met today\'s target. Come back tomorrow.');return}show()}
 function nextMap(){if(!D.only||!cache[D.f])return null;const d=cache[D.f],i=d.findIndex(x=>x[0]===D.only);return i>=0&&i+1<d.length?d[i+1]:null}
 function goMap(m){const code=D.f.slice(2,-5);history.replaceState(null,'',`?sec=${code}&map=${encodeURIComponent(m[0])}&t=${encodeURIComponent(m[1])}`);start(`m:${code}:${m[0]}:`,D.f,m[1],m[0])}
 function finish(h,msg){cur=null;const nm=nextMap();
@@ -1518,7 +1533,7 @@ function flip(){if(isSB())return;if(!cur||!$('.fa')||!$('.fa').hidden)return;$('
 const b=(S[cur.id]||[0])[0],nx=IV[Math.min(b+1,IV.length-1)];
 $('#ctl').innerHTML=`<button type="button" class="fbtn again" data-g="0">Again <kbd>1</kbd></button><button type="button" class="fbtn hard" data-g="1">Hard <kbd>2</kbd><small>1 day</small></button><button type="button" class="fbtn good" data-g="2">Got it <kbd>3</kbd><small>${nx} day${nx===1?'':'s'}</small></button>`;
 $('#ctl').querySelectorAll('button').forEach(x=>x.onclick=()=>grade(+x.dataset.g))}
-function grade(g){const t=today(),b=(S[cur.id]||[0])[0];
+function grade(g){const t=today(),b=(S[cur.id]||[0])[0];frcaDay.tally(cur.id,!!S[cur.id]);
 if(g===0){S[cur.id]=[0,t];Q.splice(Math.min(3,Q.length),0,cur)}
 else if(g===1)S[cur.id]=[Math.max(b,1),t+1];
 else S[cur.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]];
@@ -1557,6 +1572,7 @@ r.querySelectorAll('.flist button').forEach(b=>b.onclick=()=>{const j=+b.dataset
 function startList(list,label,keep){Q=keep?list.slice():shuf(list.slice());done=0;title=label;D={prefix:'',f:'?',label};$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);show()}
 $('#fq').addEventListener('input',()=>{clearTimeout(sT);sT=setTimeout(doSearch,250)});$('#fq').addEventListener('focus',()=>{index()},{once:true});
 addEventListener('frca-sit',()=>paintDecks());addEventListener('frca-exam',()=>{paintDecks();if($('#fq').value.trim().length>2)doSearch()});
+$('#todayGo').addEventListener('click',()=>{history.pushState({fc:1},'');startToday()});
 $('#dueGo').addEventListener('click',()=>{history.pushState({fc:1},'');startDue()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];history.pushState({fc:1},'');start(d[0],d[4],d[2])}));
 try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
@@ -1564,7 +1580,7 @@ document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change'
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
-const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(u.get('q')){$('#fq').value=u.get('q');doSearch()}else if(u.get('due'))startDue();else if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
+const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(u.get('q')){$('#fq').value=u.get('q');doSearch()}else if(u.get('today')){paintSit();startToday()}else if(u.get('due'))startDue();else if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
 else if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
 """
 
@@ -1650,7 +1666,7 @@ function rate(c){if(T.md==='learn'){if(T.pend===null||T.a[T.i]!==null)return;T.a
 function pick(j){if(T.md==='learn'&&T.a[T.i]!==null)return;if(T.conf&&T.md==='learn'){T.pend=j;show();const c=$('.tconf');if(c)c.scrollIntoView({block:'nearest',behavior:'smooth'});return}T.a[T.i]=j;show();if(T.md==='learn'){const f=$('.tq .fa');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
 function go(d){const j=T.i+d;if(j<0||j>=T.q.length)return;T.i=j;T.pend=null;show();scrollTo(0,0)}
 function finish(timeout){clearInterval(tick);T.fin=1;const S=ld(K,{}),t=today();let c=0;const by={};
-T.q.forEach((q,j)=>{const a=T.a[j];by[q.sec]=by[q.sec]||[0,0];if(a===null)return;by[q.sec][1]++;const b=(S[q.id]||[0])[0];
+T.q.forEach((q,j)=>{const a=T.a[j];by[q.sec]=by[q.sec]||[0,0];if(a===null)return;by[q.sec][1]++;const b=(S[q.id]||[0])[0];frcaDay.tally(q.id,!!S[q.id]);
 if(a===q.ans){c++;by[q.sec][0]++;S[q.id]=T.cf[j]==='g'?[Math.max(b,1),t+1]:[b+1,t+IV[Math.min(b+1,IV.length-1)]]}else S[q.id]=[0,t]});sv(K,S);
 const CS={s:[0,0],u:[0,0],g:[0,0]};T.q.forEach((q,j)=>{const f=T.cf[j];if(f&&T.a[j]!==null){CS[f][1]++;if(T.a[j]===q.ans)CS[f][0]++}});const sw=CS.s[1]-CS.s[0],lg=CS.g[0];
 const swq=T.q.filter((q,j)=>T.cf[j]==='s'&&T.a[j]!==null&&T.a[j]!==q.ans);
@@ -1753,11 +1769,14 @@ sel.value=v?(SITS.some(x=>x.id===v.id)?v.id:'custom'):'';$('#pdate').hidden=sel.
 if(!v){box.innerHTML='<p class="pnone">Choose your sitting to see a countdown and a daily target.</p>';return}
 if(d<0){box.innerHTML=`<p class="pnone">${esc(v.name)} was on ${frcaSit.fmt(v)}. Choose your next sitting.</p>`;return}
 if(d===0){box.innerHTML=`<p class="psd"><b>Today</b> ${esc(v.name)}. Good luck!</p>`;return}
-const{pd,per}=frcaSit.plan(unseen,d),by=new Date();by.setDate(by.getDate()+pd);const md=frcaExam.get(),scope=md==='mixed'?'':` in your ${md==='primary'?'Primary':'Final'} sections`;
+const{pd,per}=frcaSit.plan(unseen,d),by=new Date(),[tn,tr]=frcaDay.today(),st=frcaDay.streak(),wl=frcaDay.load(per,pd),hrs=m=>m<60?`${m} min`:`${(m/60).toFixed(1).replace('.0','')} h`;by.setDate(by.getDate()+pd);const md=frcaExam.get(),scope=md==='mixed'?'':` in your ${md==='primary'?'Primary':'Final'} sections`;
 box.innerHTML=`<p class="psd"><b>${d}</b> day${d===1?'':'s'} to <b>${esc(v.name)}</b> · ${frcaSit.fmt(v)}</p>`+
-(unseen>0?`<p>To see all <b>${unseen.toLocaleString()}</b> flashcards you have not met yet${scope} ${d>21?`by ${by.toLocaleDateString(undefined,{day:'numeric',month:'short'})}, leaving the last week for review`:'before then'}, learn about <b>${per.toLocaleString()} new card${per===1?'':'s'} a day</b>, plus whatever is due (<b>${due.toLocaleString()}</b> today).</p>`
+(unseen>0?`<p>To see all <b>${unseen.toLocaleString()}</b> flashcards you have not met yet${scope} ${d>21?`by ${by.toLocaleDateString(undefined,{day:'numeric',month:'short'})}, leaving the last week for review`:'before then'}, learn about <b>${per.toLocaleString()} new card${per===1?'':'s'} a day</b>, plus whatever is due (<b>${due.toLocaleString()}</b> today).</p>`+
+`<p class="pwl">Expect about <b>${per} new + ${wl.rev} reviews a day</b> once the reviews build up: roughly <b>${hrs(wl.min)}</b> a day.</p>`+
+(wl.min>120?`<p class="pwarn"><b>That is a lot.</b> ${md==='mixed'?'Switching to <b>Primary</b> or <b>Final</b> mode narrows it to the sections for your exam. ':''}You could also focus on your weak sections, lean on practice tests, or plan for a later sitting.</p>`:'')+
+`<p class="ptoday">Today: <b>${Math.min(tn,per)}/${per}</b> new · <b>${tr}</b> reviewed${tn>=per?' ✓':''}${st>1?` · <b>${st}</b>-day streak`:''}</p>`
 :`<p>You have met every card${scope}. Keep on top of your due cards (<b>${due.toLocaleString()}</b> today) and use practice tests.</p>`)+
-`<div class="bact"><a class="fbtn pri" href="flashcards.html?due=1">Review today's due cards</a><a class="fbtn" href="flashcards.html">Learn new cards</a><a class="fbtn" href="questions.html">Practice test</a></div>`}
+`<div class="bact"><a class="fbtn pri" href="flashcards.html?today=1">Start today's session</a><a class="fbtn" href="flashcards.html?due=1">Due cards only</a><a class="fbtn" href="questions.html">Practice test</a></div>`}
 const saveSit=()=>{const v=$('#psel').value;if(!v){frcaSit.set(null);return}if(v==='custom'){$('#pdate').hidden=false;const dv=$('#pdate').value;if(dv)frcaSit.set({id:'custom',name:'your exam',date:dv});return}
 const x=SITS.find(y=>y.id===v);if(x){frcaSit.set({id:x.id,name:x.name,date:x.date});if(/^Primary/.test(x.name)&&frcaExam.get()==='final')frcaExam.set('primary');else if(/^Final/.test(x.name)&&frcaExam.get()==='primary')frcaExam.set('final');else if(frcaExam.get()==='mixed')frcaExam.set(/^Primary/.test(x.name)?'primary':'final')}};
 $('#psel').onchange=saveSit;$('#pdate').onchange=saveSit;$('#pclr').onclick=()=>frcaSit.set(null);addEventListener('frca-sit',paint);
@@ -1857,7 +1876,7 @@ def build_flashcards_page(decks):
 <p><small>Progress is saved in this browser only: nothing is sent anywhere. See it all, and back it up to move it to another device, on <a href="progress.html">My revision</a>. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
 <div class="fopts"><fieldset class="fmode"><legend>Card type</legend><label><input type="radio" name="fmode" value="all" checked> All</label><label><input type="radio" name="fmode" value="quick"> Quick questions</label><label><input type="radio" name="fmode" value="viva"> Viva scenarios</label><label><input type="radio" name="fmode" value="sba"> Exam questions (SBA)</label></fieldset><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
 {EXAM_SEG}<div class="fsearch"><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg><input id="fq" type="search" aria-label="Search every question" placeholder="Search every question, e.g. sugammadex" autocomplete="off"></label><div id="fres" hidden aria-live="polite"></div></div>
-<p class="fsit" id="fsit" hidden></p><div class="fdue" id="fdue" hidden><div><b></b> across all your decks, from every section you have studied.</div><button type="button" class="fbtn pri" id="dueGo">Review all due</button></div>
+<div class="fsitw"><p class="fsit" id="fsit" hidden></p><button type="button" class="fbtn pri" id="todayGo" hidden></button></div><div class="fdue" id="fdue" hidden><div><b></b> across all your decks, from every section you have studied.</div><button type="button" class="fbtn pri" id="dueGo">Review all due</button></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
 <p class="alt2">Want a mock paper? Try a <a href="questions.html">practice test</a>. See your progress on <a href="progress.html">My revision</a>. Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
@@ -2005,6 +2024,7 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .exseg{display:inline-flex;align-items:center;gap:.2rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem;font-size:.88rem}.exseg span{padding:0 .5rem 0 .6rem;color:var(--muted);font-weight:600;white-space:nowrap}.exseg button{font:inherit;font-weight:600;border:0;background:none;color:var(--ink);border-radius:999px;padding:.3rem .8rem;cursor:pointer}.exseg button:hover{background:color-mix(in srgb,var(--teal) 12%,transparent)}.exseg button[aria-pressed=true]{background:var(--pri-bg);color:var(--pri-fg)}.exseg button:focus-visible{outline:3px solid var(--teal);outline-offset:1px}.prog{max-width:none}.prog .pt,.prog .bar{max-width:640px}.pfil{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.9rem}.prog .pfil label{margin-left:0}.pfil .exseg{font-size:.82rem}.fsearch,.tform,.pempty,.ptiles{margin-top:0}#decks>.exseg,#tsetup>.exseg,main>.exseg{margin:0 0 1rem}.exland{margin:2rem 0 0;display:flex;justify-content:center}.exland+.tools{margin-top:1rem}
 .tconf{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.9rem 0 0;padding:.7rem .8rem;border:1px dashed var(--line);border-radius:10px}.tconf span{flex-basis:100%;color:var(--muted);font-size:.88rem;font-weight:600}.tconf button{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.45rem 1rem;cursor:pointer;display:inline-flex;gap:.4rem;align-items:center}.tconf button[aria-pressed=true],.tconf button:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.cs{color:var(--teal)}.cu{color:var(--gold)}.cg{color:var(--accent)}.tconf button.cs{border-color:var(--teal)}.tconf button.cu{border-color:var(--gold)}.tconf button.cg{border-color:var(--accent)}.tcfl{margin:.6rem 0 0;font-size:.9rem;color:var(--muted)}.tcb{font-size:.75rem;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 .45rem;margin-left:.3rem}.tcal{margin:1.4rem 0}.tsw{background:color-mix(in srgb,var(--accent) 12%,transparent);border-left:4px solid var(--accent);border-radius:8px;padding:.7rem .9rem}.tsw.ok{background:color-mix(in srgb,var(--teal) 12%,transparent);border-left-color:var(--teal)}.ri.sw>summary{box-shadow:inset 3px 0 0 var(--accent)}.trev h2 label+label{margin-left:1rem}.hsw{color:var(--accent);font-style:normal;font-weight:600}
 .psit{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:0 0 1.4rem}.psitf{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.4rem}.psitf label{font-weight:700}.psitf select,.psitf input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.35rem .5rem}.psd{font-size:1.05rem;margin:.4rem 0}.psd b:first-child{font-family:var(--serif);font-size:2.2rem;color:var(--accent);margin-right:.2rem}.psit .bact{margin-top:.6rem}.psit .bact .fbtn{text-decoration:none;min-width:0;padding:.5rem 1rem}.fsit{margin:0 0 .8rem;color:var(--muted)}.fsit b{color:var(--ink)}.exland{flex-wrap:wrap;gap:.6rem;align-items:center}.sitpill{font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .9rem}.sitpill:hover{background:var(--accent);color:#fff}
+.fsitw{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 .8rem}.fsitw .fsit{margin:0;flex:1;min-width:16rem}.fsitw .fbtn{min-width:0;padding:.55rem 1.1rem;flex-direction:row}.pwl{color:var(--muted);margin:.3rem 0}.pwarn{background:color-mix(in srgb,var(--gold) 16%,transparent);border-left:4px solid var(--gold);border-radius:8px;padding:.55rem .8rem;margin:.5rem 0}.ptoday{margin:.5rem 0 0;font-size:.95rem}
 """
 
 
