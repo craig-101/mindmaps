@@ -1,32 +1,196 @@
 {
   "checked": "3 December 2026",
   "events": [
-    {"name": "Winter Scientific Meeting 2027", "org": "Association of Anaesthetists", "start": "2027-01-14", "end": "2027-01-15", "place": "ICC Olympia, London (and online)", "region": "UK", "url": "https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeting"},
-    {"name": "Intensive Care Innovation 2027", "org": "ESICM", "start": "2027-02-04", "end": "2027-02-05", "place": "Milan, Italy", "region": "Europe", "url": "https://www.esicm.org/events/intensive-care-innovation2027/"},
-    {"name": "Neurological Disease and Anaesthesia 2027", "org": "Association of Anaesthetists & NACCS", "start": "2027-02-25", "end": "2027-02-25", "place": "Face-to-face seminar (see website)", "region": "UK", "url": "https://naccs.org.uk/"},
-    {"name": "60th Annual Scientific Meeting", "org": "British Pain Society", "start": "2027-04-20", "end": "2027-04-20", "place": "Crowne Plaza, Glasgow", "region": "UK", "url": "https://www.britishpainsociety.org/"},
-    {"name": "Pain in Europe XV (EFIC 2027)", "org": "European Pain Federation (EFIC)", "start": "2027-04-21", "end": "2027-04-23", "place": "Scottish Event Campus, Glasgow", "region": "UK", "url": "https://europeanpainfederation.eu/efic2027/"},
-    {"name": "Anaesthesia 2027", "org": "Royal College of Anaesthetists", "start": "2027-05-12", "end": "2027-05-14", "place": "ICC Wales, Newport (and online)", "region": "UK", "url": "https://www.rcoa.ac.uk/anaesthesia"},
-    {"name": "Annual Congress 2027", "org": "College of Anaesthesiologists of Ireland", "start": "2027-05-26", "end": "2027-05-28", "place": "University College Dublin", "region": "Ireland", "url": "https://www.anaesthesia.ie/college/annual-congress-2027/"},
-    {"name": "Euroanaesthesia 2027", "org": "ESAIC", "start": "2027-05-29", "end": "2027-05-31", "place": "Bella Center, Copenhagen, Denmark", "region": "Europe", "url": "https://euroanaesthesia.org/2027/"},
-    {"name": "LIVES Physiology – Transbiology 2027", "org": "ESICM", "start": "2027-06-03", "end": "2027-06-05", "place": "Athens, Greece", "region": "Europe", "url": "https://www.esicm.org/events/lives-physiology-transbiology/"},
-    {"name": "State of the Art Congress (SOA27)", "org": "Intensive Care Society", "start": "2027-06-29", "end": "2027-07-01", "place": "Birmingham", "region": "UK", "url": "https://ics.ac.uk/events/calendar.html"},
-    {"name": "EBPOM World Congress 2027", "org": "Evidence Based Perioperative Medicine", "start": "2027-07-06", "end": "2027-07-08", "place": "Venue to be confirmed (recently London)", "region": "UK", "url": "https://ebpom.org/"},
-    {"name": "44th ESRA Annual Congress", "org": "ESRA", "start": "2027-09-01", "end": "2027-09-04", "place": "Bologna, Italy", "region": "Europe", "url": "https://esraeurope.org/"},
-    {"name": "Anaesthesia Festival (GasFest) 2027", "org": "Association of Anaesthetists", "start": "2027-09-22", "end": "2027-09-24", "place": "ICC Birmingham", "region": "UK", "url": "https://anaesthetists.org/CPD-and-events/Education-events/GasFest-2027"},
-    {"name": "LIVES 2027 – 40th Annual Congress", "org": "ESICM", "start": "2027-09-25", "end": "2027-09-29", "place": "Bella Center, Copenhagen, Denmark", "region": "Europe", "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"},
-    {"name": "Resuscitation 2027", "org": "European Resuscitation Council", "start": "2027-09-30", "end": "2027-10-02", "place": "Scottish Event Campus, Glasgow", "region": "UK", "url": "https://www.erc.edu/events/congress"}
+    {
+      "name": "Winter Scientific Meeting 2027",
+      "org": "Association of Anaesthetists",
+      "start": "2027-01-14",
+      "end": "2027-01-15",
+      "place": "ICC Olympia, London (and online)",
+      "region": "UK",
+      "url": "https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeting"
+    },
+    {
+      "name": "Intensive Care Innovation 2027",
+      "org": "ESICM",
+      "start": "2027-02-04",
+      "end": "2027-02-05",
+      "place": "Milan, Italy",
+      "region": "Europe",
+      "url": "https://www.esicm.org/events/intensive-care-innovation2027/"
+    },
+    {
+      "name": "Neurological Disease and Anaesthesia 2027",
+      "org": "Association of Anaesthetists & NACCS",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "place": "Face-to-face seminar (see website)",
+      "region": "UK",
+      "url": "https://naccs.org.uk/"
+    },
+    {
+      "name": "60th Annual Scientific Meeting",
+      "org": "British Pain Society",
+      "start": "2027-04-20",
+      "end": "2027-04-20",
+      "place": "Crowne Plaza, Glasgow",
+      "region": "UK",
+      "url": "https://www.britishpainsociety.org/"
+    },
+    {
+      "name": "Pain in Europe XV (EFIC 2027)",
+      "org": "European Pain Federation (EFIC)",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "place": "Scottish Event Campus, Glasgow",
+      "region": "UK",
+      "url": "https://europeanpainfederation.eu/efic2027/"
+    },
+    {
+      "name": "Anaesthesia 2027",
+      "org": "Royal College of Anaesthetists",
+      "start": "2027-05-12",
+      "end": "2027-05-14",
+      "place": "ICC Wales, Newport (and online)",
+      "region": "UK",
+      "url": "https://www.rcoa.ac.uk/anaesthesia"
+    },
+    {
+      "name": "Annual Congress 2027",
+      "org": "College of Anaesthesiologists of Ireland",
+      "start": "2027-05-26",
+      "end": "2027-05-28",
+      "place": "University College Dublin",
+      "region": "Ireland",
+      "url": "https://www.anaesthesia.ie/college/annual-congress-2027/"
+    },
+    {
+      "name": "Euroanaesthesia 2027",
+      "org": "ESAIC",
+      "start": "2027-05-29",
+      "end": "2027-05-31",
+      "place": "Bella Center, Copenhagen, Denmark",
+      "region": "Europe",
+      "url": "https://euroanaesthesia.org/2027/"
+    },
+    {
+      "name": "LIVES Physiology – Transbiology 2027",
+      "org": "ESICM",
+      "start": "2027-06-03",
+      "end": "2027-06-05",
+      "place": "Athens, Greece",
+      "region": "Europe",
+      "url": "https://www.esicm.org/events/lives-physiology-transbiology/"
+    },
+    {
+      "name": "State of the Art Congress (SOA27)",
+      "org": "Intensive Care Society",
+      "start": "2027-06-29",
+      "end": "2027-07-01",
+      "place": "Birmingham",
+      "region": "UK",
+      "url": "https://ics.ac.uk/events/calendar.html"
+    },
+    {
+      "name": "EBPOM World Congress 2027",
+      "org": "Evidence Based Perioperative Medicine",
+      "start": "2027-07-06",
+      "end": "2027-07-08",
+      "place": "Venue to be confirmed (recently London)",
+      "region": "UK",
+      "url": "https://ebpom.org/"
+    },
+    {
+      "name": "44th ESRA Annual Congress",
+      "org": "ESRA",
+      "start": "2027-09-01",
+      "end": "2027-09-04",
+      "place": "Bologna, Italy",
+      "region": "Europe",
+      "url": "https://esraeurope.org/"
+    },
+    {
+      "name": "Anaesthesia Festival (GasFest) 2027",
+      "org": "Association of Anaesthetists",
+      "start": "2027-09-22",
+      "end": "2027-09-24",
+      "place": "ICC Birmingham",
+      "region": "UK",
+      "url": "https://anaesthetists.org/CPD-and-events/Education-events/GasFest-2027"
+    },
+    {
+      "name": "LIVES 2027 – 40th Annual Congress",
+      "org": "ESICM",
+      "start": "2027-09-25",
+      "end": "2027-09-29",
+      "place": "Bella Center, Copenhagen, Denmark",
+      "region": "Europe",
+      "url": "https://www.esicm.org/events/40th-annual-congress-copenhagen/"
+    },
+    {
+      "name": "Resuscitation 2027",
+      "org": "European Resuscitation Council",
+      "start": "2027-09-30",
+      "end": "2027-10-02",
+      "place": "Scottish Event Campus, Glasgow",
+      "region": "UK",
+      "url": "https://www.erc.edu/events/congress"
+    },
+    {
+      "name": "DAS 2027 Annual Scientific Meeting",
+      "org": "Difficult Airway Society",
+      "start": "2027-11-03",
+      "end": "2027-11-05",
+      "place": "The Convention Centre Dublin (CCD)",
+      "region": "Ireland",
+      "url": "https://das2027.co.uk/"
+    }
   ],
   "tba": [
-    {"name": "Difficult Airway Society ASM", "when": "usually November", "url": "https://das.uk.com/das-meetings/"},
-    {"name": "Obstetric Anaesthetists' Association ASM", "when": "usually mid-May", "url": "https://www.oaa-anaes.ac.uk/events/overview"},
-    {"name": "APAGBI Annual Scientific Meeting", "when": "usually May or June", "url": "https://www.apagbi.org.uk/"},
-    {"name": "NACCS Annual Scientific Meeting", "when": "usually May", "url": "https://naccs.org.uk/"},
-    {"name": "RA-UK Annual Scientific Meeting", "when": "usually May", "url": "https://www.ra-uk.org/"},
-    {"name": "ACTACC Annual Scientific Meeting", "when": "usually June", "url": "https://www.actacc.org"},
-    {"name": "British Association of Day Surgery conference", "when": "usually June", "url": "https://daysurgeryuk.net/"},
-    {"name": "Scottish Intensive Care Society ASM", "when": "usually late April / May", "url": "https://www.scottishintensivecare.org.uk/"},
-    {"name": "VASGBI Annual Scientific Meeting", "when": "usually autumn", "url": "https://www.vasgbi.com/"},
-    {"name": "RCoA Winter Symposium", "when": "usually November", "url": "https://rcoa.ac.uk/education-and-events/events"}
+    {
+      "name": "Obstetric Anaesthetists' Association ASM",
+      "when": "usually mid-May",
+      "url": "https://www.oaa-anaes.ac.uk/events/overview"
+    },
+    {
+      "name": "APAGBI Annual Scientific Meeting",
+      "when": "usually May or June",
+      "url": "https://www.apagbi.org.uk/"
+    },
+    {
+      "name": "NACCS Annual Scientific Meeting",
+      "when": "usually May",
+      "url": "https://naccs.org.uk/"
+    },
+    {
+      "name": "RA-UK Annual Scientific Meeting",
+      "when": "usually May",
+      "url": "https://www.ra-uk.org/"
+    },
+    {
+      "name": "ACTACC Annual Scientific Meeting",
+      "when": "usually June",
+      "url": "https://www.actacc.org"
+    },
+    {
+      "name": "British Association of Day Surgery conference",
+      "when": "usually June",
+      "url": "https://daysurgeryuk.net/"
+    },
+    {
+      "name": "Scottish Intensive Care Society ASM",
+      "when": "usually late April / May",
+      "url": "https://www.scottishintensivecare.org.uk/"
+    },
+    {
+      "name": "VASGBI Annual Scientific Meeting",
+      "when": "usually autumn",
+      "url": "https://www.vasgbi.com/"
+    },
+    {
+      "name": "RCoA Winter Symposium",
+      "when": "usually November",
+      "url": "https://rcoa.ac.uk/education-and-events/events"
+    }
   ]
 }
