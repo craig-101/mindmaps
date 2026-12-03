@@ -1,0 +1,138 @@
+{
+ "title": "Electrical safety in the operating theatre",
+ "source": "BJA CEPD Reviews",
+ "citation": "Boumphrey S, Langton JA. BJA CEPD Reviews 2003;3(1):10–14.",
+ "doi": "10.1093/bjacepd/mkg003",
+ "tagline": "How electricity injures, how equipment protects against it, and diathermy safety",
+ "centre": [
+  "Electrical",
+  "Safety"
+ ],
+ "leftHeading": "Electrical hazards",
+ "rightHeading": "Protection & diathermy",
+ "left": [
+  {
+   "h": "Mains supply",
+   "items": [
+    "UK: 240 V AC at 50 Hz",
+    "Live and neutral wires",
+    "Neutral earthed at substation",
+    "Person to earth completes circuit"
+   ]
+  },
+  {
+   "h": "Three hazards",
+   "items": [
+    "Electrocution",
+    "Burns",
+    "Ignition: fire or explosion",
+    "Spark-proof switches and sockets"
+   ]
+  },
+  {
+   "h": "Current",
+   "items": [
+    "Ohm's law: I = V/R",
+    "AC uses impedance not resistance",
+    "Hand to hand: 1 mA tingle",
+    "15 mA tetany; 75 mA VF"
+   ]
+  },
+  {
+   "h": "Current density",
+   "items": [
+    "Pathway decides tissue damaged",
+    "Macroshock: current across body",
+    "Microshock: ~50 µA direct to heart",
+    "CVCs, pacing wires, oesophageal probes"
+   ]
+  },
+  {
+   "h": "Type & duration",
+   "items": [
+    "50 Hz AC most dangerous",
+    "> 1 kHz much less risk",
+    "MHz used for heating (diathermy)",
+    "Longer duration = more harm"
+   ]
+  },
+  {
+   "h": "Coupling",
+   "items": [
+    "Resistive: direct contact, leakage current",
+    "Capacitive: body acts as capacitor plate",
+    "Impedance ∝ distance / (frequency × area)",
+    "MRI induces currents: burns"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Equipment classes",
+   "items": [
+    "Class I: earthed casing + fuses",
+    "Class II: double insulation, no earth",
+    "Class III: SELV ≤ 25 V AC / 60 V DC",
+    "Class III no longer recognised"
+   ]
+  },
+  {
+   "h": "Equipment types",
+   "items": [
+    "B: leakage < 100 µA; not cardiac",
+    "BF: floating patient circuit",
+    "CF: < 10 µA; direct cardiac use",
+    "CF: ECG, transducers, CO computers"
+   ]
+  },
+  {
+   "h": "Other protection",
+   "items": [
+    "Maintenance and testing",
+    "Patient never in contact with earth",
+    "Antistatic shoes",
+    "Equipotential bonding of equipment stacks"
+   ]
+  },
+  {
+   "h": "Isolated circuits",
+   "items": [
+    "Isolating transformer",
+    "Patient circuit not earthed",
+    "Touching one wire: no current",
+    "Usually per device in UK"
+   ]
+  },
+  {
+   "h": "Circuit breakers",
+   "items": [
+    "RCD / earth leakage breaker",
+    "Detects live–neutral imbalance",
+    "Trips at 30 mA in milliseconds",
+    "Prevents serious shock"
+   ]
+  },
+  {
+   "h": "Diathermy",
+   "items": [
+    "Monopolar: 200 kHz–6 MHz, large neutral plate",
+    "Cutting sine, coagulation modulated wave",
+    "Bipolar: current between forceps tips",
+    "Burns: poor plate contact, earthed points"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Electricity harms by electrocution, burns or ignition",
+  "Damage depends on current density, type and duration",
+  "As little as 50 µA to the heart can cause VF (microshock)",
+  "Patients must never be in contact with earth",
+  "Isolated circuits stop an earth connection completing a circuit"
+ ],
+ "tips": [
+  "Place diathermy plate over muscle, close to site",
+  "Use bipolar near pacemakers",
+  "Let alcohol skin prep dry before diathermy",
+  "Know the equipment symbols"
+ ]
+}

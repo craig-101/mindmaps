@@ -298,6 +298,22 @@ body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{dis
 .mm-hint{transition:opacity .4s}.mm-hint.gone{opacity:0;pointer-events:none}
 .dl{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.22rem .7rem;white-space:nowrap;align-self:center}
 .dl:hover{background:var(--teal);color:#fff}
+.caveat{margin:1.4rem 0 0;max-width:640px;text-align:left;font-size:.93rem;background:#fdecea;border:1px solid #f3c1bb;border-left:5px solid #d9776c;color:#5c1f1a;border-radius:12px;padding:.9rem 1.1rem}
+.caveat h2{display:flex;gap:.55rem;align-items:center;margin:0 0 .45rem;font-size:1rem;font-family:inherit;color:#8a2c22}
+.caveat p{margin:.4rem 0 0;line-height:1.5}.caveat a{color:#8a2c22;font-weight:600}
+:root[data-theme="dark"] .caveat{background:#3a1f1f;border-color:#6e3530;border-left-color:#d9776c;color:#f5d9d5}
+:root[data-theme="dark"] .caveat h2,:root[data-theme="dark"] .caveat a{color:#f4b0a8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .caveat{background:#3a1f1f;border-color:#6e3530;border-left-color:#d9776c;color:#f5d9d5}
+:root:not([data-theme="light"]) .caveat h2,:root:not([data-theme="light"]) .caveat a{color:#f4b0a8}}
+.cmon{margin:0 0 1.6rem}.cmon h2{font-family:var(--serif);font-size:1.4rem;margin:0 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+.cf a{display:flex;gap:.9rem;height:100%;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.7rem .9rem;text-decoration:none;transition:box-shadow .15s,transform .15s}
+.cf a:hover{box-shadow:0 8px 20px rgba(20,33,61,.1);transform:translateY(-2px)}
+.cf .dt{flex:0 0 auto;min-width:4.2rem;text-align:center;font-weight:700;line-height:1.15;color:var(--accent)}.cf .dt small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;margin-top:.2rem}
+.cf b{display:block;font-weight:650;line-height:1.3}.cf .o{display:block;color:var(--muted);font-size:.87rem;margin-top:.15rem}
+.cf .pl{display:block;font-size:.84rem;margin-top:.3rem}.cf .rg{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--teal);margin-top:.35rem}
+.tba{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.5rem}
+.tba li{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem}.tba li span{display:block;color:var(--muted);font-size:.82rem}
+.cnone{padding:1rem;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}
 .notice{margin:1.4rem 0 0;display:grid;gap:.6rem;text-align:left;max-width:640px;font-size:.93rem}
 .notice p{margin:0;display:flex;gap:.7rem;align-items:flex-start;padding:.8rem 1rem;border-radius:12px;background:var(--card);border:1px solid var(--line)}
 .notice svg{flex:0 0 auto;margin-top:.1rem}.notice a{font-weight:600;color:var(--ink)}
@@ -378,6 +394,17 @@ READ_P = (f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong
           f'articles. <a href="{BJAED_URL}" target="_blank" rel="noopener">Join BJA Education</a> for the full articles, '
           f'MCQs and CPD, and support the authors who wrote them.</span></p>')
 NOTICE = f'<div class="notice">{WARN_P}{READ_P}</div>'
+CAVEAT = (f'<section class="caveat" role="note" aria-labelledby="cav-h"><h2 id="cav-h">{WARN_ICON}Some content reflects older practice</h2>'
+          f'<p>Many mindmaps are drawn from older articles, including CEACCP and BJA CEPD Reviews dating back to 2001. '
+          f'The physiology, pharmacology and core principles they teach are usually still sound and remain excellent revision '
+          f'material, which is why they are included.</p>'
+          f'<p>Medicine moves on, though. Drug doses, guidelines, equipment, recommended techniques and even definitions may have '
+          f'changed since an article was written, and some advice may now be outdated or superseded. Where a change is known, the '
+          f'last tip on the map flags it (for example <em>&ldquo;2003 review: &hellip;&rdquo;</em>), but not every change will '
+          f'have been caught.</p>'
+          f'<p>Use the publication year on each map as a guide to how current it is, and always check up-to-date national '
+          f'guidance (for example the RCoA, Association of Anaesthetists, DAS, OAA, Resuscitation Council UK and NICE) and your '
+          f'local policies before applying anything in clinical practice.</p></section>')
 
 MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="mission-h">About this project</h2>'
            f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site brings the original '
@@ -755,7 +782,7 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    urls = ["", "maps.html", "diagrams.html", "links.html"] + [f"m/{m['slug']}.html" for m in seq]
+    urls = ["", "maps.html", "diagrams.html", "links.html", "conferences.html"] + [f"m/{m['slug']}.html" for m in seq]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
@@ -960,12 +987,66 @@ def build_links_page():
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
 </div></div>
 <main class="page wide"><div class="intro"><h1>Useful links</h1>
-<p>{len(rows)} websites worth knowing for the FRCA and beyond: colleges and guidelines, national audits, journals, exam preparation, FOAMed, specialist societies and clinical tools. All open in a new tab. Inclusion is not an endorsement, and some sites need a login or subscription. Know a good one that is missing, or found a broken link? Email {MAILTO}.</p></div>
+<p>{len(rows)} websites worth knowing for the FRCA and beyond: colleges and guidelines, national audits, journals, exam preparation, FOAMed, specialist societies and clinical tools. All open in a new tab. Inclusion is not an endorsement, and some sites need a login or subscription. Know a good one that is missing, or found a broken link? Email {MAILTO}. Looking for meetings? See <a href="conferences.html">upcoming UK &amp; European conferences</a>.</p></div>
 <div class="dtools"><nav class="ljump" aria-label="Jump to category">{"".join(chips)}</nav>
 <label class="search">{search_icon}<input id="lq" type="search" aria-label="Search links" placeholder="Search links…" autocomplete="off"></label>
 <span id="lcount" class="dcount" aria-live="polite"></span></div>
 {"".join(body)}</main>
 <footer class="site">{FOOTER}</footer><script>{LINKS_JS}</script>{THEME_JS}</body></html>""", len(rows)
+
+
+CONF_JS = r"""
+(()=>{const t=new Date();t.setHours(0,0,0,0);
+document.querySelectorAll('.cf').forEach(c=>{if(new Date(c.dataset.end+'T23:59:59')<t)c.remove()});
+document.querySelectorAll('.cmon').forEach(m=>{if(!m.querySelector('.cf'))m.remove()});
+const n=document.querySelectorAll('.cf').length,c=document.getElementById('ccount');if(c)c.textContent=n+(n===1?' upcoming meeting':' upcoming meetings');
+if(!n)document.getElementById('cnone').hidden=false})();
+"""
+
+
+def build_conferences_page():
+    import datetime as dt
+    data = json.load(open(os.path.join(ROOT, "conferences.json")))
+    today = dt.date.today()
+    evs = sorted((ev for ev in data["events"] if dt.date.fromisoformat(ev["end"]) >= today), key=lambda ev: ev["start"])
+
+    def when(a, b):
+        a, b = dt.date.fromisoformat(a), dt.date.fromisoformat(b)
+        if a == b:
+            return f"{a.day}", f"{a:%b %Y}"
+        if a.month == b.month:
+            return f"{a.day}–{b.day}", f"{a:%b %Y}"
+        return f"{a.day} {a:%b}–{b.day} {b:%b}", f"{b:%Y}"
+
+    months, order = {}, []
+    for ev in evs:
+        k = dt.date.fromisoformat(ev["start"]).strftime("%B %Y")
+        if k not in months:
+            months[k] = []; order.append(k)
+        d1, d2 = when(ev["start"], ev["end"])
+        months[k].append(
+            f'<li class="cf" data-end="{ev["end"]}"><a href="{e(ev["url"])}" target="_blank" rel="noopener">'
+            f'<span class="dt">{e(d1)}<small>{e(d2)}</small></span><span><b>{e(ev["name"])} <span aria-hidden="true">↗</span></b>'
+            f'<span class="o">{e(ev["org"])}</span><span class="pl">{e(ev["place"])}</span>'
+            f'<span class="rg">{e(ev["region"])}</span></span></a></li>')
+    body = "".join(f'<section class="cmon"><h2>{e(k)}</h2><ul class="lgrid">{"".join(months[k])}</ul></section>' for k in order)
+    tba = "".join(f'<li><a href="{e(t["url"])}" target="_blank" rel="noopener">{e(t["name"])}</a><span>{e(t["when"])}</span></li>'
+                  for t in data["tba"])
+    return head(f"Upcoming conferences · {SITE_TITLE}",
+                "Upcoming UK and European anaesthesia, intensive care, pain and resuscitation conferences.",
+                "", "conferences.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="links.html" aria-label="Useful links">← <span>Useful links</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div></div>
+<main class="page wide"><div class="intro"><h1>Upcoming conferences</h1>
+<p>Major UK and European meetings in anaesthesia, intensive care, pain and resuscitation, run by the colleges and societies on the <a href="links.html">useful links</a> page. Meetings drop off this list automatically once they have finished. <span id="ccount"></span></p>
+<p><small>Dates last checked {e(data["checked"])}. Always confirm dates, venue and registration on the organiser's website before booking. Know of a meeting that is missing? Email {MAILTO}.</small></p></div>
+{body}<p id="cnone" class="cnone" hidden>No upcoming meetings are listed right now. Check back soon.</p>
+<section class="lsec"><h2>Dates not yet announced</h2><p>These regular meetings had not published their next dates when this list was last checked.</p><ul class="tba">{tba}</ul></section>
+</main>
+<footer class="site">{FOOTER}</footer><script>{CONF_JS}</script>{THEME_JS}</body></html>"""
 
 
 def build_landing(n_maps, n_secs, years):
@@ -976,8 +1057,9 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a></p>
+<p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming UK &amp; European conferences →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
+{CAVEAT}
 {MISSION}
 <div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
 
@@ -994,6 +1076,7 @@ def main():
     build_map_pages(maps)
     open(os.path.join(OUT, "diagrams.html"), "w").write(build_diagrams_page())
     open(os.path.join(OUT, "links.html"), "w").write(build_links_page()[0])
+    open(os.path.join(OUT, "conferences.html"), "w").write(build_conferences_page())
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "maps.html"), "w").write(page)

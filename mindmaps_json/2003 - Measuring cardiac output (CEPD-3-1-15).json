@@ -1,0 +1,138 @@
+{
+ "title": "Measuring cardiac output",
+ "source": "BJA CEPD Reviews",
+ "citation": "Allsager CM, Swanevelder J. BJA CEPD Reviews 2003;3(1):15–19.",
+ "doi": "10.1093/bjacepd/mkg004",
+ "tagline": "Clinical signs and invasive to non-invasive methods of measuring cardiac output",
+ "centre": [
+  "Measuring",
+  "Cardiac Output"
+ ],
+ "leftHeading": "Principles & invasive",
+ "rightHeading": "Less invasive methods",
+ "left": [
+  {
+   "h": "Why measure",
+   "items": [
+    "Low CO predicts poor outcome",
+    "Clinical estimation unreliable",
+    "BP correlates poorly with CO",
+    "No ideal device exists"
+   ]
+  },
+  {
+   "h": "Clinical signs",
+   "items": [
+    "Confusion, agitation",
+    "Tachypnoea from acidosis",
+    "Oliguria to anuria",
+    "Cold, mottled skin; slow capillary refill"
+   ]
+  },
+  {
+   "h": "Fick principle",
+   "items": [
+    "CO = VO2 / (CaO2 – CvO2)",
+    "Mixed venous sample from PA catheter",
+    "VO2 by spirometry",
+    "Basis of many methods"
+   ]
+  },
+  {
+   "h": "Indicator dilution",
+   "items": [
+    "Dye (indocyanine green) into PA",
+    "Semi-log plot corrects recirculation",
+    "CO = dose / area under curve",
+    "Stewart–Hamilton"
+   ]
+  },
+  {
+   "h": "Thermodilution (gold standard)",
+   "items": [
+    "Cold saline into RA",
+    "Thermistor in PA",
+    "Errors: shunts, TR/PR",
+    "Temperature shifts, ventilation phase"
+   ]
+  },
+  {
+   "h": "PA catheter",
+   "items": [
+    "Continuous CO via heating coil",
+    "Delayed response",
+    "Complications: arrhythmia, infarction",
+    "No proven outcome benefit"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Lithium dilution",
+   "items": [
+    "0.15 mmol LiCl bolus",
+    "Ion-selective electrode on arterial line",
+    "Central or peripheral vein",
+    "Avoid in lithium therapy"
+   ]
+  },
+  {
+   "h": "Pulse contour",
+   "items": [
+    "PiCCO: transpulmonary thermodilution calibration",
+    "Femoral/axillary arterial catheter + CVC",
+    "LiDCO/PulseCO: lithium calibration, radial line",
+    "Arrhythmias, damping cause error"
+   ]
+  },
+  {
+   "h": "CO2 partial rebreathing",
+   "items": [
+    "NICO; intubated, ventilated only",
+    "Fick applied to CO2",
+    "Rebreathing loop cycles",
+    "Totally non-invasive"
+   ]
+  },
+  {
+   "h": "Bioimpedance",
+   "items": [
+    "AC current across thorax",
+    "Impedance changes with ejection",
+    "Good in volunteers",
+    "Unreliable in patients"
+   ]
+  },
+  {
+   "h": "Oesophageal Doppler",
+   "items": [
+    "Descending aortic flow velocity",
+    "Velocity = c·Fd / (2F0 cosθ)",
+    "Measures ~70% of CO",
+    "Operator-dependent; angle > 20° errors"
+   ]
+  },
+  {
+   "h": "TOE",
+   "items": [
+    "SV = VTI × CSA",
+    "CO = SV × HR",
+    "Also assesses function and valves",
+    "Not continuous; operator skill"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Clinical signs often predict cardiac output poorly",
+  "CO can be measured invasively or non-invasively",
+  "Thermodilution is the gold standard",
+  "Less invasive methods help patients unsuitable for PA catheters",
+  "There is no ideal clinical method yet"
+ ],
+ "tips": [
+  "Learn Fick and Stewart–Hamilton",
+  "Inject thermodilution bolus at same point in breath",
+  "Doppler needs probe aligned with flow",
+  "2003 review: PA catheter use fell after PAC-Man trial; uncalibrated pulse contour devices now common"
+ ]
+}

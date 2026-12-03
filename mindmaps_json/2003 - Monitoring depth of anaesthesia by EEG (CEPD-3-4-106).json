@@ -1,0 +1,137 @@
+{
+ "title": "Monitoring depth of anaesthesia by EEG",
+ "source": "BJA CEPD Reviews",
+ "citation": "Whyte SD, Booker PD. BJA CEPD Reviews 2003;3(4):106–110.",
+ "doi": "10.1093/bjacepd/mkg106",
+ "tagline": "Awareness, and how CFM, spectral analysis, BIS and auditory evoked potentials measure anaesthetic depth",
+ "centre": [
+  "Depth of",
+  "Anaesthesia"
+ ],
+ "leftHeading": "Awareness & early EEG",
+ "rightHeading": "BIS & evoked potentials",
+ "left": [
+  {
+   "h": "Awareness",
+   "items": [
+    "0.07–0.2% general surgery",
+    "0.4% emergency CS; 1.1–1.5% cardiac",
+    "Explicit vs implicit memory",
+    "Isolated forearm test"
+   ]
+  },
+  {
+   "h": "Clinical signs",
+   "items": [
+    "Tachycardia, hypertension",
+    "Lacrimation, sweating",
+    "Neither sensitive nor specific",
+    "Useless with paralysis"
+   ]
+  },
+  {
+   "h": "Ideal monitor",
+   "items": [
+    "Agent independent",
+    "No hysteresis",
+    "Predicts lightening",
+    "Fast response, cheap"
+   ]
+  },
+  {
+   "h": "EEG basics",
+   "items": [
+    "Summed pyramidal cell dendritic potentials",
+    "Raw EEG needs expertise",
+    "Agent-specific signatures",
+    "Affected by hypoxia, hypotension, CO2"
+   ]
+  },
+  {
+   "h": "Cerebral function monitor",
+   "items": [
+    "Single-channel voltage over time",
+    "Biphasic dose response",
+    "Burst suppression gives false rise",
+    "Not useful for depth"
+   ]
+  },
+  {
+   "h": "Spectral analysis",
+   "items": [
+    "Fourier transform into sine waves",
+    "CSA and DSA displays",
+    "Median and spectral edge frequency",
+    "Multimodal spectra limit them"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "BIS",
+   "items": [
+    "Bispectrum: phase relationships",
+    "Proprietary, derived from volunteers",
+    "0–100 scale",
+    "Frontotemporal electrodes; SQI, EMG"
+   ]
+  },
+  {
+   "h": "BIS values",
+   "items": [
+    "85–100 awake",
+    "60–85 sedated",
+    "40–60 surgical anaesthesia",
+    "< 40 burst suppression"
+   ]
+  },
+  {
+   "h": "BIS strengths",
+   "items": [
+    "Agent-independent for hypnotics",
+    "Recall rare < 60",
+    "Less drug, faster wake-up",
+    "Tracks hypnotic effect-site"
+   ]
+  },
+  {
+   "h": "BIS limitations",
+   "items": [
+    "Opioids, N2O, ketamine poorly reflected",
+    "Doesn't predict movement (spinal)",
+    "Big inter-patient overlap",
+    "EMG raises it; children < 2 years?"
+   ]
+  },
+  {
+   "h": "Auditory evoked potentials",
+   "items": [
+    "Repetitive clicks; mastoid electrodes",
+    "Mid-latency (10–50 ms) reflects depth",
+    "↓ Amplitude, ↑ latency of Pa/Nb",
+    "Agent independent"
+   ]
+  },
+  {
+   "h": "AEP index",
+   "items": [
+    "≥ 80 awake; ≤ 50 anaesthetised",
+    "Sudden jump on waking",
+    "Less overlap than BIS",
+    "Minimal hysteresis: individual thresholds"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Clinical signs of light anaesthesia are unreliable",
+  "No EEG threshold protects all patients from awareness",
+  "BIS reflects hypnotic effect on cortical EEG",
+  "AEPs may allow individualised monitoring"
+ ],
+ "tips": [
+  "BIS < 60 makes recall unlikely",
+  "Deep anaesthesia also harmful",
+  "Burst suppression fools older indices",
+  "2003 review: B-Aware positive, B-Unaware/BAG-RECALL found no benefit over ETAC; NAP5 (2014) gives awareness ~1:19 000; NICE DG6 supports processed EEG in TIVA"
+ ]
+}

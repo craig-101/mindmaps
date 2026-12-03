@@ -1,0 +1,138 @@
+{
+ "title": "Delivering oxygen to patients",
+ "source": "BJA CEPD Reviews",
+ "citation": "Ely J, Clapham M. BJA CEPD Reviews 2003;3(2):43–45.",
+ "doi": "10.1093/bjacepd/mkg011",
+ "tagline": "How oxygen devices work, and why delivered FiO2 depends on peak inspiratory flow",
+ "centre": [
+  "Delivering",
+  "Oxygen"
+ ],
+ "leftHeading": "Principles & devices",
+ "rightHeading": "Venturi devices & flows",
+ "left": [
+  {
+   "h": "History",
+   "items": [
+    "Scheele 1772; Priestley 1775",
+    "'Dephlogisticated air'",
+    "Haldane 1917: scientific basis",
+    "Failure often due to poor delivery"
+   ]
+  },
+  {
+   "h": "Classification",
+   "items": [
+    "Fixed vs variable performance",
+    "Patient-independent vs dependent",
+    "Low vs high flow",
+    "Key: flow vs peak inspiratory flow"
+   ]
+  },
+  {
+   "h": "Peak inspiratory flow",
+   "items": [
+    "RR 10, I:E 1:2 → Ti 2 s",
+    "500 ml in 2 s = mean 15 L/min",
+    "Peak ~30–40 L/min",
+    "Higher in sick, dyspnoeic patients"
+   ]
+  },
+  {
+   "h": "The rule",
+   "items": [
+    "FGF > peak flow: FiO2 fixed",
+    "FGF < peak flow: room air entrained",
+    "FiO2 then unknown",
+    "Applies to face masks and T-pieces"
+   ]
+  },
+  {
+   "h": "Low flow variable",
+   "items": [
+    "Nasal cannulae 1–3 L/min",
+    "Hudson mask",
+    "Diluted by room air",
+    "FiO2 depends on breathing pattern"
+   ]
+  },
+  {
+   "h": "Low flow fixed",
+   "items": [
+    "Tight-fitting with reservoir",
+    "Anaesthetic breathing systems",
+    "Mask with reservoir bag",
+    "Reservoir meets peak demand"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Venturi principle",
+   "items": [
+    "Bernoulli: jet entrains air",
+    "Fixed entrainment ratio",
+    "Ventimask: colour-coded",
+    "Labelled FiO2 and O2 flow"
+   ]
+  },
+  {
+   "h": "Remote venturi",
+   "items": [
+    "Venturi near wall supply",
+    "Wide-bore tubing, humidifier",
+    "Dial sets FiO2 at mask",
+    "Not guaranteed at the airway"
+   ]
+  },
+  {
+   "h": "Entrainment equation",
+   "items": [
+    "Air = O2 flow × (1 − FiO2)/(FiO2 − 0.2)",
+    "FiO2 0.6: O2 : air = 1 : 1",
+    "FiO2 1.0: no entrainment",
+    "Back-pressure alters ratio"
+   ]
+  },
+  {
+   "h": "Worked flows",
+   "items": [
+    "0.6 at 10 L/min O2 → 20 L/min total",
+    "0.5 at 10 → 27 L/min",
+    "0.4 at 10 → 40 L/min",
+    "0.24 at 2 → 40 L/min"
+   ]
+  },
+  {
+   "h": "The problem",
+   "items": [
+    "High FiO2 = low total flow",
+    "Below peak flow → diluted FiO2",
+    "Patients needing most O2 breathe fastest",
+    "Wall flow > 10 L/min whistles"
+   ]
+  },
+  {
+   "h": "Solutions",
+   "items": [
+    "Two venturis via Y-piece",
+    "Reservoir mask for high FiO2",
+    "Match total flow to demand",
+    "Prescribe device + flow, not just %"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Know the patient's peak inspiratory flow",
+  "Flow > peak flow → patient-independent FiO2",
+  "Flow < peak flow → patient-dependent FiO2",
+  "Reservoir + tight fit gives fixed FiO2 at low flow",
+  "FiO2 0.6 venturi: O2 and air flows equal"
+ ],
+ "tips": [
+  "Dialled FiO2 ≠ delivered FiO2",
+  "Peak flow ~2–3 × mean inspiratory flow",
+  "Fixed performance only at FiO2 ≤ 0.4 with 10 L/min",
+  "2003 review: high-flow nasal oxygen (up to 60 L/min, heated, humidified) now meets peak flow reliably; target SpO2 per BTS guidance"
+ ]
+}
