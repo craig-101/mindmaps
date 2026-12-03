@@ -362,15 +362,16 @@ window.addEventListener('storage',e=>{if(e.key===RK){rev=getRev();paintRev();fil
 window.addEventListener('pageshow',()=>{rev=getRev();paintRev();filter()});
 const yr=document.getElementById('yr'),yOk=(c,v)=>!v||(v[0]==='s'?+c.dataset.y>=+v.slice(1):v[0]==='b'?+c.dataset.y<+v.slice(1):c.dataset.y===v.slice(1));
 {const y0=new URLSearchParams(location.search).get('y');if(y0&&[...yr.options].some(o=>o.value===y0))yr.value=y0}
+addEventListener('frca-exam',()=>filter());
 yr.addEventListener('change',()=>{const u=new URL(location.href);yr.value?u.searchParams.set('y',yr.value):u.searchParams.delete('y');history.replaceState(history.state,'',u);filter()});
 function filter(){loadIdx();const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let total=0;const hr=hideRev.checked,yv=yr.value;
- cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w))&&!(hr&&rev.has(c.dataset.s))&&yOk(c,yv);c.classList.toggle('hidden',!ok)});
+ cards.forEach(c=>{const ok=t.every(w=>c._q.includes(w))&&!(hr&&rev.has(c.dataset.s))&&yOk(c,yv)&&frcaExam.ok(c._c||(c._c=c.closest('section.sec').dataset.c));c.classList.toggle('hidden',!ok)});
  document.querySelectorAll('.sub').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)')));
  document.querySelectorAll('section.sec').forEach(s=>{const n=s.querySelectorAll('.card:not(.hidden)').length;total+=n;
   s.classList.toggle('hidden',!n);s.querySelector('.count').textContent=n+(n===1?' map':' maps');
   const l=document.querySelector('.toc a[href="#'+s.id+'"]');if(l){l.parentElement.classList.toggle('hidden',!n);l.querySelector('.n').textContent=n}});
  empty.classList.toggle('hidden',total>0);clearTimeout(gcT);
- if(t.length&&!total&&idxReady){const term=q.value.trim().toLowerCase().slice(0,60);gcT=setTimeout(()=>gcEvent('search-none/'+term,'Search with no results'),2000)}empty.textContent=hr&&!t.length&&!yv?'Everything here is revised. Untick “Hide revised” to see them again.':yv&&!t.length?'No mindmaps match this year filter.':'No mindmaps match your search'+(yv?' and year filter.':'.')}
+ if(t.length&&!total&&idxReady){const term=q.value.trim().toLowerCase().slice(0,60);gcT=setTimeout(()=>gcEvent('search-none/'+term,'Search with no results'),2000)}empty.textContent=hr&&!t.length&&!yv?'Everything here is revised. Untick “Hide revised” to see them again.':yv&&!t.length?'No mindmaps match this year filter.':'No mindmaps match your search'+(yv?' and year filter.':'.')+(frcaExam.get()!=='mixed'&&!total?' (Showing '+frcaExam.get()+' sections only: choose Mixed to see everything.)':'')}
 q.addEventListener('input',filter);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'){q.value='';filter()}});
 const links=[...document.querySelectorAll('.toc a')];
@@ -428,6 +429,21 @@ def slug(title, pmc):
     return f"{s}-{pmc.lower()}"
 
 
+PRIMARY_SECS = ["PRI", "PHY", "PH", "EQ", "ST"]  # exam mode "Primary"; "Final" is every other section
+EXAM_JS = ("<script>(()=>{const K='frca-exam',P=" + json.dumps(PRIMARY_SECS) + ";"
+           "const get=()=>{try{const v=localStorage.getItem(K);return v==='primary'||v==='final'?v:'mixed'}catch(e){return'mixed'}};"
+           "const paint=()=>{const m=get();document.querySelectorAll('.exseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===m))};"
+           "window.frcaExam={get,ok:c=>{const m=get();return m==='mixed'||!c||(m==='primary')===P.includes(c)},"
+           "set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};"
+           "document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});"
+           "addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});"
+           "document.addEventListener('DOMContentLoaded',paint)})()</script>")
+EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revising for?"><span>Revising for</span>'
+            '<button type="button" data-x="primary" aria-pressed="false">Primary</button>'
+            '<button type="button" data-x="final" aria-pressed="false">Final</button>'
+            '<button type="button" data-x="mixed" aria-pressed="true">Mixed</button></div>')
+
+
 def head(title, desc, base="", path="", extra=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
@@ -439,7 +455,7 @@ def head(title, desc, base="", path="", extra=""):
 <link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css">
 <link rel="manifest" href="{base}manifest.webmanifest"><link rel="apple-touch-icon" href="{base}assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("{base}sw.js").catch(()=>{{}}))</script>{extra}</head>"""
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("{base}sw.js").catch(()=>{{}}))</script>{EXAM_JS}{extra}</head>"""
 
 
 def report_href(m):
@@ -606,7 +622,7 @@ def build_maps_page(maps):
         inner = "".join(
             f'<div class="sub">{f"<h3>{e(gn)}</h3>" if gn else ""}<ul class="grid">{"".join(card(m) for m in g)}</ul></div>'
             for gn, g in groups)
-        body.append(f'<section class="sec" id="{sid}"><header><h2><span class="num">{i:02d}</span>{e(name)}</h2>'
+        body.append(f'<section class="sec" id="{sid}" data-c="{code}"><header><h2><span class="num">{i:02d}</span>{e(name)}</h2>'
                     f'<span class="rvn" hidden></span><span class="count">{len(items)} maps</span><a class="dl" href="{zhref}" download title="Download all {len(items)} PDFs in this section">{DL_ICON}ZIP · {mb(zsize)}</a></header><p class="desc">{e(desc)}</p>{inner}</section>')
     for f in os.listdir(os.path.join(OUT, "downloads")):  # remove zips for sections that no longer exist
         if f.endswith(".zip") and f not in zips:
@@ -624,7 +640,7 @@ def build_maps_page(maps):
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
 <main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
 <nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a class="hot" href="questions.html">{QUIZ_ICON}Practice test (SBA)</a><a href="progress.html">My revision</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
-<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised · <a href="progress.html">My revision →</a><label class="yf">Published <select id="yr" aria-label="Filter by year published">{year_opts(maps)}</select></label><label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised · <a href="progress.html">My revision →</a></div><div class="bar"><i id="pgb"></i></div><div class="pfil">{EXAM_SEG}<label class="yf">Published <select id="yr" aria-label="Filter by year published">{year_opts(maps)}</select></label><label><input type="checkbox" id="hideRev"> Hide revised</label></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -733,8 +749,26 @@ def ordered(maps):
     return sorted(maps, key=k)
 
 
-def branch(b):
-    return f'<div class="br"><h3>{e(b["h"])}</h3><ul>{"".join(f"<li>{e(i)}</li>" for i in b["items"])}</ul></div>'
+def br_anchor(h):
+    return "b-" + re.sub(r"[^a-z0-9]+", "-", h.lower()).strip("-")
+
+
+def map_anchor(m, ctx):
+    """'#b-…' for a card's branch heading on its mindmap page ('#key-points' for key points), or '' if there is none."""
+    if not ctx:
+        return ""
+    if ctx == "Key points":
+        return "#key-points"
+    d = m["data"]
+    return "#" + br_anchor(ctx) if ctx in {b.get("h", "") for b in d.get("left", []) + d.get("right", [])} else ""
+
+
+def branch(b, seen=None):
+    a = br_anchor(b["h"])
+    ida = f' id="{a}"' if seen is None or a not in seen else ""
+    if seen is not None:
+        seen.add(a)
+    return f'<div class="br"{ida}><h3>{e(b["h"])}</h3><ul>{"".join(f"<li>{e(i)}</li>" for i in b["items"])}</ul></div>'
 
 
 def build_map_pages(maps):
@@ -779,6 +813,7 @@ def build_map_pages(maps):
         _nq = len(_cs) - _nv - _nb
         _parts = [f'{_nq} flashcard{"s" if _nq != 1 else ""}'] + ([f'{_nb} exam question{"s" if _nb != 1 else ""}'] if _nb else []) + ([f'{_nv} viva scenario{"s" if _nv != 1 else ""}'] if _nv else [])
         fc_note = (", ".join(_parts[:-1]) + " and " + _parts[-1] if len(_parts) > 1 else _parts[0]) + " from this mindmap, with spaced repetition"
+        _seen = set()
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
                     "../", f"m/{m['slug']}.html") + f"""
 <body><div class="topbar"><div class="in">
@@ -795,9 +830,9 @@ def build_map_pages(maps):
 <a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a>
 <button class="rvb" type="button" aria-pressed="false">{CHECK_ICON}<span>Mark as revised</span></button></div>
 <div class="hub"><div>{e(centre[0])}{f"<small>{e(centre[1])}</small>" if len(centre) > 1 and centre[1] else ""}</div></div>
-<div class="halves"><section class="half l"><h2>{e(d.get("leftHeading", ""))}</h2>{"".join(branch(b) for b in d.get("left", []))}</section>
-<section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b) for b in d.get("right", []))}</section></div>
-<div class="boxes"><section class="box kp"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
+<div class="halves"><section class="half l"><h2>{e(d.get("leftHeading", ""))}</h2>{"".join(branch(b, _seen) for b in d.get("left", []))}</section>
+<section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b, _seen) for b in d.get("right", []))}</section></div>
+<div class="boxes"><section class="box kp" id="key-points"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
 <section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
 <a class="testme" href="{fc_href}">{QUIZ_ICON}<span><b>Test me on this topic</b><small>{fc_note}</small></span><span class="go" aria-hidden="true">→</span></a>
 <p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
@@ -1389,7 +1424,7 @@ def build_flashcard_data(maps):
         out, n, nv, nb = [], 0, 0, 0
         for m in sorted(ms, key=lambda m: m["title"].lower()):
             cs = map_cards(m)
-            out.append([m["pmc"], m["title"], m["slug"], cs])
+            out.append([m["pmc"], m["title"], m["slug"], [c + [map_anchor(m, c[2])] for c in cs]])
             n += len(cs)
             nv += sum(1 for c in cs if c[1] == "vv")
             nb += sum(1 for c in cs if c[1] == "sb")
@@ -1413,7 +1448,7 @@ const cnt=(d,md)=>md==='viva'?d[5]:md==='sba'?d[6]:md==='quick'?d[3]-d[5]-d[6]:d
 const stats=(p,md)=>{let l=0,d=0,s=0,t=today();for(const k in S)if(k.startsWith(p)&&inMode(k,md)){s++;if(S[k][0]>0)l++;if(S[k][1]<=t)d++}return[l,d,s]};
 const fmode=()=>(document.querySelector('[name=fmode]:checked')||{}).value||'all';
 function paintDecks(){const md=fmode(),nd=dueKeys(md).length,fd=$('#fdue');if(fd){fd.hidden=!nd;fd.querySelector('b').textContent=`${nd.toLocaleString()} card${nd===1?'':'s'} due`}document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md);
-b.querySelector('.dn').textContent=md==='viva'?(n?`${n} viva scenario${n===1?'':'s'}`:'No viva scenarios'):md==='sba'?(n?`${n} exam question${n===1?'':'s'}`:'No exam questions'):`${n} card${n===1?'':'s'}`;b.classList.toggle('none',!n);b.disabled=!n});
+b.querySelector('.dn').textContent=md==='viva'?(n?`${n} viva scenario${n===1?'':'s'}`:'No viva scenarios'):md==='sba'?(n?`${n} exam question${n===1?'':'s'}`:'No exam questions'):`${n} card${n===1?'':'s'}`;const xo=!d[0].startsWith('m:')||frcaExam.ok(d[0].split(':')[1]);b.closest('li').hidden=!xo;b.classList.toggle('none',!n);b.disabled=!n||!xo});
 document.querySelectorAll('.fgrp').forEach(g=>{g.hidden=![...g.querySelectorAll('.deck')].some(b=>!b.disabled)});
 document.querySelectorAll('.deck').forEach(b=>{const d=DECKS[b.dataset.i],n=cnt(d,md),[l,du,seen]=stats(d[0],md);
 const nw=Math.max(0,n-seen);b.querySelector('.ds').textContent=n?`${l}/${n} learned · ${du} due · ${nw} new`:'';
@@ -1424,8 +1459,8 @@ const VH='Talk through your answer out loud, as in the viva, then flip';
 if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt,vq,va])=>out.push(vq?{id,kind:'mm vv',tag:sec+' · '+nm,q:vq,hint:VH,a:va}:{id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
 else if(f==='dg.json')data.forEach(([id,c,t,img,vq,va])=>out.push(vq?{id,kind:'mm vv',tag:c+' · '+t,q:vq,hint:VH,a:va+`<img src="diagrams/${img}.png" alt="${esc(t)}">`}:{id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
 else{const code=f.slice(2,-5),H={qa:'Answer, then flip',cz:'Fill the gap',vv:'Talk through your answer out loud, as in the viva, then flip',sb:'Choose the single best answer'};data.forEach(([pmc,title,slug,cs])=>{if(only&&pmc!==only)return;
-cs.forEach(([cid,k,ctx,q,a,old])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
-out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
+cs.forEach(([cid,k,ctx,q,a,old,anc])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
+out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,anc:anc||'',old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const RE='__EMAIL__',RU='__URL__',rtxt=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<\/(p|li|h3)>/g,'\n');return d.textContent.replace(/\n{3,}/g,'\n\n').trim()};
@@ -1435,7 +1470,7 @@ let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
 const t=today(),cram=$('#cram').checked;let all;if(f==='*'){const fs=dueFiles('all'),lists=await Promise.all(fs.map(async x=>{try{return cardsFor(x,await load(x))}catch(e){return null}}));
 const okF=fs.filter((x,i)=>lists[i]),ok=new Set(lists.flat().filter(Boolean).map(c=>c.id));let gone=0;for(const k of Object.keys(S))if(okF.includes(fileOf(k))&&!ok.has(k)){delete S[k];gone++}if(gone)save();
-all=lists.flat().filter(c=>c&&S[c.id]&&S[c.id][1]<=t&&kOk(c.kind,mode))}else all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));
+all=lists.flat().filter(c=>c&&S[c.id]&&S[c.id][1]<=t&&kOk(c.kind,mode)&&secOk(c.id))}else all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));
 if(!all.length){D={prefix,f,label,only};title=label;$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);finish(mode==='viva'?'No viva scenarios here yet':mode==='sba'?'No exam questions here yet':'No quick questions here',mode==='viva'?'This mindmap has no viva scenario yet. Switch <b>Card type</b> to <b>All</b> to practise its questions.':'Switch <b>Card type</b> to <b>All</b> to practise this deck.');return}
 let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
 Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;D={prefix,f,label,only};
@@ -1444,7 +1479,8 @@ if(!Q.length&&f==='*'){finish('Nothing due today',`You're up to date. Pick a dec
 if(!Q.length){finish(`Nothing due in ${esc(label)}`,`You're up to date. Come back tomorrow, or tick <b>Practise all cards</b> to go through the whole deck now.`);return}
 show()}
 const FILES=new Set(DECKS.map(d=>d[4])),fileOf=k=>{const p=k.split(':'),f=p[0]==='m'?`m-${p[1]}.json`:p[0]==='e'?'eq.json':p[0]==='d'?'dg.json':null;return FILES.has(f)?f:null};
-const dueKeys=md=>{const t=today();return Object.keys(S).filter(k=>Array.isArray(S[k])&&S[k][1]<=t&&fileOf(k)&&inMode(k,md))};
+const secOk=k=>{const p=k.split(':');return p[0]!=='m'||frcaExam.ok(p[1])};
+const dueKeys=md=>{const t=today();return Object.keys(S).filter(k=>Array.isArray(S[k])&&S[k][1]<=t&&fileOf(k)&&inMode(k,md)&&secOk(k))};
 const dueFiles=md=>[...new Set(dueKeys(md).map(fileOf))];
 function startDue(){start('','*','All due cards')}
 function nextMap(){if(!D.only||!cache[D.f])return null;const d=cache[D.f],i=d.findIndex(x=>x[0]===D.only);return i>=0&&i+1<d.length?d[i+1]:null}
@@ -1455,7 +1491,7 @@ $('#back').onclick=back;if(nm)$('#nmap').onclick=()=>goMap(nm)}
 function skip(){if(!cur)return;if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} rated in ${esc(title)}. Skipped cards stay in the deck for next time.`);return}show()}
 function show(){cur=Q.shift();const st=$('#study');
 st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span>${nextMap()?'<button type="button" class="flink" id="nmap">Next mindmap →</button>':''}</div>
-<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''} · ${repA(cur.id,cur.tag,cur.link?cur.link.slice(2,-5):'',rtxt(cur.q))}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
+<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}${cur.anc||''}" target="_blank" rel="noopener">${cur.anc?'see this on the mindmap':'open mindmap'} ↗</a>`:''} · ${repA(cur.id,cur.tag,cur.link?cur.link.slice(2,-5):'',rtxt(cur.q))}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
 <p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
 <div class="fctl" id="ctl">${isSB()?'':'<button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button>'}</div>
 <div class="fskip"><button type="button" class="fbtn sk" id="skip">Next card → <kbd>N</kbd><small>skip without rating</small></button></div>`;
@@ -1490,14 +1526,35 @@ else if(ev.key===' '||ev.key==='Enter'){if($('.fa').hidden&&!isSB()){ev.preventD
 else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)&&$(`#ctl [data-g="${+ev.key-1}"]`)){ev.preventDefault();grade(+ev.key-1)}
 else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();skip()}
 else if(ev.key==='Escape')back()});
+const ALLF=[...new Set(DECKS.map(d=>d[4]))],plain=h=>{const d=document.createElement('div');d.innerHTML=String(h||'').replace(/<\/?(p|li|div|h\d|br|ol|ul|tr|td)\b[^>]*>/gi,' ');return d.textContent.replace(/\s+/g,' ').trim()};let IDX=null,idxDone=false,hits=[],sT;
+function index(){if(!IDX)IDX=Promise.all(ALLF.map(async f=>{try{return cardsFor(f,await load(f))}catch(e){return[]}})).then(ls=>{const seen=new Set(),out=[];
+ls.flat().forEach(c=>{if(seen.has(c.id))return;seen.add(c.id);const oq=String(c.q).match(/<ol class="opts">[\s\S]*?<\/ol>/);c._q=plain(oq?String(c.q).replace(oq[0],''):c.q);c._a=(oq?plain(oq[0].replace(/<\/li>/g,'; </li>'))+' ':'')+plain(c.a);c._t=(c.tag+' '+c._q+' '+c._a).toLowerCase();out.push(c)});idxDone=true;return out});return IDX}
+const KN=k=>/\bvv$/.test(k)?'Viva':/\bsb$/.test(k)?'Exam Q':k==='eq'?'Equation':k==='dg'?'Diagram':'Quick',rxe=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const hl=(t,ts)=>{let h=esc(t);ts.forEach(w=>{const r=new RegExp('('+rxe(esc(w))+')','gi');h=h.replace(r,'<mark>$1</mark>')});return h};
+const snip=(t,w,n)=>{const i=t.toLowerCase().indexOf(w);if(i<0||t.length<=n||i<n-40)return t.length>n?t.slice(0,n)+'…':t;const a=Math.max(0,i-50);return(a?'…':'')+t.slice(a,a+n)+(a+n<t.length?'…':'')};
+async function doSearch(){const raw=$('#fq').value.trim(),v=raw.toLowerCase(),r=$('#fres');if(v.length<3){r.hidden=true;r.innerHTML='';return}
+r.hidden=false;if(!idxDone)r.innerHTML='<p class="fsl">Loading every question (about 2 MB, first search only)…</p>';const all=await index();if($('#fq').value.trim().toLowerCase()!==v)return;
+const md=fmode(),ts=v.split(/\s+/);const RK={'Exam Q':0,Quick:1,Equation:1,Diagram:1,Viva:2},sc=c=>{const q=(c.tag+' '+c._q).toLowerCase();return(ts.every(t=>q.includes(t))?0:10)+RK[KN(c.kind)]};
+hits=all.filter(c=>kOk(c.kind,md)&&secOk(c.id)&&ts.every(t=>c._t.includes(t))).map(c=>[sc(c),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);const n=hits.length,by={};hits.forEach(c=>{const k=KN(c.kind);by[k]=(by[k]||0)+1});
+const nb=by['Exam Q']||0,sum=Object.entries(by).map(([k,x])=>`${x} ${k==='Exam Q'?'exam question':k.toLowerCase()==='quick'?'quick question':k.toLowerCase()}${x===1?'':'s'}`).join(', ');
+if(!n){r.innerHTML=`<p class="fsl">No ${md==='all'?'':'matching '+({quick:'quick',viva:'viva',sba:'exam'}[md])+' '}questions mention “${esc(raw)}”.${md!=='all'?' Try <b>Card type: All</b>.':''}</p>`;return}
+r.innerHTML=`<div class="fsh"><div><b>${n.toLocaleString()} question${n===1?'':'s'}</b> mention “${esc(raw)}” <small>${esc(sum)}</small></div><button type="button" class="fbtn pri" id="fdrill">Drill all ${n.toLocaleString()}</button>${nb?`<a class="fbtn" href="questions.html?q=${encodeURIComponent(raw)}">Practice test (${nb})</a>`:''}</div>`+
+'<ul class="flist">'+hits.slice(0,60).map((c,j)=>{const inq=ts.every(t=>c._q.toLowerCase().includes(t));
+return`<li><button type="button" data-j="${j}"><span class="fk">${KN(c.kind)}</span><b>${hl(snip(c._q,ts[0],170),ts)}</b>${inq?'':`<span class="fin"><i>${KN(c.kind)==='Exam Q'?'Options/explanation':'Answer'}:</i> ${hl(snip(c._a,ts[0],150),ts)}</span>`}<small>${esc(c.tag)}</small></button></li>`}).join('')+'</ul>'+
+(n>60?`<p class="fsl">Showing 60 of ${n.toLocaleString()}. <b>Drill all</b> includes every one.</p>`:'');
+$('#fdrill').onclick=()=>{history.pushState({fc:1},'');startList(hits,`“${raw}”`)};
+r.querySelectorAll('.flist button').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;history.pushState({fc:1},'');startList([hits[j]].concat(shuf(hits.filter((x,k)=>k!==j))),`“${raw}”`,1)})}
+function startList(list,label,keep){Q=keep?list.slice():shuf(list.slice());done=0;title=label;D={prefix:'',f:'?',label};$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);show()}
+$('#fq').addEventListener('input',()=>{clearTimeout(sT);sT=setTimeout(doSearch,250)});$('#fq').addEventListener('focus',()=>{index()},{once:true});
+addEventListener('frca-exam',()=>{paintDecks();if($('#fq').value.trim().length>2)doSearch()});
 $('#dueGo').addEventListener('click',()=>{history.pushState({fc:1},'');startDue()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];history.pushState({fc:1},'');start(d[0],d[4],d[2])}));
 try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
-document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}paintDecks()}));
+document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}paintDecks();if($('#fq').value.trim().length>2)doSearch()}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
-const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(u.get('due'))startDue();else if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
+const dk=u.get('deck'),di=dk?DECKS.findIndex(d=>d[0]===dk):-1;if(u.get('q')){$('#fq').value=u.get('q');doSearch()}else if(u.get('due'))startDue();else if(di>=0){const d=DECKS[di];start(d[0],d[4],d[2])}
 else if(mp&&sc&&/^[A-Z]{2,3}$/.test(sc))start(`m:${sc}:${mp}:`,`m-${sc}.json`,u.get('t')||'This mindmap',mp)})();
 """
 
@@ -1521,7 +1578,7 @@ def build_test_data(maps):
             for c in json.load(open(f)):
                 cid = "b" + hashlib.md5(c["stem"].encode()).hexdigest()[:8]
                 rows.append([m["pmc"], m["title"], m["slug"], cid, c.get("topic", ""), c["stem"], c["lead"],
-                             c["options"], int(c["answer"]), c["explanation"], old])
+                             c["options"], int(c["answer"]), c["explanation"], old, map_anchor(m, c.get("topic", ""))])
         if rows:
             json.dump(rows, open(os.path.join(dest, f"sba-{code}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
             out.append((code, names[code], len(rows)))
@@ -1540,8 +1597,12 @@ const repA=(id,title,slug,text)=>`<a class="qrep" href="${esc(repHref(id,title,s
 const qtext=q=>`${q.stem}\n${q.lead}\n${q.opts.map((o,k)=>'ABCDE'[k]+'. '+o).join('\n')}`;
 const fmt=s=>{s=Math.max(0,Math.round(s));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
 let T=null,tick=null;const cache={};
-async function load(code){if(!cache[code])cache[code]=(await (await fetch(`assets/sba/sba-${code}.json`)).json()).map(r=>({sec:code,pmc:r[0],title:r[1],slug:r[2],id:`m:${code}:${r[0]}:${r[3]}`,topic:r[4],stem:r[5],lead:r[6],opts:r[7],ans:r[8],exp:r[9],old:r[10]}));return cache[code]}
-const mistakes=()=>{const S=ld(K,{});return Object.keys(S).filter(k=>{const p=k.split(':');return p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(S[k])&&S[k][0]===0&&SECS.some(x=>x[0]===p[1])})};
+async function load(code){if(!cache[code])cache[code]=(await (await fetch(`assets/sba/sba-${code}.json`)).json()).map(r=>({sec:code,pmc:r[0],title:r[1],slug:r[2],id:`m:${code}:${r[0]}:${r[3]}`,topic:r[4],stem:r[5],lead:r[6],opts:r[7],ans:r[8],exp:r[9],old:r[10],anc:r[11]||''}));return cache[code]}
+const mistakes=()=>{const S=ld(K,{});return Object.keys(S).filter(k=>{const p=k.split(':');return p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(S[k])&&S[k][0]===0&&SECS.some(x=>x[0]===p[1])&&frcaExam.ok(p[1])})};
+const exSecs=()=>{document.querySelectorAll('[name=tsec]').forEach(x=>{x.checked=frcaExam.ok(x.value)});paintSetup()};addEventListener('frca-exam',exSecs);
+async function beginSearch(raw){const ts=raw.toLowerCase().trim().split(/\s+/).filter(Boolean);if(!ts.length)return;const all=(await Promise.all(SECS.filter(s=>frcaExam.ok(s[0])).map(s=>load(s[0])))).flat();
+const pool=all.filter(q=>{const t=(q.title+' '+q.topic+' '+q.stem+' '+q.lead+' '+q.opts.join(' ')+' '+q.exp).toLowerCase();return ts.every(w=>t.includes(w))});
+if(!pool.length){$('#tavail').textContent=`No exam questions mention “${raw}”`;return}begin(pool,`Search: ${raw}`)}
 async function beginMistakes(){const ids=new Set(mistakes()),secs=[...new Set([...ids].map(k=>k.split(':')[1]))];let pool=(await Promise.all(secs.map(load))).flat().filter(q=>ids.has(q.id));
 if(!pool.length){paintSetup();return}const want=$('#tnum').value;pool=shuf(pool);if(want!=='all')pool=pool.slice(0,+want);begin(pool,'My mistakes')}
 const chosen=()=>[...document.querySelectorAll('[name=tsec]:checked')].map(x=>x.value);
@@ -1564,7 +1625,7 @@ $('#trun').innerHTML=`<div class="fbar"><button type="button" class="flink" id="
 <div class="fcard tq"><p class="ftag">${esc(SECS.find(s=>s[0]===q.sec)[1])} · ${esc(q.title)} · ${repA(q.id,q.title,q.slug,qtext(q))}${q.old?`<span class="old" title="Based on a ${q.old} review: check current guidelines">Older guidance · ${q.old}</span>`:''}</p>
 <p class="stem">${esc(q.stem)}</p><p class="lead">${esc(q.lead)}</p>
 <ol class="opts">${q.opts.map((o,j)=>`<li data-j="${j}" class="${lock?(j===q.ans?'right':j===sel?'wrong':'dim'):sel===j?'sel':''}" ${lock?'':'role="button" tabindex="0"'}>${esc(o)}</li>`).join('')}</ol>
-${lock?`<div class="fa"><p class="verdict ${sel===q.ans?'ok':'no'}">${sel===q.ans?'Correct':'Not quite: the answer is '+L[q.ans]}</p><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a></p></div>`:''}</div>
+${lock?`<div class="fa"><p class="verdict ${sel===q.ans?'ok':'no'}">${sel===q.ans?'Correct':'Not quite: the answer is '+L[q.ans]}</p><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html${q.anc}" target="_blank" rel="noopener">${q.anc&&q.topic?`See “${esc(q.topic)}” on the mindmap`:'Open the mindmap'} ↗</a></p></div>`:''}</div>
 <div class="fctl">${T.md==='exam'?`<button type="button" class="fbtn" id="tprev" ${T.i?'':'disabled'}>← Previous</button>`:''}${T.i<T.q.length-1?`<button type="button" class="fbtn pri" id="tnext" ${T.md==='learn'&&!lock?'disabled':''}>Next →</button>`:''}${T.md==='exam'||T.i===T.q.length-1?`<button type="button" class="fbtn ${T.i===T.q.length-1?'pri':''}" id="tfin">Finish and mark</button>`:''}</div>
 ${T.md==='exam'?`<div class="tnav" aria-label="Jump to question">${T.q.map((_,j)=>`<button type="button" data-j="${j}" class="${j===T.i?'cur ':''}${T.a[j]!==null?'done':''}">${j+1}</button>`).join('')}</div>`:''}`;
 clock();$('#tquit').onclick=()=>{if(confirm('End this test now and mark the questions answered so far?'))finish()};
@@ -1584,7 +1645,7 @@ $('#trun').innerHTML=`<div class="tres"><h1>${p}%</h1><p class="tsum">${timeout?
 <div class="fctl">${wrong.length?`<button type="button" class="fbtn pri" id="tretry">Retry the ${wrong.length} I got wrong</button>`:''}<button type="button" class="fbtn" id="tnew">New test</button></div>
 <p class="tnote">Your answers have been added to your <a href="flashcards.html">flashcard</a> progress: questions you missed will come up again there.</p>
 <div class="trev"><h2>Review <label><input type="checkbox" id="twonly"> Only show questions I got wrong</label></h2>${T.q.map((q,j)=>{const a=T.a[j],ok=a===q.ans;return`<details class="ri ${ok?'ok':'no'}"><summary><b>${j+1}.</b> ${ok?'✓':a===null?'–':'✗'} ${esc(q.lead)} <small>${esc(q.title)}</small></summary>
-<p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a> · ${repA(q.id,q.title,q.slug,qtext(q))}</p></details>`}).join('')}</div></div>`;
+<p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html${q.anc}" target="_blank" rel="noopener">${q.anc&&q.topic?`See “${esc(q.topic)}” on the mindmap`:'Open the mindmap'} ↗</a> · ${repA(q.id,q.title,q.slug,qtext(q))}</p></details>`}).join('')}</div></div>`;
 scrollTo(0,0);$('#tnew').onclick=reset;if($('#tretry'))$('#tretry').onclick=()=>begin(wrong);
 $('#twonly').onchange=e=>document.querySelectorAll('.ri.ok').forEach(d=>d.hidden=e.target.checked)}
 function reset(){if(history.state&&history.state.t){history.back();return}closeTest()}
@@ -1597,8 +1658,8 @@ else if((ev.key==='ArrowRight'||ev.key==='Enter'||k==='n')&&$('#tnext')&&!$('#tn
 else if(ev.key==='ArrowLeft'&&T.md==='exam'){ev.preventDefault();go(-1)}});
 $('#tall').onchange=e=>{document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=e.target.checked);paintSetup()};
 document.querySelectorAll('[name=tsec]').forEach(x=>x.onchange=paintSetup);
-{const qs=new URLSearchParams(location.search).get('sec');if(qs&&SECS.some(x=>x[0]===qs))document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=x.value===qs)}
-$('#tmist').onclick=beginMistakes;$('#tgo').onclick=()=>begin();paintSetup();if(new URLSearchParams(location.search).get('mistakes'))beginMistakes()})();
+{const qs=new URLSearchParams(location.search).get('sec');if(qs&&SECS.some(x=>x[0]===qs))document.querySelectorAll('[name=tsec]').forEach(x=>x.checked=x.value===qs);else if(frcaExam.get()!=='mixed')document.querySelectorAll('[name=tsec]').forEach(x=>{x.checked=frcaExam.ok(x.value)})}
+$('#tmist').onclick=beginMistakes;$('#tgo').onclick=()=>begin();paintSetup();{const u=new URLSearchParams(location.search);if(u.get('mistakes'))beginMistakes();else if(u.get('q'))beginSearch(u.get('q'))}})();
 """
 
 
@@ -1617,7 +1678,7 @@ def build_test_page(secs):
 </div></div>
 <main class="page wide"><div id="tsetup"><div class="intro"><h1>Practice test</h1>
 <p>{total:,} single-best-answer questions in the style of the FRCA written papers, each built from one of the mindmaps and with an explanation. Choose the sections and how many questions you want.</p></div>
-<div class="tform"><fieldset><legend>Sections</legend><label class="tall"><input type="checkbox" id="tall" checked> <b>All sections</b></label><div class="tsecs">{boxes}</div></fieldset>
+{EXAM_SEG}<div class="tform"><fieldset><legend>Sections</legend><label class="tall"><input type="checkbox" id="tall" checked> <b>All sections</b></label><div class="tsecs">{boxes}</div></fieldset>
 <fieldset class="trow"><legend>Test</legend>
 <label>Questions <select id="tnum"><option>10</option><option selected>20</option><option>30</option><option>50</option><option>100</option><option value="all">All available</option></select></label>
 <label><input type="radio" name="tmode" value="learn" checked> Show the answer after each question</label>
@@ -1640,10 +1701,10 @@ const isB=k=>k[k.lastIndexOf(':')+1]==='b',pc=(a,b)=>b?Math.round(100*a/b):0,pl=
 const bar=(a,b)=>`<span class="pbar"><i style="width:${b?100*a/b:0}%"></i></span>`;
 const MI={};SECS.forEach(([c,nm,ms])=>ms.forEach(m=>MI[c+':'+m[0]]=[c,nm,...m]));
 function paint(){const S=ld(K,{}),H=ld(HK,[]),R=new Set(ld(RK,[])),t=today(),A={},PM={};let due=0;
-for(const k in S){const v=S[k];if(!Array.isArray(v))continue;const p=k.split(':'),g=p[0]==='m'?`m:${p[1]}:`:p[0]==='e'||p[0]==='d'?p[0]+':':null;if(!g)continue;
+for(const k in S){const v=S[k];if(!Array.isArray(v))continue;const p=k.split(':'),g=p[0]==='m'?`m:${p[1]}:`:p[0]==='e'||p[0]==='d'?p[0]+':':null;if(!g||(p[0]==='m'&&!frcaExam.ok(p[1])))continue;
 const a=A[g]||(A[g]={s:0,l:0,d:0,bs:0,bo:0});a.s++;if(v[0]>0)a.l++;if(v[1]<=t){a.d++;due++}
 if(p[0]==='m'){if(isB(k)){a.bs++;if(v[0]>0)a.bo++}const o=PM[p[1]+':'+p[2]]||(PM[p[1]+':'+p[2]]={s:0,x:0});o.s++;if(v[0]===0)o.x++}}
-let tn=0,tl=0,mn=0,mr=0;const rows=SECS.map(([c,nm,ms])=>{const a=A[`m:${c}:`]||{s:0,l:0,d:0,bs:0,bo:0},n=ms.reduce((x,m)=>x+m[3],0),rv=ms.filter(m=>R.has(m[1])).length;
+let tn=0,tl=0,mn=0,mr=0;const rows=SECS.filter(x=>frcaExam.ok(x[0])).map(([c,nm,ms])=>{const a=A[`m:${c}:`]||{s:0,l:0,d:0,bs:0,bo:0},n=ms.reduce((x,m)=>x+m[3],0),rv=ms.filter(m=>R.has(m[1])).length;
 tn+=n;tl+=a.l;mn+=ms.length;mr+=rv;
 return`<tr><th scope="row">${esc(nm)}</th><td>${bar(rv,ms.length)}<small>${rv}/${ms.length}</small></td><td>${bar(a.l,n)}<small>${a.l.toLocaleString()}/${n.toLocaleString()}${a.d?` · <b>${a.d} due</b>`:''}</small></td>`+
 `<td>${a.bs?`<b>${pc(a.bo,a.bs)}%</b> <small>of ${a.bs}</small>`:'<small>–</small>'}</td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(`m:${c}:`)}">Flashcards</a><a href="questions.html?sec=${c}">Test</a></td></tr>`}).join('');
@@ -1660,7 +1721,7 @@ const weak=Object.entries(PM).filter(([k,o])=>o.x&&MI[k]).sort((a,b)=>b[1].x/b[1
 $('#pweak').innerHTML=weak.length?'<ul class="pweak">'+weak.map(([k,o])=>{const[c,sn,pmc,slug,title]=MI[k];
 return`<li><div><a href="m/${slug}.html">${esc(title)}</a><small>${esc(sn)} · missed ${o.x} of ${o.s} last time</small></div><a class="fbtn" href="flashcards.html?sec=${c}&map=${encodeURIComponent(pmc)}&t=${encodeURIComponent(title)}">Drill</a></li>`}).join('')+'</ul>'
 :'<p class="pnone">No weak spots yet. Cards you get wrong in the flashcards or practice tests will show up here so you can go back to them.</p>';
-{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
+{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&frcaExam.ok(p[1])&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
 $('#ptests').innerHTML=H.length?'<ul>'+H.slice(-8).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>'
 :'<p class="pnone">No practice tests yet. <a href="questions.html">Take one →</a></p>';
 $('#pempty').hidden=!!(Object.keys(S).length||H.length||R.size);paintBk()}
@@ -1679,7 +1740,7 @@ if(D[HK]){const H=ld(HK,[]),have=new Set(H.map(r=>r.d));P(D[HK],[]).forEach(r=>{
 if(D[RK]){const R=new Set(ld(RK,[])),n0=R.size;P(D[RK],[]).forEach(x=>R.add(x));nr=R.size-n0;sv(RK,[...R])}
 KEYS.slice(3).forEach(k=>{if(D[k]!=null&&localStorage.getItem(k)==null)try{localStorage.setItem(k,D[k])}catch(e){}});
 paint();msg(`Restored from the backup of ${new Date(j.at).toLocaleDateString()}: ${pl(nc,'flashcard')} updated, ${pl(nt,'test result')} and ${pl(nr,'revised mindmap')} added. Progress already in this browser was kept.`,1)};
-addEventListener('storage',paint);paint()})();
+addEventListener('storage',paint);addEventListener('frca-exam',paint);paint()})();
 """
 
 
@@ -1706,7 +1767,7 @@ def build_progress_page(maps, decks):
 </div></div>
 <main class="page wide"><div class="intro"><h1>My revision</h1>
 <p>Your progress across the flashcards, practice tests and mindmaps you have marked as revised. It is all stored in this browser only, so <a href="#backup">save a backup</a> now and then, and use it to move your progress to another device.</p></div>
-<div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
+{EXAM_SEG}<div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
 <ul class="ptiles" id="ptiles"></ul>
 <h2>By section</h2>
 <div class="ptwrap"><table class="ptab" id="ptab"><thead><tr><th scope="col">Section</th><th scope="col">Mindmaps revised</th><th scope="col">Flashcards learned</th><th scope="col">Exam questions right <small>(last attempt)</small></th><th scope="col"><span class="vh">Study</span></th></tr></thead><tbody></tbody></table></div>
@@ -1746,6 +1807,7 @@ def build_flashcards_page(decks):
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
 <p><small>Progress is saved in this browser only: nothing is sent anywhere. See it all, and back it up to move it to another device, on <a href="progress.html">My revision</a>. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
 <div class="fopts"><fieldset class="fmode"><legend>Card type</legend><label><input type="radio" name="fmode" value="all" checked> All</label><label><input type="radio" name="fmode" value="quick"> Quick questions</label><label><input type="radio" name="fmode" value="viva"> Viva scenarios</label><label><input type="radio" name="fmode" value="sba"> Exam questions (SBA)</label></fieldset><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
+{EXAM_SEG}<div class="fsearch"><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg><input id="fq" type="search" aria-label="Search every question" placeholder="Search every question, e.g. sugammadex" autocomplete="off"></label><div id="fres" hidden aria-live="polite"></div></div>
 <div class="fdue" id="fdue" hidden><div><b></b> across all your decks, from every section you have studied.</div><button type="button" class="fbtn pri" id="dueGo">Review all due</button></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
@@ -1889,6 +1951,9 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 @media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
 .fdue{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;margin:0 0 1.6rem}.fdue div{flex:1;min-width:14rem;color:var(--muted)}.fdue b{color:var(--ink)}
 .pmist{margin-top:1rem;text-decoration:none}
+.br,.box{scroll-margin-top:90px}.br:target,.box:target{box-shadow:0 0 0 3px var(--gold);animation:brflash 2.5s ease-out}@keyframes brflash{0%{background:color-mix(in srgb,var(--gold) 30%,var(--card))}100%{background:var(--card)}}
+.fsearch{margin:0 0 1.6rem}.fsearch .search{margin:0;max-width:none}#fres{margin-top:.8rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}.fsh{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}.fsh div{flex:1;min-width:14rem}.fsh small{display:block;color:var(--muted)}.fsh .fbtn{min-width:0;padding:.5rem 1rem;flex-direction:row;text-decoration:none}.flist{list-style:none;margin:0;padding:0;max-height:26rem;overflow:auto}.flist li{border-top:1px solid var(--line)}.flist button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:.15rem;width:100%;padding:.55rem .3rem;cursor:pointer;border-radius:6px}.flist button:hover,.flist button:focus-visible{background:color-mix(in srgb,var(--teal) 9%,transparent)}.flist b{font-weight:500;line-height:1.4}.flist small{color:var(--muted);font-size:.8rem}.flist .fin{font-size:.86rem;color:var(--muted)}.flist .fin i{font-style:normal;font-weight:600}.fk{align-self:flex-start;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--teal)}.flist mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;border-radius:3px;padding:0 .1em}.fsl{color:var(--muted);margin:.3rem 0}
+.exseg{display:inline-flex;align-items:center;gap:.2rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem;font-size:.88rem}.exseg span{padding:0 .5rem 0 .6rem;color:var(--muted);font-weight:600;white-space:nowrap}.exseg button{font:inherit;font-weight:600;border:0;background:none;color:var(--ink);border-radius:999px;padding:.3rem .8rem;cursor:pointer}.exseg button:hover{background:color-mix(in srgb,var(--teal) 12%,transparent)}.exseg button[aria-pressed=true]{background:var(--pri-bg);color:var(--pri-fg)}.exseg button:focus-visible{outline:3px solid var(--teal);outline-offset:1px}.prog{max-width:none}.prog .pt,.prog .bar{max-width:640px}.pfil{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.9rem}.prog .pfil label{margin-left:0}.pfil .exseg{font-size:.82rem}.fsearch,.tform,.pempty,.ptiles{margin-top:0}#decks>.exseg,#tsetup>.exseg,main>.exseg{margin:0 0 1rem}.exland{margin:2rem 0 0;display:flex;justify-content:center}.exland+.tools{margin-top:1rem}
 """
 
 
@@ -1990,7 +2055,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-{TOOLS_HTML}
+<div class="exland">{EXAM_SEG}</div>{TOOLS_HTML}
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>

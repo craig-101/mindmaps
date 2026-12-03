@@ -16,7 +16,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></head>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><script>(()=>{const K='frca-exam',P=["PRI", "PHY", "PH", "EQ", "ST"];const get=()=>{try{const v=localStorage.getItem(K);return v==='primary'||v==='final'?v:'mixed'}catch(e){return'mixed'}};const paint=()=>{const m=get();document.querySelectorAll('.exseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===m))};window.frcaExam={get,ok:c=>{const m=get();return m==='mixed'||!c||(m==='primary')===P.includes(c)},set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});document.addEventListener('DOMContentLoaded',paint)})()</script></head>
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Mindmaps for the FRCA</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
@@ -24,7 +24,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 </div></div>
 <main class="page wide"><div class="intro"><h1>My revision</h1>
 <p>Your progress across the flashcards, practice tests and mindmaps you have marked as revised. It is all stored in this browser only, so <a href="#backup">save a backup</a> now and then, and use it to move your progress to another device.</p></div>
-<div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
+<div class="exseg" role="group" aria-label="Which exam are you revising for?"><span>Revising for</span><button type="button" data-x="primary" aria-pressed="false">Primary</button><button type="button" data-x="final" aria-pressed="false">Final</button><button type="button" data-x="mixed" aria-pressed="true">Mixed</button></div><div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
 <ul class="ptiles" id="ptiles"></ul>
 <h2>By section</h2>
 <div class="ptwrap"><table class="ptab" id="ptab"><thead><tr><th scope="col">Section</th><th scope="col">Mindmaps revised</th><th scope="col">Flashcards learned</th><th scope="col">Exam questions right <small>(last attempt)</small></th><th scope="col"><span class="vh">Study</span></th></tr></thead><tbody></tbody></table></div>
@@ -46,10 +46,10 @@ const isB=k=>k[k.lastIndexOf(':')+1]==='b',pc=(a,b)=>b?Math.round(100*a/b):0,pl=
 const bar=(a,b)=>`<span class="pbar"><i style="width:${b?100*a/b:0}%"></i></span>`;
 const MI={};SECS.forEach(([c,nm,ms])=>ms.forEach(m=>MI[c+':'+m[0]]=[c,nm,...m]));
 function paint(){const S=ld(K,{}),H=ld(HK,[]),R=new Set(ld(RK,[])),t=today(),A={},PM={};let due=0;
-for(const k in S){const v=S[k];if(!Array.isArray(v))continue;const p=k.split(':'),g=p[0]==='m'?`m:${p[1]}:`:p[0]==='e'||p[0]==='d'?p[0]+':':null;if(!g)continue;
+for(const k in S){const v=S[k];if(!Array.isArray(v))continue;const p=k.split(':'),g=p[0]==='m'?`m:${p[1]}:`:p[0]==='e'||p[0]==='d'?p[0]+':':null;if(!g||(p[0]==='m'&&!frcaExam.ok(p[1])))continue;
 const a=A[g]||(A[g]={s:0,l:0,d:0,bs:0,bo:0});a.s++;if(v[0]>0)a.l++;if(v[1]<=t){a.d++;due++}
 if(p[0]==='m'){if(isB(k)){a.bs++;if(v[0]>0)a.bo++}const o=PM[p[1]+':'+p[2]]||(PM[p[1]+':'+p[2]]={s:0,x:0});o.s++;if(v[0]===0)o.x++}}
-let tn=0,tl=0,mn=0,mr=0;const rows=SECS.map(([c,nm,ms])=>{const a=A[`m:${c}:`]||{s:0,l:0,d:0,bs:0,bo:0},n=ms.reduce((x,m)=>x+m[3],0),rv=ms.filter(m=>R.has(m[1])).length;
+let tn=0,tl=0,mn=0,mr=0;const rows=SECS.filter(x=>frcaExam.ok(x[0])).map(([c,nm,ms])=>{const a=A[`m:${c}:`]||{s:0,l:0,d:0,bs:0,bo:0},n=ms.reduce((x,m)=>x+m[3],0),rv=ms.filter(m=>R.has(m[1])).length;
 tn+=n;tl+=a.l;mn+=ms.length;mr+=rv;
 return`<tr><th scope="row">${esc(nm)}</th><td>${bar(rv,ms.length)}<small>${rv}/${ms.length}</small></td><td>${bar(a.l,n)}<small>${a.l.toLocaleString()}/${n.toLocaleString()}${a.d?` · <b>${a.d} due</b>`:''}</small></td>`+
 `<td>${a.bs?`<b>${pc(a.bo,a.bs)}%</b> <small>of ${a.bs}</small>`:'<small>–</small>'}</td><td class="pact"><a href="flashcards.html?deck=${encodeURIComponent(`m:${c}:`)}">Flashcards</a><a href="questions.html?sec=${c}">Test</a></td></tr>`}).join('');
@@ -66,7 +66,7 @@ const weak=Object.entries(PM).filter(([k,o])=>o.x&&MI[k]).sort((a,b)=>b[1].x/b[1
 $('#pweak').innerHTML=weak.length?'<ul class="pweak">'+weak.map(([k,o])=>{const[c,sn,pmc,slug,title]=MI[k];
 return`<li><div><a href="m/${slug}.html">${esc(title)}</a><small>${esc(sn)} · missed ${o.x} of ${o.s} last time</small></div><a class="fbtn" href="flashcards.html?sec=${c}&map=${encodeURIComponent(pmc)}&t=${encodeURIComponent(title)}">Drill</a></li>`}).join('')+'</ul>'
 :'<p class="pnone">No weak spots yet. Cards you get wrong in the flashcards or practice tests will show up here so you can go back to them.</p>';
-{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
+{let nb=0;for(const k in S){const p=k.split(':'),v=S[k];if(p[0]==='m'&&frcaExam.ok(p[1])&&p[3]&&p[3][0]==='b'&&Array.isArray(v)&&v[0]===0)nb++}const ml=$('#pmist');ml.hidden=!nb;ml.textContent=`Test my exam-question mistakes (${nb})`}
 $('#ptests').innerHTML=H.length?'<ul>'+H.slice(-8).reverse().map(r=>`<li><b>${r.p}%</b> · ${r.c}/${r.n} correct · ${esc(r.s)}<span>${new Date(r.d).toLocaleDateString()}</span></li>`).join('')+'</ul>'
 :'<p class="pnone">No practice tests yet. <a href="questions.html">Take one →</a></p>';
 $('#pempty').hidden=!!(Object.keys(S).length||H.length||R.size);paintBk()}
@@ -85,7 +85,7 @@ if(D[HK]){const H=ld(HK,[]),have=new Set(H.map(r=>r.d));P(D[HK],[]).forEach(r=>{
 if(D[RK]){const R=new Set(ld(RK,[])),n0=R.size;P(D[RK],[]).forEach(x=>R.add(x));nr=R.size-n0;sv(RK,[...R])}
 KEYS.slice(3).forEach(k=>{if(D[k]!=null&&localStorage.getItem(k)==null)try{localStorage.setItem(k,D[k])}catch(e){}});
 paint();msg(`Restored from the backup of ${new Date(j.at).toLocaleDateString()}: ${pl(nc,'flashcard')} updated, ${pl(nt,'test result')} and ${pl(nr,'revised mindmap')} added. Progress already in this browser was kept.`,1)};
-addEventListener('storage',paint);paint()})();
+addEventListener('storage',paint);addEventListener('frca-exam',paint);paint()})();
 </script><script>(()=>{const b=document.querySelector('.theme'),r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
 const cur=()=>r.dataset.theme||(mq.matches?'dark':'light');const lab=()=>b.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode');
 b.addEventListener('click',()=>{const t=cur()==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('frca-theme',t)}catch(e){}lab()});

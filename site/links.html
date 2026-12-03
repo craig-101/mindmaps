@@ -16,7 +16,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></head>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><script>(()=>{const K='frca-exam',P=["PRI", "PHY", "PH", "EQ", "ST"];const get=()=>{try{const v=localStorage.getItem(K);return v==='primary'||v==='final'?v:'mixed'}catch(e){return'mixed'}};const paint=()=>{const m=get();document.querySelectorAll('.exseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===m))};window.frcaExam={get,ok:c=>{const m=get();return m==='mixed'||!c||(m==='primary')===P.includes(c)},set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});document.addEventListener('DOMContentLoaded',paint)})()</script></head>
 <body><div class="topbar"><div class="in">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Mindmaps for the FRCA</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
