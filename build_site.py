@@ -1406,6 +1406,9 @@ cs.forEach(([cid,k,ctx,q,a,old])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).lengt
 out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const RE='__EMAIL__',RU='__URL__',rtxt=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<\/(p|li|h3)>/g,'\n');return d.textContent.replace(/\n{3,}/g,'\n\n').trim()};
+const repHref=(id,title,slug,text)=>'mailto:'+RE+'?subject='+encodeURIComponent('FRCA question - problem: '+title)+'&body='+encodeURIComponent(`Question ID: ${id}\nMindmap: ${RU}/${slug?'m/'+slug+'.html':''}\n\n${text}\n\nWhat looks wrong (and the correct version, with a source if possible):\n\n`);
+const repA=(id,title,slug,text)=>`<a class="qrep" href="${esc(repHref(id,title,slug,text))}" title="Email a problem with this question">__ICON__Report a problem</a>`;
 let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
 const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));const t=today(),cram=$('#cram').checked;
@@ -1423,7 +1426,7 @@ $('#back').onclick=back;if(nm)$('#nmap').onclick=()=>goMap(nm)}
 function skip(){if(!cur)return;if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} rated in ${esc(title)}. Skipped cards stay in the deck for next time.`);return}show()}
 function show(){cur=Q.shift();const st=$('#study');
 st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span>${nextMap()?'<button type="button" class="flink" id="nmap">Next mindmap →</button>':''}</div>
-<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
+<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''} · ${repA(cur.id,cur.tag,cur.link?cur.link.slice(2,-5):'',rtxt(cur.q))}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
 <p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
 <div class="fctl" id="ctl">${isSB()?'':'<button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button>'}</div>
 <div class="fskip"><button type="button" class="fbtn sk" id="skip">Next card → <kbd>N</kbd><small>skip without rating</small></button></div>`;
@@ -1498,6 +1501,10 @@ const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&'
 const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'')||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const RE='__EMAIL__',RU='__URL__',rtxt=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<\/(p|li|h3)>/g,'\n');return d.textContent.replace(/\n{3,}/g,'\n\n').trim()};
+const repHref=(id,title,slug,text)=>'mailto:'+RE+'?subject='+encodeURIComponent('FRCA question - problem: '+title)+'&body='+encodeURIComponent(`Question ID: ${id}\nMindmap: ${RU}/${slug?'m/'+slug+'.html':''}\n\n${text}\n\nWhat looks wrong (and the correct version, with a source if possible):\n\n`);
+const repA=(id,title,slug,text)=>`<a class="qrep" href="${esc(repHref(id,title,slug,text))}" title="Email a problem with this question">__ICON__Report a problem</a>`;
+const qtext=q=>`${q.stem}\n${q.lead}\n${q.opts.map((o,k)=>'ABCDE'[k]+'. '+o).join('\n')}`;
 const fmt=s=>{s=Math.max(0,Math.round(s));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
 let T=null,tick=null;const cache={};
 async function load(code){if(!cache[code])cache[code]=(await (await fetch(`assets/sba/sba-${code}.json`)).json()).map(r=>({sec:code,pmc:r[0],title:r[1],slug:r[2],id:`m:${code}:${r[0]}:${r[3]}`,topic:r[4],stem:r[5],lead:r[6],opts:r[7],ans:r[8],exp:r[9],old:r[10]}));return cache[code]}
@@ -1517,7 +1524,7 @@ function clock(){if(!T||!T.end)return;const left=(T.end-Date.now())/1e3,el=$('#t
 function show(){const q=T.q[T.i],sel=T.a[T.i],lock=T.md==='learn'&&sel!==null;
 $('#trun').innerHTML=`<div class="fbar"><button type="button" class="flink" id="tquit">← End test</button><b>Question ${T.i+1} of ${T.q.length}</b>${T.end?'<span id="tclock" class="tclock"></span>':`<span>${T.a.filter(x=>x!==null).length} answered</span>`}</div>
 <div class="tprog"><i style="width:${100*(T.i)/T.q.length}%"></i></div>
-<div class="fcard tq"><p class="ftag">${esc(SECS.find(s=>s[0]===q.sec)[1])} · ${esc(q.title)}${q.old?`<span class="old" title="Based on a ${q.old} review: check current guidelines">Older guidance · ${q.old}</span>`:''}</p>
+<div class="fcard tq"><p class="ftag">${esc(SECS.find(s=>s[0]===q.sec)[1])} · ${esc(q.title)} · ${repA(q.id,q.title,q.slug,qtext(q))}${q.old?`<span class="old" title="Based on a ${q.old} review: check current guidelines">Older guidance · ${q.old}</span>`:''}</p>
 <p class="stem">${esc(q.stem)}</p><p class="lead">${esc(q.lead)}</p>
 <ol class="opts">${q.opts.map((o,j)=>`<li data-j="${j}" class="${lock?(j===q.ans?'right':j===sel?'wrong':'dim'):sel===j?'sel':''}" ${lock?'':'role="button" tabindex="0"'}>${esc(o)}</li>`).join('')}</ol>
 ${lock?`<div class="fa"><p class="verdict ${sel===q.ans?'ok':'no'}">${sel===q.ans?'Correct':'Not quite: the answer is '+L[q.ans]}</p><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a></p></div>`:''}</div>
@@ -1540,7 +1547,7 @@ $('#trun').innerHTML=`<div class="tres"><h1>${p}%</h1><p class="tsum">${timeout?
 <div class="fctl">${wrong.length?`<button type="button" class="fbtn pri" id="tretry">Retry the ${wrong.length} I got wrong</button>`:''}<button type="button" class="fbtn" id="tnew">New test</button></div>
 <p class="tnote">Your answers have been added to your <a href="flashcards.html">flashcard</a> progress: questions you missed will come up again there.</p>
 <div class="trev"><h2>Review <label><input type="checkbox" id="twonly"> Only show questions I got wrong</label></h2>${T.q.map((q,j)=>{const a=T.a[j],ok=a===q.ans;return`<details class="ri ${ok?'ok':'no'}"><summary><b>${j+1}.</b> ${ok?'✓':a===null?'–':'✗'} ${esc(q.lead)} <small>${esc(q.title)}</small></summary>
-<p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a></p></details>`}).join('')}</div></div>`;
+<p class="stem">${esc(q.stem)}</p><ol class="opts">${q.opts.map((o,k)=>`<li class="${k===q.ans?'right':k===a?'wrong':'dim'}">${esc(o)}</li>`).join('')}</ol><p>${esc(q.exp)}</p><p class="tsrc"><a href="m/${q.slug}.html" target="_blank" rel="noopener">Open the mindmap ↗</a> · ${repA(q.id,q.title,q.slug,qtext(q))}</p></details>`}).join('')}</div></div>`;
 scrollTo(0,0);$('#tnew').onclick=reset;if($('#tretry'))$('#tretry').onclick=()=>begin(wrong);
 $('#twonly').onchange=e=>document.querySelectorAll('.ri.ok').forEach(d=>d.hidden=e.target.checked)}
 function reset(){T=null;clearInterval(tick);$('#trun').hidden=true;$('#tsetup').hidden=false;paintSetup();scrollTo(0,0)}
@@ -1558,7 +1565,8 @@ $('#tgo').onclick=()=>begin();paintSetup()})();
 def build_test_page(secs):
     total = sum(n for _c, _n, n in secs)
     boxes = "".join(f'<label><input type="checkbox" name="tsec" value="{c}" checked> {e(nm)} <small>{n}</small></label>' for c, nm, n in secs)
-    js = TEST_JS.replace("__SECS__", json.dumps(secs, ensure_ascii=False)).replace("__KEY__", FC_KEY)
+    js = (TEST_JS.replace("__SECS__", json.dumps(secs, ensure_ascii=False)).replace("__KEY__", FC_KEY)
+          .replace("__EMAIL__", REPORT_EMAIL).replace("__URL__", SITE_URL).replace("__ICON__", MAIL_ICON))
     return head(f"Practice test · {SITE_TITLE}",
                 f"Free FRCA single-best-answer practice tests: {total:,} questions across every part of the syllabus, with explanations.",
                 "", "questions.html") + f"""
@@ -1593,7 +1601,8 @@ def build_flashcards_page(decks):
              "Mindmaps by section": "Quick questions, single-best-answer exam questions and viva scenarios for every mindmap. You can also start flashcards from any mindmap page."}
     for g, items in groups.items():
         body.append(f'<section class="fgrp" data-g="{e(g)}"><h2>{e(g)}</h2><p>{e(intro[g])}</p><ul class="dgrid2">{"".join(items)}</ul></section>')
-    js = FC_JS.replace("__KEY__", FC_KEY).replace("__DECKS__", json.dumps(decks, ensure_ascii=False))
+    js = (FC_JS.replace("__KEY__", FC_KEY).replace("__DECKS__", json.dumps(decks, ensure_ascii=False))
+          .replace("__EMAIL__", REPORT_EMAIL).replace("__URL__", SITE_URL).replace("__ICON__", MAIL_ICON))
     total = sum(d[3] for d in decks if d[2].startswith("All ")) + sum(d[3] for d in decks if d[1] == "Mindmaps by section")
     return head(f"Flashcards · {SITE_TITLE}",
                 "Free FRCA flashcards with spaced repetition: key equations, must-know diagrams and every mindmap branch.",
@@ -1702,7 +1711,7 @@ EXTRA_CSS = r"""
 .tclock{font-variant-numeric:tabular-nums;font-weight:700}.tclock.low{color:#dc2626}
 .tq .stem,.trev .stem{margin:.2rem 0 .8rem;padding:.8rem 1rem;background:var(--soft);border-left:4px solid var(--teal);border-radius:8px;line-height:1.55}
 .tq .lead{font-weight:700;margin:.4rem 0 .7rem}.opts li.sel{border-color:var(--teal);background:var(--soft);box-shadow:inset 0 0 0 1px var(--teal)}
-.tsrc{font-size:.92rem}.tnav{display:flex;flex-wrap:wrap;gap:.3rem;justify-content:center;margin:1.2rem auto 0;max-width:640px}
+.tsrc{font-size:.92rem}.qrep{display:inline-flex;align-items:center;gap:.25rem;white-space:nowrap;text-transform:none;letter-spacing:0;font-weight:500}.qrep svg{width:13px;height:13px}.tnav{display:flex;flex-wrap:wrap;gap:.3rem;justify-content:center;margin:1.2rem auto 0;max-width:640px}
 .tnav button{font:inherit;font-size:.8rem;min-width:2.1rem;padding:.25rem .3rem;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .tnav button.done{background:var(--soft);border-color:var(--teal)}.tnav button.cur{outline:2px solid var(--teal)}
 .tres h1{font-size:3rem;margin:.5rem 0 0}.tsum{color:var(--muted);margin:.2rem 0 1rem}.tnote{color:var(--muted);font-size:.92rem}

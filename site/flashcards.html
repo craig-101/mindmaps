@@ -56,6 +56,9 @@ cs.forEach(([cid,k,ctx,q,a,old])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).lengt
 out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const RE='c_johnstone@hotmail.co.uk',RU='https://mindmaps-for-the-frca.onrender.com',rtxt=h=>{const d=document.createElement('div');d.innerHTML=String(h).replace(/<\/(p|li|h3)>/g,'\n');return d.textContent.replace(/\n{3,}/g,'\n\n').trim()};
+const repHref=(id,title,slug,text)=>'mailto:'+RE+'?subject='+encodeURIComponent('FRCA question - problem: '+title)+'&body='+encodeURIComponent(`Question ID: ${id}\nMindmap: ${RU}/${slug?'m/'+slug+'.html':''}\n\n${text}\n\nWhat looks wrong (and the correct version, with a source if possible):\n\n`);
+const repA=(id,title,slug,text)=>`<a class="qrep" href="${esc(repHref(id,title,slug,text))}" title="Email a problem with this question"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.3 18.4 7H5.6Z"/></svg>Report a problem</a>`;
 let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
 const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&kOk(c.kind,mode));const t=today(),cram=$('#cram').checked;
@@ -73,7 +76,7 @@ $('#back').onclick=back;if(nm)$('#nmap').onclick=()=>goMap(nm)}
 function skip(){if(!cur)return;if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} rated in ${esc(title)}. Skipped cards stay in the deck for next time.`);return}show()}
 function show(){cur=Q.shift();const st=$('#study');
 st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span>${nextMap()?'<button type="button" class="flink" id="nmap">Next mindmap →</button>':''}</div>
-<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
+<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''} · ${repA(cur.id,cur.tag,cur.link?cur.link.slice(2,-5):'',rtxt(cur.q))}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
 <p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
 <div class="fctl" id="ctl">${isSB()?'':'<button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button>'}</div>
 <div class="fskip"><button type="button" class="fbtn sk" id="skip">Next card → <kbd>N</kbd><small>skip without rating</small></button></div>`;

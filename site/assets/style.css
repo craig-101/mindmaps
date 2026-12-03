@@ -328,7 +328,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .tclock{font-variant-numeric:tabular-nums;font-weight:700}.tclock.low{color:#dc2626}
 .tq .stem,.trev .stem{margin:.2rem 0 .8rem;padding:.8rem 1rem;background:var(--soft);border-left:4px solid var(--teal);border-radius:8px;line-height:1.55}
 .tq .lead{font-weight:700;margin:.4rem 0 .7rem}.opts li.sel{border-color:var(--teal);background:var(--soft);box-shadow:inset 0 0 0 1px var(--teal)}
-.tsrc{font-size:.92rem}.tnav{display:flex;flex-wrap:wrap;gap:.3rem;justify-content:center;margin:1.2rem auto 0;max-width:640px}
+.tsrc{font-size:.92rem}.qrep{display:inline-flex;align-items:center;gap:.25rem;white-space:nowrap;text-transform:none;letter-spacing:0;font-weight:500}.qrep svg{width:13px;height:13px}.tnav{display:flex;flex-wrap:wrap;gap:.3rem;justify-content:center;margin:1.2rem auto 0;max-width:640px}
 .tnav button{font:inherit;font-size:.8rem;min-width:2.1rem;padding:.25rem .3rem;border-radius:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .tnav button.done{background:var(--soft);border-color:var(--teal)}.tnav button.cur{outline:2px solid var(--teal)}
 .tres h1{font-size:3rem;margin:.5rem 0 0}.tsum{color:var(--muted);margin:.2rem 0 1rem}.tnote{color:var(--muted);font-size:.92rem}
