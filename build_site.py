@@ -920,7 +920,7 @@ def build_diagrams_page():
 
 
 LINK_ORDER = ["Colleges & official bodies", "National audits & reports", "Journals", "Exam prep & learning",
-              "FOAMed, blogs & podcasts", "Specialist societies", "Regional & ultrasound", "Clinical tools & references",
+              "FOAMed, blogs & podcasts", "Podcasts", "Specialist societies", "Regional & ultrasound", "Clinical tools & references",
               "Global health", "Wellbeing & careers"]
 LINKS_JS = r"""
 (()=>{const q=document.getElementById('lq'),cards=[...document.querySelectorAll('.lk')],secs=[...document.querySelectorAll('.lsec')],cnt=document.getElementById('lcount');
