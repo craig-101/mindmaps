@@ -506,6 +506,7 @@ def sort_key(m):
     return re.sub(r"^(the|a|an)\s+|[‘’'\"]", "", m["title"].lower())
 
 
+QUIZ_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 4h12a2 2 0 0 1 2 2v1h1a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-1H5a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Zm4 13v1h11V9h-1v6a2 2 0 0 1-2 2H8ZM5 6v9h11V6H5Zm5.5 1.5c1.4 0 2.5.9 2.5 2.1 0 .9-.5 1.4-1.1 1.8-.4.3-.6.5-.6.9V13h-1.6v-.9c0-.9.5-1.4 1-1.7.4-.3.7-.5.7-.8 0-.4-.4-.7-.9-.7s-.9.3-1 .8L8 9.3c.2-1.1 1.2-1.8 2.5-1.8Zm-.8 6.2h1.6v1.5H9.7v-1.5Z"/></svg>'
 CHECK_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg>'
 RV_KEY = "frca-revised-v1"
 THEME_BTN = ('<button class="theme" type="button" aria-label="Switch to dark mode" title="Switch theme">'
@@ -744,6 +745,11 @@ def build_map_pages(maps):
                 f'<li><a href="../diagrams/{i}.png" data-t="{e(t)}"><img src="../diagrams/{i}.png" alt="" loading="lazy" decoding="async">'
                 f'<b>{e(t)}</b></a></li>' for i, t in rdg[m["slug"]]) + "</ul></section>" + DG_VIEWER) + rl
         centre = d.get("centre", [m["title"], ""])
+        fc_href = f'../flashcards.html?sec={m["sec"]}&amp;map={quote(m["pmc"])}&amp;t={quote(m["title"])}'
+        _cs = map_cards(m)
+        _nv = sum(1 for c in _cs if c[1] == "vv")
+        _nq = len(_cs) - _nv
+        fc_note = f'{_nq} flashcard{"s" if _nq != 1 else ""}' + (f' and {_nv} viva scenario{"s" if _nv != 1 else ""}' if _nv else "") + " from this mindmap, with spaced repetition"
         page = head(f"{m['title']} · {SITE_TITLE}", f"{m['title']}: {m['tagline']}. One-page FRCA revision mindmap.",
                     "../", f"m/{m['slug']}.html") + f"""
 <body><div class="topbar"><div class="in">
@@ -756,7 +762,7 @@ def build_map_pages(maps):
 <p class="bymeta">{e(m["source"])} · {m["year"]}</p>
 <div class="acts"><a class="pri" href="../maps/{m["slug"]}.pdf" target="_blank" rel="noopener">{DL_ICON}A4 PDF</a>
 {f'<a href="{e(link)}" target="_blank" rel="noopener">Original source ↗</a>' if link else ""}
-<a href="../flashcards.html?sec={m["sec"]}&amp;map={quote(m["pmc"])}&amp;t={quote(m["title"])}">Flashcards</a>
+<a href="{fc_href}">{QUIZ_ICON}Test me on this topic</a>
 <a href="{e(report_href(m))}">{MAIL_ICON}Report an issue</a>
 <button class="rvb" type="button" aria-pressed="false">{CHECK_ICON}<span>Mark as revised</span></button></div>
 <div class="hub"><div>{e(centre[0])}{f"<small>{e(centre[1])}</small>" if len(centre) > 1 and centre[1] else ""}</div></div>
@@ -764,6 +770,7 @@ def build_map_pages(maps):
 <section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b) for b in d.get("right", []))}</section></div>
 <div class="boxes"><section class="box kp"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
 <section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
+<a class="testme" href="{fc_href}">{QUIZ_ICON}<span><b>Test me on this topic</b><small>{fc_note}</small></span><span class="go" aria-hidden="true">→</span></a>
 <p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
 {rl}{pn}</main>
 <footer class="site">{FOOTER}</footer>
@@ -1196,6 +1203,27 @@ def build_exams_page():
 
 
 QA_DIR = os.path.join(ROOT, "flashcards_qa")
+VIVA_DIR = os.path.join(ROOT, "flashcards_viva")
+OLD_BEFORE = 2010  # maps from reviews older than this get an "older guidance" badge on their flashcards
+
+
+def _rich(t):
+    """Escape text, then allow **bold**."""
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", e(t))
+
+
+def viva_cards(m):
+    f = os.path.join(VIVA_DIR, re.sub(r"[^A-Za-z0-9-]", "_", m["pmc"]) + ".json")
+    if not os.path.exists(f):
+        return []
+    out = []
+    for c in json.load(open(f)):
+        q = f'<p class="stem">{_rich(c["stem"])}</p>' + ("<ol class=\"vq\">" + "".join(f"<li>{_rich(x)}</li>" for x in c["questions"]) + "</ol>" if c.get("questions") else "")
+        a = "".join(f'<h3>{_rich(sec["h"])}</h3><ul>' + "".join(f"<li>{_rich(x)}</li>" for x in sec["points"]) + "</ul>" for sec in c["answer"])
+        if c.get("followup"):
+            a += f'<p class="fu"><b>Examiner\'s follow-up:</b> {_rich(c["followup"])}</p>'
+        out.append(["v" + hashlib.md5(c["stem"].encode()).hexdigest()[:8], "vv", c.get("topic", "Viva scenario"), q, a])
+    return out
 _UNITS = (r"mg/kg/h|mg/kg/min|µg/kg/min|µg/kg/h|ml/kg/h|mL/kg/h|mg/kg|µg/kg|ng/ml|ng/mL|mg/l|mg/L|mmol/l|mmol/L|ml/kg|mL/kg|"
           r"l/min|L/min|ml/min|mL/min|cmH2O|cmH₂O|mmHg|kPa|MHz|kHz|Hz|°C|mg|µg|mcg|ng|kg|g|ml|mL|l|L|mmol|mEq|mosm|mOsm|"
           r"mA|mV|kV|V|J|W|Ω|cm|mm|nm|µm|m|%|hours?|hrs?|h|minutes?|mins?|min|seconds?|s|days?|weeks?|wk|months?|years?|yr|x|×|times|fold")
@@ -1219,8 +1247,13 @@ def _cloze(text):
 
 
 def map_cards(m):
-    """Flashcards for one mindmap: hand-written Q&As if present, otherwise generated fill-the-gap and recall cards.
-    Each card: [id, kind, context, question_html, answer_html]."""
+    """Viva scenarios plus quick cards (hand-written Q&As if present, otherwise generated fill-the-gap and recall cards).
+    Each card: [id, kind, context, question_html, answer_html, older_year_or_0]."""
+    old = int(m["year"]) if int(m["year"]) < OLD_BEFORE else 0
+    return [c + [old] for c in viva_cards(m) + _quick_cards(m)]
+
+
+def _quick_cards(m):
     d, out = m["data"], []
     hid = lambda t: hashlib.md5(t.encode()).hexdigest()[:8]
     qa_file = os.path.join(QA_DIR, re.sub(r"[^A-Za-z0-9-]", "_", m["pmc"]) + ".json")
@@ -1311,13 +1344,15 @@ const cache={};async function load(f){if(!cache[f]){const r=await fetch('assets/
 function cardsFor(f,data,only){const out=[];
 if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt])=>out.push({id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
 else if(f==='dg.json')data.forEach(([id,c,t,img])=>out.push({id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
-else{const code=f.slice(2,-5),H={qa:'Answer, then flip',cz:'Fill the gap'};data.forEach(([pmc,title,slug,cs])=>{if(only&&pmc!==only)return;
-cs.forEach(([cid,k,ctx,q,a])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
-out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
+else{const code=f.slice(2,-5),H={qa:'Answer, then flip',cz:'Fill the gap',vv:'Talk through your answer out loud, as in the viva, then flip'};data.forEach(([pmc,title,slug,cs])=>{if(only&&pmc!==only)return;
+cs.forEach(([cid,k,ctx,q,a,old])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
+out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,old,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let Q=[],cur=null,done=0,title='',D={};
-async function start(prefix,f,label,only){const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix));const t=today(),cram=$('#cram').checked;
+async function start(prefix,f,label,only){const mode=(document.querySelector('[name=fmode]:checked')||{}).value||'all';
+const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix)&&(mode==='all'||(mode==='viva')===c.kind.endsWith(' vv')));const t=today(),cram=$('#cram').checked;
+if(!all.length){D={prefix,f,label,only};title=label;$('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);finish(mode==='viva'?'No viva scenarios here yet':'No quick questions here',mode==='viva'?'Viva scenarios are being added section by section, starting with the Primary FRCA core topics and paediatrics. Switch <b>Card type</b> to <b>All</b> to practise this deck now.':'Switch <b>Card type</b> to <b>All</b> to practise this deck.');return}
 let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
 Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;D={prefix,f,label,only};
 $('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);
@@ -1331,7 +1366,7 @@ $('#back').onclick=back;if(nm)$('#nmap').onclick=()=>goMap(nm)}
 function skip(){if(!cur)return;if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} rated in ${esc(title)}. Skipped cards stay in the deck for next time.`);return}show()}
 function show(){cur=Q.shift();const st=$('#study');
 st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span>${nextMap()?'<button type="button" class="flink" id="nmap">Next mindmap →</button>':''}</div>
-<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}</p><h2 class="fq">${cur.q}</h2>
+<div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}${cur.old?`<span class="old" title="Based on a ${cur.old} review: check current guidelines">Older guidance · ${cur.old}</span>`:''}</p><div class="fq" role="heading" aria-level="2">${cur.q}</div>
 <p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
 <div class="fctl" id="ctl"><button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button></div>
 <div class="fskip"><button type="button" class="fbtn sk" id="skip">Next card → <kbd>N</kbd><small>skip without rating</small></button></div>`;
@@ -1354,6 +1389,8 @@ else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)){ev.preventDefault();
 else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();skip()}
 else if(ev.key==='Escape')back()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];start(d[0],d[4],d[2])}));
+try{const md=localStorage.getItem('frca-cards-mode');if(md){const r=document.querySelector(`[name=fmode][value=${md}]`);if(r)r.checked=true}}catch(e){}
+document.querySelectorAll('[name=fmode]').forEach(r=>r.addEventListener('change',()=>{try{localStorage.setItem('frca-cards-mode',r.value)}catch(e){}}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
 paintDecks();
 const u=new URLSearchParams(location.search),mp=u.get('map'),sc=u.get('sec');
@@ -1385,7 +1422,7 @@ def build_flashcards_page(decks):
 <main class="page wide"><div id="decks"><div class="intro"><h1>Flashcards</h1>
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
 <p><small>Progress is saved in this browser only: nothing is sent anywhere, and it will not follow you to another device. Keys: <kbd>Space</kbd> to flip, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to answer, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
-<div class="fopts"><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
+<div class="fopts"><fieldset class="fmode"><legend>Card type</legend><label><input type="radio" name="fmode" value="all" checked> All</label><label><input type="radio" name="fmode" value="quick"> Quick questions</label><label><input type="radio" name="fmode" value="viva"> Viva scenarios</label></fieldset><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
 <p class="alt2">Exams coming up? See the <a href="exams.html">FRCA exam dates</a>.</p></main>
@@ -1398,6 +1435,11 @@ EXTRA_CSS = r"""
 .ics:hover{background:var(--teal);color:#fff}
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
+.testme{display:flex;align-items:center;gap:.9rem;margin:1.6rem 0 .4rem;padding:1rem 1.2rem;border-radius:14px;background:var(--pri-bg);color:var(--pri-fg);text-decoration:none;box-shadow:0 8px 24px rgba(20,33,61,.18);transition:transform .15s,box-shadow .15s}
+.testme:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,33,61,.25)}
+.testme svg{width:28px;height:28px;flex:0 0 auto}.testme b{display:block;font-size:1.08rem}.testme small{display:block;opacity:.8;font-size:.86rem;margin-top:.1rem}
+.testme .go{margin-left:auto;font-size:1.4rem}
+@media print{.testme{display:none}}
 .intro .ics{color:var(--teal)}.intro .ics:hover{color:#fff}
 .fbtn.pri small{color:inherit;opacity:.75}.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
 .exgrid{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:.9rem}
@@ -1431,7 +1473,16 @@ EXTRA_CSS = r"""
 .fbar{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;margin:0 0 1rem}.fbar span{margin-left:auto;color:var(--muted);font-size:.88rem}
 .fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem 1.6rem 1.8rem;min-height:300px;box-shadow:0 10px 30px rgba(20,33,61,.08);outline:none}
 .ftag{margin:0;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}.ftag a{text-transform:none;letter-spacing:0;color:var(--teal)}
-.fq{font-family:var(--serif);font-size:clamp(1.4rem,4vw,1.9rem);line-height:1.25;margin:.5rem 0 .4rem}
+.fq{font-family:var(--serif);font-size:clamp(1.4rem,4vw,1.9rem);line-height:1.25;margin:.5rem 0 .4rem;font-weight:700}
+.mm.vv .fq{font-family:var(--sans);font-size:1.05rem;font-weight:400;line-height:1.55}
+.mm.vv .stem{margin:.2rem 0 .8rem;padding:.8rem 1rem;background:var(--soft);border-left:4px solid var(--teal);border-radius:8px}
+.mm.vv .vq{margin:0;padding-left:1.4rem;font-weight:650}.mm.vv .vq li{margin:.35rem 0}
+.mm.vv .fa h3{font-size:1rem;margin:1rem 0 .3rem;color:var(--accent)}.mm.vv .fa h3:first-child{margin-top:0}
+.mm.vv .fa .fu{margin:1.1rem 0 0;padding:.6rem .9rem;background:var(--tipbg);border-radius:8px;font-size:.95rem}
+.ftag .old{display:inline-block;margin-left:.5rem;padding:.05rem .5rem;border-radius:999px;background:#fdecea;color:#8a2c22;text-transform:none;letter-spacing:0;font-size:.75rem}
+:root[data-theme="dark"] .ftag .old{background:#3a1f1f;color:#f4b0a8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ftag .old{background:#3a1f1f;color:#f4b0a8}}
+.fmode{border:0;padding:0;margin:0;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}.fmode legend{float:left;font-weight:650;margin-right:.2rem;padding:0}
 .fh{color:var(--muted);font-style:italic;margin:0}
 .fa{border-top:1px dashed var(--ring);margin-top:1rem;padding-top:1rem;font-size:1.02rem}
 .fa ul,.fa ol{margin:0;padding-left:1.3rem}.fa li{margin:.3rem 0}

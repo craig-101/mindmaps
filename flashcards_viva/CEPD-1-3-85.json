@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-week-old term boy has had 3 days of projectile vomiting. He is hungry, has lost weight and has a palpable olive-shaped mass. The surgeons want to operate this evening. Bloods: Na⁺ 131 mmol/l, K⁺ 2.9 mmol/l, Cl⁻ 88 mmol/l, HCO₃⁻ 34 mmol/l.",
+    "questions": [
+      "Describe and explain his acid–base and electrolyte picture.",
+      "Should he go to theatre tonight? How will you decide when he is ready?",
+      "What are the key points of your anaesthetic technique?",
+      "What are the main postoperative concerns?"
+    ],
+    "answer": [
+      {"h": "1. Biochemistry", "points": [
+        "**Hypochloraemic, hypokalaemic metabolic alkalosis with hyponatraemia**: vomiting gastric contents loses H⁺ and Cl⁻.",
+        "As he becomes hypovolaemic, **aldosterone** conserves Na⁺ at the expense of K⁺, so K⁺ falls.",
+        "Late on there is a **paradoxical aciduria** despite the alkalosis.",
+        "Plasma K⁺ **underestimates** the total body loss."
+      ]},
+      {"h": "2. Timing: not tonight", "points": [
+        "Pyloric stenosis is a **medical, not a surgical, emergency**: correct volume and biochemistry first.",
+        "Severe deficit: 20 ml/kg 0.9% saline bolus, then glucose saline with KCl at 6–8 ml/kg/h; replace NG losses ml for ml with saline.",
+        "Ready when Cl⁻ ≥106 mmol/l, Na⁺ >135 mmol/l, HCO₃⁻ ≤26 mmol/l and urine output >1 ml/kg/h (recheck within 6 h).",
+        "**Urine Cl⁻ >20 mmol/l** shows volume is restored; urine Na⁺ is unreliable.",
+        "Why it matters: uncorrected alkalosis causes postoperative apnoea; uncorrected low K⁺ causes arrhythmias."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "Aspirate the NG tube supine, lateral and head down before induction; atropine 20 µg/kg.",
+        "IV or gas induction are both acceptable; classic RSI is thiopental 5–7 mg/kg with suxamethonium 2 mg/kg.",
+        "3.5 mm uncuffed tube, with a smaller size available.",
+        "Avoid hyperventilation (already alkalotic); keep him warm; air may be injected via the NG tube to test the mucosa.",
+        "Avoid opioids (apnoea risk): paracetamol plus wound infiltration with bupivacaine 0.25% up to 2 mg/kg. Extubate fully awake."
+      ]},
+      {"h": "4. After surgery", "points": [
+        "Apnoea monitoring for 6–12 h.",
+        "Watch for hypoglycaemia.",
+        "Feed from 12 h, clear fluids first; discharge at 36–48 h."
+      ]}
+    ],
+    "followup": "Why is urine sodium an unreliable guide to volume status here?"
+  }
+]
