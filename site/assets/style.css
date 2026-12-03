@@ -246,7 +246,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
 .intro .ics{color:var(--teal)}.intro .ics:hover{color:#fff}
-.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
+.fbtn.pri small{color:inherit;opacity:.75}.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
 .exgrid{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:.9rem}
 .ex{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:12px;padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;align-items:flex-start}
 .ex.final{border-top-color:var(--accent)}
@@ -300,5 +300,7 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .fbtn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(20,33,61,.12)}
 @media (hover:hover) and (pointer:fine){.fbtn kbd{display:inline;font-size:.7rem;opacity:.65;font-family:inherit}}
 kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 .3rem;background:var(--card)}
-.fdone{text-align:center;padding:3rem 1rem}.fdone h2{font-family:var(--serif)}
+.fdone{text-align:center;padding:3rem 1rem}
+.fskip{display:flex;justify-content:center;margin:.6rem 0 0}.fbtn.sk{background:none;border-style:dashed;font-weight:600;font-size:.92rem;padding:.45rem 1.1rem}
+.fbar #nmap{flex-basis:100%;text-align:right}@media (min-width:600px){.fbar #nmap{flex-basis:auto}}.fdone h2{font-family:var(--serif)}
 @media (max-width:600px){.fcard{padding:1.1rem 1.1rem 1.3rem}.fbtn{min-width:0;flex:1;padding:.7rem .6rem}}

@@ -1316,19 +1316,26 @@ cs.forEach(([cid,k,ctx,q,a])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
 out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-let Q=[],cur=null,done=0,title='';
+let Q=[],cur=null,done=0,title='',D={};
 async function start(prefix,f,label,only){const all=cardsFor(f,await load(f),only).filter(c=>c.id.startsWith(prefix));const t=today(),cram=$('#cram').checked;
 let due=all.filter(c=>S[c.id]&&S[c.id][1]<=t),nw=all.filter(c=>!S[c.id]);
-Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;
+Q=cram?shuf(all.slice()):shuf(due).concat(shuf(nw).slice(0,NEW));done=0;title=label;D={prefix,f,label,only};
 $('#decks').hidden=true;$('#study').hidden=false;scrollTo(0,0);
-if(!Q.length){$('#study').innerHTML=`<div class="fdone"><h2>Nothing due in ${esc(label)}</h2><p>You're up to date. Come back tomorrow, or tick <b>Practise all cards</b> to go through the whole deck now.</p><button type="button" class="fbtn" id="back">Back to decks</button></div>`;$('#back').onclick=back;return}
+if(!Q.length){finish(`Nothing due in ${esc(label)}`,`You're up to date. Come back tomorrow, or tick <b>Practise all cards</b> to go through the whole deck now.`);return}
 show()}
+function nextMap(){if(!D.only||!cache[D.f])return null;const d=cache[D.f],i=d.findIndex(x=>x[0]===D.only);return i>=0&&i+1<d.length?d[i+1]:null}
+function goMap(m){const code=D.f.slice(2,-5);history.replaceState(null,'',`?sec=${code}&map=${encodeURIComponent(m[0])}&t=${encodeURIComponent(m[1])}`);start(`m:${code}:${m[0]}:`,D.f,m[1],m[0])}
+function finish(h,msg){cur=null;const nm=nextMap();
+$('#study').innerHTML=`<div class="fdone"><h2>${h}</h2><p>${msg}</p><div class="fctl">${nm?`<button type="button" class="fbtn pri" id="nmap">Next mindmap →<small>${esc(nm[1])}</small></button>`:''}<button type="button" class="fbtn${nm?'':' pri'}" id="back">Back to decks</button></div></div>`;
+$('#back').onclick=back;if(nm)$('#nmap').onclick=()=>goMap(nm)}
+function skip(){if(!cur)return;if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} rated in ${esc(title)}. Skipped cards stay in the deck for next time.`);return}show()}
 function show(){cur=Q.shift();const st=$('#study');
-st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span></div>
+st.innerHTML=`<div class="fbar"><button type="button" class="flink" id="back">← Decks</button><b>${esc(title)}</b><span>${done} done · ${Q.length+1} left</span>${nextMap()?'<button type="button" class="flink" id="nmap">Next mindmap →</button>':''}</div>
 <div class="fcard ${cur.kind}" id="fc" tabindex="0"><p class="ftag">${esc(cur.tag)}${cur.link?` · <a href="${cur.link}" target="_blank" rel="noopener">open mindmap ↗</a>`:''}</p><h2 class="fq">${cur.q}</h2>
 <p class="fh">${esc(cur.hint)}</p><div class="fa" hidden>${cur.a}</div></div>
-<div class="fctl" id="ctl"><button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button></div>`;
-$('#back').onclick=back;$('#flip').onclick=flip;$('#fc').focus({preventScroll:true})}
+<div class="fctl" id="ctl"><button type="button" class="fbtn pri" id="flip">Show answer <kbd>Space</kbd></button></div>
+<div class="fskip"><button type="button" class="fbtn sk" id="skip">Next card → <kbd>N</kbd><small>skip without rating</small></button></div>`;
+$('#back').onclick=back;$('#flip').onclick=flip;$('#skip').onclick=skip;const nm=nextMap();if(nm)$('#nmap').onclick=()=>goMap(nm);$('#fc').focus({preventScroll:true})}
 function flip(){if(!cur||!$('.fa')||!$('.fa').hidden)return;$('.fa').hidden=false;$('.fh').hidden=true;
 const b=(S[cur.id]||[0])[0],nx=IV[Math.min(b+1,IV.length-1)];
 $('#ctl').innerHTML=`<button type="button" class="fbtn again" data-g="0">Again <kbd>1</kbd></button><button type="button" class="fbtn hard" data-g="1">Hard <kbd>2</kbd><small>1 day</small></button><button type="button" class="fbtn good" data-g="2">Got it <kbd>3</kbd><small>${nx} day${nx===1?'':'s'}</small></button>`;
@@ -1338,12 +1345,13 @@ if(g===0){S[cur.id]=[0,t];Q.splice(Math.min(3,Q.length),0,cur)}
 else if(g===1)S[cur.id]=[Math.max(b,1),t+1];
 else S[cur.id]=[b+1,t+IV[Math.min(b+1,IV.length-1)]];
 if(g)done++;save();
-if(!Q.length){$('#study').innerHTML=`<div class="fdone"><h2>Session complete</h2><p>${done} card${done===1?'':'s'} reviewed in ${esc(title)}. Cards you got right come back after a gap that grows each time: 3, 7, 16, 35, then 90 days.</p><button type="button" class="fbtn pri" id="back">Back to decks</button></div>`;$('#back').onclick=back;cur=null;return}
+if(!Q.length){finish('Session complete',`${done} card${done===1?'':'s'} reviewed in ${esc(title)}. Cards you got right come back after a gap that grows each time: 3, 7, 16, 35, then 90 days.`);return}
 show()}
 function back(){cur=null;$('#study').hidden=true;$('#decks').hidden=false;paintDecks();history.replaceState(null,'',location.pathname)}
 addEventListener('keydown',ev=>{if($('#study').hidden||!cur||ev.target.matches('input,textarea'))return;
 if(ev.key===' '||ev.key==='Enter'){if($('.fa').hidden){ev.preventDefault();flip()}}
 else if($('.fa')&&!$('.fa').hidden&&'123'.includes(ev.key)){ev.preventDefault();grade(+ev.key-1)}
+else if(ev.key==='n'||ev.key==='N'||ev.key==='ArrowRight'){ev.preventDefault();skip()}
 else if(ev.key==='Escape')back()});
 document.querySelectorAll('.deck').forEach(b=>b.addEventListener('click',()=>{const d=DECKS[b.dataset.i];start(d[0],d[4],d[2])}));
 $('#reset').addEventListener('click',()=>{if(confirm('Clear all flashcard progress saved in this browser?')){S={};save();paintDecks()}});
@@ -1376,7 +1384,7 @@ def build_flashcards_page(decks):
 </div></div>
 <main class="page wide"><div id="decks"><div class="intro"><h1>Flashcards</h1>
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
-<p><small>Progress is saved in this browser only: nothing is sent anywhere, and it will not follow you to another device. Keys: <kbd>Space</kbd> to flip, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to answer, <kbd>Esc</kbd> to go back.</small></p>
+<p><small>Progress is saved in this browser only: nothing is sent anywhere, and it will not follow you to another device. Keys: <kbd>Space</kbd> to flip, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to answer, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
 <div class="fopts"><label><input type="checkbox" id="cram"> Practise all cards (ignore the schedule)</label><button type="button" class="flink" id="reset">Reset progress</button></div></div>
 {"".join(body)}</div>
 <div id="study" hidden aria-live="polite"></div>
@@ -1391,7 +1399,7 @@ EXTRA_CSS = r"""
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
 .intro .ics{color:var(--teal)}.intro .ics:hover{color:#fff}
-.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
+.fbtn.pri small{color:inherit;opacity:.75}.fbtn.pri kbd{background:transparent;color:inherit;border-color:currentColor;opacity:.7}
 .exgrid{list-style:none;padding:0;margin:0 0 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:.9rem}
 .ex{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:12px;padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;align-items:flex-start}
 .ex.final{border-top-color:var(--accent)}
@@ -1445,7 +1453,9 @@ EXTRA_CSS = r"""
 .fbtn:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(20,33,61,.12)}
 @media (hover:hover) and (pointer:fine){.fbtn kbd{display:inline;font-size:.7rem;opacity:.65;font-family:inherit}}
 kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 .3rem;background:var(--card)}
-.fdone{text-align:center;padding:3rem 1rem}.fdone h2{font-family:var(--serif)}
+.fdone{text-align:center;padding:3rem 1rem}
+.fskip{display:flex;justify-content:center;margin:.6rem 0 0}.fbtn.sk{background:none;border-style:dashed;font-weight:600;font-size:.92rem;padding:.45rem 1.1rem}
+.fbar #nmap{flex-basis:100%;text-align:right}@media (min-width:600px){.fbar #nmap{flex-basis:auto}}.fdone h2{font-family:var(--serif)}
 @media (max-width:600px){.fcard{padding:1.1rem 1.1rem 1.3rem}.fbtn{min-width:0;flex:1;padding:.7rem .6rem}}
 """
 
