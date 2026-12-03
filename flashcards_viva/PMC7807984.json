@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 46-year-old woman with a BMI of 42 kg/m² is anaesthetised for an emergency laparotomy. After two failed intubation attempts and a failed second-generation SAD, facemask ventilation with two people is also failing. SpO₂ is 78% and falling.",
+    "questions": [
+      "What is the situation and what must you do now?",
+      "Describe the DAS technique you will use.",
+      "What would you do if the cricothyroid membrane is impalpable?",
+      "How could this have been anticipated before induction?"
+    ],
+    "answer": [
+      {"h": "1. CICO", "points": [
+        "This is **can't intubate, can't oxygenate (CICO)** after mask, SAD and tube have failed: **DAS Plan D**.",
+        "**Declare it out loud** using critical language: **'This is CICO'**.",
+        "**Delay is riskier than the procedure**: CICO accounts for **more than 25% of anaesthesia deaths**.",
+        "Priming should already have happened: after **1 failed intubation get the set**, after **1 failed rescue oxygenation open it**, and once CICO is declared **use it**."
+      ]},
+      {"h": "2. Scalpel–bougie–tube", "points": [
+        "Give **100% O₂ to the upper airway** and ensure **full neuromuscular block** before cutting.",
+        "**Extend the neck** (and remove MILS if present).",
+        "Equipment: **No. 10 blade, bougie and 6.0 cuffed tracheal tube**.",
+        "**Horizontal stab through the CTM, rotate the blade, pass the bougie, then railroad the tube**.",
+        "**Confirm placement with capnography**."
+      ]},
+      {"h": "3. Impalpable CTM", "points": [
+        "Make an **8–10 cm vertical incision**.",
+        "Use **blunt finger dissection** to identify the larynx.",
+        "Then proceed with **scalpel–finger–bougie–tube**.",
+        "Tracheostomy is only for experts or if this fails: the trachea lies deeper below, with the thyroid isthmus and potentially the brachiocephalic artery at the notch (in up to 53%)."
+      ]},
+      {"h": "4. Anticipation", "points": [
+        "**Identify the CTM in every patient before airway management**.",
+        "**Palpation finds the CTM in 70% of non-obese but only ~40% of obese** patients, so it would likely have failed here.",
+        "Use the DAS **laryngeal handshake**, and **ultrasound to mark the CTM** in obese patients (TACA in transverse or longitudinal view)."
+      ]}
+    ],
+    "followup": "What should happen after a successful eFONA, both for the patient and for the team?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about emergency front of neck access (eFONA) in an airway viva.",
+    "questions": [
+      "How common is eFONA, and what are its indications?",
+      "Why does UK guidance favour a scalpel technique over a cannula?",
+      "What complications can follow eFONA?",
+      "Which human factors delay eFONA and how can training help?"
+    ],
+    "answer": [
+      {"h": "1. Incidence and indications", "points": [
+        "NAP4 estimated eFONA at **1 in 12,500–50,000 general anaesthetics**, more common in head and neck surgery.",
+        "The main indication is **CICO** after failure of mask, SAD and tube (**DAS Plan D**).",
+        "It is also used for the **'surgically inevitable' airway**: tumour, trauma, burns and angioedema."
+      ]},
+      {"h": "2. Scalpel vs cannula", "points": [
+        "**Narrow-bore cannulae need jet ventilation**, and in NAP4 **63% of narrow-bore attempts failed**.",
+        "**Transtracheal jet ventilation caused barotrauma in 32%**.",
+        "**Wide-bore cannulae failed in 43%** in NAP4.",
+        "UK and Ireland therefore use **scalpel–bougie–tube**; other bodies differ (ANZCA scalpel or needle first, Canada wide bore or open, ASA surgical or percutaneous)."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Misplacement and bleeding**: the **cricothyroid vessels cross the CTM**.",
+        "**Posterior tracheal wall injury**, and **mediastinitis from oesophageal injury**.",
+        "A **CXR checks position and excludes pneumothorax and pneumomediastinum**.",
+        "Late: **subglottic stenosis and voice change**."
+      ]},
+      {"h": "4. Human factors and training", "points": [
+        "**Task fixation and poor communication delay eFONA**.",
+        "The **Vortex approach** has 3 lifelines (tube, SAD, facemask): a best effort at each, then CICO.",
+        "**'Ready, Set, Go'** prompts help prime the team.",
+        "**Regular multidisciplinary practice**, a team debrief and an airway alert afterwards."
+      ]}
+    ],
+    "followup": "Describe the boundaries of the cricothyroid membrane and the structures you could injure if you cut too low."
+  }
+]

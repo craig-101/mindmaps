@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old 80 kg man is on day 4 of ventilation on ICU after major burns complicated by sepsis. Nasogastric feed was started but he has large gastric aspirates and is reaching only a fraction of his target. His team ask how much he actually needs and whether to persist with the enteral route.",
+    "questions": [
+      "Why does this patient need nutritional support, and what happens if he is underfed?",
+      "Why is the enteral route preferred, and what limits it here?",
+      "What options do you have to improve enteral feeding success?",
+      "Outline a typical daily regimen for him and the risks of overfeeding."
+    ],
+    "answer": [
+      {"h": "1. Need for feeding", "points": [
+        "**15–40% of patients are malnourished on admission**, and trauma, burns and sepsis are all **catabolic** states.",
+        "Total energy expenditure is around **25–31 kcal/kg/day early**, rising to **47–59 kcal/kg/day in the second week**, so his requirement will grow.",
+        "Underfeeding causes **poor wound healing**, weakness and immobility, which is critical for a burns patient.",
+        "It also makes **ventilator weaning more difficult** and is associated with more respiratory infection."
+      ]},
+      {"h": "2. Why enteral", "points": [
+        "Enteral feeding **preserves gut mucosal integrity**.",
+        "It **may limit bacterial translocation**, which matters because critical illness causes gut atrophy, poor motility and altered flora, and translocation can lead to sepsis.",
+        "Compared with parenteral feeding it has **better side-effects, outcome and cost**.",
+        "Its main limitations are **gastric stasis and aspiration risk**, which is exactly his problem."
+      ]},
+      {"h": "3. Improving enteral success", "points": [
+        "Use a **feeding protocol and persevere** with enteral feeds rather than abandoning them early.",
+        "**Post-pyloric feeding improves enteral success** by bypassing the poorly emptying stomach.",
+        "A nasojejunal tube can be placed **endoscopically or at laparotomy**; **dual-lumen tubes** allow the stomach to be decompressed while feeding into the jejunum.",
+        "If he still falls short, **enteral and parenteral routes can be combined** to reach the target."
+      ]},
+      {"h": "4. How much?", "points": [
+        "The aim is **'enough'**, but this is hard to measure: indirect calorimetry has limits and urine urea is unreliable when the patient is unstable.",
+        "Typical daily targets: **fluid 25–35 ml/kg**, **nitrogen 0.15–0.2 g/kg** and **energy 25–40 kcal/kg, rarely >35**. For 80 kg that is 12–16 g nitrogen (1 g N = 6.25 g protein, so 75–100 g protein) and, at 25–35 kcal/kg, 2000–2800 kcal.",
+        "Carbohydrate provides **4 kcal/g** and fat **9 kcal/g**; add calcium, magnesium, phosphate, zinc, vitamins and trace elements, adjusting for renal or liver failure and ARDS.",
+        "**Overfeeding** increases CO₂ production, causes acidosis and fatty liver, so do not chase calculated calories at the cost of hyperglycaemia."
+      ]}
+    ],
+    "followup": "Why might overfeeding make it harder to wean him from the ventilator?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old woman is on ICU after a laparotomy for bowel perforation. She has a prolonged ileus and the surgeons say her gut cannot be used for the foreseeable future. You are asked to start parenteral nutrition and consider whether any immune-modulating nutrients would help.",
+    "questions": [
+      "What are the indications for parenteral nutrition, and what are its complications?",
+      "How would you provide venous access for it?",
+      "How does critical illness affect immunity and the gut?",
+      "Which immunonutrients have been studied, and what are their proposed benefits?"
+    ],
+    "answer": [
+      {"h": "1. Parenteral nutrition", "points": [
+        "The **only absolute indication is gut failure**, which applies to her.",
+        "PN has **100% bioavailability**, so delivery is reliable.",
+        "Complications include **line sepsis** and **hyperglycaemia**.",
+        "**Fatty liver** occurs with overfeeding."
+      ]},
+      {"h": "2. Access", "points": [
+        "A **dedicated lumen or line** is preferred, to reduce the risk of line sepsis.",
+        "A **peripheral 20 G cannula** can be used only for **low-osmolar** formulations.",
+        "A **PICC** can be used for weeks and accepts **any formulation**.",
+        "If some gut function returns, **combined enteral plus PN** can be used to reach target."
+      ]},
+      {"h": "3. Critical illness and immunity", "points": [
+        "An **acute phase response** occurs, driven by TNF and IL-6.",
+        "This is followed by a **transient immunosuppression**.",
+        "The gut suffers **atrophy, poor motility and altered flora**.",
+        "**Translocation** of bacteria across the damaged gut can then lead to sepsis."
+      ]},
+      {"h": "4. Immunonutrients", "points": [
+        "**Glutamine** is the enterocyte's fuel and is conditionally essential; **IV glutamine ~0.3 g/kg/day** was associated with lower mortality.",
+        "**Arginine** supports T cells and is a substrate for NO and polyamines; combined with **omega-3 fatty acids and nucleotides** it reduced infections.",
+        "**Omega-3 fatty acids** are anti-inflammatory, **taurine** is an antioxidant, **soluble fibre** protects the mucosa and **probiotics** block pathogen overgrowth.",
+        "Modified feeds **may** enhance immunity and reduce infection, stay and mortality, but this is a 2001 review, so check current ESPEN/NICE guidance."
+      ]}
+    ],
+    "followup": "Why is glutamine described as 'conditionally essential' in critical illness?"
+  }
+]

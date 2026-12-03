@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 36-year-old man has a devastating hypoxic brain injury after an out-of-hospital cardiac arrest and does not meet criteria for death using neurological criteria. The ICU team and family agree that treatment should be withdrawn, and the family supports organ donation. The SNOD tells you the heart, lungs, liver and kidneys may be retrieved.",
+    "questions": [
+      "How would you classify this donation, and why is DCD important in the UK?",
+      "Where should treatment be withdrawn, and why?",
+      "How is death confirmed?",
+      "What is warm ischaemia, and how long can you wait before donation is stood down?"
+    ],
+    "answer": [
+      {"h": "1. Classification and context", "points": [
+        "This is **Maastricht category 3**: arrest after planned withdrawal of treatment, i.e. **controlled** DCD.",
+        "Categories 1 (dead on arrival) and 2 (failed resuscitation) are **uncontrolled**; category 4 is arrest after death on neurological criteria.",
+        "UK deceased donors rose from **959 (2009–10) to 1,600 (2018–19)**, and **most of that growth has come from DCD**, which nearly doubled.",
+        "Organs are scarce: the **median wait is 559 days for a heart and 326 days for lungs**, and 17% die within 2 years on the lung list, so DCD expands cardiothoracic supply."
+      ]},
+      {"h": "2. Withdrawal in the anaesthetic room", "points": [
+        "Withdrawal in the anaesthetic room **shortens warm ischaemia** and is **mandatory for DCD heart** retrieval.",
+        "It **avoids a rushed transfer after death**.",
+        "The **ICU team and SNOD stay with the patient and family**; the room must accommodate the family while minimising impact on theatres.",
+        "Plan who will diagnose death and who will reintubate, and have a plan for **return to ICU** if donation is stood down."
+      ]},
+      {"h": "3. Confirming death", "points": [
+        "Death is confirmed after **5 min of continuous cardiorespiratory arrest**.",
+        "Arrest is shown by an **arterial line, ECG asystole or echo**; **pulse palpation is not adequate**.",
+        "After 5 min, confirm **absent pupillary, corneal and motor responses**.",
+        "Only then can retrieval begin."
+      ]},
+      {"h": "4. Warm ischaemia and stand-down", "points": [
+        "**Functional warm ischaemia** starts when **SBP falls below 50 mmHg**; most damage occurs from **asystole to cold perfusion**.",
+        "The team will wait **2 h (cardiothoracic) or 3 h (abdominal)** for warm ischaemia to begin after withdrawal.",
+        "Tolerated warm ischaemia: **heart, liver and pancreas 30 min; lungs 1 h; kidneys 3 h**.",
+        "The liver is vulnerable (graft loss, ischaemic cholangiopathy), whereas **kidney outcomes are like DBD** and lungs are possibly better."
+      ]}
+    ],
+    "followup": "If he does not die within the stand-down time, how will you manage his return to ICU and the family's expectations?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are the anaesthetist supporting a controlled DCD retrieval of the heart and lungs. Death has just been confirmed in the anaesthetic room, and the retrieval team asks you to reintubate and prepare the lungs while they decide how to retrieve the heart.",
+    "questions": [
+      "What are your airway responsibilities after death?",
+      "How do you recruit the lungs, and why must you avoid IPPV?",
+      "Describe the methods of DCD heart retrieval.",
+      "What is normothermic machine perfusion, and what are its advantages and drawbacks?"
+    ],
+    "answer": [
+      {"h": "1. Airway after death", "points": [
+        "**Reintubate after death** to prevent aspiration into the lungs.",
+        "**Capnography is useless without a circulation**, so it cannot confirm tube placement.",
+        "A **skilled airway doctor should be allocated in advance**.",
+        "Lungs **can be oxygenated without a circulation**, which is why they tolerate DCD."
+      ]},
+      {"h": "2. Lung recruitment", "points": [
+        "**Wait at least 10 min after mechanical asystole.**",
+        "Recruit with the **APL valve at 30 cmH₂O for 30 s**, then **CPAP 5 cmH₂O**.",
+        "**Avoid IPPV**, because of the **risk of restarting the circulation**.",
+        "Gentle recruitment and CPAP keep the lungs inflated and oxygenated for retrieval without positive pressure breaths."
+      ]},
+      {"h": "3. Heart retrieval methods", "points": [
+        "**Direct procurement and machine perfusion (DPP)**: the heart is removed and placed on a perfusion device.",
+        "**Thoracoabdominal normothermic regional perfusion (TA-NRP)**: circulation is restored in situ with the **cerebral circulation isolated**, confirmed with **carotid Doppler**.",
+        "TA-NRP **allows in-situ cardiac assessment**.",
+        "The UK programme began in **2015** in 5 centres: **101 transplants in 5 years**, **20% of adult heart transplants in 2018–19**, and **1-year survival 83.9% vs 82.4% for DBD**."
+      ]},
+      {"h": "4. Normothermic machine perfusion", "points": [
+        "Organs work ex situ: **the heart beats, lungs breathe, the liver makes bile**.",
+        "The **OCS Heart** monitors aortic pressure, coronary flow and lactate.",
+        "It allows **assessment of marginal organs** and **longer, farther transport**.",
+        "It is **costly**: a console costs ~£180,000 vs £55–162 for cold storage."
+      ]}
+    ],
+    "followup": "Why is the cerebral circulation isolated during thoracoabdominal normothermic regional perfusion?"
+  }
+]

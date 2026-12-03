@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 69-year-old ex-smoker with COPD is referred for lobectomy for lung cancer. His preoperative FEV₁ is 55% predicted. The lobe to be resected contains 5 segments, none obstructed, and his remaining lung segments are all unobstructed. He manages only 18 m on a stair climb.",
+    "questions": [
+      "How would you work up a patient for lung resection?",
+      "Calculate his predicted postoperative FEV₁ and interpret it.",
+      "What does his stair climb tell you, and what further test would you request?",
+      "Which CPET variables matter and what do they predict?"
+    ],
+    "answer": [
+      {"h": "1. Lung resection workup", "points": [
+        "Start with a **cardiac risk screen (RCRI)**.",
+        "Then **spirometry and TLCO**, covering lung mechanics and parenchymal function.",
+        "**Low-risk patients proceed**; **moderate to high risk patients have exercise testing** to assess cardiopulmonary reserve.",
+        "An **FEV₁ <60% predicted is associated with more complications**, so his FEV₁ of 55% is already a concern."
+      ]},
+      {"h": "2. Predicted postoperative FEV₁", "points": [
+        "Anatomically there are **19 segments (10 right, 9 left)**.",
+        "**ppo = preop value × (1 − segments resected / total unobstructed segments)** = 55 × (1 − 5/19) = 55 × 14/19 ≈ **40% predicted**.",
+        "This is above the **ppoFEV₁ <30%** level at which risk rises **up to 60%**.",
+        "**Exclude obstructed segments** from the calculation; a **perfusion scan** is used before pneumonectomy, and these methods tend to **underestimate** postoperative function.",
+        "**ppoTLCO predicts long-term survival**, so it should also be calculated."
+      ]},
+      {"h": "3. Stair climb", "points": [
+        "A **stair climb of <22 m** means he should **proceed to CPET**; at 18 m he does.",
+        "Self-reported exercise capacity is **unreliable**, so objective testing is needed.",
+        "CPET gives **peak VO₂, anaerobic threshold and VE/VCO₂**."
+      ]},
+      {"h": "4. CPET interpretation", "points": [
+        "**Peak VO₂ <10 ml/kg/min or <35% predicted** identifies high risk.",
+        "**VO₂max 10–15 is high risk, >20 low risk**.",
+        "A **low anaerobic threshold** predicts **cardiac** complications.",
+        "A **high VE/VCO₂** predicts **pulmonary** complications."
+      ]}
+    ],
+    "followup": "How would your calculation change if two of the segments in his remaining lung were obstructed by tumour?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old woman with asthma is seen in preoperative clinic before elective hernia repair. The surgical team ask whether she needs spirometry before her operation.",
+    "questions": [
+      "What is the role of preoperative PFTs in predicting postoperative pulmonary complications?",
+      "How should PFT results be reported and compared with normal?",
+      "How are asthma and COPD diagnosed using PFTs?",
+      "When else are serial PFTs useful?"
+    ],
+    "answer": [
+      {"h": "1. Role in prediction", "points": [
+        "**PFTs predict postoperative complications poorly**; **NICE does not recommend routine preoperative spirometry**.",
+        "**Recent respiratory infection and low SpO₂ predict complications better**.",
+        "Start clinically: **history, activity and examination**, then bedside RR, cough, SpO₂ and ABG, and objective tests only if needed.",
+        "For her asthma, **symptoms in the last 30 days predict bronchospasm**.",
+        "ASA 3–4 patients with respiratory disease warrant **senior advice**."
+      ]},
+      {"h": "2. Reporting", "points": [
+        "Reference values **vary with sex, age, height and ethnicity**; GLI 2012 used 74,187 healthy non-smokers.",
+        "**% predicted** compares with the reference mean; the **lower limit of normal (LLN) is the 5th percentile**.",
+        "A **z-score** is the number of SDs from the mean, and **z = −1.64 equals the LLN**.",
+        "Use **z-scores rather than fixed cut-offs**: the old rule 'FEV₁ >1 litre is fine' no longer holds. Take the best of three attempts."
+      ]},
+      {"h": "3. Asthma and COPD", "points": [
+        "**Asthma is a clinical diagnosis** supported by **reversibility, PEF variability >20%** and challenge tests (methacholine).",
+        "**COPD**: **post-bronchodilator FEV₁/FVC <70%**; using **below the LLN avoids overdiagnosis in the elderly**.",
+        "**GOLD grades COPD by FEV₁ % predicted**; RV and FRC show hyperinflation.",
+        "**Low TLCO** suggests ILD, fibrosis or emphysema, and unexplained low TLCO needs work-up."
+      ]},
+      {"h": "4. Serial PFTs", "points": [
+        "In **Guillain–Barré syndrome**, serial FVC tracks respiratory muscle weakness.",
+        "**FVC <20 ml/kg or a 30% fall** is an indication to ventilate.",
+        "Beware **effort-dependent tests in neuromuscular weakness**."
+      ]}
+    ],
+    "followup": "What are the NICE criteria for lung volume reduction surgery, and what benefit did NETT show?"
+  }
+]

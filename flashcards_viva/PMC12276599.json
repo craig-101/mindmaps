@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "An 82-year-old woman who lives alone is considering elective major abdominal surgery. In clinic she says she is less worried about dying than about ending up in a care home. The surgeon quotes a 30-day mortality figure as the main risk.",
+    "questions": [
+      "What is a patient-centred outcome?",
+      "Why is mortality alone an inadequate outcome for her?",
+      "What do patients value most after surgery?",
+      "How would you use patient-centred outcomes in shared decision-making?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Patient-centred care** is tailored to the patient's **preferences, needs and values**.",
+        "By the **StEP** definition, an outcome is patient-centred if it reflects a **meaningful impact on recovery**.",
+        "A **patient-reported outcome** is reported directly by the patient; patient-centred outcomes can also come from **clinicians, carers, administrative data or tests like the 6-minute walk**.",
+        "Domains include **life impact** (DAOH30, discharge destination, return to work), **health-related quality of life** (EQ-5D), **function** (WHODAS 2.0), **well-being and satisfaction**."
+      ]},
+      {"h": "2. Limits of mortality", "points": [
+        "Mortality matters and is **easy to communicate**, but it is **binary** and some outcomes are **'worse than death'** to patients.",
+        "**Patients accept more risk of death than of disability**.",
+        "**RESCUE-ICP** reduced deaths but **increased dependent survivors**, showing the trade-off.",
+        "After elective surgery mortality is **rare (0.5–1%)**, so it says little about most patients' recovery."
+      ]},
+      {"h": "3. Patient priorities (P-COMMaS)", "points": [
+        "**Avoiding permanent complications** was most important.",
+        "Next came a **successful operation, not dying and avoiding temporary complications**.",
+        "**Comfort, return to activity and discharge time** mattered less.",
+        "**Priorities vary with context and over time**; for older patients **maintaining independence is often the top priority**."
+      ]},
+      {"h": "4. Shared decision-making", "points": [
+        "**Define the individual's goals first**: ask each patient what a good outcome means to them.",
+        "For her, **discharge destination** and **disability-free survival** are more relevant than mortality alone.",
+        "Clinician grading (e.g. **Clavien–Dindo**) **does not equal patient-rated severity** of complications.",
+        "Patient-centred outcomes also support **value-based healthcare and audit**."
+      ]}
+    ],
+    "followup": "Why are troponin, haemoglobin and opioid dose not patient-centred outcomes? Give an example where improving a surrogate did not help patients."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are designing a trial comparing two anaesthetic techniques for hip fracture surgery and want the primary outcome to be meaningful to patients. A colleague suggests a composite of complications and death at 30 days.",
+    "questions": [
+      "What is the difference between PROMs and PREMs, and between generic and specific PROMs?",
+      "Describe the StEP-recommended patient-centred measures.",
+      "What are the pitfalls of the composite outcome suggested?",
+      "How would you select and report your outcome measures?"
+    ],
+    "answer": [
+      {"h": "1. PROMs", "points": [
+        "**PROMs measure outcomes**, whereas **PREMs measure experience**.",
+        "**Generic PROMs** include EQ-5D, WHODAS and QoR; **specific PROMs** include the Oxford hip score and BREAST-Q.",
+        "Limitations: **> 25% were developed without patients**, they are **subjective** and some are **not validated**.",
+        "**Data collection is costly**, and **digital methods can exclude some groups**."
+      ]},
+      {"h": "2. StEP measures", "points": [
+        "**WHODAS 2.0 (12-item)**: six domains of disability over 30 days; **disability-free survival is WHODAS < 25%**.",
+        "**EQ-5D-5L**: index where **1 = full health and 0 = death**, allowing **QALY** calculation.",
+        "**DAOH30**: days alive and out of hospital, derived from **administrative data**.",
+        "**QoR-15** for comfort."
+      ]},
+      {"h": "3. Composite pitfalls", "points": [
+        "Composites are **driven by the commonest, mildest event**, as in **REGAIN**.",
+        "Therefore **interpret composites by their components**.",
+        "Timing matters: **quality of life and function are best assessed at 12 months**, DAOH at 30 days, and **recovery is a trajectory, not a point**."
+      ]},
+      {"h": "4. Selecting and reporting", "points": [
+        "**Patient-centredness is a spectrum**; balance it against **quality, availability and ease of communication**.",
+        "Use **core outcome sets** (e.g. **COMPAC**).",
+        "Report results against the **minimal clinically important difference**.",
+        "Patient-centred research is supported by bodies such as **PCORI**."
+      ]}
+    ],
+    "followup": "What is DAOH30, and what are its advantages as a trial outcome?"
+  }
+]

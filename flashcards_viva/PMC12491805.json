@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old woman is intubated for elective surgery using a hyperangulated videolaryngoscope. You see the whole glottis easily, but tube passage is difficult and needs a stylet and two attempts. Your trainee asks how to document it, suggesting 'Cormack–Lehane grade 1'.",
+    "questions": [
+      "Why is Cormack–Lehane grading inadequate after videolaryngoscopy?",
+      "What would an ideal VL grading system look like?",
+      "How could you document this intubation instead?",
+      "What should you do for the next anaesthetist?"
+    ],
+    "answer": [
+      {"h": "1. Limits of Cormack–Lehane", "points": [
+        "CL (1984) was a **training aid for obstetric direct laryngoscopy, not a grading tool**, and works for DL's **straight line of sight**.",
+        "The VL camera angle of **50–60°** creates the **'good view, cannot intubate'** problem, exactly as here.",
+        "The grade **varies with device and camera position**, and CL has **poor inter-rater reliability**.",
+        "**Routine VL has decoupled CL grade from ease of intubation**, so 'grade 1' would falsely reassure: **retire CL for VL**."
+      ]},
+      {"h": "2. Ideal system", "points": [
+        "**Intuitive, easy to remember and document**.",
+        "**Accurate, with good inter- and intra-rater reliability**.",
+        "Works for **verbal and written handover and across languages**.",
+        "**Predicts future difficulty**; VL grading should focus on **tube passage more than view**."
+      ]},
+      {"h": "3. Alternative scores", "points": [
+        "**Fremantle score**: View (F/P/N) + Ease (1 easy, 2 modified, 3 unachievable) + Device; here something like 'F2' plus the device name, since the view was full but the technique had to be modified.",
+        "Fremantle was **more accurate and reliable than CL (74% vs 65%)**, though without large trials.",
+        "**VCI** records the **blade type, POGO at intubation and Easy/Difficult/Failed**.",
+        "**VIDIAC** (adults) totals −1 to 5; **≥3 is severe, with an 88% chance of a difficult airway alert**, but it does not record how the tube was placed."
+      ]},
+      {"h": "4. Documentation for the future", "points": [
+        "**Record the device, blade, attempts and adjuncts** used.",
+        "**Flag a high VIDIAC or PeDiAC score** for future anaesthetists.",
+        "**Video recordings** give an objective record of view, attempts and trauma, but external manoeuvres may not be visible and many records cannot store video.",
+        "**Review departmental airway documentation**."
+      ]}
+    ],
+    "followup": "Why is POGO alone unsatisfactory as a grading system, and how does VCI build on it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about videolaryngoscopy and how intubation difficulty in children should be graded.",
+    "questions": [
+      "What are the benefits of videolaryngoscopy in adults and children?",
+      "How do modifications of the Cormack–Lehane grade work?",
+      "How should difficult VL intubation in children be graded?"
+    ],
+    "answer": [
+      {"h": "1. Benefits of VL", "points": [
+        "In adults: **fewer failed intubations, better first-pass success and a better view**.",
+        "In children: the **first-pass benefit is mainly in those <1 year**, with **less airway trauma at all ages**.",
+        "Advantages for **teaching, teamwork, ergonomics and recording**.",
+        "By 2022, **90% of UK out-of-theatre emergency intubations used VL**: it is becoming the standard of care."
+      ]},
+      {"h": "2. CL modifications", "points": [
+        "**Yentis and Lee** split grade 2 into **2a and 2b**.",
+        "**Cook** split grade 3 into **3a and 3b**, grouping views as **Easy, Restricted or Difficult**.",
+        "These still describe the **glottic view**, which suits DL rather than VL."
+      ]},
+      {"h": "3. Children", "points": [
+        "In children the **glottic view is only a minor factor** in difficulty; **impaired view occurs in only 1% of paediatric VL**.",
+        "**PeDiAC** scores 0–8 points; **≥2 indicates difficult VL intubation** and an airway alert should be issued.",
+        "The **Intubation Difficulty Scale** was built for DL and should be **avoided for VL**."
+      ]}
+    ],
+    "followup": "What are the limitations of using video recordings as the record of a difficult intubation?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 54-year-old man with alcohol-related cirrhosis is admitted with fever, tense ascites and confusion. Ascitic fluid has 600 neutrophils/mm³. Over 24 h he develops acute kidney injury and needs noradrenaline to maintain his MAP. The medical team asks whether ICU admission is appropriate given the cause of his liver disease.",
+    "questions": [
+      "Define acute-on-chronic liver failure and grade his illness.",
+      "Explain the pathophysiology and the precipitant in his case.",
+      "How would you support his circulation, kidneys and infection?",
+      "How would you approach the decision about ICU admission and continued support?"
+    ],
+    "answer": [
+      {"h": "1. Definition and grade", "points": [
+        "ACLF (EASL-CLIF/CANONIC) is an **acute deterioration of chronic liver disease with organ failure**.",
+        "Grade 1: kidney failure alone, or one other organ failure with creatinine 134–177 µmol/l or mild encephalopathy; **Grade 2: two organ failures**; Grade 3: three or more.",
+        "With kidney and circulatory failure he has at least **Grade 2 ACLF**.",
+        "**28-day mortality rises from ~20% with one organ failure to ~70% with three or more**, compared with <5% for acute decompensation alone."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "**Gut dysbiosis and translocation** release PAMPs and DAMPs, driving **systemic inflammation**.",
+        "At the same time there is **immunoparesis**: IL-10 and blunted dendritic cells.",
+        "A precipitant triggers a **cytokine storm and hepatocyte necrosis**, leading to organ failure.",
+        "His precipitant is **spontaneous bacterial peritonitis (>250 neutrophils/mm³)**; **infection carries the worst outcome**, often Gram-negatives, with **one-third multidrug-resistant**."
+      ]},
+      {"h": "3. Organ support", "points": [
+        "His circulation is **hyperdynamic with low SVR**, and **cirrhotic cardiomyopathy** affects 40–50%; give **noradrenaline first line for MAP >65 mmHg**, remembering **lactate is unreliable**.",
+        "Give **albumin** for SBP and AKI stage 2–3; for **hepatorenal syndrome** use **albumin 1 g/kg plus terlipressin**, with caution in Grade 3 ACLF because of lung complications.",
+        "**AKI occurs in ~50%**, and **creatinine overestimates renal function**; RRT is mainly a **bridge to transplant**.",
+        "Perform a **full septic screen with a low threshold for antibiotics**; drain tense ascites, and consider **hydrocortisone 50 mg 6-hourly** for refractory shock."
+      ]},
+      {"h": "4. Admission and futility", "points": [
+        "**The cause of liver disease should not affect the admission decision.**",
+        "**Child–Pugh and MELD underestimate mortality**; the **CLIF-C ACLF score** combines organ failure score, age and WCC.",
+        "Give **48 h of full ICU support** then reassess; a score **≥70 and rising is approximately futile if transplant is not an option**.",
+        "ICU survival is now **similar to non-cirrhotic patients**, and **Grade 3 ACLF now qualifies for transplant listing**."
+      ]}
+    ],
+    "followup": "The surgeons suggest an elective umbilical hernia repair once he recovers from this episode. What is your view on surgery in patients with ACLF?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 49-year-old woman with cirrhosis presents with a large haematemesis. She is agitated and drowsy (West Haven grade III encephalopathy). Hb 64 g/l, platelets 38 × 10⁹/l, fibrinogen 1.1 g/l and INR 2.2. She needs urgent variceal endoscopy.",
+    "questions": [
+      "How would you manage her airway for endoscopy?",
+      "How would you correct her coagulopathy?",
+      "How would you manage her encephalopathy?",
+      "What is the prognosis with a variceal bleed as the precipitant, compared with other precipitants?"
+    ],
+    "answer": [
+      {"h": "1. Airway", "points": [
+        "**Intubate for variceal endoscopy** and for **West Haven grade III–IV encephalopathy**; she meets both.",
+        "**Drug clearance is slow**, so expect prolonged effects of anaesthetic drugs.",
+        "Drain **tense ascites or hydrothorax** if they compromise ventilation.",
+        "Consider **hepatopulmonary syndrome and portopulmonary hypertension** as causes of hypoxaemia."
+      ]},
+      {"h": "2. Coagulopathy", "points": [
+        "As she is bleeding, aim for **Hb >70 g/l, platelets >50 × 10⁹/l and fibrinogen >1.5 g/l**; she is below all three.",
+        "Clotting in liver disease is **rebalanced**, so there is also a **thrombosis risk**.",
+        "Use **viscoelastic tests** to guide replacement.",
+        "**Do not transfuse to normalise the INR** in a patient who is not bleeding."
+      ]},
+      {"h": "3. Encephalopathy", "points": [
+        "Get a **CT head** to exclude other causes.",
+        "Give **lactulose** and **avoid benzodiazepines**.",
+        "**ICP management is not needed** in ACLF encephalopathy.",
+        "A **normal ammonia argues against hepatic encephalopathy**."
+      ]},
+      {"h": "4. Prognosis by precipitant", "points": [
+        "Variceal bleeding precipitates 13–28% of ACLF and has the **best prognosis, <20% mortality**.",
+        "**Infection has the worst outcome.**",
+        "Other precipitants are **severe alcohol-related hepatitis** (steroids guided by Glasgow/Lille scores), **surgery or procedures (9%; ERCP ~11%)** and HBV, mainly in Asia.",
+        "In **40% there is no clear trigger**, often occult infection or alcoholic hepatitis."
+      ]}
+    ],
+    "followup": "How would you identify a patient with undiagnosed liver disease before elective surgery, and how would you estimate their surgical risk?"
+  }
+]

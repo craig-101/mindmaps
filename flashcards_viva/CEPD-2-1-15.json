@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old man on a methadone maintenance programme, who also injects diamorphine, needs washout of a forearm abscess with spreading cellulitis. He is febrile with a new murmur. His veins are thrombosed and IV access is proving difficult.",
+    "questions": [
+      "What are the specific risks of IV drug use relevant to his anaesthetic?",
+      "What preoperative checks would you make?",
+      "How will you manage his methadone and opioid tolerance perioperatively?",
+      "He becomes hypotensive after induction. What are the possible causes?",
+      "How will you provide postoperative analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Risks of IV drug use", "points": [
+        "**Blood-borne viruses**: hepatitis C and HIV, so check serology and use universal precautions.",
+        "**Local sepsis**: abscess, cellulitis and necrotising fasciitis.",
+        "A febrile patient with a new murmur raises **endocarditis with septic emboli**.",
+        "**Difficult venous access** is common, and opioids carry the **highest morbidity and mortality** of the abused drug groups."
+      ]},
+      {"h": "2. Preoperative checks", "points": [
+        "**LFTs and clotting**, because hepatitis may impair liver function and coagulation.",
+        "**Blood cultures**, given the risk of endocarditis.",
+        "The history is often **unreliable**, so examine for clues and remember street drugs are **adulterated**.",
+        "Interviewing young patients **privately** may yield a more honest history."
+      ]},
+      {"h": "3. Opioid management", "points": [
+        "**Do not withdraw opioids perioperatively**: give his **usual methadone**, since withdrawal adds sympathetic stress and distress.",
+        "**Tolerance** means he will need more opioid than an opioid-naive patient.",
+        "Coordinate with **addiction services**.",
+        "Beware **rapid detoxification**, which can produce withdrawal storms."
+      ]},
+      {"h": "4. Hypotension", "points": [
+        "**Sepsis** from the abscess or endocarditis.",
+        "**Opioid withdrawal**.",
+        "**Adrenal** insufficiency is a further cause to consider."
+      ]},
+      {"h": "5. Analgesia", "points": [
+        "**Regional anaesthesia** avoids opioids where it is safe to perform.",
+        "**PCA may be misused**, so nurse-given opioid combined with an **NSAID** is an alternative.",
+        "**Watch for postoperative withdrawal** and plan for it; use HDU if major problems are expected."
+      ]}
+    ],
+    "followup": "Why might flumazenil be dangerous in a patient who also uses benzodiazepines?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 24-year-old man is brought in agitated, hot and tachycardic after taking cocaine at a party 2 hours ago. He has a compound tibial fracture. His HR is 140 beats/min, BP 190/110 mmHg and temperature is rising.",
+    "questions": [
+      "What are the cardiovascular and other complications of cocaine?",
+      "Should surgery proceed now, and how would you manage haemodynamics and agitation?",
+      "Which drugs would you avoid and why?",
+      "How do amphetamines and ecstasy differ, and how would you manage hyperthermia?"
+    ],
+    "answer": [
+      {"h": "1. Cocaine complications", "points": [
+        "A **catecholamine surge** causes myocardial ischaemia and **MI**.",
+        "It can also cause **subarachnoid haemorrhage, aortic rupture and hyperthermia**.",
+        "**Smoking crack** can cause pneumothorax.",
+        "**Low cholinesterase** activity is associated with **more toxicity**."
+      ]},
+      {"h": "2. Timing and control", "points": [
+        "**Delay surgery if use was recent**, allowing the sympathetic surge to settle.",
+        "Use **esmolol** to control heart rate and blood pressure.",
+        "Use **benzodiazepines** for agitation and fits.",
+        "Expect a **higher MAC** requirement and use **invasive monitoring**."
+      ]},
+      {"h": "3. Drugs to avoid", "points": [
+        "**Halothane and adrenaline**, as the patient is already prone to catecholamine-driven arrhythmias and ischaemia.",
+        "**Atropine, ephedrine and doxapram**, which would add to the stimulant state.",
+        "**Local anaesthetic without adrenaline** is useful."
+      ]},
+      {"h": "4. Amphetamines, ecstasy and hyperthermia", "points": [
+        "Amphetamines cause **sympathetic stimulation and arrhythmias**; **MDMA** also causes serotonin release.",
+        "Deaths are from **hyperthermia, dehydration and acidosis**.",
+        "Treat hyperthermia by **cooling, dantrolene and ICU** admission.",
+        "On withdrawal, expect **fatigue and depression**."
+      ]}
+    ],
+    "followup": "How do acute and chronic sedative use differ in their effect on anaesthetic requirements?"
+  },
+  {
+    "topic": "Short case",
+    "stem": "A 19-year-old is admitted after taking LSD and requires urgent surgery for an injury sustained while intoxicated. He is anxious and hallucinating.",
+    "questions": [
+      "How would you manage his agitation?",
+      "What pharmacological interactions does LSD have with anaesthetic drugs?",
+      "Which other hallucinogens might you encounter and what are their complications?"
+    ],
+    "answer": [
+      {"h": "1. Agitation", "points": [
+        "Use **benzodiazepines or haloperidol** for agitation.",
+        "LSD typically causes **anxiety followed by hallucinations**.",
+        "Expect an **exaggerated catecholamine response** to stimulation."
+      ]},
+      {"h": "2. Interactions", "points": [
+        "LSD has **anticholinesterase activity**, so the effects of **suxamethonium and ester local anaesthetics** may be prolonged because they depend on cholinesterase for breakdown.",
+        "**Avoid atropine and hyoscine**.",
+        "Most abused drugs **change the MAC** of inhalational agents."
+      ]},
+      {"h": "3. Other hallucinogens", "points": [
+        "**Ketamine and phencyclidine**.",
+        "**Magic mushrooms** can cause seizures and renal failure.",
+        "**Solvents** cause arrhythmias and liver damage."
+      ]}
+    ],
+    "followup": "What are the airway and cardiovascular effects of cannabis relevant to anaesthesia?"
+  }
+]

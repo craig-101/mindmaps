@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old woman with rheumatoid arthritis has taken prednisolone 15 mg daily for 2 years. She had an emergency laparotomy for perforated diverticulitis this afternoon and nobody gave steroid cover. On ICU tonight she has a MAP of 55 mmHg despite adequate fluid and rising noradrenaline, with no obvious bleeding or new sepsis source.",
+    "questions": [
+      "Why is she at risk of adrenal insufficiency?",
+      "What perioperative steroid cover should she have had?",
+      "How would you manage her now?",
+      "How do you compare the potency of the different steroids?"
+    ],
+    "answer": [
+      {"h": "1. HPA suppression", "points": [
+        "The axis runs **CRH → ACTH → cortisol**, and stress normally raises both ACTH and cortisol.",
+        "**Prednisolone ≥5 mg for more than 4 weeks suppresses the axis**, so she cannot mount a stress response to surgery.",
+        "This is why long courses must **never be stopped abruptly**.",
+        "The BNF threshold for perioperative cover is **>10 mg prednisolone in the last 3 months**, which she exceeds."
+      ]},
+      {"h": "2. Perioperative cover", "points": [
+        "For minor surgery, **hydrocortisone 25–50 mg at induction**.",
+        "For **major surgery, cover continues for 48–72 h**.",
+        "Ideally write an **individual perioperative steroid plan** for each patient.",
+        "**Unexplained hypotension: think steroid**, which fits her picture."
+      ]},
+      {"h": "3. Treat as adrenal crisis", "points": [
+        "Adrenal crisis (primary or secondary) is treated with **hydrocortisone 100 mg, then 200 mg/24 h**.",
+        "Her insufficiency is **secondary**, from exogenous steroid suppressing ACTH.",
+        "Watch for adverse effects: **hyperglycaemia, sodium and water retention, infection and delirium**."
+      ]},
+      {"h": "4. Relative potency", "points": [
+        "**Hydrocortisone 100 mg = prednisolone 25 mg**, so her 15 mg prednisolone is equivalent to 60 mg hydrocortisone.",
+        "**Methylprednisolone 20 mg = dexamethasone 3.75 mg**.",
+        "**Dexamethasone and betamethasone have no mineralocorticoid activity**, so use dexamethasone where fluid retention matters.",
+        "**Fludrocortisone** is a strong mineralocorticoid."
+      ]}
+    ],
+    "followup": "How would you manage a patient in myxoedema coma with respect to steroids?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man is ventilated on ICU with community-acquired pneumonia and septic shock. After fluid resuscitation and source treatment his noradrenaline requirement keeps rising. Two days later he is ready for extubation, but he was a difficult, traumatic intubation and the team are worried about post-extubation stridor.",
+    "questions": [
+      "Is there a role for steroids in his septic shock? What is the evidence?",
+      "Should he have steroids for the pneumonia itself?",
+      "How would you reduce his risk of post-extubation stridor?",
+      "What harms of steroids concern you on ICU?"
+    ],
+    "answer": [
+      {"h": "1. Septic shock", "points": [
+        "Give **hydrocortisone 200 mg/24 h only if vasopressors are failing**, as here.",
+        "**ADRENAL showed no mortality benefit, but faster shock reversal**.",
+        "**Taper it off when the pressors stop**.",
+        "Steroids in sepsis should be used **only if pressor-refractory**."
+      ]},
+      {"h": "2. Pneumonia and respiratory disease", "points": [
+        "Steroids are **not routine in CAP or ARDS**.",
+        "In **HIV-associated PJP** they reduce the need for ventilation and death.",
+        "For comparison, asthma: **prednisolone 40–50 mg for ≥5 days**; COPD: **prednisolone 30 mg for 7–14 days**."
+      ]},
+      {"h": "3. Post-extubation stridor", "points": [
+        "Give **methylprednisolone 40 mg**.",
+        "It must be given **at least 4 h before extubation** to work."
+      ]},
+      {"h": "4. Harms", "points": [
+        "**Hyperglycaemia, sodium and water retention, immunosuppression and infection, and delirium**.",
+        "A link with **ICU-acquired weakness**.",
+        "Evidence is often **equivocal**, so balance benefit and risk for each patient; trials are ongoing.",
+        "In cardiac surgery steroids show **no benefit (DECS, SIRS trials)**."
+      ]}
+    ],
+    "followup": "What steroid and dose would you give in anaphylaxis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about steroids in neurological critical care. On your ICU today are a 24-year-old with pneumococcal meningitis, a 40-year-old with a severe traumatic brain injury, a 55-year-old with a brain tumour causing oedema, and a brainstem-dead organ donor.",
+    "questions": [
+      "How would you use steroids in bacterial meningitis, and why?",
+      "Should the patient with TBI receive steroids?",
+      "What about the tumour patient, and which other neurological conditions do or do not benefit?",
+      "Is there a role for steroids in the organ donor?"
+    ],
+    "answer": [
+      {"h": "1. Meningitis", "points": [
+        "**Dexamethasone 10 mg QDS**, started **with or before antibiotics**.",
+        "Continue for **4 days if pneumococcal**.",
+        "It results in **less deafness and fewer neurological sequelae**."
+      ]},
+      {"h": "2. Traumatic brain injury", "points": [
+        "**No**: the **CRASH trial showed harm** from steroids in TBI.",
+        "Avoid steroids in head injury."
+      ]},
+      {"h": "3. Other neurological conditions", "points": [
+        "Tumour oedema: **dexamethasone 16 mg/day**; brain abscess vasogenic oedema and immune disease or rejection may also benefit (seek specialist advice).",
+        "**Spinal cord injury: NICE says no**.",
+        "**Guillain–Barré syndrome** and **intracerebral haemorrhage**: no benefit."
+      ]},
+      {"h": "4. Organ donor", "points": [
+        "**Methylprednisolone 15 mg/kg, maximum 1 g**.",
+        "As always, weigh this against adverse effects such as **hyperglycaemia**."
+      ]}
+    ],
+    "followup": "What hydrocortisone dose would you give for adrenal crisis, and how does it compare with the dose for septic shock?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old man is listed for laparoscopic cholecystectomy. At pre-assessment he mentions an episode of syncope last year, and his ECG shows coved ST elevation of 3 mm in V1 and V2 with T-wave inversion. He has no implantable device and no known structural heart disease.",
+    "questions": [
+      "What is the likely diagnosis and how is it confirmed?",
+      "What is the underlying mechanism?",
+      "How would you assess his risk of a malignant arrhythmia?",
+      "What would you discuss with cardiology before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is a **type 1 Brugada ECG**: **coved ST elevation ≥2 mm in V1/V2 with T-wave inversion**, either spontaneous or after **ajmaline** provocation.",
+        "**Types 2 and 3 are not diagnostic**.",
+        "Recording **high precordial leads in the 2nd intercostal space**, serial ECGs or ambulatory monitoring can help.",
+        "**Exclude phenocopies** such as PE, MI and ARVC.",
+        "Males are **8–10 times more affected** and diagnosis is usually in the **4th decade**, fitting this patient."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "Brugada syndrome is a **cardiac ion channelopathy** causing VF and sudden death; **SCN5A loss-of-function** mutations are found in up to 30%, and **no mutation is found in up to 80%**.",
+        "The **repolarisation theory** proposes **phase 2 re-entry in the RVOT**.",
+        "The **depolarisation theory** proposes **conduction delay in the RVOT**.",
+        "It accounts for **up to 40% of sudden cardiac death with a structurally normal heart**."
+      ]},
+      {"h": "3. Risk stratification", "points": [
+        "High-risk features: **spontaneous type 1 ECG, male sex, syncope, previous VT/VF** and a **fragmented or prolonged QRS**.",
+        "He has a spontaneous type 1 ECG, is male and has had syncope, so he is at increased risk.",
+        "Event rates are about **0.5% per year when asymptomatic** and **7.7% per year after aborted sudden cardiac death**."
+      ]},
+      {"h": "4. Cardiology input", "points": [
+        "An **ICD is the only proven prevention** of sudden death and is indicated after cardiac arrest or sustained VT/VF.",
+        "**Quinidine** (blocks Ito) and **RVOT epicardial ablation** for electrical storms are other options.",
+        "Agree a plan for perioperative **monitoring and rhythm management**."
+      ]}
+    ],
+    "followup": "Why might an intravenous lidocaine infusion be hazardous in a patient whose Brugada syndrome has not yet been diagnosed?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman with Brugada syndrome and an ICD is having an elective laparoscopic hysterectomy. Her potassium is 3.3 mmol/l. She has a mild fever on the morning of surgery.",
+    "questions": [
+      "What triggers arrhythmias in Brugada syndrome?",
+      "How would you prepare her for surgery?",
+      "Which anaesthetic drugs are safe, and which should be avoided?",
+      "Intraoperatively she develops recurrent VF. How do you manage it?"
+    ],
+    "answer": [
+      {"h": "1. Triggers", "points": [
+        "**Sleep and high vagal tone**, **fever**, **drugs and alcohol**, and **potassium and calcium disturbance**.",
+        "Her **low potassium and fever** are both relevant triggers.",
+        "**Pneumoperitoneum** and neck surgery can provoke **vagal events**, so laparoscopy is a risk."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Correct K⁺, Ca²⁺ and Mg²⁺** before surgery.",
+        "**Keep her normothermic and treat fever**.",
+        "**Deactivate the ICD** and apply **external defibrillator pads**.",
+        "Check against the list of drugs to avoid (**brugadadrugs.org**)."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "A **propofol bolus is acceptable**, but **avoid propofol infusion**.",
+        "**Volatiles, opioids and neuromuscular blockers are safe**; for high-risk patients a **midazolam, volatile and opioid** technique is suggested.",
+        "Local anaesthetics: use the **minimal dose; lidocaine is preferred**. Avoid **cocaine and clonidine**.",
+        "Avoid **class 1A/1C antiarrhythmics, lithium, tricyclics, amiodarone and β-blockers**.",
+        "Give **neostigmine slowly** while watching the ECG."
+      ]},
+      {"h": "4. Electrical storm", "points": [
+        "**Defibrillate VF**.",
+        "**Isoprenaline is the drug of choice**: about **0.003 µg/kg/min**, aiming to **raise heart rate by 20%**.",
+        "**Avoid amiodarone** and **cool any fever**.",
+        "Postoperatively, **monitor the ECG for ≥36 h**."
+      ]}
+    ],
+    "followup": "Why is a vagally mediated event during pneumoperitoneum particularly dangerous in this patient?"
+  }
+]

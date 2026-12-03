@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with a BMI of 37 kg/m², a full beard, obstructive sleep apnoea and no teeth is listed for elective inguinal hernia repair under general anaesthesia. He snores loudly and has limited jaw protrusion.",
+    "questions": [
+      "Do you predict difficult facemask ventilation, and why does it matter?",
+      "How will you position him and choose your grip?",
+      "After induction there is a large leak around the mask. How will you fix it?",
+      "Despite a good seal the bag is inflated but there is no chest movement and no capnograph trace. What will you do?"
+    ],
+    "answer": [
+      {"h": "1. Prediction", "points": [
+        "Difficult mask ventilation occurs in **~1–1.5%** and impossible in **~0.05%**.",
+        "He meets **Langeron** predictors: edentulous, **age >55, BMI >26, beard and snoring**; Kheterpal adds **limited jaw protrusion**; OSA, male sex and beard predict impossible mask ventilation.",
+        "**Difficult mask ventilation predicts difficult intubation**; the combination occurs in about **1 in 250**.",
+        "Facemask ventilation is both the **primary and the rescue oxygenation technique**, so failure causes serious harm."
+      ]},
+      {"h": "2. Positioning and grip", "points": [
+        "Position with the **external auditory meatus level with the sternum**, which matters in obesity, with **head lift and head tilt**.",
+        "The operator should **lean back using body weight, not arm strength**, and **bring the face to the mask rather than pushing the mask down**.",
+        "A **two-handed grip gives a better seal and patency** than the one-handed C–E grip.",
+        "The **thenar eminence 'vice' grip** suits novices; use a two-handed thenar grip early when it is difficult."
+      ]},
+      {"h": "3. Fixing a leak", "points": [
+        "Use a **two-handed or four-handed technique**.",
+        "**Change mask size or shape**, and remove any NG tube.",
+        "**Beard**: cover with film, gel or saline gauze, or shave.",
+        "**Edentulous**: **leave dentures in**, pack the cheeks or use a lower-lip mask position."
+      ]},
+      {"h": "4. Obstruction", "points": [
+        "An **inflated bag with no ventilation means a patency problem**, and **no capnograph trace means no ventilation**.",
+        "**Deepen anaesthesia and apply CPAP**; use **jaw thrust** and consider head rotation 45°.",
+        "Insert an **OPA (sized incisors to angle of mandible)** or an **NPA (size 7 for a man)**.",
+        "Exclude **laryngospasm, bronchospasm and equipment blockage**.",
+        "**Give a neuromuscular blocking drug**: it eases mask ventilation and intubation, and spontaneous recovery is unreliable before hypoxaemia."
+      ]}
+    ],
+    "followup": "Why should inflation pressures be kept below 20 cmH₂O during facemask ventilation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about the equipment and grading of facemask ventilation in a structured oral exam.",
+    "questions": [
+      "What are the categories of causes of difficult facemask ventilation?",
+      "Compare a self-inflating bag with a collapsible reservoir bag.",
+      "How can facemask ventilation be graded?",
+      "What complications can occur?"
+    ],
+    "answer": [
+      {"h": "1. Causes", "points": [
+        "**Seal**: edentulous, facial hair, NG tube, facial deformity.",
+        "**Upper airway**: laryngospasm, OSA, tumour, oedema.",
+        "**Lower airway and compliance**: bronchospasm, obesity, pregnancy.",
+        "**Technique**: cricoid pressure, light anaesthesia, opioid-induced rigidity."
+      ]},
+      {"h": "2. Bags and masks", "points": [
+        "A **self-inflating bag needs no gas supply** but gives **no tactile feedback**.",
+        "A **collapsible bag deflates with a leak**, giving useful feedback.",
+        "**Clear single-use masks** let you see vomit and blood.",
+        "Use **capnography to judge efficacy**."
+      ]},
+      {"h": "3. Grading", "points": [
+        "The **Concord scale (Lim and Nielsen)** runs from **A (capnograph plateau) to D (no ETCO₂)**.",
+        "**Han** grades 0–4; **Warters** scores up to 15 points.",
+        "Impossible mask ventilation is **no chest movement and no ETCO₂ trace**.",
+        "**Document the grade and what helped**, for next time."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Gastric insufflation above 20 cmH₂O** risks aspiration.",
+        "Dental, eye, tongue, nerve and pressure injuries.",
+        "Complications are rare; **failed oxygenation causes the serious harm**."
+      ]}
+    ],
+    "followup": "Which airway manoeuvre is safest with a cervical spine injury, and how is it performed?"
+  }
+]

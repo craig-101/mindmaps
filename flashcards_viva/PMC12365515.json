@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man with pneumonia and septic shock on the ICU needs intubation. He is on noradrenaline, HR 120 beats/min, systolic BP 95 mmHg, and SpO₂ 88% on high-flow nasal oxygen. He is obese with copious secretions.",
+    "questions": [
+      "What makes this a 'physiologically difficult airway', and what complications are likely?",
+      "How would you optimise his haemodynamics before induction?",
+      "How would you optimise oxygenation?",
+      "Which drugs and laryngoscopy technique would you choose?"
+    ],
+    "answer": [
+      {"h": "1. Physiologically difficult airway", "points": [
+        "Adverse events occur in about **45%** of critically ill intubations.",
+        "**Cardiovascular collapse in up to 43%**, severe hypoxaemia (<80%) in 9.3%, cardiac arrest in about 3% and oesophageal intubation in about 6%.",
+        "**Loss of sympathetic drive plus positive-pressure ventilation reduces venous return**, precipitating collapse.",
+        "**Reduced FRC shortens safe apnoea time**, so he will desaturate quickly."
+      ]},
+      {"h": "2. Haemodynamics", "points": [
+        "Perform a **focused haemodynamic assessment** before induction; consider the shock index.",
+        "PrePARE I/II showed a **routine 500 ml fluid bolus did not help**.",
+        "Use an **early or pre-emptive vasopressor**, with vasopressors ready before induction.",
+        "**Reduce induction doses**."
+      ]},
+      {"h": "3. Oxygenation", "points": [
+        "He is hypoxaemic, so use **NIV for preoxygenation** (PREOXI).",
+        "Use **HFNO for apnoeic oxygenation**, or combine HFNO with NIV (OPTINIV).",
+        "Give **gentle bag-mask ventilation at 15–17 cmH₂O** between induction and intubation.",
+        "Position **head-up**."
+      ]},
+      {"h": "4. Drugs and laryngoscopy", "points": [
+        "**Propofol** (used in 41.5% globally) is linked to collapse and arrest, so **ketamine or etomidate** is preferred; etomidate carries an adrenal suppression concern (EvK trial).",
+        "Give **rocuronium or succinylcholine at full dose**; cricoid pressure is contested.",
+        "Use **videolaryngoscopy for all** critically ill intubations: DEVICE showed **14% higher first-pass success**.",
+        "Hyperangulated blades need a stylet, and **blood or secretions still impair the view**, so keep fibreoptic skills."
+      ]}
+    ],
+    "followup": "How would you confirm tracheal placement if he arrests during intubation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to design the emergency airway process for a new critical care unit after a recent case of unrecognised oesophageal intubation.",
+    "questions": [
+      "How should tracheal intubation be confirmed?",
+      "What human factors contribute to airway incidents outside theatre?",
+      "What team strategies would you implement?",
+      "What is the role of supraglottic airways and fibreoptic skills?"
+    ],
+    "answer": [
+      {"h": "1. Confirmation", "points": [
+        "**Waveform capnography is mandatory**.",
+        "**'No trace = wrong place'**.",
+        "This applies **even in cardiac arrest**.",
+        "Oesophageal intubation occurs in about 6% of critically ill intubations, so confirmation cannot be assumed."
+      ]},
+      {"h": "2. Human factors", "points": [
+        "Poor **ergonomics**, noise and high **cognitive load**.",
+        "Unclear roles and communication failures.",
+        "A lack of a shared mental model."
+      ]},
+      {"h": "3. Team strategies", "points": [
+        "Use **checklists** to create a **shared mental model**.",
+        "**Clear roles and closed-loop communication**.",
+        "Regular **simulation training**.",
+        "A shared **Plan A → D failed-airway strategy**."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "Supraglottic airways have a **limited role** in critically ill patients.",
+        "**Fibreoptic skills** should be maintained, as blood and secretions can defeat videolaryngoscopy.",
+        "Videolaryngoscopy for all; meta-analysis shows fewer failed intubations."
+      ]}
+    ],
+    "followup": "What did the PrePARE trials show about fluid loading before induction, and what would you do instead?"
+  }
+]

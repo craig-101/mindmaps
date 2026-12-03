@@ -1,0 +1,79 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman presents to the emergency department with community-acquired pneumonia. Her MAP is 58 mmHg after initial fluid, lactate is raised and she is on noradrenaline 0.3 µg/kg/min after 4 hours. Antibiotics have not yet been given because of a delay obtaining cultures.",
+    "questions": [
+      "What is the urgency of antibiotics, and what cover would you choose?",
+      "What MAP target and fluid strategy would you use?",
+      "How would you approach her rising vasopressor requirement?",
+      "Should she receive corticosteroids?"
+    ],
+    "answer": [
+      {"h": "1. Antimicrobials", "points": [
+        "Give antibiotics **within 1 h if in shock** (within 3 h for sepsis without shock): **every hour of delay increases progression to shock by 4%**.",
+        "Add **MRSA or double Gram-negative cover only if MDR risk is high**.",
+        "Continuous versus bolus β-lactam infusion: **MERCY and BLING-III were neutral**, with a trend to benefit.",
+        "**De-escalate daily** and use **procalcitonin to guide stopping**."
+      ]},
+      {"h": "2. MAP and fluids", "points": [
+        "SSC target is **MAP 65 mmHg**; higher targets increase AF with no survival gain. A meta-analysis found **45–70 mmHg lowered ICU mortality** versus 65–100, but permissive hypotension remains controversial.",
+        "SSC recommends **≥30 ml/kg in 3 h**, though **restrictive versus standard fluids show no outcome difference**.",
+        "**POCUS (IVC) guidance** reduces fluid overload, dialysis and ventilation.",
+        "Use **balanced crystalloids**, **avoid starches and gelatins**, and consider **albumin for large volumes**."
+      ]},
+      {"h": "3. Vasopressors", "points": [
+        "**Noradrenaline is first line**; avoid terlipressin.",
+        "**Vasopressin with noradrenaline reduces AF**, and **early vasopressin (noradrenaline <0.25)** is linked with lower mortality: consider it rather than escalating noradrenaline.",
+        "**Angiotensin II** benefits those with **APACHE >30, on RRT or with high renin**.",
+        "**Methylene blue raises MAP and may reduce mortality**; hydroxocobalamin has similar effects."
+      ]},
+      {"h": "4. Corticosteroids", "points": [
+        "SSC: **hydrocortisone 200 mg/day if noradrenaline >0.25 for ≥4 h**, which she now meets (0.3 µg/kg/min for 4 h).",
+        "**Hydrocortisone plus fludrocortisone reduces mortality** (APROCCHSS and meta-analysis); **hydrocortisone alone shows no survival benefit**.",
+        "Benefit is **strongest in CAP and ARDS**, relevant to her pneumonia."
+      ]}
+    ],
+    "followup": "What is known about the long-term outcome of ICU survivors of sepsis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "On day 2 the same patient remains in septic shock. Echo shows an LVEF of 25% with a low cardiac output; she is in fast AF. Her creatinine has doubled but she has no other indication for RRT. A colleague suggests starting a beta-blocker, early RRT and a blood purification device.",
+    "questions": [
+      "How would you manage her septic cardiomyopathy?",
+      "What is the evidence for beta-blockers in septic shock, and are they appropriate for her?",
+      "Would you start renal replacement therapy now?",
+      "What is the evidence for blood purification?",
+      "How would you manage her ventilation and oxygenation if she deteriorates?"
+    ],
+    "answer": [
+      {"h": "1. Septic cardiomyopathy", "points": [
+        "Septic cardiomyopathy affects **up to 50%**, with **mortality up to 70%**.",
+        "SSC: **dobutamine with noradrenaline, or adrenaline alone**.",
+        "**Levosimendan (LeoPARDS): no benefit and more SVT.**",
+        "**VA-ECMO only with severe myocardial dysfunction (LVEF <20–35%)**."
+      ]},
+      {"h": "2. Beta-blockers", "points": [
+        "A meta-analysis found **esmolol or landiolol after resuscitation reduced 28-day mortality**.",
+        "However, **STRESS-L was stopped for harm**, and **Landi-SEP was neutral** (benefit only with AF or LVEF >65%).",
+        "**Assess cardiac output before beta-blockade**: with an LVEF of 25% and low output, she is not a candidate despite her AF."
+      ]},
+      {"h": "3. RRT", "points": [
+        "SSC: **no RRT without a conventional indication**.",
+        "**Early RRT (<12 h) is harmful if AKI is defined by creatinine alone**, as here.",
+        "**Intermittent haemodialysis may beat CRRT in less severe illness** (SOFA 3–10)."
+      ]},
+      {"h": "4. Blood purification", "points": [
+        "**Polymyxin B: not recommended.**",
+        "**Plasma exchange and HA330: weak signals** only.",
+        "**Efferon LPS: faster shock resolution.**",
+        "**CytoSorb: no mortality benefit.**"
+      ]},
+      {"h": "5. Ventilation and oxygen", "points": [
+        "Use **lung protection and proning in ARDS**.",
+        "If not intubated, prefer **HFNO over NIV**.",
+        "**Restrictive FiO₂ may harm in septic shock** (PROXI post hoc)."
+      ]}
+    ],
+    "followup": "What emerging or adjunctive therapies have shown possible mortality benefit in small trials?"
+  }
+]

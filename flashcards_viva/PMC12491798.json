@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old man with a Fontan circulation for a single ventricle presents to your district general hospital with acute appendicitis needing laparoscopic appendicectomy. His baseline SpO₂ is 92%. He takes warfarin and has had previous arrhythmias.",
+    "questions": [
+      "How would you classify his congenital heart disease and what does that mean for where he is treated?",
+      "Explain the physiology of the Fontan circulation.",
+      "What are your anaesthetic goals and how would you achieve them?",
+      "How would you manage him after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Classification and pathway", "points": [
+        "AHA/ACC classification combines **anatomy (I simple, II moderate, III complex)** with **physiology (A–D, mapping to NYHA I–IV)**.",
+        "A **single ventricle/Fontan is anatomical class III (complex)**.",
+        "Any patient **≥ II and/or ≥ B should be discussed early with a specialist ACHD centre**; a **failing Fontan** is very high risk.",
+        "**Transfer if safe**; otherwise obtain specialist advice, specialist deployment or telemedicine. **Get old records and the latest echo**."
+      ]},
+      {"h": "2. Fontan physiology", "points": [
+        "**Passive pulmonary blood flow drives cardiac output**.",
+        "Keep the **Fontan pressure at 10–15 mmHg** and **SpO₂ at baseline (90–95%)**.",
+        "Avoid **hypoxia, hypercapnia, acidosis, high PEEP and tachycardia**, all of which impair this passive flow.",
+        "**Spontaneous ventilation helps Fontan flow**, and there is a **high thrombosis risk**."
+      ]},
+      {"h": "3. Anaesthetic plan", "points": [
+        "**Slow, titrated induction**; **arterial line before induction**.",
+        "**Keep AV synchrony**; apply **defibrillator pads** given his arrhythmia history.",
+        "For laparoscopy, use **low insufflation pressures**.",
+        "Have an **anticoagulation plan** for his warfarin, and **de-air all lines**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**HDU/ICU for ≥ 48 h** because he is class ≥ II.",
+        "**Early extubation** for the Fontan if gases and pain allow.",
+        "**Good analgesia**; regional techniques help opioid-tolerant patients but weigh hypotension and anticoagulation.",
+        "Remember his **high thrombosis risk** alongside the bleeding risk from anticoagulation."
+      ]}
+    ],
+    "followup": "Why is central venous cannulation particularly hazardous in a patient with a Glenn shunt?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 35-year-old woman with Eisenmenger syndrome from an unrepaired VSD needs urgent surgery for a fractured ankle. She is cyanosed at rest with SpO₂ 84% and polycythaemia.",
+    "questions": [
+      "What are the systemic issues in adults with congenital heart disease?",
+      "How would you investigate pulmonary hypertension and shunting?",
+      "What are your haemodynamic goals for her?",
+      "Contrast this with the goals in a patient with a left-to-right shunt or an obstructive lesion."
+    ],
+    "answer": [
+      {"h": "1. Systemic issues", "points": [
+        "**Restrictive lung disease** and **subglottic stenosis**.",
+        "**Renal dysfunction in 30–50%**.",
+        "**Thrombosis and bleeding**, **paradoxical embolism** and **polycythaemia**.",
+        "**Pacemaker/ICD dependence**, common arrhythmias, need for **endocarditis prophylaxis**, and **anxiety in up to 60%**."
+      ]},
+      {"h": "2. Investigations", "points": [
+        "**BNP** (raised = worse outcome), ECG and CXR.",
+        "Echo suggests PH with **TR velocity > 3 m/s** or **PA acceleration time < 105 ms**.",
+        "Right heart catheter: **mPAP ≥ 20 mmHg** defines PH; **Qp:Qs > 1.5** indicates a significant left-to-right shunt.",
+        "**CT/MRI** for complex repairs."
+      ]},
+      {"h": "3. Eisenmenger goals", "points": [
+        "Eisenmenger is **physiological stage D and very high risk**, so **discuss with the specialist ACHD centre**.",
+        "**Treat a fall in SVR fast**, with a **pre-emptive vasopressor** at induction.",
+        "**Avoid rises in PVR**.",
+        "Use **air filters** on lines, as **paradoxical embolism** is a risk with shunts."
+      ]},
+      {"h": "4. Other lesions", "points": [
+        "**Left-to-right shunt**: **avoid hyperoxia and hypocapnia**, which lower PVR, and be careful with **raising SVR**.",
+        "**Obstructive lesions**: keep a **low-normal heart rate** and **maintain SVR**.",
+        "Know **which ventricle is systemic**, e.g. a **systemic RV after atrial switch (Mustard/Senning)**."
+      ]}
+    ],
+    "followup": "What long-term problems should you look for in an adult with repaired tetralogy of Fallot?"
+  }
+]

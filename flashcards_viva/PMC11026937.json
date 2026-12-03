@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman with exertional breathlessness and ankle swelling is listed for elective total knee replacement. She has a BMI of 33, hypertension treated with two drugs, paroxysmal AF and type 2 diabetes. Echo shows LVEF 60%, average E/e′ 12 and an estimated RVSP of 30 mmHg.",
+    "questions": [
+      "What is HFpEF and how is it diagnosed?",
+      "Calculate her H2FPEF score and interpret it.",
+      "Describe the current understanding of its pathophysiology.",
+      "How is HFpEF treated?"
+    ],
+    "answer": [
+      {"h": "1. Definition and diagnosis", "points": [
+        "Heart failure with preserved ejection fraction makes up **50% of the > 60 million people with heart failure** worldwide, and **1-year mortality is 20–29%**.",
+        "ESC diagnosis requires **symptoms and signs of HF**, **LVEF ≥ 50%** and evidence of **raised filling pressures, diastolic dysfunction or increased LA volume**.",
+        "**BNP/NT-proBNP** is raised but is **falsely low in about 20%, especially with obesity**.",
+        "**Exclude mimics**: HCM, amyloid, constriction, pulmonary hypertension and coronary disease."
+      ]},
+      {"h": "2. H2FPEF score", "points": [
+        "**Heavy (BMI > 30) = 2**; **Hypertensive on ≥ 2 drugs = 1**; **AF = 3**; **Elderly > 60 = 1**; **Filling E/e′ > 9 = 1**.",
+        "Her RVSP of 30 mmHg does not exceed 35 mmHg, so **PH scores 0**.",
+        "Total = 2 + 1 + 3 + 1 + 1 = **8**.",
+        "A score of **6–9 rules in HFpEF** (0–1 rules it out), so HFpEF is very likely."
+      ]},
+      {"h": "3. Pathophysiology", "points": [
+        "The **old model** was hypertension → LVH → diastolic dysfunction.",
+        "The **new model** is **comorbidity-driven systemic inflammation** causing **microvascular endothelial dysfunction** with **reduced NO signalling**.",
+        "This leads to **myocardial stiffness and fibrosis**.",
+        "Note that **diastolic dysfunction also occurs with normal ageing**."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "**SGLT2 inhibitors are first line**: empagliflozin or dapagliflozin 10 mg **reduce HF hospitalisation and cardiovascular death**; avoid in type 1 diabetes, previous DKA or eGFR < 20.",
+        "**Loop diuretics** for congestion; an **MRA, ARNI or ARB** if EF is in the lower range; **GLP-1 agonists** for obesity.",
+        "Treat comorbidities: **hypertension, AF (rate or rhythm), diabetes, CKD and anaemia**.",
+        "**Exercise training, cardiac rehabilitation and weight loss**."
+      ]}
+    ],
+    "followup": "Which echocardiographic criteria indicate diastolic dysfunction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with HFpEF on dapagliflozin, ramipril and furosemide is listed for laparoscopic colectomy under general anaesthesia with a spinal. He is in sinus rhythm. On the second postoperative day he is nauseated and tachypnoeic with a glucose of 8 mmol/l.",
+    "questions": [
+      "How would you prepare him for surgery?",
+      "What are your haemodynamic goals during anaesthesia, and why?",
+      "What are the danger points perioperatively?",
+      "What is the likely cause of his postoperative deterioration, and how would you confirm it?"
+    ],
+    "answer": [
+      {"h": "1. Preparation", "points": [
+        "Complication rates are high (**cardiopulmonary ~41%**), so **assess functional capacity** and obtain **cardiology input and optimisation**.",
+        "**Screen for OSA and iron deficiency**.",
+        "**Stop the SGLT2 inhibitor 2–3 days before surgery** because of the risk of **euglycaemic DKA**."
+      ]},
+      {"h": "2. Haemodynamic goals", "points": [
+        "**Avoid tachycardia**, which **shortens diastolic filling** of the stiff ventricle.",
+        "**Maintain sinus rhythm**: **AF loses the atrial kick**.",
+        "**'Teaspoon physiology'**: the volume window is narrow, so both under- and over-filling are poorly tolerated.",
+        "**Avoid hypotension**, and **maintain afterload and coronary perfusion**; ACE inhibitors, ARBs and diuretics are **vasodilating and worsen instability**. **Volatiles appear not to worsen diastolic function**."
+      ]},
+      {"h": "3. Danger points", "points": [
+        "**Induction, bleeding, sepsis and extubation**.",
+        "At **emergence, the sympathetic surge** can precipitate **pulmonary oedema and AF**.",
+        "**Fluid shifts occur as the neuraxial block resolves**, which matters with the spinal."
+      ]},
+      {"h": "4. Postoperative deterioration", "points": [
+        "On an SGLT2 inhibitor, consider **euglycaemic DKA** even with a near-normal glucose.",
+        "**Check ketones** postoperatively.",
+        "Maintain **careful fluid balance** and **restart heart failure medication** appropriately."
+      ]}
+    ],
+    "followup": "Why is the prevalence of HFpEF rising, and which risk factors predispose to it?"
+  }
+]

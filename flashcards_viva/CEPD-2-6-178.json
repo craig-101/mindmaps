@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man is listed for elective open abdominal aortic aneurysm repair. He has ischaemic heart disease, insulin-treated diabetes and a creatinine of 190 µmol/l. He cannot climb a flight of stairs without stopping.",
+    "questions": [
+      "How would you quantify his perioperative cardiac risk?",
+      "What does his exercise tolerance tell you?",
+      "Why might he benefit from goal-directed optimisation, and what is the physiological rationale?",
+      "How would you organise his perioperative care?"
+    ],
+    "answer": [
+      {"h": "1. Revised cardiac risk index", "points": [
+        "RCRI factors are high-risk surgery, IHD, heart failure, cerebrovascular disease, insulin-treated diabetes and **creatinine >177 µmol/l**.",
+        "He has **four**: aortic (high-risk) surgery, IHD, insulin-treated diabetes and creatinine 190 µmol/l.",
+        "**≥3 factors carries about a 10% risk**, so he is clearly high risk.",
+        "Also check for ACC/AHA major predictors: unstable coronary syndromes, decompensated heart failure, significant arrhythmias and severe valve disease."
+      ]},
+      {"h": "2. Functional capacity", "points": [
+        "**1 MET = 3.5 ml O₂/kg/min**, and 4 METs corresponds to climbing one flight of stairs.",
+        "**≥4 METs indicates low cardiac risk**; he cannot manage 4 METs, so he is at higher risk.",
+        "ASA ≥3 is present in 84% of perioperative deaths.",
+        "Age alone is not predictive, but those over 70 account for 71% of deaths from 25% of operations."
+      ]},
+      {"h": "3. Oxygen debt and goal-directed therapy", "points": [
+        "**Survivors repay their oxygen debt quickly**; patients developing MODS run a bigger, slower debt, and in non-survivors it worsens.",
+        "**Inability to raise cardiac output predicts death**.",
+        "About 20 RCTs of goal-directed therapy, most showing reduced mortality, with **best results if started early or preoperatively**, not in established critical illness.",
+        "Shoemaker targets: **CI ≥4.5 l/min/m², DO₂I ≥600 ml/min/m², VO₂I ≥170 ml/min/m²**, using a PA catheter or less invasive monitors."
+      ]},
+      {"h": "4. Organisation", "points": [
+        "**Plan a critical care bed before surgery**; anaesthetist, surgeon and critical care must liaise.",
+        "Admit to **HDU the day before** surgery.",
+        "Give **fluid to optimise stroke volume first**, then dopexamine or dobutamine; aggressive dobutamine is harmful.",
+        "**Failure to respond predicts a poor outcome**, which is itself useful prognostic information."
+      ]}
+    ],
+    "followup": "What is POSSUM, and why is it unsuitable for predicting an individual patient's risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to discuss the evidence base for pharmacological risk reduction described in a 2002 review of the high-risk surgical patient. A 70-year-old woman with IHD on atenolol, and poorly controlled diabetes, is listed for vascular surgery.",
+    "questions": [
+      "What evidence did the 2002 review cite for perioperative β-blockade?",
+      "What should happen to her existing atenolol?",
+      "What was the evidence for intensive glucose control?",
+      "How has practice since changed?"
+    ],
+    "answer": [
+      {"h": "1. β-blockade evidence (2002)", "points": [
+        "Perioperative **atenolol lowered 2-year cardiac mortality**.",
+        "In vascular surgery, **bisoprolol reduced cardiac events from 34% to 3.4%**.",
+        "Treatment was titrated to a **target heart rate**.",
+        "The review recommended **considering β-blockade in IHD**."
+      ]},
+      {"h": "2. Existing β-blocker", "points": [
+        "**Continue existing β-blockers** perioperatively.",
+        "Optimise her other drugs as well.",
+        "Advise her to **stop smoking** if relevant.",
+        "α2-agonists had **insufficient evidence** to recommend."
+      ]},
+      {"h": "3. Glucose control", "points": [
+        "Van den Berghe's **intensive insulin** therapy reduced mortality from **8% to 4.6%**.",
+        "The target was **4.4–6.1 mmol/l**.",
+        "On this basis tight glucose control was recommended in 2002."
+      ]},
+      {"h": "4. What has changed", "points": [
+        "**POISE and NICE-SUGAR overturned** routine β-blockade and tight glucose control.",
+        "**CPET and NELA** are now used for risk assessment.",
+        "Identifying high-risk patients before surgery with objective scores remains central."
+      ]}
+    ],
+    "followup": "Why does the timing of goal-directed haemodynamic optimisation matter so much?"
+  }
+]

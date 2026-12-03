@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man is listed for a transurethral resection of bladder tumour. He had a dual-chamber, rate-responsive pacemaker inserted 4 weeks ago for acquired complete heart block. His ECG shows paced complexes. Potassium is 3.1 mmol/l.",
+    "questions": [
+      "What do you want to know about the pacemaker before surgery?",
+      "What do the letters in the pacemaker code mean, and why does rate modulation matter to you?",
+      "How will you manage surgical diathermy?",
+      "During surgery the paced spikes are no longer followed by QRS complexes and the pulse oximeter trace is lost. What will you do?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative assessment", "points": [
+        "Take a **detailed history from the patient and the notes**: the indication (here acquired AV block, the commonest indication), the date of insertion and the date of the last check.",
+        "Ask about **symptoms of malfunction**, because a failing device must be dealt with before elective surgery.",
+        "The **ECG confirms capture** and a **chest X-ray shows the leads**, so both are reviewed.",
+        "The pacing **threshold rises in the first 6 weeks** after insertion, and he is only 4 weeks post-implant, so his margin is reduced.",
+        "**Correct the electrolytes**: hypoxia, acidosis, potassium and drugs all alter the pacing threshold, so his K⁺ of 3.1 mmol/l should be corrected first."
+      ]},
+      {"h": "2. The NBG code and rate modulation", "points": [
+        "Position **I is the chamber paced** and **II the chamber sensed**.",
+        "Position **III is the response** to sensing: T (triggered), I (inhibited) or D (dual).",
+        "Position **IV is programmability, with R meaning rate modulation**; position V is antitachycardia function.",
+        "Rate-modulating sensors detect **piezoelectric vibration**, minute ventilation, QT interval or temperature, so **shivering and fasciculation can fool them** into inappropriate pacing.",
+        "For this reason **rate modulation is turned off before anaesthesia** and restored afterwards."
+      ]},
+      {"h": "3. Diathermy", "points": [
+        "**Monopolar diathermy can cause inhibition** of pacing or switch the device into a backup mode.",
+        "Use **bipolar diathermy if possible**.",
+        "If monopolar is unavoidable, place the **plate far from the box** with the current path at **right angles** to the device.",
+        "Have **backup pacing ready** and **recheck the device afterwards**."
+      ]},
+      {"h": "4. Loss of capture", "points": [
+        "Monitoring is placed **before induction**, and **plethysmography or an arterial line** confirms mechanical capture, which the ECG alone cannot show.",
+        "Start **backup pacing: transcutaneous pads at ~80 mA**, placed apex to below the right clavicle.",
+        "An **isoprenaline infusion** or **percussion pacing** can also be used; transvenous or transoesophageal pacing is slower to establish.",
+        "**Know the underlying rhythm**: in complete heart block there may be little or no escape rhythm if pacing fails.",
+        "Postoperatively he goes to **HDU with monitoring** and has a **technician check** of the device."
+      ]}
+    ],
+    "followup": "Why should suxamethonium be avoided in a patient with a pacemaker, and what else should you recheck after positioning and starting IPPV?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old woman with hypertrophic cardiomyopathy and an implantable cardioverter-defibrillator (ICD) is listed for an open cholecystectomy. Her device was inserted after a syncopal episode of ventricular tachycardia.",
+    "questions": [
+      "What are the indications for an ICD?",
+      "What can an ICD do?",
+      "How will you manage the ICD perioperatively?",
+      "What must happen after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "Survivors of **VF or sudden cardiac death**, and patients with **syncopal VT**, as in this patient.",
+        "**LVEF <35% with VT**.",
+        "Inherited conditions: **long QT, Brugada syndrome, ARVD and HCM**."
+      ]},
+      {"h": "2. Functions", "points": [
+        "An ICD delivers **shocks** for ventricular arrhythmias.",
+        "It also provides **antitachycardia pacing** and **bradycardia pacing**, so it is a pacemaker as well as a defibrillator.",
+        "Because it senses electrical activity, **diathermy interference may be misread as an arrhythmia** and trigger an inappropriate shock."
+      ]},
+      {"h": "3. Perioperative ICD management", "points": [
+        "**Contact the ICD centre and interrogate** the device before surgery.",
+        "**Deactivate shocks before diathermy** is used, so interference cannot trigger a discharge.",
+        "With shocks off she is unprotected, so **external defibrillator pads are applied** before surgery.",
+        "**Correct K⁺ and Mg²⁺** to reduce arrhythmia risk, and do **not use TENS**.",
+        "Use **bipolar diathermy** rather than unipolar where possible."
+      ]},
+      {"h": "4. After surgery", "points": [
+        "She is nursed in an **HDU with monitoring** until the device is active again.",
+        "**Reactivate the ICD functions** and restore any rate modulation.",
+        "A **technician check after surgery** confirms the device is working correctly.",
+        "This review dates from 2001: **magnet advice and MRI rules have since changed**, so follow current device and MHRA guidance."
+      ]}
+    ],
+    "followup": "Apart from diathermy, which hospital equipment and procedures can interfere with pacemakers, and what precautions apply to lithotripsy?"
+  }
+]

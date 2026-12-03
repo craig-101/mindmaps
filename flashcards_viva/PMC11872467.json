@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old man with hypertension, diabetes and obstructive sleep apnoea is 2 days after an open right hemicolectomy. His regular bisoprolol was omitted after surgery. He develops new AF with a ventricular rate of 140/min; BP 125/75 mmHg, he is alert, and Mg²⁺ is 0.6 mmol/l.",
+    "questions": [
+      "How common is postoperative AF, and why has it developed in him?",
+      "How will you manage it acutely?",
+      "What are the consequences of perioperative AF?",
+      "When would you anticoagulate him?"
+    ],
+    "answer": [
+      {"h": "1. Incidence and causes", "points": [
+        "AF is the **commonest perioperative arrhythmia**: **3–8% after non-cardiac surgery**, more after open than laparoscopic abdominal surgery, with a **peak at ~48 h**.",
+        "His patient risk factors are **age, male sex, hypertension, diabetes and OSA**.",
+        "Triggers include **stopping β-blockers** and **hypomagnesaemia**.",
+        "Mechanisms include a **sympathetic surge from stress and pain**, hypoxaemia and hypercarbia (pulmonary vasoconstriction → RA dilation), fluid imbalance, anaemia and electrolyte disturbance."
+      ]},
+      {"h": "2. Acute management", "points": [
+        "**First treat the cause**: **check and correct K⁺ and Mg²⁺**, treat pain, hypoxaemia and fluid status.",
+        "He is **stable**, so use **rate control**: **80% revert within 24 h**.",
+        "A **β-blocker is first line**, and **restarting his bisoprolol** is essential; amiodarone, diltiazem or digoxin are alternatives.",
+        "Target **HR <100/min** (<80 if symptomatic or poor LV function).",
+        "If he became **unstable or very symptomatic**, use **synchronised DC cardioversion**."
+      ]},
+      {"h": "3. Consequences", "points": [
+        "**Stroke: OR 3.5 at 30 days (POISE)** and a doubled 1-year risk.",
+        "Increased **CHF (RR 3.9), MI (4.2), cardiac arrest (8.0)** and pneumonia.",
+        "**Longer stay (+2.5 days)**, readmission and cost: it is a marker of harm even though mostly self-limiting."
+      ]},
+      {"h": "4. Anticoagulation", "points": [
+        "**Anticoagulate if POAF persists >48 h**.",
+        "Weigh **CHA₂DS₂-VASc against HAS-BLED** and the **surgical bleeding risk**.",
+        "**AFFIRM** showed **rate and rhythm control are equivalent**, so rhythm control is not essential.",
+        "The decision depends on his clinical state and the MDT."
+      ]}
+    ],
+    "followup": "Which risk scores can predict postoperative AF, and which has the best discrimination?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old woman is scheduled for combined CABG and mitral valve surgery. The cardiac anaesthetist asks you how you would reduce her risk of postoperative AF.",
+    "questions": [
+      "How common is AF after cardiac surgery, and why?",
+      "What drug prophylaxis is effective?",
+      "What other strategies reduce postoperative AF?"
+    ],
+    "answer": [
+      {"h": "1. Incidence and mechanisms", "points": [
+        "After cardiac surgery AF occurs in **up to 80%**: CABG 15–40%, mitral ~50% and **CABG plus valve ~70%**.",
+        "Most occurs early (**70% within 4 days**), but late AF up to 30 days occurs in 4%.",
+        "Mechanisms include **inflammation, cardiopulmonary bypass, cross-clamping and cannulation injury**.",
+        "In ICU, **sepsis** and catecholamines contribute; **adrenaline and dopamine are the most arrhythmogenic**."
+      ]},
+      {"h": "2. Drug prophylaxis", "points": [
+        "**Continue β-blockers**, and **start them after cardiac surgery (class I)**: they **reduce POAF by 51–68%**; but **don't start a new β-blocker pre- or intraoperatively**.",
+        "**Amiodarone is second line**: **reduces AF by 57%, NNT 7.4**, but causes bradycardia, hypotension and toxicity.",
+        "**Non-dihydropyridine calcium channel blockers** if β-blockers are contraindicated.",
+        "**Magnesium after CABG** is supported by meta-analysis, though the **ESC doesn't advise it routinely**."
+      ]},
+      {"h": "3. Other strategies", "points": [
+        "Maintain **euvolaemia, correct K⁺ and Mg²⁺**, and avoid hypoxaemia, hypercarbia and hypotension.",
+        "Use **vasopressin rather than noradrenaline in vasoplegia**.",
+        "**Dexmedetomidine sedation** (AF 13.6% vs 36.4% with propofol).",
+        "**Atorvastatin for 7 days before CPB**, steroids (IIb), colchicine (COPPS), **atrial pacing and posterior pericardiotomy**.",
+        "Left atrial appendage exclusion and **surgical MAZE ablation** address long-term risk."
+      ]}
+    ],
+    "followup": "Which drugs can be used for pharmacological rhythm control of perioperative AF?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man with type 2 diabetes is listed for an elective laparoscopic hemicolectomy. He takes metformin, gliclazide, a weekly GLP-1 receptor agonist, dapagliflozin (an SGLT2 inhibitor) and once-daily basal insulin. His HbA1c is 64 mmol/mol.",
+    "questions": [
+      "What should his preoperative assessment include?",
+      "How will you manage each of his diabetes medications on the day of surgery?",
+      "How will you manage his glucose intraoperatively?",
+      "What postoperative complications are you concerned about?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative assessment", "points": [
+        "**Establish the type of diabetes**, because management differs by type.",
+        "A **structured pathway and plan** is critical.",
+        "A **preoperative HbA1c is strongly recommended (ESC 2022)**; avoid one-size-fits-all and use **HbA1c-adjusted glucose targets**.",
+        "**Document diabetic neuropathy** before regional blocks."
+      ]},
+      {"h": "2. Medications", "points": [
+        "**Metformin**: guidance differs, with the **ADA advising omission and CPOC advising continuation**.",
+        "**Sulfonylureas (gliclazide): withhold**, as they cause hypoglycaemia while fasting.",
+        "**GLP-1 RA**: CPOC continues it; it has cardiovascular benefit and low hypoglycaemia risk, but **delays gastric emptying, raising aspiration concern**.",
+        "**SGLT2 inhibitor: withhold for 48 h (CPOC) or 72–96 h (ADA)** because of **euglycaemic DKA** risk; **restart when eating** for its cardiorenal benefits.",
+        "**Continue basal insulin**, often at a reduced dose."
+      ]},
+      {"h": "3. Intraoperative glucose", "points": [
+        "The **priority is to avoid hypoglycaemia**.",
+        "**Check glucose every 1–2 h** during surgery.",
+        "**Treat glucose >10 mmol/l with IV insulin**, avoiding stacking of subcutaneous doses.",
+        "**Dexamethasone causes hyperglycaemia peaking at 8–16 h**; a **magnesium infusion may reduce glucose and insulin need**.",
+        "**Carbohydrate loading** should be used with caution as it may raise glucose."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Hyperglycaemia increases surgical site infection**.",
+        "Use **basal-bolus insulin rather than a sliding scale**.",
+        "**Euglycaemic DKA** can occur with SGLT2 inhibitors, so normal glucose does not exclude DKA.",
+        "**HHS** affects older patients with type 2 diabetes with severe dehydration."
+      ]}
+    ],
+    "followup": "How would you distinguish DKA from HHS postoperatively, and which patients are most at risk of each?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 24-year-old woman with type 1 diabetes managed with an insulin pump and continuous glucose monitor is listed for a day-case knee arthroscopy.",
+    "questions": [
+      "Why is the type of diabetes important?",
+      "How will you manage her pump and CGM?",
+      "How will you manage her insulin if the pump cannot be used?"
+    ],
+    "answer": [
+      {"h": "1. Types of diabetes", "points": [
+        "**Type 1 is absolute insulin deficiency**: **never omit basal insulin**, because DKA (insulin deficiency with ketosis) is more common in type 1.",
+        "**Type 2** is insulin resistance with or without deficiency; **LADA** patients should also keep basal insulin.",
+        "MODY and pancreatic diabetes (CF, pancreatitis) are variable; after **phaeochromocytoma resection there may be rebound hypoglycaemia**.",
+        "Other forms include steroid-induced, post-transplant and gestational diabetes (target 3.9–8.0 mmol/l in pregnancy)."
+      ]},
+      {"h": "2. Pump and CGM", "points": [
+        "**Insulin pumps (CSII) and CGM are increasingly common**, including closed-loop 'artificial pancreas' systems.",
+        "**None is certified for perioperative use**.",
+        "**Keep the pump for short cases if safe**; otherwise switch to IV insulin.",
+        "Beware **diathermy and imaging interference** with devices."
+      ]},
+      {"h": "3. If the pump cannot be used", "points": [
+        "Switch to **IV insulin** so she is never without insulin.",
+        "**Check glucose every 1–2 h** intraoperatively.",
+        "The priority remains **avoiding hypoglycaemia**.",
+        "Postoperatively, **basal-bolus is better than a sliding scale** until she resumes her pump."
+      ]}
+    ],
+    "followup": "What are the arguments for and against continuing a GLP-1 receptor agonist before surgery?"
+  }
+]

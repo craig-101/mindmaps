@@ -602,7 +602,7 @@ def build_maps_page(maps):
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
 <main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
 <nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
-<div id="offl" class="offl" hidden><button type="button" data-label="Save for offline (≈ __OFFLINE_MB__ MB)">Save for offline</button><span class="st"></span><small>Saves every mindmap, flashcard deck and diagram on this device so you can revise without signal (PDFs excluded). On a phone, use <b>Add to Home Screen</b> to install the site as an app.</small></div><div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
+<div class="prog" hidden><div class="pt"><b id="pgn">0</b> of {len(maps)} revised<label><input type="checkbox" id="hideRev"> Hide revised</label></div><div class="bar"><i id="pgb"></i></div></div>
 <div class="notice">{READ_P}</div></div>
 {"".join(body)}<p id="empty" class="hidden">No mindmaps match your search.</p></main></div>
 <footer class="site">{FOOTER}</footer>
@@ -1441,11 +1441,6 @@ EXTRA_CSS = r"""
 .ics:hover{background:var(--teal);color:#fff}
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
-.offl{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.8rem 0 .2rem;font-size:.88rem}
-.offl button{font:inherit;font-weight:650;border:1px solid var(--teal);color:var(--teal);background:var(--card);border-radius:999px;padding:.38rem .9rem;cursor:pointer}
-.offl button:hover{background:var(--teal);color:#fff}.offl button:disabled{opacity:.6;cursor:progress}
-.offl .st{font-weight:600;color:var(--doneink)}.offl small{flex-basis:100%;color:var(--muted)}
-.landing .offl{justify-content:center;text-align:center;margin:1.1rem 0 .4rem}
 .qlinks{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem}
 .qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s}
 .qlinks a:hover{border-color:var(--ink)}
@@ -1537,20 +1532,8 @@ if(u.pathname.endsWith('/sw.js'))return;
 e.respondWith(caches.match(r,{ignoreSearch:u.pathname.endsWith('.json')}).then(m=>{const net=fetch(r).then(res=>put(AC,r,res)).catch(()=>m);return m||net}))});
 """
 
-OFFLINE_JS = r"""
-(()=>{const box=document.getElementById('offl');if(!box||!('caches'in window)||!('serviceWorker'in navigator))return;box.hidden=false;
-const b=box.querySelector('button'),st=box.querySelector('.st'),K='frca-offline-saved';
-const paint=()=>{const t=localStorage.getItem(K);st.textContent=t?'Saved for offline on '+new Date(+t).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+'.':'';b.textContent=t?'Update offline copy':b.dataset.label};paint();
-b.addEventListener('click',async()=>{b.disabled=true;try{const L=await(await fetch('offline.json',{cache:'no-store'})).json();
-const pc=await caches.open('frca-pages'),ac=await caches.open('frca-assets');let n=0;const all=L.pages.map(u=>[pc,u]).concat(L.assets.map(u=>[ac,u]));
-const step=async([c,u])=>{try{const r=await fetch(u,{cache:'no-cache'});if(r.ok)await c.put(u,r)}catch(e){}n++;if(n%10===0||n===all.length)st.textContent='Saving… '+Math.round(100*n/all.length)+'%'};
-for(let i=0;i<all.length;i+=8)await Promise.all(all.slice(i,i+8).map(step));
-localStorage.setItem(K,Date.now());paint();st.textContent+=' Mindmaps, flashcards and diagrams now work without signal.'}catch(e){st.textContent='Could not save: check your connection and try again.'}b.disabled=false})})();
-"""
-
-
 def build_pwa(n_maps):
-    """Manifest, icons, offline page, offline file list and service worker (written last, versioned by content)."""
+    """Manifest, icons, offline page and service worker (written last, versioned by content)."""
     icons = os.path.join(ROOT, "icons")
     for f in os.listdir(icons):
         shutil.copy2(os.path.join(icons, f), os.path.join(OUT, "assets", f))
@@ -1562,22 +1545,17 @@ def build_pwa(n_maps):
                          {"src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
               open(os.path.join(OUT, "manifest.webmanifest"), "w"), indent=1)
     open(os.path.join(OUT, "offline.html"), "w").write(head(f"Offline · {SITE_TITLE}", "You are offline.", "", "offline.html") + f"""
-<body><main class="page"><div class="intro"><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Pages you have opened before, and everything saved with <b>Save for offline</b> on the <a href="maps.html">All mindmaps</a> page, still work without a connection.</p>
+<body><main class="page"><div class="intro"><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Pages you have opened before still work without a connection.</p>
 <p><a href="index.html">Home</a> · <a href="maps.html">All mindmaps</a> · <a href="flashcards.html">Flashcards</a></p></div></main>{THEME_JS}</body></html>""")
     rel = lambda *a: "/".join(a)
-    pages = [rel("m", f) for f in sorted(os.listdir(os.path.join(OUT, "m"))) if f.endswith(".html")]
-    pages += ["index.html", "maps.html", "flashcards.html", "diagrams.html", "exams.html", "conferences.html", "links.html"]
     assets = [rel("assets", "cards", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "cards")))]
     assets += [rel("diagrams", f) for f in sorted(os.listdir(os.path.join(OUT, "diagrams"))) if f.endswith(".png")]
-    size = sum(os.path.getsize(os.path.join(OUT, x)) for x in pages + assets)
-    json.dump({"pages": pages, "assets": assets, "bytes": size}, open(os.path.join(OUT, "offline.json"), "w"), separators=(",", ":"))
     core = ["./", "index.html", "maps.html", "flashcards.html", "offline.html", "manifest.webmanifest", "assets/style.css",
             "assets/mindmap.js", "assets/logo.svg", "assets/search.json", "assets/icon-192.png"]
     hsh = hashlib.md5()
     for x in core[1:] + assets[:40]:
         hsh.update(open(os.path.join(OUT, x), "rb").read())
     open(os.path.join(OUT, "sw.js"), "w").write(SW_JS.replace("__VERSION__", hsh.hexdigest()[:10]).replace("__CORE__", json.dumps(core)))
-    return size
 
 
 def build_landing(n_maps, n_secs, years):
@@ -1588,12 +1566,11 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<div id="offl" class="offl" hidden><button type="button" data-label="Save for offline (≈ __OFFLINE_MB__ MB)">Save for offline</button><span class="st"></span><small>Saves every mindmap, flashcard deck and diagram on this device (PDFs excluded). On a phone, use <b>Add to Home Screen</b> to install it as an app.</small></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations →</a><br>or <a href="flashcards.html">test yourself with flashcards →</a><br>or <a href="exams.html">check upcoming FRCA exam dates →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming conferences (UK, Europe &amp; international) →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
-{CAVEAT}</main><p class="fineprint">{FOOTER}</p>{THEME_JS}<script>{OFFLINE_JS}</script></body></html>"""
+{CAVEAT}</main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
 
 
 
@@ -1633,14 +1610,11 @@ def main():
     open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(build_flashcard_data(maps)))
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
-    open(os.path.join(OUT, "maps.html"), "w").write(page.replace("</body>", f"<script>{OFFLINE_JS}</script></body>", 1))
+    open(os.path.join(OUT, "maps.html"), "w").write(page)
     yrs = sorted({m["year"] for m in maps})
     open(os.path.join(OUT, "index.html"), "w").write(build_landing(len(maps), n_secs, f"{yrs[0]}–{yrs[-1]}"))
-    mp = os.path.join(OUT, "maps.html")  # PWA last: it lists and hashes the finished pages
-    offline_mb = round(build_pwa(len(maps)) / 1e6)
-    for f in (mp, os.path.join(OUT, "index.html")):
-        txt = open(f).read()
-        open(f, "w").write(txt.replace("__OFFLINE_MB__", str(offline_mb)))
+    # PWA last: it lists and hashes the finished pages
+    build_pwa(len(maps))
     other = [m["title"] for m in maps if m["sec"] == "OT"]
     print(f"Built {len(maps)} maps in {n_secs} sections -> {OUT}")
     todo = flashcard_todo(maps)

@@ -1,0 +1,110 @@
+[
+  {
+    "q": "Why should perioperative risk be formally assessed?",
+    "a": [
+      "To identify high-risk patients",
+      "To guide the level of postoperative care",
+      "To support shared decision-making and consent",
+      "NCEPOD recommends documenting risk on the consent form"
+    ],
+    "topic": "Why assess risk"
+  },
+  {
+    "q": "What is the difference between a risk score and a risk prediction model?",
+    "a": "A risk score is a simple weighted sum of predictors that ranks patients; a prediction model gives an individual probability of an outcome and is more accurate but more complex.",
+    "topic": "Scores vs models"
+  },
+  {
+    "q": "What are the strengths and weaknesses of the ASA physical status classification as a risk tool?",
+    "a": [
+      "Six classes, updated in 2014 to include BMI and smoking",
+      "Mortality: ASA 1 0.1%, ASA 3 3.5%, ASA 4 18.3%, ASA 5 93.3%",
+      "Subjective and ignores the surgery being performed",
+      "Still correlates with outcome"
+    ],
+    "topic": "ASA-PS"
+  },
+  {
+    "q": "List the components of the Lee Revised Cardiac Risk Index.",
+    "a": [
+      "High-risk surgery",
+      "Ischaemic heart disease",
+      "Congestive cardiac failure",
+      "Cerebrovascular disease (CVA/TIA)",
+      "Insulin-treated diabetes",
+      "Creatinine > 176 µmol/L",
+      "Cardiac complication rates 0.4%, 0.9%, 6.6% and 11% with rising points; derived from single-centre elective 1999 data"
+    ],
+    "topic": "Lee RCRI"
+  },
+  {
+    "q": "What variables make up the ARISCAT score and what does it predict?",
+    "a": [
+      "Predicts postoperative pulmonary complications",
+      "Age, preoperative SpO₂, recent chest infection",
+      "Hb < 10 g/dl, incision site",
+      "Duration of surgery, emergency surgery",
+      "Low risk < 26, intermediate 26–44, high ≥ 45"
+    ],
+    "topic": "ARISCAT (PPCs)"
+  },
+  {
+    "q": "Which ARISCAT risk factors are modifiable and why does this matter?",
+    "a": "Anaemia and recent respiratory infection are modifiable and can guide timing of surgery; postoperative pulmonary complications carry a 30-day mortality of 14–30%.",
+    "topic": "ARISCAT caveats"
+  },
+  {
+    "q": "What are the limitations of P-POSSUM?",
+    "a": [
+      "Uses 12 physiological and 6 operative variables",
+      "Predicts 30-day mortality only",
+      "Requires intraoperative findings",
+      "Overestimates risk when predicted risk > 15%"
+    ],
+    "topic": "P-POSSUM"
+  },
+  {
+    "q": "Describe the NELA risk calculator.",
+    "a": [
+      "Built from > 38,000 emergency laparotomies",
+      "Accurate for emergency laparotomy",
+      "Available on the NELA app alongside P-POSSUM",
+      "Time consuming and does not predict morbidity"
+    ],
+    "topic": "NELA calculator"
+  },
+  {
+    "q": "What variables does the Surgical Outcome Risk Tool (SORT) use, and what are its limitations?",
+    "a": [
+      "Six preoperative variables: ASA, urgency, specialty, severity of surgery, cancer, age",
+      "Simple; available online and as an app",
+      "Excludes cardiac, neurosurgical and obstetric surgery"
+    ],
+    "topic": "SORT"
+  },
+  {
+    "q": "Describe the ACS NSQIP risk calculator.",
+    "a": [
+      "21 preoperative factors predicting 14 outcomes",
+      "Includes morbidity, readmission and return to theatre",
+      "Derived from 1.4 million US patients",
+      "Costly; generalisability to the UK uncertain"
+    ],
+    "topic": "ACS NSQIP"
+  },
+  {
+    "q": "Which risk tools are used in cardiac surgery and what is their main limitation?",
+    "a": "EuroSCORE (most widely used), STS algorithms and Parsonnet; they focus on operative mortality although morbidity is far more common.",
+    "topic": "Cardiac surgery"
+  },
+  {
+    "q": "What lessons apply to the use of risk tools in practice?",
+    "a": [
+      "No tool is perfect; use alongside clinical judgement",
+      "In NELA, patients with undocumented risk did as badly as high-risk patients",
+      "Tools need recalibration as practice changes",
+      "Focus is shifting from 30-day mortality to morbidity"
+    ],
+    "topic": "Using tools well"
+  }
+]

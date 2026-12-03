@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 63-year-old obese woman with diabetes and reflux was intubated in the emergency department without a neuromuscular blocker for pneumonia and ventilated for 8 days. She has been extubated for 48 hours. She has a hoarse, weak voice, coughs when drinking water, and her bedside nurse swallow screen was passed.",
+    "questions": [
+      "What laryngeal injuries can follow tracheal intubation, and how do they arise?",
+      "What risk factors does she have?",
+      "How would you assess her voice and swallow?",
+      "What are the consequences of these injuries for ICU survivors?"
+    ],
+    "answer": [
+      {"h": "1. Injuries and mechanisms", "points": [
+        "**Early**: oedema, vocal cord palsy, ulceration and granuloma; **late**: arytenoid dislocation, persistent oedema and webs; **very late**: glottic/subglottic stenosis and malacia.",
+        "The main mechanism is **pressure necrosis** of mucosa, perichondrium and cartilage; the **posterior glottis, arytenoids and subglottis** are most vulnerable.",
+        "The **recurrent laryngeal nerve** can be compressed by a **high cuff or excessive cuff pressure**.",
+        "**Arytenoid dislocation** is anterior on insertion and posterior on extubation."
+      ]},
+      {"h": "2. Her risk factors", "points": [
+        "Patient factors: **age ≥50 (3× vocal cord paralysis)**, female sex, obesity, diabetes and reflux.",
+        "Procedure factors: **emergency intubation without an NMBD**; others include a large tube for height, bougie or NG co-insertion and operator skill.",
+        "**Duration**: VC paralysis risk is doubled at 3–6 h and ×15 beyond 6 h; stenosis risk is 2% at 3–5 days and **5% at 6–10 days**, so her 8 days puts her in the higher band.",
+        "Agitation, high cuff pressure and reintubation add further risk."
+      ]},
+      {"h": "3. Assessment", "points": [
+        "**Hoarseness suggests cord pathology** (stridor suggests oedema); symptoms persisting beyond a few days suggest **significant injury**.",
+        "**A passed bedside swallow screen does not exclude silent aspiration**; no screen reliably detects it.",
+        "**FEES** can be done at the bedside; **videofluoroscopy** needs transfer to radiology; both are far better than clinical screening for silent aspiration.",
+        "For dysphonia, **videostroboscopy and EMG** can be used; refer early to **SLT**."
+      ]},
+      {"h": "4. Impact", "points": [
+        "Laryngeal injury occurs in **57–83%** and dysphagia in about **49–60%**.",
+        "Consequences include **failed extubation**, failed decannulation and **VAP**.",
+        "Voicelessness causes **anxiety, depression and poor engagement with rehabilitation**.",
+        "Ask about voice and swallow at **post-ICU follow-up**."
+      ]}
+    ],
+    "followup": "What surgical options exist for a persistent unilateral vocal cord palsy, and how often does it recover?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old man on ICU has had a percutaneous tracheostomy for 10 days after a prolonged critical illness. He is alert but cannot speak, is anxious and low in mood, and has copious oral secretions.",
+    "questions": [
+      "How does a tracheostomy affect laryngeal function and swallowing?",
+      "How can you help him regain his voice?",
+      "How would you manage his secretions and reduce aspiration risk?",
+      "What rehabilitation strategies are available?"
+    ],
+    "answer": [
+      {"h": "1. Tracheostomy effects", "points": [
+        "A tracheostomy causes **laryngeal desensitisation**, **uncoordinated laryngeal closure** and **atrophy**.",
+        "**Up to 50% of tracheostomy patients aspirate**, half of them silently.",
+        "**Cuff intolerance is not a barrier** to SLT assessment; FEES can be done even with the cuff up."
+      ]},
+      {"h": "2. Restoring airflow and voice", "points": [
+        "Start **early cuff deflation trials** to restore airflow through the larynx.",
+        "Then use a **one-way speaking valve** (e.g. Passy Muir).",
+        "If the cuff must stay up, use **above-cuff vocalisation (ACV)**, watching for **surgical emphysema** if the upper airway is obstructed.",
+        "This matters because **inability to vocalise causes anxiety, depression and reduced engagement** with rehabilitation."
+      ]},
+      {"h": "3. Secretions and oedema", "points": [
+        "Monitor **subglottic port aspiration volumes**.",
+        "Use **upright posture, mouth care and suction**.",
+        "Antisialagogues: **sublingual atropine drops, glycopyrrolate, hyoscine patch or botulinum toxin**.",
+        "For laryngeal oedema consider **dexamethasone**, and a **PPI trial** if reflux is suspected."
+      ]},
+      {"h": "4. Rehabilitation", "points": [
+        "**SLT-led voice and swallow exercises**, with SLT fully integrated in the MDT.",
+        "**Therapeutic oral tastes**.",
+        "**Pharyngeal electrical stimulation**.",
+        "**Surface EMG biofeedback** and **expiratory muscle training**; daily nurse screening reduces post-extubation pneumonia by 60%."
+      ]}
+    ],
+    "followup": "How would you predict post-extubation laryngeal oedema before removing a tube?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 56-year-old, 80 kg man presents with 5 days of back pain and rapidly ascending symmetrical leg and arm weakness, 4 weeks after a diarrhoeal illness. He is areflexic, has bilateral facial weakness and a weak cough, and cannot walk 10 m. His vital capacity is 1.5 l (about 19 ml/kg).",
+    "questions": [
+      "What is the likely diagnosis and its cause?",
+      "How would you investigate him?",
+      "How would you assess his risk of respiratory failure? Should he come to ICU?",
+      "What immunotherapy would you give, and at what dose?"
+    ],
+    "answer": [
+      {"h": "1. Guillain–Barré syndrome", "points": [
+        "**Rapid, symmetrical, ascending flaccid weakness with reduced reflexes**; **pain occurs in ⅔ and may precede weakness**.",
+        "**Cranial nerves are involved in up to 50%**, classically **bilateral facial palsy**.",
+        "**⅔ have an infection 4–6 weeks before onset**; **C. jejuni (30%)** causes **molecular mimicry with GM1/GQ1b gangliosides**.",
+        "Nadir is reached **within 4 weeks in >95%**, and **20–30% need ventilation**."
+      ]},
+      {"h": "2. Investigations", "points": [
+        "**Bloods to exclude mimics**.",
+        "**LP before IVIg**: high protein with near-normal cells, but **normal in 50% in the first week**.",
+        "**Nerve conduction studies**, repeated at 2–3 weeks.",
+        "Anti-ganglioside antibodies only for Miller Fisher or uncertain cases; MRI if atypical."
+      ]},
+      {"h": "3. Respiratory risk", "points": [
+        "Risk factors: **rapid progression, bulbar, neck or facial weakness, weak cough and dysautonomia**: he has several.",
+        "**20/30/40 rule**: VC <20 ml/kg, MIP <30, MEP <40; his VC is already below 20 ml/kg.",
+        "Bedside: **cannot count to 20 in one breath; FVC fall >30%**. **EGRIS 5–7** predicts a **65% chance of ventilation in week 1**.",
+        "**Blood gases change late**, so **don't wait for abnormal gases to admit to ICU**; review 3–6 times a day."
+      ]},
+      {"h": "4. Immunotherapy", "points": [
+        "Treat because he **cannot walk 10 m and is rapidly worsening**.",
+        "**IVIg 0.4 g/kg/day for 5 days** (32 g/day, 160 g in total for him) is **first line** and **equivalent to plasma exchange** (4–5 exchanges of ~3 l).",
+        "Use plasma exchange if **IgA deficient or allergic** to IVIg.",
+        "**Steroids don't help**, and a **second IVIg course is not given for non-response**; treatment-related fluctuation is treated by repeating the same therapy."
+      ]}
+    ],
+    "followup": "How does Miller Fisher syndrome present, and which antibody is associated with it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 63-year-old woman with GBS deteriorates on ICU. Her FVC has fallen to 15 ml/kg, she has pooling secretions, and her BP swings between 80/40 and 190/100 mmHg with episodes of bradycardia. Weeks later, after 2 months of ventilation, her family ask whether continuing treatment is futile.",
+    "questions": [
+      "When and how would you secure her airway? Is NIV appropriate?",
+      "What complications must you anticipate on ICU?",
+      "What are the key aspects of her supportive care?",
+      "How would you answer the family's question about prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Airway", "points": [
+        "**Intubate at an FVC of ~15 ml/kg** or with failing gases: she has reached this threshold.",
+        "**NIV is risky with bulbar weakness** because the airway cannot be protected; her pooling secretions make it inappropriate.",
+        "**Median ventilation is ~20 days**, so **consider early tracheostomy**."
+      ]},
+      {"h": "2. Complications", "points": [
+        "**Complications occur in >80%**: pneumonia, VTE, arrhythmias and pressure injury.",
+        "**Dysautonomia (~40%)** causes **arrhythmias, BP swings and ileus**, as here.",
+        "**Arrhythmias may need pacing**."
+      ]},
+      {"h": "3. Supportive care", "points": [
+        "**Control glucose**.",
+        "**Patients are fully aware**: treat pain and distress actively.",
+        "Provide **psychological support**, as fatigue and pain can persist for years."
+      ]},
+      {"h": "4. Prognosis", "points": [
+        "**Prognosis is often better than it looks**: **80% walk at 6 months** and recovery continues for **up to 3 years**.",
+        "**Even after >2 months of ventilation, most still walk again**, so **take care with withdrawal decisions**.",
+        "Mortality is **3–5%**, with many deaths during recovery.",
+        "**mEGOS predicts walking** using age, preceding diarrhoea and weakness at nadir."
+      ]}
+    ],
+    "followup": "Which GBS variant may make a patient appear locked-in, and why does it matter on ICU?"
+  }
+]

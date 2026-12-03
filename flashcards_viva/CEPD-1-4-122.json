@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man who smokes 30 cigarettes a day is listed for elective femoral–popliteal bypass tomorrow morning. He has a productive cough and hypertension. On the ward his SpO₂ is 97% on air.",
+    "questions": [
+      "How does smoking affect oxygen delivery, and how reliable is his SpO₂?",
+      "What respiratory problems do you anticipate?",
+      "What would you advise him about smoking tonight, and what will that achieve?",
+      "What cardiovascular and haematological effects of smoking are relevant?"
+    ],
+    "answer": [
+      {"h": "1. Carbon monoxide and oxygen delivery", "points": [
+        "Heavy smokers can have **COHb up to 10–15%** (normal about 2%).",
+        "Haemoglobin binds CO with an **affinity 250 times that of O₂**, reducing the oxygen carried.",
+        "CO causes a **left shift** of the dissociation curve, so **less O₂ is released** to the tissues; it also inhibits cytochrome oxidase.",
+        "The **pulse oximeter reads COHb as oxyhaemoglobin**, so it **overestimates saturation**: his 97% should not be trusted.",
+        "He therefore has **little reserve before desaturation**; the main perioperative problem is reduced delivery of usable oxygen."
+      ]},
+      {"h": "2. Respiratory problems", "points": [
+        "At induction expect **laryngospasm and breath-holding**, and bronchial reactivity; desflurane is an airway irritant.",
+        "**Poor ciliary function** impairs sputum clearance.",
+        "**FEV₁ falls by 60 ml/yr in smokers versus 20 ml/yr** in non-smokers, and closing capacity and shunt are higher.",
+        "Postoperative pulmonary complications have a **relative risk of ~6**: 22–57% in smokers versus 5–25% in non-smokers."
+      ]},
+      {"h": "3. The night before", "points": [
+        "Advise **no cigarettes the night and morning before** surgery.",
+        "The **COHb half-life is 4–6 h**, so overnight abstinence improves oxygen delivery.",
+        "Half-life is ~10 h while asleep and ~1 h when exercising; the worst group is **inactive men who smoke late and early**.",
+        "The haemodynamic effects of nicotine last only ~1 h, so even short abstinence helps.",
+        "Offer **nicotine replacement on admission**: it relieves psychological withdrawal."
+      ]},
+      {"h": "4. Cardiovascular and other effects", "points": [
+        "Smoking causes **IHD and hypertension** and raises catecholamines.",
+        "**ST depression under anaesthesia** is more common.",
+        "**Polycythaemia, increased platelets and fibrinogen** promote thrombosis, which matters for a vascular graft.",
+        "Smoking causes **worse vascular and CABG outcomes**, anastomotic leaks and flap necrosis.",
+        "There is less PONV and **no extra aspiration risk**."
+      ]}
+    ],
+    "followup": "Why might pulmonary complications actually be higher if he stops smoking only 1–2 months before surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman who smokes is seen in preoperative clinic before elective abdominal surgery. Her operation date is flexible and she asks whether stopping smoking now is worthwhile.",
+    "questions": [
+      "What benefits come from stopping at different times before surgery?",
+      "How can you help her stop?",
+      "What are the long-term benefits of stopping?"
+    ],
+    "answer": [
+      {"h": "1. Time course of benefit", "points": [
+        "**12 h**: COHb falls and **work capacity rises 10–20%**.",
+        "**48 h**: **airway reactivity improves**, peaking at about 10 days.",
+        "**Weeks**: cilia and sputum production take weeks to recover, and **complications may rise at 1–2 months**.",
+        "**6 months**: her risk **equals that of never-smokers**.",
+        "So stopping at specific times brings specific benefits, and it is **still worth stopping late**."
+      ]},
+      {"h": "2. Helping her stop", "points": [
+        "Use **support, not threats**.",
+        "Refer to **nurse-led cessation clinics**; even **brief advice is worthwhile**.",
+        "**Nicotine replacement doubles success** and relieves psychological withdrawal.",
+        "**Partial quitters withdraw worse**, so aim for complete cessation.",
+        "**Pre-discharge advice doubles abstinence**: surgery is a **'teachable moment'**."
+      ]},
+      {"h": "3. Long-term benefits", "points": [
+        "The rate of **FEV₁ decline returns to 20 ml/yr** within a year of stopping.",
+        "Smoking causes much of the disease needing surgery (thoracic, CABG, bladder, Crohn's), so stopping reduces future surgical disease.",
+        "**Passive smoking** causes perioperative airway incidents in children, so her children benefit too."
+      ]}
+    ],
+    "followup": "Which pieces of perioperative equipment and anaesthetic agents would you treat with caution in a heavy smoker, and why?"
+  }
+]

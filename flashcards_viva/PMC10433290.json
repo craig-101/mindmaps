@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman was found partially suspended by a ligature at home. Paramedics achieved ROSC after a cardiac arrest. On arrival in ED her GCS is 5, she is being ventilated by bag-valve-mask with SpO₂ 88%, and there is surgical emphysema over her neck.",
+    "questions": [
+      "What are the mechanisms of injury in hanging?",
+      "How would you secure her airway?",
+      "What imaging does she need, and who should you involve?",
+      "How would you manage her on ICU?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Injury is **mainly from venous and arterial occlusion causing hypoxic-ischaemic encephalopathy**; vagal inhibition is less important.",
+        "**Jugular veins compress easily**, the **carotids need ~35 N**, and the **trachea needs ~150 N**, so it is rarely fully occluded.",
+        "This is a **partial (incomplete) hanging**, as the body touched the ground; judicial hangings with a drop cause a Hangman's fracture of the C2 pedicles, but **drops from height are uncommon**.",
+        "Vascular complications include **dissection, thrombosis and SAH**; systemically, cardiac arrest, arrhythmias, ARDS and a reperfusion inflammatory response."
+      ]},
+      {"h": "2. Airway", "points": [
+        "She needs intubation because she **arrested and has reduced consciousness**.",
+        "**Surgical emphysema suggests airway injury ± pneumothorax**, so **expect a difficult airway**.",
+        "**RSI is usual**, as awake fibreoptic intubation is rarely feasible; **avoid cricoid pressure**; use **videolaryngoscopy** and **railroad the tube over a bronchoscope past any injury**.",
+        "Use **MILS but release it if the view is poor**, and **prepare for CICO and a false passage**."
+      ]},
+      {"h": "3. Imaging and referral", "points": [
+        "Have a **low threshold for CT head, CT neck and CT angiography**; clinical examination of the neck vessels is unreliable.",
+        "Only ~6% have C-spine, vascular or laryngotracheal injury, but **survivorship bias hides severe injuries**.",
+        "**Vascular injury** → vascular surgery and consider anticoagulation; **laryngotracheal injury** → ENT/cardiothoracic.",
+        "**C-spine injury** → neurosurgery and spinal precautions."
+      ]},
+      {"h": "4. ICU care", "points": [
+        "Give **standard post-cardiac arrest care**.",
+        "**Respiratory failure occurs in 92%**, from **negative-pressure and neurogenic pulmonary oedema** and ARDS: use **lung-protective ventilation** and **echo to determine the cause of oedema**.",
+        "If there is **cord injury**, target **MAP >85 mmHg and PaO₂ >10 kPa**.",
+        "**Treat seizures**; remember that **only early myoclonic status is ominous**."
+      ]}
+    ],
+    "followup": "Her early CT head shows signs of hypoxic-ischaemic injury. Does this mean her prognosis is poor?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 41-year-old man is brought to ED after near-hanging in police custody. He did not arrest, has a GCS of 15, no neck tenderness or neurological deficit, a normal voice and no surgical emphysema. The ED team asks whether he needs imaging and admission, and his family asks about his chances of recovery.",
+    "questions": [
+      "Describe the epidemiology of hanging in the UK.",
+      "Does this patient need imaging?",
+      "What are the outcomes after near-hanging?",
+      "How would you approach prognostication in a patient who does arrest?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "Hanging is the **most common suicide method in the UK (>50%)**.",
+        "It is **rising in under-65s**, with a **steeper rise in women**.",
+        "**Case fatality is 85%** (firearms 90%, poisoning 8%).",
+        "**75% occur at home** and **10% in custody or hospital**; **near-hanging** means surviving to reach hospital."
+      ]},
+      {"h": "2. Imaging decision", "points": [
+        "Generally keep a **low threshold for CT head, neck and CT angiography**.",
+        "However, a patient with **GCS 15, NEXUS-negative and no airway signs can be observed**.",
+        "He meets these criteria, so **observation** is reasonable.",
+        "Escalate to imaging if new signs develop, since vascular injury may include dissection or thrombosis."
+      ]},
+      {"h": "3. Outcomes", "points": [
+        "Without cardiac arrest, **~96% survive to discharge**.",
+        "After arrest, **16–18% survive**, compared with ~5% for all-cause out-of-hospital arrest; hanging-induced arrest carries a worse prognosis than not arresting.",
+        "**~96% of survivors have a good neurological outcome.**",
+        "Cardiac arrest occurs in **about half of ICU admissions** after hanging."
+      ]},
+      {"h": "4. Prognostication", "points": [
+        "**Early CT changes of HIE do not mean a poor outcome**, so don't write off early changes.",
+        "Use **multimodal prognostication** rather than a single test.",
+        "**Treat seizures**; **only early myoclonic status is ominous**.",
+        "**Support staff**, as these cases are emotionally challenging."
+      ]}
+    ],
+    "followup": "Why might the true incidence of cervical spine and laryngotracheal injury in hanging be underestimated?"
+  }
+]

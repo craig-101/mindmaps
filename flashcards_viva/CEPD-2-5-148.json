@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with COPD has been ventilated for 8 days after a head injury (admission GCS 7). He is nursed supine with a nasogastric tube and is heavily sedated. He develops a fever, purulent tracheal secretions, a rising FiO₂ requirement and a new infiltrate on chest X-ray.",
+    "questions": [
+      "How do you define ventilator-associated pneumonia, and what are his risk factors?",
+      "How do organisms reach his lower airways?",
+      "How would you obtain samples to confirm the diagnosis?",
+      "How will you treat him with antibiotics?"
+    ],
+    "answer": [
+      {"h": "1. Definition and risk", "points": [
+        "VAP is **pneumonia developing after >48 h of mechanical ventilation**; incidence is 10–60% and it accounts for **~50% of ICU-acquired infections**.",
+        "His risk factors: **ventilation >7 days**, being **supine with an NG tube**, **GCS <9 with excess sedation**, and **pre-existing lung disease**.",
+        "Other risk factors are APACHE score >16 and burns.",
+        "VAP prolongs ICU stay; mortality is higher with VAP but **causation has not been proven**."
+      ]},
+      {"h": "2. Pathogenesis", "points": [
+        "The **oropharynx becomes colonised by Gram-negative organisms**, partly because of less salivary fibronectin.",
+        "Other reservoirs are **sinusitis from nasal tubes** and the **stomach if its pH is raised**.",
+        "Infected secretions **leak along the folds of the tracheal tube cuff**, and **biofilm** on the tube contaminates the circuit.",
+        "**Positive pressure ventilation pushes bacteria distally**; whether pneumonia follows depends on the size of the inoculum and host defences."
+      ]},
+      {"h": "3. Sampling", "points": [
+        "**Blood cultures have a low yield.**",
+        "A **non-quantitative tracheal aspirate has a specificity of only 19%**, so it overdiagnoses; a **quantitative aspirate ≥10⁶ CFU/ml** is more useful.",
+        "**Invasive sampling is recommended**: BAL ≥10⁴ CFU/ml (sensitivity 86%, specificity 87%) or protected specimen brush ≥10³ CFU/ml (82%/92%).",
+        "A **blind mini-BAL with 20 ml** correlates well; the risks of invasive methods are pneumothorax, hypoxaemia and bleeding."
+      ]},
+      {"h": "4. Antibiotics", "points": [
+        "**Early, appropriate therapy is key**: take cultures first, then start empirical treatment.",
+        "Use **broad-spectrum, high-dose** antibiotics aimed at the usual organisms: mostly **aerobic Gram-negatives**, with **rising MRSA**; anaerobic cover is rarely needed.",
+        "Base the choice on **local resistance patterns**, and **rationalise** when results are back.",
+        "If he responds poorly, **check sensitivities and liaise with microbiology**."
+      ]}
+    ],
+    "followup": "Why are quantitative cultures thought to diagnose VAP more accurately than a simple tracheal aspirate?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked by your ICU lead to review the unit's measures for preventing ventilator-associated pneumonia after a rise in cases. The unit uses H₂-receptor antagonists for stress ulcer prophylaxis, nasal intubation is common for long-stay patients, and cuff pressures are rarely documented.",
+    "questions": [
+      "How can you reduce bacterial reservoirs?",
+      "How can you prevent aspiration of infected secretions?",
+      "What other measures would you introduce?",
+      "What is the evidence for selective digestive decontamination?"
+    ],
+    "answer": [
+      {"h": "1. Reduce reservoirs", "points": [
+        "**Hand washing and sterile equipment** limit cross-contamination.",
+        "**Sucralfate may give less VAP than H₂-receptor antagonists**, because a raised gastric pH turns the stomach into a bacterial reservoir.",
+        "**Avoid nasal intubation**, since nasal tubes cause sinusitis, another reservoir.",
+        "Good **oral hygiene** reduces oropharyngeal colonisation."
+      ]},
+      {"h": "2. Prevent aspiration", "points": [
+        "Nurse **semi-recumbent, head up 30–45°**, because supine positioning with an NG tube is a risk factor.",
+        "**Maintain and regularly check cuff pressure** to limit leak along the cuff folds.",
+        "Use **subglottic and oral suction**.",
+        "**Avoid gastric over-distension.**"
+      ]},
+      {"h": "3. Other measures", "points": [
+        "**Avoid unplanned extubation and re-intubation.**",
+        "**Enteral feeding**: its benefits outweigh the aspiration risk.",
+        "**Judicious sedation** with **daily sedation holds** reduces ventilator days, and **wean early**, since ventilation >7 days is a risk factor.",
+        "There is **little evidence for chest physiotherapy**; VAP care bundles and subglottic drainage tubes are now standard."
+      ]},
+      {"h": "4. Selective digestive decontamination", "points": [
+        "SDD aims to reduce the bacterial reservoir in the gut and oropharynx.",
+        "It produces **less pneumonia but not less mortality**.",
+        "This mirrors VAP itself: mortality is higher with VAP, but **causation is unproven**.",
+        "Any antibiotic strategy should be agreed with **microbiology** and take account of **local resistance patterns**."
+      ]}
+    ],
+    "followup": "Why is the diagnosis of VAP so difficult in a ventilated patient?"
+  }
+]

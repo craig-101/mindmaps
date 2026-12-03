@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with diabetic nephropathy on haemodialysis three times a week is listed for an elective laparoscopic cholecystectomy. He has a left forearm AV fistula, hypertension and anaemia. His last dialysis was yesterday; today his K⁺ is 5.8 mmol/l and Hb 95 g/l.",
+    "questions": [
+      "How is chronic kidney disease defined and staged?",
+      "What are the systemic effects of CKD that concern you as an anaesthetist?",
+      "What specific information would you seek before surgery?",
+      "How would you protect his fistula and conduct the anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Definition and staging", "points": [
+        "CKD is **abnormal kidney structure or function for > 3 months**; it becomes evident only when **< 40% of nephrons work**.",
+        "Diagnosis needs **eGFR < 60 or ACR > 3 mg/mmol on two occasions 90 days apart**.",
+        "**KDIGO** stages by GFR **G1–G5 (G5 < 15)** and by albuminuria **A1–A3**.",
+        "**CKD-EPI 2021** has no ethnicity correction; **cystatin C** is independent of muscle mass. **Diabetes and hypertension** are the commonest causes."
+      ]},
+      {"h": "2. Systemic effects", "points": [
+        "Cardiovascular: **most patients die of cardiovascular disease before reaching end-stage renal failure**; hypertension, accelerated atherosclerosis, **LVH and diastolic dysfunction**.",
+        "Fluid and electrolytes: **Na⁺ and water retention** with **poor tolerance of hypovolaemia**; **hyperkalaemia once GFR < 15**, worsened by acidosis and drugs; metabolic acidosis, ↑PO₄, ↓Ca, ↑Mg.",
+        "Haematological: **anaemia from reduced EPO**; **uraemic platelet dysfunction with normal PT/APTT**, yet patients are prothrombotic.",
+        "GI and neurological: **gastroparesis and autonomic neuropathy**; seizures in about 10%."
+      ]},
+      {"h": "3. Preoperative information", "points": [
+        "**Cause and severity**, **dry weight** and residual **urine output**.",
+        "**RRT modality, timing of the last session and fluid removed**.",
+        "**Potassium on the day** — his is 5.8 mmol/l — plus FBC, U&E and ECG; CXR or echo if overload or effusion is suspected.",
+        "**Steroids or immunosuppressants**; the **ACE inhibitor decision is individualised**."
+      ]},
+      {"h": "4. Fistula and conduct", "points": [
+        "**Wrap the fistula**, put the **NIBP cuff on the opposite arm** and **spare forearm veins**.",
+        "**Gastroparesis** justifies a **modified RSI with rocuronium ± sugammadex**.",
+        "**Avoid suxamethonium** because it raises K⁺, particularly relevant with his raised potassium.",
+        "An **arterial line** if BP control is poor or surgery is major; **monitor urine output**."
+      ]}
+    ],
+    "followup": "Why do patients with CKD bleed despite a normal PT and APTT?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 75-year-old woman with CKD stage G4 (not on dialysis) needs an emergency hip hemiarthroplasty after a fall. She weighs 60 kg. The surgical team has written her up for morphine, ibuprofen and tramadol.",
+    "questions": [
+      "How does CKD alter drug pharmacokinetics?",
+      "Comment on the analgesia prescribed. What would you use instead?",
+      "Which neuromuscular blocking drugs would you choose and why?",
+      "Would you consider a regional or neuraxial technique?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacokinetics", "points": [
+        "**Delayed absorption** due to gastroparesis and gut oedema.",
+        "**Low albumin increases the free fraction of acidic drugs**, while **raised α1-acid glycoprotein binds basic drugs**.",
+        "**Increased volume of distribution of hydrophilic drugs**, so **loading doses** may need to be larger.",
+        "**CYP3A4 and 2C9 are inhibited**, so both **renal and non-renal clearance fall**, causing accumulation and toxicity."
+      ]},
+      {"h": "2. Analgesia", "points": [
+        "**Morphine**: its active metabolite **M6G has a half-life that rises from 2 to 27 h**, so reduce or avoid it.",
+        "**Avoid NSAIDs**: they **reduce GFR, raise K⁺ and increase bleeding**.",
+        "**Tramadol lowers the seizure threshold** (seizures already occur in ~10% of CKD); **oxycodone also accumulates**.",
+        "Prefer **fentanyl or alfentanil at reduced dose**, or **remifentanil, which is unaffected**."
+      ]},
+      {"h": "3. Neuromuscular blockers", "points": [
+        "**Atracurium or cisatracurium are the drugs of choice** because **Hofmann degradation** does not depend on the kidney.",
+        "**Rocuronium clearance falls by 39%** and **vecuronium accumulates**.",
+        "**Avoid pancuronium and suxamethonium** (K⁺ rise).",
+        "**Sugammadex works**; the rocuronium–sugammadex complex is **cleared by high-flux dialysis**."
+      ]},
+      {"h": "4. Regional and volatiles", "points": [
+        "Regional anaesthesia **avoids drug accumulation**, but **check coagulation** first.",
+        "Treat neuraxial hypotension with **vasopressors and judicious fluid**, as fluid balance is fragile.",
+        "If GA: **sevoflurane is safe** (compound A is not clinically nephrotoxic); **desflurane and isoflurane are minimally metabolised**."
+      ]}
+    ],
+    "followup": "What is the preferred permanent dialysis access, and which vein is used for temporary dialysis lines?"
+  }
+]

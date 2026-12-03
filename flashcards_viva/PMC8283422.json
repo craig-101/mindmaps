@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman with heart failure and chronic kidney disease has a newly diagnosed colon cancer. The surgeons offer a right hemicolectomy, and her SORT-predicted 30-day mortality is 12%. She attends the high-risk preoperative clinic with her daughter.",
+    "questions": [
+      "Is she a high-risk surgical patient, and what is shared decision making?",
+      "How would you structure the consultation?",
+      "How will you communicate her risk?",
+      "How do you check she has understood, and what happens after the consultation?"
+    ],
+    "answer": [
+      {"h": "1. High risk and SDM", "points": [
+        "High risk is a **predicted 30-day mortality >1%**, so at 12% she clearly qualifies; **1 in 3 high-risk patients has a major complication**.",
+        "SDM combines **clinician expertise with the patient's values and preferences** to choose treatment.",
+        "It goes **beyond consent and information-giving** and **includes the option of no treatment**.",
+        "It is mandated by the **Health and Social Care Act 2012, NICE and the GMC**."
+      ]},
+      {"h": "2. Structure: the three-talk model", "points": [
+        "**Team talk**: work together and explain that a choice exists.",
+        "**Option talk**: compare the alternatives using risk data.",
+        "**Decision talk**: explore **what matters most to her** and reach a decision, with active listening throughout.",
+        "Prepare her beforehand with letters, calls and the **BRAN leaflet** (Benefits, Risks, Alternatives, what if I do Nothing?).",
+        "Use **open questions, non-emotive language and pauses**, welcome her daughter, remove desk and screen barriers, and avoid **'preference misdiagnosis'**."
+      ]},
+      {"h": "3. Communicating risk", "points": [
+        "Use tools such as **SORT, the ACS calculator or local models**.",
+        "Give **absolute numbers, not relative risk or words**.",
+        "Use **symmetric framing**: of 100 people like her, **12 would be expected to die within 30 days and 88 would not**.",
+        "Use **icon arrays** and **acknowledge uncertainty**."
+      ]},
+      {"h": "4. Understanding and follow-up", "points": [
+        "Aim information at a **reading age of 11–14**.",
+        "Use the **teach-back method** to confirm understanding.",
+        "Allow **recordings and written copies**, and **time to go home and decide**.",
+        "**Document the conversation** and send a copy to the patient and GP.",
+        "Informed patients often choose conservative care; she may choose no surgery if assured of palliative support."
+      ]}
+    ],
+    "followup": "If she asks you, 'What would you do if you were me?', how should you respond?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital wants to introduce shared decision making into its high-risk surgical pathway. You are asked to justify it and advise on implementation.",
+    "questions": [
+      "How many patients does this apply to?",
+      "What is the evidence for shared decision making?",
+      "What does implementing it require?"
+    ],
+    "answer": [
+      {"h": "1. Scale", "points": [
+        "There are about **10 million NHS operations a year, of which 250,000 are high risk**.",
+        "The population is **ageing and more comorbid**, so this number is likely to grow.",
+        "High risk means **predicted 30-day mortality >1%**."
+      ]},
+      {"h": "2. Evidence", "points": [
+        "SDM leads to **fewer regrets, better adherence and better communication**.",
+        "The **biggest benefit is in patients with low health literacy**.",
+        "**Decision aids increase knowledge without increasing cost**.",
+        "**Informed patients often choose conservative care**."
+      ]},
+      {"h": "3. Implementation", "points": [
+        "There is **no overall increase in consultation time**.",
+        "It requires **training, culture change and less silo working**.",
+        "The **MAGIC** programme found **attitudes drive change more than tools**.",
+        "Support comes from the **NHS England framework and the Personalised Care Institute**."
+      ]}
+    ],
+    "followup": "Why is presenting risk in relative terms or with words such as 'rare' or 'common' unhelpful to patients?"
+  }
+]

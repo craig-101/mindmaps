@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman with a history of drug dependence is ventilated on ICU for life-threatening asthma. Despite high-dose propofol and midazolam infusions she remains agitated and bronchospastic. Her consultant suggests switching to inhaled isoflurane sedation using the ICU ventilator.",
+    "questions": [
+      "Why might a volatile agent suit her?",
+      "Describe the pharmacology of isoflurane and sevoflurane for ICU sedation.",
+      "How is the volatile delivered on ICU, and what monitoring is needed?",
+      "What contraindications and cautions would you check first?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "Volatiles are **bronchodilators**, so they treat her bronchospasm as well as sedating her.",
+        "**Severe asthma, failure of IV sedation and high sedative needs (such as drug dependence)** are all recognised indications.",
+        "They allow **less opioid use** and **avoid propofol infusion syndrome**, a risk with high-dose propofol.",
+        "**Isoflurane via ACD-S is approved** for sedation of ventilated adults in the EU."
+      ]},
+      {"h": "2. Pharmacology", "points": [
+        "They **reduce presynaptic excitation**, have **anti-NMDA** and **anticonvulsant** actions.",
+        "**Onset 1–2 min, offset 4–7 min**, giving precise titration from light to deep sedation and fast, predictable awakening.",
+        "**Minimal hepatic metabolism** (sevoflurane 2–5%, isoflurane 0.2%), with **no active metabolites and little accumulation**.",
+        "There is **possible organ protection** of lung and heart."
+      ]},
+      {"h": "3. Delivery and monitoring", "points": [
+        "Devices include **Sedaconda ACD-S and Mirus**: an inline mini-vaporiser combined with an HME and antiviral filter.",
+        "A **reflector keeps about 90% of the agent** in the patient, and the system works with a **standard ICU ventilator**.",
+        "**End-tidal gas monitoring** is required, which also lets you monitor the expired fraction.",
+        "**Scavenging** is required to limit staff exposure."
+      ]},
+      {"h": "4. Contraindications and cautions", "points": [
+        "**Malignant hyperthermia susceptibility is an absolute contraindication**.",
+        "**Raised ICP** is a theoretical concern, although the effect may be small.",
+        "The device adds **dead space, which matters if tidal volume is very low**.",
+        "**Pregnancy** (limited data) and **possible nephrogenic diabetes insipidus with prolonged sevoflurane**."
+      ]}
+    ],
+    "followup": "Which pharmacological properties make volatile agents attractive in refractory status epilepticus?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your ICU is considering introducing inhaled volatile sedation as an alternative to intravenous sedation. You are asked to present the case for and against to the unit's clinical governance meeting.",
+    "questions": [
+      "In which patients might volatile sedation be most useful?",
+      "What are its advantages over IV sedation?",
+      "What are the disadvantages and barriers to introducing it?",
+      "What questions remain unanswered?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Severe asthma or bronchospasm**, because volatiles bronchodilate.",
+        "**Refractory status epilepticus**, because of their **anticonvulsant and anti-NMDA** effects.",
+        "**ARDS**, where there is possible lung protection.",
+        "**Failure of IV sedation or high sedative requirements**, for example drug dependence."
+      ]},
+      {"h": "2. Advantages", "points": [
+        "**Precise titration** from light to deep sedation.",
+        "**Fast, predictable awakening**, because offset is 4–7 min with little accumulation.",
+        "**Less opioid requirement**, and **avoidance of propofol infusion syndrome**.",
+        "The **expired fraction can be monitored**."
+      ]},
+      {"h": "3. Disadvantages", "points": [
+        "**Special equipment, training and cost**, plus logistics and workflow changes.",
+        "**Scavenging and staff exposure**.",
+        "**Greenhouse gases and ecotoxicity**, so the environmental impact must be considered.",
+        "Monitoring and safety requirements, including **end-tidal monitoring** and screening for MH susceptibility."
+      ]},
+      {"h": "4. Unanswered questions", "points": [
+        "The **role of end-tidal concentration** in titrating sedation.",
+        "**Long-term neurocognitive outcomes**.",
+        "**Patient-centred outcomes compared with IV sedation**, which large RCTs such as SESAR are addressing.",
+        "**Which patients benefit most**."
+      ]}
+    ],
+    "followup": "Why is a very low tidal volume a problem when using a reflector device?"
+  }
+]

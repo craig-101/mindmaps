@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman with generalised myasthenia gravis for 8 years is listed for trans-sternal thymectomy. She takes pyridostigmine and prednisolone, has Osserman grade III disease with some bulbar weakness, and her FVC on the ward is 2.4 l.",
+    "questions": [
+      "What is the pathophysiology of myasthenia gravis and why is thymectomy offered?",
+      "How would you assess and prepare her before surgery?",
+      "Is she likely to need postoperative ventilation? Explain your reasoning.",
+      "How would you manage her regular medication on the day of surgery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pathophysiology and the thymus",
+        "points": [
+          "**IgG antibodies to the postsynaptic nicotinic acetylcholine receptor** block receptors, cause their degradation and lead to complement-mediated damage.",
+          "Patients are left with about **30% of the normal receptor number**, so the **safety margin of the neuromuscular junction is lost** and weakness is fatigable.",
+          "The thymus is **abnormal in 75%**: **85% hyperplasia and 15% thymoma**, and it may generate the immune response.",
+          "**Thymectomy** is offered to most patients **under 60** and to **all with a thymoma**."
+        ]
+      },
+      {
+        "h": "2. Preoperative assessment",
+        "points": [
+          "**Admit 48 h before major surgery** so that **serial FVC** can be measured on the ward and drugs optimised.",
+          "Assess **respiratory and bulbar function**, and optimise her drug treatment.",
+          "**Check thyroid function**, since thyroid disease is associated in about 15%.",
+          "Assess the airway, considering **rheumatoid arthritis** and any **thymoma** compressing the airway.",
+          "**Consent her for postoperative ventilation**."
+        ]
+      },
+      {
+        "h": "3. Predicting postoperative ventilation",
+        "points": [
+          "Recognised predictors are **FVC < 2.9 l**, **chronic respiratory disease**, **grade III or IV disease** and **disease > 6 years**.",
+          "She has **three predictors**: FVC 2.4 l, grade III disease and an 8-year history, so the risk is substantial.",
+          "A **transcervical approach needs less ventilation than sternotomy**, and she is having a sternotomy.",
+          "If prolonged ventilation is likely, consider a **nasal tracheal tube**."
+        ]
+      },
+      {
+        "h": "4. Perioperative medication",
+        "points": [
+          "**Continue steroids and add hydrocortisone** cover.",
+          "**Pyridostigmine is often omitted on the morning** of surgery.",
+          "Give **glycopyrronium** to control secretions.",
+          "**Avoid sedative premedication** if she is weak."
+        ]
+      }
+    ],
+    "followup": "Why might prednisolone started shortly before surgery make her weaker rather than stronger?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are anaesthetising a 60-year-old man with ocular myasthenia gravis, currently in remission, for a laparoscopic cholecystectomy. Your trainee plans a standard technique with rocuronium and neostigmine reversal.",
+    "questions": [
+      "How does myasthenia alter the response to suxamethonium?",
+      "How does it alter the response to non-depolarising neuromuscular blockers, and does ocular disease in remission change this?",
+      "How would you conduct the anaesthetic?",
+      "What concerns you about using anticholinesterase reversal?"
+    ],
+    "answer": [
+      {
+        "h": "1. Suxamethonium",
+        "points": [
+          "Patients are **resistant to suxamethonium**.",
+          "A **higher dose may produce a phase II block**.",
+          "These problems can often be avoided by intubating under **deep volatile anaesthesia, often without a neuromuscular blocker**."
+        ]
+      },
+      {
+        "h": "2. Non-depolarisers",
+        "points": [
+          "Patients are **very sensitive to non-depolarising blockers**.",
+          "If used, **atracurium or vecuronium at 30–40% of the usual dose** is appropriate.",
+          "**Sensitivity occurs even in ocular or remission MG**, so this patient must be treated as sensitive.",
+          "Today **sugammadex** can reverse rocuronium."
+        ]
+      },
+      {
+        "h": "3. Conduct",
+        "points": [
+          "**Monitor neuromuscular function** throughout.",
+          "Postoperative analgesia with **NSAIDs plus opioids**, with **HDU** care where needed.",
+          "**Restart pyridostigmine at a reduced dose** after surgery."
+        ]
+      },
+      {
+        "h": "4. Reversal",
+        "points": [
+          "**Avoid anticholinesterase reversal** because of the risk of **cholinergic crisis**.",
+          "You must be able to **distinguish a myasthenic crisis from a cholinergic crisis**.",
+          "Some drugs worsen MG: **aminoglycosides, polymyxins, quinine, procainamide and β-blockers**."
+        ]
+      }
+    ],
+    "followup": "How would you diagnose myasthenia gravis, and which test has now largely been abandoned?"
+  }
+]

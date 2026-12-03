@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old 70 kg woman is admitted with pneumonia and septic shock. After 1 litre of balanced crystalloid her MAP is 58 mmHg and lactate is 3.1 mmol/l. Her capillary refill time is 2 s and she has no mottling. The ED registrar plans to give a further 2 litres.",
+    "questions": [
+      "Why is she hypotensive?",
+      "What is the rationale for giving fluid in sepsis, and what do guidelines recommend?",
+      "Would you give the further 2 litres? Justify your answer with the evidence.",
+      "If you do give fluid, which type, and how would you guide it?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms of hypotension", "points": [
+        "**Vasoplegia**: excess nitric oxide, vasopressin deficiency and catecholamine resistance.",
+        "**Septic cardiomyopathy**, which is reversible in 7–10 days.",
+        "**Capillary leak** from endothelial injury.",
+        "**Venous pooling**, shifting blood from stressed to unstressed volume; septic shock needs a vasopressor for MAP ≥65 with lactate >2, and carries **~40% mortality**."
+      ]},
+      {"h": "2. Rationale and guidelines", "points": [
+        "Fluid **restores stressed volume and venous return**; by Frank–Starling, more preload raises stroke volume **only if she is fluid responsive**.",
+        "The **benefit is transient**: cardiac index returns to baseline within ~1 h.",
+        "**SSC** recommends **≥30 ml/kg crystalloid within 3 h** (2.1 litres for her); **ESICM** says up to 30 ml/kg, then individualise.",
+        "Rivers' EGDT (2001) underpinned early fluids, but **ProCESS, ARISE and ProMISe were neutral**."
+      ]},
+      {"h": "3. Restrictive approach", "points": [
+        "With **CRT ≤3 s and no mottling, give vasopressors, not fluid**; restrictive protocols give fluid only for **severe hypoperfusion (lactate ≥4 or mottling beyond the kneecap)**.",
+        "**CLASSIC (n=1554)**: a restrictive strategy was safe in septic shock. **CLOVERS (n=1563)**: early vasopressors vs liberal fluids made no difference.",
+        "**ANDROMEDA-SHOCK 2**: capillary-refill-guided resuscitation gave less fluid and less organ dysfunction.",
+        "A **positive fluid balance is associated with mortality** (e.g. VASST), so **start noradrenaline early** rather than give 2 further litres."
+      ]},
+      {"h": "4. Type and guidance", "points": [
+        "Use **balanced crystalloid rather than saline**, which causes hyperchloraemic acidosis and AKI.",
+        "Use **crystalloid rather than albumin**.",
+        "Guide fluid with **dynamic measures**: pulse pressure or stroke volume variation and passive leg raise.",
+        "Assess skin perfusion with the **mottling score (0–5)** and capillary refill time."
+      ]}
+    ],
+    "followup": "What evidence from FEAST and the Zambian adult trial suggests that aggressive fluid boluses can be harmful?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 63-year-old man is on day 4 of ICU care for faecal peritonitis. He is ventilated for ARDS, has a cumulative fluid balance of +9 litres, generalised oedema and worsening AKI. His noradrenaline requirement is now falling.",
+    "questions": [
+      "Describe the classic and revised Starling principles.",
+      "By what mechanisms does excess fluid cause harm?",
+      "How would you de-resuscitate him?",
+      "What evidence supports conservative fluid management in ARDS and other conditions?"
+    ],
+    "answer": [
+      {"h": "1. Starling revisited", "points": [
+        "Classic Starling: **Jv = Kf([Pc − Pi] − σ[πc − πi])**, which classically implied venous reabsorption of filtered fluid.",
+        "In fact, **most filtered fluid returns as lymph**, with **no venous reabsorption**.",
+        "In the **revised model** the key oncotic gradient is across the **glycocalyx**, opposing a **protein-poor subglycocalyx space (πg)**.",
+        "The **glycocalyx is shed in sepsis**, releasing syndecan-1, hyaluronan and heparan sulphate, so it is central to fluid leak."
+      ]},
+      {"h": "2. Mechanisms of harm", "points": [
+        "**Shear stress and ANP** released by fluid loading cause **further glycocalyx shedding**.",
+        "**Interstitial oedema impairs O₂ diffusion and lymph drainage.**",
+        "**Venous congestion causes AKI** and organ failure, which may contribute to his worsening renal function.",
+        "Clinically, a **positive balance is associated with mortality** (e.g. VASST analysis)."
+      ]},
+      {"h": "3. De-resuscitation", "points": [
+        "Plan de-resuscitation once he is stabilising, as now.",
+        "Count and minimise **hidden fluids**: drug diluents and maintenance fluid.",
+        "Remove excess with **diuretics or RRT**.",
+        "Continue to use **dynamic measures** rather than static ones before giving any further fluid."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "**FACTT** in ARDS: a **conservative fluid strategy increased ventilator-free days**.",
+        "In **pancreatitis, aggressive fluids are harmful**.",
+        "**FEAST**: fluid boluses increased mortality in African children; a **Zambian adult trial** found an aggressive protocol increased mortality.",
+        "Overall, **restrictive strategies appear safe in selected patients**."
+      ]}
+    ],
+    "followup": "Why is the haemodynamic benefit of a fluid bolus in sepsis often short-lived?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man with AF on warfarin, hypertension and diabetes is listed for elective hemicolectomy. He had an ischaemic stroke 6 weeks ago from which he has largely recovered. He is not on a β-blocker.",
+    "questions": [
+      "What is his risk of perioperative stroke, and what are his risk factors?",
+      "Should his surgery go ahead now?",
+      "How will you manage his anticoagulation, and would you start a β-blocker?",
+      "What are your intraoperative goals?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Perioperative stroke occurs in **0.1–1.9%** after non-cardiac surgery; **hemicolectomy carries about 0.7%**.",
+        "His patient risk factors are **age, prior stroke, AF, hypertension and diabetes**; multiple comorbidities compound risk.",
+        "Perioperative strokes are **mostly cardioembolic**; pure hypoperfusion is rare."
+      ]},
+      {"h": "2. Timing", "points": [
+        "Surgery **within 3 months of a stroke carries a 68-fold risk of recurrence**.",
+        "Danish data show risk is **lowest at about 9 months**.",
+        "So **delay elective surgery, ideally for 9 months**, if the cancer timeline allows; **do not delay urgent surgery**."
+      ]},
+      {"h": "3. Anticoagulation and β-blockers", "points": [
+        "**BRIDGE** showed **no bridging was non-inferior**, while bridging caused **3 times more bleeding**, so **don't bridge warfarin routinely for AF**.",
+        "Bridge only if **very high risk**, such as a mechanical valve.",
+        "If on a DOAC, **stop 1–2 days before and restart 1–3 days after**.",
+        "**Do not start a β-blocker just before surgery**: in **POISE, new metoprolol increased stroke (1% vs 0.5%)**; chronic β-blockers are continued.",
+        "**POISE-2: aspirin gave no stroke benefit** and more bleeding."
+      ]},
+      {"h": "4. Intraoperative", "points": [
+        "The link with hypotension is weak, but **avoid relative hypotension**, especially as **autoregulation may be impaired** after recent stroke.",
+        "Aim for **tight haemodynamic control**.",
+        "**Regional versus GA makes no difference**.",
+        "**Cerebral oximetry has not been proven to prevent stroke**."
+      ]}
+    ],
+    "followup": "If he instead needed emergency surgery 2 weeks after his stroke, how would timing affect his risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "On the first postoperative day after a total hip replacement, an 82-year-old woman is noted by the nurses to be newly confused. She has no obvious focal weakness.",
+    "questions": [
+      "Could this be a stroke, and why are perioperative strokes missed?",
+      "What is your immediate management?",
+      "What is the outcome after perioperative stroke?",
+      "What is covert stroke and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Recognition", "points": [
+        "Perioperative stroke **peaks 1–2 days postoperatively**, with **10% on the day of surgery**.",
+        "**15% present with altered mental state only**, so **new postoperative confusion should be treated as possible stroke**.",
+        "**Residual anaesthesia masks deficits**, so strokes are under-recognised.",
+        "A **modified NIHSS** is practical but not validated postoperatively."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "**Immediate non-contrast CT or MRI**.",
+        "Check **BP, SpO₂, glucose and temperature**.",
+        "**Urgent stroke team referral**.",
+        "Consider **thrombolysis or thrombectomy**: image urgently while thrombectomy is still possible."
+      ]},
+      {"h": "3. Outcome", "points": [
+        "**In-hospital mortality is about 20%**.",
+        "**58.5% of survivors are dependent**.",
+        "Non-fatal stroke (0.54%) is about as common as MI (0.76%), and incidence is **rising**."
+      ]},
+      {"h": "4. Covert stroke", "points": [
+        "**Covert stroke is found only on imaging**, whereas overt stroke has symptoms lasting >24 h.",
+        "**NeuroVISION found covert stroke in 7% of patients over 65**.",
+        "It is linked to **delirium and cognitive decline**."
+      ]}
+    ],
+    "followup": "Which types of surgery carry the highest and lowest risk of perioperative stroke?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old, 80 kg man is admitted to ICU after laparotomy for faecal peritonitis. He has received 2.4 litres of crystalloid. He is warm with bounding pulses; MAP 58 mmHg, diastolic 38 mmHg, HR 118 bpm, cardiac index 4.2 l/min/m², SVRI 620, lactate 4.8 mmol/l, ScvO₂ 82%. He is on noradrenaline 0.25 µg/kg/min.",
+    "questions": [
+      "How do you diagnose vasoplegic shock, and what must you exclude?",
+      "Explain the mechanisms behind it.",
+      "How would you guide further fluid and set targets?",
+      "How would you escalate his vasopressor therapy?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "There is **no consensus definition**: it is a clinical diagnosis of hypotension from vasodilation, a **rising vasopressor requirement**, capillary leak and hypoperfusion.",
+        "Typical haemodynamics: **MAP <65, diastolic <40–50 mmHg**, warm with bounding pulses, **CI >2.5 and SVRI <800**, all of which he shows.",
+        "**SvO₂ may be normal or high despite tissue hypoxia**, so his ScvO₂ of 82% is not reassuring.",
+        "**Always exclude a low cardiac output state**, and look for coexisting hypovolaemia, LV or RV failure and tamponade."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**DAMPs and PAMPs activate toll-like receptors**, releasing IL-1, IL-6 and TNF.",
+        "**iNOS produces nitric oxide → cGMP → smooth muscle relaxation**.",
+        "**K-ATP channel activation** hyperpolarises vascular smooth muscle; there is also receptor downregulation, vasopressin depletion and acidaemia.",
+        "**Glycocalyx shedding** causes capillary leak, microthrombi and tissue hypoxia."
+      ]},
+      {"h": "3. Fluids and targets", "points": [
+        "Fluid is first line: **≥30 ml/kg in sepsis** (2.4 l for him, which he has had); fluid type does not matter.",
+        "**Fluids alone will not fix the hypotension**, and **fluid overload increases mortality**.",
+        "Assess responsiveness with **pulse pressure or stroke volume variation, or VTI with a passive leg raise**.",
+        "Target **MAP ≥65 mmHg**; higher targets bring no benefit, even in the elderly. **CRT-guided resuscitation is as good as lactate**, which is not specific."
+      ]},
+      {"h": "4. Vasopressors", "points": [
+        "**Noradrenaline** is first line, started at 0.05–0.1 µg/kg/min early once he is no longer preload responsive; remember the **salt formulation alters the dose**.",
+        "At **>0.2 µg/kg/min, add vasopressin 0.02–0.04 units/min** (safe below 0.06): multimodal vasopressors hitting several receptors are probably best.",
+        "**Noradrenaline >1 µg/kg/min is associated with about 40% mortality**.",
+        "Add **hydrocortisone 200 mg/day**, which speeds shock resolution, and consider **early RRT** for acidaemia and AKI."
+      ]}
+    ],
+    "followup": "What are the advantages and drawbacks of adrenaline compared with noradrenaline, and why is dopamine not recommended?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman with poor LV function, taking an ACE inhibitor, has had a long cardiopulmonary bypass run for valve surgery. On ICU she remains hypotensive on noradrenaline 0.4 µg/kg/min and vasopressin 0.04 units/min, with a good cardiac output on echo. Her radial arterial pressure reads much lower than a femoral pressure.",
+    "questions": [
+      "What are her risk factors for vasoplegia after bypass?",
+      "How do you interpret the arterial pressure discrepancy?",
+      "What rescue agents could you use, and what are their drawbacks?",
+      "What treatments should be avoided, and what complications should you watch for?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors", "points": [
+        "Vasoplegia occurs after **5–25% of cardiac surgery with CPB**.",
+        "Her risk factors are **poor LV function, long bypass and ACE inhibitor therapy**.",
+        "Post-CPB and septic vasoplegia carry a **mortality of 25–50%**.",
+        "Vasoplegia accounts for **up to two-thirds of ICU shock**."
+      ]},
+      {"h": "2. Pressure gradient", "points": [
+        "After CPB a **femoral > radial pressure gradient** can develop.",
+        "**Use the femoral pressure if the radial reads low** after bypass.",
+        "Her good cardiac output fits a **high-output shock state**, but low output must still be excluded."
+      ]},
+      {"h": "3. Rescue agents", "points": [
+        "**Methylene blue 1–2 mg/kg** inhibits iNOS and guanylate cyclase; it causes a **falsely low SpO₂** and green urine, should be avoided in G6PD deficiency and carries a serotonin syndrome risk, so **warn the team about the SpO₂ artefact**.",
+        "**Angiotensin II 20–40 ng/kg/min**: ATHOS-3 showed a higher MAP and lower SOFA score; it is promising but needs more research.",
+        "**Hydroxocobalamin 5 g** is a last resort; it causes red urine and laboratory assay errors.",
+        "**Hydrocortisone 200 mg/day** is a safe, useful adjunct."
+      ]},
+      {"h": "4. Avoid and monitor", "points": [
+        "**High-dose vitamin C is harmful** and should be avoided; **thiamine** only if deficient (unproven).",
+        "**Dopamine is not recommended** because of more arrhythmias and higher mortality.",
+        "**Vasopressin causes more digital ischaemia** (caution in peripheral vascular disease), though it causes less AF, less PVR rise and less renal failure after cardiac surgery.",
+        "**Reassess for limb and gut ischaemia**; noradrenaline adverse effects (about 10%) include arrhythmia and ischaemia."
+      ]}
+    ],
+    "followup": "Which other conditions apart from sepsis and bypass can cause vasoplegic shock?"
+  }
+]

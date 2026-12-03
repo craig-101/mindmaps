@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with septic shock from pneumonia is sedated and ventilated in sinus rhythm with a tidal volume of 8 ml/kg, on noradrenaline. He has already had 3 litres of crystalloid and his CVP is 16 mmHg. On TTE the LVOT diameter is 2.0 cm and the LVOT VTI is 15 cm, with a respiratory variation in LVOT peak velocity of 24%.",
+    "questions": [
+      "Why should you assess fluid responsiveness rather than simply give more fluid?",
+      "Calculate his stroke volume. What are the pitfalls?",
+      "Explain the heart–lung interactions behind dynamic indices and interpret his result.",
+      "How would you use echo to judge whether he will tolerate more fluid?"
+    ],
+    "answer": [
+      {"h": "1. Why assess", "points": [
+        "**Only ~50% of patients in shock respond to fluid**, so half will gain nothing but oedema.",
+        "A **positive fluid balance raises mortality**, and a **high CVP is linked to death in sepsis**.",
+        "Echo is now **standard of care in ICU**: it finds the cause of shock, measures stroke volume directly and assesses structure, valves and diastolic function.",
+        "Remember that **being fluid responsive does not mean fluid is needed**."
+      ]},
+      {"h": "2. Stroke volume", "points": [
+        "**SV = VTI × 0.785 × D²** = 15 × 0.785 × 2.0² = **about 47 ml**.",
+        "VTI is measured with **pulsed-wave Doppler in the apical five-chamber view**; the adult LVOT diameter is ~2 cm.",
+        "**Check there is no aortic stenosis** before relying on LVOT measurements.",
+        "**Diameter error is squared**, so a small measurement error makes a large SV error; serial VTI changes avoid this."
+      ]},
+      {"h": "3. Dynamic indices", "points": [
+        "During positive pressure inspiration **RV preload falls and RV afterload rises**; **LV stroke volume falls a few beats later**.",
+        "**Big swings mean the heart is preload dependent**, on the steep part of its curve.",
+        "A **respiratory variation in LVOT velocity >20%** predicts response, so his 24% suggests he is fluid responsive.",
+        "For SV variation: **>12% predicts response, >14% has a high PPV, <10% a high NPV, and 12–14% is a grey zone**. These tests need sinus rhythm and a tidal volume ≥7 ml/kg, which he has."
+      ]},
+      {"h": "4. Fluid tolerance", "points": [
+        "Look for signs of a **high LV end-diastolic pressure**, which predicts pulmonary oedema.",
+        "**Mitral E/A >2**, **E/e′ >13** (high; <8 is normal) and **pulmonary vein S/D <1** suggest he will not tolerate fluid.",
+        "Check E/e′ before giving more fluid, especially as his CVP is already high.",
+        "Also look for **dynamic LVOT obstruction**, and re-scan whenever the clinical picture changes."
+      ]}
+    ],
+    "followup": "Why is absolute IVC size a poor predictor of fluid responsiveness, and which IVC measure is more useful in a ventilated patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman with urosepsis is breathing spontaneously on high-flow nasal oxygen and is in atrial fibrillation. She is hypotensive and oliguric. On TTE her LVOT VTI (averaged over several beats) is 14 cm semi-recumbent and 16 cm after a passive leg raise.",
+    "questions": [
+      "Why are respiratory variation indices unreliable in her?",
+      "How do you perform a passive leg raise, and is she a responder?",
+      "How else could you test fluid responsiveness with echo?",
+      "What are the limitations of echo-guided assessment?"
+    ],
+    "answer": [
+      {"h": "1. Unreliable dynamic indices", "points": [
+        "Respiratory variation relies on **controlled positive pressure ventilation**; **spontaneous breathing** invalidates it.",
+        "**Arrhythmia** makes beat-to-beat variation uninterpretable; in AF **beats should be averaged**.",
+        "Tidal volume **<7 ml/kg** also limits these tests.",
+        "IVC collapsibility in spontaneous breathing is **not validated**."
+      ]},
+      {"h": "2. Passive leg raise", "points": [
+        "Move her from **semi-recumbent to legs raised at 45°**, which **autotransfuses 300–500 ml** of venous blood.",
+        "A **rise in LVOT VTI of ≥12%** defines a responder.",
+        "Her VTI rose from 14 to 16 cm, a **14% increase**, so she is a **responder**.",
+        "PLR **works in AF and spontaneous breathing**, which is why it is the test of choice here; it acts as a 'virtual' fluid challenge."
+      ]},
+      {"h": "3. Fluid challenges", "points": [
+        "A real or virtual fluid challenge is the **gold standard**.",
+        "Conventional challenge: **500 ml crystalloid over 10–15 min**; a response is an **SV rise of 15%**.",
+        "**Mini-fluid challenge**: 100 ml colloid over 1 min; a **VTI rise of 10%** predicts response.",
+        "Before giving fluid, check **E/e′** for fluid tolerance."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "Echo is **not continuous**, so scans must be repeated.",
+        "Interpretation is harder with **RV failure, valve disease and arrhythmia**.",
+        "**High intra-abdominal pressure gives a false-negative PLR**, because venous return from the legs is impeded.",
+        "Static measures are generally unhelpful: a **small hyperkinetic LV with 'kissing ventricles'** shows overt hypovolaemia, but **LVH can mimic a small cavity**."
+      ]}
+    ],
+    "followup": "If she is a responder, does that mean you should give her more fluid? Explain."
+  }
+]

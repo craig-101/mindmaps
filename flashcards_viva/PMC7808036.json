@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man with a known laryngeal tumour presents to ED with 2 days of worsening stridor and a hoarse voice. He is sitting upright, SpO₂ 94% on air, RR 26 and able to speak in short sentences. ENT want to secure his airway.",
+    "questions": [
+      "How do you assess the level and urgency of his obstruction?",
+      "What holding measures can you use while you plan?",
+      "Which investigations help, and what are their limitations?",
+      "Where and with whom should his airway be managed?"
+    ],
+    "answer": [
+      {"h": "1. Level and urgency", "points": [
+        "**Glottic obstruction** classically causes **stridor and nocturnal dyspnoea**; tongue-base or epiglottic lesions cause drooling and stridor, and tracheal lesions (e.g. goitre) cause **expiratory stridor**.",
+        "Ask **how time-critical** this is and **whether holding measures will help**.",
+        "Define **where the lesion is and whether it is mobile**, together with ENT.",
+        "In chronic obstruction his **muscles are conditioned** to keep the airway open, but he may be **near a tipping point**.",
+        "Spontaneous breaths generate **negative pressure that promotes collapse**, and **all anaesthetic agents promote collapse** too."
+      ]},
+      {"h": "2. Holding measures", "points": [
+        "**HFNO** maintains patency, provides oxygen and **reduces work of breathing**; holding measures buy time to gather the team and plan.",
+        "**Steroids** reduce oedema and are low risk.",
+        "**Nebulised adrenaline 1–5 mg of 1:1000**.",
+        "**Heliox**, and **CPAP**, which splints the collapsing airway."
+      ]},
+      {"h": "3. Investigations", "points": [
+        "**Nasendoscopy** is quick and underused; **be present** rather than relying on drawings, and watch **dynamic change with breathing**.",
+        "A laryngeal view from above **does not predict the view at laryngoscopy**.",
+        "**CT** is supine and static, but allows virtual endoscopy.",
+        "**MRI** shows soft tissue well but is **slow and needs the patient flat**, which he may not tolerate."
+      ]},
+      {"h": "4. Place and team", "points": [
+        "**Theatre is best**; otherwise bring the team to the patient.",
+        "What matters most is the **right person with familiar equipment, in the right place, at the right time**.",
+        "**Agree backup and front-of-neck rescue plans before starting**, with a **surgeon ready for FONA or rigid bronchoscopy**.",
+        "Human factors featured in **40% of NAP4 cases**; limit attempts and move to the next plan."
+      ]}
+    ],
+    "followup": "Why might nebulised adrenaline and steroids be useful as holding measures, and why can they not replace a definitive plan?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 58-year-old woman with a supraglottic tumour causing stridor is listed for tracheostomy under anaesthesia. The surgeon asks you how you plan to manage her airway.",
+    "questions": [
+      "What are the options for securing her airway?",
+      "Compare awake fibreoptic intubation with awake videolaryngoscopy.",
+      "What is the case for and against an inhalational induction?",
+      "What is your final rescue plan?"
+    ],
+    "answer": [
+      {"h": "1. Options", "points": [
+        "**There is no single best approach**, there is no DAS guideline, and experts often disagree.",
+        "Options include **awake fibreoptic intubation, awake videolaryngoscopy, awake tracheostomy, IV induction with an NMBA, or inhalational induction**.",
+        "**Awake tracheostomy** is often called the gold standard, but the patient may not lie flat or still, and sedation risks further obstruction; use HFNO during it."
+      ]},
+      {"h": "2. Awake FOI vs awake VL", "points": [
+        "**Awake FOI is good for supraglottic and tongue-base lesions**, so suits her lesion.",
+        "FOI fails with **blood, secretions and agitation**, and can create a **'cork in the bottle'** if the glottis is tight.",
+        "**Asleep FOI accounted for 10 of 14 NAP4 failures**.",
+        "**Awake VL** is easier to learn and to stay competent in; a hyperangulated blade needs less lift.",
+        "VL is **good for laryngeal lesions** but **poor for tongue-base or epiglottic** lesions."
+      ]},
+      {"h": "3. Inhalational versus IV induction", "points": [
+        "With inhalational induction, **obstruction often worsens before adequate depth** is reached.",
+        "You **cannot wake the patient if the gas is trapped**; in NAP4 **only 4 of 27 were uneventful**, so it is not the safe default it was thought to be.",
+        "**IV induction with an NMBA** is increasingly accepted though debated: the NMBA may improve ventilation, and **HFNO plus VL extends safe apnoea time**.",
+        "**Sugammadex 16 mg/kg is no airway fix**: reversing block does not relieve fixed obstruction.",
+        "An alternative is **TIVA with HFNO, maintaining spontaneous ventilation**."
+      ]},
+      {"h": "4. Final rescue", "points": [
+        "Have the **surgeon ready for FONA or rigid bronchoscopy**.",
+        "**Surgical cricothyroidotomy is the technique of choice** for rescue.",
+        "Consider a **pre-emptive needle cricothyroidotomy** in selected cases.",
+        "**Limit attempts and move to the next plan**."
+      ]}
+    ],
+    "followup": "What did NAP4 show about the proportion of airway adverse outcomes caused by obstruction, and why was care judged poor?"
+  }
+]

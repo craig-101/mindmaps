@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg, 30-year-old motorcyclist arrives in ED after a high-speed collision. His GCS is 7, HR 125, BP 85/50 mmHg, and there is blood in his mouth. He is on a trauma board with head blocks, and a cervical spine injury has not been excluded.",
+    "questions": [
+      "Why does he need intubation and what makes his airway challenging?",
+      "How will you prepare the team and environment?",
+      "How will you protect his cervical spine?",
+      "Describe your induction, including drugs and doses.",
+      "How will you maximise first-pass success, and what if it fails?"
+    ],
+    "answer": [
+      {"h": "1. Indication and challenges", "points": [
+        "A **GCS ≤8 indicates a threatened airway**; the goals are to **secure a tube fast, oxygenate and prevent aspiration**.",
+        "There is **limited assessment time, unknown fasting status and reduced GCS**.",
+        "A **possible C-spine injury limits positioning**.",
+        "**Blood, swelling and distorted anatomy** make laryngoscopy harder; assume the airway is difficult."
+      ]},
+      {"h": "2. Team preparation", "points": [
+        "A **team leader**, with the **most senior airway clinician intubating**, a **trained assistant** and a **person for MILS**.",
+        "Use a **checklist** and a **daily-checked trolley** including VL, SADs and FONA kit.",
+        "Have **large-bore suction and capnography** ready.",
+        "Hold a **team brief, verbalise the plan for failure**, keep a **sterile cockpit** and encourage graded assertiveness."
+      ]},
+      {"h": "3. Cervical spine", "points": [
+        "C-spine injury occurs in **2–3% of blunt trauma**; he cannot be cleared by NEXUS criteria because he is not alert.",
+        "**Rigid collars are no longer recommended**; use **head blocks, tape and a hard mattress**.",
+        "Use **MILS during intubation**, accepting that it **makes laryngoscopy harder**."
+      ]},
+      {"h": "4. Induction", "points": [
+        "**Restore volume before induction** because he is shocked.",
+        "**Ketamine 2 mg/kg (140 mg)** is a popular choice.",
+        "**Rocuronium 1–1.2 mg/kg (70–84 mg)** or suxamethonium 1–2 mg/kg.",
+        "With a likely **brain injury**, prevent hypoxia and hypotension, have an **arterial line and vasopressors or blood ready**, and consider **fentanyl or lidocaine to blunt the ICP rise**.",
+        "**Avoid aggressive ventilation in hypovolaemia**; cricoid pressure is controversial."
+      ]},
+      {"h": "5. First-pass success and failure", "points": [
+        "**Complications rise with each attempt**, so make the first attempt the best.",
+        "Use a **hyperangulated VL from the first attempt** with a stylet or bougie.",
+        "Use **SALAD suction** for the soiled airway.",
+        "**If intubation fails, oxygenate first**; a **second-generation SAD may tamponade and protect**."
+      ]}
+    ],
+    "followup": "After intubation, what measures would you take to minimise rises in his intracranial pressure?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old man is rescued from a house fire with facial burns, soot in his mouth and a hoarse voice. A second patient in resus has a Le Fort III fracture and is struggling to breathe lying flat.",
+    "questions": [
+      "When and how should the burns patient be intubated?",
+      "What is a Le Fort III fracture and how does it affect airway management?",
+      "When is awake intubation appropriate in trauma?"
+    ],
+    "answer": [
+      {"h": "1. Burns", "points": [
+        "**Soot, hoarseness or stridor → intubate early**.",
+        "Airway **oedema worsens with fluid resuscitation**, so delay makes intubation harder.",
+        "Use an **uncut tube of ≥8.0 with subglottic suction**."
+      ]},
+      {"h": "2. Le Fort III fracture", "points": [
+        "In a Le Fort III fracture the **face is detached from the cranium**, and there may be a **CSF leak**.",
+        "**Let the patient sit up** to breathe, and the midface segment can be **pulled forward** to relieve obstruction.",
+        "Have **ENT standby**; options include awake, **submental or retromolar** intubation.",
+        "An **NPA is relatively contraindicated with a skull base fracture**, so weigh the benefit."
+      ]},
+      {"h": "3. Awake intubation", "points": [
+        "If the airway is **predicted to be very difficult**, intubate **awake in theatre**, with **FONA standby**.",
+        "Assess with a **modified LEMON, nasendoscopy and ultrasound** to locate the cricothyroid membrane.",
+        "Involve **OMF or ENT** with facial or laryngeal injury.",
+        "In an **agitated** patient, a **delayed sequence induction with ketamine** can allow preoxygenation."
+      ]}
+    ],
+    "followup": "How would you manage a trauma patient who is actively vomiting or bleeding into the airway?"
+  }
+]

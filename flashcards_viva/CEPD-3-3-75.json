@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old obese man with hypertension attends pre-assessment before elective inguinal hernia repair. His wife reports loud snoring and episodes where he stops breathing at night, and he admits to falling asleep while driving. He drinks heavily at weekends and has a large neck.",
+    "questions": [
+      "What condition do you suspect, and how is it defined?",
+      "Explain the pathophysiology of his night-time events.",
+      "How would you confirm the diagnosis and grade severity?",
+      "What are the long-term consequences if it is left untreated?"
+    ],
+    "answer": [
+      {
+        "h": "1. Suspected diagnosis and definitions",
+        "points": [
+          "**Obstructive sleep apnoea** is suspected: a large neck, obesity and hypertension should raise suspicion, and simple questions are **snore? sleepy? breath-holding?**",
+          "An **apnoea is absence of airflow for > 10 s**; a **hypopnoea is a > 50% reduction**.",
+          "**OSA is > 5 events per hour**; **OSAS** is OSA **plus daytime sleepiness**, which he has.",
+          "His risk factors include **obesity, male sex, age and alcohol**."
+        ]
+      },
+      {
+        "h": "2. Pathophysiology",
+        "points": [
+          "He has a **narrow, floppy pharynx**, and **pharyngeal dilator tone falls in sleep**.",
+          "The airway **collapses behind the tongue and palate**.",
+          "Each obstruction ends with an **arousal and a 'heroic' snore**, and blood pressure can rise to **240/120**.",
+          "Repeated **arousals fragment sleep**, producing the daytime symptoms; OSA is **worse supine**."
+        ]
+      },
+      {
+        "h": "3. Diagnosis and severity",
+        "points": [
+          "History of snoring and **witnessed apnoea** is the starting point.",
+          "**Polysomnography is the gold standard**; limited cardiorespiratory studies are an alternative.",
+          "**Oximetry finds severe OSA only**, so a normal oximetry study does not exclude milder disease.",
+          "Severity uses the **AHI**: in the Lugaresi system grade 0 is AHI 1–10, grade 2 is AHI 30–80, and **grade 3 (sustained hypoxaemia) is the worst**.",
+          "Today **STOP-Bang** (2008) is the standard screening tool."
+        ]
+      },
+      {
+        "h": "4. Consequences",
+        "points": [
+          "**Somnolence**, with a **20-fold increase in road accidents** — relevant given he falls asleep driving.",
+          "Cardiovascular: **hypertension, ischaemic heart disease and stroke**.",
+          "**Pulmonary hypertension and cor pulmonale**.",
+          "Also **reflux** and **low growth hormone and testosterone**."
+        ]
+      }
+    ],
+    "followup": "Why is overnight oximetry alone insufficient to rule out OSA?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with severe OSA confirmed on polysomnography is listed for elective laparoscopic cholecystectomy. He has just been prescribed nasal CPAP but has not yet started it. He also has signs of right heart failure.",
+    "questions": [
+      "How does nasal CPAP work, and what pressures are used?",
+      "Would you proceed with surgery now?",
+      "What are the anaesthetic concerns?",
+      "How would you manage him postoperatively?"
+    ],
+    "answer": [
+      {
+        "h": "1. Nasal CPAP",
+        "points": [
+          "**Nasal CPAP is the treatment of choice** for grades 1–3; it acts as a **pneumatic splint** (Sullivan, 1981).",
+          "Pressures of **7–15 cmH₂O** are used and **compliance exceeds 80%**.",
+          "Early on there is a **REM and slow-wave sleep rebound**.",
+          "Other options include weight loss, less alcohol and sedatives, avoiding supine sleep, stopping smoking, mandibular advancement devices for mild positional OSA, and surgery (UPPP gives little lasting benefit; tracheostomy is a last resort)."
+        ]
+      },
+      {
+        "h": "2. Timing of surgery",
+        "points": [
+          "For elective surgery it is reasonable to **delay surgery for 3–4 weeks to establish CPAP**.",
+          "With **right heart failure**, **bilevel NIV** is indicated rather than CPAP, with later **weaning to CPAP**.",
+          "This is **elective** surgery, so the benefit of established CPAP outweighs a short delay."
+        ]
+      },
+      {
+        "h": "3. Anaesthetic concerns",
+        "points": [
+          "Expect **difficult mask ventilation and difficult intubation**.",
+          "**Sedatives and opioids worsen OSA**, so minimise them.",
+          "**Anaesthetics**, like alcohol and sedatives, are recognised risk factors for OSA."
+        ]
+      },
+      {
+        "h": "4. Postoperative care",
+        "points": [
+          "He should **bring his own CPAP (or NIV) machine to recovery**.",
+          "Nurse in a **monitored bed** postoperatively given severe disease.",
+          "Give **supplemental oxygen via the mask port** of his device."
+        ]
+      }
+    ],
+    "followup": "Which patient groups with craniofacial or endocrine conditions are at increased risk of OSA?"
+  }
+]

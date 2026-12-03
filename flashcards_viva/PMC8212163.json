@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with pneumonia has a MAP of 55 mmHg, lactate 4.2 mmol/L, oliguria and mottled knees after 2 litres of crystalloid. You have started noradrenaline, which has now reached 0.55 µg/kg/min, with MAP 62 mmHg. Echo shows a hyperdynamic LV and normal RV.",
+    "questions": [
+      "What is shock and what types exist? What is the likely type here?",
+      "Explain the pathophysiology of vasodilatation in septic shock.",
+      "How would you assess his circulation to guide therapy?",
+      "How would you manage his refractory hypotension, and what is the trial evidence?"
+    ],
+    "answer": [
+      {"h": "1. Definition and types", "points": [
+        "Shock is **acute circulatory failure with inadequate cellular oxygen utilisation**.",
+        "Types are **distributive, cardiogenic, hypovolaemic and obstructive**, and they often coexist.",
+        "**Septic shock is the most common type**, with ICU mortality around 35%.",
+        "Septic shock combines **vasodilatation, hypovolaemia and myocardial depression**; his hyperdynamic LV suggests vasodilatation predominates."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "Venous return is driven by the gradient between **mean systemic filling pressure and right atrial pressure** (MSFP − RAP), so loss of venous tone reduces it.",
+        "Vascular tone falls because of **nitric oxide, prostacyclin and down-regulated receptors**.",
+        "There is a **relative vasopressin deficiency**, which is a rationale for adding vasopressin.",
+        "Septic **LV depression recovers over 8–10 days**."
+      ]},
+      {"h": "3. Assessment", "points": [
+        "**Profile the circulation before choosing a drug**: echo, thermodilution and dynamic fluid-responsiveness tests.",
+        "Clinical perfusion markers: **mentation, urine output and mottling**.",
+        "Biochemical markers: **lactate, ScvO₂ and the CO₂ gap**.",
+        "**Always look for RV failure**, and **repeat echo after each intervention**."
+      ]},
+      {"h": "4. Refractory shock", "points": [
+        "Fill first if fluid responsive (**boluses of 4 ml/kg**, reassessing after each), then vasopressor to a **MAP of 65 mmHg**.",
+        "With **noradrenaline >0.5 µg/kg/min** he is refractory: **add vasopressin or adrenaline, and steroids**.",
+        "**Vasopressin 0.01–0.04 U/min** is second line; it causes less AF but more digital ischaemia. **VASST/VANISH** found it equivalent to noradrenaline with less need for RRT.",
+        "**CATS/CAT**: adrenaline was equivalent to noradrenaline, but it raises lactate and glucose and causes arrhythmias.",
+        "Use an **inotrope only if myocardial depression dominates**, which echo does not show here."
+      ]}
+    ],
+    "followup": "Why would you avoid dopamine, and is there any situation where it is appropriate?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man is admitted to the coronary care unit after an anterior myocardial infarction. He is cold and clammy, BP 82/50 mmHg, with pulmonary oedema and oliguria. A trainee suggests a metaraminol infusion through his peripheral cannula.",
+    "questions": [
+      "How does your vasoactive strategy differ in cardiogenic shock?",
+      "Compare the pharmacology of noradrenaline, adrenaline and phenylephrine.",
+      "What is the role of metaraminol and the other non-catecholamine agents?",
+      "How would you approach obstructive and hypovolaemic shock?"
+    ],
+    "answer": [
+      {"h": "1. Cardiogenic shock", "points": [
+        "The commonest cause is **MI with LV failure**: **revascularise** and optimise preload.",
+        "**Dobutamine is first-line, levosimendan second.**",
+        "Vasopressors **raise afterload** on a failing ventricle, so titrate them carefully.",
+        "**Individualise therapy to the predominant shock type** and adapt as physiology changes."
+      ]},
+      {"h": "2. Catecholamines and α-agonists", "points": [
+        "**Noradrenaline 0.01–0.5 µg/kg/min** is first line in septic shock.",
+        "**Adrenaline** acts on **β-receptors at low doses and α at >0.1 µg/kg/min**; it raises lactate and glucose and causes arrhythmias.",
+        "**Phenylephrine 0.4–4 µg/kg/min** is a pure α-agonist that **can reduce cardiac output**, with higher mortality than noradrenaline.",
+        "**Dopamine** causes more arrhythmias and **SOAP II** showed this; avoid except in bradycardia-driven shock."
+      ]},
+      {"h": "3. Metaraminol and non-catecholamines", "points": [
+        "**Metaraminol 0.5–1 mg boluses** can be given **peripherally**; like phenylephrine it causes **reflex bradycardia**.",
+        "**Angiotensin II** raised MAP in **ATHOS-3**.",
+        "**Methylene blue** causes a **falsely low SpO₂**.",
+        "**Selepressin** showed no benefit in SEPSIS-ACT."
+      ]},
+      {"h": "4. Obstructive and hypovolaemic shock", "points": [
+        "PE, tamponade and tension pneumothorax: **relieve the obstruction**.",
+        "**Noradrenaline can help the RV in PE.**",
+        "Hypovolaemia: **restore volume and control bleeding**.",
+        "**Early vasopressor use in trauma may increase mortality.**"
+      ]}
+    ],
+    "followup": "What future approaches, such as dynamic arterial elastance, might individualise vasopressor therapy?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with a tracheal tumour has severe stridor and cannot lie flat. CT shows the tracheal lumen narrowed to 4 mm just below the cords. He is haemodynamically stable with no vascular compression. He is listed for rigid bronchoscopy and tumour debulking at an ECMO centre.",
+    "questions": [
+      "Why are conventional airway techniques dangerous here?",
+      "When should ECMO be planned, and in what mode?",
+      "Would you choose VV or VA ECMO, and how would you configure it?",
+      "How would you conduct cannulation?"
+    ],
+    "answer": [
+      {"h": "1. Why conventional techniques fail", "points": [
+        "**GA and sedation can kill** in severe lower airway obstruction.",
+        "A **tube may not pass the lesion**.",
+        "**Jet ventilation risks barotrauma** because expiration is impaired.",
+        "**Front-of-neck access may sit proximal** to the obstruction; ECMO gives full support during prolonged apnoea."
+      ]},
+      {"h": "2. When and how to plan", "points": [
+        "Plan ECMO for **subglottic obstruction with severe symptoms** or a **tracheal diameter <5 mm** in adults; he has both.",
+        "In adults, **symptoms predict risk better than size**.",
+        "**Elective ECMO** means cannulating awake before induction; this is preferred because **rescue ECMO carried high mortality (4 of 5 died)**.",
+        "Manage in an **experienced MDT ECMO centre**."
+      ]},
+      {"h": "3. VV configuration", "points": [
+        "**VV is preferred** because there is **no differential hypoxaemia** during apnoea.",
+        "Flow must be **≥60% of cardiac output**, targeting ≥60% of 2.4 L/m²/min × BSA.",
+        "He is orthopnoeic, so **femorofemoral** cannulation in reverse Trendelenburg is appropriate (femorojugular gives higher flow if he could lie flat).",
+        "Keep **cannula tips ≥7 cm apart**, adding SVC drainage if higher flow is needed."
+      ]},
+      {"h": "4. Cannulation", "points": [
+        "Cannulate **awake under local anaesthesia, light sedation and HFNO**.",
+        "Multistage **21–29 Fr venous drainage** cannulae; femoral return 21–23 Fr; calculate achievable flow before cannulating.",
+        "Give **heparin 3,000–5,000 units** at cannulation; protamine once flows are established is reasonable because **bleeding risk outweighs circuit thrombosis** in the short term.",
+        "Wean once spontaneous ventilation or a secure airway is established."
+      ]}
+    ],
+    "followup": "During the procedure, the venous line starts to 'chatter'. What is happening and how would you respond?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman with a large anterior mediastinal mass is listed for biopsy. She has facial swelling and distended neck veins consistent with SVC syndrome, and echocardiography shows compression of the right ventricular outflow tract.",
+    "questions": [
+      "Which ECMO mode is indicated and why?",
+      "What is differential (Harlequin) hypoxaemia and how can it be prevented?",
+      "Compare standby and elective ECMO strategies.",
+      "In a different patient on VV ECMO, the venous drainage line saturation is 85% and SpO₂ is falling. What are the possible causes and how would you manage them?"
+    ],
+    "answer": [
+      {"h": "1. Mode", "points": [
+        "**VA ECMO** is indicated for **SVC syndrome or PA/RVOT compression**, and if haemodynamically unstable.",
+        "A stable patient with vascular involvement could be managed with **standby** ECMO instead.",
+        "Cardiopulmonary bypass has been superseded: it needs **more heparin and prime** and causes more bleeding."
+      ]},
+      {"h": "2. Differential hypoxaemia", "points": [
+        "With femoral VA ECMO, **retrograde flow meets native cardiac output**.",
+        "The **heart and brain receive deoxygenated** blood ejected by the native heart.",
+        "Prevent by **draining from the SVC instead of the IVC**, or a **V-AV** circuit splitting return to the femoral artery and right internal jugular vein.",
+        "Central VA avoids it but needs sternotomy or axillary access."
+      ]},
+      {"h": "3. Standby versus elective", "points": [
+        "Standby means **5 Fr femoral sheaths, a primed circuit and the team ready**.",
+        "In high-risk mediastinoscopy, standby patients needed **VA ECMO in 19%**.",
+        "Standby is **time-critical if sheaths fail**.",
+        "Rescue ECMO has high mortality, so the aim is to identify high-risk patients early."
+      ]},
+      {"h": "4. Troubleshooting", "points": [
+        "**Recirculation**: a venous line SpO₂ **>80%** suggests returned blood is being drained again, so **separate the cannula tips**.",
+        "**Oxygenator failure** is shown by a rising transmembrane pressure gradient.",
+        "Add **HFNO**, and **resume ventilation** if hypoxic.",
+        "Access insufficiency causes line chatter: give fluid and reduce flow rather than increasing RPM, check for kinks and consider paralysis."
+      ]}
+    ],
+    "followup": "How would you decannulate a VV ECMO patient safely at the end of the procedure?"
+  }
+]

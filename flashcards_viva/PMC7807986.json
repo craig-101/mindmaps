@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old man with a BMI of 36 kg/m² and chronic bronchitis smokes 20 cigarettes a day and had his last cigarette 30 minutes before arriving in the anaesthetic room for a laparoscopic cholecystectomy. His SpO₂ reads 99% on air.",
+    "questions": [
+      "How reliable is his SpO₂ reading and why?",
+      "What are the cardiovascular effects of nicotine and carbon monoxide?",
+      "What is his risk of intraoperative respiratory events?",
+      "What pharmacological interactions might you expect?"
+    ],
+    "answer": [
+      {"h": "1. Carbon monoxide and SpO₂", "points": [
+        "Smokers have **COHb of 2–12%** versus <1.5% in non-smokers.",
+        "CO has **about 300 times greater affinity** for Hb than oxygen and **left-shifts the dissociation curve**, reducing unloading to tissues.",
+        "**Pulse oximetry reads falsely high**, so oxygen delivery is overestimated.",
+        "Check **COHb on a blood gas** if SpO₂ seems too good; its half-life on air is 4 h."
+      ]},
+      {"h": "2. Cardiovascular effects", "points": [
+        "Each cigarette delivers about 2 mg nicotine, which **releases catecholamines**, increasing cardiac output and causing arrhythmias.",
+        "Smoking **increases O₂ demand while reducing O₂ delivery**.",
+        "Arrhythmias occur with **COHb as low as 4–5%**.",
+        "There is a 3–4 times increase in coronary heart disease, plus atherosclerosis, PVD, VTE and stroke."
+      ]},
+      {"h": "3. Respiratory events", "points": [
+        "Overall relative risk of respiratory events is **1.8**, rising to **2.3 in young smokers and 6.3 if young and obese**.",
+        "**Bronchospasm relative risk is 25.7** in young smokers with bronchitis, which describes him.",
+        "Mechanisms: **airway hyperreactivity** (cough, laryngospasm), increased mucus with impaired ciliary clearance, and raised closing volume with V/Q mismatch.",
+        "Expect airway reactivity at **induction and emergence**; other events include reintubation, aspiration and hypoxaemia."
+      ]},
+      {"h": "4. Pharmacology", "points": [
+        "Smoke **induces CYP1A2**, increasing **opioid requirement**.",
+        "**CYP2E1 induction** is associated with **less PONV**.",
+        "A **lax lower oesophageal sphincter** increases GORD and aspiration risk.",
+        "Nicotine is metabolised by CYP2A6 with a half-life of 30 min."
+      ]}
+    ],
+    "followup": "If he had stopped smoking on the morning of surgery, what benefit would that have given him?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old woman with a 40 pack-year history attends preoperative assessment 8 weeks before an elective anterior resection. She asks whether there is any point stopping smoking now and whether stopping close to surgery could be harmful.",
+    "questions": [
+      "What postoperative complications is she at risk of?",
+      "What would you tell her about the timing of cessation?",
+      "How would you deliver Very Brief Advice?",
+      "What pharmacotherapy options are available?"
+    ],
+    "answer": [
+      {"h": "1. Postoperative risk", "points": [
+        "**30-day mortality OR 1.38**.",
+        "**Pneumonia OR 2.09** and unplanned intubation OR 1.87.",
+        "MI, stroke, wound infection and septic shock, through impaired immunity and wound healing.",
+        "**Anastomotic leak**, longer stay and ICU admission, which is especially relevant for a bowel anastomosis."
+      ]},
+      {"h": "2. Timing", "points": [
+        "**Longer abstinence gives greater benefit**; ≥4 weeks gives a larger effect.",
+        "There is **no harm from stopping close to surgery**.",
+        "Even stopping on the day allows CO and nicotine to clear.",
+        "Mucociliary clearance improves after about a week and cough and wheeze within weeks; the RCoA advises quitting several weeks before surgery and not smoking on the day."
+      ]},
+      {"h": "3. Very Brief Advice", "points": [
+        "**Ask**: record smoking history in pack-years.",
+        "**Advise**: the best approach is medication plus specialist support.",
+        "**Act**: inform, refer and prescribe, for example to the local NHS Stop Smoking Service.",
+        "Surgery is a **'teachable moment'**, and combined behavioural support and drugs work best."
+      ]},
+      {"h": "4. Pharmacotherapy", "points": [
+        "**Nicotine replacement** as patch, gum or spray.",
+        "**Bupropion**, with dopaminergic and adrenergic actions.",
+        "**Varenicline**, a nicotinic partial agonist.",
+        "**E-cigarettes** are likely less harmful, but long-term effects are unknown."
+      ]}
+    ],
+    "followup": "What long-term benefits of quitting could you tell her about beyond the perioperative period?"
+  }
+]

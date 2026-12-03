@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man with a supraglottic tumour presents for elective laryngoscopy and biopsy. He has a hoarse voice and intermittent stridor on exertion. His bedside airway tests (Mallampati, thyromental distance, mouth opening) are unremarkable.",
+    "questions": [
+      "How reassured are you by his normal bedside airway tests?",
+      "How would you further assess his airway before induction?",
+      "Describe how you would perform awake flexible nasoendoscopy.",
+      "What are the limitations and risks of this assessment?"
+    ],
+    "answer": [
+      {"h": "1. Limits of bedside tests", "points": [
+        "Traditional bedside tests have **poor sensitivity and positive predictive value** for difficulty.",
+        "In closed claims analyses **76% had predictors** of difficulty, and **three-quarters involved judgement failures**.",
+        "In NAP4, **43 of 133 events occurred in patients with head and neck pathology**, and this group accounted for **about three-quarters of emergency front-of-neck access**."
+      ]},
+      {"h": "2. Advanced assessment", "points": [
+        "**Flexible nasoendoscopy** shows the effect of supraglottic and glottic pathology; NAP4 recommends considering it **before GA in a patient with a neck mass or stridor**.",
+        "It **changed the airway plan in 26%**.",
+        "**Virtual endoscopy** from existing CT or MRI DICOM files gives a 3-D fly-through, **changed the plan in 48% (90% more cautious)** and is more accurate for supraglottic to infraglottic lesions.",
+        "**Airway ultrasound** adds real-time information."
+      ]},
+      {"h": "3. Technique", "points": [
+        "Use a **2.7–3.5 mm scope** to view from the nasal passages to the glottis.",
+        "Position the patient **sitting or semi-recumbent**, with **monitoring and rescue equipment ready**.",
+        "**Check the patency of each naris**; warm the tip on the tongue to **stop fogging**.",
+        "Apply **topical local anaesthetic plus vasoconstrictor**, and **record the examination**."
+      ]},
+      {"h": "4. Limitations and risks", "points": [
+        "With **stridor** (or epiglottitis) it should be done by an **experienced operator, often ENT**.",
+        "Complications include **laryngospasm, airway obstruction and epistaxis**; craniofacial trauma is a relative contraindication.",
+        "The **awake view does not equal the view after induction**, because of **loss of tone**, so it may overestimate the airway."
+      ]}
+    ],
+    "followup": "What are the limitations of virtual endoscopy in an acutely deteriorating airway?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman at term with a BMI of 45 needs an emergency caesarean section under general anaesthesia. Her neck landmarks are impalpable. You have an ultrasound machine with linear and curvilinear probes.",
+    "questions": [
+      "How can ultrasound help before induction in this patient?",
+      "What ultrasound measurements may predict difficult intubation?",
+      "What other airway uses of point-of-care ultrasound do you know?",
+      "What are the limitations of airway ultrasound?"
+    ],
+    "answer": [
+      {"h": "1. Before induction", "points": [
+        "**Mark the cricothyroid membrane with ultrasound while she is awake**; ultrasound **beats palpation** in **obese and pregnant** patients.",
+        "Assessment of **gastric volume** is also possible.",
+        "Airway ultrasound uses **linear and curvilinear probes** and is **quick to learn**."
+      ]},
+      {"h": "2. Predicting difficulty", "points": [
+        "**Tongue thickness > 6.1 cm** predicts difficult intubation.",
+        "A **tongue:thyromental distance ratio > 0.87** also predicts difficulty.",
+        "The **vocal cords** can be seen through the **thyrohyoid window**."
+      ]},
+      {"h": "3. Other uses", "points": [
+        "Measuring **subglottic diameter** to choose **paediatric tube size**.",
+        "Detecting **oesophageal intubation**, but **not instead of capnography**.",
+        "**Pre-tracheostomy** scanning to identify **vessels, depth and tracheal ring level**."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "Ultrasound is **operator-dependent**.",
+        "It **cannot see past air**, which limits views of the airway lumen.",
+        "The **evidence base is still developing**."
+      ]}
+    ],
+    "followup": "Why should ultrasound never replace capnography for confirming tracheal intubation?"
+  }
+]

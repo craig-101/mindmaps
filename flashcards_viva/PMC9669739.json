@@ -1,0 +1,85 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 80 kg, 68-year-old man with small bowel obstruction is listed for emergency laparotomy. He has an NG tube in situ draining bilious fluid, is tachycardic and his MACOCHA score is 1. He has a serum K⁺ of 6.2 mmol/l from acute kidney injury.",
+    "questions": [
+      "Why does he need an RSI, and what are the risks?",
+      "How will you prepare and preoxygenate him?",
+      "Which drugs and doses will you use, and why?",
+      "What is your view on cricoid pressure?",
+      "Intubation fails. What do you do?"
+    ],
+    "answer": [
+      {"h": "1. Indication and risk", "points": [
+        "He is an **emergency patient with bowel obstruction**, so not fasted: a clear indication for RSI.",
+        "**Pulmonary aspiration remains the commonest cause of anaesthesia-related death and brain damage**.",
+        "**Failed intubation is ~1:300 at RSI versus 1:2000 electively**.",
+        "Other risks are **hypoxia, hypotension and aspiration**, including at extubation."
+      ]},
+      {"h": "2. Preparation and preoxygenation", "points": [
+        "**Reliable IV or IO access**, about **20° head-up**, and **aspirate the NG tube and leave it open**.",
+        "**Suction on and under the pillow**, **waveform capnography**, **VL** (improves first-pass success) and a **bougie ready**.",
+        "Allocate roles (intubator, assistant/cricoid, leader, runner) and use the **DAS checklist**, verbalising the airway plan.",
+        "Preoxygenate with **3 min tidal breathing or 8 vital capacity breaths** to an **FeO₂ ≥0.85**, **not via a self-inflating bag** (valve resistance).",
+        "Add **nasal O₂ at 15 l/min** for apnoeic oxygenation."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "Use a **predetermined induction dose**, e.g. **propofol 1–3 mg/kg (80–240 mg)**, or **etomidate 0.2–0.3 mg/kg** or **ketamine 1–2 mg/kg** if shocked.",
+        "**Avoid suxamethonium** because he is **hyperkalaemic**.",
+        "Use **rocuronium 1–1.2 mg/kg (80–96 mg)**, with **sugammadex 16 mg/kg (1280 mg)** available.",
+        "Give the NMBA **with no delay after the hypnotic**, and ensure **full paralysis before airway instrumentation**.",
+        "**Inflate the cuff before positive pressure**; fentanyl 1–3 µg/kg is optional."
+      ]},
+      {"h": "4. Cricoid pressure", "points": [
+        "**10 N awake, increasing to 30 N once unconscious**.",
+        "The **oesophagus is often lateral to the cricoid**.",
+        "The **IRIS RCT** found aspiration of **0.6% with versus 0.5% without**.",
+        "It **worsens the laryngoscopic view and mask or SGA ventilation**, so **release it if there is difficulty**; under PUMA it is optional."
+      ]},
+      {"h": "5. Failed intubation", "points": [
+        "**Focus on rescue oxygenation**.",
+        "Use **two-handed mask ventilation with adjuncts, or an SGA**.",
+        "Keep **inspiratory pressure ≤15 cmH₂O** to limit gastric insufflation.",
+        "**Wake only if the case is not time-critical**; his bowel obstruction may make waking inappropriate."
+      ]}
+    ],
+    "followup": "What did gastric ultrasound studies show about the stomach contents of apparently fasted patients?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about the history and evolution of rapid sequence induction, and the PUMA universal principles.",
+    "questions": [
+      "Outline the history of RSI.",
+      "Which patients need RSI?",
+      "What are the PUMA recommended and optional components?",
+      "How is RSI adapted in obstetrics?"
+    ],
+    "answer": [
+      {"h": "1. History", "points": [
+        "**Mendelson (1946)** described obstetric aspiration.",
+        "**Sellick** described cricoid pressure in **1961**.",
+        "**Stept and Safar (~1970)** described a 15-step 'rapid induction'.",
+        "**'Modified RSI' is poorly defined**, which is why universal principles were proposed."
+      ]},
+      {"h": "2. Indications", "points": [
+        "**Fasted patients at risk**: hiatus hernia, GORD, bariatric patients.",
+        "**Emergency** patients who are not fasted or have obstruction, pain or upper GI bleeding.",
+        "**Obstetrics beyond 20 weeks**, and **critical care intubation**.",
+        "**Gastroparesis** from diabetes, CKD or neuromuscular disease."
+      ]},
+      {"h": "3. PUMA", "points": [
+        "PUMA splits components into **recommended, suggested and optional**.",
+        "**Recommended**: preoxygenation, suction, reliable access, bougie ready, predetermined induction dose, **no delay between hypnotic and rapid NMBA**, **full paralysis before instrumentation**, **cuff up before positive pressure**.",
+        "**Optional**: cricoid pressure, NG tube, antacids and avoiding mask ventilation.",
+        "**Paratracheal pressure** may cause less gastric insufflation."
+      ]},
+      {"h": "4. Obstetrics", "points": [
+        "**Gentle mask ventilation** is acceptable.",
+        "Use **apnoeic oxygenation**, which helps in obstetric and obese patients.",
+        "**Videolaryngoscopy is first line**.",
+        "A **ramped** position helps in obese and obstetric patients."
+      ]}
+    ],
+    "followup": "When should suxamethonium be avoided in burns patients, and why does that timing matter?"
+  }
+]

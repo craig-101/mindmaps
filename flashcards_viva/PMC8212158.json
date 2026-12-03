@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old, 80 kg man with pneumonia needs intubation on ICU. After intubation he has moderate–severe ARDS: PaO₂ 11 kPa on FiO₂ 0.9 (P/F 12.2 kPa, about 92 mmHg) with PEEP 14 cmH₂O, and he is dyssynchronous with breath stacking.",
+    "questions": [
+      "Which neuromuscular blocker would you use for intubation, and why?",
+      "What is the evidence for neuromuscular blockade in ARDS?",
+      "How might paralysis help his lungs?",
+      "If you start an infusion, how will you monitor and protect him?"
+    ],
+    "answer": [
+      {"h": "1. Intubation", "points": [
+        "ICU intubation is hazardous: **up to 30% fail first pass** and **up to 25% desaturate below 80%**.",
+        "**Rocuronium 1.2 mg/kg** (96 mg for him) is **equivalent to suxamethonium for first-pass success**.",
+        "**Suxamethonium is best avoided in the critically ill** (hyperkalaemia, MH, neuromuscular disease).",
+        "Keep **sugammadex available**."
+      ]},
+      {"h": "2. ARDS evidence", "points": [
+        "**ACURASYS (2010)**: cisatracurium reduced 90-day mortality in patients with P/F <150 mmHg.",
+        "**ROSE (2019)**: no mortality benefit, with high PEEP and lighter sedation in controls.",
+        "Meta-analyses: **better oxygenation and less barotrauma; mortality benefit uncertain**.",
+        "UK guidance: a **48-hour cisatracurium infusion in moderate–severe ARDS** (weak recommendation), then reassess."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "Abolishes **reverse triggering and breath stacking**.",
+        "Reduces **patient self-inflicted lung injury**.",
+        "Improves **ventilator synchrony and compliance**."
+      ]},
+      {"h": "4. Monitoring and protection", "points": [
+        "Cisatracurium 0.15 mg/kg then **0.06–0.18 mg/kg/h**; it undergoes **Hofmann degradation**.",
+        "Use **quantitative TOF monitoring always**: it allows lower doses and faster recovery; **oedema distorts TOF and facial muscles are unreliable**.",
+        "**Deepen sedation when paralysed**: the light-sedation era raises awareness risk; watch for tachycardia, hypertension and sweating. Processed EEG has conflicting evidence.",
+        "**Scheduled eye care**: lubricate and close the lids."
+      ]}
+    ],
+    "followup": "Paralysis abolishes which clinical signs, and how do you compensate for this?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman with septic shock, AKI and liver dysfunction has been on a rocuronium infusion for several days for severe ARDS. She is also receiving gentamicin, magnesium, furosemide and hydrocortisone, and is acidotic. When sedation is lightened she has profound limb weakness.",
+    "questions": [
+      "Why might her neuromuscular block be prolonged?",
+      "What is ICU-acquired weakness and what are her risk factors?",
+      "How would you reverse the block?",
+      "She later shows signs of possible brainstem death. What must you do before testing?"
+    ],
+    "answer": [
+      {"h": "1. Altered pharmacology", "points": [
+        "Block is **prolonged by acidosis, renal and hepatic failure**: she has all three.",
+        "It is **potentiated by magnesium, aminoglycosides, diuretics, and β- and Ca-channel blockers**.",
+        "In obesity, use **one consistent weight (ideal or adjusted)**."
+      ]},
+      {"h": "2. ICU-acquired weakness", "points": [
+        "It may be a **polyneuropathy, myopathy or neuromyopathy**.",
+        "Risks include **sepsis, hyperglycaemia, steroids and vasopressors**.",
+        "**48-hour infusions show no clear increase** in ICUAW, but **risk may rise with prolonged infusions** like hers."
+      ]},
+      {"h": "3. Reversal", "points": [
+        "**Sugammadex reverses rocuronium and vecuronium** and has been **used safely in renal failure**.",
+        "Confirm recovery with **quantitative TOF**."
+      ]},
+      {"h": "4. Brainstem testing", "points": [
+        "**Exclude residual neuromuscular block before brainstem testing**.",
+        "**Document TOF before stopping sedation or testing for brainstem death**."
+      ]}
+    ],
+    "followup": "How would you use neuromuscular blockers in a patient with a known neuromuscular disorder?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An examiner asks about the non-ARDS indications for neuromuscular blocking drugs on the ICU, including proning, raised ICP, seizures and transfer.",
+    "questions": [
+      "When and why would you use NMB around proning?",
+      "What is its role in raised ICP?",
+      "What other indications are there?",
+      "What are the precautions in status epilepticus?"
+    ],
+    "answer": [
+      {"h": "1. Proning", "points": [
+        "**Start NMB before proning**, as is guideline practice.",
+        "It **prevents accidental extubation or disconnection** while prone.",
+        "It is also useful for **suction, airway handling and transfer**."
+      ]},
+      {"h": "2. Raised ICP", "points": [
+        "Use only **if sedation, ventilation and CPP measures fail**."
+      ]},
+      {"h": "3. Other indications", "points": [
+        "**Abdominal compartment syndrome (IAP >20 mmHg)**: a temporising measure.",
+        "**Therapeutic hypothermia**: for shivering after analgesia and sedation have been optimised.",
+        "**Transfer**: follow ICS guidance and **have an NMBD drawn up** if one has not been given.",
+        "In **COVID-19, 60–85%** of ventilated patients received NMBDs."
+      ]},
+      {"h": "4. Status epilepticus", "points": [
+        "Use NMB for **intubation only**.",
+        "If paralysis is continued, **continuous EEG is needed**, because paralysis abolishes the visible signs of seizures."
+      ]}
+    ],
+    "followup": "Why should neostigmine be used cautiously in myotonic dystrophy?"
+  }
+]

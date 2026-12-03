@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man with a BMI of 45 kg/m² had a percutaneous tracheostomy on ICU 4 days ago. While he is being turned, the ventilator alarms with low tidal volumes, there is an audible leak and his SpO₂ falls to 85%. He has developed swelling of the neck.",
+    "questions": [
+      "What has probably happened, and how will you manage it?",
+      "What should be at the bedside of every tracheostomy patient?",
+      "What problems arise if the tube is too short or too long, and how do you check position?",
+      "How would you choose a tube for this patient?"
+    ],
+    "answer": [
+      {"h": "1. Displacement", "points": [
+        "**Displacement on moving the patient is the commonest critical incident**, and an intermittent leak means malposition until proven otherwise.",
+        "Follow the **colour-coded NTSP algorithm**: use **capnography early**.",
+        "**Never force or trial ventilation through a possibly displaced tube**: this causes **surgical emphysema**, as his neck swelling suggests; check for pneumothorax.",
+        "**Oxygenate both face and stoma**.",
+        "**Remove the inner cannula before passing a suction catheter**, and if the tube is blocked or displaced **remove it early, not as a last resort**."
+      ]},
+      {"h": "2. Bedside essentials", "points": [
+        "A **bedhead sign** showing the airway details.",
+        "**Spare tubes, including one size smaller**.",
+        "**Suction and a stitch cutter**.",
+        "A **scope and airway equipment nearby**."
+      ]},
+      {"h": "3. Position", "points": [
+        "A **short tube** may sit with its **tip on the posterior tracheal wall**, the **cuff can herniate into the larynx**, and short tubes are prone to **displacement**.",
+        "A **long tube** can go **endobronchial**.",
+        "**Capnography only confirms the tube is in the trachea**, not its depth.",
+        "**Scope through the tube** to see the tip–carina relationship, and **from above** to confirm the cuff is fully in; keep the neck neutral and **document the tip–carina distance**."
+      ]},
+      {"h": "4. Choosing a tube", "points": [
+        "**Choose the tube to fit the patient**: tubes are sized by internal diameter, but **outer diameter and length vary** between makes.",
+        "**Extended or adjustable-length tubes** suit **obese patients** or those with a neck mass.",
+        "**Subglottic suction** tubes reduce VAP.",
+        "**Fenestrated tubes** aid speech and weaning but need a fenestrated inner cannula, are **not for a new stoma on positive pressure ventilation**, and risk surgical emphysema."
+      ]}
+    ],
+    "followup": "What cuff pressure would you aim for, and why does an intermittent cuff leak concern you?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old woman with a long-term cuffed tracheostomy after head and neck cancer surgery is listed for a laparoscopic cholecystectomy. Two days after surgery she develops bleeding from the tracheostomy.",
+    "questions": [
+      "What do you need to know about her tracheostomy before anaesthesia?",
+      "How would you manage bleeding from the tracheostomy?",
+      "What issues arise with an emergency surgical tracheostomy?"
+    ],
+    "answer": [
+      {"h": "1. Before anaesthesia", "points": [
+        "Know the **size, type and whether it has an inner cannula**: a Portex size 7 has a 5.5 mm ID with the inner cannula in, and a **TRACOE tube needs its inner cannula to connect to a 22 mm circuit**.",
+        "Establish **whether her upper airway is patent**, as this determines backup options.",
+        "**Plan backup ventilation** before starting: tracheostomy patients having surgery need an emergency airway plan.",
+        "There is **no extubation needed afterwards**."
+      ]},
+      {"h": "2. Bleeding", "points": [
+        "**Reverse anticoagulation**.",
+        "**Pack with adrenaline or tranexamic acid gauze**.",
+        "**Overinflate the cuff (35–50 ml) to tamponade** bleeding.",
+        "**Think of a tracheo-innominate fistula**.",
+        "**Haemoptysis and stoma bleeding are treated differently**."
+      ]},
+      {"h": "3. Emergency surgical tracheostomy", "points": [
+        "About **30% of tracheostomies are surgical**.",
+        "NCEPOD found **20% needed difficult airway equipment**.",
+        "**HFNO buys time** during the procedure.",
+        "Cutting the **tracheal window with a scalpel** is preferred because of **fire risk** with diathermy and oxygen."
+      ]}
+    ],
+    "followup": "What are the indications for a tracheostomy, and when would you choose an uncuffed tube?"
+  }
+]

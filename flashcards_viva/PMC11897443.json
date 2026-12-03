@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with a BMI of 48 kg/m² and a short neck is listed for laparoscopic gastric bypass. Her airway assessment suggests possible difficulty, and you cannot clearly palpate her cricothyroid membrane.",
+    "questions": [
+      "Why would you use ultrasound to identify the cricothyroid membrane?",
+      "Describe a longitudinal technique for locating it.",
+      "Describe a transverse technique and when it is useful.",
+      "How would you mark and use your findings?"
+    ],
+    "answer": [
+      {"h": "1. Why ultrasound?", "points": [
+        "Palpation success is only **0–39% in obesity**, and **18–72% even in slim patients** (worse in women).",
+        "**Ultrasound succeeds in 71–90% in obesity**, and also shows **depth and overlying vessels**.",
+        "So if the CTM is **not clearly palpable, scan before induction**.",
+        "Ultrasound is quick, safe, available and easy to learn, whereas CT/MRI are not point-of-care and bedside tests miss hidden anatomy."
+      ]},
+      {"h": "2. 'String of pearls'", "points": [
+        "Start **transverse above the sternal notch** to see the trachea as a horseshoe.",
+        "Slide to the midline and **rotate to sagittal**: the tracheal rings appear as the **'pearls'**.",
+        "Move cranially to see the **cricoid (larger) then the thyroid cartilage**.",
+        "Slide a needle under the probe: its **shadow marks the CTM** between them; then mark the midline."
+      ]},
+      {"h": "3. TACA", "points": [
+        "**T**hyroid cartilage appears as a triangle; **A**irline: the CTM's bright air–tissue border; **C**ricoid: a 'lying black C'; then back to the **A**irline, the centre of the CTM.",
+        "The air–tissue border is a **bright white line**, and **nothing beyond air is real** (reverberation artefacts).",
+        "TACA is **useful with a short neck or limited extension**, as in this patient.",
+        "Use a **linear 3–15 MHz probe** for structures 0.5–4 cm deep."
+      ]},
+      {"h": "4. Marking", "points": [
+        "Mark with the **neck fully extended**, in the FONA position.",
+        "If she is **returned to the same position**, the mark remains accurate.",
+        "Each technique takes **<1 min**; **practise on easy necks** so you are fast on hard ones.",
+        "Use **Doppler** to look for vessels over the trachea."
+      ]}
+    ],
+    "followup": "Why is cricothyroid membrane marking especially recommended in obstetric patients, and when should it be done?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are discussing other uses of airway ultrasound with a trainee. In theatre you have a 4-year-old needing a cuffed tube, an adult in whom you are unsure whether the tube is in the trachea after a difficult intubation in a low-output state, and an ICU patient with a deviated trachea after radiotherapy needing a tracheostomy.",
+    "questions": [
+      "How can ultrasound help select tracheal tube size?",
+      "How can ultrasound confirm tracheal intubation?",
+      "How can ultrasound help before tracheostomy?",
+      "Can ultrasound predict difficult laryngoscopy?"
+    ],
+    "answer": [
+      {"h": "1. Tube size", "points": [
+        "Measure the **transverse diameter at the cricoid**.",
+        "In children it predicted cuffed tube size correctly in **92% vs 56%** with age-based formulae.",
+        "It is also useful for **double-lumen tubes** and in **post-tracheostomy stenosis**."
+      ]},
+      {"h": "2. Confirming intubation", "points": [
+        "Ultrasound is an **adjunct to capnography**, with **sensitivity 98.7% and specificity 97.1%**.",
+        "The **oesophagus lies left of the trachea above the sternal notch**; oesophageal intubation gives a **'double trachea' sign**.",
+        "It can **detect misplacement before ventilating**, and still **works in low cardiac output or bronchospasm**, as in this patient.",
+        "Watch for the **flicker** as the tube enters the trachea."
+      ]},
+      {"h": "3. Tracheostomy", "points": [
+        "Measure **skin-to-lumen depth** and identify **overlying vessels and the thyroid isthmus**.",
+        "Choose the **ring space and tube size**.",
+        "It helps decide **percutaneous vs surgical** tracheostomy.",
+        "It is particularly valuable **after radiotherapy, in obesity or with tracheal deviation**."
+      ]},
+      {"h": "4. Predicting difficult laryngoscopy", "points": [
+        "Over **40 parameters** have been proposed, including **skin–epiglottis distance** (sensitivity/specificity ~80%), skin–hyoid and hyomental distance.",
+        "Studies are **heterogeneous with variable cut-offs**.",
+        "It **may help rule out difficulty** when in doubt, rather than being a definitive test.",
+        "Other uses include tongue base, laryngeal tumour or abscess, and **gastric ultrasound** for aspiration risk."
+      ]}
+    ],
+    "followup": "What probe would you choose for imaging the floor of the mouth and tongue base, and why does it differ from that used for the CTM?"
+  }
+]

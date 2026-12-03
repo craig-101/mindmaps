@@ -1,0 +1,108 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 19-year-old woman is admitted with fever, vomiting and profound hypotension (BP 70/35 mmHg) despite 2 litres of fluid. She has a diffuse macular rash but no obvious source of infection. She is menstruating.",
+    "questions": [
+      "What is the likely diagnosis and what must you look for?",
+      "Explain the mechanism of the shock.",
+      "How does this differ from streptococcal toxic shock syndrome?",
+      "Outline your treatment, including why each antibiotic is chosen."
+    ],
+    "answer": [
+      {"h": "1. Toxic shock syndrome", "points": [
+        "**Shock out of proportion to the infection** with a **macular rash** suggests **TSS**; desquamation follows at 1–2 weeks.",
+        "**Look for a retained tampon or other foreign body**.",
+        "It is hard to diagnose and **mostly clinical**: **treat on suspicion**.",
+        "Blood cultures are positive in **<5%** of TSS, so negative cultures do not exclude it."
+      ]},
+      {"h": "2. Superantigens", "points": [
+        "TSS toxin from **S. aureus** is a **type 1 exotoxin (superantigen)**.",
+        "Superantigens **bypass antigen processing** and **bind MHC-II and the T-cell receptor directly**.",
+        "They activate **up to 40% of T cells (normally <1%)**.",
+        "IFN-γ release drives a **massive IL-1, IL-6 and TNF** response, causing shock."
+      ]},
+      {"h": "3. Versus STSS", "points": [
+        "STSS is caused by **streptococcal pyrogenic exotoxins (S. pyogenes)**.",
+        "It presents with **pain out of proportion** and **necrotising fasciitis**.",
+        "Blood cultures are positive in **>60%**, compared with <5% in TSS.",
+        "**Early surgical source control is critical** in STSS."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "**Broad-spectrum cover: piperacillin–tazobactam plus vancomycin**.",
+        "**Add clindamycin**: it **acts on ribosomes to reduce exotoxin production**.",
+        "**Linezolid** if clindamycin resistance (9% of group A streptococci).",
+        "**Source control**: remove the foreign body or debride. **IVIG improves outcome in STSS**."
+      ]}
+    ],
+    "followup": "Why are exotoxins suitable for making vaccines when endotoxin is not?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man develops septic shock from a Gram-negative biliary infection. A trainee asks whether there is any specific anti-endotoxin therapy, such as polymyxin B haemoperfusion, that could help.",
+    "questions": [
+      "What is endotoxin and what are its properties?",
+      "How does it cause septic shock?",
+      "What is the evidence for anti-endotoxin therapies?",
+      "How do exotoxins differ from endotoxin?"
+    ],
+    "answer": [
+      {"h": "1. Endotoxin (LPS)", "points": [
+        "Part of the **Gram-negative cell wall**: **lipid A, core and O-antigen**.",
+        "**Heat stable** (survives >1 hour at 100°C).",
+        "**Released in bulk on cell lysis**.",
+        "It produces **no durable adaptive immunity, so there is no vaccine**."
+      ]},
+      {"h": "2. Signalling", "points": [
+        "LPS binds **LPS-binding protein, CD14 and TLR-4**.",
+        "This **activates NF-κB**.",
+        "The result is a **TNF-α and IL-1 storm with complement activation**, causing **septic shock and multiorgan failure**."
+      ]},
+      {"h": "3. Evidence", "points": [
+        "Management is **antibiotics, fluids and early vasopressors**.",
+        "**Anti-endotoxin IgM (CHESS): no benefit.**",
+        "**Polymyxin B haemoperfusion (EUPHRATES): no benefit.**",
+        "**IVIG: insufficient evidence** in Gram-negative shock."
+      ]},
+      {"h": "4. Exotoxins", "points": [
+        "**Secreted proteins**, mostly from **Gram-positive** organisms.",
+        "**Highly antigenic** and **mostly destroyed above 60°C**.",
+        "Can be made into **toxoids for vaccines** (tetanus, diphtheria)."
+      ]}
+    ],
+    "followup": "How does the effect of IVIG differ between Gram-negative shock and streptococcal toxic shock?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An examiner asks you to classify bacterial exotoxins and describe the toxin-mediated diseases you might see on the ICU.",
+    "questions": [
+      "How are exotoxins classified?",
+      "Give examples of diseases caused by membrane-damaging toxins.",
+      "Describe the A–B toxin diseases relevant to ICU.",
+      "How are toxin-mediated diseases diagnosed?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**Type 1: superantigens** (TSS toxin, streptococcal pyrogenic exotoxins).",
+        "**Type 2: membrane-damaging**: pore-forming or phospholipase toxins; released DAMPs trigger TLR inflammation and the toxins **spread along tissue planes**.",
+        "**Type 3: A–B toxins**: the **A subunit is active (ADP-ribosylation)** and the **B subunit binds**; delivered by a **type III secretion 'needle'**."
+      ]},
+      {"h": "2. Membrane-damaging toxin diseases", "points": [
+        "**PVL**: recurrent abscesses and **necrotising pneumonia**.",
+        "**Gas gangrene (C. perfringens)**: alpha toxin, with **musty-smelling bullae**.",
+        "**C. difficile**: toxins A and B, with risk of **toxic megacolon**."
+      ]},
+      {"h": "3. A–B toxin diseases", "points": [
+        "**Tetanus**: trismus, spasms and **autonomic storm**.",
+        "**Botulism**: **descending flaccid paralysis**.",
+        "A–B toxins form the **basis for toxoid vaccines**."
+      ]},
+      {"h": "4. Diagnosis", "points": [
+        "**Mostly clinical: treat on suspicion.**",
+        "**Culture and PCR** for toxigenic strains.",
+        "**ELISA bioassays**, and the **mouse bioassay for botulism**.",
+        "**Low antitoxin IgG** suggests susceptibility."
+      ]}
+    ],
+    "followup": "Why does clindamycin have a role in toxin-mediated disease beyond simply killing bacteria?"
+  }
+]

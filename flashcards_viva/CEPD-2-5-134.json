@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with a known laryngeal carcinoma is admitted as an emergency with stridor at rest. He has been waking at night breathless, is drooling and cannot swallow his saliva. SpO₂ is 91% on air and he is very anxious.",
+    "questions": [
+      "What does stridor at rest tell you, and why may he have presented so late?",
+      "How would you investigate the level and extent of the obstruction?",
+      "Which features suggest he needs a tracheostomy under local anaesthesia first?",
+      "Why is awake fibreoptic intubation not a good choice here?"
+    ],
+    "answer": [
+      {"h": "1. Significance of stridor", "points": [
+        "Stridor at rest implies **at least 50% loss of airway diameter**.",
+        "Slow tumour growth allows **compensation**, so symptoms appear late; only 5% of laryngeal cancers present with stridor.",
+        "These patients often present **late, as emergencies**, and NCEPOD (1998) highlighted management of the obstructed airway as a concern.",
+        "Waking breathless at night, dysphagia and drooling are markers of severity, so he needs **senior ENT and anaesthetic staff**."
+      ]},
+      {"h": "2. Investigation", "points": [
+        "**Nasendoscopy by the ENT surgeon** defines the supraglottic or laryngeal level of the lesion.",
+        "**Do not spray or touch the larynx**, as this may precipitate obstruction.",
+        "**CT** shows the subglottis and the lower extent of the tumour.",
+        "Pulse oximetry and blood gases quantify physiological compromise."
+      ]},
+      {"h": "3. Local tracheostomy first", "points": [
+        "**Severe stridor, panic or nocturnal attacks**.",
+        "**Hypoxaemia on admission**, which he has.",
+        "A **fixed hemilarynx** or larynx that cannot be seen.",
+        "A large or distorted tumour.",
+        "Performed under **local anaesthesia without sedation**; heliox eases symptoms, but once he is on oxygen do not delay, and confirm tube position with capnography before inducing."
+      ]},
+      {"h": "4. Why not awake fibreoptic", "points": [
+        "**Sedation is dangerous** and the patient is terrified.",
+        "Local anaesthesia of the airway is often poor.",
+        "A bleeding tumour and **no air space** make it hard to see.",
+        "The scope can act as a **'cork in a bottle'**, converting critical narrowing into total obstruction."
+      ]}
+    ],
+    "followup": "Why is jet ventilation hazardous in a patient with a tight laryngeal tumour?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old woman has a supraglottic tumour with mild stridor only on exertion. Nasendoscopy shows a visible glottis. The ENT surgeon plans laser debulking under general anaesthesia and asks you to proceed with an inhalational induction.",
+    "questions": [
+      "How would you set up for the inhalational induction?",
+      "What principles guide airway management during the induction?",
+      "How would you approach laryngoscopy and what if it fails?",
+      "Describe your maintenance and postoperative care."
+    ],
+    "answer": [
+      {"h": "1. Set-up", "points": [
+        "Induce **in theatre** with the surgeon scrubbed and a **tracheostomy set open**.",
+        "A **rigid bronchoscope ready** as plan B.",
+        "**Two anaesthetists**; sevoflurane in oxygen, with the nose prepared for a nasopharyngeal airway.",
+        "Planning by senior ENT and anaesthetist should consider whether tracheostomy will be needed anyway; for supraglottic lesions **laser debulking may avoid it**."
+      ]},
+      {"h": "2. Keep her breathing", "points": [
+        "Maintain **spontaneous breathing** throughout.",
+        "**Never take over breathing with mask ventilation**, even if she becomes apnoeic; let CO₂ rise.",
+        "Use a **nasopharyngeal, not oral, airway**.",
+        "Give **no relaxant until the tube is in**."
+      ]},
+      {"h": "3. Laryngoscopy", "points": [
+        "Use a **long or McCoy blade**.",
+        "Allow **only 1–2 attempts**; epiglottic tumours bleed, so the first attempt is the best.",
+        "If the tube is too small to pass, **withdraw and proceed to tracheostomy**.",
+        "If there is **total obstruction**, go to tracheostomy or rigid bronchoscopy."
+      ]},
+      {"h": "4. Maintenance and after", "points": [
+        "**TIVA with remifentanil** once the airway is secure.",
+        "**Extubate awake over a Cook airway exchange catheter** so the airway can be regained.",
+        "Give **dexamethasone** and humidification.",
+        "Watch for **post-obstructive pulmonary oedema**."
+      ]}
+    ],
+    "followup": "If the lesion were a thyroid mass compressing the lower trachea, why would your plan B be different?"
+  }
+]

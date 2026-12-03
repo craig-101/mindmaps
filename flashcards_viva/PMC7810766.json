@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman with known latent acute intermittent porphyria is listed for elective laparoscopic ovarian cystectomy. She has never had an attack. She asks whether the anaesthetic could make her ill.",
+    "questions": [
+      "What are the acute porphyrias and how is an attack triggered?",
+      "How would you plan her perioperative care to avoid an attack?",
+      "Which anaesthetic drugs are safe and which are unsafe?",
+      "How would you reassure her about the risk?"
+    ],
+    "answer": [
+      {"h": "1. Porphyrias and triggers", "points": [
+        "Porphyrias are **partial enzyme defects in haem synthesis**; the acute forms are **AIP, HCP and VP**, all autosomal dominant, with AIP commonest (HCP and VP also cause skin blisters).",
+        "**Increased haem demand induces ALAS1**, so **ALA and PBG accumulate**; ALA is likely neurotoxic.",
+        "Triggers include **porphyrinogenic drugs (CYP450 inducers)**, **fasting**, low-carbohydrate diets, vomiting, the luteal phase, pregnancy (first trimester), alcohol binges, infection and **stress**.",
+        "Non-acute porphyrias carry **no specific anaesthetic risk**."
+      ]},
+      {"h": "2. Perioperative plan", "points": [
+        "Check every drug against the **UKPMIS safe-drug list**.",
+        "**Minimise fasting**: put her **first on the list** and allow **clear carbohydrate fluids up to 2 h**.",
+        "Treat **pain, nausea and anxiety** well, since stress and vomiting are triggers.",
+        "Give **glucose-saline** if she is not eating after surgery."
+      ]},
+      {"h": "3. Drug choices", "points": [
+        "**Safe**: propofol, volatile agents, opioids and neuromuscular blockers.",
+        "**Unsafe**: thiopental and etomidate; **avoid ketamine**.",
+        "**Regional anaesthesia is safe**.",
+        "**Do not withhold a life-saving drug** in an emergency."
+      ]},
+      {"h": "4. Reassurance", "points": [
+        "**Symptomatic acute hepatic porphyria is rare** (~0.2 attacks per million per year).",
+        "The AIP gene variant occurs in up to 1 in 1782 people but **penetrance is only ~1%**, so most carriers you meet are latent.",
+        "Anaesthesia is **safe if unsafe drugs, long fasts and poor analgesia are avoided**."
+      ]}
+    ],
+    "followup": "If she developed severe abdominal pain after surgery, which single test would you send and how should the sample be handled?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 24-year-old, 60 kg woman is admitted with severe abdominal pain, vomiting, tachycardia and hypertension 3 days after a laparoscopy. She has a family history of porphyria. Over 24 hours she develops limb weakness and her Na⁺ is 124 mmol/l.",
+    "questions": [
+      "What are the clinical features of an acute attack, and which features make it severe?",
+      "How would you confirm the diagnosis?",
+      "What supportive treatment would you give?",
+      "What is the role of haem arginate and how is it given?"
+    ],
+    "answer": [
+      {"h": "1. Clinical features", "points": [
+        "Attacks mostly affect **women aged 15–40**; **severe abdominal pain** occurs in >90%, with vomiting, constipation, **tachycardia and hypertension**, psychiatric symptoms and seizures.",
+        "**Motor neuropathy** may progress to paralysis, with respiratory and bulbar weakness.",
+        "**Hyponatraemia** occurs in up to 40%.",
+        "**Progressive neuropathy is an emergency** requiring ICU."
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "Send a **random urine PBG, protected from light**, while symptoms are present.",
+        "A **normal PBG during symptoms excludes** an acute attack.",
+        "In AIP, PBG stays high between attacks; **plasma and faecal porphyrins** type the disease.",
+        "Seek specialist advice from **NAPS** (UK, 24-hour advice)."
+      ]},
+      {"h": "3. Supportive treatment", "points": [
+        "**Remove triggers and exclude surgical causes** of her pain.",
+        "Give **carbohydrate** and **large-dose parenteral opioids** for pain.",
+        "**β-blocker** for tachycardia and hypertension; **levetiracetam** for fits.",
+        "Use **saline, not glucose 5% alone**, because glucose 5% would worsen her hyponatraemia."
+      ]},
+      {"h": "4. Haem arginate", "points": [
+        "**Exogenous haem switches off ALAS1**, stopping precursor production.",
+        "Indications: **neuropathy, hyponatraemia, seizures or no response by 12–18 h**; she qualifies on neuropathy and Na⁺.",
+        "Dose **3 mg/kg (max 250 mg) daily for 4 days**: for 60 kg this is **180 mg** daily.",
+        "Give over **30–40 min via a large vein with an inline filter**, then flush with 250 ml saline, because of the **thrombophlebitis risk**."
+      ]}
+    ],
+    "followup": "How would you manage a pregnant woman with acute porphyria in labour?"
+  }
+]

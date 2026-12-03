@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with insulin-treated diabetes and chronic kidney disease needs urgent manipulation of a dislocated hip. He has dementia, cannot reliably tell you when he last ate, and has received morphine for pain. He weighs 75 kg.",
+    "questions": [
+      "Why is aspiration a concern and why might gastric ultrasound help here?",
+      "Describe how you would perform the scan.",
+      "What appearances might you see, and how do they grade risk?",
+      "How would the result change your anaesthetic management?"
+    ],
+    "answer": [
+      {"h": "1. Aspiration and indications", "points": [
+        "Aspiration complicates about **1 in 2000–3000 general anaesthetics**, has **~20% in-hospital mortality** and accounts for **half of anaesthetic airway deaths**.",
+        "Even a fasted stomach is still **full in up to 4.5%**.",
+        "The I-AIM indications he meets: **uncertain prandial status**, **cognitive impairment**, and causes of **delayed emptying (diabetes, CKD, pain and opioids)**.",
+        "Gastric ultrasound is an **adjunct to history and examination**, not yet a standard of practice."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Use a **curvilinear 1–5 MHz probe on the abdominal preset**; the machine must be able to **measure cross-sectional area**.",
+        "Scan **supine and then right lateral decubitus**; **RLD is most sensitive for small volumes** and an **empty stomach can only be confirmed in RLD**. Use semi-recumbent if RLD is impossible.",
+        "Place the probe **sagittally below the xiphisternum**; landmarks are vertebra, aorta, pancreas and liver, and the **antrum is seen in short axis at the level of the aorta**.",
+        "A **thick muscularis** distinguishes the antrum from bowel."
+      ]},
+      {"h": "3. Appearances", "points": [
+        "**Empty**: small, flat, thick-walled, **'bull's-eye'**; **grade 0** (empty supine and RLD) is low risk.",
+        "**Clear fluid**: anechoic, distended, thin-walled with **'starry night'** air bubbles. **Grade 1** (fluid in RLD only) is low risk; **grade 2** (fluid in both positions) is high risk.",
+        "**Solids**: recent solids look like **'frosted glass'**, later hyperechoic and heterogeneous; solids or thick fluid are **high risk whatever the amount**."
+      ]},
+      {"h": "4. Changing management", "points": [
+        "The scan can help decide whether to **proceed, delay or cancel**.",
+        "It informs the choice between **GA, regional or sedation**.",
+        "A full stomach supports **RSI and tracheal intubation** and **gastric tube placement**.",
+        "Combine the findings with **urgency and other risk factors**."
+      ]}
+    ],
+    "followup": "Why must an empty stomach be confirmed in the right lateral decubitus position rather than supine?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old, 80 kg woman is scheduled for elective surgery. She says she drank some clear fluid this morning. Your gastric scan shows anechoic fluid in the antrum in both supine and right lateral positions; the mean of three antral cross-sectional area traces in RLD is 10 cm².",
+    "questions": [
+      "How do you quantify the gastric volume? Calculate it.",
+      "Interpret the result.",
+      "How reliable is the technique and how long does it take to learn?",
+      "How do obesity, pregnancy and childhood affect the scan?"
+    ],
+    "answer": [
+      {"h": "1. Calculating volume", "points": [
+        "Trace the **antral CSA in RLD between peristaltic contractions** and take the **mean of three traces**.",
+        "**Volume = 27 + 14.6 × CSA − 1.28 × age**.",
+        "Here: 27 + (14.6 × 10) − (1.28 × 40) = 27 + 146 − 51.2 = **121.8 ml**.",
+        "Per kg: 121.8 ÷ 80 = **1.52 ml/kg**."
+      ]},
+      {"h": "2. Interpretation", "points": [
+        "**< 1.5 ml/kg** is consistent with **baseline secretions**; **≥ 1.5 ml/kg** is **more than baseline**.",
+        "At 1.52 ml/kg she is **just above the 1.5 ml/kg threshold**, and fluid is visible in **both positions (grade 2), which is high risk**.",
+        "So she should be managed as a **full stomach**: delay elective surgery, or if proceeding consider **RSI and tracheal intubation**."
+      ]},
+      {"h": "3. Reliability and learning", "points": [
+        "About **33 supervised scans** give **95% accuracy**.",
+        "Reported **sensitivity 1.0 and specificity 0.975**.",
+        "It remains an **adjunct** and is **not yet a standard of practice**."
+      ]},
+      {"h": "4. Special groups", "points": [
+        "**Obese**: the antrum is seen in **> 90% at BMI > 40**, and the volume model remains valid.",
+        "**Pregnancy**: the **uterus displaces the antrum**; a **CSA ≥ 9.6 cm² approximates > 1.5 ml/kg** in pregnant women.",
+        "**Children**: scanning is easy with a **high-frequency probe**; use a **linear 5–12 MHz** probe if < 40 kg."
+      ]}
+    ],
+    "followup": "Why should the antral area be measured between peristaltic contractions?"
+  }
+]

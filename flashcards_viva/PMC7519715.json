@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a COVID-19 surge, a 58-year-old man is ventilated on your ICU with worsening oxygenation. Portable chest X-ray and CT are hard to obtain because of workload and infection control. Your consultant asks you to perform lung ultrasound (LUS) at the bedside.",
+    "questions": [
+      "What are the advantages and limitations of LUS here?",
+      "What infection control measures are needed?",
+      "Describe your scanning approach.",
+      "What findings would you expect in COVID-19, and how do they differ from cardiogenic pulmonary oedema?"
+    ],
+    "answer": [
+      {"h": "1. Advantages and limitations", "points": [
+        "LUS is **point-of-care, dynamic and repeatable**, which is valuable when CXR and CT access is limited and resources are scarce.",
+        "It **cannot give a definitive diagnosis on its own**.",
+        "Ultrasound **cannot penetrate aerated lung**, so **central and hilar lesions are missed**.",
+        "It is **operator-dependent**, and scanning is limited by patient position, instability and workload."
+      ]},
+      {"h": "2. Infection control", "points": [
+        "Use a **dedicated 'red zone' machine**.",
+        "Use **probe covers and single-use gel**.",
+        "Clean with a **viricidal agent compatible with the probes**.",
+        "The aim is that the **machine must not become a vector** of infection."
+      ]},
+      {"h": "3. Scanning approach", "points": [
+        "There is **no validated COVID-19 protocol** (ICS guidance exists, as does the BLUE protocol).",
+        "Survey with a **curvilinear probe**, which gives a wide view and deep penetration.",
+        "**Start at the bases, as posterior as possible**, to look for effusions.",
+        "Move systematically to the **anterior apex** to look for pneumothorax."
+      ]},
+      {"h": "4. Expected findings", "points": [
+        "LUS is **artefact-based**, generated at air/water and air/tissue interfaces, so **standard terminology** is essential.",
+        "COVID-19 shows **B-lines, an irregular or thickened pleural line and subpleural consolidation**.",
+        "Changes are **patchy, with normal lung between abnormal areas, and mainly posterolateral**, whereas cardiogenic oedema is **homogeneous**.",
+        "**Assess the heart** too, to separate a pulmonary from a cardiac cause."
+      ]}
+    ],
+    "followup": "Might the Gattinoni L and H phenotypes look different on lung ultrasound?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old woman with COVID-19 pneumonitis is ventilated on your ICU. After being turned and repositioned she suddenly desaturates to SpO₂ 82% with high airway pressures. Getting a chest X-ray will take over an hour.",
+    "questions": [
+      "How can LUS help you find the cause quickly?",
+      "How do you distinguish pneumothorax from endobronchial intubation on ultrasound?",
+      "What other uses does LUS have in this patient?",
+      "How would you ensure quality and reproducibility of LUS on your unit?"
+    ],
+    "answer": [
+      {"h": "1. Rapid assessment", "points": [
+        "LUS is a **bedside, repeatable** test that can be done without waiting for X-ray.",
+        "Scan systematically from the **posterior bases to the anterior apex**, where a pneumothorax would be found.",
+        "**Assess the heart** as well, to look for a cardiac cause."
+      ]},
+      {"h": "2. Pneumothorax vs endobronchial tube", "points": [
+        "A pneumothorax causes **loss of lung sliding**.",
+        "Endobronchial intubation also causes **lost lung sliding, but a lung pulse is present**.",
+        "Interpret the findings with the clinical picture, because LUS **cannot give a definitive diagnosis on its own**."
+      ]},
+      {"h": "3. Other uses", "points": [
+        "Detecting **effusions**.",
+        "Contributing to **PE assessment** together with clinical and laboratory data.",
+        "**Procedural guidance**.",
+        "Serial scans to **track progression** of the COVID-19 changes."
+      ]},
+      {"h": "4. Quality assurance", "points": [
+        "**Training and supervised practice** are needed, which is hard during a pandemic.",
+        "**Store images and review them**.",
+        "Use **standard terminology** so scans are **reproducible** and can be compared to track progression."
+      ]}
+    ],
+    "followup": "Where in the chest are the COVID-19 lung changes mainly found, and why does that matter for how you scan?"
+  }
+]

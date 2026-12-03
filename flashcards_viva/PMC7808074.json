@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman presents with severe epigastric pain radiating to her back. Her lipase is 5 times the upper limit of normal. Three days later she remains on the ward with SpO₂ 91% on 4 L/min oxygen, a rising creatinine and a falling urine output despite fluids, and she is referred to ICU.",
+    "questions": [
+      "How is acute pancreatitis diagnosed, and how severe is hers?",
+      "How would you manage her fluids, analgesia and respiratory and renal support?",
+      "What is your approach to antibiotics, glucose and nutrition?",
+      "How will you investigate the cause?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and severity", "points": [
+        "Diagnosis needs **2 of 3**: typical epigastric pain radiating to the back, **amylase or lipase >3× upper limit of normal**, or imaging (contrast CT). She meets two.",
+        "**Early CT** is indicated if the diagnosis is unsure or on ICU admission; do a **pregnancy test** in women, as ectopic pregnancy raises amylase.",
+        "Revised Atlanta: mild = no organ failure or local complications; moderate = transient organ failure; **severe = organ failure >48 h**, so she has **severe** disease.",
+        "In the early phase there is **systemic inflammation like sepsis**, and **mortality tracks organ failure**; scoring systems are cumbersome, so use early warning scores and review."
+      ]},
+      {"h": "2. Supportive care", "points": [
+        "Fluids: the ACG suggests **250–500 ml/h initially**, but the **benefit is mainly in the first 12–24 h**; use **balanced crystalloid** and start a **vasopressor early**.",
+        "Too much fluid risks **abdominal compartment syndrome**, so limit fluid after resuscitation.",
+        "Analgesia: **parenteral opioid plus paracetamol**; **avoid NSAIDs**.",
+        "Aim for **SpO₂ >94%**, using **HFNO** if needed; for the kidneys, **stop nephrotoxins and avoid starch**."
+      ]},
+      {"h": "3. Antibiotics, glucose, nutrition", "points": [
+        "Give **antibiotics only for proven or strongly suspected infection**, not as prophylaxis.",
+        "Keep **glucose <10 mmol/l**, but not intensive control.",
+        "In mild pancreatitis patients eat when ready; if there is **no diet by 5–7 days, feed via NG tube**.",
+        "**Enteral beats parenteral nutrition**; PN is rarely needed."
+      ]},
+      {"h": "4. Finding the cause", "points": [
+        "**Gallstones and alcohol cause more than two-thirds**; others are post-ERCP, hypertriglyceridaemia, hypercalcaemia, drugs, viruses, trauma, ischaemia and genetic causes.",
+        "Do an **ultrasound for gallstones**, and repeat it if negative.",
+        "**Recheck calcium and triglycerides after recovery**; use **EUS for microlithiasis** if attacks recur.",
+        "A **bilirubin rising at 24–48 h suggests cholangitis**, the indication for early ERCP."
+      ]}
+    ],
+    "followup": "Why can over-aggressive fluid resuscitation be harmful in severe pancreatitis?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man is in week 3 of ICU care for severe gallstone pancreatitis with necrosis on CT. He develops new fever and rising inflammatory markers, and the CT shows gas within a necrotic collection. The surgeons ask whether he needs an urgent necrosectomy.",
+    "questions": [
+      "How would you manage his infected necrosis, and why does timing matter?",
+      "How does a pseudocyst differ from walled-off necrosis, and when is drainage needed?",
+      "What vascular complications should you look for?",
+      "How will his gallstones be managed?"
+    ],
+    "answer": [
+      {"h": "1. Infected necrosis", "points": [
+        "**Avoid intervention in the first 2 weeks**, and ideally **wait for walled-off necrosis at 3–5 weeks**.",
+        "Use a **step-up approach**: antibiotics, then a drain, then necrosectomy only if needed.",
+        "**Endoscopic step-up** gives a shorter stay and fewer fistulae.",
+        "**Pus under pressure, not necrosis itself, drives sepsis**, which is why drainage often suffices; **plan the drain site** for a later necrosectomy."
+      ]},
+      {"h": "2. Pseudocyst", "points": [
+        "A pseudocyst is a **walled collection with little necrosis**, forming **after >4 weeks**.",
+        "**Most resolve** without intervention.",
+        "Drain if there is **pain, infection or bleeding**.",
+        "**EUS-guided drainage** is used if it lies next to the stomach."
+      ]},
+      {"h": "3. Vascular complications", "points": [
+        "**Splenic vein thrombosis occurs in 23%**.",
+        "**SMV or portal vein thrombosis**: anticoagulate for 3–6 months.",
+        "**Pseudoaneurysm carries >30% mortality**.",
+        "**Embolise a pseudoaneurysm even if asymptomatic.**"
+      ]},
+      {"h": "4. Gallstones", "points": [
+        "In **severe** pancreatitis, **delay cholecystectomy** (in mild disease it is done before discharge).",
+        "**Early ERCP only for cholangitis.**",
+        "**ERCP with sphincterotomy** is an option if he is unfit for surgery.",
+        "**Refer severe pancreatitis or stays >2 weeks to a specialist pancreatic unit.**"
+      ]}
+    ],
+    "followup": "Why is early necrosectomy in the first two weeks avoided?"
+  }
+]

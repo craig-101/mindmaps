@@ -245,11 +245,6 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .ics:hover{background:var(--teal);color:#fff}
 .cf .ics{position:absolute;right:.75rem;bottom:.6rem}
 .allics{margin:.2rem 0 1.4rem}
-.offl{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.8rem 0 .2rem;font-size:.88rem}
-.offl button{font:inherit;font-weight:650;border:1px solid var(--teal);color:var(--teal);background:var(--card);border-radius:999px;padding:.38rem .9rem;cursor:pointer}
-.offl button:hover{background:var(--teal);color:#fff}.offl button:disabled{opacity:.6;cursor:progress}
-.offl .st{font-weight:600;color:var(--doneink)}.offl small{flex-basis:100%;color:var(--muted)}
-.landing .offl{justify-content:center;text-align:center;margin:1.1rem 0 .4rem}
 .qlinks{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem}
 .qlinks a{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .15s}
 .qlinks a:hover{border-color:var(--ink)}

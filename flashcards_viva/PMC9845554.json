@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman with diffuse cutaneous systemic sclerosis (anti-Scl-70 positive) is listed for elective laparoscopic hysterectomy. She has Raynaud's phenomenon with digital ulcers, exertional breathlessness, and takes mycophenolate, prednisolone and sildenafil.",
+    "questions": [
+      "Describe the pathophysiology and subtypes of systemic sclerosis.",
+      "Which organ involvement concerns you most and why?",
+      "What are the perioperative risks reported in these patients?",
+      "What are the anaesthetic implications of her medications?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pathophysiology and subtypes",
+        "points": [
+          "**Endothelial injury triggers immune activation** (T and B cells, ET-1, TGF-β, PDGF), and **myofibroblasts lay down collagen**, causing **fibrosis**.",
+          "**Small-vessel vasculopathy** causes **Raynaud's phenomenon and ulcers**.",
+          "**Limited disease (70–80%)**: distal skin, **anti-centromere**, more **PAH and GI disease**.",
+          "**Diffuse disease (20–30%)**: proximal skin, **anti-Scl-70**, more **ILD, cardiac involvement and renal crisis** — her subtype."
+        ]
+      },
+      {
+        "h": "2. Organ involvement",
+        "points": [
+          "**Heart involvement and ILD occur in about 50% within 5 years**.",
+          "**Mild PAH occurs in up to 64%** and can **progress fast**; **PAH triples mortality**.",
+          "**Symptomatic cardiac disease carries a 75% 5-year mortality**; 'myocardial Raynaud's' can cause **MI without coronary artery disease**.",
+          "Her **exertional breathlessness** therefore needs investigation for ILD, PAH and cardiac disease."
+        ]
+      },
+      {
+        "h": "3. Perioperative risk",
+        "points": [
+          "Patients undergo **more high-risk surgery (36% vs 21%)**.",
+          "Of major adverse cardiac events, **only MI is independently associated (OR ~1.9)**.",
+          "**PAH independently predicts postoperative pneumonia, heart failure and death**.",
+          "**Pneumonia causes over a third of 30-day deaths**."
+        ]
+      },
+      {
+        "h": "4. Medications",
+        "points": [
+          "**Steroids** require **stress dosing**.",
+          "**PDE5 inhibitors (sildenafil)** cause **hypotension** and **interact with nitrates**.",
+          "**ERAs and prostacyclins increase bleeding**; **azathioprine reduces the effect of non-depolarising NMBs**.",
+          "**Involve the rheumatologist** to confirm severity, advise on subclinical organ disease and plan immunosuppression and steroids."
+        ]
+      }
+    ],
+    "followup": "Why should 'limited' cutaneous disease not reassure you about the severity of organ involvement?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old man with systemic sclerosis had an emergency laparotomy 3 days ago. His creatinine has risen from 80 to 210 µmol/l He has a permanent pacemaker.",
+    "questions": [
+      "What diagnosis must you consider, and how is it treated?",
+      "What is the outlook for patients with systemic sclerosis admitted to ICU?",
+      "What are the pain issues in systemic sclerosis?",
+      "What should you check regarding his cardiac device before further surgery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Renal crisis",
+        "points": [
+          "A **rising creatinine postoperatively should prompt you to think of renal crisis**.",
+          "It is associated with the **diffuse subtype**.",
+          "The treatment is an **ACE inhibitor**; the rheumatologist advises on **starting or stopping ACE inhibitors and β-blockers**."
+        ]
+      },
+      {
+        "h": "2. ICU outcomes",
+        "points": [
+          "In ICU, **respiratory failure occurs in 66%** and **renal failure in 15%**.",
+          "**30-day mortality is 31%**, and **invasive ventilation carries 85% in-hospital mortality**.",
+          "The **diffuse subtype is more common in ICU**.",
+          "Overall **10-year survival is only 66%**; deaths are from **ILD (19%), heart (14%) and PAH (14%)**."
+        ]
+      },
+      {
+        "h": "3. Pain",
+        "points": [
+          "**Pain affects 93%** and is **daily in 45%**.",
+          "Sites are **joints, hands, Raynaud's and back**.",
+          "It is **neuropathic in 26%**.",
+          "It is **linked with anxiety and depression**."
+        ]
+      },
+      {
+        "h": "4. Cardiac device",
+        "points": [
+          "**Check device programming before diathermy**.",
+          "Cardiac involvement is common (**about 50% within 5 years**) and symptomatic cardiac disease has a poor prognosis, so cardiac assessment is part of planning.",
+          "**'Myocardial Raynaud's'** can cause **MI without coronary artery disease**, and MI is the only major adverse cardiac event **independently associated** with SSc perioperatively."
+        ]
+      }
+    ],
+    "followup": "What features distinguish pathological from primary Raynaud's phenomenon?"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the ward to see a 70-year-old woman with a NEWS2 of 6. She has a respiratory rate of 24/min, is newly confused and has a systolic blood pressure of 95 mmHg. The ward doctor asks whether her score means she needs ICU, and the registrar quotes an APACHE II estimate.",
+    "questions": [
+      "What are the three main types of scoring system in critical care?",
+      "What does NEWS2 include and how should it be used?",
+      "How are sepsis and organ dysfunction scored under Sepsis-3? Apply this to her.",
+      "Should a score decide whether she is admitted to ICU?"
+    ],
+    "answer": [
+      {"h": "1. Types of score", "points": [
+        "**Illness severity** scores, such as SOFA.",
+        "**Outcome prediction** scores, such as APACHE.",
+        "**Decision-support** tools, such as early warning scores and risk tools.",
+        "All **combine easily measured data into a single score**."
+      ]},
+      {"h": "2. NEWS2", "points": [
+        "NEWS2 uses **respiratory rate, SpO₂, temperature, systolic BP, heart rate, consciousness and supplemental O₂**; **new confusion now scores**.",
+        "There is a **separate SpO₂ scale for patients at risk of hypercapnia**.",
+        "A score **≥5 should prompt consideration of sepsis**, so her score of 6 warrants this.",
+        "Early warning scores provide **track-and-trigger escalation** and a common language, but are vulnerable to recording errors and chronic abnormal physiology: use NEWS2 to **trigger, not replace, clinical review**."
+      ]},
+      {"h": "3. Sepsis-3", "points": [
+        "Sepsis is **organ dysfunction caused by infection**.",
+        "**SOFA** scores 6 organs from 0–4 each; an **acute rise of ≥2** is associated with about a **10% increase in mortality**.",
+        "**qSOFA**: respiratory rate ≥22/min, altered mentation and systolic BP ≤100 mmHg.",
+        "She has **all three qSOFA criteria** (RR 24, new confusion, SBP 95)."
+      ]},
+      {"h": "4. Scores and admission", "points": [
+        "Decision-support tools aid ward care but **should not decide ICU admission**.",
+        "Scores are **not accurate for individuals**, and they ignore the patient's wishes, available resources and potential harms.",
+        "They suffer **lead-time bias** and a **24 h lag** (APACHE uses worst values in the first 24 h), and **ignore pre-ICU resuscitation**.",
+        "There is also **inter-observer variation**."
+      ]}
+    ],
+    "followup": "Why might an early warning score be persistently high in a patient with chronic lung disease, and how does NEWS2 address this?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your ICU has received its annual audit report, which shows a standardised mortality ratio above 1. Your clinical director asks you to explain the scoring methods behind it and whether the unit should be worried.",
+    "questions": [
+      "Describe the APACHE II score.",
+      "How is the performance of a prognostic model assessed?",
+      "What is the SMR and how is it used for quality assurance?",
+      "What are the limitations of using APACHE II for benchmarking?",
+      "How are scores used in research, and where should they go in future?"
+    ],
+    "answer": [
+      {"h": "1. APACHE II", "points": [
+        "Uses **17 variables**, with a score from **0–71**, based on the **worst values in the first 24 h**.",
+        "A score of **25 equates to about 50% mortality**, and **>35 to about 80%**.",
+        "APACHE IV uses **142 variables** with an AUROC of 0.88."
+      ]},
+      {"h": "2. Model performance", "points": [
+        "**Discrimination** is the ability to separate survivors from non-survivors, measured by AUROC: **>0.7 acceptable, >0.9 outstanding**.",
+        "**Calibration** compares predicted with observed mortality across the range of risk.",
+        "**Calibration drifts over time**, so scores must be **recalibrated as populations change**."
+      ]},
+      {"h": "3. SMR and quality assurance", "points": [
+        "**SMR = observed / expected deaths**, with expected deaths derived from the prediction model.",
+        "A **high SMR prompts review of practice**, which is what is happening here.",
+        "National programmes include the **ICNARC Case Mix Programme** and **SICSQIG in Scotland**, which uses APACHE II.",
+        "Interpret the SMR **with case-mix limits in mind** before concluding care is poor."
+      ]},
+      {"h": "4. Benchmarking limits", "points": [
+        "APACHE II **excludes patients <16 yr, burns and CABG**.",
+        "It **overestimates risk in DKA and postoperative patients**, distorting expected mortality.",
+        "**Refused admissions are not counted.**",
+        "**Specialist centres are hard to compare** with general units."
+      ]},
+      {"h": "5. Research and future", "points": [
+        "Scores are used to **match groups and adjust for severity**, and to define subgroups: **PROWESS used APACHE II >25**, which may exclude young but sick patients.",
+        "**SOFA as an endpoint** allows smaller sample sizes than mortality, but a change does not always mean survival; ΔSOFA tracks mortality better, though fixed-day SOFA is used more often.",
+        "Future scores must reflect **ageing, multimorbid and frail patients**, using **EHR data, biomarkers and genomics**, and include **non-mortality outcomes**."
+      ]}
+    ],
+    "followup": "Why might a unit with good care still have a high SMR?"
+  }
+]

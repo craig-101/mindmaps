@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old, 70 kg woman with congenital long QT syndrome type 1 is listed for laparoscopic appendicectomy. She takes nadolol and has an ICD fitted after a previous cardiac arrest while swimming. Her K⁺ is 3.3 mmol/l.",
+    "questions": [
+      "What is the genetic basis of LQT1, and what triggers arrhythmias in the different subtypes?",
+      "How would you prepare her preoperatively?",
+      "Which anaesthetic drugs would you choose or avoid?",
+      "Twenty minutes into the case she develops torsades de pointes. How would you manage it?"
+    ],
+    "answer": [
+      {"h": "1. Genetics and triggers", "points": [
+        "LQTS is a **channelopathy** with a prevalence of 1 in 2000–2500; **LQT1 (KCNQ1, IKs)** accounts for 30–35%, LQT2 (KCNH2, IKr) 25–40% and LQT3 (SCN5A, INa) 5–10%.",
+        "Reduced K⁺ current or increased Na⁺/Ca²⁺ current causes **transmural dispersion of repolarisation** and **early after-depolarisations**, which trigger **torsades de pointes** and then VF.",
+        "**LQT1 is triggered by exercise and swimming**, which fits her history; LQT2 by sudden noise; LQT3 at rest or during sleep.",
+        "A long QTc is **>460 ms in females** (>450 ms in males), with QTc = QT/√RR (Bazett)."
+      ]},
+      {"h": "2. Preoperative preparation", "points": [
+        "**Never miss a β-blocker dose**: nadolol protects against the sympathetically triggered arrhythmias that define LQT1.",
+        "Obtain a **12-lead ECG** for a baseline QTc.",
+        "**Correct K⁺, Mg²⁺ and Ca²⁺**: her K⁺ of 3.3 mmol/l should be corrected, because low electrolytes further prolong the QT.",
+        "**Deactivate the ICD** and apply **external pads** before surgery; check the qtdrugs.org list before prescribing."
+      ]},
+      {"h": "3. Drug choice", "points": [
+        "**Propofol shortens the QT** and is a good induction agent; **isoflurane is the best volatile**.",
+        "**Avoid ketamine and droperidol**.",
+        "Reverse neuromuscular block with **sugammadex, not neostigmine**.",
+        "Use **no adrenaline in local anaesthetic**; metaraminol and phenylephrine are preferable to adrenaline as vasopressors."
+      ]},
+      {"h": "4. Torsades de pointes", "points": [
+        "If it degenerates to VF, follow **ALS**, using the external pads already in place.",
+        "Give **MgSO₄ 30 mg/kg over 2–3 min**, which for her 70 kg is **2.1 g**, then an infusion of **2–4 mg/min**.",
+        "**Pace at >90/min** if torsades recurs.",
+        "**Do not give amiodarone** in torsades."
+      ]}
+    ],
+    "followup": "How would you plan her emergence and extubation to limit the sympathetic surge?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 22-year-old competitive footballer has been diagnosed with arrhythmogenic right ventricular cardiomyopathy after an episode of palpitations. He now needs open reduction and fixation of an ankle fracture.",
+    "questions": [
+      "What is ARVC and who does it affect?",
+      "How is it diagnosed?",
+      "What are your anaesthetic goals?",
+      "He develops sustained VT intraoperatively. What drug would you choose?"
+    ],
+    "answer": [
+      {"h": "1. Pathology", "points": [
+        "ARVC is **fibro-fatty replacement of the right ventricle**, caused by **desmosome mutations** such as PKP2.",
+        "Prevalence is about **1 in 5000**, and it is a cause of **sudden cardiac death in young athletes**.",
+        "Replacing myocardium with scar leads to **heart failure (in ~25%)** and **VT/VF**."
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "Diagnosis uses the **2010 Task Force criteria**.",
+        "ECG features include **T-wave inversion in V1–V3** and **epsilon waves**.",
+        "Arrhythmia is typically **VT with LBBB morphology**, reflecting its right ventricular origin.",
+        "Structure is assessed by **echocardiography or cardiac MRI**."
+      ]},
+      {"h": "3. Anaesthetic goals", "points": [
+        "**Keep haemodynamics stable**.",
+        "**Avoid sympathetic surges**, which can trigger ventricular arrhythmias; deep extubation can be considered to limit the surge.",
+        "Be aware of possible **heart failure**, present in about a quarter of patients."
+      ]},
+      {"h": "4. VT management", "points": [
+        "**Amiodarone is the first choice for VT** in ARVC.",
+        "This contrasts with LQTS-related torsades, where amiodarone is avoided, so knowing the diagnosis changes the drug."
+      ]}
+    ],
+    "followup": "How would you calculate the corrected QT interval, and what else must you exclude before diagnosing congenital LQTS?"
+  }
+]

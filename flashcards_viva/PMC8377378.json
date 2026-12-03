@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 23-year-old man was admitted 2 days ago after a motorcycle crash with bilateral femoral shaft fractures, currently in traction awaiting fixation. He is now confused and tachypnoeic, with SpO₂ 87% on 10 L/min oxygen, a petechial rash in his axillae and conjunctivae, and a falling platelet count.",
+    "questions": [
+      "What is the likely diagnosis, and how would you confirm it?",
+      "Explain the pathogenesis, including why it presents after a delay.",
+      "How will you manage his respiratory and neurological problems?",
+      "How would you support his circulation?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is likely **fat embolism syndrome**: new hypoxia and confusion **1–3 days after a long bone fracture**, typically at **24–72 h (median ~48 h)**.",
+        "Classic features: **hypoxia (96%), confusion (59%) and petechiae (33%)**; petechiae favour the axillae, neck, conjunctivae and mouth.",
+        "It is a **diagnosis of exclusion with no specific test**; Gurd's criteria need **1 major plus 4 minor**. Exclude PE, pneumonia, sepsis, ARDS and COVID-19.",
+        "Supportive findings: **CT 'crazy paving'**, **MRI DWI 'starfield' pattern**, Purtscher retinopathy, RV strain, thrombocytopenia and lipiduria."
+      ]},
+      {"h": "2. Pathogenesis", "points": [
+        "**Mechanical**: marrow fat enters the veins, lodges in the lung, then reaches the systemic circulation via a **PFO or shunt**.",
+        "**Biochemical**: **lipase releases toxic free fatty acids**, which explains the delay in onset.",
+        "**Inflammatory 'second hit'**: IL-6 and TNF-α.",
+        "**Coagulation**: a prothrombotic state with low platelets and DIC."
+      ]},
+      {"h": "3. Respiratory and CNS care", "points": [
+        "Refer to **critical care** and monitor with NEWS2.",
+        "Escalate from oxygen to **NIV or IPPV**; **44% need mechanical ventilation**. The respiratory course is biphasic, tachypnoea then hypoxaemia/ARDS.",
+        "Use **lung-protective ventilation**; **prone positioning, APRV and ECMO** have been described.",
+        "The brain may show seizures, focal deficits and cerebral oedema, so apply **brain-injury principles** and consider **ICP monitoring**."
+      ]},
+      {"h": "4. Circulation", "points": [
+        "**Resuscitate as for trauma.**",
+        "Support with **fluids, pulmonary vasodilators, vasopressors and inotropes**, since RV strain is a feature.",
+        "**Albumin binds free fatty acids** but is harmful in traumatic brain injury.",
+        "**ECMO** has been reported."
+      ]}
+    ],
+    "followup": "How does the presentation of fat embolism syndrome differ in timing from bone cement implantation syndrome?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 30-year-old woman with a closed femoral shaft fracture is listed for intramedullary nailing. The orthopaedic registrar asks about her risk of fat embolism syndrome and whether she should be given steroid prophylaxis.",
+    "questions": [
+      "How common are fat emboli and fat embolism syndrome, and who is at risk?",
+      "What are the traumatic and non-traumatic causes?",
+      "What surgical factors influence the risk?",
+      "What is the evidence for drug prophylaxis?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "Fat emboli are found in **98% after femoral shaft fracture** and **88% during reaming**, but the syndrome is much rarer.",
+        "FES occurs in **1:111–1:385 isolated long bone fractures** and **1:78 with multiple fractures**, so **multiple long bone fractures carry the highest risk**.",
+        "It mostly affects **young men** and is rare in children.",
+        "Mortality is **7–36%**, but full recovery is common."
+      ]},
+      {"h": "2. Causes", "points": [
+        "Traumatic: **long bone and pelvic fractures, IM nailing** and severe soft tissue trauma.",
+        "Non-traumatic: **pancreatitis, sickle cell disease and fatty liver**.",
+        "Also **steroids, liposuction and fat grafting**.",
+        "FES is **rarely intraoperative**, unlike BCIS, but watch for **hypoxia during intramedullary reaming**."
+      ]},
+      {"h": "3. Surgical factors", "points": [
+        "Fat is released at **injury, manipulation and fixation**.",
+        "**Minimise fracture movement**: splint fractures and avoid unnecessary manipulation before fixation.",
+        "**Early definitive fixation** is thought to reduce risk.",
+        "**External fixation or plates cause less lung injury than IM nails.**"
+      ]},
+      {"h": "4. Drug prophylaxis", "points": [
+        "A meta-analysis of **steroid prophylaxis** showed an **RRR of 78%, NNT 8**.",
+        "However, steroids are **not routine** because of infection, poor healing and osteonecrosis; their role remains **unclear**.",
+        "**Inhaled ciclesonide** showed no benefit.",
+        "**Heparin and aspirin are not routinely recommended.**"
+      ]}
+    ],
+    "followup": "If she became confused and hypoxic on day 2, where would you look for petechiae and what other signs would support FES?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 20-year-old woman with restricting-type anorexia nervosa needs an urgent laparoscopic appendicectomy. She weighs 38 kg with a BMI of 14.5 kg/m². HR is 46 beats/min, BP 92/54 mmHg, and her peripheries are cold. K⁺ is 3.1 mmol/l and creatinine 55 µmol/l.",
+    "questions": [
+      "What are the cardiovascular effects of anorexia nervosa?",
+      "How would you assess her renal function and what other abnormalities would you look for?",
+      "What preoperative steps would you take, and when would you postpone elective surgery?",
+      "How would you conduct the anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "**Hypotension (SBP <100) and bradycardia**, with low muscle mass, **low preload and cardiac output** and a **high SVR**, explaining the cold peripheries.",
+        "**Arrhythmias** arise from low K⁺ and Ca²⁺ and **long QT**, so her K⁺ of 3.1 mmol/l is important.",
+        "Ipecac abuse can cause a **cardiomyopathy**.",
+        "Anorexia has the **highest mortality of any psychiatric illness**."
+      ]},
+      {"h": "2. Renal and other systems", "points": [
+        "**72% have GFR <90%**, and with low muscle mass **creatinine overestimates GFR**, so her 'normal' creatinine is falsely reassuring; use **24 h creatinine clearance or Cockcroft–Gault**.",
+        "**Raised transaminases with hypoglycaemia** indicate severe illness; INR is raised in 25% (vitamin K deficiency).",
+        "**Anaemia (83%) and leucopenia (79%)** are common.",
+        "GI: delayed gastric emptying, acute gastric dilatation, SMA syndrome and oesophagitis; dental caries are common."
+      ]},
+      {"h": "3. Preoperative", "points": [
+        "Obtain an **ECG and echo**; low T3 is common.",
+        "**Postpone elective surgery if HR <40 or SBP <80**; this is urgent surgery and she is above these thresholds.",
+        "**Correct electrolytes** before surgery to reduce arrhythmia risk.",
+        "Admit if **BMI <14 or organ failure**, and **avoid day-case surgery**; communicate consistently and respectfully, as patients are anxious and vulnerable."
+      ]},
+      {"h": "4. Conduct", "points": [
+        "**RSI with a gastric tube** if there is a risk of gastric distension; the airway is rarely difficult.",
+        "**Dose on actual weight at the lower end of the range**; TCI models are not validated so **titrate with BIS**; avoid suxamethonium and prefer sugammadex.",
+        "**Avoid hyperventilation**, which worsens alkalosis and lowers K⁺; use pressure control with frequent ABGs.",
+        "She is hypovolaemic but **avoid fluid overload**; have a defibrillator available, **actively warm** even for short cases, and **pad nerves** given osteoporosis and fracture risk."
+      ]}
+    ],
+    "followup": "Why might pulse oximetry be unreliable in this patient and where would you place the probe?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Two days after surgery the same 38 kg patient remains on ICU with a propofol infusion running at 10 ml/h. Enteral feeding was started yesterday. Her phosphate is now 0.4 mmol/l, and she has new ankle oedema and weakness.",
+    "questions": [
+      "What is refeeding syndrome and what are its features?",
+      "How could it have been prevented?",
+      "How many calories should she have been started on, and does the propofol matter?",
+      "How would you monitor her?"
+    ],
+    "answer": [
+      {"h": "1. Refeeding syndrome", "points": [
+        "Defined as an **electrolyte fall within 5 days of feeding**; **phosphate <0.5 mmol/l is the hallmark**, so her 0.4 mmol/l fits.",
+        "Also **low K⁺, low Mg²⁺ and thiamine deficiency**.",
+        "Consequences are **heart failure, seizures and diaphragm weakness**, which may explain her oedema and weakness.",
+        "It affects about **10% of ICU anorexia patients**, most within **72 h**."
+      ]},
+      {"h": "2. Prevention", "points": [
+        "**Correct K⁺, Mg²⁺ and PO₄ before giving calories**.",
+        "Give **thiamine 100 mg for 5–7 days**.",
+        "**Do not give glucose proactively**, because of the risk of reactive hypoglycaemia."
+      ]},
+      {"h": "3. Calories", "points": [
+        "Start at **10–20 kcal/kg/day**: for 38 kg this is **380–760 kcal/day**, increasing by **33% every 1–2 days**.",
+        "**Propofol counts**: it provides **1.1 kcal/ml**, so 10 ml/h gives 11 kcal/h, or **264 kcal/day**.",
+        "That is a substantial part of her starting allowance, so feed must be adjusted; dextrose infusions also contribute calories."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Check **electrolytes twice daily for 72 h**.",
+        "Watch for signs of **heart failure** and fluid overload.",
+        "Remember the anaesthetist's goal is **safe perioperative care, not treating the anorexia** itself; many patients also have autism or PTSD, so keep communication consistent."
+      ]}
+    ],
+    "followup": "Why is IM or SC drug administration problematic in these patients?"
+  }
+]

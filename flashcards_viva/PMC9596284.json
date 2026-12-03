@@ -1,0 +1,143 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are shown a ROTEM trace from a 45-year-old man with major haemorrhage after a road traffic collision. EXTEM shows a normal CT but a reduced MCF; FIBTEM MCF and A5 are low. There is no evidence of excess lysis.",
+    "questions": [
+      "Why use viscoelastic testing rather than conventional coagulation tests?",
+      "Explain the main parameters of a TEG or ROTEM trace.",
+      "Interpret this trace and state your treatment.",
+      "What is the role of VET in trauma haemorrhage, including tranexamic acid?"
+    ],
+    "answer": [
+      {
+        "h": "1. Why VET",
+        "points": [
+          "Haemostasis follows a **cell-based model** from initiation to stabilisation.",
+          "**PT and APTT use plasma and are slow**, and conventional tests **miss platelet function, vWF and fibrinolysis**.",
+          "VET gives a **rapid, near-patient, whole-blood global assessment of haemostasis**.",
+          "Devices differ (**TEG: cup rotates; ROTEM: pin rotates**; newer cartridge devices remove pipetting error), and **parameters are not interchangeable**."
+        ]
+      },
+      {
+        "h": "2. Parameters",
+        "points": [
+          "**R time (TEG) / CT (ROTEM)**: time to **2 mm amplitude**; prolonged with **factor deficiency or anticoagulant**, treated with FFP, PCC or heparin reversal.",
+          "**K / CFT and alpha angle**: clot kinetics, reflecting **fibrinogen and platelets**.",
+          "**MA / MCF**: **clot strength**; **A5/A10 predict MCF early**.",
+          "**Lysis**: TEG **LY30 > 7.5% or LY60 > 15%**; ROTEM **maximum lysis > 15%**, confirmed if **APTEM corrects it**."
+        ]
+      },
+      {
+        "h": "3. Interpretation",
+        "points": [
+          "**Low MA/MCF with low FIBTEM indicates fibrinogen deficiency**; low MA with normal FIBTEM would instead point to platelets.",
+          "This trace therefore shows **hypofibrinogenaemia**, so give **fibrinogen**.",
+          "Normal CT means clotting factor replacement is not indicated by this trace.",
+          "**Compare EXTEM and FIBTEM to choose between platelets and fibrinogen**."
+        ]
+      },
+      {
+        "h": "4. Trauma",
+        "points": [
+          "**Hypofibrinogenaemia is the commonest** abnormality in trauma.",
+          "A **normal VET has a high negative predictive value for transfusion**.",
+          "**VET-guided algorithms reduce mortality and blood product use**.",
+          "**Do not withhold TXA because of a normal trace**: give TXA on clinical grounds, not VET lysis."
+        ]
+      }
+    ],
+    "followup": "Why can a normal viscoelastic trace not exclude von Willebrand disease or mild fibrinolysis?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman has a postpartum haemorrhage of 2000 ml after vaginal delivery and is still bleeding. Her FIBTEM A5 is 9 mm. In the next theatre, a 58-year-old man with cirrhosis and an INR of 2.4 is about to undergo surgery and the surgeon wants FFP.",
+    "questions": [
+      "Interpret the FIBTEM result and state your management for the obstetric patient.",
+      "How is haemostasis in pregnancy different, and how does this affect interpretation?",
+      "Should the cirrhotic patient receive FFP based on his INR?",
+      "What are the limitations of VET?"
+    ],
+    "answer": [
+      {
+        "h": "1. Obstetric haemorrhage",
+        "points": [
+          "**Hypofibrinogenaemia is the commonest** coagulopathy in PPH.",
+          "With **FIBTEM A5 < 12 mm and ongoing bleeding, give fibrinogen**; at 9 mm she qualifies.",
+          "If FIBTEM A5 were **> 12 mm**, fibrinogen would be **unlikely to benefit**."
+        ]
+      },
+      {
+        "h": "2. Pregnancy",
+        "points": [
+          "**Term pregnancy is procoagulant**.",
+          "Therefore **pregnancy-specific reference ranges** should be used.",
+          "**Validate the algorithm locally**."
+        ]
+      },
+      {
+        "h": "3. Liver disease",
+        "points": [
+          "Liver disease produces **rebalanced haemostasis**, so the **INR overstates bleeding risk**.",
+          "**VET predicts bleeding better** than the INR.",
+          "VET guidance leads to **fewer transfusions**, even **transfusion-free transplants**; in acute liver failure TEG can be **normal despite INR > 3**.",
+          "So FFP should be guided by VET, not the INR alone."
+        ]
+      },
+      {
+        "h": "4. Limitations",
+        "points": [
+          "**Set-up cost, quality control** and **sensitivity to vibration**.",
+          "**Training is needed to interpret** traces.",
+          "**Insensitive to vWF, protein C and mild lysis**; standard VET is **insensitive to antiplatelet drugs**.",
+          "**Inferior to light transmission aggregometry** for platelet function, and there are **no consensus normal ranges**."
+        ]
+      }
+    ],
+    "followup": "How would you assess the effect of antiplatelet drugs or a DOAC using viscoelastic testing?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man is bleeding heavily after coming off cardiopulmonary bypass following valve surgery. The surgeon asks whether to give more protamine, platelets or fibrinogen.",
+    "questions": [
+      "Why is coagulopathy common after cardiopulmonary bypass, and why are conventional tests of limited help?",
+      "How can VET identify residual heparin?",
+      "What does the evidence show for VET-guided therapy in cardiac surgery?",
+      "Can baseline preoperative VET predict who will bleed?"
+    ],
+    "answer": [
+      {
+        "h": "1. Causes",
+        "points": [
+          "Contributors are **CPB itself, heparin, hypothermia and haemodilution**.",
+          "**PT and APTT use plasma and are slow**.",
+          "Conventional tests **miss platelet function, vWF and fibrinolysis**, whereas VET assesses whole-blood global haemostasis."
+        ]
+      },
+      {
+        "h": "2. Heparin effect",
+        "points": [
+          "**R time (TEG) or CT (ROTEM)** is the time to **2 mm amplitude**.",
+          "A **prolonged R time or CT** suggests factor deficiency or anticoagulant.",
+          "**HEPTEM (ROTEM) or kaolin with heparinase (TEG)** isolate the heparin effect: if the heparinase test corrects the prolongation, residual heparin is the cause and **heparin reversal** is the treatment."
+        ]
+      },
+      {
+        "h": "3. Guided therapy",
+        "points": [
+          "**VET-guided therapy outperforms conventional tests**.",
+          "It is associated with **less AKI, fewer re-sternotomies, shorter stay and lower mortality**.",
+          "Choosing between platelets and fibrinogen relies on **comparing EXTEM and FIBTEM**: low MCF with normal FIBTEM indicates a platelet problem."
+        ]
+      },
+      {
+        "h": "4. Baseline testing",
+        "points": [
+          "**Baseline VET does not predict bleeding** in cardiac surgery.",
+          "Its value is in guiding treatment once bleeding occurs.",
+          "Any VET-guided algorithm should be **validated locally**."
+        ]
+      }
+    ],
+    "followup": "Why are A5 and A10 values useful during active bleeding?"
+  }
+]

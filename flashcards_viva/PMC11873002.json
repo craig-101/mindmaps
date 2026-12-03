@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman is ventilated on ICU with ARDS from pneumonia. On FiO₂ 0.8 and PEEP 8 cmH₂O her PaO₂ is 8.2 kPa and PaCO₂ 7.8 kPa, while her ETCO₂ is 4.6 kPa. Her plateau pressure is 31 cmH₂O and she is haemodynamically stable on low-dose noradrenaline.",
+    "questions": [
+      "What mechanisms explain her hypoxaemia?",
+      "What does the PaCO₂–ETCO₂ gap tell you?",
+      "How would you adjust her ventilation?",
+      "What role do positioning, neuromuscular blockade and recruitment manoeuvres have?"
+    ],
+    "answer": [
+      {"h": "1. Hypoxaemia", "points": [
+        "**V/Q mismatch underlies most ICU hypoxaemia**; pneumonia and ARDS cause low V/Q areas and shunt.",
+        "**Low V/Q units respond to oxygen, but true shunt (V = 0) barely does**, which is why high FiO₂ is only partly effective.",
+        "Her A–a gradient is clearly raised (normal <2 kPa), which points to **shunt, V/Q mismatch or a diffusion problem** rather than hypoventilation alone.",
+        "Her raised PaCO₂ also **lowers alveolar PO₂** through the alveolar gas equation."
+      ]},
+      {"h": "2. Dead space", "points": [
+        "Her gap is 7.8 − 4.6 = **3.2 kPa**; a **PaCO₂–ETCO₂ difference >1 kPa indicates high alveolar dead space**.",
+        "**High V/Q areas cause dead space and hypercarbia**.",
+        "A rising gap suggests **low cardiac output, high PEEP or PE**; low CO and high airway pressure increase **West zone 1**.",
+        "A **ventilatory ratio >2 predicts mortality** in ARDS."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "Lung protection: **VT 4–8 ml/kg IBW, plateau pressure <30 cmH₂O** (hers is too high) and **permissive hypercapnia**.",
+        "In low-compliance lung use **PEEP of 5–20 cmH₂O**, which also reduces oedema; she may need more than 8 cmH₂O.",
+        "An **I:E ratio of 1:1 or inverse** raises mean airway pressure.",
+        "Positive pressure **reduces LV afterload but may harm the RV**, so watch the circulation as PEEP rises."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "**Prone positioning ≥16 h/day reduces mortality** in severe ARDS, through better V/Q matching, less abdominal compression and better drainage; dorsal regions stay preferentially perfused when prone.",
+        "Prone risks include **tube obstruction, instability, and eye and pressure injury**.",
+        "**Neuromuscular blockers** give no mortality benefit but reduce barotrauma; use them as rescue.",
+        "Recruitment (e.g. **30–35 cmH₂O for 30 s**) needs caution if hypovolaemic; **routine recruitment in ARDS has been linked to higher mortality** (with very high PEEP)."
+      ]}
+    ],
+    "followup": "How would you approach airway clearance in this patient, and why should suction and bronchoscopy be limited?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old man is ventilated after emergency surgery. His chest imaging shows only mild basal atelectasis, yet he remains hypoxaemic on FiO₂ 0.7 and PEEP 10 cmH₂O, with little improvement when FiO₂ is increased. His cardiac output is low and his central venous saturation is reduced.",
+    "questions": [
+      "How would you classify the causes of hypoxaemia, and how does the A–a gradient help?",
+      "Why does his low cardiac output worsen his oxygenation?",
+      "His hypoxaemia remains unexplained and refractory. What would you look for?",
+      "How do hypoxic pulmonary vasoconstriction and drugs affect gas exchange?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**Alveolar hypoventilation** (sedation, weakness, exhaustion, rapid shallow breathing): the A–a gradient is **normal**, as it is with low FiO₂.",
+        "A **raised A–a gradient** indicates **shunt, V/Q mismatch or a diffusion defect**.",
+        "V/Q mismatch: **pneumonia, ARDS, atelectasis, oedema, contusion**; PE causes dead space plus shunt from inflammation.",
+        "Diffusion is **rarely the primary problem** (oedema, emphysema, fibrosis); O₂ transfer is normally perfusion-limited and CO₂ is 20 times more soluble than O₂."
+      ]},
+      {"h": "2. Cardiac output and SvO₂", "points": [
+        "Low cardiac output lowers **mixed venous saturation (SvO₂)**, and **low SvO₂ worsens shunt hypoxaemia**.",
+        "**Correcting low CO raises SvO₂** and improves oxygenation.",
+        "Guide fluids with **echocardiography**, because **excess fluid causes pulmonary oedema**.",
+        "Shunt that **barely responds to oxygen** fits his poor response to raising FiO₂."
+      ]},
+      {"h": "3. Right-to-left shunt", "points": [
+        "Look for a **right-to-left shunt through a patent foramen ovale**, present in up to 25% of people.",
+        "Confirm it with **TOE**.",
+        "**Unexplained refractory hypoxaemia** should always prompt a search for a PFO.",
+        "Also think about **PE** if the PaCO₂–ETCO₂ gap is rising."
+      ]},
+      {"h": "4. HPV and drugs", "points": [
+        "**Hypoxic pulmonary vasoconstriction (HPV)** influences V/Q matching, so anything that alters it changes oxygenation.",
+        "HPV is **enhanced by acidaemia and hypercarbia**.",
+        "It is **reduced by alkalosis, vasodilators and volatile anaesthetics, but not by IV agents**.",
+        "Overall V/Q is about **0.8**, rising from base to apex; **PVR is lowest at FRC**."
+      ]}
+    ],
+    "followup": "Why does airway closure occur when closing capacity exceeds FRC, and which patients are at risk?"
+  }
+]

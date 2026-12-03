@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old, 70 kg man who has had previous radiotherapy for tongue cancer needs a dental clearance under general anaesthesia. He has mouth opening of 2 cm, a fixed, woody neck and a previous record of failed intubation. He is cooperative and keen to proceed.",
+    "questions": [
+      "Why is awake tracheal intubation indicated, and are there any contraindications?",
+      "Which technique would you choose and how would you set up?",
+      "How would you provide topical anaesthesia, and what is the safe lidocaine dose?",
+      "How would you sedate him?"
+    ],
+    "answer": [
+      {"h": "1. Indication", "points": [
+        "ATI is the **gold standard for the predicted difficult airway**, because it **preserves spontaneous breathing and airway tone** until the tube is in.",
+        "It should be considered whenever difficulty predictors exist, yet it is **underused** even when indicated.",
+        "The only **absolute contraindication is patient refusal**; relative contraindications include LA allergy, airway bleeding, an uncooperative patient and some tumours causing **'cork in a bottle' obstruction**."
+      ]},
+      {"h": "2. Technique and set-up", "points": [
+        "With **limited mouth opening and neck deformity**, a **flexible bronchoscope (ATI:FB)** is preferred, here via the **nasal** route; ATI:VL has similar success in other patients.",
+        "Perform it in the **operating theatre**, with a **second anaesthetist managing sedation**, using the **DAS ATI checklist**.",
+        "Align **operator, scope, patient and screen**, with the patient **semi-recumbent**.",
+        "**Supplemental O₂ is mandatory**; **HFNO reduces desaturation** and should be used throughout."
+      ]},
+      {"h": "3. Topicalisation", "points": [
+        "Lidocaine maximum is **9 mg/kg** (630 mg for 70 kg), but this is rarely needed; **keep well below it**.",
+        "Nose: **co-phenylcaine 0.5 ml each side**, as the nasal route needs a vasoconstrictor (avoid cocaine); pharynx: **lidocaine 10% sprays**; larynx: **2% via an epidural catheter** (spray-as-you-go).",
+        "**Test the block with soft suction** before attempting intubation, because good topical anaesthesia matters most.",
+        "**Glycopyrrolate 4 µg/kg i.m.** 40–60 min before (280 µg for 70 kg) dries secretions; nerve blocks **raise plasma LA levels**."
+      ]},
+      {"h": "4. Sedation", "points": [
+        "Use **light sedation**: **remifentanil TCI at Ce 1–3 ng/ml** (start 0.5–1), which is easy to titrate; recall is more likely with remifentanil alone.",
+        "Or **dexmedetomidine 1 µg/kg over 10–20 min** (70 µg), then 0.2–1 µg/kg/h, watching for **bradycardia and hypotension**.",
+        "**Avoid midazolam boluses, ketamine and propofol**."
+      ]}
+    ],
+    "followup": "What is videolaryngoscope-assisted flexible intubation (VAFI) and when might it help?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are performing an awake fibreoptic intubation in a patient with a predicted difficult airway. After two attempts the patient is coughing, SpO₂ has fallen to 88% and you cannot pass the scope through the cords.",
+    "questions": [
+      "What complications can occur during ATI?",
+      "How would you manage this failing ATI?",
+      "What are your options if ATI fails completely?",
+      "How should trainees acquire ATI skills?"
+    ],
+    "answer": [
+      {"h": "1. Complications", "points": [
+        "**Multiple attempts and desaturation**.",
+        "**Failure** of the technique.",
+        "**Nasal bleeding and sore throat**."
+      ]},
+      {"h": "2. Managing the failing attempt", "points": [
+        "**Call for help**, give **100% O₂** and **stop sedation**.",
+        "**Change one element with each attempt** (for example topicalisation, technique or operator) rather than repeating the same approach.",
+        "Allow a **maximum of 3 attempts plus 1 by a more experienced operator**.",
+        "A **soft-tip ILMA tube** eases railroading, and **cricothyroid puncture** can deliver LA and provide a rescue conduit."
+      ]},
+      {"h": "3. Options after failure", "points": [
+        "**Postpone** surgery.",
+        "Perform an **awake front-of-neck access (FONA)**.",
+        "Proceed with a **high-risk general anaesthetic**.",
+        "**FONA** is needed if there is **life-threatening obstruction**."
+      ]},
+      {"h": "4. Training", "points": [
+        "Start with **manikins and simulators**.",
+        "Progress to **asleep FB intubations**.",
+        "Then **awake FB intubation in normal anatomy**.",
+        "Finally move to **increasingly abnormal airways**."
+      ]}
+    ],
+    "followup": "Which sedative drugs would you avoid during ATI and why is a second anaesthetist recommended?"
+  }
+]

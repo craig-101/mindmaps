@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman is listed for elective laparoscopic cholecystectomy. She mentions that 'something went wrong with the breathing tube' at a previous operation elsewhere but has no letter. On examination she has buck teeth, can open her mouth only two fingerbreadths, and cannot bring her lower teeth forward to meet the upper teeth.",
+    "questions": [
+      "How will you use her history in your assessment?",
+      "Which bedside tests would you perform and what do they show here?",
+      "How reliable are bedside tests, and how can you improve prediction?",
+      "What principles will guide your anaesthetic plan?"
+    ],
+    "answer": [
+      {"h": "1. History", "points": [
+        "**Take any reported difficulty seriously**, even when the patient's account is vague, because previous difficulty is a strong pointer to future difficulty.",
+        "Look for **alert letters or bracelets** and check whether she is on a **difficult airway register** (DAS).",
+        "Obtain **old anaesthetic records** from the previous hospital, which may describe the laryngoscopy grade and what technique worked.",
+        "Any difficulty found this time should be **documented and explained to the patient**, so the next anaesthetist is warned."
+      ]},
+      {"h": "2. Bedside tests", "points": [
+        "**Mouth opening**: normal is three fingers vertically (4–6 cm) and reflects TMJ mobility; two fingers is reduced, and her **buck teeth worsen the scores**.",
+        "**Jaw protrusion**: she is class C (lower teeth cannot reach the upper), which implies a **small sublingual space** into which the tongue cannot be displaced at laryngoscopy.",
+        "**Mallampati**: class 3 shows the soft palate only and class 4 (Samsoon & Young) shows no palate; higher classes predict a poorer view.",
+        "**Neck measures**: Delilkan's atlanto-occipital extension test, thyromental distance (Patel) >6–6.5 cm and sternomental distance (Savva) >12.5 cm are reassuring."
+      ]},
+      {"h": "3. Improving prediction", "points": [
+        "**No single test is enough**: each alone has limited sensitivity and specificity.",
+        "**Combining tests improves sensitivity and specificity**, and all of them together take **less than 2 minutes**, even supine.",
+        "The **Wilson score** combines risk factors; a score **≥2 indicates increased risk**.",
+        "If pathology is suspected, investigations such as **nasendoscopy** (views the larynx), neck X-ray in flexion and extension, or **CT** (tracheal deviation, tumour extent) add information."
+      ]},
+      {"h": "4. Principles of the plan", "points": [
+        "**Plan techniques before induction**, including a back-up, rather than improvising once difficulty is met.",
+        "**Do not give a muscle relaxant until the airway is secured**, so that she can still breathe if ventilation and intubation fail.",
+        "Adjuncts for difficult intubation include a **bougie or fibreoptic scope and a smaller tube (6.0)**.",
+        "The overriding priority is **oxygenation, oxygenation, oxygenation**, and always be prepared for the unexpected."
+      ]}
+    ],
+    "followup": "How would you define difficult laryngoscopy and difficult intubation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to anaesthetise a 58-year-old bearded, obese man with mandibular fractures after an assault. He also has a hoarse voice and a long smoking history, and a CT has been requested to look at a suspected laryngeal lesion.",
+    "questions": [
+      "How can you classify the sites of airway difficulty, and where do his problems lie?",
+      "How would you manage difficult mask ventilation in this patient?",
+      "What problems might you encounter with nasal versus oral intubation?",
+      "What investigations may help define the airway?"
+    ],
+    "answer": [
+      {"h": "1. Airway zones", "points": [
+        "The **upper zone** is the face, mouth and nose: his obesity, beard and **facial and jaw fractures** all lie here and make mask ventilation difficult.",
+        "The **middle zone** includes epiglottitis, swelling and **tumour**: his hoarse voice and suspected laryngeal lesion place him here too.",
+        "The **lower zone** includes stenosis, mediastinal mass, bronchospasm and asthma.",
+        "**Smoking worsens all zones**, so his history adds risk at every level."
+      ]},
+      {"h": "2. Mask ventilation", "points": [
+        "The ASA definition of a difficult airway includes **difficult mask ventilation**, intubation or both, and also difficult LMA insertion.",
+        "Use **four-handed mask ventilation** (two operators) to overcome poor seal from the beard, obesity and fractures.",
+        "If **cricoid pressure and C-spine stabilisation** are also needed, it becomes a **six-handed** technique, so allocate assistants in advance.",
+        "Keep the key strategy in mind: **oxygenation** comes before intubation."
+      ]},
+      {"h": "3. Nasal vs oral", "points": [
+        "**Nasal route**: problems include a deviated **septum, polyps and bleeding**; check airflow through each nostril beforehand.",
+        "**Oral route**: the tube itself can **hide the cords**, and a tumour may obstruct the view.",
+        "A **bougie or fibreoptic** scope and a **smaller tube (6.0)** may be needed if a lesion narrows the larynx."
+      ]},
+      {"h": "4. Investigations", "points": [
+        "**CT** shows tracheal deviation and the extent of a tumour.",
+        "**Nasendoscopy** gives a direct view of the larynx; a **90° fibreoptic telescope via the mouth** is an alternative.",
+        "**Neck X-ray in flexion and extension** assesses neck movement.",
+        "Remember that **ENT pathology can make every bedside test misleading**, so imaging and endoscopy matter more here."
+      ]}
+    ],
+    "followup": "How does pregnancy change your airway assessment and why?"
+  }
+]

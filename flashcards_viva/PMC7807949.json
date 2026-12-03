@@ -1,0 +1,79 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with hypertension and mild cognitive impairment is on day 2 of ICU admission with urosepsis. He is ventilated and sedated with a midazolam infusion. The nurse reports that he is quiet and withdrawn when sedation is lightened, and wonders whether he is just low in mood.",
+    "questions": [
+      "What is delirium, and how common is it on ICU?",
+      "What are his risk factors?",
+      "How would you detect delirium, and what are the pitfalls?",
+      "What conditions can mimic delirium, and when would you investigate further?"
+    ],
+    "answer": [
+      {"h": "1. Definition and epidemiology", "points": [
+        "Delirium is an **acute disorder of attention and awareness**, with arousal reduced but not to the level of coma; there is a continuum including **subsyndromal delirium**.",
+        "It is **usually multifactorial**.",
+        "Average ICU incidence is **29%**, and **half of cases appear within the first 2 days**, so he is in the high-risk window.",
+        "Median duration is 2–3 days, but it occasionally persists for weeks or never resolves."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "Predisposing: **age, pre-existing cognitive impairment and hypertension**, all of which he has.",
+        "Acute: **severity of illness (APACHE), sepsis**, trauma, **mechanical ventilation** and acidosis.",
+        "Drugs: **benzodiazepines, in a dose-dependent way**, so his midazolam infusion is a modifiable risk.",
+        "Environment: noise, lack of daylight and open wards."
+      ]},
+      {"h": "3. Detection", "points": [
+        "**60–70% of cases are missed**, so screen every shift with a validated tool.",
+        "**CAM-ICU** has a sensitivity of 80% in studies but only **47% in routine practice**; **ICDSC** has a sensitivity of 74%.",
+        "Attention test: ask him to **squeeze on the letter 'A'**; more than 2 errors indicates inattention.",
+        "His presentation suggests **hypoactive delirium**, which is underdiagnosed and **mistaken for depression**; look for it actively.",
+        "Mixed delirium is the most common subtype; hyperactive delirium is often due to withdrawal and is rare in ICU."
+      ]},
+      {"h": "4. Mimics and investigations", "points": [
+        "Mimics include **pain, dysphasia, akathisia, serotonin syndrome and neuroleptic malignant syndrome**.",
+        "**Imaging only for focal signs or atypical features.**",
+        "**EEG** shows diffuse slowing and may reveal seizures."
+      ]}
+    ],
+    "followup": "What are the proposed pathophysiological mechanisms of delirium in sepsis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to design a delirium strategy for your ICU. In the meantime a 66-year-old ventilated patient with confirmed delirium becomes agitated, is pulling at lines and the agitation is preventing ventilator weaning.",
+    "questions": [
+      "How can you predict which patients will develop delirium?",
+      "What non-pharmacological prevention would you include?",
+      "What is the evidence for drug prevention, and which precipitants should be avoided?",
+      "How would you treat this agitated patient's symptoms, and how would you help him sleep?",
+      "What are the consequences of delirium?"
+    ],
+    "answer": [
+      {"h": "1. Prediction", "points": [
+        "**E-PRE-DELIRIC** is used on admission and is correct in 68%.",
+        "**PRE-DELIRIC** at 24 h has an **AUC of 0.84 versus 0.59 for clinicians**, so use a prediction model rather than gut feeling."
+      ]},
+      {"h": "2. Non-drug prevention", "points": [
+        "**Multicomponent non-drug measures seem the most effective prevention**, delivered as a bundle (ABCDEF).",
+        "**Early mobilisation and less sedation.**",
+        "**Earplugs, less noise and light at night, and daylight** during the day to protect sleep.",
+        "**Reorientation**, clocks, and making sure glasses and hearing aids are used."
+      ]},
+      {"h": "3. Drugs and precipitants", "points": [
+        "**Haloperidol does not prevent ICU delirium**; statins and cholinesterase inhibitors show no benefit.",
+        "**Dexmedetomidine looks promising**, and ramelteon had a strong effect in a small RCT.",
+        "**Minimise benzodiazepines**: risk rises by **4% for every 5 mg of midazolam**; use dexmedetomidine as an alternative sedative.",
+        "**Treat pain adequately**; routine ketamine is not recommended."
+      ]},
+      {"h": "4. Symptom treatment and sleep", "points": [
+        "**Treat the underlying cause** of agitation first; most precipitating factors are modifiable.",
+        "**Haloperidol does not shorten delirium**, but can be used for psychotic symptoms at **0.5–5 mg i.v.**",
+        "For agitation use **dexmedetomidine or clonidine**; **dexmedetomidine is indicated when agitation stops weaning**, as here.",
+        "Benzodiazepines **suppress deep and REM sleep**; consider **quetiapine 25–50 mg at night**."
+      ]},
+      {"h": "5. Consequences", "points": [
+        "**Self-extubation**, longer ventilation and longer ICU stay.",
+        "**Long-term cognitive impairment**; delirium is **not** linked with PTSD."
+      ]}
+    ],
+    "followup": "Why does hypoactive delirium go unrecognised, and how would you pick it up?"
+  }
+]

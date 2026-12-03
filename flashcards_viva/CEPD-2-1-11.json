@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 63-year-old man is admitted to ICU with Gram-negative urosepsis. Despite fluids he has a MAP of 58 mmHg on increasing noradrenaline, warm peripheries and new oedema. Echo shows a poorly contracting LV, and his platelets are falling with oozing from line sites.",
+    "questions": [
+      "How does the host first recognise Gram-negative infection?",
+      "What role does the endothelium play in the oedema you see?",
+      "Explain the vasodilatation, catecholamine resistance and poor contractility.",
+      "What is happening to his coagulation?"
+    ],
+    "answer": [
+      {"h": "1. Innate immunity", "points": [
+        "The innate immune system recognises **LPS, peptidoglycan and viral RNA**.",
+        "Gram-negative organisms cause **60% of ICU sepsis**.",
+        "LPS binds **LPS-binding protein (LBP), then CD14, then a Toll-like receptor**, triggering the inflammatory response.",
+        "Gram-positive organisms act through exotoxins and cell wall fragments instead."
+      ]},
+      {"h": "2. Endothelium", "points": [
+        "The **endothelium directs the inflammatory process**.",
+        "**Selectins** cause leucocyte rolling; **ICAM, VCAM and PECAM with integrins** produce firm adhesion.",
+        "Leucocytes **transmigrate at post-capillary venules**.",
+        "**Gaps between endothelial cells cause leak and oedema**; endothelial apoptosis and free radicals add to the damage."
+      ]},
+      {"h": "3. Cardiovascular failure", "points": [
+        "Inducible NOS (**iNOS**) produces **large amounts of NO for days**, unlike constitutive eNOS and nNOS.",
+        "**NO acts through cGMP to cause vasodilatation**, and there is **catecholamine resistance**, explaining his escalating noradrenaline.",
+        "Falling **ryanodine receptors** weaken myocardial contraction, and **relaxation is slow**.",
+        "Normally local inflammation is checked by NO, PGI₂ and IL-10; **sepsis escapes these controls** and becomes systemic."
+      ]},
+      {"h": "4. Coagulation", "points": [
+        "Microvascular coagulation is a key finding: **DIC causes both bleeding and thrombosis**.",
+        "**Antithrombin and thrombomodulin** function is impaired and **protein C falls**.",
+        "Activated protein C was being trialled in 2002 but was **later withdrawn**."
+      ]}
+    ],
+    "followup": "Why do current definitions of sepsis make clinical trials of new therapies difficult?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman with faecal peritonitis is on day 2 in ICU. After resuscitation her MAP is 75 mmHg and CVP 12 mmHg, but lactate remains 5.2 mmol/l. Her glucose is 14 mmol/l despite a high insulin requirement, and she has developed ARDS and rising bilirubin.",
+    "questions": [
+      "Why might her cells still be failing despite a normal MAP and CVP?",
+      "How would you interpret her raised lactate?",
+      "Explain her hyperglycaemia and the wider metabolic changes.",
+      "Which other organs are commonly affected in sepsis?"
+    ],
+    "answer": [
+      {"h": "1. Cytopathic hypoxia", "points": [
+        "**A high CVP or MAP does not mean cells are oxygenated.**",
+        "**NO inhibits cytochrome c oxidase**, and **peroxynitrite damages complexes I and III** of the mitochondrial chain.",
+        "The result is **cytopathic hypoxia**: cells cannot use oxygen even when it is delivered. It is seen in muscle, gut, liver and monocytes.",
+        "Its **severity tracks outcome**; mitochondrial activity rises early and is depressed later."
+      ]},
+      {"h": "2. Lactate", "points": [
+        "Lactate comes from **anaerobic and hypoxic production** and **reduced clearance**.",
+        "**High lactate does not always mean tissue hypoxia**, so it must be interpreted in context.",
+        "The **lactate:pyruvate ratio** helps to distinguish the causes."
+      ]},
+      {"h": "3. Metabolism", "points": [
+        "Glucose production rises, driven by **glucagon and catecholamines**, with **insulin resistance**.",
+        "So **high glucose and high insulin coexist**, as in this patient.",
+        "**Pyruvate dehydrogenase is depressed**, limiting aerobic use of glucose.",
+        "Muscle protein is broken down, **glutamine use is impaired** (glutamine protects the gut mucosa), and fatty acid use fails later."
+      ]},
+      {"h": "4. Organ involvement", "points": [
+        "Any organ can be involved; **ALI/ARDS occurs in 60%**.",
+        "**Liver dysfunction is as common as renal dysfunction**, and prior liver health helps prognosis.",
+        "Renal hypoperfusion may cause **oliguria or polyuria**."
+      ]}
+    ],
+    "followup": "Which definitions have now replaced SIRS-based criteria for sepsis?"
+  }
+]

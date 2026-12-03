@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 19-year-old man presents to the emergency department with 5 days of cough, breathlessness, vomiting and fever. He has vaped THC-containing liquids for the past 2 months. Chest X-ray shows bilateral infiltrates and an infection screen is negative. He is becoming hypoxic.",
+    "questions": [
+      "What is the likely diagnosis and how is it defined?",
+      "What is thought to cause it?",
+      "What are the anaesthetic implications of vaping for his airway and cardiovascular system?",
+      "How would you report this?"
+    ],
+    "answer": [
+      {"h": "1. EVALI", "points": [
+        "**E-cigarette or vaping-associated lung injury (EVALI)**.",
+        "Defined as **vaping within 90 days plus pulmonary infiltrates with no other cause**.",
+        "Presents with **respiratory and GI symptoms and fever**, as here.",
+        "The 2019 US outbreak caused **2,807 cases and 68 deaths**; think of it in a young vaper with infiltrates and no infection."
+      ]},
+      {"h": "2. Cause", "points": [
+        "**Vitamin E acetate** was found in the BAL of 94% of cases.",
+        "**THC products** were used in more than 80%.",
+        "Labels are unreliable: even '0 mg' liquids contained up to 23.9 mg/ml nicotine, and e-liquids may contain THC, metals, aldehydes and nitrosamines.",
+        "The UK prohibits THC and vitamin E acetate in e-liquids."
+      ]},
+      {"h": "3. Anaesthetic implications", "points": [
+        "Vaping causes cough, sputum and **airway mucosal irritation**, with **increased airway reactivity and bronchospasm risk**.",
+        "**Ciliary function and the cough reflex are reduced**.",
+        "Nicotine raises **HR and BP** through catecholamine release and can cause arrhythmias.",
+        "THC liquids should be managed **as for other cannabis use**."
+      ]},
+      {"h": "4. Reporting", "points": [
+        "Report suspected EVALI via the **Yellow Card** scheme.",
+        "Document device, frequency, liquid and nicotine strength.",
+        "Use the opportunity to discuss safer cessation."
+      ]}
+    ],
+    "followup": "Why might volatile organic compounds such as toluene in vapour alter his anaesthetic requirement?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman attending preoperative assessment for a hysterectomy switched from 20 cigarettes a day to a pod-mod e-cigarette 6 months ago. She asks whether vaping matters for her anaesthetic and whether it is 'safe'.",
+    "questions": [
+      "How would you take a vaping history?",
+      "How harmful is vaping compared with smoking?",
+      "How do the perioperative implications differ from those of smoking?",
+      "What is the evidence for vaping as a smoking cessation aid?"
+    ],
+    "answer": [
+      {"h": "1. History", "points": [
+        "**Ask about vaping alongside smoking, alcohol and drugs**.",
+        "Record **device, frequency, liquid and nicotine strength**; UK law caps nicotine at 20 mg/ml.",
+        "**Vaping often implies prior smoking**, so ask about past smoking too."
+      ]},
+      {"h": "2. Relative harm", "points": [
+        "Vapour contains **fewer and lower levels of toxicants** than cigarette smoke.",
+        "PHE and the RCP estimate **<5% of the harm of smoking**.",
+        "It is **not risk-free**: around 8,000 flavours exist, and diacetyl is linked to 'popcorn lung'.",
+        "Other harms include battery thermal runaway causing burns and explosions, and nicotine poisoning in children."
+      ]},
+      {"h": "3. Versus smoking", "points": [
+        "**No carbon monoxide**, but wound healing is still impaired.",
+        "Platelet and endothelial dysfunction occur.",
+        "**Less enzyme induction** than smoke because there are few PAHs.",
+        "Effects on PONV and pain are unknown; overall the implications are **probably less severe than smoking**, though evidence is lacking."
+      ]},
+      {"h": "4. Cessation evidence", "points": [
+        "**Cochrane**: e-cigarettes are better than NRT or non-nicotine approaches.",
+        "A 2019 RCT showed **1-year abstinence of 18% versus 9.9% with NRT**.",
+        "A perioperative pilot showed results **similar to patches**.",
+        "The **UK NHS promotes vaping to quit**, whereas the FDA has not endorsed it for cessation."
+      ]}
+    ],
+    "followup": "Why is youth uptake of vaping a public health concern?"
+  }
+]

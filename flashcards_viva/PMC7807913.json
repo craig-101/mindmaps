@@ -1,0 +1,93 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A 58-year-old woman is listed for mastectomy for breast cancer. At pre-assessment she asks whether the type of anaesthetic she receives could affect whether her cancer comes back.",
+    "questions": [
+      "Why is the perioperative period considered important for cancer outcome?",
+      "How does surgery affect anti-tumour immunity?",
+      "What is the evidence regarding volatile anaesthetics versus propofol TIVA?",
+      "What does the evidence say about regional anaesthesia for this operation?"
+    ],
+    "answer": [
+      {
+        "h": "1. Why it matters",
+        "points": [
+          "**1 in 3 people in the UK develop cancer** and **45% have surgery**, with **17 million cancer operations** expected by 2030, so this is common anaesthetic work.",
+          "Surgery creates a **'perfect storm'**: **stress-induced immunosuppression**, **shedding of tumour cells**, persisting **epigenetic changes** and **inflammation that favours tumour growth**.",
+          "Surgical stress therefore **favours tumour growth and metastasis**, making the perioperative period a crucial stage in cancer care."
+        ]
+      },
+      {
+        "h": "2. Immune effects",
+        "points": [
+          "Key anti-tumour cells are **NK cells and cytotoxic T cells**.",
+          "**Th1 responses are anti-tumour**, whereas **Th2 (IL-4, IL-6, IL-10) responses are pro-tumour**; **surgery lowers the Th1/Th2 ratio**.",
+          "Growth factors such as **HIF-1α (angiogenesis), IGF (proliferation) and VEGF** also promote tumour growth."
+        ]
+      },
+      {
+        "h": "3. Volatiles versus TIVA",
+        "points": [
+          "**Volatiles raise HIF-1α and IGF**, **lower NK and cytotoxic T cell activity** and **promote cancer cell lines in vitro**, so they are **possibly harmful**.",
+          "**Propofol lowers HIF-1α**, **preserves NK and Th1 function** and is **pro-apoptotic in vitro**; there is **retrospective evidence of benefit**.",
+          "The evidence is **mostly laboratory and retrospective**, tumours are heterogeneous and **RCTs are ongoing**."
+        ]
+      },
+      {
+        "h": "4. Regional anaesthesia",
+        "points": [
+          "Regional anaesthesia **blunts the stress response** and **spares opioids and volatiles**, which is the theoretical benefit.",
+          "However, the **breast cancer RCT showed no difference** in outcome.",
+          "**More trials are needed**; decisions should be **patient-specific**, weighing risks and benefits, and patients **enrolled in trials where possible**."
+        ]
+      }
+    ],
+    "followup": "What is the proposed link between opioids and cancer progression?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is having an open right hemicolectomy for colon cancer on an enhanced recovery pathway. His preoperative Hb is 105 g/l. Surgery is prolonged and he becomes hypothermic, and the surgeon asks for a blood transfusion.",
+    "questions": [
+      "How can an enhanced recovery programme influence his long-term cancer outcome?",
+      "Which perioperative factors other than the anaesthetic agent may influence cancer recurrence?",
+      "What is the role of local anaesthetics and IV lidocaine?",
+      "How would you plan his analgesia with cancer outcome in mind?"
+    ],
+    "answer": [
+      {
+        "h": "1. ERAS",
+        "points": [
+          "ERAS produces **less surgical stress** and **faster recovery**.",
+          "This allows an **earlier return to intended oncological therapy (RIOT)**, which **may improve survival**.",
+          "Anaesthetists should **support ERAS to speed return to oncology**."
+        ]
+      },
+      {
+        "h": "2. Other factors",
+        "points": [
+          "**Blood transfusion is associated with worse outcome**, so **avoid unnecessary transfusion**.",
+          "**Hypothermia harms immunity**, so **keep patients warm**.",
+          "**NSAIDs are possibly protective**; the effect of **dexamethasone is unclear**."
+        ]
+      },
+      {
+        "h": "3. Local anaesthetics",
+        "points": [
+          "**Lidocaine is anti-proliferative** and **anti-inflammatory**.",
+          "**IV lidocaine** has been studied and local anaesthetics are **possibly protective**.",
+          "The evidence is **mostly laboratory and retrospective**, so this remains unproven pending ongoing RCTs."
+        ]
+      },
+      {
+        "h": "4. Analgesic plan",
+        "points": [
+          "**Opioids suppress NK cells**, act on **mu receptors present on tumours** and **promote angiogenesis**, so they are **possibly harmful**; an opioid-sparing approach is reasonable.",
+          "**Regional anaesthesia** blunts the stress response and spares opioids and volatiles.",
+          "Consider **IV lidocaine** and **NSAIDs** if not contraindicated.",
+          "Because the evidence is uncertain, the technique should be **chosen per patient** after weighing risks and benefits."
+        ]
+      }
+    ],
+    "followup": "Why might volatile anaesthetics promote tumour angiogenesis?"
+  }
+]

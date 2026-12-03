@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man with no past history is brought to the emergency department with 12 hours of fever, severe headache and neck stiffness. He is confused with a GCS of 11 that has been fluctuating. HR 120 bpm, BP 82/45 mmHg despite 1 litre of fluid, temperature 39.4 °C. You are asked to see him for ICU admission.",
+    "questions": [
+      "What is the likely diagnosis and the likely organisms?",
+      "What empirical treatment would you give, and how quickly?",
+      "Should he have a lumbar puncture now?",
+      "What other investigations would you request, and what ICU care does he need?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Bacterial meningitis**: 95% of patients have at least 2 of fever, headache, neck stiffness and altered mental state; he has all four.",
+        "**Pneumococcus is the commonest** cause; meningococcus affects adolescents and Hib is now rare.",
+        "At over 60 he is at risk of **Listeria**.",
+        "CNS infections are **3.9% of ICU infections**, with mortality up to 29%."
+      ]},
+      {"h": "2. Empirical treatment within 1 hour", "points": [
+        "**Ceftriaxone 2 g 12-hourly** (or cefotaxime 2 g 4-hourly).",
+        "Add **amoxicillin 2 g 4-hourly** because his age gives a Listeria risk; add **vancomycin** if penicillin-resistant pneumococcus is a concern.",
+        "Add **aciclovir 10 mg/kg 8-hourly** to cover viral encephalitis, and **dexamethasone 10 mg 6-hourly**.",
+        "Take **blood cultures before antibiotics**, but **do not delay treatment** for imaging or LP."
+      ]},
+      {"h": "3. Lumbar puncture", "points": [
+        "LP is **contraindicated now**: he has a **reduced and fluctuating GCS** and is **shocked**.",
+        "Other contraindications are signs of raised ICP, focal signs, spreading purpura, **coagulopathy or platelets <100**, after a seizure until stable, and local infection.",
+        "When safe, LP should be done within 1 h for meningitis; **image before LP if there are signs of raised ICP**."
+      ]},
+      {"h": "4. Other investigations and ICU care", "points": [
+        "**Blood cultures within 1 h** are positive in up to 74%.",
+        "**CT** to exclude a mass lesion and complications.",
+        "**EEG** if non-convulsive seizures are suspected.",
+        "**Therapeutic hypothermia is not recommended**; cognitive impairment affects 32% of meningitis survivors, so early treatment matters."
+      ]}
+    ],
+    "followup": "His CSF lactate later returns at 1.5 mmol/l. How does that change your thinking?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman is admitted with 5 days of fever and headache, followed by personality change, confusion and two generalised seizures. CSF shows a raised lymphocyte count with normal glucose. Gram stain and HSV PCR are negative, and MRI shows no temporal lobe changes.",
+    "questions": [
+      "What is the differential diagnosis, and what is the commonest infective cause?",
+      "How would you interpret her CSF, and how does it compare with bacterial and TB meningitis?",
+      "What treatment should already have been started, and how quickly?",
+      "Microbiology remains negative. What else must you consider?"
+    ],
+    "answer": [
+      {"h": "1. Encephalitis", "points": [
+        "Fever, headache, confusion, focal signs, seizures and personality change suggest **encephalitis**.",
+        "**HSV and VZV are the commonest infective causes**.",
+        "Incidence is **1.5–7 per 100,000**, with mortality of 4–36%.",
+        "**MRI** is the imaging of choice; HSV typically affects the **temporal lobe**."
+      ]},
+      {"h": "2. CSF patterns", "points": [
+        "**Viral**: lymphocytes 5–1000, normal glucose, as here.",
+        "**Bacterial**: cloudy, neutrophils 100–50,000, CSF:blood glucose ratio <40%, raised protein.",
+        "**TB**: lymphocytes <500, glucose ratio <30%, very high protein; imaging shows basal enhancement and hydrocephalus.",
+        "**CSF lactate <2 mmol/l virtually excludes bacterial** meningitis; culture is the gold standard (85% positive before antibiotics), with Gram stain and PCR panels."
+      ]},
+      {"h": "3. Aciclovir", "points": [
+        "**Aciclovir 10 mg/kg TDS**, started **within 6 hours**.",
+        "LP for suspected encephalitis should be done **within 6 h if safe**, but treatment must not wait for it.",
+        "**EEG** if non-convulsive seizures are suspected."
+      ]},
+      {"h": "4. Autoimmune mimics", "points": [
+        "Think **autoimmune encephalitis when microbiology is negative**.",
+        "**Anti-NMDA receptor encephalitis** affects young women and is associated with **ovarian teratoma**.",
+        "Others: **anti-VGKC, paraneoplastic (Hu, Ri, Ma), ADEM and Hashimoto's**.",
+        "Treatment is with **steroids, IVIG or plasmapheresis**."
+      ]}
+    ],
+    "followup": "How often are blood cultures and CSF culture positive in bacterial CNS infection, and why does timing relative to antibiotics matter?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 49-year-old man is on ICU 8 days after clipping of a ruptured aneurysm, with an external ventricular drain (EVD) in place. He develops a fever and a falling GCS. CSF from the EVD shows only a modest rise in white cells and the Gram stain is negative.",
+    "questions": [
+      "What is the likely diagnosis, and does the negative CSF exclude it?",
+      "How would you treat it?",
+      "What other healthcare-associated or complicated CNS infections need neurosurgical input?",
+      "How would you approach a new neurological symptom in an immunocompromised patient?"
+    ],
+    "answer": [
+      {"h": "1. Ventriculitis", "points": [
+        "**Healthcare-associated ventriculitis or meningitis**, which follows neurosurgery, shunts, EVDs and head trauma.",
+        "**Negative CSF does not exclude it**.",
+        "**CT** helps exclude a mass lesion and complications."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "**Vancomycin plus an anti-pseudomonal β-lactam**.",
+        "**Remove or replace the device**.",
+        "Prevention includes **prophylaxis and antibiotic-impregnated shunts**."
+      ]},
+      {"h": "3. Neurosurgical infections", "points": [
+        "**Brain abscess** evolves from cerebritis to a capsule and needs **drainage plus antibiotics**.",
+        "**Subdural empyema** arises from sinusitis or otitis and is a **neurosurgical emergency**.",
+        "Both need **neurosurgery**, not antibiotics alone."
+      ]},
+      {"h": "4. Immunocompromised patients", "points": [
+        "**Any new neurological symptom should be presumed to be CNS infection**.",
+        "Consider **CMV, EBV, JC virus, toxoplasma, cryptococcus, aspergillus and TB**.",
+        "Involve **infectious disease specialists** early, as you would for returning travellers."
+      ]}
+    ],
+    "followup": "In a returning traveller with fever and reduced consciousness, which infections must you consider and what simple test must not be missed?"
+  }
+]

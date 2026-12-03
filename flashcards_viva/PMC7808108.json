@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man in non-valvular AF (CHADS score 2) takes rivaroxaban. He is listed for elective total knee replacement and you would like to perform a spinal anaesthetic. His creatinine clearance is 60 ml/min.",
+    "questions": [
+      "How do the DOACs differ from warfarin pharmacologically?",
+      "When should he take his last dose of rivaroxaban?",
+      "Does he need bridging?",
+      "How would you assess residual anticoagulant effect if timing were uncertain?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacology", "points": [
+        "**Warfarin inhibits vitamin K epoxide reductase**; it has slow onset and offset, a half-life of about 45 h, and is reversed with vitamin K.",
+        "DOACs act quickly, with **peak effect within 4 h**.",
+        "Rivaroxaban and apixaban inhibit factor Xa (66% and 27% renal clearance); **dabigatran inhibits thrombin and is 85% renally cleared**.",
+        "Renal function therefore determines how long each DOAC must be stopped."
+      ]},
+      {"h": "2. Stopping before neuraxial block", "points": [
+        "A knee replacement is not a low-bleed procedure; for surgery alone, high bleed risk with CrCl ≥50 requires a **48–72 h** stop.",
+        "For neuraxial block, ASRA 2018 recommends **72 h for rivaroxaban or apixaban**.",
+        "Neuraxial haematoma is devastating, so **block only when anticoagulant activity is low**.",
+        "Note European guidance uses two half-lives whereas ASRA uses five."
+      ]},
+      {"h": "3. Bridging", "points": [
+        "**DOAC bridging is not usually needed** because of rapid offset and onset with no procoagulant phase.",
+        "The **PAUSE trial** supported simple 1–4 day stops without bridging.",
+        "Bridging in general is **overprescribed**: it causes more bleeding without fewer clots.",
+        "**BRIDGE** showed no benefit in AF with CHADS 1–4."
+      ]},
+      {"h": "4. Testing", "points": [
+        "Use a drug-specific **anti-Xa assay** for rivaroxaban or apixaban.",
+        "If <72 h have elapsed, ASRA suggests checking an **anti-Xa level**.",
+        "A **normal PT/APTT does not exclude** DOAC effect.",
+        "DOAC activity is hard to quantify in emergencies, which is why planned stop times matter."
+      ]}
+    ],
+    "followup": "How would your timing differ if he took dabigatran with a creatinine clearance of 40 ml/min?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 58-year-old woman with a mechanical mitral valve takes warfarin (INR 3.0). She is listed for an elective laparoscopic colectomy. She also asks whether she needs to stop warfarin for her cataract operation next month.",
+    "questions": [
+      "What is her thrombotic risk and why?",
+      "How would you manage her warfarin before the colectomy?",
+      "Describe an LMWH bridging regimen.",
+      "What about her cataract surgery?"
+    ],
+    "answer": [
+      {"h": "1. Thrombotic risk", "points": [
+        "A **mechanical mitral valve is high risk**, as are caged-ball or tilting-disc aortic valves and recent VTE or stroke.",
+        "A bileaflet aortic valve is low–medium risk.",
+        "DOACs are **not used for mechanical valves** (RE-ALIGN), which is why she is on warfarin.",
+        "Bridging should be considered **only in the highest-risk patients**, such as her."
+      ]},
+      {"h": "2. Stopping warfarin", "points": [
+        "Last dose **5 days before** surgery, because of its slow offset.",
+        "Check the **INR** to confirm effect has worn off.",
+        "Plan stop times by drug and bleeding risk.",
+        "On restarting, remember that **warfarin is initially procoagulant**."
+      ]},
+      {"h": "3. LMWH bridge", "points": [
+        "Leave a **rest day**, then start once **INR <1.5**.",
+        "Give **1 mg/kg twice daily or 1.5 mg/kg once daily**.",
+        "Last dose **at least 24 h preoperatively**, at **half the daily dose**.",
+        "This covers the gap while warfarin is off, at the cost of more bleeding."
+      ]},
+      {"h": "4. Cataract surgery", "points": [
+        "**Do not stop warfarin for low-bleed procedures**.",
+        "**Continue for cataract, dental and endoscopy**.",
+        "Stopping anticoagulation **doubles early stroke risk**, so unnecessary interruption is harmful."
+      ]}
+    ],
+    "followup": "Why is bridging now considered overprescribed in patients with AF?"
+  }
+]

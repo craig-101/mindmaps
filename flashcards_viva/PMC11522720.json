@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with hypertension, CKD and a previous MI undergoes an emergency laparotomy for bowel obstruction. There were periods of SBP <90 mmHg intraoperatively. His preoperative hs-TnT was 12 ng/l; on postoperative day 1 it is 48 ng/l. He has no chest pain and his ECG is unchanged.",
+    "questions": [
+      "What is troponin, and what can and can't a high-sensitivity assay tell you?",
+      "Does he have perioperative myocardial injury? Explain using the definitions.",
+      "What are the likely mechanisms in his case?",
+      "Why does it matter if he is asymptomatic?"
+    ],
+    "answer": [
+      {"h": "1. Troponin", "points": [
+        "The troponin complex comprises **C (binds Ca²⁺), T (binds tropomyosin) and I (inhibits actomyosin)**; the **cardiac isoforms are specific to cardiomyocyte damage**.",
+        "**High-sensitivity assays detect 5–10× lower levels**.",
+        "But assays **cannot distinguish necrosis from non-necrotic release**, so a rise does not by itself mean infarction."
+      ]},
+      {"h": "2. Definitions", "points": [
+        "There is **no standard definition**; **VISION MINS** is hs-TnT **>20 ng/l within 3 days**, presumed ischaemic: his 48 ng/l on day 1 meets this.",
+        "**BASEL-PMI** is an hs-TnT **rise of ≥14 ng/l within 7 days**, any cause: his rise is 48 − 12 = **36 ng/l**, which also qualifies.",
+        "The **4th Universal Definition** needs injury >99th URL with a ≥20% change, and **MI requires evidence of ischaemia**, which he lacks.",
+        "StEP-COMPAC defines PMI regardless of mechanism; AHA MINS uses >99th URL within 30 days with no overt non-ischaemic cause."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "**>70% of perioperative MI is type 2 (supply–demand)**, driven by **hypotension, hypoxia, tachycardia and anaemia**; coronary autoregulation must fail for this to occur.",
+        "**SBP <90 mmHg is associated with PMI**, and he had such episodes.",
+        "A thrombus at the culprit lesion is found in **only 13%** (vs 67% in non-operative MI), so plaque rupture is less likely.",
+        "**Non-ischaemic** causes include systemic inflammation, mechanical stretch (fluid overload, raised afterload, PE), autonomic dysfunction and adrenergic stress with calcium overload."
+      ]},
+      {"h": "4. Significance", "points": [
+        "**Most PMI is silent**, as symptoms are masked by analgesia, so it is found only by surveillance.",
+        "Mortality is much higher: **in-hospital 8.1% vs 0.4%**, **30-day 8.5% vs 1.2%**, **1-year 20.6% vs 5.1%**.",
+        "It reduces **1-year disability-free survival** (ENIGMA-II), and outcomes are worst when the cause is heart failure or tachyarrhythmia.",
+        "His risk profile (older, male, prior MI, CKD, hypertension, **emergency surgery RR 1.7**) is typical."
+      ]}
+    ],
+    "followup": "What would make you refer him for coronary angiography, and why is revascularisation rarely performed?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked by a surgical colleague how to prevent and treat perioperative myocardial injury in high-risk patients having non-cardiac surgery, and whether troponin surveillance should be introduced.",
+    "questions": [
+      "What is the evidence for drug strategies to prevent PMI?",
+      "What haemodynamic strategy would you use?",
+      "Is there any treatment once PMI is detected?",
+      "What do guidelines say about troponin surveillance?"
+    ],
+    "answer": [
+      {"h": "1. Prevention evidence", "points": [
+        "**Aspirin (POISE-2)** did not reduce MI.",
+        "**Statins** showed no association in pooled data; **stopping ACEi/ARB made no difference (SPACE)**.",
+        "**Chronic β-blockers** show no association, and **acute β-blockade is harmful**.",
+        "Optimising CV risk, exercise and stopping smoking and alcohol are sensible, but there is **no direct PMI evidence**."
+      ]},
+      {"h": "2. Haemodynamics", "points": [
+        "**SBP <90 mmHg is associated with PMI**.",
+        "**POISE-3** compared hypotension-avoidance with hypertension-avoidance strategies and found **no difference**.",
+        "Avoiding **hypotension, hypoxia, tachycardia and anaemia** is logical but **unproven**."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**MANAGE**: dabigatran 110 mg b.d. **reduced vascular complications by 28%**, driven by **stroke and VTE**, but the trial had strict exclusions.",
+        "**Angiography only if very high risk or confirmed MI**; few need PCI or CABG, and **bleeding risk after surgery** limits intervention.",
+        "**Don't chase infarction in every troponin rise**."
+      ]},
+      {"h": "4. Surveillance guidance", "points": [
+        "**ESAIC**: consider pre- and postoperative troponin in high-risk patients.",
+        "**Canadian**: in patients with raised NT-proBNP, **daily troponin for 3 days plus ECG**, and start **aspirin plus statin** (weak evidence).",
+        "**AHA**: troponin in the first **2–3 days**.",
+        "Use PMI as a **trigger for long-term cardiovascular risk management** and refer for optimisation after discharge."
+      ]}
+    ],
+    "followup": "Describe the non-ischaemic mechanisms that can cause a troponin rise after surgery."
+  }
+]

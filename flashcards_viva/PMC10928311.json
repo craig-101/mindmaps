@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old man with H1N1 influenza pneumonia has been ventilated for 3 days at a district general hospital. Despite 8 hours of prone ventilation and neuromuscular blockade, PaO₂ has been 8.0 kPa on FiO₂ 1.0 (P/F 8.0 kPa) for the last 7 hours, with pH 7.17 at a rate of 36 breaths/min and a plateau pressure of 32 cmH₂O.",
+    "questions": [
+      "Does he meet NHS criteria for VV-ECMO referral?",
+      "Are there any contraindications, and what features predict his outcome?",
+      "How does VV-ECMO work, and what determines his oxygenation on it?",
+      "How would you ventilate him once on ECMO?"
+    ],
+    "answer": [
+      {"h": "1. Referral criteria", "points": [
+        "NHS criteria: **P/F <6.7 kPa for ≥3 h or <10 kPa for ≥6 h**: his P/F of 8.0 kPa for 7 h meets the second.",
+        "**pH <7.2 despite a rate >35**: he meets this too.",
+        "**Failed ≥6 h of prone ventilation**: he has had 8 h. A Murray score ≥3 is another criterion.",
+        "There are **seven UK centres with 24-hour retrieval teams**; **refer early**, because even a P/F of 9 kPa may prompt advice to 'optimise and follow up'."
+      ]},
+      {"h": "2. Contraindications and outcome", "points": [
+        "ELSO absolute contraindication: **irreversible disease with no exit plan**; also established multiorgan failure, severe neurological injury and cardiac arrest >15 min.",
+        "**Ventilation >7 days and immunosuppression are relative** contraindications: at 3 days he is within the window.",
+        "Favourable: **H1N1**, younger age, and **prone positioning and NMB before ECMO**.",
+        "Unfavourable: **plateau >30 cmH₂O** (his is 32), peak pressure ≥42 and PaCO₂ ≥10 kPa. Scores (RESP, PRESET, PRESERVE) **predict on-ECMO mortality, not who should get ECMO**."
+      ]},
+      {"h": "3. Physiology", "points": [
+        "Blood is **drained from and returned to the central veins**, so VV-ECMO gives **respiratory support only**.",
+        "**Oxygenation depends on the ratio of ECMO flow to cardiac output**; blood flow is 3.5–6 l/min, set by pump RPM and cannula size.",
+        "**Sweep gas (1–10 l/min) clears CO₂ but does not raise O₂**.",
+        "It **may unload the RV by lowering PVR**."
+      ]},
+      {"h": "4. Ultra-protective ventilation", "points": [
+        "ECMO takes over gas exchange, allowing **protective ventilation and a lower FiO₂** while the lungs heal.",
+        "Targets: **driving pressure <15 cmH₂O**, **plateau <25 cmH₂O**, **rate 4–15 breaths/min**.",
+        "**Tidal volume may fall below 100 ml**."
+      ]}
+    ],
+    "followup": "What could you use to bridge him to a safe transfer if he deteriorates before the retrieval team arrives?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An examiner asks you to summarise the trial evidence for VV-ECMO in severe acute respiratory failure and how it should shape referral practice.",
+    "questions": [
+      "Describe the CESAR trial and its limitations.",
+      "Describe EOLIA and how its results have been reinterpreted.",
+      "Which patient groups do best and worst on VV-ECMO?",
+      "What does the PRESET score tell you?"
+    ],
+    "answer": [
+      {"h": "1. CESAR (180 patients)", "points": [
+        "Survival **without severe disability at 6 months was 63% vs 47%** in favour of ECMO referral.",
+        "However **24% of the ECMO arm never received ECMO**, and **only 70% of controls had lung-protective ventilation**.",
+        "It therefore shows the **value of referral to a specialist centre** rather than of ECMO alone."
+      ]},
+      {"h": "2. EOLIA (249 patients)", "points": [
+        "**Stopped early with no significant mortality difference**.",
+        "**28% of controls crossed over** to rescue ECMO, diluting any difference.",
+        "**Bayesian reanalysis gave an 88–99% probability of benefit**.",
+        "Meta-analysis: **60-day RR 0.73 and 90-day RR 0.75**."
+      ]},
+      {"h": "3. Outcome by patient group", "points": [
+        "Better: **asthma (95% survival)**, H1N1, aspiration and bacterial pneumonia; moderate obesity does better (**obesity paradox**).",
+        "Worse: **aspergillosis, extrapulmonary ARDS and after stem cell transplant**.",
+        "**Age >65: 41% vs 55% survival.**",
+        "**Outcomes are best in high-volume centres**."
+      ]},
+      {"h": "4. PRESET", "points": [
+        "Uses **MAP, pH, lactate, platelets and days in hospital**.",
+        "**Class I/II/III ICU mortality is 26%/68%/93%**.",
+        "Like RESP and PRESERVE, it **predicts mortality on ECMO, not who should receive it**."
+      ]}
+    ],
+    "followup": "How might ECPR with VA-ECMO fit in if the team is already on site?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The mobile ECMO team arrives at your hospital to cannulate a 36-year-old, 70 kg woman with severe aspiration pneumonitis. Percutaneous cannulation is planned in your ICU. Shortly after cannulation her ECMO flow starts to fall, and then she arrests.",
+    "questions": [
+      "What are the options for retrieval?",
+      "How is cannulation performed, and how would you prepare?",
+      "What complications occur, and what does falling flow signify?",
+      "What are the likely causes of her arrest?"
+    ],
+    "answer": [
+      {"h": "1. Retrieval options", "points": [
+        "**Mobile ECMO started at the referring hospital**, or **conventional or prone transfer** to the centre.",
+        "**Inhaled nitric oxide can bridge a safe transfer**."
+      ]},
+      {"h": "2. Cannulation and preparation", "points": [
+        "**Percutaneous Seldinger technique, guided by fluoroscopy or echo**.",
+        "**Heparin 50–100 units/kg** at cannulation: 3500–7000 units for her.",
+        "**Prepare extra central access, drugs and blood**."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Bleeding in 10–19%**.",
+        "**Tamponade, tricuspid injury and air embolism**.",
+        "**Falling ECMO flow is an early sign of a complication**, so it must prompt an immediate search for the cause."
+      ]},
+      {"h": "4. Arrest at cannulation", "points": [
+        "Think **bleeding, pneumothorax and tamponade**.",
+        "**ECPR with VA-ECMO** is an option with the ECMO team on site."
+      ]}
+    ],
+    "followup": "Why does increasing the sweep gas flow not improve her oxygenation?"
+  }
+]

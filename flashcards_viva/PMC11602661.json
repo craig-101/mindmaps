@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old woman on the ward is hypotensive at 78/40 mmHg with a heart rate of 125/min and cool peripheries. You perform a critical care echo (CCE) before deciding on fluids. In PSAX the LV looks small with walls almost touching in systole, and the IVC is collapsed.",
+    "questions": [
+      "What is critical care echocardiography, and what can a basic practitioner assess?",
+      "Which TTE windows would you use, and what does each show?",
+      "Interpret her findings. How would distributive shock differ?",
+      "Can you rely on the IVC to decide on fluid?"
+    ],
+    "answer": [
+      {"h": "1. What CCE is", "points": [
+        "**Goal-directed echo by the treating clinician**, with findings **applied immediately**.",
+        "It is safe and changes management, but has **no proven mortality benefit**, and **errors or missed diagnoses can harm**.",
+        "Basic competencies: **LV size and systolic function**, **RV size and function (TAPSE)**, **pericardial effusion/tamponade**, **IVC size and respiratory variation**, and colour Doppler for **severe regurgitation**."
+      ]},
+      {"h": "2. Five TTE windows", "points": [
+        "**PLAX**: LV size and function, LVOT, aortic and mitral valves, left atrium.",
+        "**PSAX (papillary level)**: wall motion and septal shape; **keep the LV round, because an oval LV means off-axis** and function should not be judged.",
+        "**Apical 4-chamber**: RV:LV ratio and valves; the 5-chamber view gives LVOT and stroke volume.",
+        "**Subcostal 4-chamber**: quick function, effusion and tamponade; **subcostal IVC**: size and variation."
+      ]},
+      {"h": "3. Shock patterns", "points": [
+        "**Hypovolaemia**: a **small hyperdynamic LV with 'kissing' walls** and a **collapsed IVC**, as here.",
+        "**Distributive shock**: also a hyperdynamic LV and collapsed IVC, but with a **normal LV end-diastolic area**.",
+        "A **non-dilated RV largely excludes RV-driven shock**."
+      ]},
+      {"h": "4. The IVC", "points": [
+        "**IVC size alone poorly predicts fluid responsiveness**, so it should not be used in isolation.",
+        "**VExUS** can identify **venous congestion**, which argues against further fluid."
+      ]}
+    ],
+    "followup": "Which echo features would make you suspect dynamic LVOT obstruction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 59-year-old man is shocked on day 4 after hip surgery. Echo shows an RV larger than the LV, systolic septal flattening, TAPSE 11 mm and a thin RV wall. A second patient, 6 hours after cardiac surgery, is hypotensive with high filling pressures and poor TTE windows because of dressings and drains.",
+    "questions": [
+      "Interpret the first patient's RV findings.",
+      "How would his management differ because of RV failure?",
+      "What are the echo features of tamponade, and why is the second patient different?",
+      "What are the indications, views and risks of TOE?"
+    ],
+    "answer": [
+      {"h": "1. RV assessment", "points": [
+        "The RV is **dilated if >2/3 of the LV** and **severely dilated if ≥ LV**: his is severe.",
+        "**TAPSE <16 mm indicates impairment**; his is 11 mm.",
+        "**Systolic septal flattening means pressure overload**, as in PE; diastolic flattening suggests volume overload.",
+        "A **thick RV wall suggests chronic pulmonary hypertension**, which his RV does not show."
+      ]},
+      {"h": "2. Management implications", "points": [
+        "**Avoid fluids and high PEEP**, which worsen a failing RV.",
+        "The diagnosis of pressure overload supports looking for **PE**."
+      ]},
+      {"h": "3. Tamponade", "points": [
+        "Effusion with **RA systolic and RV diastolic collapse** and a **plethoric IVC**.",
+        "An **inspiratory fall in tricuspid E-wave >60%** (mitral >30%).",
+        "**Small but rapid collections can cause shock**.",
+        "After cardiac surgery, tamponade may be from a **localised clot** that TTE misses, so **TOE may be needed**."
+      ]},
+      {"h": "4. TOE", "points": [
+        "Indicated when **TTE windows are poor** (dressings, drains, positive-pressure ventilation, obesity).",
+        "Four goal-directed views: **ME four-chamber, ME long-axis, bicaval and transgastric short-axis**; competence after **10–30 supervised studies**.",
+        "**Major complications 0.2–0.5%; mortality <0.01%**.",
+        "**Contraindicated** with oesophageal pathology or upper GI bleed, perforation or surgery."
+      ]}
+    ],
+    "followup": "What echo findings distinguish Takotsubo cardiomyopathy from a coronary-territory wall-motion abnormality?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 50-year-old man has an in-hospital cardiac arrest on ICU. He is intubated and CPR is in progress. Your trainee, who is working towards FICE accreditation, asks how echo can help and how to avoid harming the resuscitation.",
+    "questions": [
+      "What can echo add during cardiac arrest?",
+      "How do you minimise interruptions to compressions?",
+      "Describe the training pathway for CCE in the UK and elsewhere.",
+      "Which valve lesions cause acute shock, and how are they graded?"
+    ],
+    "answer": [
+      {"h": "1. Role in arrest", "points": [
+        "Echo **confirms arrest** and finds reversible causes: **tamponade, PE and clot-in-transit**.",
+        "**TOE finds the cause in 25–35%**.",
+        "TOE also **guides compression position** and **ECMO cannulation**."
+      ]},
+      {"h": "2. Minimising pauses", "points": [
+        "With TTE use the **subcostal view with minimal pauses**.",
+        "**TOE can stay in during CPR**, so imaging does not interrupt compressions."
+      ]},
+      {"h": "3. Training", "points": [
+        "Training runs **didactic teaching → portfolio → assessment → maintenance**, with retraining after time away.",
+        "**FICE (UK): 50 TTE studies over 1 year**.",
+        "**EDEC: 100 TTE plus 30 TOE**; NBE CCE in the USA; **DDUS in Australasia: 300 TTE and 50 TOE**.",
+        "It requires both technical skill and **cognitive integration** into management."
+      ]},
+      {"h": "4. Valves", "points": [
+        "**Regurgitation more often causes acute shock than stenosis.**",
+        "**Severe MR**: jet >50% of the left atrium, or eccentric.",
+        "**Severe AR**: jet width ≥65% of the LVOT.",
+        "**Type A dissection**: intimal flap, AR and effusion."
+      ]}
+    ],
+    "followup": "How would you distinguish septic cardiomyopathy from myocarditis on echo?"
+  }
+]

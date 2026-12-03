@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the surgical ward to see a 68-year-old man on day 2 after laparotomy for peritonitis. His observations were abnormal 6 hours ago but nobody escalated. He now has RR 34/min, HR 128 bpm, systolic BP 92 mmHg, SpO₂ 90% on FiO₂ 0.6 by mask, responds only to voice, and has passed 20 ml of urine in 2 hours. Arterial gas: pH 7.18, PaO₂ 7.6 kPa, PaCO₂ 6.9 kPa.",
+    "questions": [
+      "Does this man need immediate critical care referral? Which features tell you so?",
+      "Why do ward patients like him deteriorate unnoticed?",
+      "What level of critical care support does he need?",
+      "How could a track-and-trigger system have changed his course?"
+    ],
+    "answer": [
+      {"h": "1. Immediate referral criteria", "points": [
+        "He meets several **'refer immediately' criteria**: FiO₂ >60% or rising, pH ≤7.2, PaO₂ <8 kPa and PaCO₂ >6.5 kPa.",
+        "A **compromised airway or GCS ≤12** would also mandate immediate referral; responding only to voice means his conscious level must be watched closely.",
+        "His **respiratory rate is the most telling sign**: it is the commonest abnormal sign that precedes cardiac arrest.",
+        "Most arrests are **preceded by abnormal signs** (respiratory rate, pulse, SpO₂), which gives a window to intervene before he arrests."
+      ]},
+      {"h": "2. Why deterioration is missed", "points": [
+        "There is a **gap in critical care**: patients who meet ICU/HDU criteria are being looked after on ordinary wards (154 such patients in one 30-day audit).",
+        "Care before ICU admission is **substandard in about 50%** of cases, and about 40% of admissions may be avoidable.",
+        "The usual failures are **failure to recognise** the problem and failure to get senior help; signs are often recorded but not acted upon, exactly as here.",
+        "Ward staff are **fewer and less experienced**, while surgery is more complex, so the burden of sick ward patients is growing."
+      ]},
+      {"h": "3. Level of support", "points": [
+        "Department of Health levels describe support by organ: **basic respiratory support** is FiO₂ >40% or CPAP/NIV; **advanced respiratory support** is ventilation.",
+        "He already needs at least basic respiratory support, and with acidaemia, hypercapnia and reduced consciousness he may need **advanced respiratory support**.",
+        "Hypotension and oliguria raise the possibility of **circulatory support** (vasoactive drugs) and renal support.",
+        "Patients admitted to ICU from the ward **do worse than those from A&E or theatre**, which is an argument for intervening earlier."
+      ]},
+      {"h": "4. Track and trigger", "points": [
+        "Track-and-trigger systems (MET, PART, EWS, MEWS) set **physiological 'tripwires'** so that abnormal values prompt action rather than just being recorded.",
+        "He was in a high-risk group (**after major surgery, peritonitis**), so he should have been scored routinely.",
+        "The Nottingham score gives **0–3 points per variable** for HR, RR, temperature, systolic BP, AVPU and urine output; he would have scored on almost every variable.",
+        "Crucially the score **must always trigger a response**: a score with no response fails, as happened 6 hours earlier."
+      ]}
+    ],
+    "followup": "Why should ICU discharges at night be avoided, and what does the evidence suggest about their risk?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital board asks you, as an ICU consultant, to set up a critical care outreach service. Bed occupancy on ICU is high and the medical director wants to know whether outreach is worth funding.",
+    "questions": [
+      "What is the rationale for an outreach service?",
+      "What would the team aim to do, and who would be in it?",
+      "Which patients would you ask the wards to score?",
+      "How would you evaluate whether the service works?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "**ICU beds are scarce and costly**, while surgery is more complex, expectations are higher and ward staff are fewer and less experienced.",
+        "Patients who need HDU care may be on **ordinary wards**, and they can be identified with objective criteria.",
+        "**Premature discharges from ICU** add to the problem, and night discharge raises the risk of death by 70%.",
+        "**Early detection** may prevent cardiac arrest and emergency ICU admission, and a rapid response prevents further deterioration."
+      ]},
+      {"h": "2. Team aims and make-up", "points": [
+        "Aims: **prevent ward deterioration**, follow up ICU discharges, link the wards with ICU, and teach and support ward staff.",
+        "Outreach **exports ICU skills** to the ward and educates ward staff, so its value extends beyond individual calls.",
+        "Staff it with **ICU-trained nurses and physiotherapists** with senior ICU doctor backup.",
+        "**Recruit staff to the team rather than just rota** them, and keep their ICU skills current."
+      ]},
+      {"h": "3. Who to score", "points": [
+        "Patients **after major surgery**, and those with peritonitis, pancreatitis or chest injury.",
+        "Patients **after ICU or HDU discharge**, who are vulnerable to readmission.",
+        "**Anyone causing concern** to the ward staff, whatever their score.",
+        "Physiological triggers can be combined with **focus criteria for high-risk groups**, and the team should respond to every call, even false alarms."
+      ]},
+      {"h": "4. Evaluation", "points": [
+        "Possible measures are **ICU readmissions, ward cardiac arrests** and emergency ICU admissions.",
+        "There are **no agreed outcome measures yet**, so evaluation is difficult.",
+        "Outreach needs to sit within a **hospital-wide critical care plan** rather than as an isolated team.",
+        "This was a 2001 review: **NEWS2 is now the UK standard** early warning score."
+      ]}
+    ],
+    "followup": "What does the Nottingham early warning score measure, and how is it scored?"
+  }
+]

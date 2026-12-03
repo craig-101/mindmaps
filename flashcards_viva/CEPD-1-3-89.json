@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman with ischaemic heart disease arrives in the emergency department severely breathless with acute cardiogenic pulmonary oedema. RR 34/min, SpO₂ 86% on 15 l/min oxygen by reservoir mask, HR 115 bpm, BP 170/95 mmHg. She is alert and protecting her airway. The ED team asks whether mask CPAP is worthwhile.",
+    "questions": [
+      "How does CPAP improve her oxygenation?",
+      "What are its cardiovascular benefits in this condition?",
+      "What level would you use, and what is the evidence for it?",
+      "What complications of mask CPAP would you watch for?"
+    ],
+    "answer": [
+      {"h": "1. Oxygenation", "points": [
+        "Alveoli tend to collapse because of surface tension (**Laplace's law**), and once FRC falls below closing capacity, airways close and a **shunt** develops.",
+        "CPAP **lifts FRC above closing capacity**, re-opening collapsed units and reducing shunt.",
+        "Supine FRC is already **33% lower than sitting**, so posture adds to the problem.",
+        "PEEP and CPAP work best when hypoxia is due to **alveolar collapse**, as it is in pulmonary oedema."
+      ]},
+      {"h": "2. Cardiovascular benefits", "points": [
+        "CPAP **counters the large negative intrathoracic pressure swings** of laboured breathing.",
+        "It **reduces both LV preload and afterload**, helping the failing left ventricle.",
+        "By contrast, **high PEEP may worsen RV failure**, so the benefit applies to left-sided failure.",
+        "Positive pressure also **reduces venous return and cardiac output**, which is tolerable here because she is hypertensive, but would matter if she were hypovolaemic."
+      ]},
+      {"h": "3. Level and evidence", "points": [
+        "Typical levels for **severe pulmonary oedema are 7–10 cmH₂O**.",
+        "**Mask CPAP reduces intubations and lowers mortality** in acute cardiogenic pulmonary oedema.",
+        "Aim for the **best oxygen delivery, not just the best PaO₂**, since too much pressure can lower cardiac output."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Mask pressure necrosis** of the skin of the face.",
+        "**Gastric distension**: consider a nasogastric tube.",
+        "**Barotrauma**: interstitial emphysema, pneumothorax, pneumomediastinum and air embolism.",
+        "Other systemic effects include **antidiuresis, reduced ANP and reduced splanchnic flow**."
+      ]}
+    ],
+    "followup": "What are the relative contraindications to PEEP or CPAP?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old man is intubated on ICU with early ARDS after aspiration. On FiO₂ 0.8 and PEEP 5 cmH₂O his SpO₂ is 88%. You increase PEEP to 15 cmH₂O; SpO₂ improves to 94% but his BP falls from 115/70 to 80/45 mmHg and his CVP rises.",
+    "questions": [
+      "Why does PEEP improve oxygenation in ARDS when increasing FiO₂ often does not?",
+      "How do you decide how much PEEP to use?",
+      "Explain the fall in blood pressure and how you would manage it.",
+      "What other harms of PEEP should you monitor for?"
+    ],
+    "answer": [
+      {"h": "1. PEEP in ARDS", "points": [
+        "PEEP **recruits collapsed lung units and reduces shunt**.",
+        "When **shunt exceeds 30%, raising FiO₂ alone fails**, because shunted blood never meets the added oxygen.",
+        "The pressure–volume curve is S-shaped with lower and upper inflection points; in ARDS the **lower inflection point is shifted right and the curve is flatter**.",
+        "Normally the lower inflection point is about **5 cmH₂O**, so in ARDS more pressure is needed to keep lungs open."
+      ]},
+      {"h": "2. Choosing PEEP", "points": [
+        "Aim for the **best oxygen delivery, not just PaO₂**: terms used include optimal, best, preferred and least PEEP.",
+        "Titrate on the **P–V curve (just above the lower inflection point) or stepwise**.",
+        "A **recruitment manoeuvre of 30–40 cmH₂O for 20–40 s** can open lung before setting PEEP.",
+        "Typical levels: **early ARDS 7–10 cmH₂O, severe ARDS 10–20 cmH₂O**; if refractory, prone positioning or ECMO."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "PEEP **reduces venous return and cardiac output**; it can also overload the RV and cause **septal shift**.",
+        "The **rise in CVP** reflects raised intrathoracic pressure, not a full circulation.",
+        "**Give fluid before raising PEEP in hypovolaemia**; cardiovascular support may be needed.",
+        "Low cardiac output is itself a relative contraindication, so the target is **oxygen delivery**, not the SpO₂ number."
+      ]},
+      {"h": "4. Other harms", "points": [
+        "**Barotrauma**: interstitial emphysema, pneumothorax, pneumomediastinum, air embolism.",
+        "**Raised ICP**: nurse 15–30° head-up.",
+        "**Antidiuresis, reduced ANP and reduced splanchnic flow**.",
+        "This is a 2001 review: **lung-protective ventilation (ARDSnet) is now standard**."
+      ]}
+    ],
+    "followup": "During one-lung ventilation, where would you apply PEEP and where CPAP, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman is ventilated and paralysed for life-threatening asthma. Peak airway pressures are high and her BP has fallen to 85/50 mmHg. The flow trace shows that expiratory flow has not returned to zero before the next breath.",
+    "questions": [
+      "What is happening, and what causes it?",
+      "How would you measure it?",
+      "How would you reduce it?",
+      "Is there a role for extrinsic PEEP or CPAP in obstructive disease?"
+    ],
+    "answer": [
+      {"h": "1. Intrinsic PEEP", "points": [
+        "This is **intrinsic PEEP**: positive pressure trapped by **incomplete exhalation**.",
+        "It is caused by a **short expiratory time and slow expiratory flow**, as in asthma.",
+        "In asthma it **can exceed 26 cmH₂O**, which raises intrathoracic pressure and **reduces venous return and cardiac output**, explaining her hypotension.",
+        "It also adds to the risk of **barotrauma**, including pneumothorax."
+      ]},
+      {"h": "2. Measurement", "points": [
+        "Perform an **end-expiratory hold**: the pressure measured reflects the trapped alveolar pressure.",
+        "Knowing its size guides how far to **reduce tidal volume and lengthen expiration**."
+      ]},
+      {"h": "3. Reducing it", "points": [
+        "**Reduce tidal volume** so less gas has to be exhaled.",
+        "**Lengthen expiration** so the lung has time to empty.",
+        "Support the circulation, as **cardiovascular support may be needed**.",
+        "An **untreated pneumothorax** is a relative contraindication to PEEP, so check for one."
+      ]},
+      {"h": "4. Extrinsic PEEP and CPAP", "points": [
+        "In spontaneously breathing COPD or asthma, **CPAP offsets PEEPi**.",
+        "In a **paralysed patient extrinsic PEEP adds little**.",
+        "**Emphysema and lung cysts** are relative contraindications to PEEP because of barotrauma risk."
+      ]}
+    ],
+    "followup": "How can T-piece CPAP be used in weaning from ventilation?"
+  }
+]

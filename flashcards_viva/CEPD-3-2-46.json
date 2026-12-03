@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old, 80 kg man is referred from the medical ward. Three weeks ago he had a diarrhoeal illness; over 4 days he has developed ascending leg and arm weakness with absent reflexes, bilateral facial weakness and difficulty swallowing. SpO₂ is 97% on air. His vital capacity is 1.4 l this morning, down from 2.2 l yesterday.",
+    "questions": [
+      "What is the likely diagnosis, and how would you confirm it?",
+      "How would you assess his respiratory function, and does he need intubation now?",
+      "What are the specific considerations when you intubate him?",
+      "What disease-modifying treatment would you give?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Guillain–Barré syndrome**: ascending weakness with areflexia, facial and bulbar palsy, within a month of a GI or respiratory infection.",
+        "**Campylobacter jejuni** is the commonest trigger and is associated with the axonal, more severe form.",
+        "**CSF shows raised protein with fewer than 10 cells**, but protein may be normal in the first week.",
+        "**Nerve conduction studies** and anti-GM1/GQ1b antibodies support the diagnosis; check for SIADH."
+      ]},
+      {"h": "2. Respiratory assessment", "points": [
+        "Measure **VC at least three times daily**; bulbar weakness spoils the mouthpiece seal, so VC may be unreliable.",
+        "His VC of 1.4 l is **17.5 ml/kg, below the 20 ml/kg intubation threshold**, and has fallen by about 36%, beyond the >30% fall that also triggers intubation.",
+        "Other criteria are **MIP <30 cmH₂O and MEP <40 cmH₂O**.",
+        "His normal SpO₂ is falsely reassuring: **oximetry falls late** in respiratory failure, so do not rely on it.",
+        "He has predictors of needing ventilation (**bulbar and bilateral facial weakness**); plan elective intubation before a nocturnal supine decompensation."
+      ]},
+      {"h": "3. Intubation", "points": [
+        "**Avoid suxamethonium** because of the risk of hyperkalaemia.",
+        "**NIV is unhelpful** because of secretions and upper airway collapse with bulbar weakness.",
+        "**Autonomic dysfunction** can cause arrhythmias and BP swings, so cardiac monitoring is essential.",
+        "About **25% of patients with GBS need ventilation**."
+      ]},
+      {"h": "4. Disease-modifying treatment", "points": [
+        "**IVIg 0.4 g/kg daily for 5 days**, started within 2 weeks; it is easier with fewer side-effects, so it is first choice.",
+        "**Check the IgA level** before giving IVIg.",
+        "**Plasma exchange** is equally effective: 5 exchanges, 250 ml/kg in total, but causes hypotension, low calcium and coagulopathy.",
+        "**Steroids do not help**."
+      ]}
+    ],
+    "followup": "Why might a patient with GBS initially be misdiagnosed, and what features should make you suspect it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 61-year-old woman with Guillain–Barré syndrome is on day 14 of ventilation via tracheostomy. During tracheal suction she becomes bradycardic and hypotensive, and at other times she is hypertensive and sweaty. She has severe pain around her shoulders and back, and the nurses report she is withdrawn and tearful.",
+    "questions": [
+      "Explain her cardiovascular instability and how you would manage it.",
+      "What supportive care does she need?",
+      "How would you manage her pain and mood?",
+      "What is her prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Autonomic dysfunction", "points": [
+        "GBS causes **autonomic dysfunction**: arrhythmias and BP swings, characteristically with **instability on tracheal suction**.",
+        "It also causes **ileus, urinary retention and sweating**.",
+        "**Cardiac monitoring is essential** throughout.",
+        "Dysautonomia is also one of the **predictors of needing ventilation**."
+      ]},
+      {"h": "2. Supportive care", "points": [
+        "Thromboprophylaxis with **LMWH plus stockings**, since she is immobile.",
+        "**Nutrition, physiotherapy and occupational therapy**.",
+        "Most deaths are from **complications** rather than the disease itself, so meticulous supportive care matters.",
+        "**Long ICU stays breed complacency**: reassess her regularly."
+      ]},
+      {"h": "3. Pain and mood", "points": [
+        "**Severe girdle pain** is a recognised feature of GBS.",
+        "Neuropathic pain is treated with **carbamazepine and opioids**.",
+        "**Depression is common**: offer counselling."
+      ]},
+      {"h": "4. Prognosis", "points": [
+        "**Mortality is about 10%**, and 10% remain disabled at 1 year.",
+        "Poor prognostic features: **Campylobacter, older age, need for ventilation and low CMAP**.",
+        "**Recurrence occurs in 2–5%**.",
+        "The **Erasmus GBS respiratory insufficiency score (EGRIS)** now helps predict the need for ventilation."
+      ]}
+    ],
+    "followup": "What is Miller Fisher syndrome, and how do the other GBS variants differ?"
+  }
+]

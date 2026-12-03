@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man presents with an anterior STEMI. His systolic pressure is 82 mmHg despite a fluid challenge; he is cool, confused and oliguric with crackles to both mid-zones. Lactate is 4.5 mmol/L. A pulmonary artery catheter placed in the cath lab shows a cardiac index of 1.6 l/min/m² and PCWP 22 mmHg on no support.",
+    "questions": [
+      "Does he have cardiogenic shock? How would you stage it?",
+      "Explain the pathophysiology.",
+      "What investigations matter, and what is the single most important intervention?",
+      "How would you manage his circulation and ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Definition and staging", "points": [
+        "Cardiogenic shock: **systolic pressure <90 mmHg despite adequate volume**, **CI <1.8 unsupported** (or <2.0–2.2 supported), **high filling pressures** and **hypoperfusion** (cool, oliguric, confused, raised lactate). He meets all of these.",
+        "**Diagnosis rests on end-organ hypoperfusion, not BP alone.**",
+        "**SCAI stage C** (classic) is lactate ≥2, CI <2.2 and PCWP >15: he fits this. Stage D is deterioration despite treatment, and E is extremis with **lactate ≥8 and pH <7.2**.",
+        "It is the **commonest in-hospital cause of death after ACS**, with mortality of **40–70%**; 8.9% of STEMIs develop it, and the **LAD is the culprit in 42%**."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "**Ischaemia reduces contractility, so cardiac output falls.**",
+        "**LVEDP rises**, which **reduces coronary perfusion** and causes **pulmonary oedema**.",
+        "**RAAS and sympathetic activation** cause vasoconstriction and sodium and water retention.",
+        "This forms a **self-perpetuating spiral**; most patients are **'cold and wet'**, as he is, though some are 'warm and wet'."
+      ]},
+      {"h": "3. Investigations and revascularisation", "points": [
+        "**Echo early** for regional wall motion abnormality, LV/RV function and to exclude **mechanical complications (MR, VSR)**.",
+        "**Blood gas lactate** (watch the trend), renal function, LFTs and troponin.",
+        "A PAC is useful but **must not delay PCI**; **keep radial arteries free** for access.",
+        "**Emergency PCI of the culprit lesion is the only therapy with proven mortality benefit**; **CULPRIT-SHOCK** supports culprit-only PCI with the rest staged, and CABG if PCI fails."
+      ]},
+      {"h": "4. Circulation and ventilation", "points": [
+        "Target **MAP 60–65 mmHg** with an arterial line.",
+        "**Fluids are hazardous** as these patients are rarely depleted.",
+        "**Favour inodilators** (dobutamine 0.5–20 µg/kg/min, milrinone) which reduce afterload; use **noradrenaline cautiously** because it increases afterload.",
+        "Most need intubation (CPAP for milder shock); **positive pressure reduces LV afterload** but also **reduces preload and RV output**, so use lung-protective ventilation with careful PEEP."
+      ]}
+    ],
+    "followup": "Which mechanical complications of MI would echo look for, and how would they change management?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Despite PCI and dobutamine, the same patient deteriorates: lactate rises to 8.4 mmol/L, pH 7.15, and he develops AKI. The cardiologists are discussing mechanical circulatory support and the need for further procedures under anaesthesia.",
+    "questions": [
+      "What is the role of mechanical circulatory support and what is the evidence?",
+      "Compare the IABP, Impella and VA-ECMO.",
+      "How would you anaesthetise him for a further procedure?",
+      "How would you support his other organs?"
+    ],
+    "answer": [
+      {"h": "1. Role of MCS", "points": [
+        "He is now **SCAI stage E** (lactate ≥8, pH <7.2).",
+        "MCS is **temporising**: a bridge to recovery, surgery or transplant.",
+        "**40–50% need MCS but only 15–25% benefit**, and **RCT evidence has been negative so far**.",
+        "Use the **least support required**, because of bleeding risk with dual antiplatelet therapy; **refer early to a heart attack centre with MCS**."
+      ]},
+      {"h": "2. Devices", "points": [
+        "**IABP** adds **0.8–1 l/min**; avoid with aortic regurgitation or dissection.",
+        "**Impella** provides **2.5–5 l/min** and **unloads the LV**.",
+        "**VA-ECMO** provides **up to 7 l/min** but **increases LV afterload**.",
+        "**Combine ECMO with IABP or Impella to vent the LV.**"
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "The shocked patient **usually needs GA**.",
+        "**Titrate induction slowly**: low cardiac output means a **slow onset** of IV agents, so it is easy to overdose.",
+        "Use a **balanced technique with short-acting opioids**.",
+        "He will **usually stay ventilated** and return to ICU."
+      ]},
+      {"h": "4. Organ support", "points": [
+        "**AKI occurs in more than a third**: CVVH with **citrate anticoagulation**.",
+        "**LFTs are deranged in >50%**, from RV congestion.",
+        "**Delay enteral feeding**; give **IV antiplatelets if gut absorption is poor**.",
+        "**Hb target 90–100 g/L** (consensus); if transplant is possible, remember transfusion can induce **anti-HLA antibodies**."
+      ]}
+    ],
+    "followup": "Why does positive pressure ventilation have both beneficial and harmful effects on the circulation in cardiogenic shock?"
+  }
+]

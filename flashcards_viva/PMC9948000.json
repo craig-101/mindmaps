@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 56-year-old woman with diffuse systemic sclerosis is listed for an elective laparoscopic hemicolectomy. She has Raynaud's phenomenon, reflux, interstitial lung disease (FVC 65% predicted, DLCO 55%), and takes an ACE inhibitor, methotrexate and prednisolone 10 mg daily for 6 months. Her mouth opening is markedly reduced.",
+    "questions": [
+      "How will you assess her preoperatively?",
+      "How will you manage her medications?",
+      "What are your concerns about monitoring, vascular access and the airway?",
+      "How will you manage her ventilation, temperature and blood pressure intraoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative assessment", "points": [
+        "Use an **organ-system approach** and **involve her rheumatologist**.",
+        "**Annual PFTs (DLCO) and TTE**; a **DLCO <60% suggests PAH**, and **echo misses ~30% of PAH**, so right heart catheterisation may be needed to confirm it.",
+        "**Extensive ILD is >20% on CT or FVC <70%**, so her FVC of 65% suggests extensive disease.",
+        "**GI involvement occurs in 75%**: give antacid plus PPI premedication and screen nutrition with MUST.",
+        "**Renal disease is asymptomatic in up to 50%**, so check renal function and urine."
+      ]},
+      {"h": "2. Medications", "points": [
+        "**Continue the ACE inhibitor** (decide with nephrology/rheumatology): **renal crisis risk rises perioperatively** and ACE inhibitors are the key therapy.",
+        "**Methotrexate continues**.",
+        "She needs **stress-dose steroids**, because she takes **>5 mg/day for >4 weeks**.",
+        "**VTE risk is tripled** and antiphospholipid antibodies are present in up to 57%, so give **prophylaxis**."
+      ]},
+      {"h": "3. Monitoring, access and airway", "points": [
+        "**SpO₂ and NIBP may be unreliable**: move the probe often and consider an **arterial line in a large artery (e.g. brachial)**; avoid finger-cuff CO monitors.",
+        "Use **ultrasound for venous access**; she may need a CVC.",
+        "Expect **microstomia, reduced neck movement and a high Mallampati**; mouth physiotherapy can add up to 1 cm of opening.",
+        "**Nasal fibreoptic intubation carries a major bleeding risk**.",
+        "Because of GI involvement, **RSI with cricoid pressure is used routinely**."
+      ]},
+      {"h": "4. Intraoperative goals", "points": [
+        "Ventilate with **6 ml/kg**, accept **pH >7.25**, **avoid high PEEP**, and accept **SpO₂ 88–90%**.",
+        "Keep **theatre >23°C** and **warm actively** to avoid triggering Raynaud's.",
+        "**Ephedrine is safer** than phenylephrine or metaraminol, which should be used with caution.",
+        "**Avoid hypovolaemia, hypotension, hypothermia and nephrotoxins**."
+      ]}
+    ],
+    "followup": "How would you recognise and treat a scleroderma renal crisis after surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 62-year-old man with limited systemic sclerosis and anti-centromere antibodies has pulmonary arterial hypertension on vasodilator therapy. He requires a laparotomy and becomes hypotensive with a failing right ventricle intraoperatively.",
+    "questions": [
+      "What do the autoantibodies in systemic sclerosis tell you?",
+      "How is PAH defined and diagnosed in these patients?",
+      "How would you manage a PAH crisis?",
+      "What are the postoperative priorities?"
+    ],
+    "answer": [
+      {"h": "1. Antibodies", "points": [
+        "**Anti-Scl-70**: interstitial lung disease.",
+        "**Anti-centromere**: limited SSc and **PAH**, as in this patient.",
+        "**Anti-RNA polymerase III**: renal crisis and GAVE.",
+        "**Anti-U3-RNP**: cardiac involvement and PAH."
+      ]},
+      {"h": "2. PAH", "points": [
+        "PAH is **mPAP >20 mmHg**.",
+        "A **DLCO <60%** suggests it, but **echo misses ~30%**, so **right heart catheterisation confirms** it.",
+        "**Continue PAH vasodilators** perioperatively.",
+        "PAH and ILD dominate perioperative risk."
+      ]},
+      {"h": "3. PAH crisis", "points": [
+        "Target **CVP 8–12 mmHg**; support the RV with **dobutamine or milrinone**.",
+        "**Noradrenaline up to 0.5 µg/kg/min plus vasopressin up to 0.04 U/min**.",
+        "**Inhaled NO and nebulised prostacyclin or iloprost** to reduce pulmonary pressure.",
+        "**Sevoflurane is the preferred volatile**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**Level 2/3 care** if there is cardiorespiratory disease.",
+        "**NIV first**: invasive ventilation carries **85% mortality**.",
+        "**Avoid NSAIDs**; use a short opioid course with laxatives, noting PCA may be hard with hand contractures.",
+        "Watch for **catastrophic antiphospholipid syndrome** (microvascular thrombosis, up to 50% mortality), triggered by sepsis, hypotension or stopping anticoagulation."
+      ]}
+    ],
+    "followup": "What problems might you encounter performing a regional block in a patient with systemic sclerosis?"
+  }
+]

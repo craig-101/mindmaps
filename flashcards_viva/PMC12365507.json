@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the prehospital doctor at a roadside motorcycle collision. A 30-year-old, 80 kg man has a GCS of 7, is agitated, has noisy breathing with blood in the mouth, SpO₂ 89% on high-flow oxygen, HR 125 beats/min and BP 85/50 mmHg. He is wearing a cervical collar.",
+    "questions": [
+      "What is your initial airway management?",
+      "What are the indications for prehospital emergency anaesthesia, and does he meet them?",
+      "How would you set up and prepare for PHEA, including his cervical spine?",
+      "What drugs and doses would you use?"
+    ],
+    "answer": [
+      {"h": "1. Initial airway", "points": [
+        "The priority is a **patent airway and oxygenation** with **high-flow O₂**.",
+        "Use **jaw thrust** and **suction under direct vision** to clear the blood.",
+        "An **NPA is better tolerated** than an oropharyngeal airway and is safe with care even with a base of skull fracture.",
+        "Then **BVM with an adjunct**, followed by a **second-generation SAD** if needed."
+      ]},
+      {"h": "2. Indications", "points": [
+        "Indications include **hypoxia, hypercapnia, airway threat, agitated head injury and reduced GCS**: he has several.",
+        "NICE recommends **PHEA within 45 min of the 999 call**.",
+        "It must be done by a **competent in-hospital anaesthetist with supervised prehospital experience**, with a trained assistant.",
+        "Monitoring: **ECG, SpO₂, NIBP every 3 min and waveform ETCO₂**."
+      ]},
+      {"h": "3. Set-up and C-spine", "points": [
+        "Ensure **360° access**, outside unless weather prevents, **engines off**, a standard **'kit dump'** layout and the monitor visible.",
+        "**Two IV/IO routes**, and because he is shocked give **blood products before induction**.",
+        "Run a **challenge–response checklist**, including the **failed-airway plan**.",
+        "**Unstable C-spine injury is rare** and must not take priority over the airway; **open or remove the collar** (it hinders laryngoscopy and raises ICP), as MILS immobilises poorly and worsens intubation; use blocks and tape."
+      ]},
+      {"h": "4. Drugs", "points": [
+        "**Patient-specific dosing** has replaced fixed 1:1:1 or 3:2:1 fentanyl:ketamine:rocuronium ratios.",
+        "**Ketamine is first-line**, and is acceptable with raised ICP; fentanyl/midazolam coinduction should be **omitted if peri-arrest**.",
+        "**Rocuronium 1–1.2 mg/kg**, i.e. **80–96 mg** for 80 kg; suxamethonium has mostly been removed.",
+        "Have **metaraminol or dilute adrenaline** ready, remembering **NIBP can be falsely reassuring**."
+      ]}
+    ],
+    "followup": "His agitation prevents adequate preoxygenation. How could delayed sequence induction help, and what ketamine dose would you use?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You induce anaesthesia in a trauma patient at the roadside. Despite a videolaryngoscope, your first 30-second attempt fails and the view is poor. SpO₂ is falling.",
+    "questions": [
+      "How would you preoxygenate and what equipment should be in your airway bag?",
+      "How would you conduct the intubation attempt?",
+      "How would you manage this failed intubation?",
+      "What human factors and environmental challenges affect prehospital airway management?"
+    ],
+    "answer": [
+      {"h": "1. Preoxygenation and equipment", "points": [
+        "**BVM at 15 l/min for ≥3 min**; a **Mapleson C provides PEEP**; then **nasal O₂ 4 → 15 l/min after induction**.",
+        "**VL first-line**, but a **MAC-profile direct laryngoscope fallback always**.",
+        "Carry **second-generation SADs**, an orogastric tube, a **Thomas holder** (tape in infants) and spare batteries, with daily kit checks.",
+        "**FONA kit**: **scalpel (size 10 blade), bougie and 6.0 tube**."
+      ]},
+      {"h": "2. Conduct of intubation", "points": [
+        "**Always use a bougie**, and **announce at 45 s** after the neuromuscular blocker.",
+        "Make **30-second attempts**, **verbalising findings** throughout.",
+        "Between attempts use a **30-second drill**: change operator, position, cricoid, MILS or device."
+      ]},
+      {"h": "3. Failed intubation", "points": [
+        "Declare failure **after 2 attempts, or after 1 if clearly hopeless**.",
+        "Insert a **SAD**, then try **two-person BVM**.",
+        "If these fail, perform **scalpel–bougie–tube FONA**.",
+        "**Once paralysed there is no waking up**, so plan FONA early."
+      ]},
+      {"h": "4. Human factors and environment", "points": [
+        "**Longer transfers** to major trauma centres; weather, noise, light and hazards; police may be needed for hostile scenes.",
+        "**Unfamiliar teams** need clear leadership, communication and a **shared mental model**.",
+        "Use **simulation training and case peer review**; checklists, SOPs and governance bring complication rates to **in-hospital levels**.",
+        "NCEPOD 2007 found **12.5% arrived with an obstructed airway** and **~13% failed intubation**, driving the Safer Prehospital Anaesthesia guidance."
+      ]}
+    ],
+    "followup": "How would your approach change for a patient with facial burns or major maxillofacial trauma?"
+  }
+]

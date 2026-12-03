@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old woman has episodes of headache, sweating and palpitations on a background of sustained hypertension (BP 190/110 mmHg). She has lost weight and her glucose is raised. Plasma catecholamines and urinary metanephrines are elevated and MRI shows a right adrenal mass. She is referred for laparoscopic adrenalectomy.",
+    "questions": [
+      "What associated conditions would you look for and why?",
+      "How would you assess her preoperatively?",
+      "How would you prepare her pharmacologically?",
+      "How will you know she is adequately prepared?"
+    ],
+    "answer": [
+      {"h": "1. Associations", "points": [
+        "It is the **'10% tumour'**: 10% are familial, bilateral, extra-adrenal or malignant.",
+        "**MEN 2** (medullary thyroid carcinoma, hyperparathyroidism) and **MEN 3** (mucosal neuromas, Marfanoid habitus).",
+        "Neurofibromatosis (1%) and **von Hippel–Lindau (14%)**.",
+        "Bilateral disease matters because she would need **steroid cover**; genetic testing (SDHx, RET, VHL) is now offered to all."
+      ]},
+      {"h": "2. Preoperative assessment", "points": [
+        "**Catecholamine cardiomyopathy** occurs in up to 50%, so request an **ECG and echocardiogram**.",
+        "A **raised haematocrit indicates hypovolaemia** from chronic vasoconstriction.",
+        "Look for evidence of prior crisis: MI, LVF, pulmonary oedema or stroke.",
+        "If no tumour were seen on CT/MRI, MIBG has 90% sensitivity and specificity and detects multifocal disease."
+      ]},
+      {"h": "3. α-blockade first", "points": [
+        "**Phenoxybenzamine** for at least 14 days: an **irreversible** α-blocker, starting at 10 mg bd and increasing to 60–200 mg/day.",
+        "**Doxazosin** is a selective α₁ alternative that does not cause tachycardia.",
+        "**β-blockers only after α-blockade**: β-blockade first leaves α-mediated vasoconstriction unopposed and can trigger a crisis.",
+        "Optimal preoperative α-blockade **reduces mortality**: emergency surgery carries about 50% mortality versus <2% elective."
+      ]},
+      {"h": "4. Targets", "points": [
+        "**BP consistently <160/90 mmHg**.",
+        "Postural BP **not below 80/45 mmHg**.",
+        "**No ST changes for 7 days**.",
+        "**≤1 premature ventricular contraction per 5 minutes**, and nasal stuffiness as a sign of adequate α-blockade."
+      ]}
+    ],
+    "followup": "Why do labetalol and tricyclic antidepressants matter if an MIBG scan is planned?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising the same well-prepared patient for laparoscopic adrenalectomy. During insufflation her BP rises to 240/130 mmHg with a heart rate of 140 beats/min. Later, after the adrenal vein is ligated, her BP falls to 70/40 mmHg.",
+    "questions": [
+      "Outline your anaesthetic technique and monitoring.",
+      "What triggers catecholamine surges intraoperatively, and how would you treat this one?",
+      "Explain and manage the hypotension after venous ligation.",
+      "What are the postoperative concerns?"
+    ],
+    "answer": [
+      {"h": "1. Technique", "points": [
+        "**Arterial line before induction** plus a central venous catheter.",
+        "An **isoflurane–fentanyl** technique is described.",
+        "**Have vasodilators drawn up before induction**.",
+        "Avoid drugs that trigger release: **suxamethonium, histamine releasers and metoclopramide**."
+      ]},
+      {"h": "2. Surges", "points": [
+        "Triggers include **induction, intubation, tumour handling**, posture and abdominal pressure; laparoscopy causes a **surge on insufflation**.",
+        "Treat hypertension with **phentolamine, labetalol, sodium nitroprusside, GTN or magnesium**.",
+        "Use **esmolol for tachyarrhythmias**.",
+        "Ask the surgeon to pause stimulation while control is regained."
+      ]},
+      {"h": "3. After venous ligation", "points": [
+        "Ligation causes a **sudden fall in catecholamines** in a vasodilated, α-blocked patient.",
+        "Hypotension may be **refractory**.",
+        "Give **fluids first, then vasopressors**.",
+        "**Angiotensin may work better than α-agonists**, which are opposed by residual α-blockade."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "Monitor in **HDU or ICU**.",
+        "Watch for **hypoglycaemia**, which may be **masked by β-blockade**.",
+        "Continue BP monitoring as catecholamine levels settle.",
+        "Care is a team effort: surgeon, endocrinologist, anaesthetist and ICU."
+      ]}
+    ],
+    "followup": "How would you manage a woman diagnosed with phaeochromocytoma during pregnancy, and why might it be missed?"
+  }
+]

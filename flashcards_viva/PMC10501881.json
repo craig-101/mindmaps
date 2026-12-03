@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with a HeartMate 3 LVAD implanted 2 years ago as destination therapy is listed for elective laparoscopic cholecystectomy. He takes warfarin (INR 2.6) and aspirin, has an ICD, and his controller shows a speed of 5,400 rpm, power 4.5 W, flow 4.8 l/min and PI 3.",
+    "questions": [
+      "Describe how the device works and interpret his controller values.",
+      "How would you plan his preoperative care?",
+      "How would you manage his anticoagulation?",
+      "How would you monitor him intraoperatively?"
+    ],
+    "answer": [
+      {"h": "1. The device", "points": [
+        "Blood passes from an **inflow at the LV apex** through the pump to an **outflow graft in the ascending aorta**; a **driveline** exits the upper abdomen to the controller and batteries.",
+        "HeartMate 3 is a **third-generation maglev centrifugal pump**; typical speed is **5,200–5,800 rpm**, power **3–7 W**, flow **3–6 l/min** and PI **1–4**, so all his values are within range.",
+        "Displayed flow is an **estimate (±15–20%)**.",
+        "Continuous-flow pumps are **preload-dependent and afterload-sensitive**."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "Elective surgery should take place **at a VAD centre**; otherwise call them.",
+        "Plan with an **MDT**: proceduralist, anaesthetist, cardiologist and **VAD nurse**.",
+        "**Interrogate the controller** and review a **recent echo**; CT if surgery is near the device or driveline.",
+        "Turn the **ICD off / pacing asynchronous**, keep external defibrillator pads on until devices are reprogrammed, and **continue heart failure drugs**."
+      ]},
+      {"h": "3. Anticoagulation", "points": [
+        "HeartMate 3 target is **INR 2–3 plus aspirin**.",
+        "**Stop warfarin 5 days** before, start **IV heparin once INR <2**, and **stop heparin 2–4 h before surgery**.",
+        "**Do not reverse aspirin with platelets**.",
+        "**Restart warfarin 1–2 days after surgery** with a heparin bridge."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Flow is **non-pulsatile**, so **NIBP is unreliable**: use Doppler or an **arterial line**, often inserted with ultrasound.",
+        "**SpO₂ may struggle**, whereas **NIRS works**.",
+        "**Defibrillator pads on all patients**; TOE for major surgery.",
+        "Ensure **batteries >10 h**, protect the driveline and have the **VAD nurse present**."
+      ]}
+    ],
+    "followup": "What surgical considerations specific to laparoscopy and diathermy apply in this patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During a laparoscopic procedure in a patient with an LVAD, after insufflation and steep head-down tilt, the controller shows flow falling from 4.5 to 2.2 l/min with a low PI, and the patient develops runs of VT. The arterial MAP is 55 mmHg.",
+    "questions": [
+      "What MAP would you target and how would you treat hypotension generally?",
+      "What is a suction event and how would you manage it?",
+      "How would you distinguish RV failure from hypovolaemia, and how would you treat RV failure?",
+      "How does cardiac arrest management differ in LVAD patients?"
+    ],
+    "answer": [
+      {"h": "1. MAP target", "points": [
+        "Target **MAP 60–80 mmHg**.",
+        "Hypotension is **usually hypovolaemia: give fluid**; for vasodilatation use **metaraminol**.",
+        "**MAP >90** risks aortic regurgitation, pump thrombosis and stroke, so vasodilate.",
+        "Treat with fluids and drugs and **rarely change pump speed**."
+      ]},
+      {"h": "2. Suction event", "points": [
+        "A suction event is **flow <2.5 l/min, VT and a collapsed LV**: the pump sucks the empty ventricle, which fits this picture.",
+        "**Reduce speed by 200 rpm every 30–60 s** and give a **fluid bolus**.",
+        "Address surgical contributors: **insufflate slowly to ≤12 cmH₂O**; head-up position cuts preload, head-down strains the RV.",
+        "**Cardioversion is safe** if VT persists."
+      ]},
+      {"h": "3. RV failure", "points": [
+        "Causes include **high intrathoracic pressure, hypercarbia, hypoxia, fluid overload and steep head-down tilt**, several of which apply here.",
+        "It **looks like hypovolaemia** (low flow, low PI); on **TOE a leftward septum** means under-filling or RV failure.",
+        "Treat with **dobutamine or milrinone plus noradrenaline**.",
+        "**Hypoventilation after surgery** can precipitate RV failure."
+      ]},
+      {"h": "4. Cardiac arrest", "points": [
+        "Management **differs from standard ALS**.",
+        "Give **chest compressions only if MAP <50 mmHg and ETCO₂ <20 mmHg**.",
+        "Recognise **rotor thrombus**: high power with falsely high flow."
+      ]}
+    ],
+    "followup": "Why are LVAD patients prone to GI bleeding and how would you manage emergency reversal of warfarin?"
+  }
+]

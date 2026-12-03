@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 44-year-old woman was resuscitated from an out-of-hospital cardiac arrest and received targeted temperature management on ICU with midazolam and fentanyl infusions. She has developed acute kidney injury. Normothermia was restored 12 hours ago, sedation was stopped 8 hours ago, and she now has fixed pupils and no cough. The team asks whether brainstem testing can start.",
+    "questions": [
+      "What is death using neurological criteria, and where do diagnostic errors arise?",
+      "Can testing start now? Explain the timing rules.",
+      "How would you exclude drug effects in her?",
+      "What physiological preconditions must be met before testing?"
+    ],
+    "answer": [
+      {"h": "1. Definition and errors", "points": [
+        "DNC is the **irreversible loss of the capacity for consciousness and to breathe**, from irreversible cessation of brainstem function (formerly 'brainstem death').",
+        "It requires **deep coma and apnoea from an irreversible brain injury of known cause**, with a structural cause established.",
+        "**Errors almost always arise in step 1, the preconditions**, not the clinical tests.",
+        "Be cautious with **posterior fossa or inflammatory lesions**, and remember **overdose can mimic loss of brainstem reflexes**."
+      ]},
+      {"h": "2. Timing: not yet", "points": [
+        "Tests are normally done **≥6 h after the last reflex is lost and sedation stopped**.",
+        "With a **hypoxic brain injury**, wait **≥24 h**.",
+        "After **TTM**, wait **≥24 h after normothermia is restored**; she is only 12 h post-rewarming.",
+        "So **testing should not start now**; use the national DNC forms to avoid missed steps."
+      ]},
+      {"h": "3. Drug effects", "points": [
+        "**Sedative clearance is slowed by organ failure and hypothermia**, both of which apply to her.",
+        "Drug levels can help: **midazolam <5 µg/l**, thiopental <10 mg/l.",
+        "Fentanyl has a **context-sensitive** half-time, so a long infusion lingers; **antagonists are of limited use**.",
+        "Use a **nerve stimulator to exclude neuromuscular blockade**; if confounders cannot be excluded, consider an **ancillary test**."
+      ]},
+      {"h": "4. Physiological preconditions", "points": [
+        "**Core temperature >34°C** and the patient **physiologically stable**.",
+        "**MAP 60–80 mmHg, sinus rhythm 60–100**; **PaO₂ >10 kPa, PaCO₂ <6 kPa, pH 7.35–7.45**.",
+        "**Na⁺ 115–160, K⁺ >2, glucose 3–20 mmol/l, Mg²⁺ and PO₄ 0.5–3 mmol/l**: correct severe metabolic derangement.",
+        "Test for **myxoedema, Addisonian crisis and neuromuscular weakness** where suspected."
+      ]}
+    ],
+    "followup": "Why do posterior fossa lesions call for particular caution when diagnosing death using neurological criteria?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 67-year-old man with severe COPD has had a large intracerebral haemorrhage. All preconditions for DNC are met and you are performing the first set of tests with a colleague. His family wish to be present. His oxygenation is marginal, needing FiO₂ 0.6 and PEEP 10 cmH₂O.",
+    "questions": [
+      "How do you test the brainstem reflexes, and what are the pitfalls?",
+      "Describe how you would perform the apnoea test.",
+      "How would you modify it for his COPD and poor oxygenation?",
+      "When are ancillary tests used, and what are their limitations?"
+    ],
+    "answer": [
+      {"h": "1. Reflex testing", "points": [
+        "**Pupils**: no direct or consensual response. **Corneal**: touch the cornea, not the sclera, and avoid damage.",
+        "**Oculovestibular**: inspect the drums and remove wax first; **any eye movement counts**, not just nystagmus.",
+        "**No cranial motor response** to supraorbital or peripheral pain; **spinal reflexes may occur**, so pause if unsure and explain them to the family beforehand.",
+        "**No cough** (the suction catheter must reach the carina) and **no gag** to posterior pharyngeal stimulation."
+      ]},
+      {"h": "2. Apnoea test", "points": [
+        "Do it **only after all other reflexes are absent**.",
+        "**Preoxygenate with 100%** and ensure **PaCO₂ >6 kPa before disconnecting**.",
+        "**Disconnect from the ventilator** and observe for **5 min**; staying on the ventilator risks **autotriggering** being mistaken for breaths.",
+        "The test is positive if there is no breathing and **PaCO₂ >6.5 kPa having risen by >0.5 kPa**."
+      ]},
+      {"h": "3. COPD and instability", "points": [
+        "In **chronic CO₂ retention**, the end point is **PaCO₂ >6.5 kPa with pH <7.40**.",
+        "For poor oxygenation, give **O₂ at 5 l/min via a catheter** or apply **CPAP 10 cmH₂O**.",
+        "**ECMO** has been used to allow apnoea testing.",
+        "In **high cervical cord injury** the apnoea test is invalid, so an ancillary test is needed."
+      ]},
+      {"h": "4. Ancillary tests", "points": [
+        "They are **not mandatory in the UK**.",
+        "Use them **when confounders cannot be excluded**.",
+        "Options: **CT angiography, EEG, angiography, transcranial Doppler and nuclear studies**.",
+        "Limitation: **blood flow does not equal function or reversibility**."
+      ]}
+    ],
+    "followup": "The tests are done twice. At what point is the time of death recorded?"
+  }
+]

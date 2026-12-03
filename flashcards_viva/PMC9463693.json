@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man is listed for elective open colorectal resection. His CPET shows a V̇O₂ peak of 13 ml/kg/min, an anaerobic threshold of 12 ml/kg/min and a V̇E/V̇CO₂ at AT of 33. The surgeon asks whether surgery should be cancelled.",
+    "questions": [
+      "Define the main CPET variables and how they differ.",
+      "Interpret his results.",
+      "What does the evidence say about the predictive value of CPET?",
+      "How would you answer the surgeon?"
+    ],
+    "answer": [
+      {"h": "1. Variables", "points": [
+        "**V̇O₂ peak** is peak oxygen uptake at symptom limitation and is **effort-dependent**; it differs from V̇O₂ max, a plateau that is rarely reached.",
+        "The **anaerobic threshold** is the V̇O₂ at which anaerobic metabolism begins; it is **effort-independent** but has greater inter-rater variability.",
+        "**V̇E/V̇CO₂ at AT** measures ventilatory efficiency (air moved per litre of CO₂), is effort-independent and reproducible, and rises with age.",
+        "CPET uses incremental cycle ergometry with breath-by-breath gas analysis, HR, BP, 12-lead ECG and SpO₂."
+      ]},
+      {"h": "2. His results", "points": [
+        "V̇O₂ peak <15 ml/kg/min indicates **increased risk** (15 ≈ 4.28 METs), so 13 is sub-threshold.",
+        "AT of 12 is **above the 11 ml/kg/min** risk threshold.",
+        "V̇E/V̇CO₂ of 33 is **not above 34**, so there is no ventilatory inefficiency.",
+        "He therefore has **one sub-threshold variable**; multiple sub-threshold variables predict better than one."
+      ]},
+      {"h": "3. Evidence", "points": [
+        "CPET has a **high NPV** (good at identifying low risk) but a **low PPV** (poor at identifying high risk).",
+        "In METS, V̇O₂ peak <14 was linked to pulmonary complications, SSI and ICU admission, but **adding CPET to age, sex and RCRI did not improve prediction**.",
+        "Colson (1725 patients): AT and V̇E/V̇CO₂ had **AUROC 0.47–0.55**.",
+        "West (colorectal): a **combined model reached AUROC 0.83**."
+      ]},
+      {"h": "4. Answer to the surgeon", "points": [
+        "**Do not cancel surgery on a single sub-threshold CPET value**.",
+        "CPET is best used to **reassure**: a good result reliably indicates low risk.",
+        "**No single variable predicts risk adequately**; combine results with age, comorbidity and surgery type.",
+        "There is no CPET guideline for non-thoracic surgery, so the decision is clinical and shared."
+      ]}
+    ],
+    "followup": "How would the V̇O₂ peak thresholds differ if he were being assessed for lung resection?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital has no CPET service. A 64-year-old woman listed for oesophagectomy has known coronary disease. You consider a 6-minute walk test, incremental shuttle walk and stress echocardiography.",
+    "questions": [
+      "Describe the 6-minute walk test and its predictive value.",
+      "Describe the incremental shuttle walk test and its thresholds.",
+      "What does stress echocardiography add?",
+      "What are the practical limitations of CPET that make these alternatives attractive?"
+    ],
+    "answer": [
+      {"h": "1. Six-minute walk", "points": [
+        "Distance walked on a **30 m corridor**; healthy adults walk 500–600 m.",
+        "In one study **<450 m predicted V̇O₂ peak <15**, but in METS correlation was poor.",
+        "A **6MWD >510 m** gave more than 3 times the likelihood of 12-month disability-free survival, suggesting further testing is unnecessary.",
+        "Overall it **poorly predicts** disability-free survival and 12-month mortality after major surgery."
+      ]},
+      {"h": "2. Shuttle walk", "points": [
+        "**10 m shuttles** with speed rising each minute; healthy adults reach 560–820 m.",
+        "**<350 m** is associated with **poorer survival after oesophagectomy**, which is relevant to her.",
+        "<250 m gives fair prediction of complications after colorectal surgery.",
+        "**>400 m is probably adequate**, needing no further testing."
+      ]},
+      {"h": "3. Stress echo", "points": [
+        "Exercise or dobutamine stress echo detects **inducible ischaemia**.",
+        "**NPV >0.95** for postoperative cardiac events.",
+        "Sensitivity is only modest (**0.68 ESE, 0.79 DSE**).",
+        "DSE is **not a direct measure of functional capacity**."
+      ]},
+      {"h": "4. CPET limitations", "points": [
+        "It measures **global fitness** and cannot isolate the cause of limitation.",
+        "It is **expensive**, needing staff, equipment and a facility.",
+        "Its PPV for high risk is low.",
+        "ATS guidance supports CPET only before lung resection, LVRS and transplant."
+      ]}
+    ],
+    "followup": "What is the normal anaerobic threshold as a proportion of predicted V̇O₂ max?"
+  }
+]

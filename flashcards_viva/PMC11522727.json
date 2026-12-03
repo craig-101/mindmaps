@@ -1,0 +1,149 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man who stopped his antihypertensives months ago presents acutely breathless. BP is 236/132 mmHg, HR 110, SpO₂ 86% on 15 L/min oxygen, with bilateral crackles. Blood film shows fragmented red cells, platelets are 70 × 10⁹/l and creatinine is raised.",
+    "questions": [
+      "Is this a hypertensive emergency or urgency? Define the terms.",
+      "What investigations would you do?",
+      "What are the general principles of lowering BP, and how do they apply to him?",
+      "Which drugs would you use for his pulmonary oedema?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definitions",
+        "points": [
+          "**Severe hypertension** is SBP ≥180 and/or DBP ≥110 mmHg.",
+          "A **hypertensive emergency** is severe BP with **acute hypertension-mediated organ damage (HMOD)** to heart, brain, retina, kidney or large arteries; he has pulmonary oedema and renal injury, so this is an emergency.",
+          "**Urgency** (no HMOD) needs no immediate treatment; HMOD can occur without severe BP, as the **rate of rise matters**.",
+          "His haemolysis and low platelets suggest **thrombotic microangiopathy**, which defines **malignant hypertension** (as does grade III/IV retinopathy); untreated, it carries **80% mortality at 12 months**."
+        ]
+      },
+      {
+        "h": "2. Work-up",
+        "points": [
+          "Cardiac: **ECG, troponin, BNP, echo, CXR**, as raised LV afterload causes ischaemia and pulmonary oedema.",
+          "TMA screen: **FBC, smear, LDH, haptoglobin, DAT** (haemolysis is Coombs negative) and **ADAMTS13**.",
+          "**Renal function, urine ACR and fundoscopy**, which is done in only 10%; CT/MRI brain if neurological signs (a pregnancy test ± CTG in women).",
+          "Look for a cause: non-adherence is likely here, but **secondary causes account for up to 40%** (renal, OSA, endocrine, phaeochromocytoma)."
+        ]
+      },
+      {
+        "h": "3. Principles",
+        "points": [
+          "**'Compelling' conditions**, such as acute pulmonary oedema, need **control within 1 h**; his target is **SBP <140 mmHg**.",
+          "Otherwise lower BP by **≤25% in the first hour**, to **<160/100 by 2–6 h** and to normal by 24 h.",
+          "**IV infusions are preferred over boluses**, because **overshoot causes AKI, MI, watershed stroke and gut ischaemia**.",
+          "Correct **pressure-natriuresis hypovolaemia** and **avoid sublingual nifedipine**."
+        ]
+      },
+      {
+        "h": "4. Pulmonary oedema",
+        "points": [
+          "First choice is **high-dose GTN**, which reduces preload.",
+          "Alternatives are **clevidipine or urapidil**; **SNP only if GTN fails**.",
+          "Add **furosemide and NIV**.",
+          "Treat pain before reaching for antihypertensives, and without a known baseline BP **aim for the top of the target range**."
+        ]
+      }
+    ],
+    "followup": "Why is sodium nitroprusside avoided in acute coronary syndrome?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 61-year-old woman presents with sudden tearing chest pain radiating to her back. BP is 194/102 mmHg and HR 104. CT confirms an acute aortic dissection and echo shows aortic regurgitation.",
+    "questions": [
+      "What are your haemodynamic targets, and why?",
+      "In what order would you give drugs, and which would you choose? Does her aortic regurgitation change anything?",
+      "How do BP targets differ in neurological emergencies?",
+      "How would BP targets differ after cardiac, aortic or carotid surgery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Targets",
+        "points": [
+          "Aim for **SBP <120 mmHg and HR 60–80**: the **'anti-impulse'** approach.",
+          "High BP causes **vascular shear stress**, which drives dissection and bleeding.",
+          "These targets are **specific to acute aortic syndrome**; other emergencies have different targets, e.g. SBP <140 in pulmonary oedema or ACS.",
+          "Use **IV infusions rather than boluses** to avoid overshoot, which causes AKI, MI, watershed stroke and gut ischaemia."
+        ]
+      },
+      {
+        "h": "2. Drug sequence",
+        "points": [
+          "**Analgesia first, with opioids**: treat pain before reaching for antihypertensives.",
+          "Then **esmolol** (onset 1–2 min, no vasodilation) **or labetalol** to control heart rate.",
+          "**Then add a vasodilator**, such as a titratable CCB (clevidipine or nicardipine).",
+          "With **aortic regurgitation, avoid bradycardia**, so do not push β-blockade below the HR target."
+        ]
+      },
+      {
+        "h": "3. Neurological targets",
+        "points": [
+          "**Ischaemic stroke**: ≤185/105 mmHg before lysis or thrombectomy and for 24 h after; **without lysis, treat only if ≥220/120**, lowering MAP by 15% in 24 h.",
+          "**Intracerebral haemorrhage**: SBP ~140 mmHg (130–150) within 1–2 h.",
+          "**Unprotected SAH**: gradual reduction, with **nimodipine for delayed cerebral ischaemia**.",
+          "**TBI**: maintain **CPP 60–70 mmHg**."
+        ]
+      },
+      {
+        "h": "4. Postoperative targets",
+        "points": [
+          "**Post-CABG**: <140/85 mmHg with **early β-blockade**.",
+          "**Descending aortic surgery**: keep **MAP >90–100 mmHg if there is cord dysfunction**, to preserve cord perfusion.",
+          "**Carotid endarterectomy**: SBP <160 mmHg because of **hyperperfusion risk**.",
+          "**Major bleeding**: permissive SBP 80–90 mmHg (MAP ≥80 if TBI)."
+        ]
+      }
+    ],
+    "followup": "Why should sublingual nifedipine be avoided in a hypertensive emergency?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old man is brought to ED after using cocaine. He is agitated, with BP 214/124 mmHg, HR 138 and chest pain. A junior colleague has drawn up metoprolol.",
+    "questions": [
+      "Why should you stop your colleague, and what would you give instead?",
+      "What other drug and withdrawal causes of a hypertensive crisis do you know?",
+      "How would you manage a phaeochromocytoma crisis, and prepare such a patient for surgery?",
+      "Which drugs are suitable for hypertension in pre-eclampsia?"
+    ],
+    "answer": [
+      {
+        "h": "1. Cocaine",
+        "points": [
+          "**Never β-block alone in phaeochromocytoma or cocaine toxicity**: it is contraindicated.",
+          "For sympathomimetic toxicity give a **benzodiazepine first, then phentolamine**.",
+          "**Phentolamine or urapidil** provide **α-blockade for catecholamine states**.",
+          "His chest pain needs an ACS work-up: in ACS the target is **SBP <140**, using opioids, GTN or labetalol, or urapidil."
+        ]
+      },
+      {
+        "h": "2. Other causes",
+        "points": [
+          "Drugs: **vasopressors, cocaine, amphetamine, and MAOIs with tyramine**.",
+          "Withdrawal: **β-blockers, clonidine, dexmedetomidine and benzodiazepines**.",
+          "Also **pain, awareness, raised ICP and autonomic dysreflexia**.",
+          "The commonest cause is **undiagnosed, undertreated or non-adherent essential hypertension**."
+        ]
+      },
+      {
+        "h": "3. Phaeochromocytoma",
+        "points": [
+          "Give **α-blockade first** (phentolamine or urapidil) **then a β-blocker**.",
+          "A β-blocker alone is contraindicated.",
+          "Preoperatively, aim for **BP <160/90 mmHg with an orthostatic fall**, showing adequate α-blockade.",
+          "Phaeochromocytoma is one of the endocrine secondary causes to consider in any crisis."
+        ]
+      },
+      {
+        "h": "4. Pre-eclampsia",
+        "points": [
+          "Target **<160/105 mmHg** (ESC) with **fetal monitoring**.",
+          "Use **labetalol** (little placental transfer, preserves cerebral autoregulation) **or nicardipine**.",
+          "**Avoid hydralazine and SNP.**",
+          "Give **magnesium** for seizure prophylaxis; **delivery is definitive**."
+        ]
+      }
+    ],
+    "followup": "What are the problems with sodium nitroprusside as an antihypertensive?"
+  }
+]

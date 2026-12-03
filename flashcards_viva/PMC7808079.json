@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man has ARDS from multifocal pneumonia. He is paralysed and on pressure-controlled ventilation with FiO₂ 0.8, PEEP 12 cmH₂O and a plateau pressure of 29 cmH₂O. Two prone sessions failed to produce a sustained improvement. A colleague suggests switching to airway pressure release ventilation (APRV).",
+    "questions": [
+      "What is APRV, and what do its settings mean?",
+      "How does it improve oxygenation and clear CO₂?",
+      "Is he a suitable candidate?",
+      "How would you set it up initially?"
+    ],
+    "answer": [
+      {"h": "1. Definition and nomenclature", "points": [
+        "APRV is a **pressure-controlled open-lung mode**: a long period at P-high with brief, time-cycled releases, and **spontaneous breathing throughout**.",
+        "**P-high** is the highest pressure and **T-high** the time spent there; **P-low** is usually 0 cmH₂O.",
+        "**T-low is kept short so the lungs never fully empty**; the resulting auto-PEEP keeps alveoli open.",
+        "First described in 1987; **Habashi** later described a personalised method."
+      ]},
+      {"h": "2. Physiology", "points": [
+        "It acts as a **near-continuous recruitment manoeuvre**; the long inspiratory time raises **mean airway pressure**, which improves oxygenation.",
+        "The **brief releases clear CO₂**.",
+        "A **larger end-expiratory volume means less strain** on the lung.",
+        "**Spontaneous breaths recruit dependent lung**, and patients need **less sedation and fewer vasopressors**."
+      ]},
+      {"h": "3. Suitability", "points": [
+        "It suits **recruitable lungs** (ARDS, multifocal pneumonia) and situations where **prone positioning is contraindicated or has failed**, so he is a candidate.",
+        "Avoid it in **hypovolaemia, bronchospasm, bronchopleural fistula or pneumothorax**.",
+        "Use caution in **RV failure, recent lung resection and TBI**.",
+        "Prone remains standard for severe ARDS: **APRV is not a substitute for prone**, and the two can be combined."
+      ]},
+      {"h": "4. Initial settings", "points": [
+        "**FiO₂ 1.0**, then reduce.",
+        "**P-high = current plateau pressure** (about ≤30 cmH₂O), so about 29 cmH₂O for him.",
+        "**P-low 0; T-high 5 s (3–8 s); T-low 0.5 s (0.3–0.8 s)**.",
+        "Set T-low so that **expiratory flow is terminated at 75% of peak expiratory flow**, adjusting in 0.1 s steps; remove pressure support and use tube compensation.",
+        "**Stop neuromuscular blockade** and lighten sedation to allow spontaneous breathing."
+      ]}
+    ],
+    "followup": "Why must T-low be rechecked after any change in settings?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Two hours after starting APRV (P-high 28 cmH₂O, T-high 5 s, P-low 0, T-low 0.5 s), your ARDS patient has SpO₂ 87% on FiO₂ 0.9, MAP 58 mmHg, and an arterial gas showing pH 7.21 with a rising PaCO₂. He remains deeply sedated.",
+    "questions": [
+      "How would you manage his hypoxaemia?",
+      "How would you manage his hypercapnia, and what pH will you accept?",
+      "How would you manage his hypotension?",
+      "When would you abandon APRV?"
+    ],
+    "answer": [
+      {"h": "1. Hypoxaemia", "points": [
+        "**Increase P-high by 2 cmH₂O**, to raise mean airway pressure.",
+        "**Lengthen T-high by 0.5–1 s**, which spends more time at the higher pressure.",
+        "**Recheck T-low** after any setting change.",
+        "Prone positioning remains an option alongside APRV."
+      ]},
+      {"h": "2. Hypercapnia", "points": [
+        "**Reduce sedation** so spontaneous breathing contributes to CO₂ clearance; he is still deeply sedated.",
+        "**Shorten T-high by 0.2 s** (minimum 3 s), which increases the number of releases.",
+        "**Accept pH ≥7.25**: at 7.21 he is below this.",
+        "Do not use APRV with **raised ICP unless ICP is monitored**."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "Give a **250–500 ml fluid bolus** and perform an **echo**.",
+        "Hypovolaemia is a contraindication, and **RV failure** calls for caution, so echo before and after starting APRV is recommended."
+      ]},
+      {"h": "4. Abandoning APRV", "points": [
+        "If there is **no improvement within 4–6 h**, he is unlikely to benefit.",
+        "Concerns include **patient self-inflicted lung injury** and **tidal volumes that may exceed 6 ml/kg**.",
+        "Use is increasing **despite little high-quality evidence**."
+      ]}
+    ],
+    "followup": "What is the evidence base for APRV in adults and children?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your APRV patient has improved over 3 days and is now on FiO₂ 0.6 with P-high 26 cmH₂O and T-high 5 s. He needs a CT scan in the radiology department this afternoon.",
+    "questions": [
+      "How would you wean him from APRV?",
+      "How would you transfer him safely to CT?",
+      "What is the evidence for APRV?",
+      "How would you decide between APRV and prone positioning in severe ARDS?"
+    ],
+    "answer": [
+      {"h": "1. Weaning", "points": [
+        "First **reduce FiO₂ to 0.4–0.5**.",
+        "Then **lower P-high by 2 cmH₂O every 2–6 h**.",
+        "Once P-high reaches **20 cmH₂O, lengthen T-high by 1–2 s** at each step.",
+        "Wean to **CPAP <10 cmH₂O, or PEEP plus pressure support 5 cmH₂O**."
+      ]},
+      {"h": "2. Transfer", "points": [
+        "**Transfer on the ICU ventilator**, or if that is not possible keep **PEEP ≥15 cmH₂O**.",
+        "The aim is to avoid de-recruiting an open lung that relies on high mean airway pressure."
+      ]},
+      {"h": "3. Evidence", "points": [
+        "In a **septic pig model APRV prevented ARDS**.",
+        "A **trauma cohort** found ARDS in 1.3% with APRV versus 14%.",
+        "The **Zhou RCT** showed more ventilator-free days (19 vs 2).",
+        "A **paediatric RCT was stopped early because of higher mortality**."
+      ]},
+      {"h": "4. APRV versus prone", "points": [
+        "**Prone first for PaO₂/FiO₂ <150 mmHg**.",
+        "**APRV is not a substitute for prone**; it is used when prone is contraindicated or has failed, and the two can be combined."
+      ]}
+    ],
+    "followup": "Why is neuromuscular blockade stopped when APRV is started?"
+  }
+]

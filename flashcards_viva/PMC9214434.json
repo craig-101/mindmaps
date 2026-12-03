@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with ischaemic heart disease is listed for major abdominal surgery. He says he can climb two flights of stairs 'slowly' and rakes leaves in his garden. His DASI score is 30.",
+    "questions": [
+      "What is the rationale for using METs to assess functional capacity?",
+      "How useful is stair climbing as a predictor of risk?",
+      "Interpret his DASI score.",
+      "What do current guidelines recommend?"
+    ],
+    "answer": [
+      {"h": "1. METs rationale", "points": [
+        "**4 METs approximates the metabolic cost of major surgery**, although this is contested.",
+        "<4.6 METs on a treadmill was associated with lower survival in coronary artery disease.",
+        "The reference standard is **V̇O₂ peak (best effort)**, with risk thresholds of V̇O₂ peak <15 and AT <11 ml/kg/min.",
+        "ADL categories: poor <4, moderate 4–6, good 7–10 and excellent >10 METs; 4 METs includes two flights of stairs, raking leaves and weeding."
+      ]},
+      {"h": "2. Stair climbing", "points": [
+        "Two flights (about 44 stairs) approximates **V̇O₂ peak 14–21 ml/kg/min (4–6 METs)**.",
+        "Inability to climb two flights has **sensitivity 0.71 but specificity 0.47** (LR+ 1.3).",
+        "**Ask about speed**: timed 12 stairs ≥26.5 s predicted complications, while ≤15 s predicted none; 'slowly' is therefore important.",
+        "In METS it predicted poorly (AUROC 0.57), and it is invalid if arthritis or back pain limits climbing."
+      ]},
+      {"h": "3. DASI", "points": [
+        "DASI is **12 weighted self-reported activities**, taking <5 min.",
+        "**DASI <34** is the most evidence-based threshold, associated with 30-day death or MI (**OR 1.05 per point**); at 30 he is below it.",
+        "It estimates V̇O₂ peak inaccurately (r = 0.43 in METS), overestimating by about 2 METs at a score of 34, so **don't use it to estimate METs**.",
+        "It still helps because it **captures strength, cognition and frailty**, and **below 34 further cardiac testing should be considered**."
+      ]},
+      {"h": "4. Guidelines", "points": [
+        "**ACC/AHA**: further testing if <4 METs, assessed by DASI.",
+        "**ESC/ESA**: RCRI plus an abridged ADL compendium.",
+        "Stair climbing alone is **not a screening tool**.",
+        "Combine with **RCRI, biomarkers and surgical risk**."
+      ]}
+    ],
+    "followup": "Using the DASI formula, what V̇O₂ peak would a score of 34 predict, and why should you not rely on it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A colleague says that simply asking patients about their daily activities is good enough to assess functional capacity before non-cardiac surgery. You are asked to critique this.",
+    "questions": [
+      "What are the problems with unstructured ADL assessment?",
+      "What is the evidence for its predictive value?",
+      "How does stair climbing perform when added to a risk index?",
+      "What would you use instead?"
+    ],
+    "answer": [
+      {"h": "1. Problems", "points": [
+        "It **underestimates METs by 3.3** compared with a stress test, with very poor agreement (κ = 0.02).",
+        "There is **no validated questionnaire**, so inter-rater reliability is poor.",
+        "Non-cardiorespiratory limits such as joints and back pain confound answers."
+      ]},
+      {"h": "2. Evidence", "points": [
+        "Wiklund (5,939 patients): <4 METs predicted cardiac complications with **AUROC 0.66** and mortality with **AUROC 0.52**.",
+        "Marsman: **NPV 0.87 but PPV 0.22** for myocardial injury.",
+        "It **did not improve an age plus RCRI model**."
+      ]},
+      {"h": "3. Stair climbing added to RCRI", "points": [
+        "Buse (4,560 cardiovascular patients): adding stair climbing to RCRI improved **AUROC from 0.67 to 0.72**.",
+        "The association was mainly **before high-risk surgery**.",
+        "Its specificity remains poor."
+      ]},
+      {"h": "4. Alternative", "points": [
+        "Use the **12-item DASI** rather than unstructured questions.",
+        "Treat **DASI <34 as a prompt** to consider further cardiac assessment.",
+        "Even so, in a risk model with RCRI and NT-proBNP DASI discriminates poorly (**AUROC 0.67**), so combine with clinical factors.",
+        "DASI predicted complications where V̇O₂ peak did not."
+      ]}
+    ],
+    "followup": "Why might a patient reporting a DASI of 34 achieve only about 5 METs on CPET?"
+  }
+]

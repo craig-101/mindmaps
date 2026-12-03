@@ -1,0 +1,109 @@
+[
+  {
+    "q": "What is the mortality of sepsis and septic shock?",
+    "a": "Sepsis about 17% and septic shock about 40%; a third of ICU survivors die of reinfection within a year.",
+    "topic": "Context"
+  },
+  {
+    "q": "What MAP target is recommended in septic shock and what does newer evidence suggest?",
+    "a": [
+      "SSC: 65 mmHg; higher targets increase AF without survival gain",
+      "Meta-analysis: 45–70 mmHg reduced ICU mortality vs 65–100 mmHg",
+      "Permissive hypotension remains controversial"
+    ],
+    "topic": "MAP target"
+  },
+  {
+    "q": "What is the recommended fluid strategy in sepsis?",
+    "a": [
+      "SSC: ≥30 ml/kg within 3 h",
+      "Restrictive vs standard: no outcome difference",
+      "POCUS (IVC) guidance reduces overload, dialysis and ventilation",
+      "Balanced crystalloids; avoid starches and gelatins; albumin for large volumes"
+    ],
+    "topic": "Fluids"
+  },
+  {
+    "q": "What is the evidence for vasopressors beyond noradrenaline in septic shock?",
+    "a": [
+      "Noradrenaline first line; avoid terlipressin",
+      "Vasopressin + noradrenaline reduces AF; early vasopressin (NA <0.25) linked to lower mortality",
+      "Angiotensin II: benefit if APACHE >30, on RRT or high renin",
+      "Methylene blue raises MAP and possibly reduces mortality; hydroxocobalamin similar"
+    ],
+    "topic": "Vasopressors"
+  },
+  {
+    "q": "How would you manage septic cardiomyopathy?",
+    "a": [
+      "Occurs in up to 50%, mortality up to 70%",
+      "SSC: dobutamine + noradrenaline, or adrenaline alone",
+      "Levosimendan (LeoPARDS): no benefit, more SVT",
+      "VA-ECMO only with severe myocardial dysfunction (LVEF <20–35%)"
+    ],
+    "topic": "Inotropes"
+  },
+  {
+    "q": "What is the evidence for beta-blockers in septic shock?",
+    "a": [
+      "Esmolol/landiolol after resuscitation reduced 28-day mortality in meta-analysis",
+      "STRESS-L stopped for harm",
+      "Landi-SEP neutral (benefit if AF or LVEF >65%)",
+      "Assess cardiac output before beta-blockade"
+    ],
+    "topic": "Beta-blockers and ECMO"
+  },
+  {
+    "q": "How quickly should antimicrobials be given in sepsis and how should they be managed?",
+    "a": [
+      "Within 1 h if shock, 3 h if sepsis",
+      "Each hour of delay increases progression to shock by 4%",
+      "MRSA or double Gram-negative cover only if high MDR risk",
+      "Daily de-escalation; procalcitonin to guide stopping"
+    ],
+    "topic": "Antimicrobials"
+  },
+  {
+    "q": "What did MERCY and BLING-III show about β-lactam administration?",
+    "a": "Continuous vs bolus β-lactam infusion was neutral in both trials, with a trend to benefit.",
+    "topic": "Antimicrobials"
+  },
+  {
+    "q": "What is the evidence for renal replacement therapy in sepsis?",
+    "a": [
+      "SSC: no RRT without a conventional indication",
+      "Early RRT (<12 h) harmful if AKI defined by creatinine only",
+      "Intermittent HD may beat CRRT in less severe illness (SOFA 3–10)"
+    ],
+    "topic": "Renal replacement"
+  },
+  {
+    "q": "What is the evidence for blood purification techniques in sepsis?",
+    "a": [
+      "Polymyxin B: not recommended",
+      "Plasma exchange, HA330: weak signals",
+      "Efferon LPS: faster shock resolution",
+      "CytoSorb: no mortality benefit"
+    ],
+    "topic": "Blood purification"
+  },
+  {
+    "q": "When are corticosteroids indicated in septic shock and which regimen is favoured?",
+    "a": [
+      "SSC: hydrocortisone 200 mg/day if noradrenaline >0.25 for ≥4 h",
+      "Hydrocortisone + fludrocortisone reduces mortality (APROCCHSS, meta-analysis)",
+      "Hydrocortisone alone: no survival benefit",
+      "Strongest benefit in CAP and ARDS"
+    ],
+    "topic": "Corticosteroids"
+  },
+  {
+    "q": "What is recommended for ventilation and oxygenation in sepsis?",
+    "a": [
+      "Lung protection and proning in ARDS",
+      "HFNO over NIV if not intubated",
+      "Restrictive FiO₂ may harm in septic shock (PROXI post hoc)"
+    ],
+    "topic": "Ventilation and oxygen"
+  }
+]

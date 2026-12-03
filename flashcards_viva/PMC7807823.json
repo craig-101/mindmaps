@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man is listed for elective open abdominal aortic aneurysm repair. He has ischaemic heart disease, insulin-treated diabetes and a creatinine of 150 µmol/l. He had a chest infection 3 weeks ago and his Hb is 9.2 g/dl.",
+    "questions": [
+      "Why do we formally assess perioperative risk?",
+      "What is the difference between a risk score and a risk prediction model?",
+      "Calculate his Revised Cardiac Risk Index and explain what it predicts.",
+      "How would you assess his risk of postoperative pulmonary complications, and can it be modified?"
+    ],
+    "answer": [
+      {"h": "1. Why assess risk", "points": [
+        "To **identify high-risk patients** and **guide the level of postoperative care**.",
+        "To support **shared decision-making and consent**.",
+        "**NCEPOD** recommends that risk is **documented on the consent form**, ideally as a **numerical risk**.",
+        "In NELA, patients with **undocumented risk did as badly as high-risk patients**."
+      ]},
+      {"h": "2. Scores versus models", "points": [
+        "A **risk score is a weighted sum of predictors**: simple, and useful to **rank patients**.",
+        "A **prediction model gives an individual probability** of an outcome; it is **more accurate but more complex**.",
+        "**No tool is perfect**; they should be **combined with clinical judgement**."
+      ]},
+      {"h": "3. Lee RCRI", "points": [
+        "One point each for **high-risk surgery, IHD, congestive cardiac failure, CVA/TIA, insulin treatment and creatinine > 176 µmol/l**.",
+        "He scores **3**: high-risk surgery, IHD and insulin; his creatinine of 150 µmol/l does not reach the threshold.",
+        "The corresponding risks of **cardiac complications** rise from **0.4% and 0.9% to 6.6% and 11%** as points increase, so he sits in the **highest band (11%)**.",
+        "Limitations: **single-centre, elective patients, 1999 data**."
+      ]},
+      {"h": "4. Pulmonary risk: ARISCAT", "points": [
+        "ARISCAT uses **age, SpO₂, recent chest infection, Hb < 10 g/dl, incision site, duration and emergency surgery**.",
+        "Scores are **low < 26, intermediate 26–44 and high ≥ 45**.",
+        "Postoperative pulmonary complications carry a **30-day mortality of 14–30%**.",
+        "**Anaemia and recent infection are modifiable**, so ARISCAT can **guide timing of surgery**; treating them lowers his score.",
+        "A caveat is that **PPC definitions vary** between studies."
+      ]}
+    ],
+    "followup": "Why is the ASA physical status classification, despite correlating with outcome, a limited tool for this patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 81-year-old woman presents with small bowel obstruction requiring emergency laparotomy. The surgical registrar asks you to quantify her risk of death for the consent discussion and to decide on postoperative critical care.",
+    "questions": [
+      "Describe P-POSSUM and its limitations.",
+      "What tool would you prefer for this patient and why?",
+      "What simpler tool could be used before surgery in elective patients?",
+      "What are the limitations of current risk tools as a whole?"
+    ],
+    "answer": [
+      {"h": "1. P-POSSUM", "points": [
+        "It uses **12 physiological and 6 operative variables** to predict **30-day mortality only**.",
+        "It **needs intraoperative findings**, so it cannot be fully completed beforehand.",
+        "It **overestimates risk when predicted mortality exceeds 15%**."
+      ]},
+      {"h": "2. NELA calculator", "points": [
+        "Built from **more than 38,000 laparotomies**, it is **accurate for emergency laparotomy**.",
+        "It is on the **NELA app** alongside P-POSSUM.",
+        "Drawbacks: it is **time consuming** and does **not predict morbidity**.",
+        "Practical approach: **use NELA at laparotomy**."
+      ]},
+      {"h": "3. SORT", "points": [
+        "SORT uses **6 preoperative variables**: **ASA, urgency, specialty, severity, cancer and age**.",
+        "It is **simple** and available online and as an app; **use SORT before surgery**.",
+        "It **excludes cardiac, neurosurgical and obstetric** surgery.",
+        "ACS NSQIP is broader (**21 preoperative factors, 14 outcomes** including morbidity, readmission and return to theatre, from 1.4 million US patients) but is **costly with uncertain generalisability**."
+      ]},
+      {"h": "4. Overall limitations", "points": [
+        "Most models focus on **30-day mortality**, yet **morbidity is far more common** and **harms long-term survival**.",
+        "Models need **recalibration as practice changes**.",
+        "There is a **shift from mortality towards morbidity** as the outcome of interest.",
+        "In cardiac surgery, **EuroSCORE** is most widely used, but it too focuses on operative mortality."
+      ]}
+    ],
+    "followup": "What are the mortality rates associated with ASA classes 1, 3, 4 and 5?"
+  }
+]

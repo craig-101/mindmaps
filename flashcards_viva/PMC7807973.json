@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the ICU consultant at 02:00. The emergency department refers a 61-year-old woman who is intubated with GCS 3 after a subarachnoid haemorrhage the neurosurgeons consider non-survivable. Her family are on their way. You have one ICU bed left.",
+    "questions": [
+      "What is moral distress, and why does it matter in this situation?",
+      "Apply the MORAL balance: what facts do you need first?",
+      "Who are the agents and what outcomes matter?",
+      "How do you level out and balance these, and what decision might result?"
+    ],
+    "answer": [
+      {"h": "1. Moral distress", "points": [
+        "Moral distress is **feeling unable to do 'the right thing'**, or facing ethical uncertainty.",
+        "It is **common in critical care and drives burnout**; structured ethics reduces it.",
+        "Patients, families and courts **now expect a say**, so decisions must be defensible.",
+        "Treat ethics as a **science**: logical, rational and built on facts, because **heuristics are fast but biased**."
+      ]},
+      {"h": "2. M: make sure of the facts", "points": [
+        "Establish the **diagnosis and how certain it is**: how **safe is the prognosis**?",
+        "Exclude **confounders such as sedatives or metabolic causes** of GCS 3.",
+        "List the interventions on offer, **including doing nothing**.",
+        "Check whether it **really is the last bed**. Many dilemmas dissolve once the facts are clear."
+      ]},
+      {"h": "3. ORA: outcomes and agents", "points": [
+        "Agents include the **patient, family, staff, others and society**.",
+        "**Mortality is not the only outcome**: time for the family to arrive, her end-of-life wishes and **organ donation** all matter.",
+        "Bridge the **'moral distance' to unseen patients**: the cost to the next patient who needs the bed, and the unit SMR.",
+        "Consider staff outcomes: **regret, grief, distress and pride**."
+      ]},
+      {"h": "4. L: level out, then balance", "points": [
+        "Draw **four boxes (autonomy, benefit, burden, justice)** and place each fact and outcome in a box; some, like regret, go in two, and many are not commensurate.",
+        "Ask three questions: **what jumps out, where is the greatest conflict, where is the greatest agreement?** This reveals bias and missing information.",
+        "The process **avoids a binary admit-or-palliate choice**: for example, **admit with an agreed ceiling of care**.",
+        "**Document the reasoning, not just the decision**, and recognise that the balance shifts as facts change."
+      ]}
+    ],
+    "followup": "How would your balance change if a second critically ill patient were referred while she occupied the last bed?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An examiner asks you to discuss the ethical framework you use for difficult bedside decisions in critical care, such as admission, escalation or limitation of treatment.",
+    "questions": [
+      "What are the four principles and where do they come from?",
+      "What philosophical traditions underpin each principle?",
+      "What makes an ideal bedside ethics framework?",
+      "What are the four steps in applying the principles?"
+    ],
+    "answer": [
+      {"h": "1. Four principles", "points": [
+        "Described by **Beauchamp and Childress in 1979**.",
+        "**Autonomy**: respect the patient's decision-making capacity.",
+        "**Beneficence versus non-maleficence**: weigh benefit against harm.",
+        "**Justice**: fair distribution of benefit and risk."
+      ]},
+      {"h": "2. Roots in older theory", "points": [
+        "Autonomy reflects **Kantian duty-based ethics**.",
+        "Beneficence reflects **utilitarian** concern with outcomes.",
+        "Non-maleficence reflects **primum non nocere**.",
+        "Justice draws on **Rawls: help the worst off**."
+      ]},
+      {"h": "3. Ideal framework", "points": [
+        "It must be **applicable, simple and quick** enough to use at the bedside.",
+        "It must **cope with complex scenarios**.",
+        "It should be **robust, flexible, reproducible and not prejudicial**, so that decisions are individualised to the patient rather than the clinician."
+      ]},
+      {"h": "4. Four steps", "points": [
+        "**Establish the facts.**",
+        "**Decide what is in and out of scope.**",
+        "**Specify outcomes within the principles.**",
+        "**Balance them to guide action**: applying the principles is a teachable, skill-based competency."
+      ]}
+    ],
+    "followup": "Why should you document the justification and not just the decision?"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old man presents with 3 weeks of progressive dyspnoea, dry cough and fever. He has never been tested for HIV. On air his SpO₂ is 86% and PaO₂ is 7.8 kPa. An HIV test is positive with a CD4 count of 90 cells/µl, and he is admitted to ICU.",
+    "questions": [
+      "What does his CD4 count tell you?",
+      "What are the likely causes of his respiratory failure?",
+      "How would you treat presumed PCP?",
+      "When should cART be started, and what is the risk of starting it?",
+      "What is his likely ICU outcome?"
+    ],
+    "answer": [
+      {"h": "1. CD4 count", "points": [
+        "HIV is a **retrovirus targeting CD4⁺ T cells**; HIV-1 accounts for ~95%.",
+        "A CD4 count **<350** at presentation is a **late diagnosis**, with an **8× risk of death**.",
+        "**CD4 <200** is associated with **AIDS-defining illness**, so at 90 cells/µl opportunistic infection is likely."
+      ]},
+      {"h": "2. Causes", "points": [
+        "**Community-acquired pneumonia** (up to 50%), usually *S. pneumoniae*; consider Pseudomonas.",
+        "**TB (~20%)**, which may be **atypical or miliary when CD4 is low**.",
+        "**PCP (~20%)**, presenting with dyspnoea, dry cough and fever **over weeks**, which matches his history.",
+        "If he is **shocked with PCP, look for another pathogen**."
+      ]},
+      {"h": "3. PCP treatment", "points": [
+        "**Co-trimoxazole for 3 weeks**.",
+        "Add **steroids if PaO₂ <9.3 kPa**; his PaO₂ is 7.8 kPa, so he qualifies.",
+        "**Don't let interaction checks delay treatment**."
+      ]},
+      {"h": "4. cART and IRIS", "points": [
+        "cART is **rarely started in acute critical illness**: **treat the opportunistic infection first** and start cART at **2–4 weeks**.",
+        "The risk is **IRIS**, a **paradoxical worsening of an opportunistic infection** as immunity recovers.",
+        "Risk factors are a **high viral load, low CD4 and rapid immune recovery**, all likely here."
+      ]},
+      {"h": "5. Outcome", "points": [
+        "ICU mortality is **16–35%, similar to HIV-negative patients**.",
+        "**CD4 and viral load do not predict short-term survival**, so HIV status should not drive prognosis.",
+        "Opportunistic infections fare better than in other forms of immunosuppression; all acute and ICU admissions should be **tested for HIV**."
+      ]}
+    ],
+    "followup": "If he developed headache and confusion, how would you investigate and what CNS infections would you consider?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 62-year-old man with well-controlled HIV on darunavir-based cART for 10 years (undetectable viral load) needs an elective hemicolectomy. He smokes and has hypertension. During the operation, a theatre nurse sustains a needlestick injury from a hollow needle used on him.",
+    "questions": [
+      "How has the population of patients with HIV changed, and what comorbidities would you screen for?",
+      "How would you manage his cART perioperatively?",
+      "What are the drug-interaction concerns?",
+      "How would you manage the needlestick injury?"
+    ],
+    "answer": [
+      {"h": "1. Changing population", "points": [
+        "There are **37.7 million people with HIV worldwide**; the UK met the **90-90-90 target in 2018**.",
+        "With cART, life expectancy is near normal, so patients are **ageing with comorbidities**: atherosclerosis, IHD, COPD, cancer and renal/liver disease are increased.",
+        "**Screen for cardiac disease and occult COPD**, particularly relevant in a smoker."
+      ]},
+      {"h": "2. cART perioperatively", "points": [
+        "**Minimise interruption of cART**.",
+        "It can only be given **enterally**; if he cannot take tablets, **switch to NG-compatible drugs with the HIV pharmacist**.",
+        "Modern drugs have a **high barrier to resistance**.",
+        "**Avoid nephrotoxins** and adjust renally excreted drug doses."
+      ]},
+      {"h": "3. Interactions", "points": [
+        "**Protease inhibitors** such as darunavir are a particular concern for drug interactions.",
+        "Check using the **Liverpool HIV interaction checker**.",
+        "The cART classes are NRTIs (tenofovir, emtricitabine), NNRTIs (efavirenz, doravirine), protease inhibitors (darunavir) and integrase inhibitors (dolutegravir)."
+      ]},
+      {"h": "4. Needlestick and PEP", "points": [
+        "Transmission risk from an **uncontrolled** source is **0.3% for needlestick** and **0.1% for splash**.",
+        "**PEP is indicated if the donor is uncontrolled or on cART for <6 months**; there is no PEP for a splash from an undetectable donor.",
+        "He has been controlled on cART for well over 6 months, so on these criteria PEP is not indicated; if given, **start within 72 h and continue for 28 days**.",
+        "**Testing a donor must not delay PEP** where it is indicated."
+      ]}
+    ],
+    "followup": "What is HLH and what conditions should you exclude when it is suspected in a patient with HIV?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 57-year-old obese man with COVID-19 pneumonitis has been ventilated for 5 days on high airway pressures. He becomes increasingly hypotensive with rising noradrenaline requirements, and PaCO₂ is 8.5 kPa. A focused echo shows a dilated RV with TAPSE 13 mm.",
+    "questions": [
+      "How would you perform echo safely in this patient, and who should do it?",
+      "Why is his RV failing?",
+      "How do you define RV impairment, and what are the pitfalls?",
+      "How would the echo findings change your management?"
+    ],
+    "answer": [
+      {"h": "1. Safety and approach", "points": [
+        "Use a **dedicated COVID machine kept in the ICU**, barrier PPE with **FFP3**, **single-use gel sachets** and **viricidal wipes with drying time** (FUSIC guidance).",
+        "Perform **focused, repeated scans, not full diagnostic studies**, by a trained ICU clinician **who can act on the findings**.",
+        "Qualitative eyeballing at FUSIC/BSE level 1 is often enough; **quantitative RV assessment needs advanced skills**."
+      ]},
+      {"h": "2. Loads on the RV", "points": [
+        "**Hypoxic pulmonary vasoconstriction** raises PVR, as do **hypercapnia** (his PaCO₂ is 8.5 kPa), consolidation and low compliance.",
+        "**High airway pressures** (or APRV) add to RV afterload.",
+        "**Micro- and macro-thromboembolism**.",
+        "**Ischaemia from low MAP** and stress cardiomyopathy; comorbid COPD and **obesity**."
+      ]},
+      {"h": "3. Impairment thresholds", "points": [
+        "**RV dilatation is the commonest finding**, with or without impairment.",
+        "BSE thresholds: **TAPSE <18 mm** or **RV S′ <10 cm/s**; his TAPSE of 13 mm is impaired.",
+        "**Normal values may mislead in a hyperdynamic state**, so interpret them in context."
+      ]},
+      {"h": "4. Echo-guided therapy", "points": [
+        "**Cautious fluid challenge, or fluid removal**, depending on the RV.",
+        "**Adjust ventilation pressures** and consider **prone positioning**.",
+        "**Pulmonary vasodilators and inotropes**.",
+        "A **vasopressor to support RV perfusion** pressure; **anticoagulation or thrombolysis** if PE is found."
+      ]}
+    ],
+    "followup": "What level of echo skill is needed to quantify RV function, and when is qualitative eyeballing enough?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with COVID-19 on ICU has a rising troponin and worsening shock. Echo shows a poorly filled, hyperdynamic LV with septal bowing, a moderate pericardial effusion and a small left pleural effusion. She is tachycardic at 135/min on high-dose vasopressor.",
+    "questions": [
+      "What LV patterns are seen in COVID-19 and what are their causes?",
+      "Why might her LV be poorly filled?",
+      "How would you manage the effusions?",
+      "How does the haemodynamic picture typically evolve?"
+    ],
+    "answer": [
+      {"h": "1. LV patterns", "points": [
+        "The LV may be **normal, impaired or hyperdynamic**.",
+        "**Myocarditis is not uncommon**, which fits her rising troponin.",
+        "**Stress cardiomyopathy and ischaemia** can impair the LV.",
+        "**Excess vasoconstrictors raise LV afterload**, so vasopressor doses should be reviewed."
+      ]},
+      {"h": "2. Poor LV filling", "points": [
+        "**RV failure with septal bowing** squashes the LV.",
+        "**Hypovolaemia** or **PE**.",
+        "**High ventilatory pressures** reduce venous return.",
+        "**Tachycardia** shortens filling time."
+      ]},
+      {"h": "3. Effusions", "points": [
+        "**Pleural and pericardial effusions** are recognised findings.",
+        "**Drain only if haemodynamically or respiratory significant.**",
+        "**Combine echo with lung ultrasound** for the full picture."
+      ]},
+      {"h": "4. Evolution", "points": [
+        "Early disease shows a **high-output, low-SVR state**.",
+        "**RV dilatation** develops in most, with or without impairment.",
+        "Repeated focused scans allow findings to **directly guide treatment** as the picture changes."
+      ]}
+    ],
+    "followup": "What infection-control steps are needed when echo is performed on a COVID ICU?"
+  }
+]

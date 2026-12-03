@@ -17,7 +17,7 @@ else if(h.indexOf('bjaed.org')>-1)gcEvent('bjaed','BJA Education link')},true)</
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
 <script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></head>
-<body><main class="page"><div class="intro"><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Pages you have opened before, and everything saved with <b>Save for offline</b> on the <a href="maps.html">All mindmaps</a> page, still work without a connection.</p>
+<body><main class="page"><div class="intro"><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Pages you have opened before still work without a connection.</p>
 <p><a href="index.html">Home</a> · <a href="maps.html">All mindmaps</a> · <a href="flashcards.html">Flashcards</a></p></div></main><script>(()=>{const b=document.querySelector('.theme'),r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
 const cur=()=>r.dataset.theme||(mq.matches?'dark':'light');const lab=()=>b.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode');
 b.addEventListener('click',()=>{const t=cur()==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('frca-theme',t)}catch(e){}lab()});

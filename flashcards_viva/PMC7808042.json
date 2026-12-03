@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old, 80 kg man with faecal peritonitis from a perforated diverticulum needs an emergency laparotomy. He is septic with a lactate of 6 mmol/l, pH 7.15 and K⁺ 5.4 mmol/l. You plan a rapid sequence induction.",
+    "questions": [
+      "What are the aims of RSI and why is the choice of neuromuscular blocker important?",
+      "Would you use suxamethonium in this patient?",
+      "What dose of rocuronium would you use and how does it compare with suxamethonium?",
+      "What must be available if you use rocuronium, and in what dose?"
+    ],
+    "answer": [
+      {"h": "1. Aims of RSI", "points": [
+        "RSI aims for a **short time from loss of consciousness to profound block**, so that a **cuffed tube** can be placed quickly to protect against aspiration.",
+        "It is used in emergencies, obstetrics and reflux.",
+        "A key aim is to **avoid a 'can't intubate, can't oxygenate'** situation, which is why the onset and the offset of the blocker both matter.",
+        "Whichever drug you use, **denitrogenate (preoxygenate) well**."
+      ]},
+      {"h": "2. Suxamethonium here?", "points": [
+        "Suxamethonium usually raises K⁺ by **<0.5 mmol/l**, but a **major rise** can occur in **abdominal sepsis and severe acidosis** (as well as burns and nerve injury).",
+        "This can cause **arrhythmia or cardiac arrest**; he is already at K⁺ 5.4 mmol/l with pH 7.15, so suxamethonium is best **avoided**.",
+        "Other adverse effects include myalgia, arrhythmias, **raised intragastric, intraocular and intracranial pressure**, MH triggering and prolonged block with cholinesterase deficiency.",
+        "It also has the **highest anaphylaxis rate** of the NMBAs (~1 in 9,000)."
+      ]},
+      {"h": "3. Rocuronium", "points": [
+        "Rocuronium is an aminosteroid whose **low potency gives a faster onset**; the dose range is 0.6–1.2 mg/kg (≥2× ED95).",
+        "At high dose block develops in **60–75 s**; Cochrane found suxamethonium better than low-dose rocuronium, but **0.9–1.2 mg/kg gives comparable intubating conditions**.",
+        "For 80 kg, 1.2 mg/kg is **96 mg**.",
+        "Spontaneous recovery takes **>30 min**, and it causes little histamine release."
+      ]},
+      {"h": "4. Sugammadex", "points": [
+        "Sugammadex **encapsulates free rocuronium**; dose is 2–16 mg/kg depending on depth of block.",
+        "**16 mg/kg is needed for immediate reversal**, i.e. **1280 mg** for 80 kg, and it **must be immediately available** (drawn up or in the room).",
+        "Neostigmine 50 µg/kg is only suitable for **light block**.",
+        "Issues include **high cost**, anaphylaxis, hypotension and tachy/bradycardia; its role in treating rocuronium anaphylaxis is **not established**."
+      ]}
+    ],
+    "followup": "Why should you not rely on waking the patient as your rescue plan after suxamethonium?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 32-year-old woman with a BMI of 42 kg/m² requires an emergency appendicectomy under general anaesthesia with RSI. After induction, laryngoscopy shows a grade 3 view and the first intubation attempt fails.",
+    "questions": [
+      "Is suxamethonium's 'rapid offset' a safety net in this patient?",
+      "How might a deep block from rocuronium help in a failed intubation?",
+      "Compare the anaphylaxis risks of the two drugs.",
+      "Overall, how would you choose between them?"
+    ],
+    "answer": [
+      {"h": "1. Myth of rapid offset", "points": [
+        "Suxamethonium (1–2 mg/kg i.v.) has an onset of ~60 s and recovery in ~10 min via plasma cholinesterase, with **no reversal agent**.",
+        "**Spontaneous breathing may not return before hypoxaemia**: the safe time depends on **preoxygenation and FRC**.",
+        "That time is **shorter in obesity and pregnancy**, and in obesity desaturation is **faster with suxamethonium than rocuronium**.",
+        "So **do not rely on waking the patient** as the rescue plan."
+      ]},
+      {"h": "2. Deep block in rescue", "points": [
+        "A **deep block may help rescue** the airway.",
+        "**Videolaryngoscopy and SAD insertion are easier**, and Aintree-guided fibreoptic intubation can follow.",
+        "**Bag-mask tidal volumes are better with rocuronium**.",
+        "If needed, **sugammadex 16 mg/kg** gives offset on demand."
+      ]},
+      {"h": "3. Anaphylaxis", "points": [
+        "Suxamethonium: about **1 in 9,000**, the highest NMBA risk.",
+        "Rocuronium: about **1 in 17,000**.",
+        "However **NAP6** found **rocuronium reactions more severe**."
+      ]},
+      {"h": "4. Verdict", "points": [
+        "**Suxamethonium** is fast, very cheap and often adequate.",
+        "**Rocuronium–sugammadex** has fewer adverse effects and its **offset is on demand**.",
+        "**Choose per patient and setting**; avoid suxamethonium in burns, denervation, sepsis or acidosis."
+      ]}
+    ],
+    "followup": "How does sugammadex reverse rocuronium, and how would you dose it for different depths of block?"
+  }
+]

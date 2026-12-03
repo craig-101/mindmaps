@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 46-year-old man has had 10 days of fever that has not responded to broad-spectrum antibiotics. He is now on ICU with ARDS, needing noradrenaline, and has a heart rate of 140 out of proportion to his fever. Over 3 days his Hb, platelets and neutrophils have all fallen. Ferritin is 18,000 µg/l and rising, fibrinogen is low, triglycerides are high and CRP is only modestly raised. CT shows splenomegaly and lymphadenopathy.",
+    "questions": [
+      "What diagnosis must you consider, and what is it?",
+      "Which clinical and laboratory features support it?",
+      "How would you decide whether to treat, and what scoring would you use?",
+      "What is your first-line treatment?"
+    ],
+    "answer": [
+      {"h": "1. HLH", "points": [
+        "Consider **haemophagocytic lymphohistiocytosis**: a syndrome of **uncontrolled hyperinflammation, a cytokine storm**.",
+        "It results from **failed negative feedback**, with activated T cells and macrophages.",
+        "**Primary HLH** is genetic and presents in infancy; **secondary HLH** occurs at any age.",
+        "It **mimics sepsis**, can present to any specialty, and has **~50% mortality**; related terms include MAS, 'sepsis plus' and PIMS-TS."
+      ]},
+      {"h": "2. Supporting features", "points": [
+        "**Persistent fever unresponsive to antibiotics**, hepatosplenomegaly and lymphadenopathy on CT; ARDS, shock and myocarditis with **disproportionate tachycardia**.",
+        "**Falling counts in ≥2 cell lines**: the trend matters more than the absolute values.",
+        "**Ferritin**: 500–1500 is typical of sepsis, >2000–4000 is suggestive, and **>10,000 means HLH must be excluded**; also **raised triglycerides, LDH, AST and D-dimer with low fibrinogen**.",
+        "An **inappropriately low CRP, ESR or WCC with a high ferritin is a red flag**; haemophagocytosis on marrow is **neither specific nor required**."
+      ]},
+      {"h": "3. Decision to treat", "points": [
+        "Use the **three Fs: Fever, Falling counts and Ferritin rising**.",
+        "The **HScore** uses routine tests, is **validated in ICU** and needs no marrow; HLH-2004 was designed for primary paediatric HLH.",
+        "Treat if the patient is unwell or deteriorating with a PUO not responding to sepsis treatment, with the **three Fs and an HScore >50% probability**, and no unifying alternative diagnosis (HLH may coexist).",
+        "With **ferritin >10,000 and rising**, treatment may be lifesaving, so **don't delay it while searching for a trigger**."
+      ]},
+      {"h": "4. First-line treatment", "points": [
+        "**Methylprednisolone 1 g IV daily for 3 days.**",
+        "If there is **CNS involvement**, use **dexamethasone 10 mg/m²**.",
+        "Then **prednisolone 1 mg/kg**.",
+        "Give **PPI, bone protection and antimicrobial prophylaxis**."
+      ]}
+    ],
+    "followup": "If your initial search finds no trigger, which causes would you look for again?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 39-year-old 70 kg woman with suspected HLH has had 3 days of methylprednisolone. She remains on ICU with myocardial involvement (rising troponin and BNP), and a lymph node biopsy result is pending. Her ferritin has fallen only slightly.",
+    "questions": [
+      "What triggers would you look for, and how?",
+      "What second- and third-line treatments are available?",
+      "How would you monitor her response?",
+      "What is her prognosis, and how should her care be organised?"
+    ],
+    "answer": [
+      {"h": "1. Triggers", "points": [
+        "**Infection is commonest**: EBV, CMV, HIV, SARS-CoV-2, TB and Leishmania; also autoimmune disease (SLE, sJIA, adult Still's) and therapies (CAR-T, transplant, chemotherapy, immunotherapy), pregnancy, burns and lamotrigine.",
+        "**Assume lymphoma until disproven**; if no trigger is found, **look again for lymphoma or TB**.",
+        "Investigate **in parallel with treatment**: blood cultures ×3, viral serology/PCR, autoimmune panel, **save serum before transfusion**, CT neck to pelvis, echo, and LP/MRI if CNS signs.",
+        "**Treat the trigger**: antimicrobials, rituximab for EBV, HAART or cancer therapy."
+      ]},
+      {"h": "2. Further treatment", "points": [
+        "**Anakinra 2–4 mg/kg/day** (max 8 mg/kg, 800 mg), given **IV in ICU**: for 70 kg that is **140–280 mg/day**.",
+        "Use anakinra **early if there is CNS or cardiac involvement or a lymphoma biopsy is pending**; both apply to her.",
+        "Other options: **etoposide (via haematology), IVIG, ciclosporin and JAK inhibitors**.",
+        "**Third-line therapy follows HLH MDT discussion.**"
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "Do a **daily HLH screen**: FBC, coagulation, ferritin, triglycerides, troponin, BNP and HScore.",
+        "A **ferritin fall of 20–50% in the first days is a good sign**; her slight fall is disappointing.",
+        "**Ask the lab to titrate ferritin** so the true value is known, and to back-test old samples.",
+        "Lung, heart and CNS involvement predict a **worse prognosis**, so watch these closely."
+      ]},
+      {"h": "4. Prognosis and organisation", "points": [
+        "**1-year survival is 56%**: 74% with a rheumatological trigger but only **21% with malignancy**.",
+        "Care should be **MDT-based**, following the **GIRFT pathway**.",
+        "The **HiHASC network** supports management.",
+        "**Urgent immunosuppression saves lives**, so treatment should not wait for the trigger to be found."
+      ]}
+    ],
+    "followup": "How is HLH distinguished from sepsis using ferritin and CRP?"
+  }
+]

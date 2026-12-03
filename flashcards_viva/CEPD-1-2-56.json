@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is admitted to ICU after open repair of a ruptured abdominal aortic aneurysm with a tight abdominal closure. Over 6 hours his peak airway pressures have risen, his PaO₂/FiO₂ ratio is falling and his PaCO₂ is climbing. He has passed 40 ml of urine in 4 hours despite a CVP of 18 mmHg, and his abdomen is distended.",
+    "questions": [
+      "What is your differential and how would you confirm the diagnosis of abdominal compartment syndrome?",
+      "Describe how you would measure intra-abdominal pressure.",
+      "Explain his cardiovascular and respiratory findings.",
+      "Why is he oliguric, and what other organs are at risk?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "He has two classic causes of raised intra-abdominal pressure (IAP): **blood from a ruptured AAA** and a **tight abdominal closure**, which stops the wall from accommodating volume.",
+        "**Clinical examination is unreliable**, so IAP must be measured rather than guessed from a distended abdomen.",
+        "Normal IAP is zero or slightly sub-atmospheric; 3–15 mmHg is seen with ventilation, after surgery and in obesity, and organ dysfunction appears from around 25 mmHg.",
+        "**Raised IAP plus organ dysfunction = abdominal compartment syndrome (ACS)**, and ACS is an indication to decompress.",
+        "If he is imaged, CT may show a **slit-like IVC and a rounded abdomen**."
+      ]},
+      {"h": "2. Measuring IAP", "points": [
+        "**Bladder pressure is the standard method** because the bladder wall transmits abdominal pressure.",
+        "Instil **100 ml of saline via the Foley catheter** and clamp the drainage tubing distal to the measuring point.",
+        "Zero the transducer at the **symphysis pubis with the patient supine**.",
+        "The method is valid between 5 and 70 mmHg; a **gastric tonometer** is an alternative."
+      ]},
+      {"h": "3. Cardiovascular and respiratory effects", "points": [
+        "**IVC compression reduces venous return**, and SVR and PVR rise, so cardiac output falls even though **blood pressure may be preserved**.",
+        "Raised IAP is transmitted to the thorax, so **CVP and PAOP read falsely high**: his CVP of 18 mmHg does not mean he is adequately filled.",
+        "The **diaphragm is pushed up**, causing atelectasis, shunt and dead space.",
+        "Compliance falls, so **airway pressures rise**, PaO₂/FiO₂ falls and CO₂ rises, exactly as seen here."
+      ]},
+      {"h": "4. Kidney, gut and brain", "points": [
+        "GFR falls and **oliguria occurs even with a normal cardiac output**, so the kidney is affected directly, not just via low flow.",
+        "There is a neurohormonal response with **raised ADH, renin and aldosterone**.",
+        "The gut becomes ischaemic, with **bacterial translocation and risk of anastomotic leak**.",
+        "**ICP rises**, so head-injured patients with raised IAP have a worse outcome."
+      ]}
+    ],
+    "followup": "How would you assess his filling status when the CVP is misleading?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same patient's bladder pressure is 30 mmHg with worsening oliguria and ventilation. The surgeons agree to decompress the abdomen on the ICU.",
+    "questions": [
+      "How does the 2001 grading guide management, and where does he sit?",
+      "Why is decompression justified, and what is the mortality if it is not done?",
+      "What happens physiologically at the moment of decompression and how will you prepare?",
+      "What are the issues after decompression?"
+    ],
+    "answer": [
+      {"h": "1. Grading", "points": [
+        "Grade I (10–15 mmHg): **maintain normovolaemia**.",
+        "Grade II (16–25 mmHg): **hypervolaemic resuscitation**, because hypovolaemia worsens organ failure.",
+        "Grade III (26–35 mmHg): **decompress**; grade IV (>35 mmHg): decompress and re-explore. At 30 mmHg he is **grade III**.",
+        "The key points are to treat IAP ≥15 mmHg aggressively and that surgical decompression is indicated when IAP >25 mmHg; note these **2001 grades predate the WSACS definitions**."
+      ]},
+      {"h": "2. Why decompress", "points": [
+        "Decompression is **the only treatment shown to reduce mortality**.",
+        "**Untreated ACS leads to multi-organ failure with almost 100% mortality.**",
+        "Timing matters: mortality is about **20% with early** decompression versus **43–62.5% when late**.",
+        "Supportive measures help but don't fix the problem: **muscle relaxants reduce abdominal wall tone**, and inotropes are of unknown value."
+      ]},
+      {"h": "3. Decompression syndrome", "points": [
+        "**SVR falls suddenly**, so preload him with fluid beforehand.",
+        "**Airway pressure falls abruptly**, so pressure-controlled breaths can deliver huge tidal volumes: **reduce tidal volume as the abdomen opens**.",
+        "Reperfusion **washes out lactate, K⁺ and adenosine** from ischaemic tissue, and **asystole occurs in up to 25%**.",
+        "Give a **reperfusion cocktail**: 2 l of 0.45% saline with 50 g mannitol and 50 mEq bicarbonate."
+      ]},
+      {"h": "4. After decompression", "points": [
+        "The abdomen is often **left open for days**.",
+        "Losses are large: **fluid needs of 10–20 l/day**, and hypothermia is a risk.",
+        "**ACS can recur** even with an open abdomen, so keep measuring IAP.",
+        "**Enteral feeding is tolerated.**"
+      ]}
+    ],
+    "followup": "Why does the abdomen continue to need IAP monitoring once it has been left open?"
+  }
+]

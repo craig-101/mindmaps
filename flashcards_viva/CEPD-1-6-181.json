@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 86-year-old woman is listed for elective total hip replacement. She lives alone, says she is 'very well' and takes no regular medication apart from occasional ibuprofen for her arthritis. She is in atrial fibrillation, is hard of hearing and her daughter says she was 'muddled for days' after a previous operation.",
+    "questions": [
+      "Why might she be less fit than she appears?",
+      "How do age-related cardiovascular and nervous system changes affect your anaesthetic?",
+      "How will you assess her cognition and consent?",
+      "What simple practical measures will you take on the day of surgery?"
+    ],
+    "answer": [
+      {"h": "1. Hidden loss of reserve", "points": [
+        "The elderly surgical patient is a **composite**: acute disease plus the effects of ageing plus old damage from previous illness.",
+        "Ageing causes an **invisible loss of functional reserve**, which is why some grade apparently healthy over-80s as ASA 3.",
+        "**Arthritis masks low exercise tolerance**, so she may never stress her cardiorespiratory system enough to reveal limitation.",
+        "Global reserve matters: ASA still predicts outcome well, and **<4 METs is associated with more complications**.",
+        "Self-imposed fluid restriction and **half the normal capacity to handle water and salt** make her vulnerable to fluid and NSAID-related renal problems, so NSAIDs should be limited and fluids charted."
+      ]},
+      {"h": "2. Cardiovascular and nervous system", "points": [
+        "Pacemaker cells fall to **about 10% by age 70**, so AF becomes the 'default' rhythm and cardiac output is raised by stroke volume rather than rate.",
+        "Stiff arteries and LVH mean she depends on preload; **ephedrine has an unpredictable effect**.",
+        "A **blunted baroreflex** predisposes to hypotension at induction, so IV induction should be titrated slowly.",
+        "Cholinergic and dopaminergic cell loss underlie her vulnerability to confusion; dementia affects **up to 20% of those over 80**."
+      ]},
+      {"h": "3. Cognition and consent", "points": [
+        "**Ask specifically about previous postoperative delirium**, as her daughter's history suggests it.",
+        "Check vision, hearing and literacy first: about **30% are blind and 35% severely deaf**, which can be mistaken for cognitive impairment.",
+        "Use a formal test: an **MMSE ≤25 suggests dementia**, and dementia should be diagnosed only after formal testing.",
+        "Then **establish capacity** to consent to the operation."
+      ]},
+      {"h": "4. Practical measures", "points": [
+        "**Speak clearly** and make sure she has her hearing aids and glasses.",
+        "Handle her carefully, especially her neck: osteoporosis and lax ligaments make injury easier, and **dizziness on looking up** suggests vertebrobasilar or carotid disease, so caution with extension.",
+        "Look at the skin: thin skin implies ligament and joint fragility, bruising risks bleeding and extravasation, and she is at **pressure sore risk**.",
+        "Thin patients become **hypothermic and cannot shiver**, so active warming matters; plan also for slow gastric emptying and constipation."
+      ]}
+    ],
+    "followup": "Why is the ECG regarded as such a useful preoperative test in the elderly, and what is its main pitfall?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 78-year-old man who snores heavily is listed for an open upper gastrointestinal resection. He becomes breathless lying flat in clinic and his saturation improves when he sits up. He is largely immobile because of osteoarthritis.",
+    "questions": [
+      "Why does his oxygenation worsen when supine?",
+      "What respiratory investigations would you request?",
+      "How would you assess his cardiac function given he cannot exercise?",
+      "How long might his recovery take, and why does that matter for the consent discussion?"
+    ],
+    "answer": [
+      {"h": "1. Supine hypoxaemia", "points": [
+        "By about 65 years, **closing capacity lies within the tidal range when supine**, so airways close during normal breathing.",
+        "This produces a **wider A–a gradient**.",
+        "**Sitting up improves oxygenation**, which is why he is better upright; the supine position worsens it.",
+        "A weak cough also makes **silent aspiration** more likely."
+      ]},
+      {"h": "2. Respiratory tests", "points": [
+        "A **six-minute walk** gives an overall functional measure where feasible.",
+        "Snoring and apnoeas warrant **overnight oximetry**.",
+        "ABG, chest X-ray and spirometry are basic tests.",
+        "**Full respiratory testing is indicated for thoracic or upper GI surgery**, so he needs it."
+      ]},
+      {"h": "3. Cardiac assessment", "points": [
+        "The **ECG is the most useful test**, although it is often misread.",
+        "**Echocardiography** assesses valves and LV function.",
+        "Because he is immobile, a **dobutamine stress** test is appropriate rather than exercise testing.",
+        "Advanced cardiac tests are reserved mainly for vascular surgery."
+      ]},
+      {"h": "4. Convalescence", "points": [
+        "In the elderly, **convalescence may take up to a year**.",
+        "Fewer than 4 METs is associated with more complications, and arthritis may hide that he is in this group.",
+        "He should understand that recovery of function is slow, so consent should cover the **longer-term recovery**, not just perioperative risk.",
+        "Frailty scores now complement METs in this assessment."
+      ]}
+    ],
+    "followup": "How might age-related changes in his renal handling of salt and water influence your perioperative fluid management?"
+  }
+]

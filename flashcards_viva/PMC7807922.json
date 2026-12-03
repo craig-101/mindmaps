@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old, 80 kg man is referred for CPET before elective open abdominal aortic aneurysm repair. He takes a β-blocker. On the test his peak VO₂ is 1.04 l/min and his anaerobic threshold is 0.72 l/min. His maximum heart rate reached 140 beats/min and RER was 1.18.",
+    "questions": [
+      "Why is CPET used before major surgery?",
+      "Was this a maximal test?",
+      "Interpret his VO₂ peak and anaerobic threshold.",
+      "How is the anaerobic threshold identified on the nine-panel plot?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "**Surgery increases O₂ consumption**, and unfit patients cannot raise O₂ delivery to match it.",
+        "A **low AT, low VO₂peak and high VE/VCO₂ predict poor outcome**.",
+        "CPET is a dynamic, non-invasive test at rest and during exercise, used in **68% of UK departments**, and aids risk assessment, optimisation and planning.",
+        "It is performed on a **cycle ergometer for about 10 min** (rest, unloaded, ramp, recovery) with breath-by-breath gas analysis, 12-lead ECG, SpO₂ and NIBP."
+      ]},
+      {"h": "2. Maximal effort?", "points": [
+        "Always check this first, because a submaximal test underestimates fitness.",
+        "Criteria include **>80% predicted work**, **>80% predicted maximum HR** (220 − age) or **RER >1.15**, or stopping for pain, ischaemia or arrhythmia.",
+        "Predicted max HR is 220 − 60 = 160; 80% is 128, so his **140 beats/min exceeds 80%**, and his **RER of 1.18 is >1.15**: this was a maximal effort.",
+        "Note that **β-blockers blunt the heart-rate response**, so HR criteria may be less useful in such patients."
+      ]},
+      {"h": "3. Interpretation", "points": [
+        "**Convert l/min to ml/kg/min** using body weight: VO₂peak 1040/80 = **13 ml/kg/min**; AT 720/80 = **9 ml/kg/min**.",
+        "**VO₂peak <15 ml/kg/min** and **AT <10.2 ml/kg/min** both indicate **higher risk**.",
+        "Both values fall below these thresholds, so he is in a higher-risk group.",
+        "For context, **1 MET = 3.5 ml/kg/min**, so his peak is under 4 METs; combine CPET with clinical judgement."
+      ]},
+      {"h": "4. Finding the AT", "points": [
+        "**V-slope method (panel 5)**: the VCO₂ vs VO₂ slope steepens at the AT.",
+        "This is because **bicarbonate buffers lactate**, producing extra CO₂ above that from aerobic metabolism.",
+        "If the V-slope is unclear, use the **ventilatory equivalents (panel 6)**: VE/VO₂ rises while VE/VCO₂ stays flat.",
+        "The AT is **undeterminable in up to 10%** of tests."
+      ]}
+    ],
+    "followup": "How should the heart rate behave during and after CPET, and what might a blunted rise indicate?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are shown the nine-panel CPET plot of a 70-year-old with COPD awaiting AAA repair. His FEV₁ is 1.5 l, and his peak minute ventilation was 58 l/min. SpO₂ fell to 91% at peak exercise.",
+    "questions": [
+      "How are the nine panels organised?",
+      "What is the normal cardiorespiratory response to exercise?",
+      "Is he ventilatory limited?",
+      "How do cardiac and respiratory limitation patterns differ, and how might the result change management?"
+    ],
+    "answer": [
+      {"h": "1. Panel layout", "points": [
+        "Panels are numbered **top left to bottom right**.",
+        "**Cardiovascular**: panels 2, 3 and 5 (the O₂ pulse is in panel 2).",
+        "**Ventilation**: panels 1, 4 and 7.",
+        "**V/Q relationships**: panels 6, 8 and 9."
+      ]},
+      {"h": "2. Normal response", "points": [
+        "**HR and stroke volume rise** and **SVR falls**; SBP rises and the calf pump increases venous return.",
+        "**Tidal volume and rate rise**, driven by CO₂.",
+        "**Ventilation never limits healthy people**.",
+        "VO₂ rises about **10 ml/min per W** of work, and HR rises linearly with work and falls rapidly in recovery."
+      ]},
+      {"h": "3. Ventilatory limitation", "points": [
+        "**MVV ≈ FEV₁ × 40** = 1.5 × 40 = **60 l/min**.",
+        "Peak VE is normally **<80% of MVV** (here 48 l/min); his 58 l/min is about 97%, so he has **no breathing reserve**, indicating a **respiratory limit**.",
+        "**SpO₂ should stay >95%**, so a fall to 91% supports a respiratory cause."
+      ]},
+      {"h": "4. Patterns and management", "points": [
+        "**Cardiac pattern**: flat or falling **O₂ pulse** (VO₂/HR ≈ stroke volume × a–v O₂ difference), a falling VO₂–work slope, **ST depression** and BP falling after exercise.",
+        "Significant ST change is **1 mm in 2 leads or 2 mm in one lead**, or T-wave inversion or new bundle branch block.",
+        "**Respiratory pattern**: breathing reserve exhausted.",
+        "In the review's illustrative cases, both the cardiac- and respiratory-limited patients **chose EVAR over open AAA repair**."
+      ]}
+    ],
+    "followup": "What does the oxygen pulse represent physiologically and what should it do during incremental exercise?"
+  }
+]

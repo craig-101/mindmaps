@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man weighing 160 kg (BMI 52 kg/m²) is listed for a laparoscopic cholecystectomy. His waist is 130 cm, neck circumference 46 cm, and he has hypertension and type 2 diabetes. His wife says he snores loudly and stops breathing at night; his STOP-BANG score is 6 and SpO₂ on air is 93%.",
+    "questions": [
+      "How would you stratify his risk, and which comorbidities concern you?",
+      "What investigations and optimisation are needed? Is he suitable for day surgery?",
+      "How would you plan induction and airway management?",
+      "How would you dose your drugs?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "He is **class 3 obesity (BMI ≥40)**; obesity only significantly raises perioperative risk with BMI ≥40 or significant comorbidity.",
+        "**Central fat predicts risk better than BMI**: a waist >102 cm in men indicates central obesity.",
+        "Hypertension, diabetes and central obesity suggest **metabolic syndrome (≥3 features)**.",
+        "SpO₂ <95% and **STOP-BANG ≥5** point to OSA or obesity hypoventilation syndrome, which are common high-risk conditions."
+      ]},
+      {"h": "2. Investigation and setting", "points": [
+        "No routine special investigations, but **ABG and spirometry** if sleep-disordered breathing is suspected.",
+        "**Start CPAP before surgery**.",
+        "Calculate the **OS-MRS: 4–5 means plan critical care**.",
+        "Day surgery suits **BMI <50 with optimised comorbidities**; with a BMI of 52, untreated OSA and metabolic syndrome he should **not be a day case**."
+      ]},
+      {"h": "3. Induction and airway", "points": [
+        "Induce **in theatre** with him **ramped so the tragus is level with the sternal notch**.",
+        "Preoxygenate with **CPAP or HFNO**.",
+        "Predictors of difficulty include **neck >42 cm and BMI >50**, both present; NAP4 found airway events doubled, so **mark the cricothyroid membrane**.",
+        "A **tracheal tube is recommended**; RSI is not routine without a specific indication."
+      ]},
+      {"h": "4. Drug dosing", "points": [
+        "Most drugs are dosed on **lean body weight**.",
+        "**Suxamethonium on total body weight**.",
+        "**Vasopressors on ideal body weight**.",
+        "Minimum atropine dose by LBW; awareness after induction can occur through **redistribution**, so top up the IV agent before airway manoeuvres."
+      ]}
+    ],
+    "followup": "What is the 'obesity paradox', and which patients does it not apply to?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman (BMI 44 kg/m²) who has had a sleeve gastrectomy is listed for a laparoscopic hernia repair. A second patient on your list has a gastric band in situ and needs an appendicectomy.",
+    "questions": [
+      "What are the implications of each type of previous bariatric surgery?",
+      "How would you set up your ventilation strategy?",
+      "What positioning and equipment issues must be addressed?",
+      "How would you manage extubation and recovery?"
+    ],
+    "answer": [
+      {"h": "1. Previous bariatric surgery", "points": [
+        "After **sleeve gastrectomy, always intubate**.",
+        "With a **gastric band, use RSI**, **do not deflate** the band and **do not pass a blind NG tube**.",
+        "These reflect the altered upper GI anatomy and aspiration risk."
+      ]},
+      {"h": "2. Ventilation", "points": [
+        "**Tidal volume 6–8 ml/kg** with plateau pressure <30 cmH₂O.",
+        "**PEEP 8–10 cmH₂O** with judicious recruitment.",
+        "For upper GI laparoscopy, **20° reverse Trendelenburg** helps.",
+        "Maintain with TIVA and processed EEG, or desflurane/sevoflurane, with **routine neuromuscular monitoring**."
+      ]},
+      {"h": "3. Positioning and equipment", "points": [
+        "Gowns, beds and tables must be rated for weight and **tilt**; check the table limit in every tilt position.",
+        "Let the **patient position themselves** where possible, preserving dignity.",
+        "Use gel pads; beware **gluteal crush and rhabdomyolysis**.",
+        "VTE risk is up to **10 times higher**, so give prophylaxis."
+      ]},
+      {"h": "4. Extubation and recovery", "points": [
+        "Ensure **full reversal of neuromuscular block**.",
+        "**Extubate upright and awake with FeO₂ ≥0.9**.",
+        "Sit **30–45° head up** and use early CPAP.",
+        "Avoid opioids where possible; if IV opioids are given, use **continuous SpO₂ monitoring**; regional techniques help."
+      ]}
+    ],
+    "followup": "What is sarcopenic obesity and how would you recognise it?"
+  }
+]

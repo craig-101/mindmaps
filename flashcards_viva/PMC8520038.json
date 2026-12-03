@@ -1,0 +1,140 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old, 70 kg woman with AChR-antibody-positive generalised myasthenia gravis for 5 years is listed for laparoscopic cholecystectomy. She takes pyridostigmine 900 mg/day and prednisolone, has mild dysphagia, and had a myasthenic crisis 2 years ago. Her BMI is 30.",
+    "questions": [
+      "Explain the pathophysiology of her weakness.",
+      "How would you optimise her before surgery?",
+      "What factors predict a need for postoperative ventilation, and which does she have?",
+      "How would you manage her pyridostigmine if she cannot take oral medication postoperatively?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pathophysiology",
+        "points": [
+          "**Autoantibodies to the acetylcholine receptor (80%)**, **MuSK** or **LRP4** reduce the number of **functional receptors**, so the **end-plate potential fails** to trigger contraction.",
+          "This produces **fatigable weakness, better in the morning**; ptosis and diplopia come first, and **15–20% remain purely ocular**.",
+          "Bulbar, limb and respiratory muscles can be involved (**MGFA classes I–V**).",
+          "MG can also be caused by **checkpoint inhibitors and D-penicillamine**."
+        ]
+      },
+      {
+        "h": "2. Optimisation",
+        "points": [
+          "**Optimise with her neurologist**, aiming for **minimal manifestation status**, and **delay elective surgery if needed**.",
+          "Put her **first on the morning list**, when strength is best.",
+          "**Continue pyridostigmine and steroids**, and give **steroid cover**.",
+          "Check **thyroid function, ECG and FVC**; an **FVC < 50% indicates severe** involvement."
+        ]
+      },
+      {
+        "h": "3. Predictors of postoperative ventilation",
+        "points": [
+          "Predictors: **disease > 2 years, bulbar symptoms, previous crisis, pyridostigmine > 750 mg/day, VC < 2–2.9 l, COPD, BMI > 28, blood loss > 1000 ml and lung resection**.",
+          "She has **five**: disease for 5 years, bulbar symptoms (dysphagia), a previous crisis, pyridostigmine 900 mg/day and BMI 30.",
+          "Patients with **bulbar or respiratory weakness should be admitted** postoperatively, which applies to her."
+        ]
+      },
+      {
+        "h": "4. Replacing pyridostigmine",
+        "points": [
+          "**Never stop pyridostigmine perioperatively**; give it IV if she is nil by mouth.",
+          "**Pyridostigmine 60 mg orally ≈ 2 mg IV**.",
+          "Her 900 mg/day oral dose is 900 ÷ 60 = 15 units of 60 mg, so the IV equivalent is 15 × 2 = **30 mg IV per day**."
+        ]
+      }
+    ],
+    "followup": "Why is IV anticholinesterase therapy the usual cause of cholinergic crisis, and how would you recognise it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old, 80 kg man with well-controlled generalised myasthenia gravis requires a laparotomy that needs good surgical relaxation. No neuromuscular blockers have been given yet.",
+    "questions": [
+      "How does myasthenia affect the response to suxamethonium and non-depolarising blockers?",
+      "What would be your preferred neuromuscular blocking strategy and why?",
+      "How would you confirm adequate recovery before extubation?",
+      "Which drugs would you avoid during and after surgery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Altered sensitivity",
+        "points": [
+          "Patients are **resistant to suxamethonium**, with an **ED95 about 2.5 times normal**, and there is a risk of **phase II block**.",
+          "They are **very sensitive to non-depolarising blockers**, so these should be given in **one-tenth dose increments**.",
+          "Where possible, **avoid NMBDs**, e.g. **propofol–remifentanil TIVA intubation without NMBD**."
+        ]
+      },
+      {
+        "h": "2. Rocuronium and sugammadex",
+        "points": [
+          "**Rocuronium with sugammadex is the combination of choice** when relaxation is needed.",
+          "**Titrate rocuronium in one-tenth doses** guided by quantitative monitoring.",
+          "**Neostigmine is unpredictable** and **may cause a cholinergic crisis**, which is why sugammadex reversal is preferred."
+        ]
+      },
+      {
+        "h": "3. Confirming recovery",
+        "points": [
+          "Use **quantitative train-of-four monitoring**.",
+          "Aim for a **TOF ratio > 0.9**, and **consider > 0.95** in MG.",
+          "Residual block is a recognised trigger of **myasthenic crisis**."
+        ]
+      },
+      {
+        "h": "4. Drugs to avoid",
+        "points": [
+          "Avoid **aminoglycosides, macrolides, quinolones and magnesium**, which exacerbate weakness.",
+          "Use **amide local anaesthetics** for regional techniques.",
+          "When choosing a brachial plexus block, remember phrenic palsy rates: **ISB ~100%, supraclavicular 50%, infraclavicular 25%**."
+        ]
+      }
+    ],
+    "followup": "How would you distinguish a myasthenic crisis from a cholinergic crisis in recovery, and how would you treat each?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman with myasthenia gravis is in labour at 39 weeks. She had a flare in the first trimester but is now stable on pyridostigmine. She has no bulbar or respiratory weakness.",
+    "questions": [
+      "How does pregnancy affect myasthenia gravis?",
+      "What is your analgesic plan for labour?",
+      "If she needs a caesarean section, how would you choose between regional and general anaesthesia?",
+      "What are the implications for the baby?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pregnancy and MG",
+        "points": [
+          "**Flares occur in the first trimester and postpartum**, so she remains at risk after delivery.",
+          "**Instrumental delivery is more likely**.",
+          "Myasthenic crisis has a **15–20% lifetime incidence**; **infection is the commonest trigger**, with surgery and residual block also implicated."
+        ]
+      },
+      {
+        "h": "2. Labour analgesia",
+        "points": [
+          "Site an **early low-dose epidural**.",
+          "Use **amide local anaesthetics**.",
+          "**Continue pyridostigmine**; give it IV if nil by mouth."
+        ]
+      },
+      {
+        "h": "3. Caesarean section",
+        "points": [
+          "Regional anaesthesia is suitable when there is **no significant respiratory or bulbar weakness**, as in her case.",
+          "**GA is indicated if there is significant respiratory or bulbar weakness**.",
+          "If GA is needed, avoid NMBDs where possible or use **rocuronium titrated in one-tenth doses with sugammadex**.",
+          "**Magnesium should be given only if essential**."
+        ]
+      },
+      {
+        "h": "4. The neonate",
+        "points": [
+          "**Transient neonatal MG occurs in up to 30%**.",
+          "It can appear **3–72 h after birth**, so **warn the neonatal team**.",
+          "Because onset can be delayed **up to 72 h**, a well baby at birth does not exclude it."
+        ]
+      }
+    ],
+    "followup": "What vital capacity would suggest she was developing a myasthenic crisis, and what is the management?"
+  }
+]

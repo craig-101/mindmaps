@@ -1,0 +1,112 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old obese man with type 2 diabetes presents with a 24-hour history of severe thigh pain after a minor graze. The pain is out of proportion to the mild redness, and there are now bullae and crepitus over the thigh. HR 128 bpm, BP 78/40 mmHg, temperature 39.0 °C, lactate raised.",
+    "questions": [
+      "What is the likely diagnosis, and what are its risk factors and types?",
+      "What is your immediate management?",
+      "How would you treat suspected toxic shock syndrome, and why add clindamycin?",
+      "What is the wider context of skin conditions presenting to critical care?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Necrotising fasciitis**: pain out of proportion to the signs, bullae, crepitus and gas.",
+        "Risk factors include **obesity, diabetes, immunosuppression and IV drug use**.",
+        "**Type 1 is polymicrobial; type 2 is Group A Streptococcus or S. aureus; type 3 is Clostridium**.",
+        "A systemically unwell or febrile patient with skin involvement should be **treated as infected until proven otherwise**."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "**Urgent, complete surgical debridement plus antibiotics**.",
+        "Investigate with **FBC, CRP, renal and liver function, coagulation**, and send swabs and cultures.",
+        "Quantify the affected area using the **rule of nines or Lund–Browder chart**.",
+        "Necrotising fasciitis and cellulitis are the **commonest dermatological reasons for ICU admission**."
+      ]},
+      {"h": "3. Toxic shock syndrome", "points": [
+        "TSS presents with **fever ≥38.9 °C, erythroderma, hypotension**, and desquamation 1–2 weeks later.",
+        "Ask about **wounds, bites, the postpartum period and tampon use**.",
+        "Treat with **source control and broad-spectrum antibiotics plus clindamycin**, with or without vancomycin.",
+        "Clindamycin is added to **switch off toxin production**."
+      ]},
+      {"h": "4. Wider context", "points": [
+        "Skin conditions account for **about 0.5% of ICU admissions** but carry a **high mortality**.",
+        "**Most dermatological ICU presentations result from underlying infection**.",
+        "They are associated with **longer ICU and hospital stays**.",
+        "**PVL-producing S. aureus** can cause necrotising skin infection and haemorrhagic pneumonia."
+      ]}
+    ],
+    "followup": "Which organisms cause cellulitis, and when would you suspect PVL-producing S. aureus?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 44-year-old man started allopurinol 3 weeks ago. After a few days of fever and malaise, he developed painful erythema that is now blistering and sloughing over about 35% of his body surface area, with a positive Nikolsky's sign. His eyes, mouth and genital mucosa are ulcerated. He is referred to ICU.",
+    "questions": [
+      "What is the diagnosis, and how is it classified?",
+      "What is the single most important immediate step?",
+      "Describe his supportive and organ-specific care.",
+      "Are there specific therapies, and what is his prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Toxic epidermal necrolysis**: drugs cause 85% of SJS/TEN, and **allopurinol** is a typical culprit, alongside sulphonamides, β-lactams and anticonvulsants.",
+        "The **latency of 4–28 days**, a prodrome then painful erythema, Nikolsky's sign and mucosal necrosis all fit.",
+        "Classification by detached BSA: **SJS <10%, overlap 10–30%, TEN >30%**; at 35% he has TEN.",
+        "Ask about **every new drug started in the last 2 months**."
+      ]},
+      {"h": "2. Stop the drug", "points": [
+        "**Stop the culprit drug immediately**: this reduces mortality.",
+        "With **epidermal loss >10% BSA**, manage him like a burn in a **specialist burns centre**."
+      ]},
+      {"h": "3. Supportive care", "points": [
+        "**Barrier nursing**; insert lines through **non-lesional skin**.",
+        "Fluid needs are **less than the Parkland formula predicts**; consider albumin.",
+        "**No BP cuffs, adhesives or ECG dots on lesional skin**.",
+        "Keep him **warm**, with good analgesia and nutrition, and provide specific **eye, mouth, genital and lung care**."
+      ]},
+      {"h": "4. Specific therapy and prognosis", "points": [
+        "Give **antibiotics only for infection**.",
+        "**IVIg, steroids and ciclosporin are unproven**.",
+        "SJS/TEN has an **ICU mortality of up to 35% and hospital mortality of 47%**.",
+        "**Involve a dermatologist early**, because treatment is cause-specific."
+      ]}
+    ],
+    "followup": "How does DRESS differ from SJS/TEN in its timing, features and treatment?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about non-infective dermatoses that may present to ICU. Over the past month your unit has admitted a patient with flaccid oral blisters, a patient with fever and target lesions after a cold sore, and a patient with psoriasis whose skin became widely red and pustular after stopping oral steroids.",
+    "questions": [
+      "How would you approach the assessment of any patient with a rash on ICU?",
+      "Discuss pemphigus vulgaris.",
+      "Discuss erythema multiforme.",
+      "Discuss generalised pustular psoriasis and erythroderma."
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "History: **site of onset, spread and change in morphology**, prodrome, and **mucosal involvement** (eyes, mouth, genitourinary).",
+        "Ask about **new drugs in the past 2 months**, wounds, bites, travel and immunosuppression.",
+        "Examine using **standard terms** (macule, papule, vesicle, bulla) and quantify BSA.",
+        "Tests: **FBC, CRP, renal and liver function, coagulation and vasculitic screen**; swabs, serology, biopsy, and echo if septic emboli are suspected.",
+        "Non-infectious dermatoses **can also cause fever and raised inflammatory markers**."
+      ]},
+      {"h": "2. Pemphigus vulgaris", "points": [
+        "**IgG against desmosomes**; oral blisters appear first.",
+        "**Flaccid blisters with a positive Nikolsky's sign**.",
+        "Treat with **steroids with or without immunosuppressants**, plasma exchange or IVIg.",
+        "**ICU mortality exceeds 40%**."
+      ]},
+      {"h": "3. Erythema multiforme", "points": [
+        "**Target lesions with three zones**.",
+        "**90% are triggered by infection** (HSV, Mycoplasma) and 10% by drugs.",
+        "The major form has **fever and mucosal involvement**.",
+        "Usually **self-limiting**; ICU is needed if the **airway or GI tract** is involved."
+      ]},
+      {"h": "4. Pustular psoriasis and erythroderma", "points": [
+        "Acute generalised pustular psoriasis: **sterile pustules and fever**, with **steroid withdrawal as a trigger**.",
+        "Treat with **methotrexate, ciclosporin, acitretin or biologics**.",
+        "Erythroderma is **>90% of the skin red and oedematous**.",
+        "It causes **fluid, protein and heat loss** and predisposes to secondary infection."
+      ]}
+    ],
+    "followup": "How would you quantify the area of skin involved, and at what threshold would you transfer to a burns centre?"
+  }
+]

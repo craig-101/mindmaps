@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 59-year-old woman is listed for a total abdominal hysterectomy in 3 weeks. Hb is 112 g/L, ferritin 60 µg/L, TSAT 15% and CRP 22 mg/L. She has rheumatoid arthritis.",
+    "questions": [
+      "Is she anaemic, and what is her iron status?",
+      "Explain how inflammation causes anaemia.",
+      "How would you treat her before surgery, and what does the trial evidence show?",
+      "What adverse effect of IV iron would you monitor for?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "Perioperatively, anaemia is defined as **Hb <130 g/L in both sexes**, so she is anaemic.",
+        "Ferritin is an **acute-phase reactant**, so it must be interpreted with CRP.",
+        "**Ferritin 30–100 with TSAT <20% and CRP >5** indicates iron deficiency with inflammation, which fits her.",
+        "Absolute deficiency would be ferritin <30 or TSAT <20%; ferritin >100 with TSAT <20% is iron-restricted; CHr and hepcidin may also help."
+      ]},
+      {"h": "2. Inflammation", "points": [
+        "**IL-6 increases hepcidin**, which degrades ferroportin and blocks iron export, so iron is sequestered.",
+        "Inflammation also **reduces EPO production and the marrow response** to it.",
+        "**Surgery itself triggers** this response, worsening postoperative anaemia.",
+        "Iron is also needed for mitochondria, muscle, immunity and neurotransmission, not just red cells."
+      ]},
+      {"h": "3. Treatment and evidence", "points": [
+        "With surgery **<4–6 weeks away**, give **IV iron**, which **bypasses the hepcidin block**.",
+        "**Half of the Hb rise occurs by 3 days**, with the maximum at 4 weeks.",
+        "**PREVENTT**: no reduction in transfusion or death, but fewer readmissions and higher later Hb.",
+        "**FIT**: more Hb normalisation at 30 days than oral iron; postoperative IV iron also raises Hb."
+      ]},
+      {"h": "4. Adverse effect", "points": [
+        "**Ferric carboxymaltose causes hypophosphataemia**, so monitor phosphate.",
+        "Anaemia independently predicts poor surgical outcomes, so the benefit of treatment justifies vigilance."
+      ]}
+    ],
+    "followup": "Why is oral iron better given once daily or on alternate days?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 62-year-old Jehovah's Witness is listed for cardiac surgery in 6 weeks. He has an Hb of 105 g/L and renal impairment, and refuses blood transfusion.",
+    "questions": [
+      "How common is anaemia before surgery and why does it matter?",
+      "What options beyond iron are available?",
+      "What evidence supports a combined approach in cardiac surgery?",
+      "For patients who do accept blood, what transfusion strategy is recommended?"
+    ],
+    "answer": [
+      {"h": "1. Scale", "points": [
+        "Iron deficiency affects about **1.2–2 billion people** and is the commonest cause of anaemia.",
+        "Up to **40% of cardiac surgical** patients and 30–60% of elective non-cardiac patients are affected.",
+        "Anaemia is linked to **transfusion, complications, longer stay and worse recovery**.",
+        "It is a key pillar of **patient blood management**."
+      ]},
+      {"h": "2. ESAs and novel agents", "points": [
+        "**Erythropoiesis-stimulating agents** are used for Jehovah's Witnesses, renal failure and iron non-response, all relevant to him.",
+        "There is a **thrombosis concern**, and trials are ongoing (POP-I).",
+        "Novel agents include **HIF prolyl hydroxylase inhibitors** and anti-hepcidin antibodies and aptamers."
+      ]},
+      {"h": "3. Combined therapy", "points": [
+        "**Spahn**: iron plus EPO plus B12 plus folate **reduced transfusion in cardiac surgery**.",
+        "IV iron bypasses the hepcidin block, and EPO overcomes reduced EPO production and response.",
+        "Giving iron alone would not address inflammation-related EPO suppression."
+      ]},
+      {"h": "4. Transfusion", "points": [
+        "**Restrictive**: transfuse at Hb ≤70 g/L with a target of 70–90 g/L (NICE).",
+        "**Higher thresholds for acute coronary syndrome**.",
+        "Risks include **TRALI, TACO**, reactions and immunomodulation."
+      ]}
+    ],
+    "followup": "Why are pregnant women and young children particular concerns for iron deficiency?"
+  }
+]

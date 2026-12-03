@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man with severe community-acquired pneumonia was intubated yesterday. On FiO₂ 0.8 and PEEP 12 cmH₂O his PaO₂ is 9.6 kPa, with bilateral infiltrates on chest X-ray. The registrar asks whether he should receive corticosteroids.",
+    "questions": [
+      "How severe is his ARDS, and what is the prognostic significance?",
+      "Describe the pathogenesis of ARDS from pneumonia.",
+      "What is the rationale for corticosteroids?",
+      "What is the evidence for steroids in severe community-acquired pneumonia?"
+    ],
+    "answer": [
+      {"h": "1. Severity", "points": [
+        "His PaO₂/FiO₂ is 9.6 / 0.8 = **12 kPa**, which is **severe ARDS** on the Berlin definition (≤13.3 kPa), with a mortality of **45%**.",
+        "Mild is 26.7–40 kPa (mortality 27%) and moderate 13.4–26.6 kPa (32%).",
+        "A **ventilatory ratio >2 predicts death**, reflecting increased dead space."
+      ]},
+      {"h": "2. Pathogenesis", "points": [
+        "**Pneumonia causes more than half of ARDS cases.**",
+        "**Endothelial and epithelial injury** impairs alveolar fluid clearance.",
+        "**IL-1, IL-6, IL-8 and TNF-α recruit neutrophils**, causing protein-rich oedema, low compliance and V/Q mismatch.",
+        "**Ventilator-induced lung injury amplifies cytokine release**, and later there is fibroproliferation."
+      ]},
+      {"h": "3. Why steroids", "points": [
+        "They **support the HPA axis**.",
+        "They **block NF-κB**, reducing cytokine production and neutrophil recruitment.",
+        "They speed **epithelial repair and fluid clearance** via Na-K-ATPase and ENaC.",
+        "Efficacy **depends on timing, duration and aetiology**."
+      ]},
+      {"h": "4. Severe CAP", "points": [
+        "**Cochrane 2017**: lower mortality in severe CAP.",
+        "**eSCAPE** (methylprednisolone 40 mg): no difference.",
+        "**CAPE-COD** (hydrocortisone 200 mg): 28-day absolute risk reduction 5.6%, **NNT about 18**, with fewer intubations and vasopressors.",
+        "Evidence is **inconsistent but favours steroids**; low–moderate doses such as hydrocortisone 200 mg appear safe."
+      ]}
+    ],
+    "followup": "What are hyper- and hypo-inflammatory subphenotypes, and why might they matter for steroid therapy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to write your ICU's guideline on corticosteroids for ARDS and severe pneumonia. A colleague asks specifically about a patient with ARDS on day 16 of ventilation, and another with influenza pneumonia.",
+    "questions": [
+      "How do timing and duration affect the benefit of steroids in ARDS?",
+      "What does the COVID-19 evidence show?",
+      "In which other causes of pneumonia should steroids be used or avoided?",
+      "What adverse effects would you monitor for, and how would you stop treatment?"
+    ],
+    "answer": [
+      {"h": "1. Timing and duration", "points": [
+        "In persistent ARDS (**LaSRS**) there was **no 60-day mortality benefit**, and **starting after day 14 increased mortality**, so the day-16 patient should not start steroids.",
+        "LaSRS also showed **more neuromyopathy and reintubation**.",
+        "**DEXA-ARDS**: early dexamethasone 20 mg then 10 mg gave an **NNT of 7 at 60 days**.",
+        "**Courses >7 days reduce death; courses <7 days don't**, and very high-dose short courses give no benefit: **start early and continue ≥7 days**."
+      ]},
+      {"h": "2. COVID-19", "points": [
+        "**RECOVERY**: dexamethasone **6 mg for 10 days if on oxygen**.",
+        "**CODEX**: more ventilator-free days.",
+        "**COVID STEROID 2**: 12 mg is probably better than 6 mg.",
+        "High doses were **harmful on simple oxygen** (RECOVERY), but a higher dose may help ventilated patients."
+      ]},
+      {"h": "3. Other causes", "points": [
+        "**Influenza**: no RCT and steroids **may increase viral shedding**, so avoid them.",
+        "**PJP**, in HIV and non-HIV patients: steroids reduce mortality.",
+        "**Organising pneumonia, vasculitis and myositis**: steroids are core therapy."
+      ]},
+      {"h": "4. Adverse effects and stopping", "points": [
+        "**Delirium, hyperglycaemia and neuromuscular weakness** can limit benefit.",
+        "GI bleeding was not significantly increased, and there is **no confirmed rise in superinfection**.",
+        "**Don't stop abruptly at extubation**, because of rebound inflammation."
+      ]}
+    ],
+    "followup": "How is the definition of ARDS being broadened, and what is the role of ongoing platform trials such as REMAP-CAP?"
+  }
+]

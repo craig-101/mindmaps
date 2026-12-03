@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 49-year-old man with heavy alcohol use and long-term furosemide is admitted to ICU with pneumonia. After adequate resuscitation his lactate remains 6.5 mmol/l with no obvious hypoperfusion, and he has a high cardiac output on echo. He is confused and ataxic, and parenteral glucose-rich nutrition is planned.",
+    "questions": [
+      "What deficiency should you suspect, and why is he at risk?",
+      "Explain the biochemistry linking it to his lactic acidosis.",
+      "What other clinical effects does it cause?",
+      "How would you diagnose and treat it?"
+    ],
+    "answer": [
+      {"h": "1. Thiamine deficiency", "points": [
+        "**Think thiamine in unexplained high lactate.**",
+        "Risk factors are **alcohol, diuretics and glucose-rich feeds**: he has all three.",
+        "Body stores are only **~30 mg, exhausted in 18 days**.",
+        "Deficiency is present in **~20% at ICU admission and up to 70%** in some groups."
+      ]},
+      {"h": "2. Biochemistry", "points": [
+        "Thiamine pyrophosphate (TPP) is the cofactor for **pyruvate dehydrogenase**, which converts pyruvate to acetyl CoA.",
+        "Without it pyruvate cannot enter aerobic metabolism, causing **lactic acidosis**.",
+        "It is also needed for **α-ketoglutarate dehydrogenase** and **transketolase** (which generates NADPH and ribose).",
+        "The **brain is especially vulnerable**."
+      ]},
+      {"h": "3. Clinical effects", "points": [
+        "**Wet beriberi**: high-output cardiac failure, consistent with his echo.",
+        "**Wernicke's encephalopathy**: eye signs, ataxia and confusion.",
+        "Neuropathy."
+      ]},
+      {"h": "4. Diagnosis and treatment", "points": [
+        "Measure **TPP in whole blood**.",
+        "Daily need is only 1.1–1.2 mg, but treatment doses are much higher: **refeeding 200–300 mg/day IV**; **Wernicke's 200–500 mg 8-hourly**.",
+        "**Give thiamine before glucose in alcohol misuse.**",
+        "In septic shock, thiamine **lowered lactate in those who were deficient**."
+      ]}
+    ],
+    "followup": "Why does thiamine reduce the risk of oxalate nephropathy when combined with high-dose vitamin C?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman has septic shock on high-dose noradrenaline. A colleague proposes starting the 'Marik cocktail' of vitamin C, thiamine and hydrocortisone, citing a before–after study. Her point-of-care glucose readings later become erratically high.",
+    "questions": [
+      "Why are critically ill patients deficient in vitamin C?",
+      "What are its relevant actions in septic shock?",
+      "What doses are used, and why must they be IV?",
+      "What is the evidence, and what adverse effects should you watch for?"
+    ],
+    "answer": [
+      {"h": "1. Deficiency", "points": [
+        "**Humans cannot synthesise vitamin C**; demand rises with **oxidative stress**, recycling falls and there is **renal loss**.",
+        "Normal plasma is **40–80 µmol/l**; **~70% of ICU patients are <23 µmol/l** and ~30% are <11 µmol/l (scurvy range).",
+        "In sepsis these figures are **88% and 38%**, with the lowest levels in multi-organ failure.",
+        "**Standard nutrition does not correct it**."
+      ]},
+      {"h": "2. Actions", "points": [
+        "**Primary antioxidant** that restores vitamin E and glutathione.",
+        "**Inhibits NF-κB**, reducing cytokine release.",
+        "**Cofactor for catecholamine and vasopressin synthesis**, which is directly relevant to vasopressor-dependent shock.",
+        "Protects the **endothelium and microcirculation**."
+      ]},
+      {"h": "3. Dosing", "points": [
+        "Nutrition provides only 100–200 mg/day; **repletion needs ≥2–3 g/day IV**.",
+        "**Oral uptake is saturable**, so IV dosing is needed.",
+        "**1.5 g 6-hourly** gives a peak of ~480 µmol/l.",
+        "The cocktail: **vitamin C 1.5 g 6-hourly IV, thiamine 200 mg 12-hourly IV, hydrocortisone 50 mg 6-hourly**."
+      ]},
+      {"h": "4. Evidence and harms", "points": [
+        "The before–after study reported **mortality falling from 40% to 8%**, but it **needs RCTs**: small studies are promising, not proof.",
+        "In septic shock, 50–200 mg/kg/day reduced SOFA scores; in trauma, mortality fell from 8.5% to 6.1%.",
+        "Doses **>50 g/day cause falsely high point-of-care glucose**, so **use laboratory glucose** during high-dose therapy: this explains her readings.",
+        "**Oxalate nephropathy** is rare and associated with prolonged use; pro-oxidant effects are mainly in vitro."
+      ]}
+    ],
+    "followup": "What benefit has been shown for high-dose vitamin C in burns?"
+  }
+]

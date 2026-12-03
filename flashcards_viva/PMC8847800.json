@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with alcohol-related cirrhosis and tense ascites is referred for repair of an incarcerated umbilical hernia. He is jaundiced and mildly encephalopathic. Bloods: INR 1.9, platelets 62 × 10⁹/l, fibrinogen 1.4 g/l, Na⁺ 128 mmol/l. A ROTEM is within normal limits.",
+    "questions": [
+      "How would you classify his liver disease and assess his perioperative risk?",
+      "What extrahepatic effects of liver disease would you look for?",
+      "Would you give FFP or platelets to correct his INR and platelet count before surgery?",
+      "What investigations and discussions are needed before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Classification and risk", "points": [
+        "He has **chronic liver disease** (>28 weeks) that is **decompensated**, shown by jaundice, ascites and encephalopathy.",
+        "Use **Child–Turcotte–Pugh (A/B/C)**, with mortality of about **10% for A, 20% for B and >50% for C**; **MELD** (UKELD adds sodium) is banded <10, 10–15 and >15; the Mayo Clinic calculator and VOCAL-Penn are alternatives.",
+        "**Emergency surgery carries 4–5× morbidity and mortality**; cardiothoracic, HPB and intra-abdominal surgery are highest risk, and **laparoscopy is preferred**.",
+        "Elective surgery should be **deferred in ALF or CTP C**, but this is an incarcerated hernia."
+      ]},
+      {"h": "2. Extrahepatic effects", "points": [
+        "**Cardiovascular**: a hyperdynamic circulation with **low SVR** and **cirrhotic cardiomyopathy**.",
+        "**Respiratory**: hepatopulmonary syndrome and portopulmonary hypertension.",
+        "**Renal and infection**: **hepatorenal syndrome** and **spontaneous bacterial peritonitis**.",
+        "Also encephalopathy, malnutrition and **hyponatraemia**, as his Na⁺ of 128 mmol/l shows."
+      ]},
+      {"h": "3. Blood products", "points": [
+        "Haemostasis is **rebalanced**: pro- and anticoagulant factors both fall and **raised vWF preserves platelet function**, so the **INR poorly reflects bleeding risk**.",
+        "**No routine prophylactic FFP**: use viscoelastic testing; **FFP cannot correct an INR <1.7** and **worsens portal pressure**. His ROTEM is normal, so **treat the ROTEM, not the INR**.",
+        "Targets: **fibrinogen >1.0 g/l** (his is 1.4) and **platelets >50 × 10⁹/l** (his are 62), so neither needs correcting; atypical antibodies are likely.",
+        "Bleeding is usually from **portal hypertension or fibrinolysis**, and **inappropriate blood products worsen outcomes**."
+      ]},
+      {"h": "4. Workup", "points": [
+        "Assess **severity, extrahepatic disease, decompensation and sepsis**.",
+        "**FBC, LFTs, U&E, coagulation with fibrinogen, ROTEM/TEG**, ABG and CXR.",
+        "**Echo ± CPET** where relevant.",
+        "**Discuss high-risk patients with a liver centre** early, as part of a multidisciplinary approach."
+      ]}
+    ],
+    "followup": "Why does a raised INR not protect this patient against venous thromboembolism?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same patient proceeds to surgery. Five litres of ascites are expected to be drained, and he has known oesophageal varices. You are asked about your intraoperative and postoperative management.",
+    "questions": [
+      "How would you monitor him and manage his fluids?",
+      "Which anaesthetic drugs would you choose and avoid?",
+      "How would you manage hypotension?",
+      "What analgesia would you provide, and is an epidural appropriate?",
+      "Where should he go postoperatively and what complications would you watch for?"
+    ],
+    "answer": [
+      {"h": "1. Monitoring and fluids", "points": [
+        "**Arterial line**; a CVC for major surgery or high risk scores.",
+        "**Avoid oesophageal Doppler and TOE** because of his varices.",
+        "**Crystalloid first**, and give **human albumin solution if >5 l of ascites is drained**.",
+        "**Avoid hypothermia, acidaemia and hypocalcaemia**, and avoid hypoglycaemia."
+      ]},
+      {"h": "2. Drugs", "points": [
+        "**Avoid benzodiazepines**, which precipitate encephalopathy.",
+        "**Reduced-dose propofol**; **atracurium or cisatracurium** for predictable offset, as rocuronium, vecuronium and suxamethonium are prolonged.",
+        "Maintenance with a **volatile (not halothane)** or **propofol TCI with remifentanil**.",
+        "Avoid nephrotoxic and hepatotoxic drugs, and give **prophylactic antibiotics**."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "Once adequately filled, use **vasopressors: metaraminol then noradrenaline**.",
+        "Add **terlipressin if SVR remains low**.",
+        "Maintaining perfusion matters because of his **high risk of AKI and hepatorenal syndrome**."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "**Fentanyl or alfentanil** are preferred; use morphine with caution.",
+        "**Paracetamol at reduced dose** (e.g. 1 g tds); **avoid NSAIDs**.",
+        "An epidural requires **INR <1.5, platelets >100 and a normal viscoelastic test**; with INR 1.9 and platelets 62 he does not meet these criteria."
+      ]},
+      {"h": "5. Postoperative", "points": [
+        "**HDU/ICU unless CTP A and minor surgery**, so he needs a higher level of care.",
+        "Watch for **infection, SBP, AKI and decompensation**, and refer urgently to a liver centre at the first sign of decompensation.",
+        "**Prothrombin time is the best marker of synthetic function**.",
+        "A **raised INR does not protect against VTE**, so thromboprophylaxis must still be considered."
+      ]}
+    ],
+    "followup": "How is acute liver failure classified, and how does acute-on-chronic liver failure differ?"
+  }
+]

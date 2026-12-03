@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old, 70 kg man with severe rheumatoid arthritis and an unstable atlanto-axial subluxation is listed for cervical spine fixation. He has limited mouth opening and expensive dental crowns, and the surgeons want a neurological assessment after intubation. He has no bleeding disorder.",
+    "questions": [
+      "What are the indications for awake intubation in this patient, and what are the contraindications in general?",
+      "Describe the nerve supply of the upper airway and how you would anaesthetise each area.",
+      "Which local anaesthetics would you use and what are the maximum doses for him?",
+      "What adjuncts and sedation would you use?"
+    ],
+    "answer": [
+      {"h": "1. Indications and contraindications", "points": [
+        "He has a **suspected difficult airway** and an **unstable C-spine**, where awake intubation involves **less movement**.",
+        "Further indications here are **protecting dental crowns** and allowing **neurological assessment after intubation**; others are a full stomach, frailty (CVS stability) and need for awake positioning.",
+        "Contraindications are **refusal, children, a bleeding disorder (for the nasal route)**, friable bleeding airway tumours and rare **LA allergy**.",
+        "Use in an **obstructed airway is debated**."
+      ]},
+      {"h": "2. Anatomy and blocks", "points": [
+        "**Nose**: trigeminal supply via the **sphenopalatine ganglion**, lying behind the middle turbinate; use **cocaine pledgets** and lidocaine buds along the floor.",
+        "**Pharynx and posterior third of tongue**: **glossopharyngeal nerve**; use **10% lidocaine spray**, counting sprays as overdose is easy.",
+        "**Larynx**: **superior laryngeal nerve above the cords** (block at the thyrohyoid membrane) and **recurrent laryngeal below**.",
+        "Below the cords: **cricothyroid puncture with 2–3 ml of 2% lidocaine**."
+      ]},
+      {"h": "3. Local anaesthetic doses", "points": [
+        "**Cocaine 4–10%, maximum 1.5 mg/kg**: 105 mg for 70 kg.",
+        "**Lidocaine maximum 3 mg/kg** (210 mg), or **7 mg/kg with adrenaline**, in this 2003 review; **DAS 2020 ATI guidance allows up to 9 mg/kg**.",
+        "Lidocaine 5% with phenylephrine is an alternative for the nose; **swallowed lidocaine undergoes first-pass metabolism**.",
+        "LA toxicity **peaks at 15–60 min**."
+      ]},
+      {"h": "4. Adjuncts and sedation", "points": [
+        "Use a **vasoconstrictor** for the nose: **xylometazoline**, or adrenaline at no more than **1:200 000**.",
+        "**Glycopyrrolate 4–8 µg/kg i.m. 1 h before** (280–560 µg for 70 kg) **dries secretions** and gives a better view.",
+        "Sedate with **midazolam or propofol TCI**, keeping **verbal contact**; good LA **reduces sedative needs**.",
+        "**Avoid sedation in an obstructed airway**, and balance good topical LA with careful sedation."
+      ]}
+    ],
+    "followup": "What are the complications of awake fibreoptic intubation and how do you minimise them?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to describe step by step how you would perform an awake fibreoptic nasal intubation using the 'Cardiff' technique in a cooperative adult with a predicted difficult airway.",
+    "questions": [
+      "How would you prepare the patient and equipment?",
+      "Describe the spray-as-you-go technique and how you pass the tube.",
+      "What complications might occur?",
+      "What advice would you give the patient afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Preparation", "points": [
+        "**Premedication with temazepam and glycopyrrolate**.",
+        "Full **monitoring, IV access and capnography**; check equipment and monitor beforehand.",
+        "Topicalise with **xylometazoline, 4% lidocaine and 10% lidocaine spray**.",
+        "Sedate with **midazolam in 1 mg increments**; use a set technique with an assistant, and **Yankauer suction is better than the scope channel** for secretions."
+      ]},
+      {"h": "2. Spray-as-you-go", "points": [
+        "Load a **size 6 reinforced tube onto the scope**, and pass an **epidural catheter via the working channel**.",
+        "Spray **2 ml of 2% lidocaine onto the cords**, then **below the cords**.",
+        "**Railroad the tube over the scope on a deep breath**.",
+        "**Confirm with ETCO₂** before inducing anaesthesia."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Over-sedation** leading to airway obstruction.",
+        "**LA toxicity**, peaking at **15–60 min**.",
+        "**Bleeding** and **laryngospasm**.",
+        "**Avoid repeated attempts** and call for help early."
+      ]},
+      {"h": "4. Aftercare", "points": [
+        "Keep the patient **nil by mouth until airway reflexes return**, because the topicalised larynx cannot protect against aspiration.",
+        "Explain the risks beforehand; **consent is nearly always given**."
+      ]}
+    ],
+    "followup": "How have more recent DAS guidelines changed sedation and technique choices compared with this approach?"
+  }
+]

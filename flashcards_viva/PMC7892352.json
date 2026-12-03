@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is listed for open abdominal aortic aneurysm repair. He has a rare red cell antibody and a preoperative Hb of 115 g/L. You plan to use intraoperative cell salvage.",
+    "questions": [
+      "Why is cell salvage indicated here?",
+      "Describe the process from collection to reinfusion.",
+      "What must never be aspirated into the salvage system?",
+      "Forty minutes after starting reinfusion through a leucocyte depletion filter his BP falls abruptly. How do you manage this?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "Expected blood loss **>500 ml or >10% of blood volume**.",
+        "**Low Hb, bleeding risk or rare antibodies**, making crossmatched blood hard to obtain.",
+        "Cell salvage is recommended for **all open aortic surgery**.",
+        "Benefits include avoiding donor blood risks (errors, alloimmunisation, TRIM) and better 2,3-DPG and red cell deformability."
+      ]},
+      {"h": "2. Process", "points": [
+        "Collect with **dedicated low-pressure suction (−100 to −150 mmHg)** from pools rather than shallow skimming, which damages cells.",
+        "Anticoagulate with **heparin (5000 U/L) or citrate**; wash swabs in heparinised IV saline.",
+        "Filter (150 µm), **centrifuge** at up to about 5600 rpm and **wash in IV saline**.",
+        "Return red cells at a **haematocrit of about 60% in saline**, within 6 h of first collection, labelled to the patient and **never under pressure** (air embolism)."
+      ]},
+      {"h": "3. Never aspirate", "points": [
+        "**Non-IV antibiotics, iodine and chlorhexidine**.",
+        "**Topical haemostats and fibrin glue**.",
+        "**Unset bone cement**.",
+        "Urine and heavy faecal contamination."
+      ]},
+      {"h": "4. Reinfusion hypotension", "points": [
+        "Reinfusion hypotension is linked to LDFs: **20 of 27 SHOT cases** involved one.",
+        "**Stop** the reinfusion, **exclude other causes**, **support** the circulation, then **restart slowly**.",
+        "LDFs are slow (40–100 ml/min) and limited to a maximum of 450 ml.",
+        "For aortic surgery without malignancy or contamination, a standard **200 µm giving set** is usually sufficient."
+      ]}
+    ],
+    "followup": "After a large volume of salvaged blood, what else will this patient need and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked about using cell salvage in a radical cystectomy for bladder cancer, in a caesarean section for placenta praevia in an RhD-negative woman, and in a patient with sickle cell disease.",
+    "questions": [
+      "Can cell salvage be used in cancer surgery?",
+      "What is the evidence and practice in obstetrics?",
+      "What about sepsis and haemoglobinopathies?",
+      "How does cell salvage practice differ in orthopaedic and cardiac surgery?"
+    ],
+    "answer": [
+      {"h": "1. Cancer", "points": [
+        "**Malignancy is not a contraindication**, but use a **leucocyte depletion filter**.",
+        "**NICE supports** its use in cystectomy and prostatectomy.",
+        "Plan it at the **WHO team brief**."
+      ]},
+      {"h": "2. Obstetrics", "points": [
+        "**SALVO** found no reduction in donor transfusions.",
+        "The AoA advises **collect-only** if the woman is anaemic or at high risk, processing only if needed.",
+        "LDF use is declining, and **no amniotic fluid embolism has been proven**.",
+        "For an **RhD-negative** woman, give **1500 IU anti-D within 72 h**."
+      ]},
+      {"h": "3. Sepsis and haemoglobinopathy", "points": [
+        "Sepsis is not an absolute contraindication: **limit pus aspiration** and use an **LDF plus antibiotics**.",
+        "**Haemoglobinopathy is a relative contraindication**, and its use remains controversial.",
+        "Avoid aspirating heavy faecal contamination."
+      ]},
+      {"h": "4. Orthopaedics and cardiac", "points": [
+        "Orthopaedics: **pause suction during cementing**.",
+        "Cardiac: up to **40% fewer transfusions**, but not used during cardiopulmonary bypass.",
+        "**Use tranexamic acid whenever cell salvage is used**.",
+        "Cell salvage provides **no platelets or clotting factors**, so replace them and calcium after large volumes."
+      ]}
+    ],
+    "followup": "What are the practical drawbacks of running a cell salvage service?"
+  }
+]

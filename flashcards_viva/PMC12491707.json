@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 61-year-old male smoker with diabetes has been ventilated for 7 days after polytrauma and received antibiotics on admission. He develops fever of 38.6°C, purulent tracheal secretions, a rising WCC, falling P/F ratio and a new right lower lobe infiltrate.",
+    "questions": [
+      "Does he have ventilator-associated pneumonia (VAP)? How is it defined, and what else could it be?",
+      "How would you obtain microbiological samples?",
+      "What empirical antibiotics would you choose?",
+      "How would you give them, and for how long?"
+    ],
+    "answer": [
+      {"h": "1. Definition and mimics", "points": [
+        "VAP is **pneumonia ≥48 hours after starting invasive ventilation**; he meets the ATS/IDSA picture of a **new infiltrate plus fever, purulent sputum, leucocytosis and worsening oxygenation**.",
+        "Definitions vary: **CPIS >6 suggests VAP but accuracy is poor**; HELICS uses radiological, systemic and respiratory criteria; CDC ventilator-associated events are sensitive but not specific.",
+        "**Exclude atelectasis, fluid overload and mucus plugging** before diagnosing VAP.",
+        "His risk factors include **male sex, smoking, diabetes, trauma, prior antibiotics and prolonged ventilation**."
+      ]},
+      {"h": "2. Sampling", "points": [
+        "**Tracheal aspirate** is cheap but **picks up colonisation**.",
+        "**BAL with quantitative culture** may reduce antibiotic use but is invasive.",
+        "There is **no outcome difference between invasive and non-invasive sampling**.",
+        "**Multiplex PCR** has only 50–60% concordance; HME-filter VOC analysis is a research tool."
+      ]},
+      {"h": "3. Empirical choice", "points": [
+        "This is **late-onset VAP (>5 days) with prior antibiotics**, so MDR risk is raised: use **piperacillin–tazobactam, cefepime or meropenem**.",
+        "Likely organisms: **Pseudomonas, Klebsiella, E. coli, Acinetobacter and S. aureus**; about **⅓ of Pseudomonas are MDR**.",
+        "**Add vancomycin or linezolid if MRSA risk**.",
+        "**Cefepime causes more delirium**, so prefer pip–taz if otherwise equal; use the **local antibiogram** and **narrow to cultures quickly**."
+      ]},
+      {"h": "4. Infusion and duration", "points": [
+        "Give **β-lactams by continuous infusion in sepsis** (BLING-III and meta-analysis).",
+        "Guidelines suggest **7–8 days**, but **3–5 days may suffice** (REGARD-VAP); **stop at 5–7 days if responding**.",
+        "Treat **longer for abscess, cavitation, empyema or structural lung disease**.",
+        "Continue **lung-protective ventilation** because of ARDS risk; there is **no evidence for corticosteroids** in VAP."
+      ]}
+    ],
+    "followup": "What would you choose for early-onset VAP in a patient with no MDR risk factors?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your ICU's VAP rate has risen and the unit is reviewing its ventilator care bundle. The examiner asks you to discuss the burden of VAP and the evidence for preventive measures.",
+    "questions": [
+      "How common is VAP and what is its impact?",
+      "How does VAP develop?",
+      "What is the evidence for established prevention measures?",
+      "Which newer prevention strategies look promising?"
+    ],
+    "answer": [
+      {"h": "1. Burden", "points": [
+        "Prevalence is **15–20%**, or **13.6 per 1000 ventilator days**.",
+        "Reported rates are **higher in Europe than the Americas**, largely because **definitions and diagnostic methods differ**.",
+        "VAP adds **up to 6 ventilator days and 10 ICU days**, with an **attributable mortality ≤13%**."
+      ]},
+      {"h": "2. Pathogenesis", "points": [
+        "The **tracheal tube and sedation blunt cough and mucociliary clearance**.",
+        "Critical illness causes **immune impairment**.",
+        "Disease is a **spectrum from colonisation to tracheobronchitis to pneumonia**."
+      ]},
+      {"h": "3. Established measures", "points": [
+        "**Ventilator bundles are supported only by before–after observational data**.",
+        "**PPIs probably don't increase VAP** (PEPTIC and placebo-controlled trials).",
+        "**Routine gastric residual volume monitoring is not needed**.",
+        "Most measures have **no proven mortality benefit**."
+      ]},
+      {"h": "4. Promising strategies", "points": [
+        "**Selective digestive decontamination**: a Bayesian meta-analysis suggests a **probable reduction in mortality and VAP**, with **most benefit in acute brain injury** (SuDDICU reanalysis).",
+        "**Inhaled amikacin for 3 days** reduced VAP (AMIKINHAL).",
+        "A **single dose of ceftriaxone in brain injury** reduced early VAP (PROPHY-VAP).",
+        "International guidelines (IDSA/ATS vs ERS/ESICM) **differ on sampling and combination therapy**."
+      ]}
+    ],
+    "followup": "Why should atelectasis and fluid overload be excluded before diagnosing VAP, and which sampling method would you choose?"
+  }
+]

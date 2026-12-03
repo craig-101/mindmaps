@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man with COPD is admitted to the ward with an infective exacerbation. He is alert but breathing rapidly and shallowly at 32 breaths/min. Arterial gas on controlled oxygen: pH 7.30, PaCO₂ 8.9 kPa, PaO₂ 7.8 kPa, HCO₃⁻ 32 mmol/l.",
+    "questions": [
+      "Explain why he is hypercapnic and how non-invasive ventilation (NIV) helps.",
+      "What is the evidence for NIV in this situation, and is he a good candidate?",
+      "How would you set up NIV for him?",
+      "What must you decide before starting, and how will you know it is failing?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Airflow obstruction causes **dynamic hyperinflation with intrinsic PEEP**, which the patient must overcome before each breath can begin.",
+        "The result is a **rapid shallow breathing pattern**, so alveolar ventilation falls and CO₂ rises.",
+        "**External PEEP offsets intrinsic PEEP**, reducing the inspiratory work needed to trigger each breath.",
+        "**Pressure support** increases tidal volume, which improves alveolar ventilation and lowers CO₂."
+      ]},
+      {"h": "2. Evidence and selection", "points": [
+        "In COPD exacerbations NIV reduces **intubation by 50–80%** and **mortality by up to 60%**.",
+        "Benefit is greatest when used **early, at pH 7.25–7.35**: his pH of 7.30 sits squarely in this window.",
+        "It is **usable on the ward as standard care**, so it need not wait for an ICU bed.",
+        "He is alert and cooperative, so he has none of the contraindications related to low GCS or inability to protect the airway."
+      ]},
+      {"h": "3. Equipment", "points": [
+        "Use a **full-face mask**: it is the best interface for acute failure because a nasal mask needs a closed mouth, which a breathless patient cannot maintain.",
+        "A **BiPAP mode (PEEP plus pressure support)** delivers both components of the mechanism above.",
+        "Avoid volume modes: they **cannot compensate for leaks**, which are inevitable with a mask.",
+        "Portable venturi-driven ventilators deliver only a lower FiO₂; ICU ventilators give high FiO₂ and alarms.",
+        "Protect the **nasal bridge with hydrocolloid** to reduce pressure ulceration."
+      ]},
+      {"h": "4. Ceiling of care and failure", "points": [
+        "**Decide the ceiling of treatment before starting**, so that everyone knows whether failure leads to intubation or to palliation.",
+        "**Reassess blood gases at 1 hour**: intubation is indicated if **1 major or 2 minor failure factors** are present at that point.",
+        "**Don't delay intubation when NIV is failing.**",
+        "Watch for complications: leaks, nasal ulcers, eye irritation, and **aerophagia (25%)**, which is managed by passing an NG tube; aspiration and pneumothorax are rare."
+      ]}
+    ],
+    "followup": "Which patients would you consider absolute contraindications to NIV, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman is brought to the emergency department acutely breathless with pink frothy sputum and bilateral crackles. She is alert, SpO₂ 86% on 15 l/min via reservoir mask, BP 165/95 mmHg. Arterial gas: pH 7.33, PaCO₂ 5.6 kPa.",
+    "questions": [
+      "What form of non-invasive support would you choose, and at what pressure?",
+      "What benefits would you expect, and why might you avoid BiPAP?",
+      "What are the general advantages of avoiding tracheal intubation?",
+      "Which features would make you abandon NIV in favour of intubation?"
+    ],
+    "answer": [
+      {"h": "1. Mode of choice", "points": [
+        "**CPAP at 10–12.5 cmH₂O** is the mode of choice in acute cardiogenic pulmonary oedema.",
+        "Deliver it through a **full-face mask**, which is best for acute respiratory failure.",
+        "She is alert and cooperative, which is needed for NIV to succeed."
+      ]},
+      {"h": "2. Expected benefit and BiPAP", "points": [
+        "CPAP leads to **fewer intubations and a shorter ICU stay** in pulmonary oedema.",
+        "A BiPAP trial reported **more myocardial infarctions**, although this finding has since been questioned.",
+        "BiPAP is therefore reserved for when **blood gases need rapid correction**, for example rising CO₂; her PaCO₂ is normal."
+      ]},
+      {"h": "3. Why avoid the tube", "points": [
+        "Intubation itself carries **trauma, arrhythmias and hypotension**.",
+        "A tracheal tube causes **VAP because secretions leak past the cuff**; NIV reduces VAP and sinusitis.",
+        "IPPV needs sedation, which **delays weaning**; NIV needs little sedation.",
+        "With NIV patients **can talk, eat and drink in breaks**, but the side-effects of PEEP still occur."
+      ]},
+      {"h": "4. When to intubate", "points": [
+        "**Absolute contraindications**: cardiac arrest, shock or arrhythmia (relevant if she develops cardiogenic shock).",
+        "**Low GCS, bulbar palsy or inability to protect the airway**, or an uncooperative patient.",
+        "Reassess gases at 1 hour; **1 major or 2 minor failure factors** mean intubation, which should not be delayed."
+      ]}
+    ],
+    "followup": "What are the relative contraindications to NIV and why do they matter?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 52-year-old renal transplant recipient on immunosuppression is referred to ICU with an opportunistic chest infection and hypoxaemic respiratory failure. He is alert and cooperative. Separately, a COPD patient on your unit has been intubated for 4 days and is now improving.",
+    "questions": [
+      "What is the first-line respiratory support for the transplant patient, and why?",
+      "How effective is NIV in hypoxaemic respiratory failure generally?",
+      "How might NIV help the intubated COPD patient?",
+      "Which patients with hypoxaemic failure do best on NIV?"
+    ],
+    "answer": [
+      {"h": "1. Immunosuppressed patient", "points": [
+        "NIV is the **initial treatment of choice** for immunosuppressed patients with opportunistic chest infection.",
+        "The reason is the very poor outcome with intubation: **IPPV mortality exceeds 90%** in this group.",
+        "In a transplant RCT, NIV **reduced intubation by 60%**, and VAP is reduced by **up to 75%**."
+      ]},
+      {"h": "2. Hypoxaemic failure", "points": [
+        "NIV is **as effective as IPPV for gas exchange** in hypoxaemic failure.",
+        "However **30–40% still need intubation**, so close reassessment is essential.",
+        "It is associated with **fewer septic complications** than conventional ventilation, reflecting avoidance of the tube."
+      ]},
+      {"h": "3. Weaning", "points": [
+        "Patients can be **extubated early onto NIV**, shortening invasive ventilation.",
+        "In a COPD RCT, **60-day mortality was 8% vs 28%**, and there was **no VAP versus 28%** with conventional weaning.",
+        "This approach **avoids reintubation in up to 65%**."
+      ]},
+      {"h": "4. Best candidates", "points": [
+        "Hypoxaemic failure responds best when there is **coexisting hypercapnia or chest trauma**.",
+        "The patient must be cooperative and able to protect the airway, without shock, arrhythmia or arrest."
+      ]}
+    ],
+    "followup": "What is aerophagia during NIV, how common is it and how do you manage it?"
+  }
+]

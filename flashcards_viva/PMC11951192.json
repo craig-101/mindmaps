@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old man is listed for microlaryngoscopy and laser excision of a vocal cord lesion. The surgeon wants a tubeless field. His airway is otherwise normal and there is no airway obstruction. You plan high-frequency jet ventilation via a subglottic catheter.",
+    "questions": [
+      "What are the key variables in jet ventilation, and how does HFJV differ from LFJV?",
+      "What are the routes of delivery and their pros and cons?",
+      "What settings would you start with, and how would you improve oxygenation and CO₂ clearance?",
+      "Describe your anaesthetic technique."
+    ],
+    "answer": [
+      {"h": "1. Variables and modes", "points": [
+        "The four variables are **frequency, driving pressure, inspiratory time and jet gas composition**; the lungs are not exposed to the driving pressure because the system is **open**.",
+        "**Alveolar FiO₂ is lower than the jet FiO₂** because of **Venturi entrainment** of air.",
+        "**LFJV** is <1 Hz (60/min) with **tidal volume > dead space**, gas exchange mainly by **bulk flow**.",
+        "**HFJV** uses supraphysiological rates with **tidal volume < dead space**, relying on Taylor dispersion, pendelluft, cardiogenic mixing and diffusion; it gives **less movement**, suiting precision and laser surgery."
+      ]},
+      {"h": "2. Routes", "points": [
+        "**Supraglottic** via the laryngoscope: no tube in the airway, but Venturi entrainment, higher pressures and **gas trapping risk**.",
+        "**Subglottic** catheter (Hunsaker, LaserJet): **predictable FiO₂ and monitoring**, but **barotrauma if outflow is obstructed**.",
+        "**Transtracheal** cricothyroid cannula: out of the surgical field, but risks **kinking and bleeding**.",
+        "**Ventrain** provides **active expiration** via a narrow cannula."
+      ]},
+      {"h": "3. Settings and adjustment", "points": [
+        "Start HFJV at **1 bar, 120/min, 40% inspiratory time, FjetO₂ 1.0**; set a **pause pressure limit of 20–30 mbar**, which stops jetting if pressure builds.",
+        "**Oxygenation**: align the jet with the airway, increase FiO₂, driving pressure, frequency or inspiratory time.",
+        "**CO₂ elimination**: align the jet, increase driving pressure, and in HFJV **reduce frequency and inspiratory time**.",
+        "**ETCO₂ is unreliable**: use low-frequency breaths, transcutaneous CO₂ or blood gases."
+      ]},
+      {"h": "4. Technique", "points": [
+        "**TIVA** (propofol and remifentanil) with **depth monitoring**.",
+        "**Neuromuscular block** with rocuronium, reversed with sugammadex.",
+        "**Oxygenate via mask, SAD or HFNO** before and after jetting.",
+        "**Always plan for failure**; if the team is unfamiliar with jet ventilation, favour conventional ventilation."
+      ]}
+    ],
+    "followup": "What is superimposed high-frequency jet ventilation and what advantage does it offer the surgeon?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During supraglottic jet ventilation for a laryngeal procedure, the surgeon repositions the laryngoscope. The patient's chest becomes hyperexpanded, SpO₂ falls, BP drops and you notice crepitus in the neck.",
+    "questions": [
+      "What has happened and why?",
+      "What are the other complications of jet ventilation?",
+      "What are the relative contraindications?",
+      "Outside laryngeal surgery, what are the indications for jet ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Barotrauma", "points": [
+        "This is **barotrauma** with **surgical emphysema**, possibly pneumothorax or pneumomediastinum.",
+        "The **main cause is unrecognised outflow obstruction**: gas is jetted in but cannot escape, so pressure builds.",
+        "Jetting must not continue against an obstructed outflow: **ensure upper airway patency**, especially with subglottic or transtracheal jets; automated systems add **pressure-monitoring cut-outs** to prevent this.",
+        "Barotrauma is **uncommon but severe**."
+      ]},
+      {"h": "2. Other complications", "points": [
+        "**Haemodynamic instability** and **arrhythmias from CO₂ retention**.",
+        "**Gastric rupture**, airway soiling and **airway fire**.",
+        "**Necrotising tracheobronchitis** from dry gas."
+      ]},
+      {"h": "3. Relative contraindications", "points": [
+        "**Airway obstruction**: there is no route for expiration.",
+        "**Airway trauma**: gas can track into the tissues.",
+        "**Foreign body**: it may be pushed distally."
+      ]},
+      {"h": "4. Other indications", "points": [
+        "**Thoracic**: HFJV to the non-dependent lung, and bronchopleural fistula.",
+        "**Difficult airway**: pre-emptive transtracheal cannula or **CICO rescue**; consider awake intubation if the airway is difficult.",
+        "**Motionless field**: liver/cardiac ablation, navigational bronchoscopy and ESWL.",
+        "**ICU**: to achieve low airway pressures or manage an airway leak."
+      ]}
+    ],
+    "followup": "How would you perform low-frequency manual jet ventilation, and why must you wait between jets?"
+  }
+]

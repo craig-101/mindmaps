@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old 80 kg man is admitted to ICU with Guillain–Barré syndrome, 10 days after symptom onset. His forced vital capacity is falling and he has been intubated. The neurologists recommend intravenous immunoglobulin.",
+    "questions": [
+      "What dose and regimen would you give, and how would you administer it?",
+      "How might IVIg work?",
+      "How is IVIg produced and regulated in the UK?",
+      "What adverse effects would you monitor for, and how would you reduce them?"
+    ],
+    "answer": [
+      {"h": "1. Regimen", "points": [
+        "GBS: **2 g/kg over 5 days**, given **within 4 weeks** of onset; for 80 kg this is a total of 160 g.",
+        "It is **as effective as plasma exchange**; **don't combine them**, and **don't repeat the dose**.",
+        "Start the infusion at **0.3 ml/kg/h**, increasing by **0.6 ml/kg/h every 30 min** to a maximum of **4.8 ml/kg/h**.",
+        "**Give IVIg early** in GBS."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "The **Fab portion neutralises autoantibodies and cytokines**.",
+        "It **saturates Fcγ receptors and FcRn**, so the patient's own pathogenic IgG has a **shorter half-life**.",
+        "It **upregulates the inhibitory FcγRIIb receptor** and **inhibits complement for 2–4 weeks**.",
+        "It **induces B-cell apoptosis**; overall the mechanism is complex and still being researched."
+      ]},
+      {"h": "3. Production and regulation", "points": [
+        "Made from **pooled plasma of 1,000–15,000 donors**, screened for HIV, HBV and HCV, with viral inactivation; half-life 2–3 weeks.",
+        "**No UK plasma is used** because of prion risk.",
+        "A 2 g/kg course costs about **£10,000**.",
+        "The **UK Commissioning Criteria Policy (2021)** lists indications; unlisted uses need a request to the regional panel (**SRIAP**)."
+      ]},
+      {"h": "4. Adverse effects", "points": [
+        "Adverse effects occur in **5–80%**; **headache and flu-like symptoms in up to 80%**, managed by **slowing the rate**.",
+        "**Arterial and venous thrombosis** from increased viscosity: **check VTE risk factors** before high doses.",
+        "**Aseptic meningitis**, especially with high doses and a history of migraine.",
+        "**AKI at days 5–10**: hydrate and avoid nephrotoxins. Others include TRALI, PRES, hypotension and urticaria."
+      ]}
+    ],
+    "followup": "Which immunoglobulin class makes up most of IVIg, and what are the functions of the Fab and Fc regions?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 32-year-old woman is admitted to ICU with streptococcal toxic shock from a group A streptococcal soft tissue infection. She remains on high-dose noradrenaline despite appropriate antibiotics including clindamycin. The registrar asks whether IVIg is indicated, and also about its use in other ICU conditions.",
+    "questions": [
+      "Is IVIg indicated in her case, and at what dose?",
+      "In which other infections is it used or not used?",
+      "What haematological indications might you meet in ICU?",
+      "What are the neurological indications other than GBS?"
+    ],
+    "answer": [
+      {"h": "1. Streptococcal toxic shock", "points": [
+        "IVIg is indicated for **strep toxic shock failing antibiotics plus clindamycin or linezolid**, as here.",
+        "Group A strep: **1 g/kg, which may be repeated at 24 h** (UK).",
+        "**Prescribe in line with national and local guidelines**, as evidence is limited."
+      ]},
+      {"h": "2. Other infections", "points": [
+        "**Severe or recurrent C. difficile**: 0.4 g/kg.",
+        "**Not for septic shock of unknown cause.**",
+        "**No longer listed for necrotising fasciitis.**"
+      ]},
+      {"h": "3. Haematology and other", "points": [
+        "**VITT**: 1 g/kg early with a **non-heparin anticoagulant**.",
+        "**Post-transfusion purpura**: 2 g/kg over 2–5 days.",
+        "**HLH**: 2 g/kg with steroids and anakinra.",
+        "**CAR-T hypogammaglobulinaemia**: 0.4–0.6 g/kg monthly; **SJS/TEN** is considered case by case."
+      ]},
+      {"h": "4. Neurological", "points": [
+        "**Myasthenic crisis**: 2 g/kg over 2 days.",
+        "**CIDP**: 4 g/kg induction over two sessions.",
+        "**ADEM**: steroids first, then IVIg 0.4 g/kg for 5 days.",
+        "Many target conditions are rare, so **high-quality evidence is limited**."
+      ]}
+    ],
+    "followup": "What serious adverse effects of IVIg would concern you in this patient, and when does IVIg-related AKI typically appear?"
+  }
+]

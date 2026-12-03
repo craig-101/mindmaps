@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old woman on the ICU with diabetes, heart failure and chronic kidney disease (eGFR 26 ml/min/1.73 m²) needs a contrast CT abdomen for suspected intra-abdominal sepsis. She is on ramipril, furosemide and metformin, and her MAP is 58 mmHg on a low dose of noradrenaline. The radiologist asks whether the scan is safe.",
+    "questions": [
+      "What is the difference between contrast-associated and contrast-induced AKI, and how is AKI defined?",
+      "How might contrast injure the kidney?",
+      "What are her risk factors, and how large is the risk from intravenous contrast?",
+      "Would you proceed with the scan, and how would you reduce her risk?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**CA-AKI** is AKI after contrast from any cause; **CI-AKI** is AKI causally linked to the contrast.",
+        "Early studies **lacked controls** (only 13 of 1489), and many 'CI-AKI' patients had shock or were ventilated, so the **cause is likely multifactorial**.",
+        "KDIGO AKI: creatinine rise **≥26.5 µmol/L within 48 h**, or **≥1.5× baseline within 1 week**, or urine output **<0.5 ml/kg/h for >6 h**.",
+        "CA-AKI usually occurs within 48 h and **recovers by about 5 days**."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "**Direct tubular toxicity** and increased blood viscosity.",
+        "**Vasoactive changes reduce medullary O₂ delivery.**",
+        "Contrast **raises blood osmolality**; high-osmolar agents (~4× plasma) carried a **3.3× AKI risk** and have been abandoned.",
+        "Shock, dehydration and nephrotoxins add to the injury."
+      ]},
+      {"h": "3. Her risk", "points": [
+        "**CKD is the biggest risk factor**: with **eGFR <30 the risk is about 30%**.",
+        "She also has **age >75, diabetes and heart failure**, and is hypotensive and septic.",
+        "Recent data are reassuring for **IV contrast at CT**: a meta-analysis found AKI in **6.4% with contrast vs 6.5% without**.",
+        "However, **even small creatinine rises are still linked to mortality**."
+      ]},
+      {"h": "4. Decision and prevention", "points": [
+        "**Never delay time-critical contrast imaging**, and don't wait for U&Es; if the scan answers an urgent sepsis question, proceed. ACR advice is to **discuss if eGFR <30** or recent AKI, and to **consider alternative imaging** in high-risk patients.",
+        "**Correct hypotension before contrast** where possible, and give **IV fluid** (saline or bicarbonate, which are equivalent in PRESERVE): the only intervention with definite benefit.",
+        "**Use the smallest contrast volume** that answers the question, with low- or iso-osmolar agent.",
+        "**Consider pausing ACEi and diuretic (eGFR <40)**, stop nephrotoxins, and **pause metformin after contrast**; remember to restart them.",
+        "**Check creatinine by day 3.**"
+      ]}
+    ],
+    "followup": "What did the CARE trial show when comparing low-osmolar with iso-osmolar contrast?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man with CKD is listed for elective coronary angiography and PCI. He has a history of congestive cardiac failure, and the cardiologist anticipates needing around 300 ml of contrast. He has had a contrast CT 2 days ago.",
+    "questions": [
+      "Why is this procedure higher risk than an IV contrast CT?",
+      "How would you quantify his risk?",
+      "What fluid strategy would you use, and what is the evidence?",
+      "Which other interventions would you use or avoid?"
+    ],
+    "answer": [
+      {"h": "1. Procedural risk factors", "points": [
+        "**Intra-arterial first-pass** delivery exposes the kidney to a high contrast concentration.",
+        "Volumes **>350 ml** and **repeat contrast within 72 h** add risk; his CT 2 days ago is within that window.",
+        "**CKD, heart failure, hypovolaemia and nephrotoxins** are further risk factors.",
+        "Elective high-risk cases should be **discussed at an MDT**."
+      ]},
+      {"h": "2. Risk tools", "points": [
+        "The **Mehran score** is used for PCI.",
+        "**Hypotension, IABP and congestive cardiac failure score 5 each**.",
+        "Contrast scores **1 point per 100 ml**, so 300 ml adds 3 points.",
+        "A score **>16 predicts 57% AKI and 12.6% RRT**."
+      ]},
+      {"h": "3. Fluids", "points": [
+        "Volume expansion is the **only intervention with definite benefit**; oral fluid is fine for low risk, **IV saline or bicarbonate for high risk**.",
+        "Start **about 1 h before and continue 3–12 h after**.",
+        "**POSEIDON**: fluids guided by LVEDP were better, which suits his heart failure.",
+        "**AMACING** found no benefit, but it **excluded eGFR <30**, so it does not apply to the highest-risk patients."
+      ]},
+      {"h": "4. Other interventions", "points": [
+        "**Forced diuresis worsens AKI.**",
+        "**N-acetylcysteine shows no benefit** and is not recommended by NICE.",
+        "**Prophylactic dialysis is not recommended.**",
+        "Stop NSAIDs and nephrotoxins, consider pausing ACEi/ARB and diuretics if eGFR <40, and **minimise contrast dose**."
+      ]}
+    ],
+    "followup": "What is the AKI risk after EVAR, and why is it described as multifactorial?"
+  }
+]

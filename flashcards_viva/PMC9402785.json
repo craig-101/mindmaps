@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old 75 kg man with refractory diffuse large B-cell lymphoma received axicabtagene ciloleucel (a CD19 CAR T-cell product) 5 days ago. He now has a temperature of 39.6°C, BP 82/44 mmHg despite fluids, and needs a noradrenaline infusion; his SpO₂ is 95% on 4 L/min oxygen. CRP and IL-6 are markedly raised.",
+    "questions": [
+      "What is CAR T-cell therapy, and why is it used?",
+      "What is the likely diagnosis, and how would you grade it?",
+      "How would you treat him?",
+      "What is the role of critical care for these patients?"
+    ],
+    "answer": [
+      {"h": "1. CAR T-cell therapy", "points": [
+        "The patient's own T cells are **engineered with an anti-tumour chimeric antigen receptor**; a **co-stimulatory domain drives in vivo expansion**. Licensed products target **CD19**.",
+        "In DLBCL, **response rates are 52–72%** with **18-month overall survival 52%**, compared with a **median survival of 6.3 months** without CAR-T.",
+        "Cells are manufactured over **25–30 days after apheresis**, and 22% deteriorate before infusion.",
+        "Patients are inpatients for **10–14 days** after infusion and must stay **within 1 h of the centre until day 28**."
+      ]},
+      {"h": "2. Cytokine release syndrome", "points": [
+        "This is **CRS**, which affects **up to 90% within 14 days**: fever, raised CRP, **IL-6, IL-10 and TNF-α**, hypotension and hypoxia.",
+        "Grading: 1 = fever only; 2 = hypotension without a vasopressor or O₂ <6 l/min; **3 = one vasopressor or O₂ >6 l/min**; 4 = two vasopressors or CPAP/BiPAP/ventilation.",
+        "He needs one vasopressor, so this is **grade 3 CRS**.",
+        "**Always cover for sepsis too**, as neutropenic sepsis is another toxicity."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "Take **cultures, start antibiotics**, and give fluids and antipyretics.",
+        "**Tocilizumab 8 mg/kg (max 800 mg)**, up to 4 doses: for 75 kg that is **600 mg**.",
+        "Because this is grade 3, add **dexamethasone 10–20 mg 6-hourly**; **siltuximab 11 mg/kg** if needed.",
+        "**Involve the CAR-T centre early.**"
+      ]},
+      {"h": "4. Critical care", "points": [
+        "**30% of patients with CRS need critical care**, 17% vasopressors and 7% intubation.",
+        "Demand for ICU beds is rising, but admission is often for **monitoring rather than intervention**.",
+        "The course is **predictable and salvageable**, and **treatment mortality is <5%**, so **full support is appropriate**.",
+        "**Joint haematology–ICU pathways** help."
+      ]}
+    ],
+    "followup": "Two days later he becomes drowsy with expressive aphasia. What is happening, and how does your treatment change?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old woman presents to a district general hospital 35 days after CAR T-cell therapy for lymphoma. Her husband says her handwriting has become illegible and she is struggling to find words. She has a tremor, is drowsy and inattentive, but has no fever.",
+    "questions": [
+      "What is the likely diagnosis, and why might it be missed?",
+      "How would you recognise and monitor it?",
+      "How would you treat it, including if she deteriorates?",
+      "What other toxicities of CAR-T therapy should you consider?"
+    ],
+    "answer": [
+      {"h": "1. ICANS", "points": [
+        "This is likely **immune effector cell-associated neurotoxicity syndrome (ICANS)**, occurring in **30–60%**.",
+        "It **can appear >30 days after infusion**, so may **present to non-specialist hospitals**, as here.",
+        "It can coexist with CRS, but can occur without fever.",
+        "It **can progress to cerebral oedema and death**, so ask about recent CAR-T in any confused haematology patient."
+      ]},
+      {"h": "2. Recognition and monitoring", "points": [
+        "Features: **tremor, inattention, apraxia and lethargy**.",
+        "**Handwriting deterioration is an early sign.**",
+        "**Expressive aphasia is characteristic.**",
+        "Monitor with the **ICE score (out of 10), 8-hourly for 28 days**, for serial assessment."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**Steroids are the mainstay** and first-line.",
+        "**Tocilizumab only if CRS coexists.**",
+        "Treat seizures with **clonazepam or levetiracetam**.",
+        "For **papilloedema give acetazolamide**; for **cerebral oedema give hyperosmolar therapy**. Involve the CAR-T centre early."
+      ]},
+      {"h": "4. Other toxicities", "points": [
+        "**Neutropenic sepsis**, so always cover for infection.",
+        "**Tumour lysis syndrome.**",
+        "**Prolonged cytopenias.**",
+        "**B-cell aplasia and hypogammaglobulinaemia**; toxicities are usually reversible."
+      ]}
+    ],
+    "followup": "Her family ask whether intensive care is appropriate given her cancer. How would you respond?"
+  }
+]

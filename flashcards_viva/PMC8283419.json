@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 57-year-old man is ventilated on ICU 4 days after a hypoxic brain injury following cardiac arrest. He does not meet brainstem death criteria, and his family agree that life-sustaining treatment should be withdrawn. He is on the organ donor register, and the specialist nurse for organ donation asks whether you will give heparin, insert femoral lines and delay withdrawal until tomorrow to allow controlled donation after circulatory death (DCD).",
+    "questions": [
+      "What is the dead donor rule, and how does controlled DCD sit with it?",
+      "How will death be confirmed, and what does 'permanent' mean here?",
+      "Does his registration oblige you to carry out these pre-death interventions?",
+      "How would you decide which interventions are acceptable?"
+    ],
+    "answer": [
+      {"h": "1. Dead donor rule", "points": [
+        "The **standard formulation**: the donor must be **dead before organs are removed**.",
+        "The **narrow version** forbids killing patients for donation; the **broad version** forbids any donation procedure while alive.",
+        "**Controlled DCD cannot meet the broad version**, because some steps occur before death.",
+        "**Pre-death heparin or phentolamine may hasten death**, which is why they need careful justification."
+      ]},
+      {"h": "2. Confirming circulatory death", "points": [
+        "Death is confirmed after **5 minutes' observation**, a practice dating back to Bouchut in 1846.",
+        "**'Permanent' means circulation will not resume**, whereas **'irreversible' means it cannot**.",
+        "The UK uses **the same criteria whether or not donation follows**.",
+        "Death must be declared by a **doctor other than the recipient's**."
+      ]},
+      {"h": "3. What consent means", "points": [
+        "**Consent permits donation but does not mandate it**: 'yes to donation, but not at all costs'.",
+        "**Registering consent is not consent to pre-death steps**.",
+        "In the UK, **Mental Capacity Act best interests** guide actions before death in DCD; in controlled DCD the consenting donor rule governs care before death.",
+        "Donation can still be **against his best interests** if the harms are too great."
+      ]},
+      {"h": "4. Weighing interventions", "points": [
+        "Best interests **include altruism and concern for others**, which do not cease at death.",
+        "**Low-risk**: bloods, delaying withdrawal, ventilator changes, fluids. **Intermediate**: lines, heparin, CT, reintubation, ECMO cannulae. **High**: CPR, elective ventilation, MRI, complex biopsy.",
+        "The **stronger the evidence of his wish, the more weight** is given to interventions; balance harm against the strength of the wish.",
+        "Always **explore the family's view of his most recent wishes**."
+      ]}
+    ],
+    "followup": "What is normothermic regional perfusion, and why must the cerebral circulation be excluded?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 34-year-old woman is confirmed dead by neurological criteria after a subarachnoid haemorrhage in England. She was not on the organ donor register and had never discussed her wishes. Her husband asks why she counts as dead when her heart is still beating, and whether the law means her organs will be taken without asking him.",
+    "questions": [
+      "How is death defined by neurological criteria in the UK, and how does this differ elsewhere?",
+      "What consent systems exist, and which applies in the UK?",
+      "What are the problems with opt-in systems?",
+      "What are the criticisms and misunderstandings of opt-out systems?"
+    ],
+    "answer": [
+      {"h": "1. Death by neurological criteria", "points": [
+        "In the UK death is the **irreversible loss of consciousness and of the capacity to breathe**; **brainstem death is death of the person**.",
+        "The **USA and Australia** require loss of **all functions of the entire brain**.",
+        "Under that whole-brain standard, **persisting endocrine function** exposes the diagnosis to legal challenge.",
+        "Irreversible coma was first equated with death by the **1968 Harvard committee**."
+      ]},
+      {"h": "2. Consent systems", "points": [
+        "**Hard opt-in**: registered consent is binding (rare). **Soft opt-in**: the family can overrule (Australia, Canada).",
+        "**Soft opt-out** is the most common (Spain, France).",
+        "The **UK has a soft hybrid system**: Wales 2015, England 2020, Scotland 2021.",
+        "Whether registered or deemed, consent **permits but does not mandate** donation, and clinicians should always explore the family's view of her most recent wishes."
+      ]},
+      {"h": "3. Problems with opt-in", "points": [
+        "Registering is easy but the **consent is thin**.",
+        "About **10% of UK families overrule a registered wish**, and families may later regret overruling.",
+        "When the wish was unknown, **only about 50% of families consented**."
+      ]},
+      {"h": "4. Opt-out issues", "points": [
+        "It **normalises donation as the default**.",
+        "It is **not state ownership**: individuals can still refuse.",
+        "**Awareness is limited**: 20% in Wales could not describe the system.",
+        "**Deemed consent is weaker evidence** of a person's wish than registered consent, which matters when weighing pre-death interventions."
+      ]}
+    ],
+    "followup": "In Scotland, what do the 2019 Type A and Type B procedures and the 'duty to inquire' refer to?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with a right-sided colon cancer attends preoperative assessment 3 weeks before his planned hemicolectomy. Hb is 102 g/L, ferritin 85 µg/L, transferrin saturation 12% and CRP 48 mg/L.",
+    "questions": [
+      "Interpret his blood results.",
+      "Explain the role of hepcidin in his anaemia.",
+      "How would you treat him before surgery?",
+      "What safety considerations apply to your chosen treatment?"
+    ],
+    "answer": [
+      {"h": "1. Interpretation", "points": [
+        "He is anaemic: the perioperative **target Hb is 130 g/L for men and women**.",
+        "Ferritin is an **acute-phase reactant** and unreliable with inflammation, so check CRP alongside it; his raised CRP means a ferritin of 85 µg/L does not exclude deficiency.",
+        "A **transferrin saturation <16%** supports iron deficiency.",
+        "Colorectal cancer is associated with iron deficiency in **60%**, and IDA implies **blood loss until proven otherwise**; reticulocyte Hb (CHr <29 pg) could also help."
+      ]},
+      {"h": "2. Hepcidin", "points": [
+        "Hepcidin is a **liver hormone that blocks ferroportin**, the exporter of iron from cells.",
+        "It **rises with inflammation, infection and cancer**, and falls with low stores, anaemia and hypoxaemia.",
+        "**High hepcidin causes functional iron deficiency**: iron is present but cannot be delivered to developing red cells.",
+        "This is the mechanism of anaemia of chronic disease and explains why oral iron absorption may be poor."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**IV iron is first-line when surgery is <6 weeks away**, as here, and for functional iron deficiency.",
+        "**Ferric carboxymaltose** can be given up to 1,000 mg per dose.",
+        "Expect **Hb to rise ≥10 g/L at 2 weeks**.",
+        "Oral iron would be too slow: Hb rises only 10–20 g/L over 2–4 weeks and absorption is limited with high hepcidin."
+      ]},
+      {"h": "4. Safety", "points": [
+        "Hypersensitivity is rare with newer agents (**<10 per 100,000**), but give with **monitoring and resuscitation available**.",
+        "Extravasation causes **skin staining**.",
+        "**Hypophosphataemia** can occur.",
+        "Avoid in the first trimester of pregnancy, iron overload and transplant patients."
+      ]}
+    ],
+    "followup": "Why might a patient with chronic kidney disease respond to iron even with a high ferritin?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 34-year-old woman with menorrhagia is listed for a hysterectomy in 10 weeks' time. Expected blood loss is around 600 ml. Hb is 108 g/L and ferritin 8 µg/L. She previously had a gastric bypass.",
+    "questions": [
+      "Who should have a full iron work-up before surgery?",
+      "How is iron normally absorbed, and why is she at risk of deficiency?",
+      "How would you prescribe oral iron, and what factors affect its absorption?",
+      "When would you switch to IV iron?"
+    ],
+    "answer": [
+      {"h": "1. Who to test", "points": [
+        "An FBC for all major or complex surgery.",
+        "A **full work-up if transfusion risk >10%** or **expected blood loss >500 ml**, which applies to her.",
+        "Her **ferritin ≤12 µg/L indicates absolute iron deficiency**.",
+        "Screen early so there is time to treat."
+      ]},
+      {"h": "2. Absorption and her risk", "points": [
+        "Absorption is the **only control point**, as there is no active excretion.",
+        "Iron is absorbed in the **proximal duodenum**; haem iron is best absorbed, and Fe³⁺ is reduced to Fe²⁺ by ferrireductase, helped by vitamin C.",
+        "**Bariatric surgery bypasses the absorption sites**, with iron deficiency in 28%.",
+        "Menorrhagia adds **chronic blood loss**; the diet supplies only 1–2 mg/day against a marrow need of about 25 mg/day, the rest being recycled."
+      ]},
+      {"h": "3. Oral iron", "points": [
+        "Ferrous sulphate 200 mg once or twice daily, but **about 50% get GI side-effects**.",
+        "**100 mg daily or on alternate days** is better tolerated.",
+        "Absorption is inhibited by **tannins, calcium, dairy and PPIs**.",
+        "Expect Hb to rise 10–20 g/L in 2–4 weeks, and **continue for 3 months** to replenish stores."
+      ]},
+      {"h": "4. IV iron", "points": [
+        "When surgery is **<6 weeks away**.",
+        "For **intolerance** of oral iron.",
+        "For **functional iron deficiency**.",
+        "Given her bypassed absorption sites, oral iron may simply fail, which would also justify IV iron."
+      ]}
+    ],
+    "followup": "Why does iron deficiency matter in patients with heart failure?"
+  }
+]

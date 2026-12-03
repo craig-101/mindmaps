@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman is listed for oesophagectomy 5 weeks after completing neoadjuvant chemotherapy that included an anthracycline, 5-FU and cisplatin. She is breathless on climbing one flight of stairs and has numb feet. Bloods show a raised creatinine and low magnesium.",
+    "questions": [
+      "What cardiac toxicities of chemotherapy are relevant, and how will you screen for them?",
+      "What other organ toxicities might she have?",
+      "Is the timing of surgery appropriate, and how could she be optimised?",
+      "What are the key points of your intraoperative management?"
+    ],
+    "answer": [
+      {"h": "1. Cardiac toxicity", "points": [
+        "**Anthracyclines cause irreversible cardiomyopathy** in 9–18%, so her breathlessness may be cardiac.",
+        "**5-FU causes coronary spasm and ischaemia** in about 10%.",
+        "**Cisplatin causes AF in 12–32%**; melphalan and anthracyclines can also cause AF.",
+        "Screen with **ECG, echocardiography, troponin and NT-proBNP**."
+      ]},
+      {"h": "2. Other organs", "points": [
+        "**Kidney**: cisplatin causes **AKI in about one-third**, with tubular injury, Fanconi syndrome and **magnesium wasting**, which explains her bloods; **adjust renally cleared drugs**.",
+        "**Nerves**: platinum drugs, taxanes and vinca alkaloids cause **peripheral neuropathy**, and autonomic neuropathy causes **orthostatic hypotension**; **document deficits preoperatively**, especially before regional anaesthesia.",
+        "**Liver**: usually raised enzymes only, but sinusoidal obstruction and steatosis can occur; check LFTs and INR.",
+        "**Systemic**: bone marrow suppression, immunosuppression and a **prothrombotic state** (reduced antithrombin and protein C, raised tissue factor)."
+      ]},
+      {"h": "3. Timing and prehabilitation", "points": [
+        "Surgery is usually timed **~4–6 weeks after therapy**, so 5 weeks is appropriate.",
+        "**Delaying surgery worsens cancer survival without reducing complications**.",
+        "**Prehabilitation**: exercise training, nutritional optimisation and psychological support **improve fitness and reduce complications**.",
+        "**Document the regimen and toxicities** and complete a cardiopulmonary assessment and bloods."
+      ]},
+      {"h": "4. Intraoperative", "points": [
+        "**Invasive monitoring** is indicated with cardiotoxicity and major surgery.",
+        "Pancytopenia increases **bleeding and infection risk**.",
+        "**Avoid QT-prolonging drugs**.",
+        "**Lung-protective ventilation with plateau pressure <30**, **balanced fluids**, and consider regional techniques."
+      ]}
+    ],
+    "followup": "Which chemotherapy agents cause pulmonary toxicity, and how might it present?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 61-year-old man is listed for a laryngectomy. He previously had radiotherapy to the neck and has recently received a checkpoint inhibitor. He is tired and his glucose is 14 mmol/l.",
+    "questions": [
+      "What endocrine and other toxicities do checkpoint inhibitors cause?",
+      "How does radiotherapy affect your airway assessment?",
+      "What other effects of radiotherapy are relevant to anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Checkpoint inhibitor toxicity", "points": [
+        "**Hypophysitis is the most common endocrinopathy**.",
+        "Also **thyroid dysfunction, adrenal insufficiency and diabetes**, which may explain his hyperglycaemia and fatigue.",
+        "**Myocarditis is rare (~1%) but serious**, and pneumonitis can occur.",
+        "Check **TSH, T4, cortisol and glucose**, and give **stress-dose steroids** where indicated."
+      ]},
+      {"h": "2. Radiotherapy and the airway", "points": [
+        "Head and neck radiotherapy causes **mucositis, trismus, fibrosis and osteonecrosis**.",
+        "There is **reduced neck mobility and oedema**.",
+        "**Expect difficult mask ventilation and intubation**, and plan accordingly."
+      ]},
+      {"h": "3. Other radiotherapy effects", "points": [
+        "Radiotherapy causes **pro-inflammatory endothelial damage**, with local and systemic effects.",
+        "**Heart**: pericarditis and effusion, coronary disease, arrhythmias and valve disease.",
+        "**Lung**: **acute pneumonitis progressing to late fibrosis**."
+      ]}
+    ],
+    "followup": "What features of prehabilitation would you include before major cancer surgery, and why?"
+  }
+]

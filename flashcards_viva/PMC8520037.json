@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man attends pre-assessment before elective total knee replacement. His clinic BP is 172/104 mmHg on two readings. His GP letter reports a recent community BP of 152/94 mmHg. He takes a combination tablet of an ACE inhibitor and a thiazide, and is otherwise asymptomatic.",
+    "questions": [
+      "How would you classify his blood pressure, and how should it be confirmed?",
+      "Should his surgery proceed?",
+      "What preoperative investigations would you request and why?",
+      "How would you manage his antihypertensive medication?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "NICE stage 1 is clinic **140/90–159/99**, stage 2 is **160/100–179/119** and stage 3 is systolic >180 or diastolic >120; his clinic readings fall in **stage 2**.",
+        "Diagnosis should be **confirmed with ABPM (≥14 waking readings) or HBPM**, because clinic readings can overestimate BP.",
+        "His target, being <80 years, is clinic **<140/90** (ABPM <135/85); only about **50% of patients achieve target**.",
+        "Hypertension affects **1 in 4 adults in England**, with 5.5 million undiagnosed."
+      ]},
+      {"h": "2. Proceed or postpone", "points": [
+        "**Use the community reading if you have it**: AoA/BHS guidance is to **proceed if community BP is <160/100**, and his is 152/94.",
+        "Without a community reading, proceed if clinic BP is **<180/110**; at **≥180/110** ideally delay and treat.",
+        "POQI consensus says there is **no single BP cut-off**: judge overall cardiovascular risk.",
+        "**High BP in isolation is not a reason to cancel** elective surgery."
+      ]},
+      {"h": "3. Investigations", "points": [
+        "**U&E and eGFR, cholesterol, ECG and urinalysis** to look for target organ damage and assess overall CV risk.",
+        "**HbA1c**, because hypertensive patients are **2.5× more likely to have diabetes**.",
+        "**Echocardiography** by clinical judgement.",
+        "In the elderly, check **standing BP** for a postural fall >20 mmHg."
+      ]},
+      {"h": "4. Medication", "points": [
+        "**ACEI/ARB**: POQI suggests **holding for 24 h** and **restarting within 48 h**, though they are continued in LV dysfunction.",
+        "**Thiazide**: there is no evidence to stop it.",
+        "His **combination tablet complicates** this, because stopping the ACE inhibitor also stops the thiazide; plan it explicitly.",
+        "If he takes the ACE inhibitor by mistake, **do not cancel**: plan for hypotension."
+      ]}
+    ],
+    "followup": "Which features would make you suspect secondary hypertension, and what are the common causes?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 72-year-old woman with long-standing treated hypertension and a baseline BP of 150/90 mmHg is having a laparotomy. After induction her BP falls to 85/45 mmHg.",
+    "questions": [
+      "Why are hypertensive patients labile at induction, and what are the consequences of hypotension?",
+      "What intraoperative BP targets would you set for her?",
+      "How would you treat her hypotension?",
+      "What are the postoperative BP concerns?"
+    ],
+    "answer": [
+      {"h": "1. Lability and consequences", "points": [
+        "**Hypertensive patients are labile at induction**, with exaggerated swings in BP.",
+        "**MAP <55 mmHg is linked to AKI and myocardial injury**.",
+        "Preoperative hypotension is also linked to mortality in those **>65 years**, with risk rising below **119 systolic / 63 diastolic**."
+      ]},
+      {"h": "2. Targets", "points": [
+        "Keep **SBP >100 mmHg and MAP >60 mmHg** as absolute floors.",
+        "Aim to stay **within 10% of baseline**, or **within 20% if baseline is >130/80**.",
+        "Her baseline of 150/90 is >130/80, so a 20% band on systolic gives roughly **120–180 mmHg**; her current 85 mmHg is well below this.",
+        "**Use the patient's own baseline** to set targets rather than a population number."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "Restore BP promptly into her target band, as hypotension is associated with organ injury.",
+        "Consider whether **ACEI/ARB** was taken that morning, which would make hypotension more likely.",
+        "**Continue β-blockers** perioperatively but **do not start them de novo**."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "Postoperative hypertension occurs in **up to 20%**.",
+        "Risks include **stroke, myocardial injury, arrhythmia and bleeding**; **SBP >180 mmHg is flagged as high risk**.",
+        "**Restart ACEI/ARB within 48 h**.",
+        "Inform the GP of any **new hypertension**, using the AoA/BHS letter."
+      ]}
+    ],
+    "followup": "What is the stepwise community treatment of hypertension and when is stage 1 hypertension treated?"
+  }
+]

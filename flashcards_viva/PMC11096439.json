@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old wheelchair user with lumbar myelomeningocele, a ventriculoperitoneal shunt and Chiari II malformation is listed for scoliosis surgery. She has recurrent urinary infections, a creatinine of 45 µmol/l, and snores. She reports a rash after a urinary catheterisation in the past.",
+    "questions": [
+      "What are the key features of her preoperative assessment?",
+      "How would you manage her airway and ventilation?",
+      "What intraoperative issues do you anticipate?",
+      "How would you plan her postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative assessment", "points": [
+        "Document **motor and sensory level, shunt, Chiari and epilepsy**; if shunt status is unknown, request neurosurgical review, and assume shunt malfunction in any unwell patient.",
+        "Assess **bulbar function**, and SpO₂, ABG and PFTs for restrictive lung disease; **echo if wheelchair-bound**, as RV dysfunction can occur.",
+        "**Latex allergy affects up to 64%**, so provide a **latex-free environment always**; her catheter rash raises suspicion.",
+        "**Creatinine is misleading** because of low muscle mass, and urinary tract problems affect 91%, so a 'normal' creatinine may hide renal impairment."
+      ]},
+      {"h": "2. Airway and ventilation", "points": [
+        "**Avoid neck extension in Chiari II** – use a videolaryngoscope.",
+        "A **short trachea** risks **endobronchial intubation**, so check tube position.",
+        "Balance aspiration risk against desaturation when deciding on RSI.",
+        "Ventilate with **6–7 ml/kg and permissive hypercapnia** given restrictive lung disease."
+      ]},
+      {"h": "3. Intraoperative", "points": [
+        "Scoliosis surgery has **up to 50% major complications**.",
+        "**Difficult IV access** – use ultrasound; an arterial line if there is cardiorespiratory disease.",
+        "Maintain **temperature** and position contractures carefully; pressure ulcers occur in 15.6% per year.",
+        "**Cautious fluids and avoid nephrotoxins**; avoid neuraxial techniques unless GA is contraindicated."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Multimodal analgesia**; less may be needed if she is insensate.",
+        "**Titrate opioids carefully with OSA**, and avoid NSAIDs if there is renal disease.",
+        "Expect a **longer recovery** needing oxygen or CPAP.",
+        "**Watch for neurological deterioration**, including shunt failure."
+      ]}
+    ],
+    "followup": "Which patients with spina bifida are at risk of autonomic dysreflexia, and why is her lesion level relevant to this?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are on call for a regional neurosurgical centre. A term neonate with an open lumbar myelomeningocele needs closure, and later in the day a 10-year-old with known spina bifida is listed for Chiari decompression.",
+    "questions": [
+      "What is spina bifida, and how is it classified and diagnosed?",
+      "What are the anaesthetic considerations for neonatal closure?",
+      "What is the main intraoperative hazard of Chiari decompression?",
+      "What is the role of fetal surgery and how is it anaesthetised?"
+    ],
+    "answer": [
+      {"h": "1. Classification and diagnosis", "points": [
+        "Failure of neural tube closure at **3–6 weeks**; incidence 6 per 10,000 in the UK, with 10-year survival >80%.",
+        "**Occulta** is skin-covered; **meningocele** is a sac without cord; **myelomeningocele** contains cord and is most severe.",
+        "Folate reduces risk (**RR 0.31**); risk factors include diabetes, obesity, antiepileptics and hyperthermia.",
+        "Antenatal ultrasound shows **lemon and banana signs**, with fetal MRI."
+      ]},
+      {"h": "2. Neonatal closure", "points": [
+        "Closure is performed **within 72 h**.",
+        "**Watch airway pressures** during and after the repair.",
+        "The baby is **nursed prone** afterwards.",
+        "Hydrocephalus develops in **80–90%** of myelomeningoceles, and Chiari II is present in nearly all."
+      ]},
+      {"h": "3. Chiari decompression", "points": [
+        "**Brainstem traction can cause bradycardia or asystole**.",
+        "**Have adrenaline ready**.",
+        "Brainstem involvement can also cause stridor, apnoea and swallowing problems postoperatively.",
+        "For tethered cord release, by contrast, neuromonitoring means **no neuromuscular block or volatile**."
+      ]},
+      {"h": "4. Fetal surgery", "points": [
+        "**MOMS**: prenatal repair reduced shunting (**68% vs 98%**), but increased preterm birth and uterine dehiscence.",
+        "Fetoscopic repair has more PROM and repair-site leak.",
+        "**GA with volatile plus remifentanil** provides uterine relaxation.",
+        "Tocolysis with **atosiban or GTN**."
+      ]}
+    ],
+    "followup": "What are the risks of kyphectomy in these patients and where should they be managed afterwards?"
+  }
+]

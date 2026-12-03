@@ -1,0 +1,105 @@
+[
+  {
+    "q": "What is the scale of cancer surgery in the UK?",
+    "a": [
+      "1 in 3 people in the UK develop cancer",
+      "45% of them have surgery",
+      "17 million cancer operations predicted by 2030"
+    ],
+    "topic": "Scale"
+  },
+  {
+    "q": "Why is the perioperative period described as a 'perfect storm' for cancer recurrence?",
+    "a": [
+      "Stress-induced immunosuppression",
+      "Tumour cells are shed during surgery",
+      "Epigenetic changes persist",
+      "Inflammation favours tumour growth"
+    ],
+    "topic": "Perfect storm"
+  },
+  {
+    "q": "Which immune cells and responses are important in anti-tumour immunity, and how does surgery affect them?",
+    "a": [
+      "NK cells and cytotoxic T cells",
+      "Th1 responses are anti-tumour",
+      "Th2 responses (IL-4, -6, -10) are pro-tumour",
+      "Surgery lowers the Th1/Th2 ratio"
+    ],
+    "topic": "Immune players"
+  },
+  {
+    "q": "Which growth factors promote tumour growth perioperatively?",
+    "a": [
+      "HIF-1α – angiogenesis",
+      "IGF – proliferation",
+      "VEGF",
+      "Volatile anaesthetics raise HIF-1α"
+    ],
+    "topic": "Growth factors"
+  },
+  {
+    "q": "How might enhanced recovery (ERAS) improve cancer outcomes?",
+    "a": "It reduces surgical stress and speeds recovery, allowing earlier return to intended oncological therapy (RIOT), which may improve survival.",
+    "topic": "ERAS link"
+  },
+  {
+    "q": "How might volatile anaesthetics influence cancer outcome?",
+    "a": [
+      "Raise HIF-1α and IGF",
+      "Lower NK and cytotoxic T cell activity",
+      "Promote cancer cell lines in vitro",
+      "Possibly harmful"
+    ],
+    "topic": "Volatiles"
+  },
+  {
+    "q": "What is the proposed benefit of propofol TIVA in cancer surgery?",
+    "a": [
+      "Lowers HIF-1α",
+      "Preserves NK cell and Th1 function",
+      "Pro-apoptotic in vitro",
+      "Benefit shown in retrospective studies only"
+    ],
+    "topic": "Propofol TIVA"
+  },
+  {
+    "q": "Why might opioids be harmful in cancer surgery?",
+    "a": [
+      "Suppress NK cells",
+      "Mu receptors are expressed on tumours",
+      "Promote angiogenesis"
+    ],
+    "topic": "Opioids"
+  },
+  {
+    "q": "What is the potential role of local anaesthetics in cancer surgery?",
+    "a": "Lidocaine is anti-proliferative and anti-inflammatory; IV lidocaine has been studied and may be protective.",
+    "topic": "Local anaesthetics"
+  },
+  {
+    "q": "What is the evidence for regional anaesthesia improving cancer outcome?",
+    "a": "Regional anaesthesia blunts the stress response and spares opioids and volatiles, but a breast cancer RCT showed no difference; more trials are needed.",
+    "topic": "Regional anaesthesia"
+  },
+  {
+    "q": "Which other perioperative factors may influence cancer outcome?",
+    "a": [
+      "Blood transfusion – associated with worse outcome",
+      "NSAIDs – possibly protective",
+      "Hypothermia – harms immunity",
+      "Dexamethasone – effect unclear"
+    ],
+    "topic": "Other factors"
+  },
+  {
+    "q": "Why is there uncertainty about anaesthetic technique and cancer recurrence, and how should practice be guided?",
+    "a": [
+      "Evidence is mostly laboratory and retrospective",
+      "Tumours are heterogeneous; RCTs are ongoing",
+      "Choose technique per patient weighing risks and benefits",
+      "Avoid unnecessary transfusion, keep warm, support ERAS, enrol in trials"
+    ],
+    "topic": "Uncertainty"
+  }
+]

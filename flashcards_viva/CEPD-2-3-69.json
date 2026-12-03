@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with long-standing idiopathic Parkinson's disease is listed for an elective total hip replacement. He takes levodopa with a dopa decarboxylase inhibitor, entacapone and selegiline. He has a neck flexion deformity, drools and has some difficulty swallowing.",
+    "questions": [
+      "What features of Parkinson's disease concern you as an anaesthetist?",
+      "How will you plan his Parkinson's medication around surgery?",
+      "Would you choose a regional or general anaesthetic?",
+      "Which drugs will you avoid or use with caution?"
+    ],
+    "answer": [
+      {"h": "1. Relevant features", "points": [
+        "PD is due to **loss of dopaminergic neurones in the substantia nigra**, and causes **tremor, rigidity and bradykinesia**.",
+        "**Orthostatic hypotension** is common, so he needs careful hydration.",
+        "**Dysphagia and sialorrhoea** increase **aspiration risk**, and there may be a **restrictive ventilatory defect**; treat any chest infection first.",
+        "The **neck flexion deformity** may make airway management difficult.",
+        "**Tremor can mimic VT** on the ECG and **spoils NIBP** readings."
+      ]},
+      {"h": "2. Medication planning", "points": [
+        "**Never stop PD drugs abruptly**: symptoms worsen suddenly and there is a risk of **neuroleptic malignant syndrome**.",
+        "**Involve the PD physician or PD nurse**, and put him **first on the list**.",
+        "Give his drugs **as late as possible before surgery** and **restart early**, via an NG tube if needed; these are **time-critical medicines**.",
+        "Levodopa is **absorbed in the proximal small bowel**, and missed doses cause end-of-dose **'off' periods**.",
+        "If he cannot take oral drugs, use a non-enteral route: **apomorphine or a rotigotine patch**."
+      ]},
+      {"h": "3. Regional versus general", "points": [
+        "**Regional** keeps him awake and allows **early return to oral drugs**.",
+        "However, **tremor makes blocks technically difficult**.",
+        "**Entacapone affects the vasopressor response**, which matters if a neuraxial block causes hypotension.",
+        "**General anaesthesia gives a still patient** and allows an **NG tube to be placed** for postoperative drug delivery."
+      ]},
+      {"h": "4. Drugs to avoid", "points": [
+        "**Selegiline with pethidine** causes agitation and rigidity, so avoid pethidine in this patient.",
+        "**Never give prochlorperazine, metoclopramide or haloperidol**: antidopaminergic drugs worsen PD; use **cyclizine or ondansetron** for PONV.",
+        "**Opioids may worsen rigidity**, and **hyperkalaemia has been reported with suxamethonium**.",
+        "Postoperative analgesia: **paracetamol, careful NSAIDs and opioids**.",
+        "For delirium, **avoid neuroleptics**; poor control hinders recovery and rehabilitation, so early physiotherapy matters."
+      ]}
+    ],
+    "followup": "How would you recognise neuroleptic malignant syndrome after surgery, and what is the key treatment?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 68-year-old woman with Parkinson's disease is nil by mouth after an emergency laparotomy and has missed two doses of levodopa. She is becoming rigid and agitated on the ward.",
+    "questions": [
+      "What other causes of Parkinsonism do you know?",
+      "What classes of drug are used to treat Parkinson's disease?",
+      "How could you replace her dopaminergic therapy?",
+      "What is the danger of stopping her treatment?"
+    ],
+    "answer": [
+      {"h": "1. Causes of Parkinsonism", "points": [
+        "**85% of Parkinsonism is idiopathic PD**, with Lewy bodies; more than 80% of neurones are lost before symptoms appear.",
+        "Drugs: **prochlorperazine and reserpine**.",
+        "Toxins: **MPTP, carbon monoxide and manganese**.",
+        "Normal pressure hydrocephalus, multi-infarct disease, encephalitis lethargica and hypoparathyroidism."
+      ]},
+      {"h": "2. Drug classes", "points": [
+        "**Levodopa with a dopa decarboxylase inhibitor**; causes 'off' periods and peak-dose dyskinesias.",
+        "**Dopamine agonists**, e.g. ropinirole.",
+        "**MAO-B inhibitors** (selegiline) and **COMT inhibitors** (entacapone).",
+        "**Amantadine and anticholinergics**."
+      ]},
+      {"h": "3. Non-oral replacement", "points": [
+        "Levodopa can be given **via an NG tube** if gut function allows.",
+        "**Apomorphine** is a subcutaneous dopamine agonist; a **challenge test is done after domperidone**, and an infusion is ~30–40 mg over 16 h.",
+        "Apomorphine **can cause marked hypotension**, so monitor her closely.",
+        "A **rotigotine patch** is now a common nil-by-mouth option; involve the PD specialist team."
+      ]},
+      {"h": "4. Danger of stopping", "points": [
+        "Abrupt withdrawal causes **sudden worsening of symptoms**.",
+        "It risks **neuroleptic malignant syndrome**: **rigidity, hyperthermia and raised CK**.",
+        "This carries about **10% mortality**, so **restart drugs urgently**."
+      ]}
+    ],
+    "followup": "Why would you give glycopyrrolate to some patients with Parkinson's disease before anaesthesia?"
+  }
+]

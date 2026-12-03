@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man with a bicuspid aortic valve has had 3 weeks of fevers and malaise. He is admitted with breathlessness and a new diastolic murmur. Blood cultures grow Staphylococcus aureus. Transthoracic echo shows severe aortic regurgitation and a 12 mm vegetation, and his ECG shows a PR interval that has lengthened since admission.",
+    "questions": [
+      "How should the diagnosis be confirmed?",
+      "What complications does he have or is he at risk of?",
+      "What are the principles of his antibiotic treatment?",
+      "Does he need surgery, and how is that decided?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "Take **3 culture sets from separate sites, at least 1 h apart, each ≥30 ml**; cultures are positive in about 80%, and a single positive culture must be interpreted cautiously.",
+        "**TTE sensitivity is only about 55%**, so proceed to **TOE** when suspicion is high.",
+        "**PET-CT or leucocyte SPECT** helps with prosthetic valves and devices.",
+        "His **bicuspid aortic valve** is a risk factor; damaged endothelium forms a sterile vegetation that is then seeded."
+      ]},
+      {"h": "2. Complications", "points": [
+        "**Heart failure** from regurgitation caused by leaflet destruction.",
+        "His lengthening PR interval suggests an **aortic root abscess causing heart block**.",
+        "A **vegetation >1 cm raises embolic risk**: brain, spleen, liver, limbs, and mycotic aneurysm.",
+        "**Persisting infection** is shown by positive cultures at 7–10 days."
+      ]},
+      {"h": "3. Antibiotics", "points": [
+        "If unstable, **start antibiotics after cultures are taken**; if stable, wait for culture results.",
+        "**No aminoglycoside in staphylococcal native valve IE**.",
+        "In prosthetic valve IE, **rifampicin is added after 3–5 days**.",
+        "Antibiotics should be **guided by an infection specialist**."
+      ]},
+      {"h": "4. Surgery", "points": [
+        "**More than 50% meet criteria** for surgery.",
+        "He has several indications: **severe regurgitation, abscess, and a vegetation >10 mm** with valve failure.",
+        "Surgery is **emergency (<24 h) or urgent (days)**; **intracranial bleeding or coma** contraindicate it.",
+        "Every case should be **discussed with the endocarditis team**, who decide timing."
+      ]}
+    ],
+    "followup": "He develops fluctuating confusion. What might be the cause, and how does it affect the timing of surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 63-year-old woman for urgent mitral valve surgery for endocarditis. Pre-operatively she needed renal replacement therapy and inotropes. After separation from cardiopulmonary bypass her radial MAP is 48 mmHg while the femoral MAP is 62 mmHg, with a good cardiac output on TOE.",
+    "questions": [
+      "How would you optimise her before surgery?",
+      "What are your key intraoperative considerations?",
+      "Interpret her post-bypass haemodynamics and describe your management.",
+      "What is her prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Optimisation", "points": [
+        "**RRT** to control fluid balance and acid–base.",
+        "**Inotropes**, correction of **coagulopathy**, and treatment of **arrhythmias**.",
+        "If there have been **cerebral emboli**, the endocarditis team must weigh CPB heparinisation against the risk of further emboli."
+      ]},
+      {"h": "2. Intraoperative", "points": [
+        "**TOE is mandatory**; mitral repair is possible in up to 80%.",
+        "Aim for **ACT >400–500 s**; give antithrombin III if she is heparin resistant.",
+        "Use **viscoelastic testing and tranexamic acid**.",
+        "**Cytokine adsorbers** are unproven."
+      ]},
+      {"h": "3. Post-bypass vasoplegia", "points": [
+        "A **radial–femoral MAP gap >10 mmHg** (here 14 mmHg) with good output suggests **vasoplegia**.",
+        "**Noradrenaline 0.05–0.3 µg/kg/min** first; add **vasopressin 1–4 U/h**, with methylene blue or hydroxocobalamin as further options.",
+        "For inotropic support, **dopamine 3–10 µg/kg/min or milrinone 0.25–0.5 µg/kg/min**; **adrenaline 0.05–0.1 µg/kg/min** if refractory.",
+        "The original article printed these doses in mg/kg/min; they are **corrected to µg/kg/min**."
+      ]},
+      {"h": "4. Prognosis", "points": [
+        "Short-term mortality is **10–24%**.",
+        "Poor prognostic factors include **S. aureus, fungi, prosthetic valves and heart failure**.",
+        "Needing **VA-ECMO** carries a poor prognosis.",
+        "**About one-third of IE is healthcare-associated**, with higher mortality."
+      ]}
+    ],
+    "followup": "Who should receive antibiotic prophylaxis against endocarditis, and with what?"
+  }
+]

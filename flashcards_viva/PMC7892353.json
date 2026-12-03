@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old woman with no previous liver disease is admitted 3 days after a staggered paracetamol overdose. She is now confused and drowsy. Bloods: INR 5.2 and rising, creatinine 260 µmol/L, arterial pH 7.22, lactate raised, arterial ammonia 180 µmol/L.",
+    "questions": [
+      "Does she have acute liver failure? How would you classify it?",
+      "Who would you contact and when?",
+      "Does she meet King's College criteria for transplantation?",
+      "What specific therapy would you give, and what are the other causes of ALF?"
+    ],
+    "answer": [
+      {"h": "1. Definition and classification", "points": [
+        "ALF is **INR >1.5 plus encephalopathy without prior liver disease**; coagulopathy alone would be acute liver injury.",
+        "She meets this definition; it must be distinguished from **acute-on-chronic liver failure**.",
+        "Onset under 7 days is **hyperacute**, typical of paracetamol: this carries a **higher risk of intracranial hypertension but a good chance of recovery**.",
+        "Acute is 8–28 days and subacute up to 12 weeks, which does poorly without transplant."
+      ]},
+      {"h": "2. Referral", "points": [
+        "ALF needs a **multidisciplinary approach and early referral to a transplant centre**; **discuss before grade III encephalopathy**.",
+        "Referral triggers include **INR >3 or PT >50 s and rising**, encephalopathy, **pH <7.35**, raised lactate and AKI, all present here.",
+        "Others are **bilirubin >300 µmol/L** and a shrinking liver."
+      ]},
+      {"h": "3. King's College criteria", "points": [
+        "For paracetamol ALF: **arterial pH <7.25**, or **INR >6.5 with raised creatinine and encephalopathy**.",
+        "Her **pH of 7.22 meets the criteria** on its own.",
+        "Transplantation has significantly improved outcomes, with **5-year survival of 82%**.",
+        "It is **contraindicated with irreversible brain injury or sepsis**."
+      ]},
+      {"h": "4. Specific therapy and aetiology", "points": [
+        "Give **N-acetylcysteine**, used in paracetamol and early non-paracetamol ALF.",
+        "In the UK **paracetamol dominates** (deaths fell 43% after pack-size limits); globally **hepatitis B and E** lead.",
+        "Other causes: pregnancy, Wilson's disease, autoimmune hepatitis and Budd–Chiari; **about 20% are indeterminate**.",
+        "Cause-specific treatments: **steroids for autoimmune hepatitis, lamivudine for hepatitis B, penicillamine for Wilson's**, and high-volume plasma exchange."
+      ]}
+    ],
+    "followup": "Why have deaths and transplant-free survival after paracetamol-induced ALF improved in the UK?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The same patient's encephalopathy progresses to grade III. She becomes agitated, then obtunded, with a MAP of 58 mmHg despite fluids. Repeat ammonia is 230 µmol/L, sodium 138 mmol/L and glucose 2.8 mmol/L.",
+    "questions": [
+      "How would you manage her airway, ventilation and circulation?",
+      "How would you assess and reduce her risk of intracranial hypertension?",
+      "What is the role of renal replacement therapy, and how would you manage her metabolic problems?",
+      "How would you manage her coagulopathy before line insertion?"
+    ],
+    "answer": [
+      {"h": "1. Airway, ventilation and circulation", "points": [
+        "**Intubate for grade III/IV encephalopathy** to protect her airway.",
+        "Ventilate with **tidal volumes of 6–8 ml/kg** and target **PaCO₂ 4.5–5.5 kPa**.",
+        "Shock is vasodilatory: target **MAP >65 mmHg (80 if ICP is raised)**, using **noradrenaline first**.",
+        "**Avoid terlipressin and starch.**"
+      ]},
+      {"h": "2. Intracranial hypertension", "points": [
+        "ICH has fallen from 76% to about 20% and is **no longer the leading cause of death**, but she is high risk: **hyperacute, young, ammonia >200 µmol/L**.",
+        "Ammonia **>124 µmol/L predicts death**; an **ICP bolt only for very high-risk patients**.",
+        "Nurse **30° head up**, with sedation and **normocapnia**.",
+        "Raise sodium to **145–150 mmol/L with hypertonic saline**; treat surges with 3% or 30% saline or mannitol.",
+        "Keep **temperature 35–36°C**, with deep cooling only as rescue."
+      ]},
+      {"h": "3. Renal and metabolic", "points": [
+        "**AKI occurs in 40–85%**.",
+        "Start **early CRRT for ammonia >150 µmol/L**, sodium control and temperature control, all relevant here.",
+        "**High-dose CVVH at 60–90 ml/kg/h** clears ammonia.",
+        "Treat hypoglycaemia with **concentrated glucose**; feed enterally at **25–30 kcal/kg/day with 1–1.5 g/kg protein**."
+      ]},
+      {"h": "4. Coagulation", "points": [
+        "Haemostasis is **rebalanced**, so bleeding is less than the INR suggests.",
+        "Use **TEG/ROTEM rather than INR** to guide treatment.",
+        "**Don't correct the INR routinely**: it is prognostic, and FFP just to correct it removes that information.",
+        "For lines aim for **platelets >30 and fibrinogen >1–1.5 g/L**."
+      ]}
+    ],
+    "followup": "What are the infection risks in ALF, and what is the role of prophylactic antimicrobials?"
+  }
+]

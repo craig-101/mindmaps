@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old transgender woman is listed for elective laparoscopic cholecystectomy. She takes transdermal oestradiol, spironolactone and an SSRI, and 2 years ago had a thyroid cartilage shave and a laryngoplasty to feminise her voice.",
+    "questions": [
+      "How will you approach the consultation respectfully?",
+      "How will you manage her hormone therapy and other medications?",
+      "What are the airway implications of her previous surgery?",
+      "How might her hormones affect your anaesthetic and her blood results?"
+    ],
+    "answer": [
+      {"h": "1. Communication", "points": [
+        "**Sex and gender are distinct**; avoid **misgendering and deadnaming**, and if you misgender, apologise briefly and correct yourself.",
+        "**Share your own name and pronouns first**, and **use her terms for body parts**.",
+        "**Agree what is disclosed and documented**, and **ask only medically necessary questions**.",
+        "Use **trauma-informed care**: up to half experience sexual violence, so build safety, trust and collaboration; offer a **chaperone matching her gender identity** and a private bay."
+      ]},
+      {"h": "2. Medications", "points": [
+        "**WPATH: continuing oestrogen carries no extra VTE risk**; assess other VTE risk factors and give prophylaxis.",
+        "**Avoid warming devices over the transdermal patch**.",
+        "**Withhold spironolactone on the day of surgery** because of the risk of **hyperkalaemia and AKI**; monitor K⁺ and creatinine.",
+        "**Check SSRI interactions**; anxiety (69%) is common in this population."
+      ]},
+      {"h": "3. Airway", "points": [
+        "A **thyroid shave scar may obscure the cricothyroid membrane**, affecting front-of-neck access.",
+        "**Laryngoplasty or a glottic web creates a smaller glottis**, so plan a **smaller tracheal tube**.",
+        "**Ask about previous voice and neck surgery**; consider an **LMA or microlaryngoscopy tube** and **involve ENT**.",
+        "**Avoid instrumentation after recent airway surgery**, and discuss with ENT first."
+      ]},
+      {"h": "4. Drug effects and labs", "points": [
+        "**Sugammadex binds oestrogen**, potentially affecting hormonal efficacy.",
+        "Oestrogen **lowers albumin**, increasing **free bupivacaine**, and **raises PONV risk**.",
+        "TCI models (Schneider, Minto) **need a sex input**, so **use BIS** with TIVA.",
+        "**Oestrogen lowers Hb and creatinine**, which affects **eGFR and CKD staging**."
+      ]}
+    ],
+    "followup": "Which anti-androgen can cause adrenal suppression, and which one significantly increases midazolam levels?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 28-year-old transgender man on testosterone, who wears a chest binder, is listed for a phalloplasty. He has previously had a mastectomy and hysterectomy is planned later.",
+    "questions": [
+      "What are the effects of testosterone relevant to anaesthesia?",
+      "What preoperative steps are important?",
+      "What intraoperative issues arise with masculinising surgery?",
+      "What comorbidities are more common in this population?"
+    ],
+    "answer": [
+      {"h": "1. Testosterone effects", "points": [
+        "**Erythrocytosis, OSA and hypertension**.",
+        "**Dyslipidaemia and weight gain**.",
+        "**Testosterone raises Hb and creatinine**, altering reference values and eGFR.",
+        "**Testosterone is not a contraceptive**."
+      ]},
+      {"h": "2. Preoperative steps", "points": [
+        "**Remove the chest binder before surgery** because it restricts breathing.",
+        "**Consider a pregnancy test**: many retain reproductive organs.",
+        "Ask about previous airway surgery such as **injection laryngoplasty**, which causes swelling and needs a smaller tube.",
+        "**Anatomy may match the sex assigned at birth**, so plan airway and procedures accordingly."
+      ]},
+      {"h": "3. Masculinising surgery", "points": [
+        "Masculinising procedures include **mastectomy, hysterectomy and phalloplasty**.",
+        "**Avoid phalloplasty donor sites for vascular lines**.",
+        "Facial surgery includes mandible and thyroid augmentation."
+      ]},
+      {"h": "4. Comorbidity", "points": [
+        "**Anxiety in 69%** and **lifetime suicide attempts in 41%**: check SSRI, SNRI and MAOI interactions.",
+        "**More smoking, alcohol and drug use**.",
+        "**HIV prevalence 19%**: antiretrovirals cause CYP inhibition and drug interactions.",
+        "Between **0.1% and 2%** of people identify as transgender or non-binary."
+      ]}
+    ],
+    "followup": "How would you support a pregnant transgender man in labour?"
+  }
+]

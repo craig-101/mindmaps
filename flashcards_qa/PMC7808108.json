@@ -1,0 +1,102 @@
+[
+  {
+    "q": "What is the mechanism of action of warfarin and its key pharmacokinetic features?",
+    "a": "It inhibits vitamin K epoxide reductase; it has slow onset and offset with a half-life of about 45 h, and is reversed with vitamin K.",
+    "topic": "Warfarin"
+  },
+  {
+    "q": "Compare the targets and renal excretion of the DOACs.",
+    "a": [
+      "Dabigatran: thrombin inhibitor, 85% renal",
+      "Rivaroxaban: factor Xa inhibitor, 66% renal",
+      "Apixaban: factor Xa inhibitor, 27% renal",
+      "Peak effect within 4 h"
+    ],
+    "topic": "DOACs"
+  },
+  {
+    "q": "What are the indications and contraindications for DOACs?",
+    "a": [
+      "Non-valvular AF only, with less intracranial bleeding than warfarin",
+      "VTE treatment and prevention",
+      "Not for mechanical heart valves (RE-ALIGN)"
+    ],
+    "topic": "Indications"
+  },
+  {
+    "q": "How would you manage warfarin before elective surgery?",
+    "a": [
+      "Give the last dose 5 days before surgery",
+      "Do not stop for low-bleed-risk procedures such as cataract, dental and endoscopy",
+      "Stopping warfarin doubles early stroke risk"
+    ],
+    "topic": "Stopping warfarin"
+  },
+  {
+    "q": "When should DOACs be stopped before surgery?",
+    "a": [
+      "Low bleeding risk: 24 h (CrCl ≥50)",
+      "High bleeding risk: 48–72 h",
+      "CrCl 30–49: longer",
+      "Dabigatran with CrCl 30–49 and high bleeding risk: 96 h"
+    ],
+    "topic": "Stopping DOACs"
+  },
+  {
+    "q": "What is the evidence on bridging anticoagulation for patients on warfarin?",
+    "a": [
+      "Bridging is overprescribed and causes more bleeding without fewer clots",
+      "BRIDGE trial: no benefit in AF with CHADS score 1–4",
+      "Consider bridging only for the highest thrombotic risk"
+    ],
+    "topic": "Bridging"
+  },
+  {
+    "q": "Which patients on anticoagulation have a high thrombotic risk perioperatively?",
+    "a": [
+      "Mechanical mitral valve",
+      "Caged-ball or tilting-disc aortic valve",
+      "Recent VTE or stroke",
+      "(Bileaflet aortic valve is low–medium risk)"
+    ],
+    "topic": "Thrombotic risk"
+  },
+  {
+    "q": "How would you bridge with LMWH when stopping warfarin?",
+    "a": [
+      "After a rest day, start once INR <1.5",
+      "1 mg/kg twice daily or 1.5 mg/kg once daily",
+      "Last dose ≥24 h before surgery (give half the daily dose)"
+    ],
+    "topic": "LMWH bridge"
+  },
+  {
+    "q": "Why is bridging not usually needed for DOACs?",
+    "a": "DOACs have rapid offset and onset and no procoagulant phase; the PAUSE trial used 1–4 day stops without bridging.",
+    "topic": "DOAC bridging"
+  },
+  {
+    "q": "What are the ASRA 2018 recommendations for neuraxial block in patients taking DOACs?",
+    "a": [
+      "Rivaroxaban/apixaban: stop 72 h before; check anti-Xa level if <72 h",
+      "Dabigatran: 3–5 days if CrCl >30",
+      "CrCl <30 on dabigatran: avoid neuraxial block"
+    ],
+    "topic": "Neuraxial (ASRA 2018)"
+  },
+  {
+    "q": "How would you measure anticoagulant activity in a patient taking oral anticoagulants?",
+    "a": [
+      "Warfarin: INR",
+      "Factor Xa inhibitors: anti-Xa assay",
+      "Dabigatran: dilute thrombin time",
+      "A normal PT/APTT does not exclude DOAC effect"
+    ],
+    "topic": "Testing"
+  },
+  {
+    "q": "How do European and ASRA guidance differ in timing anticoagulant cessation before neuraxial block?",
+    "a": "European guidance uses two half-lives whereas ASRA uses five.",
+    "topic": "Key points"
+  }
+]

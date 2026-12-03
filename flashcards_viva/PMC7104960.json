@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with alcohol excess presents with 3 days of productive cough and pleuritic pain. He is confused, RR 34/min, BP 85/50 mmHg, temperature 39.1°C. Urea is 11 mmol/l, WCC 18 × 10⁹/l and the chest X-ray shows multilobar consolidation with a pleural effusion.",
+    "questions": [
+      "How severe is his pneumonia? Score it.",
+      "Which pathogens are you worried about, and how will you investigate?",
+      "Outline your initial management.",
+      "What complications should you anticipate?"
+    ],
+    "answer": [
+      {"h": "1. Severity", "points": [
+        "**CURB-65 is 4** (confusion, urea >7 mmol/l, RR ≥30, SBP <90 mmHg; he is under 65): a score of 3–5 is **high risk, with >15% mortality**.",
+        "IDSA/ATS minor criteria present include RR ≥30, multilobar infiltrates, confusion, raised urea and hypotension; **vasopressor-dependent shock would be a major criterion**.",
+        "NICE recommends **CURB-65 plus clinical judgement plus an ABG**; SMART-COP predicts need for ventilatory or vasopressor support.",
+        "Severe CAP is the **commonest cause of septic shock needing ICU** and carries a high mortality."
+      ]},
+      {"h": "2. Pathogens and tests", "points": [
+        "**S. pneumoniae** is commonest and is associated with **alcohol**, HIV, IVDU and hyposplenism, and with **effusion and empyema**.",
+        "Multilobar change suggests **Legionella, Streptococcus or Staphylococcus**.",
+        "Send **sputum and blood cultures, respiratory PCR, and urinary pneumococcal and Legionella antigen**; no pathogen is found in ≥30%.",
+        "Offer an **HIV test** if pneumococcal, severe or atypical. Ask about healthcare contact, which raises MDR risk."
+      ]},
+      {"h": "3. Management", "points": [
+        "**Early empirical, broad antimicrobials** (BTS/NICE plus local guidance) covering **pneumococcus, S. aureus, Legionella and Gram-negatives**, initially for 7–10 days.",
+        "Respiratory support: **high-flow oxygen, then NIV** (for immunosuppressed, COPD or PJP) **or intubation**, with lung-protective ventilation.",
+        "Cardiovascular: **Surviving Sepsis approach**, with fluids and vasopressors guided by flow monitoring or echo.",
+        "Supportive: VAP and line bundles, nutrition, VTE and stress-ulcer prophylaxis; **steroids are not routine** (except PJP)."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Effusion or empyema occurs in up to 60%**: his effusion needs **ultrasound-guided aspiration**.",
+        "ARDS, cavitation or abscess.",
+        "**Cardiac events**: MI, arrhythmia and heart failure.",
+        "Multi-organ failure and CNS events."
+      ]}
+    ],
+    "followup": "Which patients count as having healthcare-associated pneumonia, and why does it matter?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A previously fit 32-year-old woman is admitted to ICU a week after influenza. She has haemoptysis, refractory shock, a WCC of 1.8 × 10⁹/l and skin pustules. The CT shows necrotising, cavitating consolidation. She is intubated and ventilated.",
+    "questions": [
+      "What organism do you suspect and why?",
+      "What does cavitation on imaging suggest more broadly?",
+      "How would you escalate her respiratory support if oxygenation is refractory?",
+      "Three days later she is no better. How do you approach non-response?"
+    ],
+    "answer": [
+      {"h": "1. Likely pathogen", "points": [
+        "**S. aureus, particularly PVL-producing strains**, classically follows influenza.",
+        "It causes **necrotising, cavitating pneumonia** with **haemoptysis, shock, leucopenia and skin pustules**: all present here.",
+        "It carries a **high mortality**.",
+        "Viruses cause 18–30% of severe CAP, and **bacterial–viral co-infection (~20%) is more severe**; give **antivirals for severe influenza**."
+      ]},
+      {"h": "2. Cavitation", "points": [
+        "Cavitation points to **S. aureus, Gram-negatives or TB**.",
+        "Gram-negatives (Klebsiella, Pseudomonas, Acinetobacter) are associated with structural lung disease, aspiration and recent antibiotics."
+      ]},
+      {"h": "3. Refractory respiratory failure", "points": [
+        "Continue **lung-protective ventilation**.",
+        "Refractory hypoxaemia: consider **prone positioning, ECCO₂R and ECMO**."
+      ]},
+      {"h": "4. Non-response", "points": [
+        "Non-response is **no improvement by 72 hours**.",
+        "It occurs in **up to 40% of ICU patients** and increases mortality several-fold.",
+        "Look for a **resistant organism, TB, fungus, empyema or a non-infective mimic**.",
+        "Ultrasound-guided aspiration of any effusion helps exclude empyema."
+      ]}
+    ],
+    "followup": "What clinical features would point you towards Legionella rather than pneumococcus?"
+  }
+]

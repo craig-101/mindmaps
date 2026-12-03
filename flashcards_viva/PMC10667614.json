@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man has been ventilated on ICU for 9 days after emergency laparotomy and received meropenem last week. He now develops septic shock with a new pulmonary infiltrate. He has a history of MRSA colonisation.",
+    "questions": [
+      "What principles guide your empirical antibiotic choice?",
+      "What are his risk factors for multidrug-resistant (MDR) organisms?",
+      "What do the Surviving Sepsis 2021 guidelines recommend?",
+      "How can microbiology help, and what are its limits?"
+    ],
+    "answer": [
+      {"h": "1. Principles", "points": [
+        "**Timely appropriate therapy reduces mortality** in sepsis, but must be balanced against **unnecessary broad spectrum** (resistance, C. difficile, toxicity).",
+        "The **site of infection guides likely organisms and drug penetration**: lung epithelial lining fluid is hard to reach; **linezolid penetrates well**, whereas colistin and aminoglycosides penetrate poorly and may be **nebulised**.",
+        "**Sample before antibiotics** and achieve **source control**.",
+        "**Involve the MDT early** and follow local stewardship and epidemiology."
+      ]},
+      {"h": "2. MDR risk factors", "points": [
+        "**Broad-spectrum antibiotics in the last 90 days** (his recent meropenem).",
+        "**Ventilation or ICU stay ≥48 hours**.",
+        "**Prior MDR colonisation or infection**, hospital stay ≥5 days in the last 90 days, invasive procedures and immunosuppression.",
+        "MRSA risk: **previous MRSA**, recent IV antibiotics, chronic wounds, devices and haemodialysis. By contrast, community-acquired infection without risk factors needs only first-line agents."
+      ]},
+      {"h": "3. Surviving Sepsis 2021", "points": [
+        "Give **MRSA cover only if high risk**: he is.",
+        "Give **two Gram-negative agents if MDR risk is high**.",
+        "**Both inadequate and unnecessarily broad therapy increase mortality**."
+      ]},
+      {"h": "4. Microbiology", "points": [
+        "Be aware of the **ESKAPE pathogens**.",
+        "**Rapid molecular tests (2–6 hours)** identify the organism and **resistance genes** such as KPC, OXA-48, NDM, VIM, CTX-M and mecA.",
+        "They **cannot separate colonisation from infection**, so results must be interpreted clinically."
+      ]}
+    ],
+    "followup": "Which drug properties favour good tissue penetration?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman with septic shock has marked capillary leak and an AKI with creatinine 190 µmol/l. Rapid PCR on her blood culture detects Klebsiella with an NDM gene. The pharmacist asks whether to reduce the first dose because of her AKI.",
+    "questions": [
+      "How would you choose the antibiotic for this resistance mechanism?",
+      "How should β-lactams and aminoglycosides be dosed?",
+      "Should you reduce the day-1 dose for AKI?",
+      "What other factors alter dosing in critical illness?"
+    ],
+    "answer": [
+      {"h": "1. Match drug to mechanism", "points": [
+        "Resistance arises from **β-lactamases, porin loss, efflux pumps and altered targets**.",
+        "NDM is a **metallo-β-lactamase**: treat with **ceftazidime–avibactam plus aztreonam, or cefiderocol**.",
+        "For comparison: ESBL → carbapenem; **KPC → ceftazidime–avibactam or meropenem–vaborbactam**; OXA-48 → ceftazidime–avibactam.",
+        "Pseudomonas and Acinetobacter have **intrinsic resistance** and may need combinations, cefiderocol or colistin."
+      ]},
+      {"h": "2. PK/PD", "points": [
+        "**β-lactams are time-dependent (time > MIC)**, so give them as **extended or continuous infusions**.",
+        "**Aminoglycosides are concentration-dependent**, so the peak concentration matters."
+      ]},
+      {"h": "3. Day-1 dose", "points": [
+        "**Do not routinely reduce the day-1 dose for AKI.**",
+        "Sepsis and capillary leak **increase the volume of distribution**, so a **full loading dose** is needed to reach target concentrations.",
+        "Adjust later doses for renal function, guided by **TDM where available**."
+      ]},
+      {"h": "4. Other factors", "points": [
+        "**Augmented renal clearance** can cause underdosing.",
+        "**Renal replacement therapy** alters clearance.",
+        "**Obesity** requires weight-based adjustment."
+      ]}
+    ],
+    "followup": "Which antibiotics would you consider for a CNS infection, and what limits their penetration?"
+  }
+]

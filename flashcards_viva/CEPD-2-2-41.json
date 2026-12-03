@@ -1,0 +1,101 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old woman with severe pneumonia is ventilated on SIMV with a set tidal volume of 600 ml, rate 14 and PEEP 5 cmH₂O, FiO₂ 0.7. Peak airway pressure is 38 cmH₂O, she is fighting the ventilator, and the flow waveform shows expiratory flow not returning to zero before the next breath. PaO₂ 8.5 kPa, PaCO₂ 6.8 kPa.",
+    "questions": [
+      "What are your aims when ventilating her?",
+      "What mechanisms of ventilator-induced lung injury concern you?",
+      "What do the waveforms tell you, and what are the problems with SIMV here?",
+      "How would you change her settings?"
+    ],
+    "answer": [
+      {"h": "1. Aims", "points": [
+        "Treat **oxygenation or ventilation failure** while avoiding ventilator-induced lung injury.",
+        "**Accept abnormal gases if needed** rather than harm the lung to normalise them.",
+        "The ventilator should **support, not dominate**, the patient's own breathing."
+      ]},
+      {"h": "2. Lung injury", "points": [
+        "**Atelectrauma** from repeated opening and closing of alveoli.",
+        "**Barotrauma** from overdistension, which is why peak airway pressure is limited.",
+        "**Volutrauma** from gas trapping.",
+        "**Biotrauma**, in which lung injury contributes to multi-organ failure."
+      ]},
+      {"h": "3. Waveforms and SIMV", "points": [
+        "Waveforms help set and adjust modes: expiratory flow that **fails to return to zero** indicates gas trapping and **intrinsic PEEP**.",
+        "They also help to **spot asynchrony**, which she is showing.",
+        "SIMV delivers **set-volume mandatory breaths** synchronised by a trigger window and guarantees minute volume.",
+        "Because volume is fixed, **peak pressure is variable** and asynchrony is common, explaining her pressure of 38 cmH₂O."
+      ]},
+      {"h": "4. Safer settings", "points": [
+        "Use **small tidal volumes even if CO₂ rises** (permissive hypercapnia); the 2002 review predates ARDSnet, and **6 ml/kg is now standard**.",
+        "Keep **peak pressure ≤30 cmH₂O**.",
+        "Set **PEEP above the lower inflection point** to keep alveoli recruited and limit atelectrauma.",
+        "**Accept a PaO₂ of 8 kPa**, so her current oxygenation is acceptable.",
+        "Autoflow could help: volume is set but flow is automatic, giving the **lowest pressure for the set tidal volume** with decelerating flow; set a pressure alarm limit."
+      ]}
+    ],
+    "followup": "How does APRV differ from BIPAP, and why might it improve her oxygenation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old man is recovering from ARDS after 10 days of ventilation. He is now breathing spontaneously on BIPAP and you are planning his wean.",
+    "questions": [
+      "How does BIPAP work and how would you wean him using it?",
+      "How does pressure support work and how would you set it?",
+      "What is proportional assist ventilation?",
+      "What is automatic tube compensation and what are its limitations?"
+    ],
+    "answer": [
+      {"h": "1. BIPAP", "points": [
+        "BIPAP **time-cycles between an inspiratory pressure (Pinsp) and PEEP**.",
+        "The patient can **breathe spontaneously at both pressure levels**, which improves comfort and synchrony.",
+        "Because pressure is set, **tidal volume varies with compliance**.",
+        "Wean by **dropping Pinsp towards CPAP**."
+      ]},
+      {"h": "2. Pressure support", "points": [
+        "**Every breath is patient-triggered** and supported to a set pressure.",
+        "At least **8 cmH₂O** is needed just to overcome the resistance of the tube and valve.",
+        "The breath ends when **flow falls or the patient tries to exhale**.",
+        "**Adjust the rise time** to improve synchrony."
+      ]},
+      {"h": "3. Proportional assist", "points": [
+        "Support is **proportional to the patient's effort**, so the ventilator amplifies rather than overrides breathing.",
+        "It **cuts work of breathing by about 40%**.",
+        "**Volume assist** is used for stiff lungs; **flow assist** for COPD, starting at 80%."
+      ]},
+      {"h": "4. Tube compensation", "points": [
+        "Tube resistance is **flow-dependent**, so a fixed level of support cannot match it.",
+        "The ventilator **calculates the pressure drop across the tube** and compensates, an 'electronic extubation'.",
+        "It **cannot sense kinks or plugs** and should not be used above 35 cmH₂O.",
+        "**Comfortable modes reduce sedation needs**, which helps weaning."
+      ]}
+    ],
+    "followup": "Why does tidal volume vary on BIPAP, and what alarm would you set?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man with known COPD presents to the respiratory ward with an exacerbation. On controlled oxygen his arterial pH is 7.29 and PaCO₂ is raised. The ward team asks whether he should be intubated.",
+    "questions": [
+      "What is the role of non-invasive ventilation here?",
+      "What predicts success, and where can it be delivered?",
+      "If he needed invasive ventilation, how would you approach his obstructive physiology?"
+    ],
+    "answer": [
+      {"h": "1. Role of NIV", "points": [
+        "NIV **avoids intubation in COPD** exacerbations.",
+        "**Long-term NIV prolongs life** in COPD."
+      ]},
+      {"h": "2. Success and location", "points": [
+        "Outcome is best if **pH >7.25**, with only about **20% needing intubation**; his pH of 7.29 is in this range.",
+        "NIV is **possible on skilled wards**, not only on ICU."
+      ]},
+      {"h": "3. Invasive ventilation in COPD", "points": [
+        "Use waveforms to **check expiratory flow reaches zero** and to **detect intrinsic PEEP** from gas trapping.",
+        "Gas trapping causes **volutrauma**, so accept a raised CO₂ (permissive hypercapnia) rather than chase normal gases.",
+        "If proportional assist is used, choose **flow assist, starting at 80%**.",
+        "Aim to **support, not control**, his breathing."
+      ]}
+    ],
+    "followup": "What does a flow–time waveform look like in the presence of intrinsic PEEP?"
+  }
+]

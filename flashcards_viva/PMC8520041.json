@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man on ICU with status epilepticus and aspiration pneumonia develops a widespread erythematous rash. He was started on an anticonvulsant and co-trimoxazole 10 days ago. His temperature is 39.5°C, he has oral ulceration and lymphadenopathy, and his ALT is rising with eosinophils 1.8 × 10⁹/L.",
+    "questions": [
+      "How would you approach a new rash in this patient?",
+      "What features suggest a severe cutaneous drug reaction, and which are present?",
+      "What severe reactions would you consider, and which drugs cause them?",
+      "What is your immediate management?"
+    ],
+    "answer": [
+      {"h": "1. Approach", "points": [
+        "Skin complications occur in **up to 10% of ICU patients** and drug eruptions in 2–3% of inpatients; **take a new rash seriously in a patient on several newly started drugs**.",
+        "Take a **methodical history and examination**, checking **drug start dates against rash onset**: eruptions typically appear **4–14 days** after starting the drug, fitting his 10-day exposure.",
+        "About **90% of drug eruptions are morbilliform/maculopapular**, usually from antibiotics, NSAIDs and antiepileptics.",
+        "**Look in the mouth and eyes and test Nikolsky's sign** in any widespread rash, and seek early dermatology input."
+      ]},
+      {"h": "2. Red flags", "points": [
+        "**Fever >39°C**, **mucosal involvement** and **lymphadenopathy**, all present here.",
+        "**Abnormal LFTs or renal function**: his ALT is rising.",
+        "**Eosinophils >1 × 10⁹/L**: his count of 1.8 exceeds this.",
+        "A **positive Nikolsky sign**."
+      ]},
+      {"h": "3. Differential", "points": [
+        "**SJS/TEN**: caused by sulphonamides (such as co-trimoxazole), anticonvulsants, allopurinol and nevirapine.",
+        "**DRESS**: caused by anticonvulsants, allopurinol and dapsone; eosinophilia and organ involvement point towards it.",
+        "**AGEP**: sterile non-follicular pustules on erythema, often in folds, with fever and neutrophilia; >90% drug-related, mainly β-lactams."
+      ]},
+      {"h": "4. Management", "points": [
+        "**Stopping the causative drug is the most important step** in severe reactions: stop both suspects immediately.",
+        "Arrange **specialist treatment and organ support**.",
+        "**Keep the skin barrier intact** to prevent infection and complications."
+      ]}
+    ],
+    "followup": "How does the course of AGEP differ from SJS/TEN, and when would you question the diagnosis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 62-year-old obese diabetic woman has been on ICU for 2 weeks with faecal peritonitis and septic shock. She has required high-dose noradrenaline and has DIC. On review she has dusky, cold fingertips and toes on both hands and feet with palpable pulses, a sacral wound, and a blistered area under her NIV mask strap.",
+    "questions": [
+      "What is the likely cause of her digital changes and how would you manage them?",
+      "How are pressure ulcers classified and prevented?",
+      "Which devices cause pressure injury and how would you manage them?",
+      "How would you manage an extravasation of noradrenaline from a peripheral cannula?"
+    ],
+    "answer": [
+      {"h": "1. Symmetrical peripheral gangrene", "points": [
+        "**Distal ischaemia in ≥2 limbs without large-vessel occlusion**, consistent with palpable pulses.",
+        "Causes are **DIC, septic shock and high-dose vasopressors**, all present.",
+        "**Treat sepsis and reduce vasopressors**; consider epoprostenol and heparin.",
+        "**Delay amputation until the tissue has demarcated.**"
+      ]},
+      {"h": "2. Pressure ulcers", "points": [
+        "Pressure ulcers represent **acute skin failure from hypoperfusion**, typically over the **sacrum, heels, ischium and at device sites**.",
+        "Graded **1–4 by EPUAP**; assess risk with **Waterlow or Braden**.",
+        "Prevent by **turning at least 4-hourly**, pressure-relieving mattresses and good nutrition."
+      ]},
+      {"h": "3. Device-related ulcers", "points": [
+        "Culprits include **tracheal and NG tubes, NIV masks**, collars, stockings, SpO₂ probes and arterial and urinary catheters.",
+        "**Check the skin under every device on each ward round.**",
+        "Remove the pressure and use **moist dressings**; refer to **tissue viability for grade 3–4**.",
+        "Her obesity and diabetes also put her at risk of **intertrigo**: keep folds clean and dry, with barrier creams and topical antifungal if infected."
+      ]},
+      {"h": "4. Extravasation", "points": [
+        "High-risk agents include **vasopressors, calcium, potassium, bicarbonate, TPN, amiodarone and vancomycin**.",
+        "**Sedated patients can't report pain**, so extravasation may be detected late.",
+        "**Stop the infusion, aspirate, mark, photograph and elevate.**",
+        "Refer to **plastics for saline washout or liposuction** for high-risk agents, and **run vasopressors and irritant infusions centrally** where possible."
+      ]}
+    ],
+    "followup": "What are the skin features of small vessel vasculitis, and what systemic involvement must be excluded?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old, 70 kg man started carbamazepine for epilepsy 4 weeks ago. He now has fever of 38.9°C, a morbilliform rash spreading from the face to the trunk and limbs, facial oedema and cervical and axillary lymphadenopathy. Bloods show eosinophilia, atypical lymphocytes and ALT 640 IU/l. He has been treated for presumed infection for 3 days without improvement.",
+    "questions": [
+      "What is the likely diagnosis, and how would you confirm it clinically?",
+      "How does it arise?",
+      "How would you distinguish it from SJS/TEN?",
+      "Outline your initial management, including doses."
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**DRESS (drug reaction with eosinophilia and systemic symptoms)**: onset **2–6 weeks after starting the drug**, with fever and malaise first, so it is **often mistaken for infection**.",
+        "It is a **diagnosis of exclusion**: RegiSCAR requires an acute drug rash and hospitalisation plus **3 of 4** of fever >38°C, nodes at ≥2 sites, organ involvement and blood count changes. He meets all four.",
+        "Aromatic anticonvulsants, including **carbamazepine**, are classic culprits.",
+        "Take a **detailed drug history going back 2 months**; no drug is identified in 10–20%."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "There are **HLA associations**: **A*31:01 with carbamazepine** and B*58:01 with allopurinol.",
+        "**Toxic arene oxide metabolites accumulate**, producing a **drug-specific immune response**.",
+        "This triggers **reactivation of HHV-6/7, CMV and EBV**; the Japanese J-SCAR (DIHS) criteria include HHV-6 reactivation."
+      ]},
+      {"h": "3. Versus SJS/TEN", "points": [
+        "SJS/TEN has an earlier onset of **4–28 days**.",
+        "SJS/TEN causes **severe mucosal erosions at ≥2 sites** and a positive **Nikolsky sign**.",
+        "DRESS has **hepatitis in ≥50%, eosinophilia and atypical lymphocytes**.",
+        "Histology: DRESS shows a **dermal infiltrate**; SJS/TEN shows **full-thickness epidermal necrosis**."
+      ]},
+      {"h": "4. Management", "points": [
+        "**Withdraw the culprit** (all suspect drugs if life-threatening) and **swap the anticonvulsant to levetiracetam or valproate**.",
+        "With organ involvement give **prednisolone ≥1 mg/kg/day** (≥70 mg/day for him), **tapered over 3–6 months** to avoid relapse.",
+        "**NAC** is used in anticonvulsant cases.",
+        "Check LFTs, renal function, eosinophils and **troponin**, and **record the culprit clearly** to prevent re-exposure."
+      ]}
+    ],
+    "followup": "Which other drugs are recognised causes of DRESS?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old woman with DRESS from allopurinol deteriorates despite prednisolone. She is admitted to ICU with exfoliation of 25% of her skin, rising creatinine, a raised troponin with falling ejection fraction, eosinophils of 7000/µl and platelets of 60 × 10⁹/l.",
+    "questions": [
+      "Which organs are involved, and what are the specific risks?",
+      "How would you escalate immunosuppressive therapy?",
+      "What are the principles of her critical care management?",
+      "What is her prognosis?"
+    ],
+    "answer": [
+      {"h": "1. Organ involvement", "points": [
+        "**Kidney (10–30%)**: interstitial nephritis, classically with **allopurinol**.",
+        "**Heart**: **necrotising eosinophilic myocarditis carries ~50% mortality**.",
+        "Hepatitis is common, and **most deaths are from fulminant liver failure**; the lung may be involved up to ARDS.",
+        "Rarely, fatal **haemophagocytic syndrome**; late complications include encephalitis, thyroid disease and type 1 diabetes."
+      ]},
+      {"h": "2. Escalation", "points": [
+        "Steroid-resistant disease: **methylprednisolone 30 mg/kg/day for 3 days**.",
+        "Life-threatening disease: **steroids plus IVIG 1 g/kg/day for 2 days**.",
+        "Further options: **plasmapheresis, ciclosporin, cyclophosphamide, rituximab**.",
+        "Antivirals for HHV-6 reactivation."
+      ]},
+      {"h": "3. Critical care", "points": [
+        "**Manage exfoliation like a major burn**, with dermatology input.",
+        "Fluids, electrolytes, **warmth** and **high-calorie nutrition**.",
+        "**Watch for sepsis** with MRSA, E. coli and Candida."
+      ]},
+      {"h": "4. Prognosis", "points": [
+        "Overall mortality is **~10%**, mostly from fulminant liver failure.",
+        "Poor prognostic features are **eosinophils >6000/µl, low platelets and age**: she has all three.",
+        "Myocarditis adds a ~50% mortality risk."
+      ]}
+    ],
+    "followup": "What other conditions must be considered in the differential diagnosis of DRESS?"
+  }
+]

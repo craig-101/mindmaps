@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 27-year-old 70 kg man has been diagnosed dead using neurological criteria after a traumatic brain injury, and his family supports donation of the heart, lungs, liver and kidneys. He is on noradrenaline with a MAP of 60 mmHg, his urine output is 420 ml/h, his serum Na⁺ is rising and his temperature is 34.8°C. Echo shows impaired LV function.",
+    "questions": [
+      "How is death diagnosed using neurological criteria in the UK, and who is involved after diagnosis?",
+      "How would you manage his cardiovascular instability?",
+      "What is causing his polyuria, and how would you treat it?",
+      "How would you manage his lungs and temperature?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and team", "points": [
+        "DNC is the **irreversible loss of consciousness and the capacity to breathe**, with a known cause and drugs, cold and metabolic causes excluded.",
+        "It is performed by **two doctors registered ≥5 years, one a consultant**; the **UK time of death is the end of the first set of tests**.",
+        "The **SNOD** coordinates and approaches the family; **NORS** teams perform the retrieval; ~60% of the UK's ~1600 deceased donors a year are after DNC.",
+        "The **anaesthetist continues ICU management** through to retrieval, aiming to optimise the quality of transplantable organs."
+      ]},
+      {"h": "2. Cardiovascular", "points": [
+        "The **catecholamine surge** at brainstem death damages the myocardium.",
+        "An **impaired but structurally normal heart** may recover: **wait and reassess** rather than declining it.",
+        "**Vasopressin is first line** for vasodilatory shock.",
+        "Use **crystalloid, avoid starch**, and give blood if needed."
+      ]},
+      {"h": "3. Diabetes insipidus", "points": [
+        "DI is suggested by **urine output >4 ml/kg/h**; he is passing 420 ml/h, which is **6 ml/kg/h**, with rising Na⁺.",
+        "**Replace the water loss with hypotonic fluid.**",
+        "Give a **vasopressin infusion or desmopressin**.",
+        "**Steroids, T3 and insulin** are safe, but the evidence for them is weak."
+      ]},
+      {"h": "4. Lungs and temperature", "points": [
+        "Use **tidal volumes of 6–8 ml/kg ideal body weight** with **plateau pressure <30 cmH₂O**.",
+        "**Titrate PEEP to FiO₂.**",
+        "**Lung-protective ventilation increases the number of lungs transplanted**, so keep it going all the way to theatre.",
+        "**Hypothermia is common**: use active warming."
+      ]}
+    ],
+    "followup": "The donor has a cold ischaemia time constraint for the heart. Why do cardiothoracic organs affect the timing of the retrieval?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the anaesthetist for the multi-organ retrieval of a 70 kg donor after DNC. The heart, lungs, liver, pancreas and kidneys are to be retrieved. As you prepare to move him to theatre, a nurse notices his arm moving and is distressed.",
+    "questions": [
+      "What information do you need at handover?",
+      "Explain the movement and how you will manage spinal reflexes.",
+      "What monitoring and preparation do you need?",
+      "Describe the key events of the retrieval operation and your role in them."
+    ],
+    "answer": [
+      {"h": "1. Handover", "points": [
+        "Establish the **cause of injury and how death was diagnosed**.",
+        "**Confirm family assent.**",
+        "Know **which organs are to be retrieved** and the management plan, so you can prioritise their physiology.",
+        "**Facilitate the family's goodbye**, and introduce yourself to the SNOD and NORS team before transfer."
+      ]},
+      {"h": "2. Spinal reflexes", "points": [
+        "**Motor and autonomic spinal reflexes occur in up to 50%** of donors.",
+        "They are **not a sign of life**, but are **distressing to staff**, so explain this to the nurse.",
+        "Give an **NMBA before transfer and throughout**.",
+        "**Volatile agents or opioids blunt rises in BP and HR**: the donor is dead, so these drugs attenuate physiological responses and are **not 'anaesthesia'**."
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "**Arterial line, central venous catheter and urinary catheter.**",
+        "**Large-bore IV access** with blood available.",
+        "A **spare transducer** for the surgeons' cardiac pressure measurements.",
+        "Serial **ABGs** for lactate, glucose and electrolytes."
+      ]},
+      {"h": "4. The operation", "points": [
+        "A **moment of silence** precedes laparotomy and sternotomy; **disconnect the ventilator for the sternal saw**.",
+        "**Heparin 300 IU/kg** before aortic cannulation, i.e. **21,000 IU** for 70 kg; organs are removed in the order **heart, lungs, liver, bowel, pancreas, kidneys**.",
+        "**Palpating the heart causes instability**; **pull back the PA catheter before the SVC is clamped**; **prostaglandin into the PA causes profound hypotension**.",
+        "Help with bronchoscopy, recruitment and pulmonary vein gases, then **inflate the lungs with FiO₂ 0.5 to 15–20 cmH₂O before stapling**; treat arrhythmias as usual and **debrief all staff**, including porters."
+      ]}
+    ],
+    "followup": "Why can the time from referral to theatre be long, and how would you prepare the team for delays?"
+  }
+]

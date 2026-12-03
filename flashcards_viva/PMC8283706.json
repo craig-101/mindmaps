@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman is listed for elective colorectal resection. She has lost weight, reports exhaustion, walks slowly and has a weak grip. She takes amitriptyline, zopiclone and codeine, and has had two falls this year. Her nurse-led preassessment was 'unremarkable'.",
+    "questions": [
+      "Is she frail, and how would you measure it?",
+      "What does a comprehensive geriatric assessment involve, and what is the evidence for it?",
+      "What would you assess for cognition, mood and medication?",
+      "How would you approach the discussion of risk?"
+    ],
+    "answer": [
+      {"h": "1. Frailty", "points": [
+        "Frailty is **vulnerability to stressors with poor recovery**.",
+        "She meets the **Fried phenotype (≥3 of weight loss, exhaustion, low activity, slow gait, weak grip)**.",
+        "Rockwood's accumulated-deficit model gives the **Clinical Frailty Scale**, which should be recorded for every older patient; the Edmonton Frail Scale is multidomain.",
+        "Traditional nurse-led preassessment **misses frailty and cognition**, which is why it was 'unremarkable'."
+      ]},
+      {"h": "2. CGA", "points": [
+        "A **geriatrician-led MDT** (nurse, OT, physiotherapist, social worker) assessing medical, psychosocial and functional status, with an **individualised optimisation plan**, for example the POPS service.",
+        "Hip fracture: **reduced mortality**, better mobility and cost-effective.",
+        "Vascular surgery: **less delirium, fewer cardiac complications and shorter stay**.",
+        "Most studies assess more than they optimise, but guidance recommends adding CGA."
+      ]},
+      {"h": "3. Cognition, mood and drugs", "points": [
+        "Undiagnosed MCI affects **20–24% of elective** patients; **screen with MoCA** as cognition predicts delirium, with memory clinic referral.",
+        "Postoperative delirium affects **14–56%** of older patients.",
+        "Screen for **depression (5–10%) with HADS**.",
+        "Use a **STOPP/START review** of anticholinergics, sedatives and opioids, the drugs that cause falls and delirium."
+      ]},
+      {"h": "4. Shared decisions", "points": [
+        "Use P-POSSUM, SORT or NSQIP, with or without CPET.",
+        "After surgery frail patients have **early increased disability**, with long-term net reduction.",
+        "**Ask what outcome matters most to her**, not just the risk numbers.",
+        "Include **advance care planning** and expectations of ICU/HDU."
+      ]}
+    ],
+    "followup": "Which physical and functional assessments would you include, and which of them predicts mortality?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 80-year-old man with aortic stenosis and AF is listed for emergency laparotomy. He is hypovolaemic and hypothermic, and has prostatic symptoms.",
+    "questions": [
+      "How do age-related cardiovascular changes affect his response to hypovolaemia and anaesthesia?",
+      "What respiratory changes are relevant?",
+      "Why is fluid balance particularly difficult in older patients?",
+      "What neurological, musculoskeletal and skin issues should you anticipate?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular", "points": [
+        "**Stiff arteries increase SVR**, with LVH and **diastolic dysfunction**.",
+        "A **flat Frank–Starling curve** leaves little reserve.",
+        "**Downregulated β-receptors** give a weaker response to vasopressors.",
+        "Conduction disease, AF and aortic stenosis are common."
+      ]},
+      {"h": "2. Respiratory", "points": [
+        "Reduced compliance, FEV₁ and VC, with rising closing capacity.",
+        "**Closing capacity exceeds FRC supine by about 65 years**.",
+        "**Blunted responses to hypoxia and hypercapnia**.",
+        "OSA is more common and should be screened for."
+      ]},
+      {"h": "3. Renal and fluids", "points": [
+        "**50% of nephrons are lost by 75 years**, with lower GFR and poor sodium handling.",
+        "A **blunted RAAS** makes him intolerant of both hypovolaemia and hypervolaemia.",
+        "Prostatic obstruction and nephrotoxic drugs add further renal risk."
+      ]},
+      {"h": "4. Neuro, MSK and skin", "points": [
+        "Autonomic neuropathy causes **cardiovascular instability and aspiration**.",
+        "**Sarcopenia and poor shivering** with impaired thermoregulation, so monitor temperature.",
+        "**Thin skin** bruises easily and is prone to pressure injury.",
+        "Osteoporosis and fragility fractures demand careful positioning; cognitive impairment is very common in emergency patients (**up to 80%** undiagnosed MCI)."
+      ]}
+    ],
+    "followup": "How does the evidence for CGA differ between elective and emergency surgical populations?"
+  }
+]

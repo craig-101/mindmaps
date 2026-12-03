@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man has been ventilated for 12 days after severe pneumonia and has failed two extubation attempts. He is on FiO₂ 0.4 and PEEP 8 cmH₂O, his platelets and clotting are normal and he is haemodynamically stable. The team asks you to perform a percutaneous tracheostomy on the ICU.",
+    "questions": [
+      "What are the benefits of tracheostomy for him, and why choose a percutaneous rather than surgical approach?",
+      "What are the indications and contraindications?",
+      "How will you assess his neck?",
+      "How will you prepare for the procedure?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "Tracheostomy improves **comfort and reduces sedation needs**, helping weaning and shortening ICU stay.",
+        "It allows better **oral hygiene and nutrition** and **easier bronchial toilet**.",
+        "It **reduces dead space and resistance**, lowering the work of breathing.",
+        "Percutaneous takes **half the operating time**, is **done on ICU without transfer**, has **fewer stoma infections and less bleeding**, and gives a better cosmetic result."
+      ]},
+      {"h": "2. Indications and contraindications", "points": [
+        "Indications: **prolonged ventilation, difficult weaning** (both apply here), airway protection in coma and major head and neck surgery.",
+        "Contraindications: **children**; **high FiO₂, PEEP or airway pressures**; coagulopathy; cardiovascular instability.",
+        "Anatomical contraindications: **short neck, goitre or aberrant vessels**."
+      ]},
+      {"h": "3. Assessment", "points": [
+        "Check that the **cricoid is palpable above the sternum**.",
+        "Look for **tracheal deviation**.",
+        "Ask about **previous neck surgery or radiotherapy**.",
+        "Arrange **imaging if the anatomy is abnormal**."
+      ]},
+      {"h": "4. Preparation", "points": [
+        "He should be **anaesthetised, paralysed and starved**, on **FiO₂ 1.0**.",
+        "**Two doctors** are needed: one performs the procedure, one bronchoscopes; **always use bronchoscopic guidance**.",
+        "Extend the neck and **withdraw the tracheal tube to the cords** (or use an LMA) so the tube is not in the way of the needle."
+      ]}
+    ],
+    "followup": "What did the TracMan trial show about the timing of tracheostomy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are performing a Ciaglia-type percutaneous dilatational tracheostomy on a ventilated ICU patient. Two days later the nurse calls because the patient is desaturating and the tracheostomy tube appears to have moved.",
+    "questions": [
+      "Describe the steps of the Ciaglia technique.",
+      "What complications can occur during the procedure?",
+      "What are the early postoperative complications, and how would you manage displacement now?",
+      "What late complications should you warn about?"
+    ],
+    "answer": [
+      {"h": "1. Ciaglia technique", "points": [
+        "Infiltrate **local anaesthetic with adrenaline** and make a **1.5–2 cm horizontal incision**, then bluntly dissect down to the tracheal rings.",
+        "Insert the needle **between rings 1–2 and 3–4**, **aspirate air** to confirm tracheal placement and pass a **Seldinger guidewire**.",
+        "Make a first dilatation with a **14 Fr punch dilator**, then pass a guiding catheter over the wire.",
+        "Dilate with **serial dilators or a single (Blue Rhino) dilator**, then insert the tube loaded on a dilator."
+      ]},
+      {"h": "2. Peri-operative complications", "points": [
+        "**Mortality is <0.5%**, with an overall complication rate of 10–15%.",
+        "**Hypoxaemia is common**.",
+        "**Bleeding occurs in about 5%**, mostly minor.",
+        "**Posterior tracheal wall injury** and paratracheal placement."
+      ]},
+      {"h": "3. Early complications and displacement", "points": [
+        "Blockage from **clot, secretions or a tissue flap**.",
+        "**Stoma infection <5%** (versus 30% for surgical tracheostomy).",
+        "**Displacement is dangerous because the percutaneous stoma may close**.",
+        "At 2 days (**<10–14 days**) the tract is immature, so **re-intubate orally first** rather than force a new tube through the stoma."
+      ]},
+      {"h": "4. Late complications", "points": [
+        "**Voice change in 10–25%**.",
+        "**Tracheal stenosis in 6–7%**; symptoms appear only when the lumen is **50–75% occluded**.",
+        "**Use a smaller tracheal tube** for future intubations after tracheostomy.",
+        "Overall, **no significant long-term morbidity** has been shown."
+      ]}
+    ],
+    "followup": "What changes to tracheostomy safety practice followed NTSP and NAP4?"
+  }
+]
