@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old frail woman with chronic kidney disease has had a 3-hour laparotomy under sevoflurane with a fentanyl infusion and rocuronium. She was given morphine at the end of the case. Forty-five minutes after the anaesthetic was switched off she remains unresponsive in recovery, breathing slowly.",
+    "questions": [
+      "What is meant by delayed recovery of consciousness, and when would you become concerned?",
+      "Which patient and drug factors may be contributing in her case?",
+      "Describe your structured immediate approach.",
+      "What would you do if simple causes are excluded?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "There is **no agreed definition or incidence**; recovery should be judged against similar patients having similar surgery.",
+        "**Most patients should be rousable within 60 min** of the end of anaesthesia.",
+        "Most causes are **quickly treatable**, but some are catastrophic, so a structured search is needed rather than waiting."
+      ]},
+      {"h": "2. Contributing factors", "points": [
+        "**Elderly and frail** patients have greater CNS drug sensitivity; they have more fat, less water and muscle, a reduced GFR and reduced hepatic phase I metabolism, so drugs persist.",
+        "**Renal impairment** causes accumulation of morphine's active metabolite **M6G**, which sedates.",
+        "The **fentanyl context-sensitive half-time rises steeply after about 2 h**, so a 3-hour infusion will wear off slowly.",
+        "Opioids **sedate and cause hypercapnia**, and volatiles cause hypoventilation, which itself depresses consciousness.",
+        "**Residual neuromuscular block** can mimic unconsciousness, and is worse with hypothermia, acidosis, high Mg, low K or aminoglycosides."
+      ]},
+      {"h": "3. Structured approach", "points": [
+        "**ABC with full monitoring including capnography**, to detect hypoventilation and hypercapnia.",
+        "Assess **GCS, pupils and core temperature**; temperature should be measured if GA lasted >30 min.",
+        "**Arterial blood gas** for O₂, CO₂, glucose and electrolytes.",
+        "**Review risk factors, drugs given and their timings** in the anaesthetic record.",
+        "Check neuromuscular function with **quantitative monitoring, aiming for TOFR >0.9**."
+      ]},
+      {"h": "4. Next steps", "points": [
+        "**Reverse neuromuscular block** with sugammadex or neostigmine if residual block is present.",
+        "Give **antidotes**: naloxone for opioids, and consider flumazenil if benzodiazepines were given.",
+        "If unexplained, get an **early CT brain**, as a stroke must not be missed.",
+        "**Protect the airway** and admit to ICU for MRI and EEG if needed."
+      ]}
+    ],
+    "followup": "How might you prevent this situation in a patient with renal impairment at the preoperative stage?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man has had a TURP under general anaesthesia lasting 90 minutes with glycine irrigation. Twenty minutes after the end of surgery he is not waking. His glucose is normal and his capnography and TOF are satisfactory.",
+    "questions": [
+      "Which metabolic causes of delayed waking would you consider?",
+      "Which surgical factors can cause delayed recovery?",
+      "What drug-related syndromes may present with coma?",
+      "Which rare causes should be considered if no cause is found?"
+    ],
+    "answer": [
+      {"h": "1. Metabolic causes", "points": [
+        "**Hyponatraemia** after TURP from **glycine absorption**; other causes include SIADH and salt wasting.",
+        "**Hypernatraemia** may follow hypertonic saline.",
+        "**Hypo- or hyperglycaemia**, particularly in infants, diabetics and those with liver disease.",
+        "**Hypothermia**, so measure temperature if GA lasted >30 min.",
+        "Hypothyroidism may present as **myxoedema coma**, treated with IV thyroxine."
+      ]},
+      {"h": "2. Surgical factors", "points": [
+        "**Neurosurgery and CNS vascular surgery** carry a risk of stroke.",
+        "**Steep Trendelenburg** positioning may cause cerebral oedema.",
+        "**TURP**: glycine absorption with hyponatraemia.",
+        "**Cardiac bypass**: emboli, haemorrhage and hypothermia."
+      ]},
+      {"h": "3. Drug syndromes", "points": [
+        "**Serotonin syndrome**: coma, clonus and autonomic signs; triggers include methylene blue, tramadol, fentanyl and ondansetron.",
+        "**Central anticholinergic syndrome**, which can be treated with **physostigmine**.",
+        "Benzodiazepine effect, for which **flumazenil** should be considered."
+      ]},
+      {"h": "4. Rare causes", "points": [
+        "**Brainstem stroke**, which accounts for about 10% of perioperative strokes.",
+        "**Non-convulsive status epilepticus**, which can only be diagnosed with **EEG**.",
+        "**Functional coma**, which is a diagnosis of exclusion.",
+        "An **early CT brain** is needed if simple causes are excluded."
+      ]}
+    ],
+    "followup": "Why might an obese patient wake slowly after an isoflurane anaesthetic, and how should drug doses be calculated?"
+  }
+]

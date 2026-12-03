@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A theatre nurse reports a faint tingling when touching the metal case of an infusion pump. Let's talk about electrical safety.'",
+    "questions": [
+      "How does an earth fault lead to an electric shock?",
+      "Describe the classes and types of medical equipment.",
+      "What is the difference between macroshock and microshock?",
+      "What devices protect against electric shock, and what are their drawbacks in theatre?"
+    ],
+    "answer": [
+      {"h": "1. Earth faults", "points": [
+        "The **neutral is bonded to earth at the substation**, so the **live conductor carries the danger**.",
+        "The **fuse is on the live and blows only at amps**, so small fault currents will not blow it.",
+        "A **single fault may go unnoticed** apart from a 'fuzzy' feel; **two faults allow current through the person**.",
+        "On a dry antistatic floor (~20 kΩ) current is about **11.5 mA (painful)**; a wet hand touching a tap (<2 kΩ) gives about **115 mA, enough to cause VF**.",
+        "Any equipment that 'tingles' must be **taken out of service**."
+      ]},
+      {"h": "2. Classes and types", "points": [
+        "**Class 1**: earthed metal case; **Class 2**: double insulated, no earth; **Class 3**: <25 V AC or <60 V DC.",
+        "**Type B/BF** are for body connection; **F means floating**.",
+        "**Type CF is the only type suitable for direct cardiac connection**.",
+        "Even with intact insulation, **stray capacitance produces leakage current**; CF limits are 10% of B/BF (10 µA vs 100 µA)."
+      ]},
+      {"h": "3. Macro vs microshock", "points": [
+        "**Macroshock**: an external current **>50 mA can kill**.",
+        "**Microshock**: with an intracardiac path, **VF occurs at about 50 µA**, e.g. via pacing wires or saline-filled catheters.",
+        "**50 Hz is the most dangerous frequency**; MHz currents burn but do not cause VF."
+      ]},
+      {"h": "4. Protection", "points": [
+        "An **RCD trips on live–neutral imbalance**, but it **cuts all power**, which is a problem in ICU and theatre.",
+        "An **isolating transformer gives an earth-free supply**, so there is **no complete path through the patient**.",
+        "**Regular earth checks** by engineering."
+      ]}
+    ],
+    "followup": "Why are the leakage current limits for type CF equipment so much lower than for type BF?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a defibrillator and a diathermy machine and asks you to explain how each works and how to use them safely.",
+    "questions": [
+      "How does a defibrillator store and deliver energy?",
+      "Describe defibrillator waveforms.",
+      "Explain the principles of surgical diathermy.",
+      "Compare monopolar and bipolar diathermy, and explain how diathermy burns occur."
+    ],
+    "answer": [
+      {"h": "1. Defibrillator basics", "points": [
+        "A shock requires a peak of **about 125 kW**, more than a socket can provide, so energy is stored first.",
+        "A **capacitor of about 80 µF is charged to about 2500 V**; stored energy **E = ½CV²** ≈ 250 J.",
+        "In battery units an **oscillator and step-up transformer** generate the charging voltage."
+      ]},
+      {"h": "2. Waveforms", "points": [
+        "A **plain capacitor discharge** gives a high peak with a long tail.",
+        "**Monophasic** devices use a **critically damped sine wave** shaped by an inductor.",
+        "**Biphasic truncated exponential**: polarity reverses after about 4 ms; it achieves **higher first-shock success with less energy**.",
+        "**All new UK external defibrillators are biphasic**."
+      ]},
+      {"h": "3. Diathermy principles", "points": [
+        "At **>100 kHz current only heats**, with no nerve or muscle stimulation.",
+        "**Heat is proportional to current density (I²R)**, so heating occurs at the small active electrode.",
+        "**Cutting**: continuous current at about 500 kHz, 250 V; **coagulation**: bursts at about 8 kV, 6% of the time; about **200 W** in total."
+      ]},
+      {"h": "4. Monopolar, bipolar and burns", "points": [
+        "**Monopolar** uses a large passive plate and high power, but current may heat prostheses or affect pacemakers.",
+        "**Bipolar** has both electrodes in the forceps: precise with less cutting power, and **preferred with pacemakers**.",
+        "Output is isolated from earth, but **stray capacitance conducts at high frequency**; a **poorly attached plate plus an earthed object** can cause a burn, and a partly attached plate creates high current density.",
+        "Prevent by **full plate attachment with large contact area, nothing else touching the patient, stray-current alarms**, and **checking the plate site after long cases**."
+      ]}
+    ],
+    "followup": "Why is a frequency of about 500 kHz chosen for diathermy?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"A 50-year-old man has had burning neuropathic leg pain for two years after a nerve injury that has long since healed. He is low in mood, sleeps poorly and finds opioids and NSAIDs unhelpful. Let's talk about the role of the immune system in chronic pain.\"",
+    "questions": [
+      "How does chronic pain differ from acute pain, and what is 'sickness behaviour'?",
+      "What happens in the spinal cord after nerve injury to involve the immune system?",
+      "Which cytokines and neurotrophins are involved and how do they alter pain signalling?",
+      "What is the evidence that this happens in humans?"
+    ],
+    "answer": [
+      {"h": "1. Chronic versus acute pain", "points": [
+        "Acute pain is **protective**; chronic pain **serves no benefit**.",
+        "Chronic pain has **different mechanisms**, which is why opioids and NSAIDs are **less effective**.",
+        "**Sickness behaviour** — depression, lethargy, anxiety, poor sleep and hyperalgesia — **mirrors the response to infection**, suggesting an immune basis.",
+        "So mood and sleep should be **treated as part of the pain**."
+      ]},
+      {"h": "2. Neuroimmune activation", "points": [
+        "After nerve injury there is **more substance P and glutamate** release.",
+        "**ATP activates microglia**, which release **BDNF and IL-1β**; **MCP-1 draws in immune cells**.",
+        "Signalling involves **toll-like receptors 2 and 4**, **p38 MAPK → NF-κB**, and mast cell activation.",
+        "This forms a **positive feedback loop**, so **glia keep pain going after the injury has healed**."
+      ]},
+      {"h": "3. Cytokines and neurotrophins", "points": [
+        "**Pro-pain cytokines**: IL-1β, TNF-α and IL-6; **anti-pain**: IL-10, IL-4 and IL-13.",
+        "**TNF-α boosts NMDA and AMPA** receptor activity, increasing excitation.",
+        "**IL-6 weakens GABA and glycine** inhibition.",
+        "**NGF** acts on **TrkA receptors** in acute and chronic pain, maintains sodium channels and drives plasticity."
+      ]},
+      {"h": "4. Human data", "points": [
+        "Evidence comes from **CSF sampling studies**.",
+        "For example, **IL-6 tracks spinal stenosis**.",
+        "Numbers are **small**, but they support a **central neuroimmune theory** of chronic neuropathic pain."
+      ]}
+    ],
+    "followup": "How might explaining this biology to the patient help his management?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"If chronic neuropathic pain is a centrally mediated neuroimmune phenomenon, our treatments should change neuroimmune signalling. Tell me how current and emerging treatments might do this.\"",
+    "questions": [
+      "What is the evidence for monoclonal antibodies?",
+      "How might pulsed radiofrequency and spinal cord stimulation work?",
+      "How do antidepressants fit into this model?",
+      "What are the future directions?"
+    ],
+    "answer": [
+      {"h": "1. Antibodies", "points": [
+        "**Epidural etanercept** (anti-TNF) showed **no benefit**.",
+        "**Tocilizumab** (anti-IL-6) performed **better than dexamethasone**.",
+        "**Anti-NGF antibodies show the most promise**, consistent with NGF's role in plasticity.",
+        "Monoclonal antibodies **work only in certain pain conditions**."
+      ]},
+      {"h": "2. Neuromodulation", "points": [
+        "**Pulsed RF to the dorsal root ganglion** modifies glia, lowers IFN-γ and NK cells, and improves pain scores; epidural steroids remain debated.",
+        "**Spinal cord stimulation** is used in failed back surgery syndrome and CRPS.",
+        "It **lowers CSF VEGF**, BURST stimulation **raises IL-10**, and there are fewer immune proteins in CSF.",
+        "The most effective treatments **correlate with changes in neuroimmune peptides**."
+      ]},
+      {"h": "3. Antidepressants", "points": [
+        "Antidepressants **lower IL-1β and IL-6**.",
+        "**Amitriptyline reduces TLR4 signalling**; duloxetine is also used.",
+        "This offers a link between **depression and chronic pain** through shared immune mechanisms."
+      ]},
+      {"h": "4. Future", "points": [
+        "**Opioids may activate glia**, perhaps contributing to their poor efficacy in chronic pain.",
+        "Treatments may increasingly **target central immune cells**, leading to **personalised immunotherapy**.",
+        "**Modulating neurotrophins shows most promise**, but more clinical research is needed."
+      ]}
+    ],
+    "followup": "Why might opioids be less effective, or even counterproductive, in chronic neuropathic pain according to this model?"
+  }
+]

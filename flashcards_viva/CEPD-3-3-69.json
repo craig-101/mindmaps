@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Sleep is something we disturb every day as anaesthetists. Tell me about normal sleep architecture and how it changes through life.'",
+    "questions": [
+      "Define sleep and describe its normal cycle.",
+      "Describe the EEG features of each sleep stage.",
+      "How does sleep change with age?",
+      "What are the functions of sleep?"
+    ],
+    "answer": [
+      {"h": "1. Definition and cycle", "points": [
+        "Sleep is a **reversible state of unconsciousness**, and it is **active, not passive**.",
+        "It comprises **NREM (stages 1–4) and REM** sleep.",
+        "A cycle lasts **~90 min, with 3–6 cycles per night**.",
+        "**Deep slow wave sleep dominates early** in the night and **REM later**."
+      ]},
+      {"h": "2. EEG stages", "points": [
+        "**Stage 1**: theta 3–7 Hz with hypnic jerks; lasts 5–10 min and the subject is easily roused.",
+        "**Stage 2**: **sleep spindles 12–15 Hz and K-complexes**; it makes up 50% of total sleep.",
+        "**Stages 3–4 (SWS)**: delta 0.5–2 Hz at >75 µV, with stage 4 >50% delta; hard to rouse and disorientated on waking; growth hormone is secreted.",
+        "**REM**: low-voltage saw-tooth EEG, **atonia except the diaphragm**, vivid dreams, with tonic and phasic phases.",
+        "Stages 3 and 4 are now merged into N3 by the AASM."
+      ]},
+      {"h": "3. Age", "points": [
+        "**Neonates: 16–18 h, 50% REM.**",
+        "Age 2: 10 h, 20–25% REM.",
+        "**Adults: 6–8 h, 15–20% REM.**",
+        "The elderly have **fragmented sleep with less REM**."
+      ]},
+      {"h": "4. Functions", "points": [
+        "**Energy conservation**: metabolism falls by about 10%.",
+        "**Memory consolidation.**",
+        "It is **not primarily for tissue repair**.",
+        "An activity–inactivity cycle is **present in all organisms**."
+      ]}
+    ],
+    "followup": "What is the role of orexin, and what happens when it is deficient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man is on the ward after major abdominal surgery with a morphine PCA. On nights 2–4 the nurses record episodes of desaturation while he is asleep, despite good daytime saturations.",
+    "questions": [
+      "How does sleep affect breathing, and why is REM sleep worst?",
+      "What other physiological changes occur during sleep?",
+      "How do surgery and anaesthesia disturb sleep?",
+      "How is the timing of sleep controlled?"
+    ],
+    "answer": [
+      {"h": "1. Respiration", "points": [
+        "In NREM, **minute ventilation falls by 25% and airway resistance doubles**.",
+        "**Hypoxic and hypercarbic drives are reduced.**",
+        "In REM, breathing is irregular and there is **intercostal atonia**, leaving the diaphragm alone.",
+        "Hence **hypoxaemia is almost always worse in REM**."
+      ]},
+      {"h": "2. Other systems", "points": [
+        "**BP, HR and CO fall in NREM** under parasympathetic dominance, but there are **surges in phasic REM**.",
+        "**Cerebral blood flow rises 50–100% in REM.**",
+        "GFR falls and ADH rises; thermoregulation is preserved and core temperature falls ~0.5°C.",
+        "Melatonin rises from about 9 pm and cortisol troughs in the early morning."
+      ]},
+      {"h": "3. Surgery and anaesthesia", "points": [
+        "**On night 1 there is no SWS or REM**, due to opioids and the stress response.",
+        "**REM rebound occurs on nights 2–5**, explaining his timing.",
+        "This rebound is associated with **episodic hypoxaemia**, compounded by opioid-induced reduction in respiratory drive."
+      ]},
+      {"h": "4. Control", "points": [
+        "The **suprachiasmatic nucleus** is the clock; it free-runs at ~24.5 h and is **entrained by light (zeitgebers)**; jet lag and shift work disrupt it.",
+        "Sleep timing reflects **Process C (circadian) plus Process S (sleep debt)**.",
+        "Wakefulness is maintained by the **RAS (ACh, NA, DA, histamine)**, which is why antihistamines sedate.",
+        "SWS is driven by **GABA from the basal forebrain**; REM by **pontine cholinergic** neurones, with orexin deficiency causing narcolepsy."
+      ]}
+    ],
+    "followup": "Why might his risk of desaturation peak several nights after surgery rather than on the first night?"
+  }
+]

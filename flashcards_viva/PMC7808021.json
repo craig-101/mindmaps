@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old man is brought in after a fall from a ladder. He was briefly lucid but his GCS has now fallen to 8 and he is intubated. You are reviewing his CT head before neurosurgical referral.",
+    "questions": [
+      "How would you review a CT head systematically?",
+      "How do you distinguish an extradural from a subdural haematoma on CT?",
+      "How do you tell a skull fracture from a suture?",
+      "What signs of mass effect would you look for?"
+    ],
+    "answer": [
+      {"h": "1. Systematic review", "points": [
+        "Use **all three windows**: brain, bone and soft tissue.",
+        "Work **from outside in**: soft-tissue window for the scalp, bone window for skull and sinuses, then the brain for extra-axial spaces, parenchyma and ventricles.",
+        "Remember **image right is the patient's left**, and compare with older scans."
+      ]},
+      {"h": "2. Extradural vs subdural", "points": [
+        "**Extradural**: lens shaped, often with a fracture, **does not cross sutures** but can cross the midline.",
+        "**Subdural**: crescent shaped, **crosses sutures** but not the midline; may extend along the falx and tentorium.",
+        "**Acute blood is bright**, fading over days to weeks."
+      ]},
+      {"h": "3. Skull injury", "points": [
+        "A **fracture is a straight lucent line**; a suture is wavy with a sclerotic edge.",
+        "Skull base fractures may show only **fluid levels or air**.",
+        "Look for **coup and contrecoup** injury."
+      ]},
+      {"h": "4. Mass effect", "points": [
+        "**Effaced sulci and ventricles**; check the vertex sulci and third ventricle for subtle swelling.",
+        "Herniation: **subfalcine, uncal or tonsillar**.",
+        "In atrophy structures are pulled towards the lesion, whereas mass effect pushes them away.",
+        "A **normal CT does not exclude raised ICP**."
+      ]}
+    ],
+    "followup": "What would make you look for hydrocephalus, and how does it appear on CT?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman on the ward develops sudden right-sided weakness and aphasia 90 minutes ago. The stroke team want an urgent CT and ask whether she needs further imaging before possible thrombectomy.",
+    "questions": [
+      "What are the indications for CT head?",
+      "What are the early CT signs of ischaemic stroke?",
+      "When would you use contrast, CTA or CTV?",
+      "How does CT acquire and display its images?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Head injury** according to NICE criteria.",
+        "**Acute neurological deficit or stroke**.",
+        "**Thunderclap headache**, looking for subarachnoid haemorrhage in the cisterns and sulci.",
+        "Shunt malfunction and suspected raised ICP."
+      ]},
+      {"h": "2. Stroke signs", "points": [
+        "**Hyperdense vessel sign**.",
+        "**Loss of grey–white differentiation**.",
+        "**Swelling and herniation** develop later.",
+        "**CTA** is needed to plan thrombectomy."
+      ]},
+      {"h": "3. Contrast and angiography", "points": [
+        "**Contrast** helps in infection and tumour: tumours show oedema and enhance; an abscess shows **ring enhancement**.",
+        "**CTA** for aneurysm, AVM and thrombectomy planning.",
+        "**CTV** for venous sinus thrombosis.",
+        "Scan above the lens to spare the eyes; ask radiology about CTA or CTV when needed."
+      ]},
+      {"h": "4. Basics", "points": [
+        "A **spiral acquisition** of the whole head produces a **density map** in which bone is white.",
+        "**Thick slices give tissue contrast**; thin slices give detail.",
+        "Images are viewed with **brain, bone and soft-tissue windows**, each showing different structures."
+      ]}
+    ],
+    "followup": "A patient with subarachnoid haemorrhage becomes drowsy on day 2. What might the CT show?"
+  }
+]

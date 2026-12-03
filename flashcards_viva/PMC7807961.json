@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are pre-alerted that a 22-year-old man with a single stab wound to the left chest is arriving at your major trauma centre. On arrival he has no palpable pulse but is making agonal respiratory efforts; he lost his output 4 minutes ago. The emergency physician prepares for resuscitative thoracotomy.",
+    "questions": [
+      "What is resuscitative thoracotomy and what can it fix?",
+      "Is he an appropriate candidate? What are the indications and expected survival?",
+      "What conditions must be in place before it is performed?",
+      "Describe the clamshell technique and how you would restart the heart."
+    ],
+    "answer": [
+      {"h": "1. What RT is", "points": [
+        "An **immediate thoracotomy in peri-arrest or arrest after trauma**, done where the patient is (ED or prehospital), often by non-surgeons; UK major trauma centres must offer it.",
+        "It can **release cardiac tamponade** and **repair a cardiac wound**.",
+        "It allows **compression of the descending aorta** and **control of intrathoracic or hilar bleeding**."
+      ]},
+      {"h": "2. Indications and survival", "points": [
+        "Mainly for **penetrating chest trauma, peri-arrest or recent arrest**; check epigastric, axillary and posterior wounds too.",
+        "**EAST** gives a **strong recommendation if pulseless with signs of life**, as here; in blunt trauma without signs of life it is recommended against.",
+        "In EAST data (10,238 patients), **penetrating chest trauma with signs of life had 21% survival**, versus 8% without.",
+        "The **best outcome is a single low-energy knife wound with tamponade**; cardiac stabs have ~35% survival, while blunt trauma is 0–2%."
+      ]},
+      {"h": "3. ERC '4 Es'", "points": [
+        "**Expertise** within a governance framework.",
+        "**Equipment**: simple and prepacked.",
+        "**Environment** suitable to operate.",
+        "**Elapsed time**: start **within 10 min of arrest (maximum 15)**; he is at 4 minutes, so within the window."
+      ]},
+      {"h": "4. Clamshell and restarting the heart", "points": [
+        "Supine with 360° access; others manage airway and IV **in parallel, not before RT**. Gloves and quick skin prep only.",
+        "**Bilateral 4th-space mid-axillary thoracostomies** joined across the sternum with scissors or a Gigli saw; rib spreader for exposure.",
+        "Tent and **open the pericardium vertically** to spare the phrenic nerve, scoop out clot and close the wound with suture, staples or a finger.",
+        "Flick the heart, then **two-handed massage**, milking from apex upwards building to 80/min; for **VF**, close the chest and shock externally or use **internal paddles 10 J → 20 J**."
+      ]}
+    ],
+    "followup": "How would your decision differ if he had been in a high-speed car crash with no signs of life?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Following a clamshell thoracotomy for a stab wound to the right ventricle, the patient has return of spontaneous circulation. His BP is 70/40 mmHg, temperature 33°C, and he starts to move and grimace. The team asks you to take over.",
+    "questions": [
+      "What is the anaesthetist's role in resuscitative thoracotomy?",
+      "How would you anaesthetise him now?",
+      "What are your resuscitation priorities after ROSC?",
+      "What team and governance issues arise?"
+    ],
+    "answer": [
+      {"h": "1. Anaesthetist's role", "points": [
+        "Anaesthetists **resuscitate, anaesthetise after ROSC, lead, and may operate**.",
+        "When pre-alerted, **prepare blood, a rapid infuser and theatre**.",
+        "Airway and IV access run **in parallel** with RT, not before it."
+      ]},
+      {"h": "2. Anaesthesia", "points": [
+        "**No anaesthesia is needed in arrest**, but patients **may wake after ROSC**, as here.",
+        "Give **ketamine about 1 mg/kg, titrated down if unstable**; low-dose ketamine is used if the patient starts waking.",
+        "For a peri-arrest patient, use a **reduced-dose RSI** (fentanyl, ketamine, rocuronium).",
+        "**Fentanyl's sympatholysis can precipitate collapse**, so use it cautiously."
+      ]},
+      {"h": "3. Post-ROSC resuscitation", "points": [
+        "Transfuse **1:1 red cells:FFP**, with cryoprecipitate, platelets and **TXA**.",
+        "Use a **warm rapid infuser**: temperature **below 32°C hinders ROSC**, and he is already cold.",
+        "**Correct K⁺ and Ca²⁺**.",
+        "Move to **theatre for definitive repair**, then ICU."
+      ]},
+      {"h": "4. Team and governance", "points": [
+        "Wear PPE and **beware sharps from cut ribs**.",
+        "Hold a **hot debrief** for staff.",
+        "**Preserve forensic evidence** and document carefully.",
+        "An **SOP, training and standard kit** should be agreed with cardiothoracic surgeons."
+      ]}
+    ],
+    "followup": "Why does gunshot injury carry a worse prognosis than a stab wound for resuscitative thoracotomy?"
+  }
+]

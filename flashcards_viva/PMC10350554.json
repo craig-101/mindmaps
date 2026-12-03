@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman with short bowel syndrome has been on home TPN for 6 years. She has had four episodes of line sepsis, including one fungal, and is running out of central venous access. She is referred for intestinal transplant assessment.",
+    "questions": [
+      "What are the indications for intestinal transplantation?",
+      "How are patients selected?",
+      "What would your preoperative assessment include?",
+      "What types of graft are there, and what donor factors matter?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Irreversible intestinal failure on TPN plus complications**.",
+        "**Recurrent line sepsis, especially fungal**, and **loss of central venous access**, both present here.",
+        "**Intestinal failure-associated liver disease (IFALD)**.",
+        "**Ultrashort gut <50 cm** even without complications; also frozen abdomen, desmoid and portomesenteric thrombosis."
+      ]},
+      {"h": "2. Selection", "points": [
+        "Decided at a **UK national (NASIT) MDT meeting** held monthly.",
+        "**Excluded**: unresectable cancer, non-compliance and no vascular access.",
+        "Older series report **1/5/10-year survival of 75%/54%/42%**.",
+        "**Transplant becomes cheaper than TPN by year 5**."
+      ]},
+      {"h": "3. Preoperative assessment", "points": [
+        "**ECG, echo and CPET**, with stress testing if risk factors.",
+        "**Coagulation and thrombophilia screen**, with an anticoagulation plan for venous thrombosis.",
+        "**Venogram to confirm a patent SVC**; DSA is the gold standard, with **early radiological access** if difficult. Assess access **before the day of surgery**.",
+        "**Smoking cessation, psychology and pain team** input."
+      ]},
+      {"h": "4. Grafts and donors", "points": [
+        "**Isolated bowel ± right colon** or **multivisceral (± liver)**; IFALD stage 2 needs a liver.",
+        "Donors: **DBD under 50 years, ICU stay <1 week, Na <155**.",
+        "**Donor weight 50–80% of recipient**, and **cold ischaemia <6 h**.",
+        "An **abdominal wall transplant** aids closure and also acts as a rejection monitor."
+      ]}
+    ],
+    "followup": "Why is a recipient's abdominal wall a concern at the end of the operation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising the same patient for an isolated intestinal transplant. The dissection phase has been bloody because of adhesions, and the surgeons are about to reperfuse the graft.",
+    "questions": [
+      "How would you set up for this case?",
+      "Describe the surgical phases and their haemodynamic consequences.",
+      "What metabolic and coagulation problems do you anticipate?",
+      "What are the postoperative issues?"
+    ],
+    "answer": [
+      {"h": "1. Set-up", "points": [
+        "**Allow ≥1 h for lines**: five-lumen CVC, large-bore line to a rapid infuser, arterial line, cardiac output monitoring or TOE.",
+        "**Volatile maintenance is preferred**, given reperfusion and TPN-related fatty liver.",
+        "**Neuromuscular block infusion**.",
+        "Blood bank: **10 RBC, 4 FFP, 2 platelets**; **stop TPN intraoperatively** because of its potassium load."
+      ]},
+      {"h": "2. Surgical phases", "points": [
+        "**Dissection takes about 2 h**, with adhesions and bleeding.",
+        "**Vascular phase**: SMA to aorta with a partial clamp, SMV to portal vein or IVC; **heparin before vascular clamping**.",
+        "**Post-reperfusion syndrome occurs in 48%** (MAP falling >30%), and MAP and SVR may fall for 120 min.",
+        "Often **5–15 L crystalloid plus albumin 5%**, although **excess fluid harms the graft**."
+      ]},
+      {"h": "3. Metabolic and coagulation", "points": [
+        "**TEG/ROTEM** at the start, after dissection and with bleeding.",
+        "**Lactic acidosis from the gut** and **hyperkalaemia on reperfusion**: correct acidosis early and give calcium.",
+        "**Glucose 6–10 mmol/L if the pancreas is included**.",
+        "Maintain **normothermia** and **pad pressure areas** because of osteoporosis."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Ventilate for several hours** because of acidosis and fluid shifts.",
+        "**IV opioid/PCA** is usually used rather than an epidural.",
+        "Monitor **bladder pressure for abdominal compartment syndrome**.",
+        "**Rejection is common** (the most immunogenic organ); PTLD and GVHD are more common. Survival at 90 days/1 yr/5 yrs is **95%/88%/74%**."
+      ]}
+    ],
+    "followup": "What tacrolimus trough levels are targeted, and what clinical sign may suggest rejection?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a Hudson mask, nasal cannulae and a face mask with a reservoir bag. \"Let's talk about how we deliver oxygen to patients on the ward, and why the FiO₂ they actually receive may differ from what we think.\"",
+    "questions": [
+      "How can oxygen delivery devices be classified?",
+      "What is the peak inspiratory flow of a normal adult, and how would you estimate it?",
+      "What is the key rule that determines whether FiO₂ is fixed or variable?",
+      "Explain how each of these three devices performs."
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "Devices are **fixed vs variable performance**, also described as **patient-independent vs patient-dependent**.",
+        "They can also be classed as **low flow vs high flow**.",
+        "The key determinant is the **fresh gas flow compared with the patient's peak inspiratory flow**."
+      ]},
+      {"h": "2. Peak inspiratory flow", "points": [
+        "At a respiratory rate of 10 with an **I:E ratio of 1:2**, each breath lasts 6 s, so **inspiratory time is 2 s**.",
+        "A 500 ml tidal volume over 2 s gives a **mean inspiratory flow of 15 L/min**.",
+        "Peak flow is about **2–3 × mean**, so **~30–40 L/min**.",
+        "It is **higher in sick, dyspnoeic patients**, which is exactly when accurate FiO₂ matters most."
+      ]},
+      {"h": "3. The rule", "points": [
+        "If **fresh gas flow exceeds peak flow**, the FiO₂ is **fixed** (patient-independent).",
+        "If **fresh gas flow is below peak flow**, **room air is entrained** and dilutes the oxygen, so the **FiO₂ is unknown**.",
+        "This applies to face masks and T-pieces alike."
+      ]},
+      {"h": "4. The devices", "points": [
+        "**Nasal cannulae (1–3 L/min) and the Hudson mask** are low-flow, variable-performance devices: oxygen is **diluted by room air** and FiO₂ depends on the **breathing pattern**.",
+        "A **tight-fitting mask with a reservoir bag** is low-flow but fixed performance, because the **reservoir meets peak demand**.",
+        "Anaesthetic breathing systems are also low-flow fixed-performance devices for the same reason.",
+        "**Dialled FiO₂ is not the same as delivered FiO₂**."
+      ]}
+    ],
+    "followup": "How does modern high-flow nasal oxygen overcome the problem of peak inspiratory flow?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old with pneumonia has a respiratory rate of 32 breaths/min and is on a venturi mask labelled 60% at 10 L/min of oxygen. The nurse asks why his saturations are not improving despite the \"60% oxygen\". The examiner asks you to explain.",
+    "questions": [
+      "How does a venturi device work?",
+      "Calculate the total flow delivered by this mask, and compare it with a 40% venturi.",
+      "Why may this patient not be receiving 60% oxygen?",
+      "How could you improve his oxygen delivery?"
+    ],
+    "answer": [
+      {"h": "1. Venturi principle", "points": [
+        "By the **Bernoulli principle**, a high-velocity oxygen jet **entrains room air** at a fixed ratio.",
+        "The **Ventimask** is colour-coded and labelled with its FiO₂ and the required O₂ flow.",
+        "A **remote venturi** sits near the wall supply with wide-bore tubing and a humidifier, but its dialled FiO₂ is **not guaranteed at the airway**.",
+        "**Back-pressure** alters the entrainment ratio."
+      ]},
+      {"h": "2. The calculation", "points": [
+        "**Air entrained = O₂ flow × (1 − FiO₂)/(FiO₂ − 0.2)**.",
+        "At FiO₂ 0.6: 10 × 0.4/0.4 = 10 L/min air, so **O₂ : air = 1 : 1** and **total flow is 20 L/min**.",
+        "At FiO₂ 0.4: 10 × 0.6/0.2 = 30 L/min air, giving a **total of 40 L/min**.",
+        "So **higher FiO₂ means lower total flow**; at FiO₂ 1.0 there is no entrainment at all."
+      ]},
+      {"h": "3. Why he is not getting 60%", "points": [
+        "20 L/min is **below his peak inspiratory flow**, which in a sick, dyspnoeic patient is above the normal ~30–40 L/min.",
+        "He therefore **entrains extra room air** around the mask and his FiO₂ is **diluted**.",
+        "**The patients needing most oxygen breathe fastest**, so the device fails when it matters most.",
+        "Turning wall flow above 10 L/min is limited (the flowmeter **whistles**); **fixed performance is only achieved at FiO₂ ≤ 0.4 with 10 L/min**."
+      ]},
+      {"h": "4. Solutions", "points": [
+        "Use **two venturis via a Y-piece** to double total flow.",
+        "Use a **reservoir mask** for high FiO₂.",
+        "**Match total flow to demand**, and **prescribe the device and flow**, not just a percentage.",
+        "Current practice is to **target SpO₂ per BTS guidance**; high-flow nasal oxygen (up to 60 L/min, heated and humidified) meets peak flow reliably."
+      ]}
+    ],
+    "followup": "A 24% venturi runs at only 2 L/min of oxygen. Why is it nevertheless a fixed-performance device?"
+  }
+]

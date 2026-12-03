@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man presents with painless jaundice, weight loss and back pain. He was diagnosed with type 2 diabetes 4 months ago. A pancreas-protocol CT shows a mass in the head of the pancreas abutting the superior mesenteric vein. He is referred for possible pancreaticoduodenectomy.",
+    "questions": [
+      "What are the typical features of pancreatic cancer?",
+      "How should he be investigated and staged?",
+      "How is resectability classified, and where does he fit?",
+      "Should he have biliary drainage or neoadjuvant therapy before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Presentation", "points": [
+        "Pancreatic cancer accounts for **2.6% of new cancers but 4.7% of cancer deaths**, peaking at 85–89 years.",
+        "Onset is **insidious**: pain, back pain, weight loss and **painless jaundice**.",
+        "**New diabetes or a rising HbA1c can be a sign**, so his recent diagnosis is relevant.",
+        "Over 95% are exocrine, mostly **ductal adenocarcinoma**."
+      ]},
+      {"h": "2. Investigation", "points": [
+        "**Pancreas-protocol CT first, before biliary drainage**.",
+        "**EUS biopsy** with or without ERCP; PET-CT; MRI for cysts and the liver.",
+        "**Staging laparoscopy** if Ca19-9 is high.",
+        "TNM staging predicts 5-year survival; arterial anatomy varies, so **CT angiography** helps planning."
+      ]},
+      {"h": "3. Resectability (NCCN)", "points": [
+        "**Resectable**: no or minimal SMV/SMA contact.",
+        "**Borderline**: vessel abutment with or without venous encasement – he is likely borderline.",
+        "**Locally advanced**: arterial encasement.",
+        "At presentation only 5.7% are resectable, 26.7% borderline or locally advanced and **67.6% metastatic**."
+      ]},
+      {"h": "4. Drainage and neoadjuvant therapy", "points": [
+        "**Do not delay resectable surgery for biliary drainage**; stent only if optimisation is needed (metal stent if unresectable).",
+        "**Borderline tumours may benefit from neoadjuvant therapy**: PREOPANC showed improved 5-year survival (20.5% vs 6.5%).",
+        "Neoadjuvant therapy makes up to **20% of locally advanced tumours resectable**.",
+        "Adjuvant chemotherapy starts ≥6 weeks after surgery, but only half receive it; 5-year survival after curative surgery is about 20%."
+      ]}
+    ],
+    "followup": "Describe the blood supply of the pancreas and why the SMV and SMA matter so much for resection."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are anaesthetising for a list of pancreatic resections. Tell me about the operations and the tumours you might encounter.'",
+    "questions": [
+      "Describe the relevant gross anatomy and histology of the pancreas.",
+      "What does a Whipple procedure involve, and how do the other resections differ?",
+      "What neuroendocrine tumours of the pancreas do you know?",
+      "What are the non-cancer indications for pancreatic surgery?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy and histology", "points": [
+        "The pancreas is **retroperitoneal**, with head (and uncinate process), neck, body and tail; the **SMA and SMV pass behind the neck**, where the portal vein forms.",
+        "The **duct of Wirsung joins the CBD at the ampulla of Vater** (sphincter of Oddi); pancreas divisum carries a pancreatitis risk.",
+        "The head is supplied by pancreaticoduodenal arcades (GDA and SMA), the body and tail by splenic artery branches.",
+        "**Exocrine acini** secrete enzymes (stimulated by secretin and CCK); **islets** contain α (glucagon), β (insulin, >70%) and δ (somatostatin) cells."
+      ]},
+      {"h": "2. Operations", "points": [
+        "**Whipple**: three anastomoses – **pancreatico-, hepatico- and gastrojejunostomy**; know which are at risk.",
+        "Pylorus-preserving or pylorus-resecting variants (PPPD/PRPD) aim to improve nutrition.",
+        "**Distal pancreatectomy**, with or without splenectomy, needs **no anastomoses**.",
+        "**Total pancreatectomy** causes **brittle diabetes** (endocrine readmissions 18.6%); central pancreatectomy is for benign neck lesions <2 cm."
+      ]},
+      {"h": "3. Neuroendocrine tumours", "points": [
+        "They form **<5% of pancreatic tumours**, and only 10–30% are functional; peak age 40–69.",
+        "**Insulinoma** causes hypoglycaemia and is <10% malignant.",
+        "Glucagonoma, **gastrinoma (Zollinger–Ellison)**, VIPoma and somatostatinoma are mostly malignant.",
+        "Always **check for hormone effects** preoperatively."
+      ]},
+      {"h": "4. Non-cancer indications", "points": [
+        "**Necrotising pancreatitis**: endoscopic or VARD step-up approach.",
+        "**Chronic pancreatitis**: Frey or Beger duct drainage, or islet autotransplant.",
+        "**Trauma**: duct injury drives morbidity; emergency distal resection has a 50% complication rate."
+      ]}
+    ],
+    "followup": "What metabolic problems would you anticipate after a total pancreatectomy, and why?"
+  }
+]

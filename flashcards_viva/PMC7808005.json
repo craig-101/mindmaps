@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called at 02:00 to help a CT1 trainee who has just given an emergency laparotomy patient 'rocuronium' at the end of the case instead of neostigmine. Both were drawn up in 5 ml syringes with handwritten labels. The patient is still anaesthetised and stable.",
+    "questions": [
+      "How do you manage the immediate situation?",
+      "How would you classify this error, and what factors contributed?",
+      "What could have prevented it at the level of the individual?",
+      "What should happen after the case?"
+    ],
+    "answer": [
+      {"h": "1. Immediate management", "points": [
+        "Keep the patient anaesthetised: NAP5 showed **syringe swaps cause awareness**, so **use depth monitoring with TIVA and relaxants**.",
+        "Make sure reversal agents are available; **sugammadex** is one of the emergency drugs that should be reliably stocked.",
+        "**Keep used ampoules until the end of the case** so that what was given can be confirmed."
+      ]},
+      {"h": "2. Classification and contributing factors", "points": [
+        "Errors can be classified **by stage** (selection to monitoring), **by cause or mechanism**, psychologically, or **by clinical impact**.",
+        "This is a **slip**: slips and lapses affect even **experienced staff on routine tasks**, e.g. picking the wrong vial, label or syringe.",
+        "Risk factors present here: **out of hours, very junior staff, distraction and fatigue**.",
+        "Anaesthetists **prescribe, prepare and give drugs alone and fast**, in a distracting environment, with high-risk drugs."
+      ]},
+      {"h": "3. Individual habits", "points": [
+        "**Reserve 5 ml syringes for relaxants** so they look different from other drugs.",
+        "Use **ISO 26825 colour-coded labels**, or **prefilled syringes** for high-risk drugs.",
+        "Prepare **one syringe from one ampoule at a time**, and **discard it if preparation is interrupted**.",
+        "**Discard unused drugs at the end of each case**."
+      ]},
+      {"h": "4. After the case", "points": [
+        "Report it: incident reporting should be **easy and encouraged**.",
+        "Investigation should be **fair and transparent** and **focus on latent factors** rather than blame.",
+        "A **'just culture'** means **shared accountability** between the individual and the organisation.",
+        "Human factors cause most medication errors, so **organisations must build systems** for medicines safety."
+      ]}
+    ],
+    "followup": "What is the difference between a slip and a rule-based mistake, and how do you prevent each?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You have been asked by your department to lead a project on reducing medication errors in theatres. Where would you start?'",
+    "questions": [
+      "How big is the problem of medication error in anaesthesia?",
+      "What are the relevant never events?",
+      "How should drugs be supplied, stored and prepared in theatres?",
+      "What checking procedures and technologies help, and what are their limits?"
+    ],
+    "answer": [
+      {"h": "1. Scale of the problem", "points": [
+        "The observed error rate is **up to 11.6% of doses**, and **one third of errors cause adverse drug reactions**.",
+        "**Injectable drugs account for 58% of serious harm**.",
+        "**Look-alike and sound-alike drugs** cause mix-ups, and **one third relate to packaging and labelling**; report labelling concerns to the **MHRA**.",
+        "The goal is the **right drug, patient, dose, route and time, with accurate records**."
+      ]},
+      {"h": "2. Never events", "points": [
+        "**High-strength midazolam** used for sedation.",
+        "**Mis-selection of strong potassium** solutions.",
+        "**Wrong route**: intrathecal chemotherapy, or IV administration of epidural drugs.",
+        "**Insulin overdose** caused by abbreviations."
+      ]},
+      {"h": "3. Supply, storage and preparation", "points": [
+        "Ensure a reliable supply with a **buffer stock for shortages**, and emergency drugs such as **intralipid, sugammadex and dantrolene**.",
+        "**Lock cupboards** when theatre is not in use, and keep **CD registers** for controlled drugs.",
+        "**Store regional drugs apart from IV drugs** and **stock one concentration where possible**.",
+        "Label infusions, and colour-label **epidural (yellow) and arterial (red) lines**."
+      ]},
+      {"h": "4. Checks and technology", "points": [
+        "A **two-person check** is limited by **'involuntary automaticity'**: the checker tends to see what they expect.",
+        "**Barcode-assisted checking** is more feasible in theatre.",
+        "**Smart pumps with guardrails** limit infusion errors, and **NRFit and ENFit connectors** physically prevent wrong-route errors.",
+        "Mistakes from lack of knowledge or bad rules are addressed by **training, supervision, a culture of challenge and guidelines on emergency carts**."
+      ]}
+    ],
+    "followup": "How would you safely act on a verbal drug order from a colleague during a crisis?"
+  }
+]

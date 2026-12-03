@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man with failed back surgery syndrome has a spinal cord stimulator with leads at T8–T9 and an implanted pulse generator in his left buttock. He is listed for an open right hemicolectomy. The surgeon asks for a thoracic epidural.",
+    "questions": [
+      "What is a spinal cord stimulator and how does it work?",
+      "How would you prepare him for surgery?",
+      "How would you respond to the request for a thoracic epidural, and how will you provide analgesia?",
+      "What are your intraoperative considerations, particularly regarding diathermy?"
+    ],
+    "answer": [
+      {"h": "1. The device", "points": [
+        "A **NICE-approved option for chronic neuropathic pain**, mostly back and leg pain, and increasingly common.",
+        "Leads (percutaneous cylindrical or surgical paddles) in the **dorsal epidural space**, usually at T8–T9, tunnelled to an **implanted pulse generator (IPG)**.",
+        "Stimulates the dorsal columns, lateral funiculus and roots, **inhibiting ascending nociceptive pathways** and enhancing descending antinociception.",
+        "Patients can adjust or switch it off and often know how to control it."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Contact the pain team early** — they hold the device details.",
+        "**Interrogate the device and switch it off** before anaesthesia to prevent reprogramming by interference.",
+        "An active device can cause **ECG artefact**.",
+        "Find out **where the IPG is** before positioning."
+      ]},
+      {"h": "3. Neuraxial and analgesia", "points": [
+        "Neuraxial blocks are **best avoided** because of lead damage and infection; **thoracic epidural is absolutely contraindicated**.",
+        "If a neuraxial technique is essential: a distant site, under fluoroscopy, with a pain specialist; fibrosis may give a **patchy block**.",
+        "The **SCS does not treat acute pain**, so manage acute pain conventionally with non-neuraxial techniques."
+      ]},
+      {"h": "4. Intraoperative", "points": [
+        "**Avoid monopolar diathermy** where possible; **bipolar is safe**.",
+        "If monopolar is needed, place the **return plate far from the IPG, on the opposite side**, and use the lowest effective current.",
+        "**No extra antibiotic prophylaxis** is needed for the SCS; pad pressure areas over the IPG.",
+        "Within **6 weeks of insertion**, avoid excessive spinal flexion or rotation, which risk **lead migration**."
+      ]}
+    ],
+    "followup": "What must happen before he is discharged home?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman with a spinal cord stimulator for chronic neuropathic leg pain is 12 weeks pregnant. She also has a history of syncope and the cardiologists are considering a pacemaker. She has been told she may need an MRI of her spine.",
+    "questions": [
+      "What advice would you give regarding the SCS in pregnancy and labour?",
+      "What are the issues with MRI, CT and lithotripsy in patients with an SCS?",
+      "What are the implications of the SCS for a pacemaker or ICD?",
+      "If she suffered a cardiac arrest with a shockable rhythm, would the SCS change your management?"
+    ],
+    "answer": [
+      {"h": "1. Pregnancy", "points": [
+        "Effects are **uncertain**; manufacturers advise **deactivation**.",
+        "This must be balanced against her **limited analgesic options**.",
+        "There is **no interaction with CTG or fetal scalp monitoring**.",
+        "Arrange **early obstetric anaesthetic referral**, especially as neuraxial techniques are best avoided."
+      ]},
+      {"h": "2. Imaging and lithotripsy", "points": [
+        "**Newer devices are MRI-conditional**; risks include heating, malfunction, movement and nerve damage.",
+        "Check the **make and model**; it is an MDT decision; switch off before and reactivate after, with minimal sedation.",
+        "**CT**: rarely causes unintended stimulation or failure — switch off and avoid the beam passing through the device.",
+        "**Lithotripsy** is low risk if switched off; keep the beam focus **>15 cm from the SCS**."
+      ]},
+      {"h": "3. Cardiac devices", "points": [
+        "An SCS is a **relative contraindication to PPM/ICD**.",
+        "Risk of **misinterpreted signals and inappropriate shocks**.",
+        "Use **bipolar sensing** and implant on the **opposite side**."
+      ]},
+      {"h": "4. Defibrillation", "points": [
+        "**Never withhold defibrillation** because of an SCS.",
+        "External defibrillation is allowed: place the **pads far from the device** and use the **lowest effective energy**.",
+        "Check the device afterwards and report any change in effect."
+      ]}
+    ],
+    "followup": "Why is the stimulator switched off before surgery rather than simply left at its usual settings?"
+  }
+]

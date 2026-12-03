@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank oxygen–haemoglobin dissociation curve. 'Let's talk about how oxygen gets from the atmosphere to the tissues, and how much the blood actually carries.'",
+    "questions": [
+      "Take me down the oxygen cascade from dry air to the alveolus.",
+      "Draw the dissociation curve and mark the key points on it.",
+      "How do you calculate arterial oxygen content, and what is the normal value?",
+      "A patient's PaO₂ falls by the same amount from a high level and from mid-curve. Which matters more, and why?"
+    ],
+    "answer": [
+      {"h": "1. Oxygen cascade", "points": [
+        "Dry air contains **20.9% oxygen**, giving a PO₂ of about 21.2 kPa.",
+        "By the time gas reaches the alveolus the PO₂ has fallen to **about 14.7 kPa**.",
+        "The normal **alveolar–arterial gradient is <1 kPa**, and this is due mostly to **V/Q mismatch**.",
+        "True shunt lowers arterial PO₂ further, because shunted blood never meets alveolar gas."
+      ]},
+      {"h": "2. Dissociation curve", "points": [
+        "The curve is **sigmoid** because of **cooperative binding**: haemoglobin has 4 haem groups, each with an Fe²⁺ that binds O₂, and binding one makes binding the next easier.",
+        "The **P50 is 3.5 kPa (27 mmHg)**.",
+        "Arterial blood is **97% saturated at 13.3 kPa**; mixed venous blood is **75% saturated at 5.3 kPa**.",
+        "The curve shifts **right** with **heat, 2,3-DPG and acidosis**."
+      ]},
+      {"h": "3. Oxygen content", "points": [
+        "**CaO₂ = 1.31 × Hb × SaO₂ + 0.003 × PaO₂**: the first term is haemoglobin-bound oxygen, the second is dissolved oxygen.",
+        "The **Hüfner constant** is 1.39 in theory but 1.31 when measured.",
+        "Normal CaO₂ is **about 19 ml/dl**.",
+        "Once haemoglobin is saturated, breathing 100% oxygen **adds only dissolved oxygen**, which is a small amount."
+      ]},
+      {"h": "4. Position on the curve", "points": [
+        "On the **flat upper part** of the curve, a fall from a high PaO₂ barely changes saturation and so **barely changes content**.",
+        "The same fall on the **steep middle part** of the curve causes a **striking fall** in saturation and content.",
+        "This is why a falling PaO₂ in a patient already near the shoulder of the curve is so dangerous."
+      ]}
+    ],
+    "followup": "Why is the oxygen analyser on your anaesthetic machine able to measure oxygen selectively among the other gases?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is on ICU with septic shock after a perforated bowel. He is ventilated on FiO₂ 0.6 with a lactate of 5 mmol/l. A junior colleague suggests pushing cardiac output with inotropes to supranormal oxygen delivery targets, and a nurse asks whether the high FiO₂ will damage his lungs.",
+    "questions": [
+      "What are normal oxygen delivery, consumption and extraction?",
+      "Explain the relationship between delivery and consumption, and what happens in sepsis.",
+      "Would you aim for supranormal oxygen delivery in this man?",
+      "How would you answer the nurse's question about oxygen toxicity?"
+    ],
+    "answer": [
+      {"h": "1. Normal values", "points": [
+        "**DO₂ = cardiac output × CaO₂**, normally about **1000 ml/min**.",
+        "**VO₂ is about 250 ml/min**, so the **extraction ratio is about 25%**.",
+        "The oxygen extraction ratio can be expressed as **(SaO₂ − SvO₂)/SaO₂**.",
+        "The minimum DO₂ for survival is roughly **300–400 ml/min**."
+      ]},
+      {"h": "2. Supply dependency", "points": [
+        "Normally **VO₂ is independent of DO₂**: tissues increase extraction as delivery falls.",
+        "Below a **critical DO₂**, consumption becomes supply-dependent and **lactic acidosis** develops.",
+        "In sepsis there is **pathological supply dependency**, so a **higher DO₂** is needed.",
+        "Hypoxia can be classified as **stagnant** (low flow), **hypoxic** (low saturation) or **anaemic** (low Hb), which helps target treatment."
+      ]},
+      {"h": "3. Supranormal targets", "points": [
+        "In the 1980s, **survivors were noted to have higher DO₂**, so in the 1990s supranormal targets were tried.",
+        "There may be a **possible benefit in high-risk surgery**.",
+        "There was **no benefit in sepsis**, so I would not chase supranormal DO₂ in this man.",
+        "Supranormal oxygen delivery **does not benefit critically ill patients**."
+      ]},
+      {"h": "4. Oxygen toxicity", "points": [
+        "Oxygen has **two unpaired electrons**, which makes it paramagnetic and able to form free radicals.",
+        "Toxicity is mainly via **superoxide (O₂•⁻)**, which superoxide dismutase converts to H₂O₂ and then the **hydroxyl radical**; these attack DNA, enzymes and lipids.",
+        "Clinical toxicity includes **pulmonary toxicity**, convulsions with hyperbaric oxygen and retrolental fibroplasia.",
+        "Antioxidants are unproven, so the approach is prevention, but **never tolerate hypoxia through fear of oxygen toxicity**.",
+        "Prescribe oxygen like any other drug, and note that **bleomycin and paraquat** increase toxicity risk."
+      ]}
+    ],
+    "followup": "Which shifts of the dissociation curve might help or hinder oxygen unloading in this septic, acidotic patient?"
+  }
+]

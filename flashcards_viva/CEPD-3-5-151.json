@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 46-year-old woman is listed for mastectomy and axillary clearance for breast cancer. She finished neoadjuvant chemotherapy 3 weeks ago, has a history of motion sickness and is very anxious. BMI 26.",
+    "questions": [
+      "What are the key points in her preoperative assessment?",
+      "Describe your general anaesthetic technique.",
+      "What is her risk of PONV and how will you reduce it?",
+      "What is her risk of chronic pain and how can it be reduced?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative", "points": [
+        "Patients are often **very anxious**; a **benzodiazepine** can be used for anxiolysis (its use in day cases is controversial).",
+        "After chemotherapy, check an **FBC** for **marrow suppression**.",
+        "**Group and save** for bigger cases.",
+        "Breast cancer is the **commonest female cancer**; BRCA-1, BRCA-2 and p53 account for 5–8%."
+      ]},
+      {"h": "2. General anaesthesia", "points": [
+        "**Propofol** suits this case: it allows an **LMA** and has an anti-emetic effect.",
+        "Maintain with **TIVA or volatile**; an **LMA** is suitable if surgery is **less than 1 h**.",
+        "Ventilate if **BMI >30**, the case is long, or there is reconstruction.",
+        "Bleeding is managed through small incisions; **reverse Trendelenburg** helps with ptosis, and give **VTE prophylaxis** and warming for long cases."
+      ]},
+      {"h": "3. PONV", "points": [
+        "PONV occurs in **30–40%** after breast surgery.",
+        "She has risk factors: **female**, **motion sickness**, and **opioids** if used.",
+        "Give **prophylactic anti-emetics**.",
+        "**Propofol TIVA** helps, and regional techniques reduce PONV by sparing opioids."
+      ]},
+      {"h": "4. Chronic pain", "points": [
+        "Chronic pain affects **25–30% at 1 year**.",
+        "Risk factors: **axillary clearance**, reconstruction, **severe acute pain** and radiotherapy.",
+        "Good acute analgesia matters, and **early multidisciplinary care** is needed when chronic pain develops.",
+        "**Mobilise early** to protect the shoulder and reduce lymphoedema."
+      ]}
+    ],
+    "followup": "She asks whether a regional block will reduce the chance of her cancer coming back. What do you tell her?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman with a BMI of 32 is listed for mastectomy with immediate flap reconstruction, expected to last 6 hours. The surgeon asks you to provide good analgesia and to look after the flap.",
+    "questions": [
+      "What are the benefits of regional anaesthesia here, and which technique would you choose?",
+      "Describe how you would perform a paravertebral block.",
+      "What are the complications of paravertebral block, and how does it compare with the alternatives?",
+      "How will you manage her intraoperatively to protect the flap?"
+    ],
+    "answer": [
+      {"h": "1. Regional benefits", "points": [
+        "Regional anaesthesia **reduces the stress response** and gives **superior, opioid-sparing analgesia**.",
+        "It gives **less PONV** and allows **early mobilisation**, and may preserve immune function.",
+        "Extensive surgery suits a **continuous paravertebral block** via a catheter.",
+        "The breast is supplied by the **T1–T5 intercostal nerves**, which a thoracic paravertebral block reaches."
+      ]},
+      {"h": "2. Paravertebral technique", "points": [
+        "First described by **Sellheim in 1905**.",
+        "Insert at **T2–3, 3 cm lateral** to the midline.",
+        "Contact the **transverse process**, then walk off it and advance **1–1.5 cm deeper**.",
+        "Give **bupivacaine 0.25% 10–15 ml**, then an infusion of **8–15 ml/h**; the acute pain team should follow up catheters."
+      ]},
+      {"h": "3. Complications and alternatives", "points": [
+        "Paravertebral: **pneumothorax 0.5–1%**, **failure about 10%** with a catheter, and **less hypotension than epidural**.",
+        "**Coagulopathy is only a relative contraindication** to paravertebral block.",
+        "Thoracic epidural risks **hypotension and dural puncture**, and fails in about **20%**.",
+        "Intrapleural block has a **2% pneumothorax** rate; multiple intercostal blocks are often **incomplete**.",
+        "Ultrasound-guided **PECS and serratus anterior plane blocks** are now common."
+      ]},
+      {"h": "4. Flap care", "points": [
+        "With BMI >30 and a long reconstruction, **ventilate** via a tube.",
+        "**Maintain volume and filling** to keep the flap perfused; monitor **CVP** if high risk.",
+        "**Avoid ephedrine**, because it causes **flap vasoconstriction**.",
+        "Keep her **normothermic** with active warming, and give VTE prophylaxis."
+      ]}
+    ],
+    "followup": "Describe the blood supply, venous drainage and lymphatic drainage of the breast."
+  }
+]

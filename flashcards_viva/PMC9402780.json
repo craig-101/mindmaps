@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old warehouse worker who smokes presents to the pain clinic with 3 weeks of sharp, shooting pain radiating down the back of his left leg to the sole of his foot. He has weak plantarflexion and an absent left ankle jerk. He asks for an MRI scan.",
+    "questions": [
+      "What is the likely diagnosis and which root is involved?",
+      "Why are nerve roots particularly vulnerable to injury?",
+      "What features in the history would make you image urgently?",
+      "Would you arrange an MRI now? Justify your answer."
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is **lumbar radicular pain**: dermatomal, sharp, shooting leg pain from nerve root irritation.",
+        "Weak plantarflexion and a lost ankle jerk point to the **S1 root**; L5 affects dorsiflexion, and L3–4 knee extension and the patellar reflex.",
+        "Under 50 the usual cause is **disc herniation**; over 50 it is more often stenosis. Obesity, smoking, depression and heavy lifting are risk factors.",
+        "The straight leg raise is sensitive (91%) but not specific (26%); a **crossed SLR suggests herniation**."
+      ]},
+      {"h": "2. Vulnerability of roots", "points": [
+        "Roots have **no perineurium and only a thin epineurium**, and poor lymphatic drainage.",
+        "A stretch of just **10–15% causes dysfunction**.",
+        "Inflammatory mediators such as PLA₂, PGE₂, IL-1 and TNF-α contribute to the pain."
+      ]},
+      {"h": "3. Red flags", "points": [
+        "**Cauda equina syndrome**: saddle anaesthesia, bladder or bowel dysfunction.",
+        "Bilateral or progressive neurological deficit.",
+        "History of cancer or weight loss; fever, IV drug use or immunosuppression.",
+        "Trauma or structural deformity."
+      ]},
+      {"h": "4. Imaging", "points": [
+        "Without red flags, **no imaging for the first 4–6 weeks**, because most cases resolve in that time.",
+        "MRI is sensitive but has **low specificity**: **27% of asymptomatic people have a disc protrusion** on MRI, so findings may mislead.",
+        "Urgent MRI is reserved for red flags."
+      ]}
+    ],
+    "followup": "What would nerve conduction studies and EMG show in a radiculopathy, and what other test can help confirm which root is responsible?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Ten weeks later the same patient's leg pain persists despite simple analgesia. An MRI shows an L5/S1 disc herniation compressing the S1 root. He is keen to avoid surgery and asks what else can be done.",
+    "questions": [
+      "What first-line management should he have had, and which drugs should be avoided?",
+      "What non-interventional options exist for refractory pain?",
+      "Discuss epidural steroid injection for him.",
+      "What other interventional and surgical options are there?"
+    ],
+    "answer": [
+      {"h": "1. First line", "points": [
+        "Most cases **resolve within 4–6 weeks**.",
+        "Advise him to **stay active and avoid bed rest**.",
+        "An NSAID or weak opioid, with or without paracetamol.",
+        "**Avoid gabapentinoids**, oral steroids and benzodiazepines for sciatica."
+      ]},
+      {"h": "2. Refractory pain", "points": [
+        "**CBT**, group exercise and manual therapy.",
+        "A **combined physical and psychological programme**.",
+        "Referral to a pain specialist."
+      ]},
+      {"h": "3. Epidural steroids", "points": [
+        "Work best when symptoms are **under 6 months and due to disc herniation**, so he is a good candidate; they are less effective for stenosis.",
+        "A **transforaminal (TFESI)** injection is better targeted than an interlaminar one.",
+        "TFESI gives outcomes similar to microdiscectomy and is cheaper.",
+        "Risks include **HPA axis suppression, raised glucose and embolic complications**."
+      ]},
+      {"h": "4. Other options", "points": [
+        "**Coblation nucleoplasty** for a contained small herniation, removing 10–20% of disc volume.",
+        "**Pulsed radiofrequency to the DRG**, at ≤42°C.",
+        "**Microdiscectomy**, though 1-year outcomes are similar to conservative care; it is urgent for cauda equina syndrome or acute foot drop.",
+        "**Spinal cord stimulation** for neuropathic pain lasting ≥6 months (NICE)."
+      ]}
+    ],
+    "followup": "How would management differ for a 68-year-old with radicular pain from lumbar spinal stenosis?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man with known lumbar spinal stenosis and chronic left-sided L5 radicular symptoms is listed for a total knee replacement. You are considering spinal anaesthesia.",
+    "questions": [
+      "What are the features of spinal stenosis as a cause of radicular pain?",
+      "What must you do before the anaesthetic?",
+      "What is the 'double crush' phenomenon and why does it matter?",
+      "What are the implications for neuraxial anaesthesia and positioning?"
+    ],
+    "answer": [
+      {"h": "1. Spinal stenosis", "points": [
+        "Stenosis is the commonest cause of radicular pain **over 50 years**.",
+        "Symptoms are **worse standing and eased by leaning forward**.",
+        "Other causes include spondylolisthesis, facet hypertrophy and cysts, and non-skeletal causes such as tumour, abscess, zoster and Lyme disease."
+      ]},
+      {"h": "2. Before anaesthesia", "points": [
+        "**Document a neurological examination** before surgery, so that pre-existing deficits are not later attributed to the anaesthetic.",
+        "Check specifically for L5 weakness (dorsiflexion) and any red flag features."
+      ]},
+      {"h": "3. Double crush", "points": [
+        "A **second lesion** along the same nerve worsens symptoms from the first.",
+        "An already compromised root may therefore be more vulnerable to additional perioperative injury."
+      ]},
+      {"h": "4. Neuraxial and positioning", "points": [
+        "There is a **possible risk with neuraxial block** in pre-existing stenosis, which should be weighed and discussed.",
+        "**Careful positioning** is needed to avoid further insult.",
+        "Document pre-existing deficits before any neuraxial block."
+      ]}
+    ],
+    "followup": "Which inflammatory mediators are implicated in radicular pain, and how does this support the use of epidural steroids?"
+  }
+]

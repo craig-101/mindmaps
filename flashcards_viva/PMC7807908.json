@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man with faecal peritonitis needs an emergency laparotomy. He has received 4 litres of crystalloid and is on noradrenaline. HR 120, MAP 62 mmHg, lactate 5 mmol/l, pH 7.21, albumin 18 g/l, creatinine rising.",
+    "questions": [
+      "Why are pharmacokinetics altered in sepsis?",
+      "How are drug distribution and protein binding affected here?",
+      "How will you choose and dose your induction agent?",
+      "Which neuromuscular blocker and reversal strategy would you use and why?"
+    ],
+    "answer": [
+      {"h": "1. Why PK changes", "points": [
+        "Cytokines cause **capillary leak**, and **fluid resuscitation expands body water**.",
+        "**Microcirculatory failure** and vasopressors alter organ blood flow, which changes the PK of other drugs.",
+        "The changes are **variable, dynamic and hard to predict**, and occur even **without overt organ failure**."
+      ]},
+      {"h": "2. Distribution and binding", "points": [
+        "**Hydrophilic drugs have a higher VD**, risking **underdosing**; **lipophilic drugs have a lower VD** and reach higher levels.",
+        "In **acidaemia**, weak bases are **more ionised**.",
+        "**Low albumin increases the free fraction of acidic drugs**, e.g. midazolam has a faster onset.",
+        "**Raised α1-acid glycoprotein binds more basic drug**, so opioids may be less effective."
+      ]},
+      {"h": "3. Induction", "points": [
+        "**Propofol is 98% protein bound**, so **reduce the dose and titrate**.",
+        "**Ketamine 0.25–0.5 mg/kg** is suited to shock.",
+        "High-extraction drugs (ER >0.7) such as propofol, ketamine, fentanyl and morphine depend on **hepatic blood flow**, which is reduced.",
+        "Volatiles: a **lower blood:gas coefficient** (haemodilution, fever) gives faster onset, and **MAC is reduced** in sepsis models."
+      ]},
+      {"h": "4. NMBAs and reversal", "points": [
+        "**Atracurium is organ-independent**, so is preferred in organ failure; rocuronium relies on bile and is prolonged in liver failure.",
+        "Block is **prolonged by low K⁺ and Ca²⁺, high Mg²⁺ and acidosis**.",
+        "**Suxamethonium** action may be affected by **low plasma cholinesterase** in sepsis.",
+        "**Neostigmine is unchanged**, but **sugammadex should be avoided in AKI**; use **neuromuscular monitoring**."
+      ]}
+    ],
+    "followup": "Why are septic patients relatively unresponsive to vasopressors?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Two days later the same patient is on ICU, sedated and ventilated, with AKI on CRRT. The microbiologist recommends a β-lactam and an aminoglycoside. The nurses ask about his sedation, analgesia and the fentanyl patch he was using at home.",
+    "questions": [
+      "How should hydrophilic antibiotics be dosed in sepsis?",
+      "How is drug elimination altered, and what about CRRT?",
+      "What are your concerns with sedative and opioid choices?",
+      "What about his fentanyl patch and other non-IV routes?"
+    ],
+    "answer": [
+      {"h": "1. Antibiotics", "points": [
+        "β-lactams and aminoglycosides are **hydrophilic**, so their VD rises: **give a maximal loading dose**.",
+        "Give **β-lactams by extended or continuous infusion**, maximising time above MIC.",
+        "**Load normally** regardless of renal function, then **adjust the interval or dose**.",
+        "Metronidazole needs a **third of the dose in liver failure**."
+      ]},
+      {"h": "2. Elimination", "points": [
+        "**AKI occurs in 15–38%**, but early on **augmented renal clearance** may cause underdosing.",
+        "**CRRT clears only free drug**; extracorporeal circuits also **raise VD**.",
+        "Involve pharmacists and use the **Renal Drug Handbook**."
+      ]},
+      {"h": "3. Sedation and opioids", "points": [
+        "**Avoid propofol >4 mg/kg/h** because of propofol infusion syndrome.",
+        "**Benzodiazepine VD can rise up to 3×** and they have **active metabolites**, so **bolus rather than infuse**.",
+        "**Morphine-6-glucuronide accumulates in AKI**.",
+        "**Remifentanil is unaffected** by organ failure and is preferred; thiopental shows zero-order kinetics on infusion."
+      ]},
+      {"h": "4. Absorption", "points": [
+        "**Gastroparesis, ileus and opioids** impair enteral absorption; **vasopressors cut gut flow**.",
+        "SC and IM absorption is **erratic** (e.g. LMWH anti-Xa levels).",
+        "**Transdermal absorption increases in fever**, so **avoid transdermal opioids** in sepsis."
+      ]}
+    ],
+    "followup": "Explain the difference between flow-dependent and enzyme-dependent hepatic clearance in sepsis."
+  }
+]

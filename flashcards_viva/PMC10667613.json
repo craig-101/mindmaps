@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old man with type 1 diabetes for 30 years and end-stage renal failure on haemodialysis is listed for a simultaneous pancreas–kidney (SPK) transplant. BMI 28 kg/m². He reports dizziness on standing and early satiety. The pancreas has just been retrieved.",
+    "questions": [
+      "Why is SPK performed and how urgent is this case?",
+      "What are the key points of his preoperative assessment?",
+      "How would you conduct the anaesthetic?",
+      "How would you provide analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Indications and timing", "points": [
+        "Mainly for **type 1 diabetes**; **76.6% of pancreas transplants are SPK**, which **cuts mortality by 30% vs remaining on dialysis**.",
+        "Other indications include T2DM, chronic pancreatitis and pancreatectomy; recipients are usually **age <60 years and BMI <35**.",
+        "Timing is driven by the **pancreas: cold ischaemia <12 h** (kidney <24 h).",
+        "Outcomes: SPK **5-year graft function 73%, patient survival about 90%**."
+      ]},
+      {"h": "2. Preoperative assessment", "points": [
+        "**CAD is 4× more common and cardiac events occur in >10%**: ECG, orthostatic BP, stress test → angiography if positive.",
+        "His postural dizziness suggests **autonomic neuropathy**, which risks **bradycardia, hypotension and arrest**.",
+        "Check the **airway for stiff joint syndrome** and obesity.",
+        "Check **anaemia and coagulopathy** (T1DM is hypercoagulable) with TEG/ROTEM, **timing of last dialysis, K⁺ and volume status**."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "His early satiety suggests **gastroparesis → consider RSI**; **avoid suxamethonium with hyperkalaemia/CKD**.",
+        "Use **atracurium/cisatracurium or rocuronium with sugammadex**; opioids **fentanyl, remifentanil or sufentanil**, avoiding morphine and pethidine.",
+        "**Volatiles (sevoflurane/desflurane) may limit reperfusion injury.**",
+        "**Arterial line and CVC** for vasopressors and immunosuppression, since instability can be rapid."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "**Multimodal, with paracetamol first.**",
+        "**Epidural is good but must be balanced against early anticoagulation**; plan its removal around the anticoagulation timeline.",
+        "Alternatives: **ESP, paravertebral, TAP, QL or rectus sheath blocks**.",
+        "**IV lidocaine** is an option."
+      ]}
+    ],
+    "followup": "Which immunosuppressive induction agents and antibiotic prophylaxis are used, and how common is surgical site infection?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During the same SPK transplant the surgeons announce reperfusion of the pancreas. BP falls from 110/65 to 75/40 mmHg, CVP is 6 mmHg and the ECG shows peaked T waves; K⁺ is 6.8 mmol/L. He has been on an insulin infusion.",
+    "questions": [
+      "What haemodynamic targets favour graft function, and how will you achieve them?",
+      "Why has he become hypotensive and hyperkalaemic, and how will you treat it?",
+      "How will you manage his glucose and insulin after reperfusion?",
+      "What postoperative complications should you look for?"
+    ],
+    "answer": [
+      {"h": "1. Haemodynamics", "points": [
+        "**MAP <70 mmHg and CVP <8 mmHg are linked to delayed graft function**; **MAP ≥91 and CVP ≥11 to immediate function**.",
+        "**Dynamic indices are better than CVP** for fluid responsiveness.",
+        "Use **balanced crystalloid over 0.9% saline, avoid starches**; **noradrenaline** is usual and **dopamine is no longer recommended**.",
+        "Give **mannitol before reperfusion**; furosemide is at the surgeon's choice."
+      ]},
+      {"h": "2. Reperfusion", "points": [
+        "Hypotension follows **bleeding, unclamping and reperfusion injury**.",
+        "**Hyperkalaemia** causes peaked T waves and arrhythmias.",
+        "Give **CaCl 1 g if K⁺ >6.5, or >6.0 with ECG changes**; he meets both.",
+        "Also **insulin/glucose, β-agonist and bicarbonate**."
+      ]},
+      {"h": "3. Glucose", "points": [
+        "**Stop the insulin infusion at reperfusion**, as the new graft starts producing insulin.",
+        "**Check glucose every 5–15 min for up to 60 min after reperfusion**, watching for **hypoglycaemia**.",
+        "On ICU, **hourly glucose for the first 24 h**."
+      ]},
+      {"h": "4. Postoperative complications", "points": [
+        "A **rising insulin requirement suggests graft dysfunction or thrombosis**.",
+        "**Graft thrombosis is the commonest technical cause of loss**, venous 3× more than arterial, usually within 48 h (up to 6 weeks); prevented with **early antiplatelet plus LMWH**.",
+        "**Pancreatitis in 10–20% in the first 48 h.**",
+        "**Acute cellular rejection 5–20%**; antibody-mediated rejection is treated with plasmapheresis and rituximab, and hyperglycaemia from rejection rarely reverses."
+      ]}
+    ],
+    "followup": "How would you weigh up an epidural against a fascial plane block for this patient?"
+  }
+]

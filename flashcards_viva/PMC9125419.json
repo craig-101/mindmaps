@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 44-year-old woman weighing 140 kg (height 1.65 m, BMI 51 kg/m²) attends the bariatric MDT preassessment clinic before a laparoscopic Roux-en-Y gastric bypass. She has hypertension and snores heavily, and has recently been diagnosed with type 2 diabetes. She takes liraglutide.",
+    "questions": [
+      "Does she meet NICE criteria for bariatric surgery?",
+      "What are the key points of her preassessment?",
+      "How will you set up theatre and manage her airway and ventilation?",
+      "How will you dose her anaesthetic drugs?"
+    ],
+    "answer": [
+      {"h": "1. NICE criteria", "points": [
+        "Surgery is indicated for **BMI ≥40, or 35–40 with comorbidity**, when non-surgical measures have failed after tier 3 management.",
+        "She must be fit for surgery and **committed to follow-up**; a **BMI ≥35 with new type 2 diabetes** qualifies for expedited assessment.",
+        "Her BMI of 51 meets the criteria."
+      ]},
+      {"h": "2. Preassessment", "points": [
+        "Assessment is by an **MDT including an anaesthetist**; **central obesity and metabolic syndrome matter more than BMI**.",
+        "An **OS-MRS of 4–5** should prompt consideration of HDU/ICU.",
+        "Screen with **STOP-Bang**; if OSA is confirmed she should bring her own CPAP, used for at least 6 weeks.",
+        "A **liver shrinkage diet** of 800 kcal/day for 2–4 weeks; note that **liraglutide slows gastric emptying**."
+      ]},
+      {"h": "3. Theatre and airway", "points": [
+        "She **self-positions** on the table; use a hover mattress, a ramped position and reverse Trendelenburg; forearm NIBP and two cannulae.",
+        "**Preoxygenate to FeO₂ 90%**, using CPAP or HFNO; **intubate every patient**, with videolaryngoscopy available.",
+        "Ventilate with **Vt 6–8 ml/kg ideal body weight and PEEP 5–10 cmH₂O**; peak pressures are usually <30 cmH₂O.",
+        "**Emergence is high risk** (NAP4)."
+      ]},
+      {"h": "4. Drug dosing", "points": [
+        "**Lean body weight**: propofol induction, opioids and neuromuscular blockers.",
+        "**Adjusted body weight (IBW + 40%)**: propofol infusion and antibiotics.",
+        "**Total body weight**: suxamethonium and LMWH.",
+        "Use rocuronium with **quantitative monitoring** and ensure full reversal; sugammadex is useful."
+      ]}
+    ],
+    "followup": "Why must the orogastric tube be removed before stapling, and what should you warn her about after the methylene blue leak test?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On the first postoperative day after a laparoscopic Roux-en-Y gastric bypass, the patient has a persistent heart rate of 118/min, mild abdominal pain and a low-grade temperature. Her BMI is 52 kg/m².",
+    "questions": [
+      "What is your main concern, and what are the risk factors?",
+      "How would you manage her?",
+      "Compare the main bariatric procedures and their complications.",
+      "What are the other key elements of postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Anastomotic leak", "points": [
+        "**Persistent tachycardia is a leak until proved otherwise**.",
+        "Leak occurs in **0.8–1.5%** with a **mortality of 15%**.",
+        "Risk factors include **revision surgery, BMI >50** (as here) and metabolic syndrome."
+      ]},
+      {"h": "2. Management", "points": [
+        "Have a **low threshold for return to theatre for laparoscopy**.",
+        "Bleeding (0.5–4%) is the other early complication and is usually managed supportively."
+      ]},
+      {"h": "3. Procedures", "points": [
+        "**Gastric band**: adjustable band round the proximal stomach; short with little analgesia; complications are slippage and erosion.",
+        "**Sleeve gastrectomy**: stapled over a 34 Fr bougie; lower morbidity than bypass; ghrelin falls; leaks occur near the GOJ and it may worsen reflux.",
+        "**Roux-en-Y bypass**: the most complex and painful; leak tested with 60–180 ml methylene blue; needs **lifelong vitamins**; improves reflux; dumping and late internal hernia.",
+        "**Intragastric balloon**: endoscopic, lasting 6–12 months; needs topical anaesthesia only or GA with a tracheal tube, **not sedation**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**High PONV risk**: multiple antiemetics and TIVA.",
+        "**Opioid-sparing multimodal analgesia**, early mobilisation and enhanced recovery.",
+        "**VTE prophylaxis**: mechanical plus pharmacological.",
+        "Long term there is a **higher suicide rate**."
+      ]}
+    ],
+    "followup": "Which non-surgical drug treatments are licensed for obesity in the UK, and what is their anaesthetic relevance?"
+  }
+]

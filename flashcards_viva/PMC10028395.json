@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman is listed for day-case right cataract surgery with a toric lens under local anaesthesia. She has type 2 diabetes on metformin, hypertension and early dementia. On arrival her BP is 172/96 mmHg and capillary glucose is 13 mmol/l. She takes clopidogrel and has had no blood tests.",
+    "questions": [
+      "Would you proceed? Discuss her BP, glucose and lack of investigations.",
+      "Does she need to be fasted, and how should her diabetes be managed?",
+      "How does her dementia affect your plan and consent?",
+      "Which block would you choose and why?"
+    ],
+    "answer": [
+      {"h": "1. Proceed?", "points": [
+        "Cataract surgery under local is **low risk – similar to day-case arthroscopy** – so postpone only if delay improves outcome or there are red flags.",
+        "Delay should be considered only if **BP ≥180/110 mmHg with end-organ damage**; her BP is below this and you should **not rush to 'normalise' it**.",
+        "With diabetes, **proceed unless glucose is <4 or ≥17 mmol/l with symptoms**; 13 mmol/l is acceptable.",
+        "**No routine tests** are needed for cataract surgery (Cochrane); testing costs 2.5 times as much with no benefit, so test only if clinically indicated anyway."
+      ]},
+      {"h": "2. Fasting and diabetes", "points": [
+        "Many centres **no longer fast patients for local anaesthesia with minimal sedation**.",
+        "Fasting is needed for GA or deep sedation.",
+        "If not fasting, patients with diabetes should **eat and take their usual medication**, avoiding disruption of glucose control."
+      ]},
+      {"h": "3. Dementia", "points": [
+        "Cataract surgery **may improve cognition**.",
+        "If the **Global Deterioration Scale is ≤5**, consider local anaesthesia.",
+        "GA carries a risk of **postoperative delirium**.",
+        "Patients with **early dementia can consent**; otherwise a best interests decision is made."
+      ]},
+      {"h": "4. Block choice", "points": [
+        "Because she takes clopidogrel, a **sub-Tenon's block** is attractive: it is **safer with antiplatelets and warfarin**. It uses an inferonasal approach with a blunt cannula and 2–5 ml.",
+        "Chemosis and subconjunctival bleeding are common but minor; incisionless techniques are now described.",
+        "Needle blocks carry **2.5 times more serious complications**: brainstem anaesthesia, globe perforation, retrobulbar or suprachoroidal haemorrhage.",
+        "With a toric lens, **the surgeon must mark the lens axis with her upright before the block**.",
+        "Topical anaesthesia is an option for short, simple cases, but gives no akinesia."
+      ]}
+    ],
+    "followup": "Why might intracameral phenylephrine be a concern in this hypertensive patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are covering an ophthalmic list. The first patient is a 70-year-old man for combined cataract and minimally invasive glaucoma surgery under peribulbar block. Later there is a 55-year-old woman for strabismus surgery with adjustable sutures, and a 40-year-old man with marked tremor and claustrophobia for a vitreoretinal procedure expected to last 2.5 hours.",
+    "questions": [
+      "Describe how you would perform a peribulbar block safely.",
+      "What local anaesthetic and adjuncts would you use, and how does the surgery influence your choice?",
+      "What specific considerations apply to strabismus and other non-cataract surgery?",
+      "When would you choose general anaesthesia, and how would you conduct it?"
+    ],
+    "answer": [
+      {"h": "1. Peribulbar block", "points": [
+        "Peribulbar block has **replaced the retrobulbar block**.",
+        "Use a **needle ≤31 mm, kept parallel to the orbital floor**.",
+        "Keep the eye in **neutral gaze, not 'up and in'**.",
+        "Inject **5–8 ml**; an **extreme inferotemporal insertion** is safer and may reduce serious complications.",
+        "A medial canthus injection (10–15 mm) can supplement or be used as the primary block."
+      ]},
+      {"h": "2. LA choice", "points": [
+        "A **lidocaine 2% and bupivacaine 0.5% mixture** is common.",
+        "**Hyaluronidase 5–150 IU/ml** gives faster onset and allows a lower volume.",
+        "For Duet procedures and **MIGS, use short-acting LA** so that a rise in IOP is not masked when the eye needs checking soon.",
+        "Femtosecond laser cataract surgery uses topical anaesthesia for the first stage."
+      ]},
+      {"h": "3. Other surgery", "points": [
+        "With **adjustable sutures, avoid long-acting LA**, as eye movement must return for adjustment.",
+        "**Avoid topical phenylephrine in strabismus surgery**.",
+        "Oculoplastics: **mark margins before LA** is injected.",
+        "Endoscopic DCR: throat packs are no longer routine.",
+        "Corneal surgery: GA is often preferred for penetrating keratoplasty; for DMEK/DSEK a block helps stop eye rubbing."
+      ]},
+      {"h": "4. General anaesthesia", "points": [
+        "GA suits patients who are **uncooperative, have tremor or claustrophobia, or long cases** – as with the third patient.",
+        "**TIVA** gives a smooth anaesthetic with less PONV, but more oculocardiac reflex.",
+        "A **supraglottic airway** causes less coughing and IOP rise.",
+        "Some use **deep neuromuscular block (PTC 1–3) with sugammadex** reversal."
+      ]}
+    ],
+    "followup": "What proportion of UK cataract cases receive sedation, and what systemic effects of eye drops should you monitor for?"
+  }
+]

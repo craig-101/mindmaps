@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A previously fit patient is anaesthetised and ventilated, and you add PEEP. Explain how positive pressure ventilation affects the heart and circulation.'",
+    "questions": [
+      "What is the main determinant of the haemodynamic effects of PPV, and what does PEEP do to it?",
+      "How does PPV affect venous return and cardiac output?",
+      "How does lung volume affect pulmonary vascular resistance and the right ventricle?",
+      "What happens to the left ventricle, and why does the net effect differ between health and LV failure?"
+    ],
+    "answer": [
+      {"h": "1. Mean airway pressure", "points": [
+        "**Mean airway pressure** drives the haemodynamic effects, because the heart is a pressure chamber inside the thorax and PPV changes the gradients to the extrathoracic vessels.",
+        "Adding **PEEP of 5 cmH₂O roughly doubles mean airway pressure**.",
+        "PEEP plus inspiratory pressure keeps supra-atmospheric pressure throughout the cycle, affecting all intrathoracic structures."
+      ]},
+      {"h": "2. Venous return", "points": [
+        "Raised intrathoracic pressure **raises right atrial pressure**, reducing the gradient for venous return from the vena cava.",
+        "Cardiac output falls by about **10% with PPV, 18% at PEEP 9 and 36% at PEEP 16** cmH₂O.",
+        "The IVC dilates as PEEP rises, and the effect is **worse with hypovolaemia**."
+      ]},
+      {"h": "3. PVR and RV afterload", "points": [
+        "PVR follows a **U-shaped curve with lung volume, lowest at FRC**.",
+        "Recruiting collapsed lung lowers PVR because there is less hypoxic pulmonary vasoconstriction.",
+        "**Overdistension raises PVR and RV afterload**, and tidal volumes ≥10 ml/kg increase RV work.",
+        "PPV enlarges West zones 1 and 2, as compliant lung transmits pressure and compresses capillaries."
+      ]},
+      {"h": "4. Left ventricle", "points": [
+        "LV preload falls within **2–3 beats** as RV output falls.",
+        "The raised intrathoracic pressure **reduces the systolic transaortic (transmural) gradient**, lowering LV afterload and LV work.",
+        "In health the **preload effect dominates**, so cardiac output falls.",
+        "In **LV failure** the afterload reduction helps, so PPV can be beneficial."
+      ]}
+    ],
+    "followup": "Why does a patient with right ventricular failure tolerate positive pressure ventilation poorly?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman with life-threatening asthma is intubated in the emergency department and ventilated at a rate of 16 breaths/min with an I:E ratio of 1:2. Ten minutes later her BP falls to 70/40 mmHg and the airway pressures are high.",
+    "questions": [
+      "What is the likely cause of her hypotension and how does it arise?",
+      "How would you confirm it on the ventilator?",
+      "What immediate steps would you take?",
+      "How would you adjust the ventilator settings?"
+    ],
+    "answer": [
+      {"h": "1. Intrinsic PEEP and dynamic hyperinflation", "points": [
+        "The likely cause is **intrinsic PEEP** from expiratory flow limitation, which occurs in asthma and COPD.",
+        "Incomplete exhalation causes **dynamic hyperinflation**, which reduces venous return (↓ BP) and **raises PVR**.",
+        "Intrinsic PEEP can also come from equipment problems such as blocked tubing or a wet filter, so these should be checked.",
+        "In bronchospasm less of the airway pressure is transmitted distally, but trapped gas still raises intrathoracic pressure."
+      ]},
+      {"h": "2. Confirmation", "points": [
+        "Perform an **expiratory hold** to measure total PEEP.",
+        "An expiratory hold is the first thing to do if BP falls in a ventilated asthmatic."
+      ]},
+      {"h": "3. Immediate management", "points": [
+        "In extreme cases, **disconnect the patient from the ventilator** to let the lungs deflate.",
+        "**Fluids** restore venous return, and vasopressors can support the blood pressure."
+      ]},
+      {"h": "4. Ventilator changes", "points": [
+        "If total PEEP is rising, lengthen expiration to an **I:E ratio of 1:4–1:5**.",
+        "Use tidal volumes of **6–8 ml/kg IBW** with the lowest pressures that achieve them, and limit plateau pressure.",
+        "Review alarm limits after any change in settings or mode."
+      ]}
+    ],
+    "followup": "Why do recruitment manoeuvres need particular caution in a patient like this?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man with septic shock and ARDS is ventilated on the ICU on FiO₂ 0.7. The team want to increase PEEP from 10 to 16 cmH₂O to improve oxygenation. He is on noradrenaline and his urine output is falling.",
+    "questions": [
+      "How does ARDS alter the transmission of airway pressure to the circulation?",
+      "How would you choose the optimal PEEP?",
+      "What are the effects of PPV beyond the heart?",
+      "How can you mitigate the haemodynamic effects of increasing PEEP?"
+    ],
+    "answer": [
+      {"h": "1. ARDS mechanics", "points": [
+        "In ARDS **low lung compliance limits transmission** of airway pressure to the intrathoracic vessels.",
+        "By contrast, in scoliosis small rises in PEEP can produce large pressure changes, and OSA patients need more PEEP to keep the airway open."
+      ]},
+      {"h": "2. Optimum PEEP", "points": [
+        "Optimal PEEP balances **oxygenation against atelectasis and overdistension**.",
+        "Titrate to FiO₂, the pressure–volume loop or compliance.",
+        "PEEP above **10–15 cmH₂O is often poorly tolerated**, and PEEP may shunt flow to atelectatic lung.",
+        "Aggressive recruitment (PEEP 45) has caused cardiac arrests, so avoid it in hypovolaemia or where dynamic hyperinflation is a risk."
+      ]},
+      {"h": "3. Effects beyond the heart", "points": [
+        "Impaired **lymphatic drainage** leads to interstitial fluid accumulation.",
+        "**Renal perfusion falls and ADH rises**, which fits his falling urine output.",
+        "Hepatosplanchnic flow falls, notably with **PEEP >10 in sepsis**.",
+        "After brain injury PEEP should be minimised."
+      ]},
+      {"h": "4. Mitigation", "points": [
+        "**Give fluid before raising PEEP** in hypovolaemia to restore venous return.",
+        "Inotropes such as adrenaline, dobutamine or milrinone support the heart; vasopressors often treat an underlying low SVR.",
+        "Keep tidal volumes at 6–8 ml/kg IBW, as **mechanical power has a squared relationship with tidal volume**."
+      ]}
+    ],
+    "followup": "How might PEEP worsen oxygenation rather than improve it in some patients?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 54-year-old woman with treated hypertension is planning a scuba diving holiday. She mentions that after a cold-water dive last year she developed breathlessness and a cough that settled within a day. She asks if she is fit to dive.",
+    "questions": [
+      "What physiological changes occur with immersion?",
+      "What was her likely previous episode, and what causes it?",
+      "Who is at risk, and is she fit to dive?",
+      "How do breathing equipment and depth affect respiratory load?"
+    ],
+    "answer": [
+      {"h": "1. Immersion physiology", "points": [
+        "Immersion increases venous return: **about +700 ml central volume, +15 mmHg filling pressure and +30% stroke volume**.",
+        "This triggers a **natriuresis and diuresis**.",
+        "**Cold raises both preload and afterload.**"
+      ]},
+      {"h": "2. Immersion pulmonary oedema", "points": [
+        "Breathlessness or cough after swims may be **previous IPO**.",
+        "It results from **raised pulmonary capillary pressure combined with negative airway pressure**.",
+        "It is the **leading medical cause of diving deaths**.",
+        "It is **worse with cold, exertion and fluid loading**, and it **recurs**."
+      ]},
+      {"h": "3. Risk and fitness", "points": [
+        "IPO is **commoner in women, those over 50 and those with hypertension**, so she has several risk factors.",
+        "Women also have more fat and less muscle; cardiomyopathy and left-sided valve disease also raise IPO risk.",
+        "**Anyone who has had IPO should not dive until the cause is corrected.**",
+        "**Vasodilators (CCB, ACEi) may reduce IPO**, whereas **β-blockers limit exercise** capacity."
+      ]},
+      {"h": "4. Equipment and depth", "points": [
+        "**Gas density is proportional to pressure**, so **MVV is halved at 30 m**.",
+        "Head-up position gives **continuous negative pressure breathing**; head-down is effectively **CPAP**.",
+        "In a rebreather, **counter-lung position sets airway pressure**; a back-mounted counter-lung produces negative pressure.",
+        "Divers need enough ventilatory capacity to **swim against a current at depth and carry out a rescue**."
+      ]}
+    ],
+    "followup": "Why does immersion in cold water increase the risk of pulmonary oedema?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old man with migraine with aura, well-controlled asthma and type 1 diabetes requests a diving medical. He had an unexplained episode of decompression sickness after a shallow dive last year.",
+    "questions": [
+      "Why are his migraine and previous DCS relevant?",
+      "Can he dive with asthma?",
+      "What are the rules for divers with diabetes?",
+      "Which other neurological and respiratory conditions affect fitness to dive?"
+    ],
+    "answer": [
+      {"h": "1. Right-to-left shunt", "points": [
+        "**Intracardiac and pulmonary R→L shunts (ASD, PFO, PAVM) increase DCS risk**, and such patients generally shouldn't dive.",
+        "**About 40% of people with migraine with aura have a R→L shunt.**",
+        "So **look for a PFO in divers with migraine with aura or unexplained DCS**; young patients with cryptogenic stroke should also be assessed."
+      ]},
+      {"h": "2. Asthma", "points": [
+        "**Controlled asthma is acceptable.**",
+        "He should **check peak flow before each dive** and **not dive if PEF is >15% below his best**.",
+        "Lung disease predisposes to **pulmonary barotrauma and arterial gas embolism**."
+      ]},
+      {"h": "3. Diabetes", "points": [
+        "Diving has been **permitted since 1991 if well controlled without complications**.",
+        "He needs an **annual diving medical**.",
+        "**Check glucose before and after dives and carry glucose.**",
+        "**No insulin pumps underwater.**"
+      ]},
+      {"h": "4. Other conditions", "points": [
+        "**Epilepsy**: diving requires >5 years fit-free and off drugs, because **high PO₂ lowers the seizure threshold**.",
+        "Weakness, phrenic palsy or poor coordination preclude diving.",
+        "**Spontaneous pneumothorax is usually a bar**; COPD, untreated lung cancer and active TB or sarcoid preclude diving.",
+        "Smokers are allowed but have **increased arterial gas embolism risk**; controlled thyroid disease is fine."
+      ]}
+    ],
+    "followup": "What advice would you give a woman diver who is planning a pregnancy?"
+  }
+]

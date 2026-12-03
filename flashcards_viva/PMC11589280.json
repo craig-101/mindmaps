@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are asked to insert a pulmonary artery catheter via the right internal jugular vein in a 58-year-old man before mitral valve surgery. He has severe pulmonary hypertension, a dilated right ventricle and moderate tricuspid regurgitation. After 60 cm of insertion you still have no pulmonary artery trace.",
+    "questions": [
+      "Describe the catheter and the waveforms and depths you expect as you float it.",
+      "Why is flotation difficult here, and how would you troubleshoot it?",
+      "How do you ensure that wedge pressure readings are accurate?",
+      "What are the contraindications and complications of PA catheterisation?"
+    ],
+    "answer": [
+      {"h": "1. Catheter and flotation", "points": [
+        "A **110 cm, 7 Fr catheter** with depth marks every 10 cm, a 1.5 ml tip balloon, a thermistor 4 cm back, a **proximal (blue) port at 26 cm** for CVP and bolus CO, and a **distal (yellow) PA lumen** for PAP and SvO₂.",
+        "Insert via an 8 Fr introducer with ultrasound and **inflate the balloon beyond 20 cm**.",
+        "**RA ~20 cm**: 1–6 mmHg with a, c and v waves. **RV 25–30 cm**: 15–25/0–8 mmHg.",
+        "**PA 40–45 cm**: recognised by the **diastolic step-up**. **Wedge ~50 cm**; then deflate, pull back 1–2 cm and lock the balloon.",
+        "From the left IJ, add 5 cm."
+      ]},
+      {"h": "2. Difficult flotation", "points": [
+        "**Low cardiac output, TR, severe PH and a dilated RV** all make flotation difficult – he has three of these.",
+        "With no PA trace beyond 60 cm, **check the proximal lumen**: an RV trace there means the catheter is **looping**.",
+        "Point the curve left and rotate clockwise in the RV.",
+        "Position head down to cross the tricuspid valve, and **head-up right lateral** to pass the RVOT.",
+        "Stiffen the catheter with an ice-cold flush, or use **TOE or fluoroscopy**."
+      ]},
+      {"h": "3. Accurate readings", "points": [
+        "The tip must wedge in **West Zone 3**, where flow is continuous between the catheter and the left atrium.",
+        "Zone 3 is suggested by **PCWP < PA diastolic pressure** and clear a and v waves; PCWP should change by <50% of a PEEP change.",
+        "**Measure at end-expiration**.",
+        "**PEEP >10 cmH₂O overestimates** PCWP and RAP.",
+        "In **mitral stenosis or MR**, PCWP will read higher than LVEDP – relevant in this patient."
+      ]},
+      {"h": "4. Contraindications and complications", "points": [
+        "Contraindications: **coagulopathy, mechanical tricuspid or pulmonary valve, new pacing lead, right-sided endocarditis or mass, large ASD**.",
+        "Complications: knotting (~1%), arrhythmias, RBBB or complete heart block.",
+        "**Mural thrombus up to 30%**; pulmonary valve endocarditis 2%.",
+        "**PA rupture 0.2%, with 30–70% mortality** – so **never leave the balloon wedged**, and always deflate and pull back after wedging."
+      ]}
+    ],
+    "followup": "Randomised trials have shown no outcome benefit from PA catheters – so why is their use reviving?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman is being assessed in the cardiac catheter lab for breathlessness. Right heart catheterisation shows: mPAP 35 mmHg, PCWP 10 mmHg, cardiac output 4 l/min, RAP 15 mmHg, PA pressure 40/20 mmHg and SvO₂ 58%.",
+    "questions": [
+      "How is cardiac output measured with a PA catheter, and what are the sources of error?",
+      "Calculate her PVR. Does she have pulmonary hypertension, and how is it classified?",
+      "What is the PAPi, and what does hers suggest?",
+      "When does PCWP not reflect LVEDP?"
+    ],
+    "answer": [
+      {"h": "1. Cardiac output", "points": [
+        "The **direct Fick** method is the reference; estimated Fick has up to 40% error.",
+        "**Thermodilution** uses the Stewart–Hamilton principle; continuous CO gives a 'trend' (4–12 min average) or 'stat' (30–60 s) value.",
+        "Errors arise with **intracardiac shunts, TR, hypothermia and fluids given via the PAC**.",
+        "Measurements are **invalid on VV or VA ECMO**.",
+        "Her **SvO₂ of 58% is below the normal 65–80%**, indicating oxygen delivery is inadequate for consumption."
+      ]},
+      {"h": "2. PVR and PH", "points": [
+        "PVR = (mPAP − PCWP)/CO = (35 − 10)/4 = **6.25 Wood units**, or × 80 = **500 dyn·s·cm⁻⁵**; normal is <2 WU.",
+        "Right heart catheterisation is **required to diagnose PH: mPAP >20 mmHg**, so she has PH.",
+        "**Pre-capillary PH: PCWP ≤15 and PVR >2 WU** – this fits her.",
+        "Isolated post-capillary: PCWP >15 and PVR <2; combined: PCWP >15 and PVR >2.",
+        "A saturation step-up of >6% from SVC to PA suggests a shunt."
+      ]},
+      {"h": "3. PAPi", "points": [
+        "PAPi = (sPAP − dPAP)/RAP = (40 − 20)/15 = **1.33**.",
+        "A value **<1.85 indicates risk of RV failure**.",
+        "LV failure would show **PCWP >15** with low cardiac index and SvO₂; a **normal PCWP points to isolated RV failure**, as here.",
+        "This ability to **separate RV from LV pathology** continuously is a key strength of the PAC over intermittent echo."
+      ]},
+      {"h": "4. PCWP vs LVEDP", "points": [
+        "Normally PCWP 6–12 mmHg approximates LVEDP if assumptions hold.",
+        "**PCWP overestimates** LVEDP outside Zone 3, with high PEEP, mitral stenosis or MR, and pulmonary venous obstruction.",
+        "**PCWP underestimates** LVEDP with a **stiff LV** (LVH, MI) and aortic regurgitation.",
+        "If PCWP and CVP rise without a rise in CO, **stop giving fluids**."
+      ]}
+    ],
+    "followup": "What is the only class IA indication for a PA catheter, and how is cardiac power output calculated?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 23-year-old man is brought to the emergency department after a motorbike crash. He is in a collar, blocks and tape. He cannot move his arms or legs and is breathing with paradoxical chest movement. BP 78/40 mmHg, HR 44 beats/min, warm peripheries. Imaging shows a C6 fracture.",
+    "questions": [
+      "Explain his cardiovascular picture.",
+      "Explain his breathing pattern. How do you expect his respiratory function to change over the next few days?",
+      "How will you manage his circulation, and how will you make sure he is not bleeding?",
+      "What causes secondary cord injury and how will you limit it?"
+    ],
+    "answer": [
+      {"h": "1. Neurogenic shock", "points": [
+        "Injury **above T6** causes neurogenic shock through loss of sympathetic tone: **vasodilatation** explains the hypotension with warm peripheries.",
+        "Loss of the sympathetic outflow at **T1–T4** leaves vagal tone unopposed, so he is **bradycardic**.",
+        "Unopposed **vagal reflexes** can cause cardiac arrest during airway suction, so atropine should be given first.",
+        "**Spinal shock is not the same as neurogenic shock**; the two terms must not be confused."
+      ]},
+      {"h": "2. Breathing", "points": [
+        "Lesions at **C3 or above** lose the diaphragm; **C3–C5** gives partial diaphragm function.",
+        "At **C5–C8** the diaphragm works but the **intercostals are lost**, giving paradoxical breathing, as here.",
+        "Lung volumes are **lowest at 3–4 days** after injury, so he may deteriorate and need ventilation even if coping now."
+      ]},
+      {"h": "3. Circulation and bleeding", "points": [
+        "Manage by **ATLS principles**: give **fluids, then vasopressors**.",
+        "Be careful with fluids because of the risk of **pulmonary oedema**.",
+        "Haemorrhage must be actively excluded, because with no sensation he **feels no pain** and has a **flaccid abdomen**, so the usual signs are lost.",
+        "Treat the spine as **unstable until proven otherwise**: log-roll, and use **jaw thrust, not chin lift**."
+      ]},
+      {"h": "4. Secondary injury", "points": [
+        "Ischaemia, inflammatory mediators and **apoptosis, peaking at 8 h**, extend the primary injury.",
+        "Avoid **hypoxia, hypotension, hyperthermia and hyperglycaemia**.",
+        "High-dose methylprednisolone (NASCIS) was debated in 2002; **steroids are now not recommended**.",
+        "MAP targets of **85–90 mmHg for 7 days** are now used to maintain cord perfusion."
+      ]}
+    ],
+    "followup": "Years from now, he presents for cystoscopy with a lesion above T6. What autonomic problem might you expect?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman with an incomplete T4 cord injury after a fall from height, sustained 5 days ago, is listed for posterior decompression and stabilisation. She is breathing spontaneously. She is in a hard collar because her cervical spine has not yet been fully cleared.",
+    "questions": [
+      "What will you assess and document before anaesthesia?",
+      "How will you secure her airway, and which neuromuscular blocker will you use?",
+      "What monitoring will you use, and why?",
+      "What are your intraoperative goals?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "**Document the neurology before anaesthesia**: sensory and motor level and **anal tone**.",
+        "Review imaging: an adequate **lateral C-spine X-ray** and **CT/MRI of the whole spine**, because 10% are injured at more than one level.",
+        "Avoid unsafe transfers to get imaging.",
+        "Surgery is worthwhile: **early decompression** helps incomplete injuries, and stabilisation aids rehabilitation (there is no benefit if the injury is still complete at 48 h)."
+      ]},
+      {"h": "2. Airway and relaxant", "points": [
+        "**Manual in-line stabilisation with RSI**, removing the front of the collar.",
+        "**Awake fibreoptic intubation** is an option if time and skill allow.",
+        "Have **atropine** and a **surgical airway** ready.",
+        "**Avoid suxamethonium after 72 h**: up-regulated receptors cause **hyperkalaemia**. At day 5, use **rocuronium** instead."
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "**Arterial and central lines**: the surgery is prone, long, with major blood loss.",
+        "A **cardiac output monitor** if the case is complex.",
+        "**Core temperature**, because these patients are **poikilothermic**.",
+        "**SSEPs** in specialist centres."
+      ]},
+      {"h": "4. Intraoperative goals", "points": [
+        "Keep **MAP ≥60 mmHg**, because cord **autoregulation is lost** and perfusion follows pressure.",
+        "Give **fluids carefully** because of the risk of pulmonary oedema.",
+        "Place an **NG tube for ileus**.",
+        "Give **VTE prophylaxis** and take care with **pressure areas**, especially prone."
+      ]}
+    ],
+    "followup": "Why is suxamethonium safe in the first 3 days after cord injury but not after 72 hours?"
+  }
+]

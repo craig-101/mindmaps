@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with heart failure and CKD is on day 6 in ICU after pneumonia. He weighs 92 kg, up from 80 kg on admission, with peripheral and pulmonary oedema. MAP is 74 mmHg off vasopressors, lactate 1.1 mmol/l and urine output 0.3 ml/kg/h. He has had furosemide 40 mg IV with little response.",
+    "questions": [
+      "Why does fluid overload matter in this patient?",
+      "Why might he be resistant to loop diuretics?",
+      "How would you escalate his diuretic regimen?",
+      "What would you monitor, and when would you stop?"
+    ],
+    "answer": [
+      {"h": "1. Fluid overload", "points": [
+        "Fluid overload is **>10% weight gain** and affects **>25% of ICU patients**; his gain is 12 kg on 80 kg, i.e. **15%**.",
+        "**Glycocalyx injury** lets fluid leak into the interstitium, and the lymphatics must return it.",
+        "**Venous congestion worsens renal perfusion**, so excess fluid itself harms the kidney.",
+        "**Fluid overload causes harm**, and diuretics help critically ill patients with excess extracellular fluid."
+      ]},
+      {"h": "2. Diuretic resistance", "points": [
+        "Loop diuretics are **96% protein bound** and reach the tubule by **secretion via OATs**; in CKD and HF **less drug reaches the tubule**.",
+        "At a **GFR of 15 ml/min only 10–20%** is secreted, and **acidosis impairs OAT secretion**.",
+        "Chronic loop use causes **distal tubular hypertrophy**, which reabsorbs the extra Na⁺ delivered downstream.",
+        "**Post-diuretic Na⁺ retention** means doses should be given **at least twice daily**."
+      ]},
+      {"h": "3. Escalation", "points": [
+        "Furosemide 40–80 mg or 1 mg/kg IV; **double the dose if no response in 1–2 h**, up to a **maximum of 1.5 g/day**, by bolus or infusion.",
+        "**Add a thiazide** for loop resistance (metolazone 2.5 mg or indapamide 2.5 mg), giving synergy by blocking the hypertrophied distal tubule.",
+        "Add **spironolactone 100–400 mg or amiloride**.",
+        "A thiazide also **limits hypernatraemia**, and **acetazolamide** treats a persistent metabolic alkalosis."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Aim for **natriuresis, not just diuresis**.",
+        "Watch **K⁺, Na⁺ and Mg²⁺ closely**: loops lower K⁺, Mg²⁺ and Ca²⁺ and cause alkalosis.",
+        "In cardiorenal patients **3–5 L** of fluid removal is often safe, and a **rising creatinine may simply reflect good diuresis**.",
+        "**Stop if vasopressors are needed or lactate rises**."
+      ]}
+    ],
+    "followup": "How would you use a furosemide stress test, and what result predicts progression of AKI?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a nephron and asks you to mark where each class of diuretic acts and to explain their side effects.",
+    "questions": [
+      "Describe how sodium and water are handled along the nephron.",
+      "How do loop diuretics and thiazides work, and what are their side effects?",
+      "How do potassium-sparing diuretics, acetazolamide and mannitol work?",
+      "Is AKI a contraindication to diuretics?"
+    ],
+    "answer": [
+      {"h": "1. Nephron physiology", "points": [
+        "GFR is up to **125 ml/min**, filtering molecules **<70 kDa**.",
+        "The **PCT reabsorbs ~70%**, driven by Na⁺/K⁺-ATPase; the **loop of Henle 20–25%**, generating a countercurrent gradient up to **1200 mOsm**.",
+        "The **DCT reabsorbs 5–10% of Na⁺** via NCC.",
+        "The **collecting duct** has ENaC, and **ADH inserts AQP-2** water channels."
+      ]},
+      {"h": "2. Loops and thiazides", "points": [
+        "Loop diuretics **block NKCC2 in the thick ascending limb**; they are **high ceiling** with a steep dose–response.",
+        "**Venodilation** relieves dyspnoea early, before the diuresis.",
+        "Loop side effects: low K⁺, Mg²⁺ and Ca²⁺, **metabolic alkalosis** and **ototoxicity**.",
+        "Thiazides **block the Na⁺/Cl⁻ symporter in the DCT**: modest diuresis but good natriuresis; they cause low Na⁺ and K⁺ and **raise urate and glucose**."
+      ]},
+      {"h": "3. Other classes", "points": [
+        "**Spironolactone and eplerenone** are aldosterone antagonists; **amiloride and triamterene** block ENaC. Both cause **hyperkalaemia and acidosis**, and spironolactone causes gynaecomastia.",
+        "**Acetazolamide** acts in the PCT and causes **hyperchloraemic acidosis**; uses are glaucoma, altitude and metabolic alkalosis.",
+        "**Mannitol** causes more water than Na⁺ loss, so it can cause **hypernatraemia**.",
+        "Mannitol is used for raised ICP but gives **no renal protection**."
+      ]},
+      {"h": "4. Diuretics in AKI", "points": [
+        "**AKI is not a contraindication** to diuretics.",
+        "The danger is giving diuretics to a **hypovolaemic** patient, so **check volume status first**.",
+        "Do not try to **'kick-start' oligoanuria**: **urine output does not equal GFR**.",
+        "**Furosemide stress test**: 1–1.5 mg/kg; **<200 ml in 2 h** suggests severe AKI."
+      ]}
+    ],
+    "followup": "Why do larger doses of loop diuretic tend to be needed in a patient with metabolic acidosis?"
+  }
+]

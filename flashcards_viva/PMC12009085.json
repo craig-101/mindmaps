@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are regularly anaesthetising in the interventional radiology suite. Let's discuss the physics and biology of radiation.'",
+    "questions": [
+      "What is ionising radiation, and how are x-rays produced?",
+      "Define absorbed, equivalent and effective dose.",
+      "What are the biological effects of radiation?",
+      "What are the UK dose limits and regulations?"
+    ],
+    "answer": [
+      {"h": "1. Physics", "points": [
+        "Ionising radiation includes **x-rays, γ-rays, α and β particles and neutrons**; paper stops α particles but x-rays need lead.",
+        "X-rays are produced as **bremsstrahlung and characteristic radiation** from a tungsten target.",
+        "Intensity follows the **inverse square law** with distance.",
+        "**Scatter from the patient** is the main source of staff exposure."
+      ]},
+      {"h": "2. Dose quantities", "points": [
+        "**Absorbed dose**: gray (J/kg).",
+        "**Equivalent dose** (Sv) = Gy × radiation weighting factor (x-ray 1, α 20).",
+        "**Effective dose** (Sv) is further weighted by tissue sensitivity (e.g. marrow, breast, lung 0.12).",
+        "Dosimeters measure **Hp(10)**, Hp(0.07) and **Hp(3) for the lens**."
+      ]},
+      {"h": "3. Biological effects", "points": [
+        "**Deterministic effects** are dose-related, such as burns; **stochastic effects** such as cancer occur by chance.",
+        "The **linear no-threshold model** assumes **no safe dose**; cancer risk is about 6.65% per Sv.",
+        "The **lens is very radiosensitive**, and cataracts may have no threshold.",
+        "The **fetus is most at risk in the first trimester**."
+      ]},
+      {"h": "4. Regulation", "points": [
+        "**IRR17** protects staff (enforced by the HSE); **IR(ME)R** protects patients (CQC).",
+        "Staff limit **20 mSv/year** (maximum 50); lens 20 mSv; **pregnancy 1 mSv**.",
+        "A **classified worker** is one likely to exceed 6 mSv/year or 15 mSv to the lens.",
+        "For context, UK background is about **2.7 mSv/year** and a CT chest 6.6 mSv."
+      ]}
+    ],
+    "followup": "What should a pregnant anaesthetist do when she is rostered to the interventional suite?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 90 kg patient for a long TAVI procedure. The C-arm is positioned with the x-ray tube on your side for LAO views, and the radiographer is about to start a cine acquisition. You are standing 1 m from the patient.",
+    "questions": [
+      "Which factors in this case increase your scatter exposure?",
+      "Which procedures carry the highest exposure for anaesthetists?",
+      "If you step back to 2 m, how does your dose change? What other principles reduce exposure?",
+      "What practical measures and PPE would you use?"
+    ],
+    "answer": [
+      {"h": "1. Factors increasing scatter", "points": [
+        "**Large patients and complex, long procedures**.",
+        "**Tube on the anaesthetist's side**: LAO, lateral and caudal views.",
+        "Detector far from the patient and no collimation.",
+        "**Cine/DSA gives more than pulsed fluoroscopy**; an O-arm gives twice the dose of a C-arm."
+      ]},
+      {"h": "2. High-exposure settings", "points": [
+        "**TAVI**: the anaesthetist's eye dose can be **13 times the cardiologist's**.",
+        "**Neurointervention**: up to 3 times the radiologist's dose.",
+        "**EVAR**: twice the radiologist's dose.",
+        "Also ERCP lists, pain procedures and cone-beam CT of spine and pelvis."
+      ]},
+      {"h": "3. Time, distance, shielding", "points": [
+        "By the inverse square law, **doubling the distance from 1 m to 2 m reduces the dose to a quarter**: this is the single most effective step.",
+        "**Minimise time** near the source and **step back during acquisitions**.",
+        "Use shielding between yourself and the patient."
+      ]},
+      {"h": "4. Practical protection", "points": [
+        "**Lead apron 0.5 mm** (lightweight aprons may fail above 100 kV); inspect it and **replace if a defect exceeds 15 mm²**.",
+        "**Thyroid collar** reduces thyroid dose 12-fold; **lead glasses 0.75 mm with side shields** reduce eye dose by >85%.",
+        "**Ceiling shields protect the operator, not you** – use a mobile shield and stand on the image-detector side.",
+        "**Wear dosimeters**; staff working on several sites need joined-up dosimetry."
+      ]}
+    ],
+    "followup": "Why is the lens of the eye of particular concern for anaesthetists in the TAVI suite?"
+  }
+]

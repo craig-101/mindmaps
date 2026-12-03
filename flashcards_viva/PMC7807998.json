@@ -1,0 +1,80 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old woman, ASA 3, BMI 18 kg/m², is listed for an elective open right hemicolectomy under combined general and epidural anaesthesia. She has been waiting in a cool ward corridor. Her temperature, measured in the anaesthetic room, is 35.7°C.",
+    "questions": [
+      "Is she hypothermic, and what makes her high risk?",
+      "Would you start anaesthesia? What should have happened before she came to theatre?",
+      "Explain why her temperature will fall after induction.",
+      "What will you do during and after surgery to keep her warm?",
+      "Why does it matter? What are the consequences of hypothermia?"
+    ],
+    "answer": [
+      {"h": "1. Definition and risk", "points": [
+        "Inadvertent perioperative hypothermia is a **core temperature <36.0°C** (NICE CG65), so she is already hypothermic.",
+        "Risk factors: **ASA 2 or above**, **combined GA and regional** anaesthesia (the worst combination), **major surgery**, **low BMI** and being **cold before surgery**.",
+        "The effect of anaesthesia on thermoregulation is **worse in the elderly**."
+      ]},
+      {"h": "2. Before surgery", "points": [
+        "Temperature should be **measured in the hour before** surgery, and anaesthesia should **start only if ≥36.0°C**, so I would warm her first.",
+        "She should be **kept warm on the ward**.",
+        "**Prewarming** reduces the phase 1 redistribution of heat after induction."
+      ]},
+      {"h": "3. Triphasic fall", "points": [
+        "Anaesthesia removes **behavioural responses**, widens the inter-threshold range from **0.4 to 4°C**, and reduces metabolic rate by **15–40%**.",
+        "**Phase 1: redistribution** of heat from core to periphery as vasoconstriction is lost.",
+        "**Phase 2: linear fall**, as heat loss exceeds production.",
+        "**Phase 3: plateau** once thermoregulatory vasoconstriction is triggered; **combined GA and regional** anaesthesia gives the worst fall."
+      ]},
+      {"h": "4. During and after", "points": [
+        "Keep theatre at **≥21°C until active warming is on**.",
+        "**Forced-air warming** if surgery is >30 min or she is high risk; warm IV fluids and blood if **>500 ml**, and warm irrigation fluids too.",
+        "**Measure temperature every 30 min** with a device suited to the setting (oesophageal, nasopharyngeal, bladder or zero-heat-flux).",
+        "In recovery, measure on arrival then every 15 min, warm if <36.0°C, and **do not discharge to the ward if <36.0°C**."
+      ]},
+      {"h": "5. Consequences", "points": [
+        "**Surgical site infection**.",
+        "**Coagulopathy** and increased **transfusion**.",
+        "**Cardiac events** and **shivering**.",
+        "**Slower drug metabolism**, more pain, and patients rate feeling cold as **distressing**."
+      ]}
+    ],
+    "followup": "Which routes of heat loss matter most in theatre, and in what proportions?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's discuss temperature regulation. A healthy patient has a core temperature of 37°C. What happens when they get cold, and how is this different in a neonate?'",
+    "questions": [
+      "How is temperature sensed and what is the normal set point?",
+      "What responses are triggered by cold?",
+      "By which routes is heat lost in theatre?",
+      "Why are neonates and children especially vulnerable, and what are the consequences for them?"
+    ],
+    "answer": [
+      {"h": "1. Sensing", "points": [
+        "Cold is sensed by **A-delta fibres** and warmth by **C fibres**.",
+        "The **hypothalamic set point** is **36.7–37.1°C**.",
+        "Under anaesthesia the inter-threshold range widens from **0.4 to 4°C**, so responses start later."
+      ]},
+      {"h": "2. Cold responses", "points": [
+        "The first response is **vasoconstriction**.",
+        "Then **non-shivering thermogenesis (NST)**, then **shivering**.",
+        "**Shivering can raise metabolic rate up to 6 times**, a large added load in sick patients.",
+        "Behavioural responses are **lost under anaesthesia**."
+      ]},
+      {"h": "3. Heat loss routes", "points": [
+        "**Radiation 40%**.",
+        "**Convection 30%**.",
+        "**Evaporation 25%**.",
+        "**Conduction 5%**."
+      ]},
+      {"h": "4. Neonates and children", "points": [
+        "A **high surface area to volume ratio** increases heat loss.",
+        "They rely on **brown fat thermogenesis**.",
+        "**Hypothermia raises pulmonary vascular resistance** and **delays recovery**.",
+        "Warm them actively but **avoid overheating infants**."
+      ]}
+    ],
+    "followup": "Which cases does the evidence suggest are at the highest risk of hypothermia by duration, and why does prewarming help?"
+  }
+]

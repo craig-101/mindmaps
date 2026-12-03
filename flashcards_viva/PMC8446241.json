@@ -1,0 +1,97 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old man is brought to the emergency department after a motorcycle crash with an open femoral fracture and a suspected pelvic fracture. He has a tourniquet on the thigh and a pelvic binder. HR 130 bpm, BP 75/40 mmHg, GCS 15. Paramedics have given 1 litre of crystalloid.",
+    "questions": [
+      "What are the principles of damage control resuscitation?",
+      "What blood pressure would you target, and why?",
+      "How will you prevent and correct coagulopathy?",
+      "What fluids and blood products would you give?"
+    ],
+    "answer": [
+      {
+        "h": "1. Damage control resuscitation",
+        "points": [
+          "Trauma is the **commonest cause of death under 44 yr**; a third of those with major haemorrhage die, most **within 3 h**, so speed matters.",
+          "**Early haemorrhage control** comes first: pressure, tourniquets, pelvic binder and REBOA.",
+          "**Permissive hypotension** and **minimal crystalloid**.",
+          "**Rapid transfer** for surgical or angiographic haemostasis.",
+          "Damage control resuscitation has **replaced large-volume fluid resuscitation**."
+        ]
+      },
+      {
+        "h": "2. Blood pressure target",
+        "points": [
+          "Permissive hypotension aims for **SBP ~70 mmHg, MAP ~50 mmHg** until haemorrhage is controlled.",
+          "He has no head injury (GCS 15); permissive hypotension is **unproven and possibly harmful in brain injury**, and trials excluded neurological injury.",
+          "Permissive hypotension remains **unproven**, so it is a bridge to haemostasis, not a substitute for it.",
+          "Meanwhile **minimise crystalloid** and give blood products early."
+        ]
+      },
+      {
+        "h": "3. Coagulopathy",
+        "points": [
+          "Give **coagulation factors and tranexamic acid** early.",
+          "**Avoid hypothermia** and **correct hypocalcaemia**: check ionised calcium and give calcium during massive transfusion.",
+          "Target **fibrinogen 1.5–2.0 g/L**, using cryoprecipitate (8–16 g/L) or fibrinogen concentrate (20 g/L).",
+          "**PT/APTT are insensitive and slow**; TEG/ROTEM are common, although ITACTIC showed no benefit."
+        ]
+      },
+      {
+        "h": "4. Fluid choice",
+        "points": [
+          "Large crystalloid volumes cause **dilutional coagulopathy**; PAMPer found prehospital crystalloid **increased mortality vs plasma**.",
+          "0.9% saline causes **hyperchloraemic acidosis**; balanced or hypertonic solutions give no mortality benefit.",
+          "Colloids expand volume less than thought, gave no mortality benefit in CRISTAL and cause nephrotoxicity, anaphylaxis and coagulopathy.",
+          "NICE: give **red cells and plasma 1:1** if actively bleeding. PROPPR: 1:1:1 vs 2:1:1 gave the same 30-day mortality but **fewer early exsanguination deaths**."
+        ]
+      }
+    ],
+    "followup": "What does the evidence say about prehospital red cells and whole blood?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman is hit by a car. She has a severe traumatic brain injury (GCS 7) and a splenic laceration with ongoing bleeding. HR 120 bpm, BP 85/50 mmHg. She is being prepared for laparotomy.",
+    "questions": [
+      "Would you use permissive hypotension in this patient?",
+      "How would you support her circulation?",
+      "Which fluids would you avoid, and why?",
+      "How would you guide blood product replacement?"
+    ],
+    "answer": [
+      {
+        "h": "1. The TBI dilemma",
+        "points": [
+          "Permissive hypotension **harms the injured brain**: even brief hypotension **increases mortality in TBI**.",
+          "The trials supporting permissive hypotension **excluded neurological injury**.",
+          "So **prioritise cerebral perfusion pressure** over permissive hypotension."
+        ]
+      },
+      {
+        "h": "2. Circulatory support",
+        "points": [
+          "Control bleeding first: surgical haemostasis of the spleen.",
+          "Use **small crystalloid boluses ± vasopressors**, recognising there is **little evidence** to guide this.",
+          "Give blood products early in a **1:1 red cell to plasma ratio**."
+        ]
+      },
+      {
+        "h": "3. Fluids to avoid",
+        "points": [
+          "**4% albumin increased mortality in severe TBI**.",
+          "Large crystalloid volumes cause **dilutional coagulopathy**, and 0.9% saline causes hyperchloraemic acidosis.",
+          "Colloids cause nephrotoxicity, anaphylaxis and coagulopathy with no mortality benefit (CRISTAL)."
+        ]
+      },
+      {
+        "h": "4. Monitoring",
+        "points": [
+          "**PT/APTT are insensitive and slow** in acute haemorrhage.",
+          "**TEG/ROTEM** are commonly used, although ITACTIC showed no outcome benefit.",
+          "Keep **fibrinogen 1.5–2.0 g/L**; give tranexamic acid, avoid hypothermia and correct ionised calcium."
+        ]
+      }
+    ],
+    "followup": "What did the PAMPer trial show, and how does it change prehospital practice?"
+  }
+]

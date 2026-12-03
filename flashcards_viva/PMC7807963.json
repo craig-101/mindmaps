@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman with multiple sclerosis and an intrathecal baclofen pump presents to the emergency department with severe rebound spasticity, itching and a temperature of 38.9°C. Her pump was refilled 2 days ago, and its alarm has not sounded. HR is 125 beats/min.",
+    "questions": [
+      "What is your differential diagnosis, and what is the most important one to exclude?",
+      "Why is this condition dangerous, and how would you treat it?",
+      "How would you investigate the pump and catheter system?",
+      "What device and human-factor problems can cause this?"
+    ],
+    "answer": [
+      {"h": "1. Differential", "points": [
+        "**Baclofen withdrawal** must be excluded: spasticity, fever and itch are typical.",
+        "Withdrawal starts **hours to 48 h** after interruption and is **easily misdiagnosed**.",
+        "Device infection is also possible after a refill, though **fever is often absent** in infection.",
+        "Ask about an implanted pump in any patient with unexplained symptoms."
+      ]},
+      {"h": "2. Danger and treatment", "points": [
+        "Baclofen withdrawal can progress to **hyperthermia, rhabdomyolysis, DIC and multiorgan failure**.",
+        "Treat with **oral baclofen plus IV benzodiazepine** and supportive IV supplementation.",
+        "Restore intrathecal delivery as soon as possible; **never stop baclofen abruptly** — taper over 5 days.",
+        "**Involve a specialist centre early**."
+      ]},
+      {"h": "3. Investigation", "points": [
+        "**Check reservoir volume against the expected volume**.",
+        "**Low-dose CT with 2-D/3-D reconstruction including the abdomen** to trace the catheter.",
+        "**Aspirate the catheter port before injecting contrast**, because the catheter contains concentrated drug; **don't inject if nothing aspirates**.",
+        "MRI has a limited role."
+      ]},
+      {"h": "4. Causes", "points": [
+        "**Catheter** migration, laceration, occlusion or disconnection.",
+        "**Pump stall** (rotor corrosion in old models) or a flat battery; MRI can stall programmable pumps, which may take hours to restart.",
+        "**Human error**: refill schedule and dead-space errors, programming or refill port mistakes.",
+        "Mitigation: double-check prescriptions, experienced refillers, 24/7 cover, and outpatient dose changes ≤10–15%."
+      ]}
+    ],
+    "followup": "What is the specific risk when a patient with a Prometra pump needs an MRI scan, and how is it prevented?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man with an intrathecal morphine pump for refractory cancer-related back pain is reviewed in clinic. His pain has steadily worsened despite three dose increases over 2 months, and he now reports leg weakness. Separately, his pump pocket has become swollen since a recent refill.",
+    "questions": [
+      "What is the likely cause of his worsening pain and weakness, and how would you diagnose and manage it?",
+      "What are the features of intrathecal opioid overdose and how is it managed?",
+      "How would you assess the swollen pocket — what are the possibilities?",
+      "How would you manage a device infection?"
+    ],
+    "answer": [
+      {"h": "1. Granuloma", "points": [
+        "An **inflammatory mass at the catheter tip**, mainly with opioids.",
+        "Causes **rising pain despite dose increases** and **cord compression**.",
+        "**Diagnose with MRI**.",
+        "Move the catheter or stop the infusion; **surgery for neurological deficits**."
+      ]},
+      {"h": "2. Opioid overdose", "points": [
+        "Features: **respiratory depression, myoclonus and seizures**.",
+        "Supportive care and **IV naloxone**.",
+        "Severe cases: **lumbar puncture, remove 30 ml CSF and replace with saline**.",
+        "Empty and rinse the reservoir, refill with a weaker solution, aspirate the catheter via the access port and restart the pump within 48 h."
+      ]},
+      {"h": "3. Swollen pocket", "points": [
+        "**CSF leak** from a dural hole, disconnection or damaged catheter: headache, therapy failure and swelling at the back or pocket; confirm with **beta-2 transferrin** on aspirated fluid.",
+        "Aspirate pocket fluid with the needle against the pump; localise leaks with **CAP CT myelography or ¹¹¹In-DTPA**.",
+        "Bed rest is often insufficient; blood patches or surgical repair if device-related; a severe leak can cause **subdural haematoma**.",
+        "**Infection** is the alternative: pain, swelling and erythema, often **without fever**."
+      ]},
+      {"h": "4. Infection management", "points": [
+        "Sources: surgery, refills or blood-borne spread; it can cause **meningitis**, and S. capitis infection may be subtle.",
+        "**Culture pus, blood and CSF**.",
+        "Superficial: oral antibiotics; severe: **meropenem plus vancomycin and explant**.",
+        "If explanting a baclofen or clonidine pump, **taper over 5 days**; with a lesion at or above T6 there is a risk of **autonomic dysreflexia**."
+      ]}
+    ],
+    "followup": "How do the features of intrathecal clonidine overdose and clonidine withdrawal differ?"
+  }
+]

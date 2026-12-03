@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman with chronic low back pain for 5 years attends the pain clinic. Her GP has increased her oral morphine several times over the last year, and her pain is now worse and more widespread. She also reports low mood, poor concentration and a recent wrist fracture after a fall.",
+    "questions": [
+      "What might explain her worsening pain despite increasing doses?",
+      "What long-term harms of opioids may be relevant here?",
+      "How would you assess for opioid use disorder?",
+      "What evidence is there for opioids in chronic non-cancer pain?",
+      "How would you manage her opioids from here?"
+    ],
+    "answer": [
+      {"h": "1. Opioid-induced hyperalgesia", "points": [
+        "**Opioid-induced hyperalgesia (OIH)** lowers the pain threshold, so pain rises as the dose rises.",
+        "It is easily **mistaken for tolerance**, and **dose escalation worsens the pain**.",
+        "Proposed mechanisms involve **NMDA receptors and dynorphin**.",
+        "So **suspect OIH if pain rises with dose**."
+      ]},
+      {"h": "2. Long-term harms", "points": [
+        "**Fractures** (her wrist), overdose and myocardial infarction.",
+        "**Hypogonadism and osteoporosis**, which also contribute to fracture risk.",
+        "**Immune suppression and impaired cognition**, consistent with her poor concentration.",
+        "**Diversion** of prescribed drugs."
+      ]},
+      {"h": "3. Opioid use disorder", "points": [
+        "Diagnosed with **DSM-5 criteria: 11 in total**; **2–3 mild, 4–5 moderate, ≥6 severe**.",
+        "About **2% of European opioid users** have it, but rates are **up to 20–25% in chronic pain** populations.",
+        "Identify risk factors for harm, misuse, addiction and overdose."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "Most trials last **6 weeks or less**, and there is **little evidence beyond 12–16 weeks**.",
+        "There is **no proven gain in function**.",
+        "The best data are in **painful diabetic neuropathy**; elderly patients with **osteoarthritis of the back or knee** are another possible indication."
+      ]},
+      {"h": "5. Management", "points": [
+        "Opioids that **fail the trial should be stopped**; every prescription needs an **exit strategy**, and Opioids Aware gives guidance on stopping.",
+        "Use **multidisciplinary pain management**, with non-drug and non-opioid treatments first.",
+        "**Monitor and reassess** with clear records: findings supporting prescribing, agreed outcomes, drug, formulation, dose, duration and review dates."
+      ]}
+    ],
+    "followup": "Why can converting between opioids using morphine milligram equivalents be dangerous?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with painful diabetic neuropathy has failed to get relief from first-line non-opioid treatments. His GP asks your advice about starting an opioid. He lives alone and has had one hospital admission for an accidental overdose of his wife's tablets last year.",
+    "questions": [
+      "What is the background to the opioid epidemic?",
+      "What are the principles of prescribing opioids for chronic non-cancer pain?",
+      "What do the CDC 2016 and Opioids Aware guidelines recommend?",
+      "What concerns you about this patient's history?"
+    ],
+    "answer": [
+      {"h": "1. The epidemic", "points": [
+        "**US opioid prescriptions quadrupled between 1999 and 2010**.",
+        "**63% of US overdose deaths** involve opioids, and opioids feature in **64% of UK drug deaths**.",
+        "**Tramadol** is the commonest opioid prescribed in England.",
+        "Chronic pain is common (UK prevalence **35–51%**, severe 10–14%), so the population exposed is large."
+      ]},
+      {"h": "2. Principles", "points": [
+        "Opioids are **not first-line**, but **not only a last resort** either.",
+        "**Monitor and reassess** regularly.",
+        "**Have an exit strategy** before starting.",
+        "Possible indications include **painful diabetic neuropathy** and elderly patients with OA of back or knee, in **selected, monitored patients with short trials**."
+      ]},
+      {"h": "3. Guidelines", "points": [
+        "**CDC 2016**: non-drug and non-opioid treatment first; **set goals before starting**; use the **lowest dose of an immediate-release** drug; caution at higher MME doses.",
+        "**Opioids Aware (Faculty of Pain Medicine)**: understand the condition and the patient; run an **opioid trial with agreed outcomes**; keep clear records; follow guidance on stopping."
+      ]},
+      {"h": "4. This patient", "points": [
+        "**Re-prescribing after overdose is common and should be avoided**.",
+        "Previous overdose is a **risk factor for harm**, so the risk–benefit balance is shifted against opioids.",
+        "Living alone increases the danger if overdose occurs.",
+        "If a trial is still felt justified, it should be short, low-dose, monitored and with agreed outcomes."
+      ]}
+    ],
+    "followup": "Why is methadone particularly hazardous during opioid rotation?"
+  }
+]

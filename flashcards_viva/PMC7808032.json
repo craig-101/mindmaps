@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old man returned from Nigeria 10 days ago. He presents with fever, confusion and a GCS of 11, and the surgeons want to wash out an infected leg wound. Bloods: Hb 48 g/L, glucose 2.6 mmol/l, lactate 6 mmol/l, creatinine 210 µmol/l. A malaria film shows P. falciparum.",
+    "questions": [
+      "What is the pathophysiology of severe falciparum malaria?",
+      "What features of severe malaria does he have, and how is it treated?",
+      "Should he go to theatre, and if so how would you approach anaesthesia?",
+      "What specific complications would you monitor for?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "Malaria is transmitted by the **Anopheles mosquito**, and also by transfusion and across the placenta; there are over 1500 UK imported cases a year.",
+        "**P. falciparum** causes the most severe disease.",
+        "Damage results from **sequestration** of parasitised cells in small vessels, **haemolysis** and **cytokine** release."
+      ]},
+      {"h": "2. Severe malaria", "points": [
+        "Features include **coma, seizures, acidosis and hypoglycaemia**, all present here.",
+        "Also **severe anaemia, AKI**, pulmonary oedema and shock.",
+        "Treatment is **IV or IM artesunate for at least 24 h**, then an oral artemisinin combination therapy."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "**Elective surgery is postponed**; urgent surgery proceeds treating the patient **like severe sepsis**, assessing organs, glucose, haemoglobin and QT.",
+        "He has cerebral malaria, so **protect cerebral perfusion pressure** and **avoid ketamine**.",
+        "**Transfuse if Hct <15% or Hb <50 g/L**; his Hb of 48 g/L meets this threshold.",
+        "Check a **malaria film and blood glucose** before any urgent surgery."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Hypoglycaemia**, worsened by **quinine**.",
+        "**QT prolongation**.",
+        "**AKI**, requiring careful fluid and drug management."
+      ]}
+    ],
+    "followup": "How might a G6PD-deficient patient from the same region present after anaesthesia, and which drugs would you avoid?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old Bolivian woman needs an urgent laparotomy. She has a dilated cardiomyopathy and complete heart block, and has long-standing difficulty swallowing. A second patient on the list, a severely malnourished 8-year-old with oedema and low albumin, needs drainage of an abscess.",
+    "questions": [
+      "What is the likely diagnosis in the first patient and what are its features?",
+      "What are the anaesthetic concerns for her?",
+      "What are the anaesthetic implications of severe protein-energy malnutrition?",
+      "How would you assess and optimise anaemia in patients from the tropics?"
+    ],
+    "answer": [
+      {"h": "1. Chagas' disease", "points": [
+        "Caused by **Trypanosoma cruzi**, spread by **kissing bugs**.",
+        "The **chronic phase appears 10–20 years later**.",
+        "Cardiac disease: **dilated cardiomyopathy, heart block and VT**.",
+        "GI disease: **megaoesophagus**, explaining her dysphagia."
+      ]},
+      {"h": "2. Anaesthetic concerns", "points": [
+        "Treat it as a **serious cardiomyopathy**: arrhythmias and heart block need pacing and monitoring.",
+        "Megaoesophagus brings an **aspiration risk**, so protect the airway.",
+        "**Endomyocardial fibrosis** is another tropical cardiomyopathy to consider: restrictive, with AV valve regurgitation and **AF in a third**."
+      ]},
+      {"h": "3. Malnutrition", "points": [
+        "Ranges from underweight to **marasmus and kwashiorkor**, with infection, oedema and **low albumin**.",
+        "**Altered volume of distribution** and **low plasma cholinesterase**, so **expect suxamethonium apnoea**.",
+        "**Reduced respiratory drive**, **myocardial dysfunction** and thiamine deficiency.",
+        "**Noma (cancrum oris)** can be an airway disaster; poor healing and higher mortality mean **surgery should be delayed where practical**."
+      ]},
+      {"h": "4. Anaemia", "points": [
+        "WHO defines anaemia as **Hb <130 g/L in men and <120 g/L in women**.",
+        "Causes include **malaria, HIV, TB**, hookworm, whipworm, schistosomiasis and iron, folate or B12 deficiency.",
+        "**Conjunctival pallor only detects severe anaemia**, so measure Hb.",
+        "Many causes can be **optimised before elective surgery by treating the cause**."
+      ]}
+    ],
+    "followup": "What precautions would you take when anaesthetising a patient with active pulmonary tuberculosis?"
+  }
+]

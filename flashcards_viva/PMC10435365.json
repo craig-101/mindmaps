@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about the electrophysiology of cardiac muscle. Here is a ventricular action potential.'",
+    "questions": [
+      "What determines the resting membrane potential of a ventricular myocyte?",
+      "Describe the phases of the ventricular action potential and the channels involved.",
+      "How does a pacemaker cell differ?",
+      "How does cardioplegia arrest the heart?"
+    ],
+    "answer": [
+      {"h": "1. Resting potential", "points": [
+        "About **−90 mV** in non-pacemaker cells, set by **ion gradients and membrane permeability**.",
+        "**K⁺ dominates** because it has the highest resting permeability (K⁺ about 150 mM inside, 4 mM outside).",
+        "It is described by the **Nernst** and **Goldman–Hodgkin–Katz** equations.",
+        "Gradients are maintained by the **Na⁺/K⁺-ATPase** and exchangers."
+      ]},
+      {"h": "2. Ventricular AP", "points": [
+        "**Phase 0**: Na⁺ influx via **Nav1.5**; **phase 1**: transient K⁺ outflow (**Ito**, Kv4.3).",
+        "**Phase 2**: **plateau**, where Ca²⁺ influx balances K⁺ outflow.",
+        "**Phase 3**: repolarisation (**IKr, IKs**); **phase 4**: rest (**IK1**).",
+        "AP duration is **mid-myocardial > endocardial > epicardial**, which helps prevent re-entry.",
+        "Channel variants cause **long QT and Brugada** syndromes."
+      ]},
+      {"h": "3. Pacemaker cells", "points": [
+        "Intrinsic rates: **SA node 70–80, AV node 40–60, Purkinje 15–40 beats/min**.",
+        "There is **no stable resting potential**, but a **slow diastolic depolarisation**.",
+        "This is driven by the **funny current (If, HCN channels)** and the **'calcium clock'**.",
+        "The upstroke is via **L-type Ca²⁺ channels**; in health the **AV node is the only atrioventricular path**."
+      ]},
+      {"h": "4. Cardioplegia", "points": [
+        "Cardioplegia contains **K⁺ 16–20 mM**.",
+        "This depolarises the membrane to about **−50 mV**.",
+        "At this potential **Nav1.5 channels are inactivated**, so no action potential can fire.",
+        "The heart arrests in **diastole**."
+      ]}
+    ],
+    "followup": "Why does K⁺ dominate the resting membrane potential more than Na⁺?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Now let's move from electricity to contraction. How does an action potential make the myocyte contract and relax, and what goes wrong in heart failure?'",
+    "questions": [
+      "Describe excitation–contraction coupling.",
+      "How do the myofilaments generate force?",
+      "How does β-adrenergic stimulation increase contractility and speed relaxation?",
+      "Describe myocardial metabolism and how it changes in heart failure."
+    ],
+    "answer": [
+      {"h": "1. E–C coupling", "points": [
+        "**T-tubules** carry the AP into the cell; they are **lost in heart failure**.",
+        "**L-type Ca²⁺ entry** triggers **RyR2**, causing **calcium-induced calcium release** from the SR.",
+        "Inotropy depends on the **size of the Ca²⁺ rise and myofilament sensitivity**.",
+        "Relaxation: **SERCA2a** takes Ca²⁺ back into the SR (inhibited by **phospholamban**), and the **Na⁺/Ca²⁺ exchanger** extrudes it."
+      ]},
+      {"h": "2. Myofilaments", "points": [
+        "Ca²⁺ binds **troponin C**, tropomyosin moves and **actin binding sites are exposed**.",
+        "Myosin has **2 heavy and 4 light chains**; the head is the motor, and **cross-bridge cycling uses ATP**.",
+        "**cMyBP-C** acts as a brake when dephosphorylated; myosin heads have 'on' and 'off' states regulated by the regulatory light chain.",
+        "**Titin** is a spring from Z- to M-line; its variants cause **dilated cardiomyopathy**."
+      ]},
+      {"h": "3. β-adrenergic effects", "points": [
+        "β-stimulation acts through **cAMP and PKA**.",
+        "PKA phosphorylates **L-type channels and RyR2**, increasing Ca²⁺ release.",
+        "Phosphorylation of **phospholamban** is the **main lusitropic** mechanism, releasing SERCA2a.",
+        "Phosphorylation of **troponin I (Ser23/24)** reduces Ca²⁺ sensitivity, aiding relaxation; cMyBP-C is also phosphorylated."
+      ]},
+      {"h": "4. Metabolism", "points": [
+        "The heart has the **highest O₂ extraction of any tissue** and turns over about **6 kg of ATP daily**.",
+        "In health it uses mainly **fatty acids** (via CD36), with glucose via GLUT1/GLUT4.",
+        "The **failing heart shifts to glucose** (a fetal pattern), with progressive **mitochondrial dysfunction**.",
+        "Metabolism is an emerging **therapeutic target**, e.g. GIK and metabolic modulators."
+      ]}
+    ],
+    "followup": "How do abnormalities of calcium handling and sarcomere proteins lead to cardiac disease?"
+  }
+]

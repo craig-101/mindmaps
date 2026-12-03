@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old woman weighing 150 kg with a height of 1.65 m (BMI 55 kg/m²) is listed for laparoscopic cholecystectomy. She has a fatty liver and stage 3 chronic kidney disease. Your trainee asks which weight to use for each drug.",
+    "questions": [
+      "What weight scalars are available and why is total body weight inadequate?",
+      "How does obesity change pharmacokinetics?",
+      "Which weight would you use for induction agents, neuromuscular drugs and opioids?",
+      "How would you dose her other perioperative drugs, and what practical precautions would you take?"
+    ],
+    "answer": [
+      {"h": "1. Weight scalars", "points": [
+        "**Total body weight (TBW), ideal body weight (IBW), lean body weight (LBW) and adjusted body weight (ABW)**.",
+        "BMI (kg ÷ m²) — obese is >30 — **ignores body composition**; waist–hip ratio is better for risk.",
+        "**TBW ignores the distribution and activity of fat**, so dosing on it can cause overdose; IBW or ABW help avoid dosing errors."
+      ]},
+      {"h": "2. Obesity changes", "points": [
+        "The **TBW/LBW ratio rises**: more fat and a smaller proportion of water.",
+        "**Cardiac output and volume of distribution increase**.",
+        "Fatty liver and CKD can affect clearance.",
+        "Fat is poorly perfused, but **lipid-soluble drugs accumulate** in it during prolonged infusions (midazolam, propofol, morphine), giving slow offset and delayed waking."
+      ]},
+      {"h": "3. Anaesthetic drugs", "points": [
+        "Principle: the **loading dose depends on Vd**, the **maintenance dose on clearance**, and **clearance tracks LBW**; always titrate to effect.",
+        "**Propofol**: induction on LBW, infusion on TBW or ABW; thiopental on LBW; watch for cardiovascular collapse.",
+        "**Suxamethonium on TBW; rocuronium on IBW; sugammadex on TBW (or ABW)**; monitor the block.",
+        "**Fentanyl and remifentanil on LBW; morphine on IBW** and titrate — these patients are sensitive to respiratory depression."
+      ]},
+      {"h": "4. Other drugs and precautions", "points": [
+        "**LMWH on TBW**, considering anti-Xa monitoring; antibiotics on ABW or guided by levels.",
+        "**Local anaesthetic maximum dose on LBW**.",
+        "Even drugs not usually weight-dosed may need adjustment; data are lacking for many drugs.",
+        "**Write which weight was used on the chart** and use **processed EEG** for TIVA in obesity."
+      ]}
+    ],
+    "followup": "Why might a propofol infusion based on total body weight still be appropriate when the induction dose is based on lean body weight?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with oesophageal cancer has lost 12 kg (from 60 kg to 48 kg) over 3 months and now has a BMI of 16 kg/m². His albumin is low and he has peripheral oedema. He needs a feeding jejunostomy under general anaesthesia.",
+    "questions": [
+      "How would you define malnutrition, and does he meet the criteria?",
+      "How does malnutrition alter pharmacokinetics?",
+      "How would you adjust your anaesthetic drug dosing?",
+      "What other issues would you anticipate perioperatively?"
+    ],
+    "answer": [
+      {"h": "1. Defining malnutrition", "points": [
+        "**BMI <18.5 kg/m²**, **weight loss >10%**, a low fat-free mass index (<15 women, <17 men), or subjective global assessment.",
+        "He meets two criteria: BMI 16 and a 12 kg loss from 60 kg, which is **20%**."
+      ]},
+      {"h": "2. Pharmacokinetic changes", "points": [
+        "**TBW and LBW converge**, as there is little fat.",
+        "**Low albumin means more free drug** for highly protein-bound agents.",
+        "**Oedema increases body water**, altering the volume of distribution.",
+        "**Reduced hepatic enzymes** slow clearance."
+      ]},
+      {"h": "3. Dosing", "points": [
+        "**Reduce doses** overall.",
+        "Watch the **high free fraction**, which increases effect for a given dose.",
+        "Expect **slow clearance**, so avoid repeated or long-acting doses and titrate to effect."
+      ]},
+      {"h": "4. Other issues", "points": [
+        "**Refeeding syndrome** and electrolyte disturbance once feeding starts.",
+        "Check drug levels where possible (therapeutic drug monitoring), e.g. in critical care."
+      ]}
+    ],
+    "followup": "What is the difference between ideal body weight and lean body weight, and why does the distinction matter less in this patient?"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {"q": "What four mechanisms impair oxygenation during general anaesthesia?", "a": ["Muscle relaxation reducing FRC", "Atelectasis (shunt)", "V/Q mismatch", "Hypercapnia"], "topic": "Bottom line"},
+  {"q": "How does muscle relaxation under GA reduce FRC?", "a": ["Spinal curvature increases", "Intercostals relax: smaller ribcage", "Diaphragm moves cephalad", "Worse in dependent regions"], "topic": "1. Muscle relaxation"},
+  {"q": "By how much does FRC fall at induction of anaesthesia?", "a": "An immediate 15–20% fall, the same with spontaneous ventilation and IPPV, and much greater in obesity.", "topic": "FRC falls"},
+  {"q": "How common is atelectasis during GA and why does it occur?", "a": "It occurs in 75–90% of patients, from compression behind the diaphragm and FRC falling below closing capacity in the elderly; it causes shunt not corrected by extra FIO2.", "topic": "2. Atelectasis"},
+  {"q": "How can atelectasis be prevented at induction?", "a": ["Avoid 100% O2, which worsens it", "Preoxygenating with 60–80% O2 causes much less atelectasis on CT", "CPAP 6 cmH2O before induction", "PEEP during maintenance"], "topic": "Preventing atelectasis"},
+  {"q": "How would you treat atelectasis during anaesthesia?", "a": "A recruitment manoeuvre at airway pressure 30–40 cmH2O, followed by PEEP to keep the lung open.", "topic": "Treating atelectasis"},
+  {"q": "Why does V/Q mismatch occur during IPPV?", "a": "IPPV ventilates the ventral lung more while perfusion distribution is unchanged, so dependent lung has low V/Q and hypoxaemia can occur even without atelectasis.", "topic": "3. V/Q mismatch"},
+  {"q": "What is the typical shunt fraction under GA and which components respond to oxygen?", "a": "Total shunt is about 10% (low V/Q areas plus atelectasis); low V/Q areas are corrected by FIO2 30–40% but true shunt is not.", "topic": "Shunt fraction"},
+  {"q": "Why does alveolar dead space increase under GA?", "a": "Non-dependent lung is ventilated but poorly perfused, and cardiac output falls after induction; this impairs CO2 removal.", "topic": "Dead space"},
+  {"q": "Why does hypercapnia occur during anaesthesia?", "a": ["Opioids slow respiratory rate", "Volatiles reduce tidal volume", "Hypoxic and CO2 responses blunted", "Worse with laparoscopic CO2 insufflation"], "topic": "4. Hypercapnia"},
+  {"q": "Use the alveolar gas equation to explain why a small increase in FIO2 offsets hypoventilation.", "a": "PAO2 = PiO2 − PACO2/RQ; a rise in PCO2 lowers PAO2, which a small rise in FIO2 offsets (assuming steady state).", "topic": "Alveolar gas equation"},
+  {"q": "What inspired oxygen concentration is usually sufficient during GA, and what treats the rest?", "a": "30–40% O2 usually corrects V/Q mismatch and hypercapnia; reduced FRC and atelectasis need PEEP/CPAP rather than more oxygen.", "topic": "Bottom line"}
+]

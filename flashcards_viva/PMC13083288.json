@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old non-smoking woman with a history of motion sickness and previous PONV is listed for a laparoscopic cholecystectomy as a day case. She is worried about being sick again.",
+    "questions": [
+      "How big a problem is PONV, and what is the overall approach?",
+      "How would you reduce her baseline risk?",
+      "Which first-line antiemetics would you use, at what doses and timing?",
+      "What are the side-effects and cautions of these drugs?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "PONV affects **20–30% without prophylaxis, and up to 80% of high-risk patients**.",
+        "It causes PACU delays, **unplanned admission** (important for a day case) and cost.",
+        "Approach: **assess risk → reduce baseline risk → multimodal prophylaxis**."
+      ]},
+      {"h": "2. Reduce baseline risk", "points": [
+        "Use **regional anaesthesia** where possible, or **propofol TIVA**.",
+        "**Avoid nitrous oxide (>1 h) and volatile agents**.",
+        "**Opioid-sparing multimodal analgesia** and adequate hydration.",
+        "Reverse with **sugammadex rather than neostigmine**."
+      ]},
+      {"h": "3. Prophylaxis", "points": [
+        "**Combine drugs from different receptor classes**, which are additive or synergistic, at the **lowest effective doses**.",
+        "**Dexamethasone 4–10 mg after induction**.",
+        "**Ondansetron 4–8 mg IV at the end** of surgery (or palonosetron 0.075 mg after induction, which is long-acting).",
+        "Other options: aprepitant 40–80 mg orally (t½ 40 h), a scopolamine patch (useful for motion sickness), or amisulpride 5 mg."
+      ]},
+      {"h": "4. Cautions", "points": [
+        "5-HT₃ antagonists cause headache and constipation, and **ondansetron prolongs QT**.",
+        "Dexamethasone causes **transient hyperglycaemia** but **no increase in infection**.",
+        "**Aprepitant reduces the efficacy of the oral contraceptive pill**, which she should be told.",
+        "Scopolamine has anticholinergic effects; droperidol prolongs QT at higher doses."
+      ]}
+    ],
+    "followup": "Which antiemetics would you choose to cover post-discharge nausea and vomiting after day surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Despite ondansetron 4 mg and dexamethasone 8 mg given intraoperatively, a 45-year-old man is vomiting repeatedly in recovery 40 minutes after a laparoscopic hernia repair. His BP is 88/50 mmHg.",
+    "questions": [
+      "What would you assess before giving another antiemetic?",
+      "Which drug would you use for rescue, and why not more ondansetron?",
+      "Describe the dopamine antagonists available.",
+      "What adjuncts and non-drug measures are there?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "**Exclude drugs, obstruction, hypotension and pain** as causes before reaching for an antiemetic.",
+        "His **hypotension** must be addressed as a possible cause."
+      ]},
+      {"h": "2. Rescue", "points": [
+        "**Use a drug from a different class** from the prophylaxis.",
+        "**Repeat the same drug only after >6 h** (and not long-acting ones), so further ondansetron at 40 minutes is not appropriate.",
+        "Rescue options: **amisulpride 10 mg**, haloperidol 1 mg or promethazine 6.25 mg."
+      ]},
+      {"h": "3. Dopamine antagonists", "points": [
+        "**Droperidol 0.625–1.25 mg**, with QT prolongation at higher doses; haloperidol 1 mg.",
+        "**Metoclopramide needs >10 mg** to be effective.",
+        "**Amisulpride** 5 mg for prophylaxis or 10 mg for rescue causes **no QT prolongation, sedation or extrapyramidal effects**.",
+        "Olanzapine 10 mg orally."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "Antihistamines: dimenhydrinate, diphenhydramine, promethazine and meclizine.",
+        "**Midazolam 2 mg**, subhypnotic propofol and gabapentinoids (opioid-sparing).",
+        "**PC6 acupressure**, peppermint or aromatherapy, and chewing gum."
+      ]}
+    ],
+    "followup": "How would you approach PONV prophylaxis in a child having strabismus surgery?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a 2×2 table from a perioperative RCT: the composite complication outcome occurred in 36.6% of the intervention group vs 43.4% of controls. RR 0.84 (95% CI 0.71–1.01), OR 0.75, Fisher's exact p = 0.07. 'Interpret this for me.'",
+    "questions": [
+      "Calculate and define the risk difference, relative risk and odds ratio.",
+      "When do the RR and OR differ, and which would you prefer?",
+      "What does the p-value of 0.07 mean?",
+      "How do you interpret the confidence interval?"
+    ],
+    "answer": [
+      {"h": "1. Point estimates", "points": [
+        "**Risk difference** = a/n₁ − c/n₂ = 36.6% − 43.4% = **−6.8%** (null value 0).",
+        "**Relative risk** = (a/n₁)/(c/n₂) = **0.84** (null 1); **odds ratio = ad/bc = 0.75** (null 1).",
+        "**Relative effect = RD / control rate**.",
+        "**NNT = 1/RD** (here 1/0.068 ≈ 15), but only quote it if you believe the effect is real."
+      ]},
+      {"h": "2. RR vs OR", "points": [
+        "**RR is intuitive**: 0.84 means a 16% lower risk.",
+        "RR and OR are **similar when events are rare (<10%)** but **diverge when common**, as here (OR 0.75 vs RR 0.84).",
+        "RR is capped when baseline risk is common, whereas OR is not; **OR is unchanged by swapping labels**.",
+        "**Only OR is valid in case-control studies**, and it comes from **logistic regression**."
+      ]},
+      {"h": "3. p-value", "points": [
+        "p is the **probability of data at least this extreme if the null were true**: a measure of **compatibility with the null**.",
+        "It is **not the probability that the null is true**.",
+        "The **0.05 threshold is arbitrary**, and identical studies can give different p-values.",
+        "So **don't call p = 0.07 'no effect'**: the data are only **modestly incompatible with no effect**."
+      ]},
+      {"h": "4. Confidence interval", "points": [
+        "A 95% CI ≈ **estimate ± 1.96 × SE**, giving a **plausible range for the effect**.",
+        "For ratios, check whether it **crosses 1**: 0.71–1.01 just does, consistent with p ≈ 0.07.",
+        "**95% of repeated CIs would contain the true value**; it is not a '95% chance this CI contains it'.",
+        "CIs are **wider with small n or large SD**, and a 99% CI is wider than a 95% CI."
+      ]}
+    ],
+    "followup": "How is a test statistic constructed, and why should the test be chosen before seeing the data?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are auditing postoperative length of hospital stay and pain scores. Let's talk about data types, how to summarise them, and the normal distribution.'",
+    "questions": [
+      "What types of data are there? Give examples.",
+      "How would you summarise length of stay?",
+      "Describe the normal distribution and the standard normal.",
+      "What is the central limit theorem, and what is the standard error of the mean?"
+    ],
+    "answer": [
+      {"h": "1. Data types", "points": [
+        "**Numeric**: continuous (BP) or count (vomiting episodes).",
+        "**Categorical**: ordinal (Likert scale) or nominal (blood group); **binary** is e.g. dead vs alive.",
+        "**Categorising continuous data loses information**.",
+        "Inference uses a **sample** to draw conclusions about a **population**; an **estimator** such as x̄ estimates a **parameter** such as μ."
+      ]},
+      {"h": "2. Summarising", "points": [
+        "Location: **mean, median**; dispersion: **SD, interquartile range**.",
+        "**Symmetric data: mean ± SD**.",
+        "Length of stay is typically **right-skewed**, so report **median and IQR**.",
+        "**Log, square-root or cube-root transforms** can normalise skewed data."
+      ]},
+      {"h": "3. Normal distribution", "points": [
+        "Symmetric bell shape with **area under the curve = 1**; **±1 SD ≈ 68%**, **±2 SD ≈ 95%**.",
+        "**Standard normal: μ 0, σ 1**; **Z = (X − μ)/σ**.",
+        "**|z| ≥1.96** corresponds to a **two-tailed p = 0.05**.",
+        "'All models are wrong, but some are useful.'"
+      ]},
+      {"h": "4. CLT and SEM", "points": [
+        "**Sample means are approximately normal for large n (>30), whatever the source distribution**.",
+        "**SEM = σ/√n** (estimated as s/√n) and quantifies the **imprecision of the mean**.",
+        "**Larger n gives a smaller SEM**: e.g. quadrupling n halves the SEM.",
+        "The CLT also applies to a **difference in proportions and the log OR**."
+      ]}
+    ],
+    "followup": "Why does a 99% confidence interval come out wider than a 95% interval from the same data?"
+  }
+]

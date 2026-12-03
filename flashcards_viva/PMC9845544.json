@@ -1,0 +1,142 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old 75 kg man is in the recovery room after a laparotomy. He develops a broad complex tachycardia at 170 bpm. He is conscious, BP 105/65 mmHg, with no chest pain. K⁺ is 3.3 mmol/l and Mg²⁺ has not been measured. He had an MI 5 years ago.",
+    "questions": [
+      "What is your immediate approach?",
+      "Which drug would you choose, and at what dose?",
+      "Would flecainide be a reasonable choice?",
+      "How would your management change if he became hypotensive and confused?"
+    ],
+    "answer": [
+      {
+        "h": "1. Approach",
+        "points": [
+          "**Broad complex tachycardia: treat as VT until proven otherwise**.",
+          "**Correct precipitants first**: fix K⁺ and Mg²⁺ before giving drugs, and **define the goal** of treatment.",
+          "Consider **structural heart disease** before choosing a drug; his prior MI matters."
+        ]
+      },
+      {
+        "h": "2. Drug choice",
+        "points": [
+          "**Amiodarone** is effective for most perioperative arrhythmias with **little proarrhythmia**.",
+          "Dose: **300 mg over 10 min, then 900 mg over 23 h**.",
+          "It has actions of **all classes** and a **half-life of 29 days**.",
+          "**Lidocaine** (class Ib) is an alternative for **VT in ischaemia**: 2 mg/kg then 1–4 mg/min (150 mg then infusion for 75 kg), reducing the dose in low cardiac output or liver disease."
+        ]
+      },
+      {
+        "h": "3. Flecainide",
+        "points": [
+          "No: in **CAST**, flecainide **increased sudden death after MI**.",
+          "It is **only for structurally normal hearts**.",
+          "Its **slow dissociation** from Na⁺ channels underlies its use as AF 'pill in the pocket'."
+        ]
+      },
+      {
+        "h": "4. Unstable",
+        "points": [
+          "If unstable: **synchronised DC shock up to ×3, plus amiodarone**.",
+          "Meanwhile still **correct precipitants**, including K⁺ and Mg²⁺.",
+          "Remember **high doses of antiarrhythmics become proarrhythmic**; amiodarone has little proarrhythmia."
+        ]
+      }
+    ],
+    "followup": "What is use dependency, and why does it make class I drugs more effective in ischaemic tissue?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman develops new atrial fibrillation at 150 bpm on day 2 after coronary artery bypass grafting. BP 110/60 mmHg. She has mild asthma. Electrolytes are being checked.",
+    "questions": [
+      "How common is this, and what are your initial steps?",
+      "How would you control the rate?",
+      "What are the options for rhythm control?",
+      "Which drugs must be avoided if she had pre-excitation (WPW)?"
+    ],
+    "answer": [
+      {
+        "h": "1. Context",
+        "points": [
+          "**AF is the most common perioperative arrhythmia**, occurring in **up to 50% after cardiac surgery**.",
+          "Correct precipitants and **K⁺ and Mg²⁺** first, and decide whether the goal is rate or rhythm control.",
+          "Amiodarone prophylaxis **cuts post-cardiac-surgery AF by 50–65%**."
+        ]
+      },
+      {
+        "h": "2. Rate control",
+        "points": [
+          "**β-blockers** (class II) reduce If and ICaL and **reduce mortality**.",
+          "**Esmolol 0.5–1 mg/kg then 50–300 µg/kg/min**; its offset is ~20 min, so it is easy to titrate.",
+          "**Digoxin 0.25–0.5 mg** (max 1 mg/24 h) has a **narrow therapeutic index**.",
+          "**Verapamil 5–10 mg or diltiazem 20 mg** are alternatives, but avoid CCBs in heart failure."
+        ]
+      },
+      {
+        "h": "3. Rhythm control",
+        "points": [
+          "**Amiodarone** 300 mg over 10 min then 900 mg over 23 h.",
+          "**Vernakalant 3 mg/kg (+2 mg/kg)** is atrial-specific.",
+          "**Ranolazine** (class Id, late Na⁺ current) is used for post-cardiac-surgery AF but is **contraindicated if CrCl <30 ml/min**.",
+          "Avoid flecainide in **structural heart disease**: it is only for structurally normal hearts."
+        ]
+      },
+      {
+        "h": "4. Pre-excitation",
+        "points": [
+          "**Avoid digoxin and calcium channel blockers in pre-excitation** (WPW).",
+          "Adenosine (6 mg rapid flush then 6–12 mg, t½ 10 s) is for **narrow regular** tachycardias; **use with caution in asthma**.",
+          "AF is managed by **rate control (β-blocker) or rhythm control (amiodarone)**."
+        ]
+      }
+    ],
+    "followup": "Why do sotalol and ibutilide carry a risk of torsade de pointes, and how would you treat it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's discuss how antiarrhythmic drugs work and how they are classified.'",
+    "questions": [
+      "By what mechanisms do antiarrhythmics act?",
+      "Describe the 2018 AHA classification.",
+      "What is reverse use dependency?",
+      "Which arrhythmias need no drug treatment?"
+    ],
+    "answer": [
+      {
+        "h": "1. Mechanisms",
+        "points": [
+          "**Automaticity**: suppress by hyperpolarising and **flattening phase 4**, raising threshold (Na⁺/Ca²⁺ block) or lengthening the AP.",
+          "**DADs**: reduce Ca²⁺ with β-blockers and CCBs.",
+          "**EADs**: shorten the AP with β-blockers, CCBs or class Ib.",
+          "**Re-entry**: **prolong the effective refractory period** with Ia, Ic or III."
+        ]
+      },
+      {
+        "h": "2. AHA 2018 classification",
+        "points": [
+          "**Class 0 HCN** (ivabradine, blocks If, oral only); **I Na⁺**; **II autonomic**; **III K⁺**; **IV Ca²⁺**.",
+          "Classes **V–VI have no clinical drugs**; **VII is upstream therapy** (ACEi, ARB).",
+          "Class I subdivides: Ia (quinidine, procainamide, rarely used), Ib (lidocaine, no atrial effect), Ic (flecainide), Id (ranolazine).",
+          "It is simple but **oversimplifies multi-action drugs** like amiodarone."
+        ]
+      },
+      {
+        "h": "3. Use dependency",
+        "points": [
+          "Drugs **block active or inactive channels, not resting ones**, so they have a **greater effect at fast rates and in ischaemia**.",
+          "**High doses become proarrhythmic**.",
+          "Class III IKr blockers show **reverse use dependency**: pure IKr blockers such as sotalol and ibutilide carry a **torsade risk**."
+        ]
+      },
+      {
+        "h": "4. No drug needed",
+        "points": [
+          "**PVCs and non-sustained VT** need no drug therapy.",
+          "**Magnesium 1–2 g** is given for torsade even if Mg²⁺ is normal, and also for digoxin toxicity.",
+          "Most perioperative arrhythmias settle once precipitants are corrected: **fix K⁺ and Mg²⁺** before giving drugs."
+        ]
+      }
+    ],
+    "followup": "What doses of atropine and glycopyrrolate would you use for a perioperative bradycardia?"
+  }
+]

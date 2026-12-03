@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Oxygen is often given liberally, but too much may be harmful. Tell me about hyperoxia.'",
+    "questions": [
+      "Define hyperoxia.",
+      "How does excess oxygen cause cellular damage, and how does the body defend itself?",
+      "Describe pulmonary and CNS oxygen toxicity.",
+      "What other physiological effects does hyperoxia have?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "A **PaO₂ above the age-normal value when breathing air**; it may be normobaric or hyperbaric.",
+        "Hyperventilating on air can raise PaO₂ to a maximum of only about **16 kPa**.",
+        "The **highest PO₂ is always in the alveoli**, which is why the lung is affected first."
+      ]},
+      {"h": "2. Reactive oxygen species", "points": [
+        "Electrons **leak from the mitochondrial electron transport chain**, forming superoxide and hydrogen peroxide; about **2% of mitochondrial O₂** forms ROS.",
+        "The **Fenton reaction** generates hydroxyl radicals and singlet oxygen.",
+        "ROS cause **DNA damage, lipid peroxidation and enzyme oxidation**.",
+        "Defences include **SOD, catalase and glutathione**, plus vitamins C and E, uric acid and bilirubin; the toxic **dose = PO₂ × exposure time**."
+      ]},
+      {"h": "3. Pulmonary and CNS toxicity", "points": [
+        "Pulmonary toxicity follows **FiO₂ >0.6 for ≥24 h**: retrosternal burning and a **fall in vital capacity first**.",
+        "It progresses from initiation to inflammation, proliferation and **fibrosis**, and is hard to distinguish from other acute lung injury.",
+        "CNS toxicity occurs with **hyperbaric oxygen above 2 atm**: nausea, twitching, visual changes and **convulsions (Paul Bert effect)**, involving GABA and nitric oxide."
+      ]},
+      {"h": "4. Physiological effects", "points": [
+        "Hyperoxia **abolishes hypoxic pulmonary vasoconstriction**.",
+        "In COPD, hypercapnia is due to **worsening V/Q matching, not loss of hypoxic drive**.",
+        "It causes **absorption atelectasis**.",
+        "It causes **systemic, coronary and cerebral vasoconstriction**."
+      ]}
+    ],
+    "followup": "Is there any evidence that high perioperative FiO₂ reduces PONV or surgical site infection?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with COPD is on the ward after a laparotomy with a morphine PCA. He is on 15 l/min oxygen via a non-rebreathe mask with an SpO₂ of 100%. There is no oxygen prescription on his chart. He also had bleomycin chemotherapy for testicular cancer 20 years ago.",
+    "questions": [
+      "What concerns you about his oxygen therapy?",
+      "What oxygen targets would you set for him and for other patient groups?",
+      "Why is prophylactic oxygen with a PCA a problem?",
+      "What is the significance of his bleomycin history?"
+    ],
+    "answer": [
+      {"h": "1. Concerns", "points": [
+        "An **SpO₂ of 100% suggests hyperoxia**, which is linked to harm, including death, in ICU, acute and perioperative care.",
+        "Oxygen is a drug: in one survey **43% on oxygen had no prescription**, only 53% had a target range and 22% were above target.",
+        "He should have oxygen **prescribed and titrated to a target SpO₂**."
+      ]},
+      {"h": "2. Targets", "points": [
+        "He is at risk of **hypercapnic respiratory failure**, so target **SpO₂ 88–92%**.",
+        "Most acutely ill patients: **94–98%**; acute medical patients: no more than 96%.",
+        "On ICU, aim for **PaO₂ 9–13 kPa**, as mortality is U-shaped.",
+        "MI: oxygen only if SpO₂ <90%; stroke: only if <95%; neonates are resuscitated with air."
+      ]},
+      {"h": "3. PCA", "points": [
+        "Oxygen given with a PCA **adds to opioid-induced respiratory depression**.",
+        "**Avoid prophylactic oxygen**; correct hypoxia when it occurs instead."
+      ]},
+      {"h": "4. Bleomycin", "points": [
+        "Always **ask about bleomycin before giving high FiO₂**.",
+        "Give oxygen **only if SpO₂ <85%**, stopping at 88%.",
+        "There is possible lung injury at saturations of 88–92%."
+      ]}
+    ],
+    "followup": "In which conditions is deliberate hyperoxia beneficial?"
+  }
+]

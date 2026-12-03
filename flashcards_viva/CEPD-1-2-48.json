@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman is listed for day-case open inguinal hernia repair. She has mild asthma, takes paracetamol and ibuprofen regularly for back pain, and has no known drug allergies. She is worried about going home in pain.",
+    "questions": [
+      "What are the challenges of managing pain after day surgery?",
+      "How would you plan her perioperative analgesia?",
+      "What would you prescribe for home, and when would you give the first dose?",
+      "What information would she and her carer need?"
+    ],
+    "answer": [
+      {"h": "1. The challenge", "points": [
+        "About **75% of elective surgery** is expected to be day case, including bigger, more complex operations.",
+        "There is **no in-patient acute pain team** once the patient has gone home.",
+        "Patients often **expect and accept pain**, so may under-report it or under-use analgesia."
+      ]},
+      {"h": "2. Perioperative analgesia", "points": [
+        "A **multimodal approach** is needed.",
+        "**Use local anaesthesia whenever possible**: an ilioinguinal block suits hernia repair; bupivacaine maximum 2 mg/kg.",
+        "NSAIDs unless peptic ulcer, aspirin-sensitive asthma or renal failure — so ask whether her asthma is NSAID-sensitive (she tolerates ibuprofen).",
+        "Short-acting opioids (**alfentanil, fentanyl**) for most; **morphine 0.1 mg/kg** increases PONV and the risk of unplanned admission.",
+        "Aim to get her comfortable in first-stage recovery."
+      ]},
+      {"h": "3. Discharge analgesia", "points": [
+        "**Take a drug history**: she already takes paracetamol and an NSAID, so avoid duplication and interactions.",
+        "**Preload**: give the first oral dose in recovery, before the local anaesthetic wears off — don't wait for pain to return.",
+        "A **standard analgesia ladder/protocol** makes prescribing, checking and audit easier.",
+        "If codeine is added, about 10% is O-demethylated to morphine and **CYP2D6 is absent in ~7% of white people**, who get little benefit; warn about constipation.",
+        "Supply analgesics even for 'minor' procedures."
+      ]},
+      {"h": "4. Information", "points": [
+        "**Education starts at pre-assessment** and is reinforced with patient and carer.",
+        "**Written drug information improves compliance**: drug, timing, duration, side-effects and a contact number.",
+        "Clear post-discharge instructions, as she will not have hospital staff to ask."
+      ]}
+    ],
+    "followup": "Why might oral oxycodone be preferred to oral morphine for a stronger opioid at discharge?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy weighing 20 kg is having a day-case circumcision under general anaesthesia. His parents want to know how his pain will be assessed and treated, and you are also asked how the unit should audit its day-case analgesia.",
+    "questions": [
+      "How would you assess his pain?",
+      "What analgesic plan would you use, including doses?",
+      "What should parents be warned about before discharge?",
+      "How would you audit pain management in a day surgery unit?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "Use **picture-based pain charts** suited to children.",
+        "In adults a verbal scale (none, mild, moderate, severe) or a **10 cm VAS** is used, with <3 cm acceptable, but the VAS needs second-stage recovery to be completed."
+      ]},
+      {"h": "2. Analgesia", "points": [
+        "**Regional LA**: penile block or caudal; topical EMLA can help with cannulation.",
+        "**Paracetamol loading dose** 15–20 mg/kg orally (300–400 mg for 20 kg) or 30–40 mg/kg rectally (600–800 mg).",
+        "Ibuprofen and codeine liquid for home, with **distraction** as a non-drug adjunct.",
+        "Consent is needed for the **rectal route**."
+      ]},
+      {"h": "3. Parent advice", "points": [
+        "Warn parents about **rectal discharge** after rectal drugs.",
+        "Written information on drug, timing, duration, side-effects and who to contact.",
+        "Give regular analgesia rather than waiting for pain to return."
+      ]},
+      {"h": "4. Audit", "points": [
+        "**Contact patients after discharge**.",
+        "Measure the **percentage sent home with analgesics**.",
+        "Record the incidence of **severe pain in the first 48 h**.",
+        "Set and monitor **patient satisfaction targets**; a standard protocol makes audit easier."
+      ]}
+    ],
+    "followup": "How does tramadol differ in its mechanism and side-effects from codeine?"
+  }
+]

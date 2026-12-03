@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old, 70 kg man has 40% TBSA full-thickness flame burns with an inhalation injury. He was intubated in the emergency department and is now on the burns ICU. His urine output over the last hour is 20 ml.",
+    "questions": [
+      "How will you calculate and titrate his fluid resuscitation?",
+      "What is colloid rescue, and what else would you consider with low urine output?",
+      "How will you manage his nutrition and hypermetabolic response?",
+      "How would you recognise and treat infection?"
+    ],
+    "answer": [
+      {"h": "1. Fluid resuscitation", "points": [
+        "**Parkland: 2–4 ml/kg/%TBSA using actual weight**: 2–4 × 70 × 40 = **5,600–11,200 ml** of balanced crystalloid over 24 h.",
+        "Titrate to **urine output 0.5–1 ml/kg/h based on ideal weight**, plus haemodynamics.",
+        "If <0.5 ml/kg/h, give a **250 ml bolus and increase the rate by 10%**; if 1–2, reduce by 10%; if >2, reduce by 25%.",
+        "His 20 ml/h is below target, so he needs a bolus and rate increase; **avoid fluid creep** from overzealous resuscitation."
+      ]},
+      {"h": "2. Colloid rescue", "points": [
+        "If the **projected volume exceeds 6 ml/kg/%TBSA at 12 h**, replace **one-third of crystalloid with 4.5% HAS**, continued until 48 h.",
+        "Adding albumin **may reduce total fluid requirement**.",
+        "With low urine output also consider **ATN, rhabdomyolysis, abdominal compartment syndrome and vasoplegia**."
+      ]},
+      {"h": "3. Nutrition and hypermetabolism", "points": [
+        "**BMR more than doubles if >40% TBSA**, with raised cortisol, catecholamines, IL-6 and IL-8 that can persist for years.",
+        "Start **enteral feeding within 6–12 h** aiming for weight loss <10%; **protein 1.5–2 g/kg/day**, glucose ≤55%, lipid ≤30% (count propofol); replace Cu, Se, Zn and vitamins B, C, D, E.",
+        "Attenuate with **early excision, nutrition and analgesia**.",
+        "**Propranolol** reduces catabolism without mortality benefit; **oxandrolone 10 mg BD from ~day 5 if ≥30% TBSA**."
+      ]},
+      {"h": "4. Infection", "points": [
+        "Infection causes **42–65% of burn deaths**.",
+        "Burns sepsis criteria include **T >39 or <36.5°C, HR >110, RR >25, platelets <100, glucose >11.1 and feed intolerance**.",
+        "Early organisms are **Gram-positive**; later **Pseudomonas, Acinetobacter, VRE and Candida**.",
+        "For toxic shock syndromes add **clindamycin or linezolid ± IVIG**."
+      ]}
+    ],
+    "followup": "Why is fluid calculated on actual weight but urine output targeted on ideal weight?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Three days later the same patient, now 70 kg with 40% TBSA burns, is listed for excision and grafting of 20% TBSA. He has neck contractures developing, and his temperature has been 39.8°C overnight.",
+    "questions": [
+      "What are the principles of burns surgery?",
+      "What are your preoperative and airway concerns?",
+      "How much blood loss do you expect and how will you minimise it?",
+      "How will you manage his temperature during and outside theatre?"
+    ],
+    "answer": [
+      {"h": "1. Surgery", "points": [
+        "**Early excision of eschar improves mortality** and attenuates hypermetabolism.",
+        "Escharotomy or fasciotomy may be needed immediately.",
+        "Serial grafting uses cadaveric skin, xenograft or dermal substitutes before **autograft**.",
+        "Use a **dedicated warm burns theatre near the ICU**; keep transfers short and **maintain PEEP** given his inhalation injury."
+      ]},
+      {"h": "2. Preoperative and airway", "points": [
+        "Assess burn extent, associated injuries, positioning and expected blood loss; **coagulopathy ranges from subclinical to DIC**, so plan products.",
+        "**Continue feeding in ventilated patients** and minimise fasting.",
+        "**Contractures limit mouth opening and neck extension**: secure tubes carefully and have **FONA ready**.",
+        "ECG electrodes may need sutures or clips; IV and arterial sites are limited."
+      ]},
+      {"h": "3. Blood loss", "points": [
+        "Expect **up to 3.4% of blood volume per 1% TBSA excised**: for 20% this is **up to 68% of his blood volume**.",
+        "Loss increases with infection, deep burns and long surgery.",
+        "Reduce it with **tourniquets, topical adrenaline and compression**.",
+        "Use **viscoelastic testing to guide products**, and have products ready beforehand."
+      ]},
+      {"h": "4. Temperature", "points": [
+        "Early hypothermia comes from wound heat and fluid loss: **warm the theatre to 28–33°C** before arrival, with warm fluids, forced air and mandatory core temperature monitoring.",
+        "Later the **set-point rises (IL-1, TNF)**.",
+        "Treat **>39.5°C** (as here) by debulking dressings, paracetamol and cooled fluids; invasive options are intravascular or extracorporeal cooling.",
+        "Hypermetabolism also requires **higher FiO₂ and minute volume** under lung-protective ventilation."
+      ]}
+    ],
+    "followup": "How would you approach his background, procedural and neuropathic pain?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman with 30% TBSA burns is on the burns unit two weeks after injury. She has severe pain during dressing changes, troublesome itching and poor sleep, and is tearful.",
+    "questions": [
+      "What types of pain occur after burns?",
+      "Outline a multimodal analgesic plan.",
+      "What drugs help with pruritus and adjunctive analgesia?",
+      "What are the long-term consequences of major burns?"
+    ],
+    "answer": [
+      {"h": "1. Pain types", "points": [
+        "**Background, procedural, donor-site and neuropathic** pain each need addressing.",
+        "Procedural pain during dressing changes is often the most severe."
+      ]},
+      {"h": "2. Multimodal plan", "points": [
+        "**Opioids are the mainstay**, delivered as part of a **multimodal plan with the pain team**.",
+        "**Ketamine reduces opioid requirement, hyperalgesia and wind-up.**"
+      ]},
+      {"h": "3. Adjuncts", "points": [
+        "**Gabapentinoids** help both pain and **pruritus**.",
+        "**Dexmedetomidine** is an option but **may cause pyrexia**, which can confuse sepsis assessment."
+      ]},
+      {"h": "4. Long-term", "points": [
+        "**Depression, anxiety, PTSD and cognitive impairment** are common, so **routine psychological assessment and support** are needed.",
+        "Survivors have **increased CVD, infection, fractures, cancer and all-cause mortality**.",
+        "**Contractures and pruritus** need ongoing care."
+      ]}
+    ],
+    "followup": "Why might dexmedetomidine complicate the diagnosis of sepsis in a burns patient?"
+  }
+]

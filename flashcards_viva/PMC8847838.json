@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with a tongue base squamous cell carcinoma is listed for transoral robotic surgery (TORS). He had previous radiotherapy to the neck for an unrelated tumour and has some loose upper incisors. Nasendoscopy shows a bulky tongue base lesion.",
+    "questions": [
+      "What are the advantages and drawbacks of TORS compared with open surgery?",
+      "What are the contraindications to TORS?",
+      "How would you assess and plan his airway?",
+      "Describe your choice of tracheal tube and how you would secure the airway."
+    ],
+    "answer": [
+      {"h": "1. Advantages and drawbacks", "points": [
+        "TORS **avoids transfacial or transmandibular approaches**, with a 3-D view, ×15 magnification, tremor filtering and 'Endo-wrist' instruments with 7 degrees of freedom.",
+        "It brings **less blood loss and pain, fewer tracheostomies and faster return of swallowing**, and reduces morbidity and length of stay.",
+        "Drawbacks: cost (about £1.7 million plus £140,000 a year), **no tactile feedback**, a delay to undock in an emergency, and any patient movement is dangerous."
+      ]},
+      {"h": "2. Contraindications", "points": [
+        "**Trismus**, limited mouth opening or macroglossia, which prevent access.",
+        "Mandibular or maxillary invasion.",
+        "Carotid or bone involvement."
+      ]},
+      {"h": "3. Airway assessment", "points": [
+        "The airway is often **difficult** because of the tumour and previous surgery or radiotherapy.",
+        "Review the **nasendoscopy and imaging** to plan the approach.",
+        "Consider **awake tracheal intubation**.",
+        "**Document dentition**: dental damage is a known risk, and he already has loose incisors."
+      ]},
+      {"h": "4. Tube and set-up", "points": [
+        "A **reinforced nasal tube on the side opposite the lesion** (6–6.5 mm) or a RAE tube.",
+        "Smaller tubes are shorter, so allow for the head extension used for surgery.",
+        "Cuff pressure 20–30 cmH₂O, and a **laser tube if a laser is used**.",
+        "Have a tracheostomy kit available and ENT surgeons present."
+      ]}
+    ],
+    "followup": "Why is it important to check every connection in the breathing system before the robot is docked?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient is now anaesthetised and the team are about to dock the da Vinci robot. The patient cart will sit by his chest with two instrument arms and a camera arm, and you will be at the foot end.",
+    "questions": [
+      "What must you do before docking?",
+      "How would you maintain anaesthesia while the robot is docked?",
+      "During surgery the BP rises sharply with each manipulation of the tongue base. How would you manage this?",
+      "Describe your plan for emergency undocking."
+    ],
+    "answer": [
+      {"h": "1. Before docking", "points": [
+        "Site **IV access on the side away from the robot**, with a femoral CVC if central access is needed.",
+        "Use a **long circuit run over the head end** away from the arms, and remove the angle piece.",
+        "Pad pressure points, protect the eyes and **secure everything**, because access is extremely limited once docked.",
+        "Place the **nerve stimulator on the tibial nerve**; docking takes 20–40 minutes."
+      ]},
+      {"h": "2. Maintenance", "points": [
+        "**TIVA with BIS** is common.",
+        "Keep **deep neuromuscular blockade throughout**, because any movement with the robot docked is dangerous, and reverse with sugammadex at the end.",
+        "Use a **low FiO₂ if a laser is used**, and mechanical VTE prophylaxis."
+      ]},
+      {"h": "3. Gag-induced hypertension", "points": [
+        "Stimulation of the tongue base and pharynx causes **gag-induced hypertension**.",
+        "Treat with **remifentanil, clonidine or magnesium**."
+      ]},
+      {"h": "4. Emergency undocking", "points": [
+        "Agree the plan at the **team brief**; the whole team should be trained, with simulation drills.",
+        "The **anaesthetist declares loudly 'undock now'**.",
+        "**Instruments are removed before undocking**.",
+        "The airway trolley stays in theatre throughout."
+      ]}
+    ],
+    "followup": "Where is the anaesthetist positioned relative to the robot, and how does that affect your access to the patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "At the end of the TORS resection the surgeon is ready to finish. Six hours later the ward calls: the patient is spitting fresh blood and is increasingly distressed.",
+    "questions": [
+      "How would you manage emergence and extubation at the end of surgery?",
+      "What postoperative care would you prescribe?",
+      "What complications of TORS do you know?",
+      "How would you approach his return to theatre for bleeding?"
+    ],
+    "answer": [
+      {"h": "1. Emergence", "points": [
+        "Ask for a **Valsalva manoeuvre to check haemostasis** before finishing.",
+        "Use **gentle suction** and **avoid Guedel airways** in the operated oropharynx.",
+        "Give **dexamethasone** and restrict fluids to limit airway oedema."
+      ]},
+      {"h": "2. Postoperative care", "points": [
+        "Multimodal **liquid or IV analgesia**, as swallowing tablets may be difficult.",
+        "**Avoid sedation**, which could compromise a vulnerable airway."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Bleeding in up to 9.8%**, which can be catastrophic.",
+        "Aspiration pneumonia, dysphagia and dependence on a PEG.",
+        "Tongue base or uvular oedema and **hypoglossal or lingual nerve injury**."
+      ]},
+      {"h": "4. Return to theatre", "points": [
+        "Expect a **soiled, oedematous airway**, making intubation hazardous.",
+        "Have a tracheostomy kit and ENT surgeons present, as for the primary procedure.",
+        "Meticulous care and rapid recognition of complications are key."
+      ]}
+    ],
+    "followup": "Which indications other than malignancy might bring a patient for TORS?"
+  }
+]

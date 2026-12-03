@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old woman with depression and high preoperative knee pain scores is listed for a primary total knee arthroplasty within an enhanced recovery programme. She is keen to mobilise on day 0 and asks how her pain will be managed.",
+    "questions": [
+      "Why does pain after TKA matter, and what predicts severe pain?",
+      "Describe the innervation of the knee.",
+      "What preoperative measures would you use?",
+      "Would you choose regional or general anaesthesia, and what spinal would you use?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "**Up to half of patients** have significant pain after TKA.",
+        "Pain **delays mobilisation and prolongs length of stay**, and is associated with ischaemia, poor lung function, infection, chronic pain and delirium in the elderly.",
+        "Predictors of severe pain are **high preoperative pain scores, depression and younger age** — she has the first two.",
+        "**Neuropathic pain** occurs in up to 12%."
+      ]},
+      {"h": "2. Innervation (Hilton's law)", "points": [
+        "**Femoral nerve**: anterior capsule and patella.",
+        "**Tibial nerve**: posterior capsule and fat pad.",
+        "**Common and recurrent peroneal nerves**: lateral knee.",
+        "**Obturator nerve**: posteromedial capsule — so no single block covers the whole joint."
+      ]},
+      {"h": "3. Preoperative", "points": [
+        "**Joint school** has a modest effect on anxiety.",
+        "Use **preventative analgesia** across all phases of care.",
+        "**NSAIDs up to 2 h preoperatively** reduce pain.",
+        "**Gabapentinoids**: benefit unclear and they cause sedation."
+      ]},
+      {"h": "4. Regional versus general", "points": [
+        "Regional anaesthesia gives **fewer DVTs, PEs, transfusions and pneumonias**, possibly lower 30-day mortality, and a **shorter length of stay**.",
+        "A spinal with **5 mg isobaric bupivacaine** lasts about 66 min, suiting early mobilisation.",
+        "Intrathecal morphine is dosed in **micrograms**: 200–500 µg gives more side-effects, ~100 µg is the usual moderate dose but still causes itch and respiratory depression.",
+        "**Urinary retention** occurs in ~23% after spinal; **epidurals** fail, cause hypotension and are not suited to enhanced recovery."
+      ]}
+    ],
+    "followup": "Why do the predictors of severe postoperative pain matter when planning her analgesia?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 79-year-old man with a creatinine clearance of 28 ml/min is having a TKA under spinal anaesthesia. The surgeon plans local infiltration analgesia and asks whether you will also do a femoral nerve block. The physiotherapists want him walking the same day.",
+    "questions": [
+      "What are the problems with femoral and sciatic nerve blocks for TKA?",
+      "Describe the adductor canal block and how it compares with a femoral block.",
+      "What is local infiltration analgesia, and how would you adjust it for him?",
+      "What other blocks and adjuncts could you use, and what is your postoperative plan?"
+    ],
+    "answer": [
+      {"h": "1. Femoral and sciatic blocks", "points": [
+        "**Femoral nerve block causes quadriceps weakness** and so a risk of falls.",
+        "**Sciatic block adds analgesia but causes foot drop**.",
+        "Both **hinder early physiotherapy**, so they are being replaced by motor-sparing blocks."
+      ]},
+      {"h": "2. Adductor canal block", "points": [
+        "It targets the **saphenous nerve and nerve to vastus medialis**, deposited **under the vastoadductor membrane** at mid-thigh.",
+        "Analgesia is **similar to femoral nerve block**.",
+        "**Quadriceps strength is better preserved**, supporting early mobilisation.",
+        "A continuous adductor canal catheter can be used for up to 3 days."
+      ]},
+      {"h": "3. Local infiltration analgesia", "points": [
+        "LIA targets **densely innervated tissues** around the joint with ropivacaine, adrenaline and ketorolac ± clonidine.",
+        "Pain relief is **equal to femoral nerve block** while sparing the quadriceps.",
+        "**Reduce the ketorolac** in patients over 75 or with CrCl <30 ml/min — both apply to him.",
+        "Avoid intra-articular catheters if infection is a concern."
+      ]},
+      {"h": "4. Novel blocks, adjuncts and postop", "points": [
+        "**IPACK** covers the posterior capsule while sparing the nerves; the **nerve to vastus lateralis block** covers the anterolateral knee; genicular nerve injection and ultrasound-guided ring block above the knee are alternatives.",
+        "**Dexamethasone** reduces pain and length of stay, and low doses were safe in trials.",
+        "**Tranexamic acid IV plus topical** is best, reducing haematoma, pain and transfusion.",
+        "Postoperatively: paracetamol plus a short NSAID course (caution in his renal function), oral long- and short-acting opioids, and **avoid bulky PCA pumps** that hinder physiotherapy."
+      ]}
+    ],
+    "followup": "Which parts of the knee are left unblocked by an adductor canal block, and how can they be covered?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a battery-powered TENS unit with two channels and four self-adhesive electrode pads. 'A patient on the surgical ward wants to use this for pain after a minor operation.'",
+    "questions": [
+      "How does TENS produce analgesia?",
+      "Describe the stimulation modes available.",
+      "How would you set it up and instruct the patient?",
+      "What are the contraindications?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism: gate control", "points": [
+        "TENS is based on the **gate control theory** of the 1960s.",
+        "It **stimulates large Aβ fibres**, which activate **interneurones that release GABA**.",
+        "This produces **presynaptic block of C fibres**, closing the gate in the **substantia gelatinosa**.",
+        "Different frequencies release different opioids: **2 Hz releases enkephalin, 100 Hz dynorphin**."
+      ]},
+      {"h": "2. Modes", "points": [
+        "**Continuous**: 40–150 Hz at 10–30 mA.",
+        "**Pulsed (burst)**: 100 Hz bursts delivered at 1–2 Hz.",
+        "**Acupuncture-like**: 15–50 mA, producing a muscle twitch.",
+        "Pulsed or acupuncture-like modes are suggested for **neuropathic pain**; mixed 2/100 Hz was best in one postoperative study."
+      ]},
+      {"h": "3. Practical use", "points": [
+        "**Paraesthesia must cover the painful area**; move the electrodes until it does.",
+        "Onset of analgesia takes **20–30 min**.",
+        "Use for **30 min every 2 h**, because **tolerance develops** with continuous use.",
+        "**Education, information and demonstration are essential** for success.",
+        "Self-adhesive pads last 10–14 days; expect skin irritation, so keep the skin clean and dry."
+      ]},
+      {"h": "4. Contraindications", "points": [
+        "**Pacemaker or ICD** — always check before use.",
+        "**Anterior neck**, because of the risk of laryngospasm and hypotension.",
+        "The **pregnant uterus** (except in labour).",
+        "**Inflamed or numb skin**, or a patient who cannot understand how to use it."
+      ]}
+    ],
+    "followup": "Why was TENS originally developed, before its use as an analgesic in its own right?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old primigravida at 38 weeks asks whether she should hire a TENS machine for labour. Her sister, who has severe dysmenorrhoea, has also asked whether TENS would help her.",
+    "questions": [
+      "Why is it difficult to produce good-quality evidence about TENS?",
+      "What does the evidence show for labour analgesia?",
+      "What is the evidence for postoperative pain?",
+      "What would you tell her sister about dysmenorrhoea, and where else has TENS been used?"
+    ],
+    "answer": [
+      {"h": "1. Problems with trials", "points": [
+        "TENS is **hard to blind** because the paraesthesia is obvious to the patient.",
+        "**Unblinded trials exaggerate effects by 17%**, and **poor randomisation exaggerates them by 40%**.",
+        "The **placebo response fades within about a week**, so short trials can mislead."
+      ]},
+      {"h": "2. Labour", "points": [
+        "**Ten RCTs show no benefit in labour pain.**",
+        "Some small trials found **less need for extra analgesia**.",
+        "A **527-woman trial showed no difference**.",
+        "Despite this, TENS is **widely used** in labour; it is safe and cheap, so she can try it with realistic expectations."
+      ]},
+      {"h": "3. Postoperative pain", "points": [
+        "A **1996 review found 15 of 17 RCTs no better than placebo**.",
+        "There is **no benefit after major surgery**.",
+        "In **mild to moderate pain, opioid use fell by 34–62%**, so TENS may help after minor surgery."
+      ]},
+      {"h": "4. Dysmenorrhoea and other uses", "points": [
+        "Dysmenorrhoea affects up to 40% of women, and there is **good systematic review evidence** for TENS.",
+        "It **beats placebo and oral analgesics** and **does not suppress uterine activity**.",
+        "In **angina** it reduces episodes and nitrate use and improves pacing tolerance, is not naloxone-reversible, but has **no RCT evidence**.",
+        "It has been used for rib fractures and hand infections; evidence for procedures is equivocal and in **sickle cell crisis it is no better than placebo**."
+      ]}
+    ],
+    "followup": "If she decides to try it, what practical advice would you give her to get the most from TENS?"
+  }
+]

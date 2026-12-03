@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old woman with type 1 diabetes was admitted to ICU with DKA and has received 6 L of 0.9% saline over 18 hours. Her ketones are now falling. Bloods: Na⁺ 140 mmol/l, K⁺ 4.0 mmol/l, Cl⁻ 115 mmol/l, HCO₃⁻ 12 mmol/l, albumin 24 g/l, pH 7.24, PaCO₂ 26 mmHg (3.5 kPa).",
+    "questions": [
+      "What are the three mechanisms of metabolic acidosis?",
+      "Calculate and interpret her anion gap, SIDa and SIG.",
+      "Is her respiratory compensation appropriate?",
+      "How would you manage her acidosis now?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms", "points": [
+        "**Increased endogenous acid**: lactate, ketones, renal failure.",
+        "**Exogenous acid or toxin**: salicylate, ethylene glycol.",
+        "**Increased Cl⁻ relative to Na⁺**: 0.9% saline, acetazolamide.",
+        "**Only the first two raise the anion gap**."
+      ]},
+      {"h": "2. Calculations", "points": [
+        "**AG = Na⁺ + K⁺ − Cl⁻ − HCO₃⁻** = 140 + 4 − 115 − 12 = **17** (normal 6–12).",
+        "Expected AG = **albumin ÷ 4** = 24 ÷ 4 = 6; **low albumin masks a high AG**, so always correct for albumin.",
+        "**SIG = actual AG − albumin/4** = 17 − 6 = **11** (normal 0 ± 2): a residual albumin-corrected HAGMA from ketones.",
+        "**SIDa = Na⁺ − Cl⁻** = 140 − 115 = **25** (normal ~35): **<35 indicates a chloride-associated (NAGMA) component**. After 6 L saline the HAGMA is becoming a chloride-associated acidosis."
+      ]},
+      {"h": "3. Compensation", "points": [
+        "**Expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 mmHg** = 1.5 × 12 + 8 = 26 (range 24–28 mmHg).",
+        "Her PaCO₂ of 26 mmHg is **appropriate**; a quick check is that PaCO₂ approximates the **last two digits of the pH** (24).",
+        "Respiratory compensation works by raising minute ventilation; **ventilated patients cannot compensate by breathing**.",
+        "Bicarbonate buffering acts in seconds; **renal** compensation (NH₄⁺ excretion, NHE3) takes hours to days."
+      ]},
+      {"h": "4. Management", "points": [
+        "**Treat the cause, not the pH**: continue insulin, fluid and electrolytes for DKA.",
+        "**Stop saline** and use **balanced or high-SID fluid**.",
+        "**Do not chase the base deficit with saline**: it does not show the cause.",
+        "Outcome depends on cause: **DKA usually does well**, whereas lactic acidosis with pH <6.9 is lethal."
+      ]}
+    ],
+    "followup": "What is the evidence for sodium bicarbonate in critically ill patients with metabolic acidosis?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 79-year-old malnourished woman has been on IV flucloxacillin and regular paracetamol for 10 days for a staphylococcal infection. She becomes confused with a high anion gap metabolic acidosis; lactate and ketones are normal and her renal function is stable.",
+    "questions": [
+      "What is the likely cause and what other less common causes would you consider?",
+      "What are the physiological consequences of acidosis?",
+      "How would you treat her?",
+      "When is sodium bicarbonate useful?"
+    ],
+    "answer": [
+      {"h": "1. Causes", "points": [
+        "**Pyroglutamic acidosis** associated with **paracetamol and flucloxacillin** is likely.",
+        "**Methanol and ethylene glycol** raise the **osmolar gap first**.",
+        "Others: **renal tubular acidosis**, **propofol infusion syndrome** and **citrate toxicity**.",
+        "Commoner ICU causes to exclude: DKA, lactic acidosis, sepsis, renal failure (phosphate, sulphate, urate) and SGLT2 inhibitors."
+      ]},
+      {"h": "2. Consequences", "points": [
+        "**Reduced contractility** and catecholamine response.",
+        "**Arrhythmias, vasodilatation** and raised PVR.",
+        "**Hyperkalaemia** and a **right shift of the O₂ dissociation curve**.",
+        "Chronic acidosis causes bone loss, CKD progression and muscle wasting; mild acidosis may even protect cells."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**Give NAC and stop paracetamol and flucloxacillin**.",
+        "Treat the underlying condition, not the acidosis.",
+        "By contrast, **toxic alcohols** need fomepizole or ethanol and RRT, and **lactic acidosis** needs restored perfusion and source control."
+      ]},
+      {"h": "4. Bicarbonate", "points": [
+        "**BICAR-ICU** showed **no overall benefit**, but the **AKI subgroup had lower mortality and less RRT**.",
+        "In children there is no benefit, and it lowers Ca²⁺ and K⁺ and raises Na⁺.",
+        "It is useful in **salicylate and toxic alcohol poisoning**.",
+        "In **CKD**, oral bicarbonate if **HCO₃⁻ <22** slows GFR decline."
+      ]}
+    ],
+    "followup": "Why is the lactate rise seen with an adrenaline infusion considered relatively benign?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman attends the pain clinic 6 months after a knee arthroplasty with severe, spreading pain. Light stroking of the skin around the scar is painful, repeated pin-prick becomes progressively more painful, and the area of tenderness extends well beyond the wound.",
+    "questions": [
+      "What do these signs suggest, and how is central sensitisation defined?",
+      "How is central sensitisation induced at the spinal cord?",
+      "How does it become maintained long term?",
+      "What are the clinical implications for prevention and treatment?"
+    ],
+    "answer": [
+      {"h": "1. Definition and signs", "points": [
+        "She shows **dynamic tactile allodynia, temporal summation and secondary hyperalgesia**: allodynia and spreading hyperalgesia suggest central sensitisation.",
+        "IASP: **increased responsiveness of central nociceptive neurones to normal or subthreshold input**.",
+        "It acts as a **'gain control amplification'** of pain signalling.",
+        "It occurs in the **spinal cord, thalamus, amygdala and anterior cingulate cortex**."
+      ]},
+      {"h": "2. Induction", "points": [
+        "Requires **intense, sustained C-fibre input** (TRPV1/TRPA1).",
+        "**Windup** is short-term plasticity at the spinal synapse.",
+        "**Glutamate** acts on **AMPA**, then on **NMDA** receptors once the **Mg²⁺ block is removed**.",
+        "**Substance P, CGRP and BDNF** amplify the Ca²⁺ rise."
+      ]},
+      {"h": "3. Maintenance", "points": [
+        "Ca²⁺ activates **PKC, CaMKII and ERK1/2**, phosphorylating receptors and inserting more glutamate receptors; PP2A opposes this (morphine stimulates PP2A).",
+        "**CREB drives gene transcription and new synapses**: a long-term change resembling **LTP ('molecular memory')**.",
+        "**Aβ fibres gain access to nociceptive neurones** via PKCγ interneurones, producing allodynia.",
+        "Woolf showed spinal neurones become hyperexcitable, respond to touch and widen their receptive fields, and **local anaesthetic doesn't reverse it**."
+      ]},
+      {"h": "4. Clinical implications", "points": [
+        "**Treat acute pain well to prevent chronicity**.",
+        "**Block C-fibre input** with topical agents or toxins.",
+        "**Ketamine (NMDA antagonist)** during induction or when there is a peripheral generator.",
+        "**Body and mind interventions**: drugs alone are not enough."
+      ]}
+    ],
+    "followup": "Why might opioids fail to restore descending inhibition in neuropathic pain?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Central sensitisation is not just about increased excitation. Tell me how loss of inhibition, descending pathways and glia contribute after nerve injury.'",
+    "questions": [
+      "How is GABA and glycine inhibition lost?",
+      "What is the role of chloride homeostasis?",
+      "How does descending control change?",
+      "What do glial cells contribute?"
+    ],
+    "answer": [
+      {"h": "1. Loss of inhibition", "points": [
+        "**Apoptosis of GABAergic interneurones** after nerve injury.",
+        "**Reduced GABA synthesis by GAD**.",
+        "**Microglia remove inhibitory synapses**.",
+        "**PGE2 → EP2 receptor → phosphorylated α3 glycine receptor**, reducing the Cl⁻ current."
+      ]},
+      {"h": "2. Chloride homeostasis", "points": [
+        "**KCC2 exports Cl⁻; NKCC1 imports it**.",
+        "In neuropathy **KCC2 falls**, via microglial BDNF in males and immune cells/CGRP in females.",
+        "**Raised intracellular Cl⁻ weakens or even reverses inhibition**.",
+        "**NKCC1 is overexpressed** after neonatal stress and inflammation."
+      ]},
+      {"h": "3. Descending control", "points": [
+        "The **rostroventral medulla ON/OFF cell balance shifts to ON** (facilitation).",
+        "**Opioid restoration fails in neuropathic pain**.",
+        "**Reduced α2-noradrenergic inhibition** and **increased 5-HT3 facilitation**."
+      ]},
+      {"h": "4. Glia", "points": [
+        "**Microglia**: M1 (pro-inflammatory: IL-1, IL-6, TNFα, CCL2) vs M2.",
+        "**Minocycline trials are inconclusive** so far.",
+        "**Astrocytes**: A1 neurotoxic vs A2 protective, with astrogliosis.",
+        "**ACC astrocytes** may link chronic pain to anxiety and depression."
+      ]}
+    ],
+    "followup": "What did Kandel's work on Aplysia contribute to our understanding of sensitisation?"
+  }
+]

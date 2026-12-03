@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to draw the neuromuscular junction, including vesicles, receptors and acetylcholinesterase, and then to describe the life cycle of acetylcholine.",
+    "questions": [
+      "Describe the structure of the neuromuscular junction.",
+      "How is acetylcholine synthesised and stored?",
+      "What are the modes of acetylcholine release?",
+      "What happens during evoked release?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "A motor neurone from the **ventral horn** runs as a myelinated axon with nodes of Ranvier.",
+        "Each muscle cell has **one NMJ supplied by one nerve**; a motor unit ranges from a few fibres (eye) to thousands.",
+        "The **synaptic cleft is ~20 nm**; the end plate has **junctional folds**.",
+        "There are **1–10 million receptors per end plate**, at a density of 10 000–20 000 per µm²."
+      ]},
+      {"h": "2. Synthesis and storage", "points": [
+        "ACh is made from **choline + acetyl-CoA** by **choline acetyltransferase**.",
+        "Choline comes mostly from diet and ECF; **about half is recycled** after ACh breakdown.",
+        "Each vesicle holds **~12 000 ACh** molecules, loaded by an **Mg²⁺-dependent H⁺ ATPase**.",
+        "Only **1% is immediately releasable**; 80% is a reserve pool and the rest stationary."
+      ]},
+      {"h": "3. Spontaneous release", "points": [
+        "There are four modes: **quantal, subquantal, giant and non-quantal leakage**.",
+        "Quantal release produces **miniature EPPs of 0.5–1 mV**."
+      ]},
+      {"h": "4. Evoked release", "points": [
+        "The action potential opens **P-type Ca²⁺ channels**.",
+        "**50–100 vesicles** are released per impulse.",
+        "**Synapsin phosphorylation** frees reserve vesicles to replenish the releasable pool.",
+        "Fusion uses the **SNARE proteins** synaptobrevin, SNAP-25 and syntaxin, with synaptotagmin – the target of botulinum toxin, which cleaves SNARE proteins."
+      ]}
+    ],
+    "followup": "What is the role of agrin and rapsyn at the end plate?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner moves on to the postsynaptic membrane. 'Describe the acetylcholine receptor and how it generates a muscle action potential. Why is neuromuscular transmission said to have a safety margin?'",
+    "questions": [
+      "Describe the structure of the adult and fetal nicotinic receptor.",
+      "How is the receptor activated and what ion movements occur?",
+      "What is the safety margin and why does it matter?",
+      "What is the role of acetylcholinesterase?"
+    ],
+    "answer": [
+      {"h": "1. Receptor structure", "points": [
+        "A **pentamer of 2α, β, δ and ε** subunits forming a cylinder around a central cation channel.",
+        "In the fetal receptor, **γ replaces ε**.",
+        "**Agrin** clusters receptors and **rapsyn** anchors them."
+      ]},
+      {"h": "2. Activation", "points": [
+        "**Two ACh molecules must bind the α subunits** to open the channel.",
+        "The channel opens for **~1 ms**; **Na⁺ flows in and K⁺ out**.",
+        "The end plate depolarises from **–80 mV to threshold at –50 mV**.",
+        "**Perijunctional Na⁺ channels** then spread the action potential along the fibre."
+      ]},
+      {"h": "3. Safety margin", "points": [
+        "Only **6–25% of released ACh is needed** to trigger an action potential.",
+        "The receptor acts both as an **amplifier** and as an **on/off switch**.",
+        "This means a large proportion of receptors must be occupied by a neuromuscular blocker before transmission fails."
+      ]},
+      {"h": "4. Acetylcholinesterase", "points": [
+        "Made by muscle and **anchored by collagen** in the cleft.",
+        "Destroys ACh **within 1 ms**.",
+        "ACh passes the enzyme to reach the receptors, and is **broken down as it leaves the receptor**, terminating its action."
+      ]}
+    ],
+    "followup": "Why does the requirement for two ACh molecules to bind make the receptor behave as an on/off switch?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old man with 40% burns sustained 10 days ago returns to theatre for debridement and grafting. The trainee plans a rapid sequence induction with suxamethonium.",
+    "questions": [
+      "Why is suxamethonium dangerous here?",
+      "Describe extrajunctional receptors and when they appear.",
+      "In which other conditions do they occur?",
+      "How do these receptors change the response to non-depolarising drugs, and what NMJ differences exist in neonates and the elderly?"
+    ],
+    "answer": [
+      {"h": "1. Danger of suxamethonium", "points": [
+        "Burns cause **upregulation of extrajunctional receptors**.",
+        "Suxamethonium opens all of these receptors across the membrane, producing **lethal hyperkalaemia**.",
+        "This upregulation explains suxamethonium hyperkalaemia in burns."
+      ]},
+      {"h": "2. Extrajunctional receptors", "points": [
+        "They contain the **γ subunit** and are **spread over the whole membrane**, not confined to the end plate.",
+        "They **appear within 18–24 h** and have a **half-life <24 h**.",
+        "Their channels stay open **2–10 times longer**, increasing K⁺ efflux."
+      ]},
+      {"h": "3. Triggers", "points": [
+        "Denervation.",
+        "Burns.",
+        "Stroke.",
+        "Immobility."
+      ]},
+      {"h": "4. Other clinical effects", "points": [
+        "Extrajunctional receptors cause **resistance to non-depolarising** blockers.",
+        "**Neonates** have multiple innervation and fetal γ-containing receptors.",
+        "**Ageing** brings receptor loss and sprouting."
+      ]}
+    ],
+    "followup": "How does botulinum toxin produce weakness?"
+  }
+]

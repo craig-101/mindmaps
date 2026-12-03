@@ -1,0 +1,116 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man collapses in the day-surgery waiting area while you are walking past. He is unresponsive and not breathing normally. A nurse brings a defibrillator, which shows ventricular fibrillation.",
+    "questions": [
+      "What is the chain of survival, and what most determines his chance of survival?",
+      "How was shockable cardiac arrest managed under the Guidelines 2000 algorithm?",
+      "Which drugs are used for shock-resistant VF?",
+      "How does current practice differ from the 2000 guidelines?"
+    ],
+    "answer": [
+      {"h": "1. Chain of survival", "points": [
+        "The links are **early access, early CPR, early defibrillation and early ALS**.",
+        "**Time to defibrillation is the key determinant** of survival in VF.",
+        "Survival falls by about **7–10% for every minute** of delay, and is only **2–5% after 12 minutes**, which is why defibrillation must not be delayed for airway management."
+      ]},
+      {"h": "2. Guidelines 2000 VF/pulseless VT", "points": [
+        "A **precordial thump** could be given for a witnessed arrest.",
+        "Monophasic shocks of **200, 200 then 360 J**, with **three shocks delivered within 1 minute**, followed by **1 minute of CPR** before reassessing.",
+        "**Biphasic** defibrillators use lower energies and are used in AEDs.",
+        "Meanwhile secure the airway (tracheal tube is the gold standard) and IV access, giving each drug via a peripheral line followed by a **20 ml flush**."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Adrenaline 1 mg** every 3 minutes, given for its **α effect**.",
+        "**Amiodarone 300 mg** for shock-resistant VF.",
+        "**Lidocaine 100 mg** if amiodarone is not available.",
+        "**Magnesium** for polymorphic VT."
+      ]},
+      {"h": "4. Changes since 2000", "points": [
+        "Compression:ventilation ratio is now **30:2** rather than 15:2.",
+        "**Single shocks** replace stacked shocks, with **2-minute CPR loops**.",
+        "The **intraosseous (IO) route** is now used, and the **tracheal route and atropine have been dropped** (RCUK 2021)."
+      ]}
+    ],
+    "followup": "Once he is intubated, how does the pattern of compressions and ventilation change?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the ward to a 55-year-old woman, 2 days after a hip replacement, who has been found pulseless. CPR is in progress. The monitor shows sinus rhythm at 90/min with no palpable carotid pulse.",
+    "questions": [
+      "What is this rhythm and how is it managed?",
+      "What reversible causes would you look for, and which are most likely here?",
+      "How would you manage her airway and access?",
+      "Under the 2000 guidelines, which drugs could be given down the tracheal tube, and what are the limitations?"
+    ],
+    "answer": [
+      {"h": "1. PEA", "points": [
+        "This is **pulseless electrical activity**, a non-VF/VT rhythm managed in the same arm as asystole.",
+        "Give CPR in **3-minute loops** (2000 guidelines) with **adrenaline 1 mg every 3 minutes**.",
+        "**Atropine 3 mg once** was part of the 2000 non-VF/VT algorithm; it has since been dropped.",
+        "Survival depends on finding and treating a **reversible cause**."
+      ]},
+      {"h": "2. 4 Hs and 4 Ts", "points": [
+        "**Hypoxia** and **hypovolaemia**, which is plausible after surgery with blood loss.",
+        "**Hyper- or hypokalaemia** and **hypothermia**.",
+        "**Tension pneumothorax** and **tamponade**.",
+        "**Toxins** and **thromboembolism**; a pulmonary embolus is a strong possibility after hip replacement."
+      ]},
+      {"h": "3. Airway and access", "points": [
+        "The **tracheal tube is the gold standard**; an **LMA or Combitube** are alternatives.",
+        "Once intubated, give **continuous compressions** without pausing for ventilation.",
+        "Use a **peripheral IV with a 20 ml flush** after each drug.",
+        "Current practice adds the **intraosseous (IO) route**."
+      ]},
+      {"h": "4. Tracheal drugs", "points": [
+        "Remember **LEAN**: lidocaine, adrenaline, atropine and naloxone.",
+        "Use **2–2.5 times the IV dose diluted in 10 ml**.",
+        "The route is **inferior to IV or IO**, and has now been dropped from the guidelines.",
+        "**Vasopressin 40 U** was under review as an alternative vasopressor at the time."
+      ]}
+    ],
+    "followup": "How would you report and audit this arrest?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are teaching basic life support to a group of new healthcare assistants. Talk me through the sequence and the evidence behind some of the recommendations.'",
+    "questions": [
+      "How do you approach a collapsed adult and open the airway?",
+      "How should rescue breaths be given?",
+      "How should circulation be assessed, and why does this differ for lay rescuers?",
+      "When should a lone rescuer go for help, and what compression ratio and technique are used?",
+      "What are the features of a good recovery position?"
+    ],
+    "answer": [
+      {"h": "1. Approach and airway", "points": [
+        "**Check safety**, then **shake and shout**.",
+        "Open the airway with **head tilt and chin lift**, or **jaw thrust** if neck injury is suspected.",
+        "**No blind finger sweep**.",
+        "**Assess breathing for 10 seconds**."
+      ]},
+      {"h": "2. Rescue breaths", "points": [
+        "Give **2 effective breaths** (2000 guidelines), with **up to 5 attempts** to achieve them.",
+        "Each is about **10 ml/kg over 2 seconds**.",
+        "Use a **pocket mask or bag-valve-mask** if trained."
+      ]},
+      {"h": "3. Circulation", "points": [
+        "Lay rescuers look for **'signs of a circulation'** rather than a pulse, because **45% of lay people wrongly felt a pulse** when none was present.",
+        "Professionals check the **carotid pulse for no more than 10 seconds**.",
+        "Compress **4–5 cm at 100/min**."
+      ]},
+      {"h": "4. Help and ratio", "points": [
+        "A **lone rescuer calls for help first**, because early defibrillation is the key determinant of survival.",
+        "Exceptions, where CPR comes first, are **trauma, drowning, drugs and children**.",
+        "The 2000 ratio was **15:2 for one or two rescuers**; it is now **30:2**.",
+        "**Compression-only CPR is better than nothing** if the rescuer cannot or will not give breaths."
+      ]},
+      {"h": "5. Recovery position", "points": [
+        "Near the **true lateral position with the head dependent**.",
+        "**Stable**, with **no pressure on the chest** to impair breathing.",
+        "**Easy to turn** back, with the **cervical spine protected**.",
+        "The **airway stays visible and accessible**."
+      ]}
+    ],
+    "followup": "What role do automated external defibrillators play in the chain of survival?"
+  }
+]

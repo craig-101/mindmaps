@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a request card for vascular imaging and says: 'Non-invasive imaging is now the mainstay of vascular diagnosis. Let's talk about the different modalities available and how you would choose between them.'",
+    "questions": [
+      "What are the principles, advantages and limitations of duplex ultrasound?",
+      "What are the advantages and drawbacks of CT angiography?",
+      "When would MR angiography be preferred, and what are its limitations?",
+      "What is the role of digital subtraction angiography?"
+    ],
+    "answer": [
+      {"h": "1. Duplex ultrasound", "points": [
+        "It combines **B-mode imaging of anatomy with Doppler measurement of velocity**, using frequencies of 3–15 MHz.",
+        "It is cheap, done at the bedside and involves **no radiation**.",
+        "Unlike CTA and MRA, which are mainly anatomical, it gives **functional haemodynamic information**.",
+        "It is **operator-dependent** and few images are saved, so review by others is limited.",
+        "Views can be blocked by **gas, fat, calcium and dressings**."
+      ]},
+      {"h": "2. CT angiography", "points": [
+        "Iodinated contrast is given and imaging is **timed to the arterial peak**.",
+        "It is **fast and images every vascular territory**, which is why it is used in acute situations.",
+        "Drawbacks are **radiation**, concern about contrast nephropathy and contrast reactions (0.7%, severe 0.01%).",
+        "**Calcification exaggerates stenosis**, so calcified arteries look tighter than they are."
+      ]},
+      {"h": "3. MR angiography", "points": [
+        "Uses **gadolinium or non-contrast sequences**.",
+        "There is **no ionising radiation**, so it suits young patients and those needing serial imaging.",
+        "Gadolinium with **eGFR <30 carries a risk of nephrogenic systemic fibrosis**, so non-contrast MRA should be used in these patients.",
+        "It cannot be used with many implants and needs MRI-safe equipment; it is slow, causes claustrophobia, and stents produce artefact.",
+        "It is unreliable for planning aortic aneurysm repair."
+      ]},
+      {"h": "4. DSA and cone-beam CT", "points": [
+        "DSA uses **direct intra-arterial contrast** and gives the **highest spatial resolution**; pressures can be measured (manometry).",
+        "Because it is **invasive**, it is reserved for intervention rather than diagnosis.",
+        "Cone-beam CT gives **3D imaging during procedures**."
+      ]}
+    ],
+    "followup": "Why might a patient with severe calcific disease appear to have a worse stenosis on CTA than on other tests?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man presents to the emergency department 24 hours after an episode of right arm weakness and slurred speech that resolved completely. He is on the waiting list for an open inguinal hernia repair. A carotid duplex is requested.",
+    "questions": [
+      "What is the role of duplex ultrasound in carotid disease, and how is the result acted upon?",
+      "How is the degree of stenosis estimated on duplex, and what features do you look for?",
+      "If he were later found to have an abdominal aortic aneurysm, how is this defined, screened and planned for?",
+      "What practical relevance does vascular imaging have for the anaesthetist?"
+    ],
+    "answer": [
+      {"h": "1. Carotid imaging", "points": [
+        "Imaging is indicated after a **carotid-territory stroke or TIA**, as here.",
+        "**Duplex ultrasound is first line in the UK**; CTA or MRA are acceptable alternatives.",
+        "A **symptomatic stenosis ≥50%** should prompt consideration of intervention.",
+        "The result should be **confirmed with a second test before treatment**, because duplex is operator-dependent.",
+        "A normal internal carotid artery peak systolic velocity is **<125 cm/s**."
+      ]},
+      {"h": "2. Reading duplex", "points": [
+        "Assess the vessel **diameter, wall and waveform**.",
+        "A **doubling of peak systolic velocity corresponds to about 50% stenosis**, because flow accelerates through a narrowing.",
+        "**Absent flow means occlusion**.",
+        "Normal peripheral arteries have a **triphasic** waveform, whereas high diastolic flow is normal in the renal arteries."
+      ]},
+      {"h": "3. Aortic aneurysm", "points": [
+        "An AAA is an aortic diameter **>3 cm**.",
+        "**Men are screened with ultrasound at 65**, measured inner-to-inner wall.",
+        "Ultrasound surveillance continues up to the **5.5 cm treatment threshold**.",
+        "**CTA is used to plan EVAR or open repair**, assessing the neck, renal arteries and iliacs; MRA is unreliable for planning."
+      ]},
+      {"h": "4. Relevance to anaesthetists", "points": [
+        "When reviewing a CTA, **look beyond the vessels** at the whole volume including organs: renal or splenic infarcts suggest a proximal embolic source.",
+        "Note **anatomical variants**, such as duplicate renal arteries.",
+        "**Check arm vessel imaging before choosing the side for the BP cuff or arterial line**, so that monitoring is placed on a disease-free arm.",
+        "Knowing each modality's limitations helps avoid misdiagnosis."
+      ]}
+    ],
+    "followup": "According to NICE, how should a patient with peripheral arterial disease be imaged, and how does this change in acute limb ischaemia?"
+  }
+]

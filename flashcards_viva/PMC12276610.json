@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old man with type 2 diabetes and a BMI of 34 kg/m² presents with 3 months of burning pain and numbness over the anterolateral aspect of his right thigh, worse when standing and walking. He has normal power and reflexes.",
+    "questions": [
+      "What is the likely diagnosis and what are its risk factors?",
+      "Describe the anatomy of the lateral femoral cutaneous nerve.",
+      "How would you confirm the diagnosis?",
+      "What are the causes of this condition?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and risk factors", "points": [
+        "**Meralgia paraesthetica**: a mononeuropathy of the **lateral femoral cutaneous nerve (LFCN)**, causing pain, paraesthesia, burning and numbness of the anterolateral thigh.",
+        "Incidence is **4.2–32.6 per 100,000 patient-years**; it is **common but under-recognised**, leading to delayed diagnosis.",
+        "**Diabetes increases incidence 7.5-fold**; other risks are **obesity, pregnancy and male sex**, all relevant here.",
+        "It is associated with carpal tunnel syndrome."
+      ]},
+      {"h": "2. LFCN anatomy", "points": [
+        "**Purely sensory**, usually from **L2–L3 (58.5%)**, sometimes L1–L2 or L2 alone.",
+        "Emerges at the **lateral border of psoas**, runs under the iliac fascia on iliacus towards the ASIS.",
+        "Passes **under, through or over the inguinal ligament**, on average 1.73 cm from the ASIS, then divides into anterior and posterior branches.",
+        "Course is variable (**Aszmann routes A–E**), e.g. type B (27%) anterior to the ASIS within the inguinal ligament."
+      ]},
+      {"h": "3. Confirming diagnosis", "points": [
+        "**Clinical**: anterolateral thigh symptoms, **worse with standing, walking and hip extension**, **sensory only with no motor deficit**.",
+        "Because roots vary, symptoms **may extend medially**, so don't dismiss them.",
+        "**Ultrasound is the most useful tool**, showing nerve swelling or hypoechogenicity and anatomical variants.",
+        "**Electrophysiology** (SSEP, SNAP, SNCV) helps when uncertain but is rarely used routinely; a **diagnostic block** confirms."
+      ]},
+      {"h": "4. Aetiology", "points": [
+        "**Idiopathic mechanical**: obesity, pregnancy, ascites or tumours, tight belts and clothing, leg length discrepancy.",
+        "**Idiopathic metabolic**: diabetes, alcoholism, lead poisoning.",
+        "**Iatrogenic indirect**: **prolonged prone positioning** (spine surgery, ICU), caesarean section, gynae-oncology surgery.",
+        "**Iatrogenic direct**: inguinal hernia repair, intramuscular injection."
+      ]}
+    ],
+    "followup": "Why might his symptoms be confused with a lumbar radiculopathy, and which clinical feature helps distinguish them?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient returns 4 months later. Despite reassurance, losing 5 kg and a trial of neuropathic analgesics, his pain persists and is affecting his sleep. He asks about an injection.",
+    "questions": [
+      "What is the natural history and first-line management?",
+      "Describe how you would perform an LFCN block.",
+      "What neuromodulation options exist?",
+      "When is surgery indicated and what are the options?"
+    ],
+    "answer": [
+      {"h": "1. Conservative management", "points": [
+        "The condition is often **self-limiting: 91% fully resolve**.",
+        "Reassurance, **weight loss and avoiding tight clothing**.",
+        "**Neuropathic analgesics**."
+      ]},
+      {"h": "2. LFCN infiltration", "points": [
+        "A **landmark technique fails in about 60%**, because of variable anatomy.",
+        "**Ultrasound-guided**: patient supine, **7–14 MHz probe over the ASIS and inguinal ligament**.",
+        "**LA plus steroid** achieves about **89% success**.",
+        "Infiltration can both **confirm the diagnosis and treat**."
+      ]},
+      {"h": "3. Neuromodulation", "points": [
+        "**Pulsed radiofrequency**.",
+        "**Radiofrequency ablation**, giving about **40% pain reduction at 6 months**.",
+        "**Peripheral nerve stimulation**, and spinal cord stimulation in case reports.",
+        "Evidence is **mostly observational or case reports**."
+      ]},
+      {"h": "4. Surgery", "points": [
+        "Reserved for **refractory cases**.",
+        "**Neurolysis preserves sensation**.",
+        "**Neurectomy has higher success but leaves numbness**."
+      ]}
+    ],
+    "followup": "Which anaesthetic positioning can cause meralgia paraesthetica, and how might you reduce the risk?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old retired teacher is attending pre-assessment before an elective total hip replacement. Her daughter mentions that a friend 'was never the same' after an operation and asks whether her mother's memory will be affected. She has a history of a previous stroke.",
+    "questions": [
+      "What is postoperative cognitive dysfunction and how does it differ from delirium?",
+      "How common is it, and what is the current nomenclature?",
+      "What are her risk factors?",
+      "How would you assess and counsel her?"
+    ],
+    "answer": [
+      {"h": "1. POCD vs delirium", "points": [
+        "**POCD is a subtle decline in cognition that persists after recovery from the acute effects of surgery and the hospital stay.**",
+        "Affected domains include memory, language, perceptual-motor and social cognition, complex attention and executive function; patients may struggle with **money, writing and lists**.",
+        "**Delirium is an acute, fluctuating disturbance of attention and awareness**, typically **24–72 h after surgery**, affecting 15–53% of older surgical patients and 70–87% in ICU.",
+        "The **hypoactive form of delirium is under-recognised**."
+      ]},
+      {"h": "2. Incidence and terms", "points": [
+        "POCD affects about **30% at 1 week and 10–13% at 3 months**, falling to **about 1% at 1 year** after non-cardiac surgery; controls show about 3% at 1 week and 3 months.",
+        "It **cannot be tested reliably before 7 days**, so don't diagnose it in the first week.",
+        "**Delayed neurocognitive recovery** describes decline within 30 days; **postoperative neurocognitive disorder** describes decline up to 12 months.",
+        "Decline is **mild at 1–2 SD and major at >2 SD**; inconsistent diagnosis and testing explain the wide variation between studies."
+      ]},
+      {"h": "3. Risk factors", "points": [
+        "Her **age** and **previous stroke** are risk factors.",
+        "Others include **lower education** and **preoperative mild cognitive impairment**.",
+        "Intraoperative and postoperative factors include a **long anaesthetic, reoperation, postoperative infection and respiratory complications**."
+      ]},
+      {"h": "4. Assessment and counselling", "points": [
+        "**Screen cognition preoperatively in patients over 65**, because diagnosis requires a **baseline and repeat testing**.",
+        "Use **MoCA or ACE-III**; MoCA is better than MMSE for detecting subtle change.",
+        "About **1 in 10 older patients has POCD at 3 months**, so **discuss it during consent** ('no decision about me, without me').",
+        "**Involve the family** in spotting decline afterwards; reassuringly, no link with later dementia was shown at 11 years."
+      ]}
+    ],
+    "followup": "Why does POCD matter to her outcome, for example after a hip fracture or for someone still working?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's discuss the mechanisms of postoperative cognitive dysfunction and whether the anaesthetist can do anything to reduce it in a high-risk older patient.'",
+    "questions": [
+      "What mechanisms have been proposed?",
+      "Does the choice of regional versus general anaesthesia matter?",
+      "What is the role of depth-of-anaesthesia monitoring and the choice of hypnotic?",
+      "Which drugs have been studied?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms", "points": [
+        "**Neuroinflammation** with a **leaky blood–brain barrier** is the leading proposed mechanism.",
+        "**Cholinergic dysfunction** and **volatile neurotoxicity** (shown in animals) have been suggested.",
+        "**Micro-emboli** have been proposed but are unproven.",
+        "Structural vulnerability includes **reduced hippocampal and thalamic volume and white matter disease**."
+      ]},
+      {"h": "2. Regional vs GA", "points": [
+        "There is **no difference in POCD after day 7** between regional and general anaesthesia.",
+        "**Hypotension and hypoxia have not been clearly linked** to POCD."
+      ]},
+      {"h": "3. Depth monitoring and hypnotic", "points": [
+        "**BIS-guided anaesthesia targeting 40–60** resulted in **23 fewer cases per 1000 at 3 months**, so use EEG-guided anaesthesia in older patients.",
+        "**Propofol TIVA may reduce POCD (OR 0.52)** compared with volatile anaesthesia.",
+        "There is moderate evidence that changing these aspects of anaesthesia may reduce POCD."
+      ]},
+      {"h": "4. Drugs", "points": [
+        "**Dexmedetomidine** is associated with lower POCD at day 7.",
+        "**Parecoxib** reduces POCD along with the markers **S100B and IL-6**, fitting the inflammatory hypothesis.",
+        "Evidence for **ketamine is very low quality**, and **dexamethasone has no effect**."
+      ]}
+    ],
+    "followup": "How would you design a study to show that an intervention reduces POCD, given the problems with testing?"
+  }
+]

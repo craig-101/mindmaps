@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are working in a district hospital in a resource-limited tropical setting. A 32-year-old man is listed for laparotomy to remove a large hydatid cyst in the right lobe of his liver. Later on the list is an 18-year-old with a perforated ileum from typhoid, who is febrile, tachycardic and hypotensive.",
+    "questions": [
+      "What is hydatid disease, and what is the main anaesthetic concern during surgery?",
+      "How is it treated?",
+      "Describe the pathology of typhoid perforation and how you would manage this patient.",
+      "What are the risks of blood transfusion in this setting and how can you reduce blood use?"
+    ],
+    "answer": [
+      {"h": "1. Hydatid disease", "points": [
+        "Cysts are caused by the **Echinococcus tapeworm**, most often in the **liver (right lobe)**, with lungs involved in 20%.",
+        "**Cyst rupture can cause anaphylaxis**, so you must **plan for anaphylaxis** when operating on hydatid cysts.",
+        "Have resuscitation drugs prepared and warn the surgeon about spillage."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "**PAIR** (percutaneous treatment) or **surgery**, combined with **albendazole**."
+      ]},
+      {"h": "3. Typhoid perforation", "points": [
+        "Typhoid causes about **21.7 million cases a year**; the **Widal test is unreliable**.",
+        "Perforation occurs through **Peyer's patches** in the ileum.",
+        "Mortality from perforation is **up to 30%**, so he needs **aggressive resuscitation** before and during laparotomy."
+      ]},
+      {"h": "4. Transfusion", "points": [
+        "Risks include **HIV, hepatitis B and C, syphilis, malaria**, Chagas disease in Latin America, and bacterial contamination.",
+        "Blood should be screened for HIV, HBV, HCV and syphilis, but **supplies are often limited**.",
+        "**Use blood only when needed**, and consider **cell salvage and tranexamic acid**."
+      ]}
+    ],
+    "followup": "Which other tropical infections can produce a liver abscess, and what complications occur if it ruptures?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old man with HIV on ritonavir-boosted antiretroviral therapy, also taking rifampicin and isoniazid for tuberculosis, needs a hydrocelectomy for a large hydrocele. He lives in an area endemic for lymphatic filariasis and was recently treated with quinine for malaria.",
+    "questions": [
+      "What general principles apply when anaesthetising patients with tropical disease?",
+      "How might his TB drugs affect your anaesthetic?",
+      "How do his antiretrovirals affect your choice of sedatives and opioids?",
+      "What do you need to know about the antimalarials?",
+      "What is the likely cause of his hydrocele and how might you anaesthetise him?"
+    ],
+    "answer": [
+      {"h": "1. General principles", "points": [
+        "Tropical disease may be an **indication for surgery** or a **complication for anaesthesia**.",
+        "Consider **the condition, its sequelae and its treatment**.",
+        "**Comorbidity and polypharmacy are common** in resource-poor settings."
+      ]},
+      {"h": "2. TB drugs", "points": [
+        "**Rifampicin is an enzyme inducer**, so it can reduce the effect of other drugs.",
+        "**Isoniazid** causes neuropathy and hepatitis; both drugs are hepatotoxic.",
+        "Always **check for interactions**."
+      ]},
+      {"h": "3. Antiretrovirals", "points": [
+        "**Ritonavir is a CYP3A4 inhibitor**, whereas **efavirenz is an inducer**.",
+        "**Midazolam and fentanyl** metabolism is affected, so **check ARV interactions before giving sedatives**.",
+        "**Do not interrupt** antiretroviral therapy perioperatively."
+      ]},
+      {"h": "4. Antimalarials", "points": [
+        "**Quinine causes hypoglycaemia and QT prolongation**, so **check glucose**.",
+        "Artemisinins are well tolerated; mefloquine has neuropsychiatric effects."
+      ]},
+      {"h": "5. Hydrocele", "points": [
+        "In endemic areas, **presume hydroceles are filarial**; Wuchereria bancrofti causes over 90% of lymphatic filariasis and hydrocele affects 27 million men.",
+        "**Doxycycline kills the worms**.",
+        "A **spermatic cord block** can be used for hydrocelectomy.",
+        "Lymphoedema can hamper venous access."
+      ]}
+    ],
+    "followup": "What features of schistosomiasis would be relevant if he needed a general anaesthetic?"
+  }
+]

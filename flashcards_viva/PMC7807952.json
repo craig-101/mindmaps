@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old boy weighing 12 kg is listed for a day-case left orchidopexy. His parents ask whether he can have 'a back injection' for pain relief, and whether he will be awake for it.",
+    "questions": [
+      "What are the benefits of regional anaesthesia in children?",
+      "Will you perform the block awake or asleep? Justify your answer using safety data.",
+      "What anatomical differences in the child affect a caudal or neuraxial block?",
+      "Which local anaesthetic and what volume would you use for a caudal?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "Regional anaesthesia gives **lower pain scores with less opioid and less PONV**.",
+        "There are **fewer respiratory complications**, and it **lowers the MAC** required during GA.",
+        "Together these **enable day surgery**, which is relevant for this child."
+      ]},
+      {"h": "2. Awake or asleep", "points": [
+        "**Block under GA or deep sedation is standard** in children; awake blocks are only for motivated children.",
+        "In the **PRAN** registry the risk was actually **higher in awake or sedated children (OR 2.9)**.",
+        "PRAN reported **>100 000 blocks with no permanent deficit** and transient deficits of 2.4 per 10 000; ADARPEF reported a complication rate of 0.12%.",
+        "Note that **caudal risk peaks in infants <6 months**, which is reassuring at his age."
+      ]},
+      {"h": "3. Anatomy", "points": [
+        "The **spinal cord ends at L3 in neonates** (L1 in adults) and the **dural sac at S3–S4**, so a caudal needle must be advanced with care.",
+        "The **intercristal line lies at L5–S1**, and spinals should be performed **below L4**.",
+        "Ultrasound can **screen for spinal dysraphism** before a neuraxial block."
+      ]},
+      {"h": "4. Drug and volume", "points": [
+        "**Levobupivacaine or ropivacaine** are preferred; ropivacaine is relatively **motor sparing**, which helps a day-case child mobilise.",
+        "For a single shot, keep the concentration **≤0.25%**.",
+        "The caudal volume is **0.5–1.2 ml/kg**, i.e. **6–14.4 ml for 12 kg**, chosen according to the height of block required.",
+        "**Aspirate and inject slowly in fractions of 0.1–0.2 ml/kg**, because LAST is the main systemic risk."
+      ]}
+    ],
+    "followup": "What constitutes a positive test dose in an anaesthetised child, and is a test dose mandatory?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 3-month-old infant weighing 5 kg is having an inguinal hernia repair under GA with a regional block. Shortly after injection the ECG shows broad complexes and the blood pressure falls, without any preceding change in anaesthetic depth.",
+    "questions": [
+      "What is the likely diagnosis and why are infants at particular risk?",
+      "How could this have been prevented?",
+      "Describe the lipid rescue regimen for this infant, with doses.",
+      "Which adjuncts would or would not be appropriate for paediatric blocks?"
+    ],
+    "answer": [
+      {"h": "1. LAST in an infant", "points": [
+        "This is **local anaesthetic systemic toxicity**; the incidence is **0.76–1.6 per 10 000, mostly in infants**.",
+        "Infants have a **high cardiac output, increasing LA absorption**, an **immature liver until 9 months** and **low α1-acid glycoprotein until 1 year**, so free drug levels rise.",
+        "Under GA, **cardiovascular toxicity may appear without CNS signs**, as here."
+      ]},
+      {"h": "2. Prevention", "points": [
+        "**Aspirate and use slow, fractionated injection**.",
+        "**Avoid hypoxia, acidosis and hypercarbia**, which worsen toxicity.",
+        "**Ultrasound allows less LA**, with faster onset and higher success.",
+        "Dose carefully and **have lipid ready**."
+      ]},
+      {"h": "3. Lipid rescue (SPA)", "points": [
+        "**20% lipid 1.5 ml/kg bolus**: **7.5 ml** for 5 kg.",
+        "Start an **infusion at 0.25 ml/kg/min (1.25 ml/min)**, increasing to **0.5 ml/kg/min (2.5 ml/min)** if needed.",
+        "**Repeat boluses every 3–5 min** if instability persists.",
+        "**Maximum 10 ml/kg (50 ml)**, and limit **adrenaline to ≤1 µg/kg (≤5 µg)** doses."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "Intrathecal **morphine 10–20 µg/kg** and intrathecal **clonidine 1–2 µg/kg** are described.",
+        "**No ketamine in neonates and infants**, and **no dexamethasone**.",
+        "**α2 agonists** are the adjuncts used for peripheral nerve blocks."
+      ]}
+    ],
+    "followup": "Does a regional block mask compartment syndrome in a child, and how would you limit that risk?"
+  }
+]

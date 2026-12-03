@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man has been on ICU for 5 days with severe community-acquired pneumonia and septic shock. He has been sedated with a midazolam infusion, and erythromycin was added 2 days ago. Sedation was stopped 36 hours ago, but he remains deeply unresponsive.",
+    "questions": [
+      "Why might midazolam be persisting in this patient?",
+      "How does critical illness itself alter drug metabolism?",
+      "Which drugs have active metabolites that could contribute to prolonged sedation?",
+      "How do changes in protein binding affect drug action in the critically ill?"
+    ],
+    "answer": [
+      {"h": "1. Enzyme inhibition", "points": [
+        "Midazolam is metabolised by **CYP3A4**, the enzyme responsible for about 60% of commonly used drugs, including alfentanil, fentanyl and lidocaine.",
+        "Erythromycin inhibits CYP3A4, and **inhibition is immediate**, so midazolam clearance fell as soon as the antibiotic was started.",
+        "The combination of **erythromycin and midazolam is recognised to cause prolonged coma**.",
+        "Other inhibitors to watch for include azoles, Synercid (which inhibits CYP3A4) and grapefruit juice, which affects 9 CYPs."
+      ]},
+      {"h": "2. Effects of critical illness", "points": [
+        "**Liver hypoxia reduces CYP3A activity**, so drugs relying on this enzyme are cleared more slowly.",
+        "Inflammatory cytokines (**IL-1, IL-6, TNF**) suppress drug-metabolising enzymes.",
+        "Fever from pyrogens slows metabolism, and starvation reduces CYP activity.",
+        "These changes **vary day to day with the illness**, so a patient's ability to metabolise drugs can change quickly and volunteer pharmacokinetic data may not apply on ICU."
+      ]},
+      {"h": "3. Active metabolites", "points": [
+        "**Midazolam, diazepam, vecuronium and pethidine** all have active metabolites that can accumulate.",
+        "Morphine is metabolised to **M6G, which is active**, and M3G, which is antianalgesic and may cause seizures.",
+        "Drug solvents can also accumulate: **propylene glycol** causes acidosis and renal failure, and the lipid solvent is linked to propofol infusion syndrome."
+      ]},
+      {"h": "4. Protein binding", "points": [
+        "In stress, **albumin falls**, increasing the free fraction of acidic drugs.",
+        "**α1-acid glycoprotein rises**, binding more basic drugs.",
+        "Displacement from binding sites causes only a **brief rise in effect**.",
+        "Because total levels can mislead, **free drug levels should be measured where possible**."
+      ]}
+    ],
+    "followup": "If rifampicin were started instead of erythromycin, how and over what timescale would midazolam levels change?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let us talk about the basic principles of drug metabolism. Take paracetamol and suxamethonium as examples to illustrate.'",
+    "questions": [
+      "What is the purpose of drug metabolism?",
+      "Describe phase I and phase II reactions, using paracetamol as an example.",
+      "Which drugs are metabolised outside the liver, and why does this matter?",
+      "How does genetics contribute to variability in drug metabolism?"
+    ],
+    "answer": [
+      {"h": "1. Purpose", "points": [
+        "Metabolism converts **active drugs into inactive compounds** and **lipid-soluble molecules into water-soluble ones**.",
+        "This allows excretion in **bile and urine**.",
+        "From the body's point of view, drugs are simply **xenobiotics** handled by the same systems as other foreign chemicals."
+      ]},
+      {"h": "2. Phase I and phase II", "points": [
+        "**Phase I** comprises oxidation, reduction and hydroxylation, mainly by **cytochrome P450** in the endoplasmic reticulum; there are about 20 human CYP enzymes.",
+        "Phase I intermediates **may be toxic**: paracetamol is converted to **NAPQI**.",
+        "**Phase II** is conjugation with glucuronide, sulphate or glutathione; these enzymes are mostly cytoplasmic and plentiful.",
+        "In paracetamol overdose **glutathione is exhausted**, so the toxic intermediate accumulates.",
+        "Some drugs, such as **morphine and lorazepam**, undergo phase II metabolism only."
+      ]},
+      {"h": "3. Extrahepatic metabolism", "points": [
+        "Drug-metabolising enzymes are found in the **nose, adrenal gland and blood**.",
+        "**Plasma cholinesterase** hydrolyses suxamethonium, and **non-specific esterases** hydrolyse remifentanil.",
+        "This metabolism is **independent of liver disease**, which is useful in hepatic failure."
+      ]},
+      {"h": "4. Genetics", "points": [
+        "**CYP2D6** has more than 13 variants, first identified with debrisoquine.",
+        "Plasma cholinesterase has **atypical, fluoride-resistant and silent** variants, which prolong the action of suxamethonium.",
+        "**Gilbert's syndrome** reflects poor bilirubin conjugation.",
+        "Such genetic enzyme variants **explain variable responses** to standard doses."
+      ]}
+    ],
+    "followup": "Why might a neonate or an elderly patient handle morphine differently from a healthy adult?"
+  }
+]

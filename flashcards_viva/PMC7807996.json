@@ -1,0 +1,113 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are working in a busy block room with a list running late. Your next patient, a 64-year-old smoker with diabetic peripheral neuropathy, is for right shoulder arthroscopy under interscalene block. He has just been turned from prone after a previous procedure, and the surgical mark is hidden under a sling.",
+    "questions": [
+      "What features of this situation increase the risk of a wrong-sided block?",
+      "How will you prevent a wrong-sided nerve block?",
+      "What is his risk of nerve injury and why?",
+      "What steps during the block reduce the risk of nerve injury?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors for wrong-side block", "points": [
+        "Blocks done **outside theatre, with distraction and under time pressure**, are higher risk, as here.",
+        "A **hidden mark** and **prone/supine position changes** are both recognised risk factors.",
+        "A **delay between the checklist and the needle** allows the check to become irrelevant.",
+        "Performing **more than one block** on a list or patient also increases the risk."
+      ]},
+      {"h": "2. Prevention", "points": [
+        "A wrong-sided block has been a **Never Event since 2018**, with an incidence of **0.52–5.07 per 10,000**.",
+        "**Stop Before You Block** immediately before every needle insertion: check the surgical mark and operating side.",
+        "**Repeat it for each block and after repositioning**, so a check done before turning him no longer counts.",
+        "The **only mark should be the surgeon's arrow**; consider **'mock before you block'**."
+      ]},
+      {"h": "3. Nerve injury risk", "points": [
+        "**Interscalene carries the highest risk** of nerve injury of the peripheral blocks.",
+        "Risk is **increased in neuropathy, smokers and obesity**, so he has two risk factors.",
+        "Mechanisms are **trauma, ischaemia, compression and LA toxicity**.",
+        "Reassuringly, **most injuries resolve within 1 year**."
+      ]},
+      {"h": "4. Reducing nerve injury", "points": [
+        "Perform blocks **awake where possible**, though **paraesthesia is an unreliable warning**.",
+        "Use a **short-bevel, echogenic needle with a tangential approach**.",
+        "Use a **nerve stimulator at 0.2 mA alongside ultrasound**: a motor response at this current suggests intraneural placement, so none is wanted.",
+        "Keep **injection pressure <25 psi** and use the **lowest effective LA concentration**."
+      ]}
+    ],
+    "followup": "Which antiseptic and concentration would you use for skin preparation before this single-shot block, and why not a stronger one?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg woman is having combined femoral and sciatic blocks for below-knee surgery. Your colleague has drawn up 30 ml of levobupivacaine 0.5% and the surgeon plans to infiltrate the wound at the end. Ten minutes after the block she is fine, but you are asked about the risk of toxicity.",
+    "questions": [
+      "What are the UK maximum doses for commonly used local anaesthetics, and is this dose safe?",
+      "How common is severe LAST and how may it present?",
+      "How would you inject safely to minimise the risk?",
+      "What equipment and preparation should be in place?"
+    ],
+    "answer": [
+      {"h": "1. Maximum doses", "points": [
+        "**Lidocaine 3 mg/kg (7 mg/kg with adrenaline)**, **bupivacaine/levobupivacaine 2 mg/kg**, **ropivacaine 3 mg/kg**.",
+        "For 70 kg the levobupivacaine limit is 140 mg, but 30 ml of 0.5% contains **150 mg, exceeding the maximum** before any wound infiltration.",
+        "Doses should be **reduced in renal or cardiac disease, pregnancy and the extremes of age**.",
+        "**Agree the total LA dose with the surgeon at time out**, and tell them the remaining volume available."
+      ]},
+      {"h": "2. Severe LAST", "points": [
+        "Severe LAST occurs in about **2.6 per 10,000 blocks with ultrasound**.",
+        "It is **more common with upper limb than lower limb** blocks.",
+        "**Atypical presentations are not uncommon**: delayed by **30–60 min** or with **cardiovascular features only**.",
+        "So a patient who is well at 10 minutes is not yet in the clear."
+      ]},
+      {"h": "3. Safe injection", "points": [
+        "Inject **slowly, fractionated, aspirating often**.",
+        "A **negative aspiration does not exclude intravascular** placement.",
+        "**No visible spread on ultrasound means suspect IV injection**: stop and reassess.",
+        "An adrenaline test dose needs **15 µg** to be meaningful."
+      ]},
+      {"h": "4. Equipment and preparation", "points": [
+        "**Intralipid 20% must be available wherever LA is given**.",
+        "Use **NRFit yellow non-Luer connectors (ISO 80369-6)** where available to prevent wrong-route errors.",
+        "**Label perineural and IV syringes** clearly.",
+        "**Dexamethasone, clonidine and dexmedetomidine** are safe adjuncts if a longer block is wanted."
+      ]}
+    ],
+    "followup": "What injection pressure would you aim to stay below during these blocks, and what complication does this help prevent?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to help set up a new regional anaesthesia service for a day surgery unit, including a block room and a teaching programme for trainees. The clinical director wants it to be safe and patient-centred.",
+    "questions": [
+      "How would you optimise the patient's experience?",
+      "How would you prevent infection?",
+      "How do you optimise the ultrasound image and ergonomics?",
+      "How would you organise the service and train trainees?"
+    ],
+    "answer": [
+      {"h": "1. Patient experience", "points": [
+        "Provide **preoperative information**, such as the RA-UK video.",
+        "**Music or virtual reality are as effective as sedation** for anxiety during blocks.",
+        "Use **full monitoring**, with an anaesthetist **available until the block works**.",
+        "**Protect the insensate limb** and **plan for rebound pain** as the block wears off."
+      ]},
+      {"h": "2. Infection", "points": [
+        "Single shot: **0.5% chlorhexidine, allowed to dry fully** before the needle goes in.",
+        "**2% chlorhexidine adds toxicity but no benefit**.",
+        "Catheters have **0–3% infection** rates and need **full asepsis**.",
+        "Use a **dedicated sterile single-use cover over the probe and cable** to reduce cross-infection between patients."
+      ]},
+      {"h": "3. Ultrasound image", "points": [
+        "**Higher frequency for superficial, lower frequency for deep** structures.",
+        "**Tilt the probe to overcome anisotropy**, which makes nerves fade in and out.",
+        "Use **Doppler or compression** to tell vessels from nerves.",
+        "Keep the **monitor in the line of sight** and the **probe in the non-dominant hand**."
+      ]},
+      {"h": "4. Organisation and training", "points": [
+        "A **block room allows parallel processing**, improving efficiency.",
+        "Trainees need a **mean of 28 supervised attempts** to achieve needling competence.",
+        "**Master a few high-value blocks first** rather than many blocks poorly.",
+        "Evidence for **needle-tracking technology is weak**; a **UK registry** for nerve injury, LAST and rebound pain is needed."
+      ]}
+    ],
+    "followup": "What is the incidence of wrong-sided nerve block, and how has its regulatory status changed?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old woman, 60 kg, with chronic kidney disease, is in recovery after a laparoscopic colectomy under rocuronium given 2 h earlier. She was reversed with neostigmine; she can lift her head and grip, but has weak cough and her SpO₂ is 91% on oxygen. Only a peripheral nerve stimulator was used intraoperatively.",
+    "questions": [
+      "What is residual neuromuscular block and how common is it?",
+      "Why is she at particular risk?",
+      "Why are clinical tests and a simple nerve stimulator inadequate?",
+      "What do current guidelines recommend about monitoring?"
+    ],
+    "answer": [
+      {"h": "1. Residual block", "points": [
+        "Recovery requires a **calibrated TOF ratio ≥0.9**; residual block is common, unrecognised and harmful.",
+        "The **median incidence is about 30%**, and in RECITE it was **65% at extubation**.",
+        "Even **2 h after a single dose of rocuronium, 37% have a TOFR <0.9**."
+      ]},
+      {"h": "2. Her risk factors", "points": [
+        "Block is prolonged by **age, female sex, pregnancy, and renal or hepatic disease**: she has three of these.",
+        "**Magnesium, aminoglycosides and esmolol** also prolong block.",
+        "**Pharyngeal and genioglossus muscles are sensitive and slow to recover**, which explains her weak cough and airway risk.",
+        "**Neostigmine has a ceiling effect** and is slow and variable."
+      ]},
+      {"h": "3. Inadequate assessment", "points": [
+        "**Clinical tests such as head lift and grip are unreliable**.",
+        "**Fade on a peripheral nerve stimulator is undetectable when TOFR >0.4**, so 'four strong twitches, no fade' does **not** mean recovered.",
+        "Only **quantitative monitoring** can confirm TOFR ≥0.9."
+      ]},
+      {"h": "4. Guidelines", "points": [
+        "**AoA 2021**: quantitative monitoring whenever NMBDs are given, and every site giving NMBDs needs a quantitative monitor.",
+        "**ASA 2023**: monitor at the **adductor pollicis, not the eye muscles**.",
+        "**ESAIC 2023**: **ulnar nerve stimulation with quantitative monitoring**.",
+        "Avoid the facial nerve, which gives a **5-fold risk of residual block**; if the face was used, check the ulnar before extubation."
+      ]}
+    ],
+    "followup": "How do the diaphragm and laryngeal muscles differ from the adductor pollicis in their response to neuromuscular blockers, and what is the clinical consequence?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 80 kg man is having a laparoscopic prostatectomy with rocuronium and acceleromyography (AMG). The surgeon wants deep block for most of the case, and at the end the post-tetanic count (PTC) is 2. Earlier, the patient moved during surgery with a TOF count of 2.",
+    "questions": [
+      "How is depth of neuromuscular block classified?",
+      "How would you use acceleromyography correctly, and how does it compare with EMG?",
+      "How would you reverse his block now, and what doses would you use?",
+      "How would you have managed his movement under moderate block?"
+    ],
+    "answer": [
+      {"h": "1. Depth of block", "points": [
+        "**Complete**: PTC 0. **Deep**: PTC ≥1 with TOF count 0.",
+        "**Moderate**: TOF count 1–3, which is **enough for most surgery**.",
+        "**Shallow**: TOFR <0.4; **minimal**: TOFR 0.4–0.9."
+      ]},
+      {"h": "2. AMG and EMG", "points": [
+        "AMG measures acceleration of the thumb (**force = mass × acceleration**), so the **thumb must move freely**.",
+        "AMG baseline is often **>1.0**, so **calibrate after induction, before the NMBD, and normalise**; target **≥0.95** (or 1.0 if uncalibrated).",
+        "**EMG** measures the muscle action potential, is **independent of hand position** and is the **ideal quantitative monitor**; diathermy and hypothermia interfere less."
+      ]},
+      {"h": "3. Reversal", "points": [
+        "With **PTC 1–2, sugammadex 4 mg/kg** = 320 mg for 80 kg; at TOF count ≥2 the dose is 2 mg/kg, and **16 mg/kg** for immediate reversal.",
+        "Sugammadex reverses **rocuronium and vecuronium only**; it is more predictable than neostigmine but residual block still occurs in **4–10% without monitoring**.",
+        "**Neostigmine** should not be given before TOFR ~0.2 at least: 50 µg/kg at TOF count 4 with TOFR <0.4 (up to 20–30 min), or 30 µg/kg if TOFR >0.4 (~10 min).",
+        "Confirm **TOFR >0.9 (>0.95 with AMG)** before waking."
+      ]},
+      {"h": "4. Movement under moderate block", "points": [
+        "**Movement under moderate block should prompt deepening of anaesthesia**.",
+        "**Ensure adequate anaesthesia before giving more NMBD**.",
+        "**Top up by measured response, not by rote**.",
+        "The diaphragm and larynx are resistant, so patients **may cough even at TOF count 0 at the thumb**."
+      ]}
+    ],
+    "followup": "Does giving neostigmine to a patient who has already fully recovered cause weakness?"
+  }
+]

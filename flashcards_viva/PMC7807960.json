@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'We routinely give more than 21% oxygen during general anaesthesia. Explain why patients need extra oxygen.'",
+    "questions": [
+      "What happens to lung mechanics and FRC at induction?",
+      "What is atelectasis, and why does extra oxygen not correct it?",
+      "How does V/Q matching change under IPPV?",
+      "Why does hypercapnia matter for oxygenation? Use the alveolar gas equation."
+    ],
+    "answer": [
+      {"h": "1. Mechanics and FRC", "points": [
+        "**Muscle relaxation** increases spinal curvature, relaxes the intercostals (smaller ribcage) and lets the **diaphragm move cephalad**, worst in dependent regions.",
+        "**FRC falls immediately by 15–20%**, equally in spontaneous breathing and IPPV.",
+        "The fall is **much greater in obesity**, and breathing starts from a lower lung volume."
+      ]},
+      {"h": "2. Atelectasis", "points": [
+        "Occurs in **75–90% of patients**, from compression behind the diaphragm and, in the elderly, FRC falling below closing capacity.",
+        "Atelectatic lung is perfused but not ventilated, so it acts as **shunt**: blood passing through it never meets the extra oxygen, so **raising FiO₂ does not help**.",
+        "Hypoxic pulmonary vasoconstriction limits the shunt, though variably."
+      ]},
+      {"h": "3. V/Q mismatch", "points": [
+        "IPPV **ventilates ventral lung more** while perfusion distribution is unchanged, so dependent lung has **low V/Q** and hypoxaemia can occur even without atelectasis.",
+        "Low V/Q areas plus atelectasis give a **total shunt of about 10%**.",
+        "**Low V/Q areas are corrected by FiO₂ 30–40%**, but true shunt is not.",
+        "Non-dependent lung is ventilated but poorly perfused, and lower cardiac output after induction **increases alveolar dead space**, impairing CO₂ removal."
+      ]},
+      {"h": "4. Hypercapnia", "points": [
+        "Opioids slow the respiratory rate, volatiles cut tidal volume, and hypoxic and CO₂ responses are blunted; laparoscopic CO₂ makes this worse.",
+        "**PAO₂ = PiO₂ − PACO₂/RQ**, so a **rise in PCO₂ lowers PAO₂**.",
+        "A **small rise in FiO₂ offsets this**; the equation assumes a steady state."
+      ]}
+    ],
+    "followup": "So of the four mechanisms, which respond to a little extra oxygen and which need a different approach?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman with a BMI of 42 kg/m² is having a laparoscopic hysterectomy under general anaesthesia. Thirty minutes after induction her SpO₂ is 91% on FiO₂ 0.4, with stable haemodynamics and a correctly placed tracheal tube.",
+    "questions": [
+      "Why is she at particular risk of hypoxaemia?",
+      "How could atelectasis have been reduced at induction?",
+      "How will you treat her hypoxaemia now?",
+      "Why not simply increase the FiO₂ to 1.0?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "The **fall in FRC is much greater in obesity**, so expect worse effects in obese patients.",
+        "**Laparoscopic CO₂** worsens hypercapnia, which lowers alveolar PO₂.",
+        "Atelectasis and low V/Q areas in dependent lung add to the shunt."
+      ]},
+      {"h": "2. Prevention at induction", "points": [
+        "**100% oxygen worsens atelectasis**; preoxygenating with **60–80%** produces much less atelectasis on CT, when it is safe to do so.",
+        "Apply **CPAP 6 cmH₂O** before induction.",
+        "Use **PEEP** during maintenance."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "Perform a **recruitment manoeuvre** at an airway pressure of **30–40 cmH₂O**.",
+        "Follow it with **PEEP to keep the lung open**.",
+        "FiO₂ 30–40% is usually enough once low V/Q areas are the main problem; use PEEP and CPAP for the rest."
+      ]},
+      {"h": "4. Why not 100% oxygen", "points": [
+        "Her hypoxaemia is largely **true shunt through atelectasis**, which is **not corrected by more oxygen**.",
+        "High FiO₂ **worsens atelectasis**, making the problem worse.",
+        "The aim is to avoid hypoxaemia **and also avoid hyperoxia**."
+      ]}
+    ],
+    "followup": "Would the fall in FRC have been any different had she been breathing spontaneously rather than ventilated?"
+  }
+]

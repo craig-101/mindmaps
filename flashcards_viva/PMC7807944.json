@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 56-year-old woman describes brief, electric-shock-like pains in her right cheek and lower jaw, lasting seconds and triggered by chewing, touching her face and cold wind. Between attacks she is pain-free. Neurological examination is normal.",
+    "questions": [
+      "What is the likely diagnosis and how is it classified?",
+      "Which features would make you suspect a secondary cause?",
+      "How would you investigate her?",
+      "What is the first-line drug treatment and what monitoring is needed?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Classical trigeminal neuralgia** – the commonest facial neuralgia: unilateral paroxysms lasting <1 s to 2 min, electric or stabbing, most often in **V2/V3**.",
+        "**Triggers are present in >90%** (touch, chewing, wind); about 50% also have background pain.",
+        "It is **3× more common in women**, with onset at 50–60 years and right side more often.",
+        "Classified by ICHD-3 (and ICOP): **classical** = neurovascular compression by the SCA, AICA or basilar artery; **secondary** = MS, CPA tumour, AVM; **idiopathic** = no cause found."
+      ]},
+      {"h": "2. Red flags for secondary TN", "points": [
+        "**Younger age**, bilateral symptoms and **sensory loss** – a sensory deficit suggests secondary TN.",
+        "**Motor weakness** also suggests a secondary cause.",
+        "**MS is the commonest cause** of secondary TN.",
+        "Secondary TN **responds less well** to drugs and procedures."
+      ]},
+      {"h": "3. Investigation", "points": [
+        "**MRI** with 3D CISS/FIESTA, 3D MRA and T1-gadolinium sequences shows compression with nerve atrophy.",
+        "If MRI is not possible, use the **trigeminal blink reflex**.",
+        "Reflexes are **normal in classical** and **abnormal in secondary** TN."
+      ]},
+      {"h": "4. Drugs", "points": [
+        "**Carbamazepine 200–1200 mg/day (NNT 1.7–1.8)** or **oxcarbazepine 300–1800 mg/day**.",
+        "Watch for **hyponatraemia, blood dyscrasias and rash** – **check sodium and FBC**.",
+        "Add-ons: lamotrigine, gabapentin, pregabalin, baclofen or botulinum toxin.",
+        "Idiopathic TN is treated as classical."
+      ]}
+    ],
+    "followup": "Why should a Gasserian ganglion procedure avoid the ophthalmic division?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient has tried carbamazepine and oxcarbazepine at maximum tolerated doses for 6 months with poor control. She asks about surgery. Later in clinic you see a 72-year-old man with continuous burning forehead pain 4 months after shingles.",
+    "questions": [
+      "When should she be referred for surgery, and what are the options?",
+      "How does trigeminal neuropathic pain differ from neuralgia?",
+      "How is acute trigeminal zoster and postherpetic neuralgia managed?",
+      "What is post-traumatic trigeminal neuropathic pain and how is it managed?"
+    ],
+    "answer": [
+      {"h": "1. Surgery", "points": [
+        "**Refer if drugs fail after 3–6 months.**",
+        "**Microvascular decompression**: 90% relief and **73% pain-free at 5 years** – the most durable relief.",
+        "**Radiosurgery**: slower onset, with **21% numbness**.",
+        "Gasserian ganglion procedures (RF, glycerol, balloon) should **avoid V1 because of the risk of keratitis**."
+      ]},
+      {"h": "2. Neuropathic pain", "points": [
+        "**Continuous burning or aching** rather than paroxysmal pain.",
+        "Associated with **sensory change, allodynia and cold hyperalgesia**."
+      ]},
+      {"h": "3. Zoster and PHN", "points": [
+        "In acute zoster, **10–15% involve V1**.",
+        "Give **antivirals within 72 h, for 7 days**.",
+        "About **25% of trigeminal zoster becomes PHN**.",
+        "PHN is treated with **gabapentinoids, TCAs and lidocaine plasters**."
+      ]},
+      {"h": "4. Post-traumatic", "points": [
+        "Also called **anaesthesia dolorosa**.",
+        "Give **early steroids or NSAIDs**.",
+        "Nerve **repair within 12–18 months**."
+      ]}
+    ],
+    "followup": "Compare the recovery profile of radiosurgery with microvascular decompression."
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man describes stabbing pain in his ear, the base of his tongue and his throat, triggered by swallowing and coughing. During one attack he fainted and was found to be bradycardic.",
+    "questions": [
+      "What is the diagnosis and why did he faint?",
+      "How common is it?",
+      "How would you treat it, and how do the surgical options compare?",
+      "How does nervus intermedius neuralgia present and how is it treated?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Glossopharyngeal neuralgia**: stabbing pain in the ear, tongue base, tonsil and throat.",
+        "Triggered by **swallowing, talking and coughing**.",
+        "**Vagal involvement** can cause **bradycardia, syncope and even cardiac arrest**, which explains his faint."
+      ]},
+      {"h": "2. Incidence", "points": [
+        "Rare: **0.2–0.7 per 100 000**.",
+        "Trigeminal neuralgia is far commoner."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**Drugs as for trigeminal neuralgia first** – other facial neuralgias are treated like TN.",
+        "**Nerve section gives the best relief**: 94% short term and 96% long term.",
+        "**MVD has the most complications (26%)**.",
+        "**Radiosurgery has the fewest complications**."
+      ]},
+      {"h": "4. Nervus intermedius neuralgia", "points": [
+        "**Paroxysmal pain deep in the ear canal**.",
+        "May disturb **tears, saliva and taste**.",
+        "**Ramsay Hunt syndrome** is zoster with signs in cranial nerves VIII–XI.",
+        "Drugs first; **MVD or nerve section** if refractory."
+      ]}
+    ],
+    "followup": "Which clinical features help you distinguish neuralgia from other facial pain at the first consultation?"
+  }
+]

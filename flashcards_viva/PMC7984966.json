@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with idiopathic Parkinson's disease for 11 years has disabling motor fluctuations and dyskinesia despite optimal drug therapy. His UPDRS III score improves by 45% with levodopa. He is hypertensive and is listed for bilateral subthalamic nucleus deep brain stimulation.",
+    "questions": [
+      "How does DBS work and what are the targets for different movement disorders?",
+      "Is he a good candidate? What are the selection criteria?",
+      "How is the target located and confirmed?",
+      "What are the main complications?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism and targets", "points": [
+        "DBS **mimics lesioning but is reversible and adjustable**.",
+        "It disrupts abnormal **cortico-striatal-pallidal-thalamic** signals, alters glutamate and GABA pathways and induces long-term plasticity.",
+        "Parkinson's disease is loss of dopaminergic **SNc** neurones; the targets are **STN or GPi**.",
+        "**VIM thalamus** is used for essential tremor and **GPi** for dystonia."
+      ]},
+      {"h": "2. Selection", "points": [
+        "**>30% of DBS failures are due to poor selection**, so assessment is by an MDT with family involvement and a neuropsychology baseline.",
+        "He has **advanced idiopathic PD** (not atypical) with motor fluctuations and dyskinesia despite drugs.",
+        "A **≥30% UPDRS III improvement with levodopa** is required; a good levodopa response predicts a good DBS result, and his 45% qualifies.",
+        "**Exclude dementia, psychosis and refractory depression**. Levodopa-resistant tremor is the exception to the levodopa rule."
+      ]},
+      {"h": "3. Targeting", "points": [
+        "**MRI** gives the best tissue detail but distorts; **CT** gives distortion-free fiducials, so the two are **fused** (accepting registration error).",
+        "**Frame-based** stereotaxy is the gold standard and more accurate; frameless offers comfort and shorter surgery.",
+        "**Direct targeting** uses 3T MRI to see the STN; **indirect** uses atlas coordinates from the AC–PC line.",
+        "**Brain shift** from CSF loss and pneumocephalus can move the target, so physiological confirmation is used: **microelectrode recording** or awake test stimulation, or imaging under GA."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Haemorrhage 0.2–12.5%**, increased by age, **hypertension** and MER, so **control his blood pressure**.",
+        "MER increases haemorrhage risk and is **not standard in the UK**.",
+        "**Infection <1–15%**, usually within 3 months; hardware problems include lead fracture, migration and erosion.",
+        "Stimulation effects include dyskinesia, gait, mood and cognitive changes."
+      ]}
+    ],
+    "followup": "Why might he need to be awake during part of the procedure, and what does that mean for your anaesthetic plan?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a timeline of movement disorder surgery and asks about how it has evolved, and then about patients with essential tremor and dystonia referred for DBS.",
+    "questions": [
+      "Outline the historical eras of movement disorder surgery.",
+      "What are the selection criteria for essential tremor and dystonia?",
+      "What hardware is implanted and when is it programmed?",
+      "What outcomes can be expected for each condition?"
+    ],
+    "answer": [
+      {"h": "1. Five eras", "points": [
+        "**Prestereotactic** surgery used rhizotomy and cortical ablation.",
+        "**Early stereotactic** surgery followed, including Cooper's pallidal infarct in **1952**.",
+        "**Levodopa in the 1960s** caused surgery to decline.",
+        "Ablation then had a resurgence, leading to **chronic DBS in the 1980s**."
+      ]},
+      {"h": "2. Selection", "points": [
+        "Essential tremor: **upper-limb tremor for ≥3 years**, with a **DaT scan to exclude PD**.",
+        "Resting and distal tremor respond best.",
+        "Dystonia: patients should have **failed drugs and botulinum toxin**.",
+        "**Primary generalised (DYT-1)** dystonia does best; tardive dystonia also responds."
+      ]},
+      {"h": "3. Implantation", "points": [
+        "A lead with **up to 8 directional contacts** is placed.",
+        "A **tunnelled extension wire** connects it to an **infraclavicular IPG**, inserted under GA.",
+        "Programming waits until the **microlesion effect settles**, because placing the lead itself temporarily improves symptoms."
+      ]},
+      {"h": "4. Outcomes", "points": [
+        "**STN beats GPi for PD**, with benefit maintained at 5 years.",
+        "**VIM** DBS is durable for essential tremor, though some develop tolerance.",
+        "**Bilateral VIM increases dysarthria**.",
+        "**GPi** DBS for dystonia gives **50–65% improvement**."
+      ]}
+    ],
+    "followup": "What are the relative advantages of frame-based and frameless stereotaxy?"
+  }
+]

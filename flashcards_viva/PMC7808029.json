@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old woman, 160 cm and 58 kg, is listed for a VATS right upper lobectomy for a carcinoma. Her CT shows a normal tracheobronchial tree. You plan to use a double-lumen tube (DLT).",
+    "questions": [
+      "What are the indications for lung isolation, and where does this case fit?",
+      "Which tube would you choose, what size, and to what depth?",
+      "When would a right-sided DLT be needed?",
+      "How will you confirm the tube position?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Absolute**: protecting the healthy lung from **abscess or haemorrhage**, controlling ventilation with a **bronchopleural fistula or bulla**, **bronchial disruption**, and **whole-lung lavage**.",
+        "**Strong relative**: thoracic aneurysm, pneumonectomy, **VATS**, lung volume reduction surgery and **upper lobectomy**.",
+        "**Weaker relative**: oesophagectomy and middle or lower lobectomy.",
+        "This VATS upper lobectomy is therefore a **strong relative indication**."
+      ]},
+      {"h": "2. Choice of device", "points": [
+        "A DLT is the **quickest and commonest** way to isolate a lung and allows **suction and CPAP to the operative lung**.",
+        "Most cases can use a **left DLT**, including right-sided surgery like this.",
+        "Size: typically **37 Fr for women and 39 Fr for men**, but sizing from the **CT airway is best**.",
+        "Depth is approximately **12 + height/10 cm**, so for her **12 + 16 = 28 cm**."
+      ]},
+      {"h": "3. Right DLT", "points": [
+        "Needed when the left main bronchus must be avoided: **left pneumonectomy**, **left lung transplant**, **left bronchial disruption** or a **distorted left main bronchus**.",
+        "A right DLT has a **Murphy's eye to ventilate the right upper lobe**.",
+        "**Fibreoptic confirmation is essential** for a right DLT."
+      ]},
+      {"h": "4. Confirming position", "points": [
+        "The **three-step clamp and auscultate** test: both lumens, then each lumen clamped in turn.",
+        "Inflate the **bronchial cuff with only 1–3 ml**.",
+        "With the **fibreoptic bronchoscope**, the **blue bronchial cuff should sit just below the carina**.",
+        "**Recheck after turning** the patient lateral, because the tube moves with head and neck position."
+      ]}
+    ],
+    "followup": "What are the complications of DLTs, and which is the most common?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Forty minutes into one-lung ventilation for a left lower lobectomy in a 71-year-old man with COPD, his SpO₂ falls from 96% to 87%. He is on FIO₂ 0.5, tidal volume 450 ml, and the surgeon is working in the chest.",
+    "questions": [
+      "What physiological mechanism limits hypoxaemia during OLV, and what is its time course?",
+      "How will you manage this desaturation?",
+      "What would you do if the SpO₂ suddenly fell to 75%?",
+      "Describe lung-protective ventilation during OLV."
+    ],
+    "answer": [
+      {"h": "1. Hypoxic pulmonary vasoconstriction", "points": [
+        "**HPV** diverts blood away from the collapsed, non-ventilated lung, reducing shunt.",
+        "It **peaks at about 15 minutes**, with a further response **at about 2 hours**."
+      ]},
+      {"h": "2. Stepwise management", "points": [
+        "Aim for **SpO₂ ≥ 90%**.",
+        "Increase to **FIO₂ 1.0**, unless the patient has received **bleomycin**.",
+        "**Check tube position** with the fibreoptic scope, since **malposition is the commonest DLT problem**.",
+        "**Recruit** the ventilated lung and optimise **PEEP**, then apply **CPAP 1–5 cmH₂O to the operative lung**.",
+        "The surgeon can **clamp the pulmonary artery** to the operative lung to reduce the shunt."
+      ]},
+      {"h": "3. Sudden severe desaturation", "points": [
+        "**Resume two-lung ventilation** immediately.",
+        "Then look for a cause: tube displacement, or a **tension pneumothorax in the dependent lung**."
+      ]},
+      {"h": "4. Lung protection", "points": [
+        "**Tidal volume 6 ml/kg predicted body weight** with **peak pressure < 35 cmH₂O**.",
+        "**PEEP 5–8 cmH₂O**, but **none in COPD**.",
+        "The **lowest FIO₂** that maintains oxygenation, plus **recruitment manoeuvres**.",
+        "Accept **permissive hypercapnia**.",
+        "This reduces **postoperative lung injury**."
+      ]}
+    ],
+    "followup": "Why should high FIO₂ be avoided in a patient who has had bleomycin?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man with a previous laryngectomy and a permanent tracheal stoma needs a right thoracotomy for an oesophagectomy. A second patient on the same list has a known difficult airway (Cormack–Lehane grade 4 at previous surgery) and needs left lung isolation.",
+    "questions": [
+      "How could you achieve lung isolation through the laryngectomy stoma?",
+      "What options do you have for lung isolation in the patient with the difficult airway?",
+      "What are the advantages and disadvantages of bronchial blockers?",
+      "If the patients need postoperative ventilation on ICU, what will you do with the airway device?"
+    ],
+    "answer": [
+      {"h": "1. Stoma", "points": [
+        "Insert a **DLT, or a single-lumen tube plus blocker, via the stoma**.",
+        "A blocker can be passed through a **cuffed tracheostomy tube** if one is present.",
+        "A **short (Naruke) DLT** is available for this situation.",
+        "There is a real risk of **malposition and airway loss**."
+      ]},
+      {"h": "2. Difficult airway", "points": [
+        "Use a **videolaryngoscope** and a **DLT bougie**.",
+        "Or intubate with a **single-lumen tube, then exchange to a DLT over an airway exchange catheter**.",
+        "Or pass a **blocker through the single-lumen tube**.",
+        "A **Bonfils or fibreoptic scope** can be used.",
+        "Placing a **single-lumen tube into the bronchus** is for **emergencies only**."
+      ]},
+      {"h": "3. Bronchial blockers", "points": [
+        "Examples: **Arndt, Cohen, Uniblocker and EZ-Blocker**.",
+        "Advantages: well suited to **difficult airways** and allow **lobar isolation**.",
+        "Disadvantages: **slow lung collapse**, **no suction** of the isolated lung, and **fibreoptic placement is essential**."
+      ]},
+      {"h": "4. Postoperative ventilation", "points": [
+        "**Exchange the DLT for a single-lumen tube over a catheter**, or **keep the DLT with the bronchial cuff deflated**.",
+        "Exchange may be hazardous because of **airway oedema after long surgery**.",
+        "Keeping the DLT is risky because **ICU staff are often unfamiliar with DLTs**."
+      ]}
+    ],
+    "followup": "After turning the patient lateral, airway pressures rise and the SpO₂ falls. What could have happened?"
+  }
+]

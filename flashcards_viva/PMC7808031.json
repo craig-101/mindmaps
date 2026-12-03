@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "In recovery, a 55-year-old woman complains that her upper front tooth feels loose and part of it is missing after a difficult laryngoscopy. She also has a painful, watering right eye.",
+    "questions": [
+      "How common is dental injury and how can it be prevented?",
+      "How will you manage the dental injury now?",
+      "How will you manage the eye?",
+      "What should you say to the patient?"
+    ],
+    "answer": [
+      {"h": "1. Dental injury", "points": [
+        "Occurs in about **1% of general anaesthetics**, and **90% involve the upper incisors**.",
+        "Place a **bite block between the premolars**, not the incisors.",
+        "**Never remove an airway while the patient is biting**."
+      ]},
+      {"h": "2. Management", "points": [
+        "Find any fragment and keep it in **saline or milk**.",
+        "An **avulsed tooth should be reimplanted**, then the patient referred to a dentist.",
+        "Document the injury, and explain and apologise openly to the patient."
+      ]},
+      {"h": "3. Corneal abrasion", "points": [
+        "Corneal abrasion accounts for **>50% of eye injuries** under anaesthesia.",
+        "It needs **urgent ophthalmology review**.",
+        "Prevention: **tape the lids**, consider gel, and use povidone-iodine only near the eyes."
+      ]},
+      {"h": "4. Communication", "points": [
+        "**Explain and apologise openly** after any injury.",
+        "Physical injuries are a **common cause of litigation**, so document carefully.",
+        "Consent should disclose **material risks**: those this patient would attach significance to, tailored to her comorbidities."
+      ]}
+    ],
+    "followup": "What is the risk of serious harm from neuraxial blockade according to NAP3, and in which setting do most cases occur?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man is listed for a 7-hour prone multilevel spinal fusion with anticipated blood loss of over a litre. He asks at the preoperative visit about the risks to his sight and his nerves.",
+    "questions": [
+      "What is the risk of visual loss, and how would you reduce it?",
+      "How would you position him to avoid nerve injury and other harms?",
+      "What other airway-related injuries should you consider?",
+      "What is the role of human factors in physical injuries?"
+    ],
+    "answer": [
+      {"h": "1. Visual loss", "points": [
+        "Prone spinal fusion carries a risk of about **1 in 1800**, usually from **ischaemic optic neuropathy**.",
+        "Risk factors: **blood loss >1 l** and duration **>6 h**, both present here.",
+        "It can occur **even without globe pressure**, but **avoid a horseshoe headrest**."
+      ]},
+      {"h": "2. Positioning", "points": [
+        "**Pad pressure points** and avoid stretch and compression; the **ulnar nerve** is commonly injured.",
+        "Check positioning during long cases to prevent **pressure ulcers and compartment syndrome**.",
+        "Surgical retraction and equipment burns are other causes of injury."
+      ]},
+      {"h": "3. Airway injury", "points": [
+        "**Mucosal injury** follows about 50% of laryngoscopies; sore throat in 40% after an ETT and 20% after an LMA, settling within 48 h; longer needs ENT referral.",
+        "**Perforation** is rare but carries 15–20% mortality, presenting with surgical emphysema and mediastinitis; investigate with bronchoscopy and oesophagoscopy.",
+        "**Plan limits on intubation attempts**."
+      ]},
+      {"h": "4. Human factors", "points": [
+        "Most injuries come from **human error**, then equipment failure or misuse, then patient comorbidity.",
+        "Relevant factors: **decision-making, situational awareness, workload and communication**.",
+        "Mitigate with **team and simulation training** and rehearsed drills."
+      ]}
+    ],
+    "followup": "A patient reports persisting numbness 3 months after a peripheral nerve block. How common is this and how might it be prevented?"
+  }
+]

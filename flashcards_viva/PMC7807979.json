@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man is on the cardiac ICU 3 hours after CABG. He is sedated and ventilated with epicardial pacing wires and an arterial line. He suddenly develops ventricular fibrillation and the arterial trace becomes flat.",
+    "questions": [
+      "How does the incidence and outcome of arrest after cardiac surgery differ from other in-hospital arrests?",
+      "How do you manage VF in this patient, and why does it differ from standard ALS?",
+      "What is the role of adrenaline in this setting?",
+      "When and how is emergency resternotomy performed?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "Arrest occurs in **0.7–2.9%** of patients after cardiac surgery.",
+        "**Survival is about 79%**, compared with about **18% for in-hospital arrests** generally, because the causes are **mostly reversible**.",
+        "**VF accounts for 25–50%** of these arrests."
+      ]},
+      {"h": "2. VF management (CALS)", "points": [
+        "Give **three stacked shocks at 150 J**, and **delay compressions for up to 1 minute** while doing so.",
+        "Shocks work well here: success is about **78% for the first shock** and **14% for the third**, so defibrillation takes priority.",
+        "Then give **amiodarone 300 mg**, followed by **150 mg** if needed.",
+        "Start **preparing for resternotomy during the first shocks**."
+      ]},
+      {"h": "3. Adrenaline", "points": [
+        "**No routine 1 mg adrenaline**: full doses cause **rebound hypertension that can tear the anastomoses**.",
+        "Use **small doses only in the peri-arrest** setting.",
+        "**Stop all infusions** at the start of the arrest."
+      ]},
+      {"h": "4. Resternotomy", "points": [
+        "Reopen **within 5 minutes** if the arrest is not reversed; it is needed in **up to 50%** of arrests.",
+        "A **5-item reopening kit** is used; **no scrub is needed** because adhesive drapes and closed gowning replace scrubbing.",
+        "**Internal defibrillation at 20 J**.",
+        "It requires a **trained six-person team** with defined roles.",
+        "If there is **no ROSC after reopening**, consider **E-CPR**."
+      ]}
+    ],
+    "followup": "If compressions are started, what arterial pressure should they achieve, and what would you suspect if they do not?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman had aortic valve replacement and CABG 4 hours ago. Her BP has fallen to 80/45 mmHg despite rising noradrenaline, lactate is 5.2 mmol/l, urine output is 10 ml/h and she is becoming confused. Chest drain losses were 250 ml/h for the last 2 hours but have now almost stopped.",
+    "questions": [
+      "What are the warning signs of deterioration after cardiac surgery?",
+      "What are the likely causes here, and how would you investigate?",
+      "How would you manage bleeding, and when is re-exploration indicated?",
+      "Describe low cardiac output state after cardiac surgery."
+    ],
+    "answer": [
+      {"h": "1. Warning signs", "points": [
+        "**Hypotension**, which is often multifactorial.",
+        "**Rising lactate and metabolic acidosis**.",
+        "**Oliguria and confusion**.",
+        "She has all of these, so she is at risk of arrest; **use TOE to guide management**."
+      ]},
+      {"h": "2. Likely causes", "points": [
+        "**Tamponade** is the main concern: drain output has fallen, and **low drain output can hide a collection**.",
+        "Signs of tamponade are **often masked**, and it may first present as arrest; **small clots can compress** the heart.",
+        "**TOE is better than TTE**, but a **negative echo does not exclude the need to reopen**.",
+        "Also consider continued bleeding, low cardiac output state and **graft failure**."
+      ]},
+      {"h": "3. Bleeding and re-exploration", "points": [
+        "'Medical' bleeding is due to **heparin, platelet dysfunction, factor deficiency or fibrinolysis**; use **point-of-care tests** and **limit crystalloid**.",
+        "Target **Hb 7–8 g/dl** and **haematocrit > 0.25**.",
+        "Surgical bleeding comes from sites such as **sternal wires and grafts**.",
+        "Re-explore for **> 400 ml/h in the first hour**, **> 200 ml/h for 2 consecutive hours** (as here), or **> 100 ml/h for 4 consecutive hours**."
+      ]},
+      {"h": "4. Low cardiac output state", "points": [
+        "Myocardial function **falls after bypass and recovers over 24–72 hours**.",
+        "**RV failure** accounts for about **20%** of cases.",
+        "Treat with **inotropes, IABP and AV pacing**.",
+        "**Graft failure (about 3%)** shows as a **new regional wall motion abnormality on TOE**."
+      ]}
+    ],
+    "followup": "She arrests with PEA before you can get her to theatre. What do you do?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man on the cardiac ICU after mitral valve repair has an intra-aortic balloon pump in situ and epicardial pacing wires. The monitor shows asystole. The IABP is still on ECG trigger and an arterial waveform is visible.",
+    "questions": [
+      "How do you manage asystole after cardiac surgery?",
+      "How do you manage PEA, and why is it different?",
+      "How should the IABP be managed during the arrest?",
+      "How would you manage the airway and ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Asystole", "points": [
+        "**Pace first**: DDD at **80–100/min at maximum output**.",
+        "**Atropine is not recommended**.",
+        "**Pause pacing briefly to unmask VF**."
+      ]},
+      {"h": "2. PEA", "points": [
+        "Start **compressions immediately**.",
+        "Target a **systolic > 60 mmHg on the arterial line**; if this is not achieved, suspect **tamponade, tension pneumothorax or hypovolaemia**.",
+        "Proceed to **resternotomy within 5 minutes** if not reversed.",
+        "Beware: an **ECG-triggered IABP can produce a false pressure trace in PEA**."
+      ]},
+      {"h": "3. IABP", "points": [
+        "Switch to **pressure trigger at 1:1** with **maximum augmentation** during compressions.",
+        "If there is **no output**, use the **internal trigger at 100/min**."
+      ]},
+      {"h": "4. Airway and ventilation", "points": [
+        "Give **100% oxygen**.",
+        "**Check the tracheal tube** position and patency.",
+        "**Remove PEEP**.",
+        "Exclude a **tension pneumothorax**."
+      ]}
+    ],
+    "followup": "What are the six roles in a cardiac surgical arrest team?"
+  }
+]

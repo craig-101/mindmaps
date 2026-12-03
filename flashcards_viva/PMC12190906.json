@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is found in respiratory arrest on a surgical ward on the first night after open abdominal surgery. He had PCA morphine and was given a benzodiazepine for agitation. His last observations 3 h earlier were recorded as normal. The examiner asks about ward monitoring.",
+    "questions": [
+      "Why do intermittent spot checks fail to detect deterioration?",
+      "What do we know about opioid-induced respiratory depression on the ward?",
+      "Why is sepsis also often missed?",
+      "What is the evidence that continuous wireless monitoring improves outcome?"
+    ],
+    "answer": [
+      {"h": "1. Spot checks", "points": [
+        "**99.3% of surgical deaths occur postoperatively**, mostly in patients who never reach ICU, yet spot checks every 4–12 h leave patients **mostly unmonitored**.",
+        "**79% of hypotension and 83% of desaturation occur between checks**; about half of postoperative hypotension is missed.",
+        "After abdominal surgery, **SpO₂ <90% for >1 h occurs in a third** and >6 h in 10%.",
+        "Documentation is poor: **manual SpO₂ averages 6.5% higher than automated**, and only 65% are fully documented in the first 3 days."
+      ]},
+      {"h": "2. OIRD", "points": [
+        "A **change in respiratory rate trend is the best predictor** of an event.",
+        "**PRODIGY**: about **half had respiratory depression, mostly undetected**.",
+        "Closed claims: **half of OIRD events occurred within 2 h of the last nurse check**.",
+        "**Opioids combined with other sedatives give about 3.5 times the arrest risk**, as in this patient."
+      ]},
+      {"h": "3. Sepsis", "points": [
+        "Presentation is vague and **RR changes are often missed**.",
+        "**SIRS and qSOFA have poor sensitivity**.",
+        "Early warning scores rely on **intermittent data**.",
+        "A **15-minute delay in response increases death and ICU admission**."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "**Before–after and propensity studies** show fewer rescue events, ICU admissions, arrests, deaths and shorter length of stay.",
+        "**Rowland 2024** (n≈8000): reduced in-hospital mortality and ICU admission.",
+        "A **meta-analysis** showed better detection of desaturation but **no change in reintubation or ICU transfer**.",
+        "**Adequately powered RCTs are still needed**."
+      ]}
+    ],
+    "followup": "Why is the efferent limb of the response as important as the sensor itself?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital is planning to introduce continuous wireless vital-sign monitoring on its surgical wards, which have a nurse-to-patient ratio of 1:8. You are asked to advise the project group.",
+    "questions": [
+      "What technologies are available?",
+      "What features should the ideal system have?",
+      "What are the main barriers to implementation?",
+      "How would you reduce alarm fatigue?"
+    ],
+    "answer": [
+      {"h": "1. Technology", "points": [
+        "**Pulse oximetry**, **chest patch ECG**, and respiratory rate from **impedance or accelerometers**.",
+        "**Bed-based piezoelectric sensors**.",
+        "**Continuous non-invasive BP from pulse arrival time**, calibrated daily against a cuff.",
+        "**Posture and mobility data** support early mobilisation."
+      ]},
+      {"h": "2. Ideal system", "points": [
+        "**Non-invasive, wireless and comfortable**, not impeding mobility.",
+        "A **simple interface** with integrated trends and **no information overload**.",
+        "**Threshold alarms linked to rapid response team paging and the EWS**.",
+        "**Seamless EMR integration** with extractable timestamped data, and layered predictive analytics and AI."
+      ]},
+      {"h": "3. Barriers", "points": [
+        "**Cost**, offset by reduced length of stay and ICU days, with **break-even in 6–9 months**.",
+        "**Alarm fatigue**: at ward ratios of 1:6–1:8, nurses may face **up to 120 alarms per hour**.",
+        "**Connectivity, storage and data security**.",
+        "**Validation against a gold standard** is essential."
+      ]},
+      {"h": "4. Taming alarms", "points": [
+        "**Artefact removal plus duration–severity criteria** cut alerts from **137 to 19 per patient per day**.",
+        "A **combined advisory index** and AI filtering.",
+        "**Escalation if an alarm is unanswered**.",
+        "**Plan the response pathway, not just the device**: set thresholds and delays to cut false alarms."
+      ]}
+    ],
+    "followup": "Which patients on the ward would you prioritise for continuous monitoring and why?"
+  }
+]

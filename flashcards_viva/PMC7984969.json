@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "On your postoperative ward round, a 34-year-old woman who had a category 1 Caesarean section under general anaesthesia yesterday tells you she heard voices and could not move during the operation. She is tearful and frightened.",
+    "questions": [
+      "How common is accidental awareness under general anaesthesia (AAGA)?",
+      "What patient and anaesthetic factors put her at risk?",
+      "How would you manage her now?",
+      "What is the evidence for processed EEG monitoring in preventing AAGA?"
+    ],
+    "answer": [
+      {"h": "1. Incidence", "points": [
+        "Incidence depends on how it is sought: **1–2 per 1000** by Brice interview, about 1 in 15,000 from anaesthetist reports, and **~1 in 19,600** from NAP5 spontaneous reports.",
+        "For **Caesarean section** it is about **1 in 670**.",
+        "Reporting is poor: only 33% report on the day of surgery and **only 25% tell their own anaesthetist**."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "Patient: **obstetric (10×)**, cardiothoracic (2.5×), female (65% of cases), obese (3×), previous AAGA (5×), and paediatrics.",
+        "**Neuromuscular blockade** raises risk from 1 in 135,000 to **1 in 8200**, especially with less NMB monitoring or reversal.",
+        "**TIVA** is overrepresented (18% vs 8%).",
+        "Thiopental, etomidate and ketamine, as used in emergencies, are also associated."
+      ]},
+      {"h": "3. NAP5 support pathway", "points": [
+        "Meet her **face to face and believe her**; take every report seriously.",
+        "Make an **early psychology or psychiatry referral**.",
+        "Screen for **flashbacks, nightmares and low mood**.",
+        "**Actively follow up at 2 weeks**."
+      ]},
+      {"h": "4. BIS trials", "points": [
+        "**B-Aware**: BIS reduced AAGA compared with routine care.",
+        "**B-Unaware**: BIS was equivalent to a MAC-based protocol; **BAG-RECALL** showed no BIS advantage.",
+        "**MACS** stopped early with no difference.",
+        "Even so, use **processed EEG with TIVA and paralysis**."
+      ]}
+    ],
+    "followup": "Why might she not have told her own anaesthetist, and when do patients often disclose awareness?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A patient who had awareness during surgery 6 weeks ago is referred back to you with flashbacks, insomnia and fear of further surgery. Let's discuss the psychological consequences of AAGA.'",
+    "questions": [
+      "What are the psychological consequences of AAGA?",
+      "How do you distinguish acute stress disorder from PTSD?",
+      "What factors increase the risk of PTSD after AAGA?",
+      "How is PTSD treated?"
+    ],
+    "answer": [
+      {"h": "1. Consequences", "points": [
+        "About **47% have a neutral, fragmentary experience** (sounds, touch); **53% are distressed**, driven by **paralysis and pain**.",
+        "NAP5 found **41% had moderate–severe sequelae**; in trials **43% met PTSD criteria**.",
+        "Features include **flashbacks, insomnia and fear of surgery**; depression occurs in 30–50% of those with PTSD.",
+        "11% complain and 6% sue; **74% of NAP5 cases were preventable**."
+      ]},
+      {"h": "2. ASD vs PTSD", "points": [
+        "**Acute stress disorder**: ≥9 symptoms lasting from 3 days to 1 month.",
+        "Symptom groups: **intrusion, mood, dissociation, avoidance and arousal**.",
+        "**PTSD**: symptoms lasting >1 month, and it **may present late**.",
+        "At 6 weeks this patient's symptoms would therefore fit PTSD rather than ASD."
+      ]},
+      {"h": "3. PTSD risk factors", "points": [
+        "**Poor social support**.",
+        "**Previous PTSD** or mental health care.",
+        "**Dissociation** during surgery.",
+        "Feeling that their **life was in danger**."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "**Psychotherapy is first line**: CBT with exposure, or EMDR.",
+        "**SSRIs** are the first-line drugs; **combined therapy is best long term**.",
+        "**No debriefing**, and **benzodiazepines do not prevent PTSD**.",
+        "The evidence base is limited by the low incidence of AAGA."
+      ]}
+    ],
+    "followup": "Describe the neurobiology of how a traumatic memory is laid down during awareness."
+  }
+]

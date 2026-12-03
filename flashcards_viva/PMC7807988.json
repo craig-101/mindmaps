@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 9-year-old girl with spina bifida and a neuropathic bladder requiring regular catheterisation is listed for a urological reconstruction. Her mother says she developed lip swelling after eating kiwi fruit and had hives after a dental visit where she was told she was allergic to local anaesthetic.",
+    "questions": [
+      "Why are you concerned about latex allergy in this child?",
+      "Explain the link between her food reaction and latex.",
+      "How would you confirm the diagnosis?",
+      "How would you plan her anaesthetic if latex allergy is confirmed?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors", "points": [
+        "**Spina bifida**, **multiple operations** and **urogenital anomalies needing catheters** all carry high latex exposure and sensitisation risk.",
+        "**Atopy, especially eczema**, and being a healthcare worker are other risk factors.",
+        "A **'local anaesthetic allergy' at the dentist may actually be latex**, from the dentist's gloves.",
+        "Ask specifically about reactions to **balloons, condoms, gloves and fruit**."
+      ]},
+      {"h": "2. Latex–food syndrome", "points": [
+        "Cross-reactivity with foods affects **30–50% of latex-allergic patients**.",
+        "Implicated foods include **banana, kiwi, avocado, chestnut, pear and nuts**.",
+        "Reactions are usually **perioral itch and swelling**, sometimes systemic.",
+        "So anyone with these food allergies should be **asked about latex**."
+      ]},
+      {"h": "3. Testing", "points": [
+        "**Skin-prick ± intradermal testing** has a **sensitivity up to 100%**.",
+        "**Specific IgE** is safe but has a **sensitivity of only about 53%**, so a negative result does not exclude allergy.",
+        "A **glove provocation test** can be used if suspicion remains high, with **resuscitation equipment ready**.",
+        "**Patch tests are only for Type 4** reactions; suggestive histories should be **referred to an allergy clinic**."
+      ]},
+      {"h": "4. Latex-free plan", "points": [
+        "**Remove all latex products** and follow the departmental policy; **avoid rubber-stoppered vials** where possible.",
+        "If powdered gloves have been used, **rest the theatre for about 3 h**; this is **not needed if theatres use powder-free gloves**, so she need not be first on the list.",
+        "**Steroid or antihistamine premedication does not prevent a Type 1 reaction**, so it is no substitute for avoidance.",
+        "Afterwards she should have a **medic alert bracelet** and an **adrenaline auto-injector**."
+      ]}
+    ],
+    "followup": "Why is chlorhexidine described as the new 'hidden allergen' in perioperative anaphylaxis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about latex as a cause of perioperative allergy: where it comes from, the types of reaction it causes, and why it has become less common.",
+    "questions": [
+      "What is natural rubber latex?",
+      "Describe the types of reaction to latex.",
+      "Why was there an epidemic of latex allergy, and why has it declined?"
+    ],
+    "answer": [
+      {"h": "1. Natural rubber latex", "points": [
+        "It is the **sap of Hevea brasiliensis** and is about **30% rubber**.",
+        "About **10%** is used for dipped goods such as **gloves, condoms and balloons**.",
+        "Only about **5% of latex proteins are allergenic**.",
+        "**Stressed, heavily tapped trees produce more allergen**."
+      ]},
+      {"h": "2. Reaction types", "points": [
+        "**Type 1 (IgE-mediated)**: rhinitis and urticaria through to **anaphylaxis**, usually **within 1 h**, but slower when exposure is via the skin.",
+        "**Type 4**: **contact dermatitis to additives** at **48–72 h**.",
+        "**Irritant dermatitis** is the **commonest** and is **non-immune**, but the broken skin **promotes sensitisation**."
+      ]},
+      {"h": "3. Rise and fall", "points": [
+        "There was an **epidemic in the 1980s** as glove use rose with **universal precautions**.",
+        "**Corn-starch glove powder carried latex protein into the air**, sensitising staff and patients.",
+        "**Powder-free gloves and avoidance of natural rubber latex** cut rates: in France latex fell from **20% to 5%** of perioperative allergy cases.",
+        "There were **no latex cases in NAP6**, whereas **chlorhexidine caused 9%** of NAP6 reactions."
+      ]}
+    ],
+    "followup": "Why do skin-prick testing and specific IgE differ in their usefulness for diagnosing latex allergy?"
+  }
+]

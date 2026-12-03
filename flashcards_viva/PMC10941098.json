@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked by your clinical director to justify funding for a departmental simulation programme. The examiner asks how you would make the case.",
+    "questions": [
+      "Why is simulation important for patient safety in anaesthesia?",
+      "What types of simulation are there?",
+      "How would you judge whether a simulation programme works?",
+      "Give examples of evidence that simulation improves technical skills and outcomes."
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "Following **'To Err is Human' (2000)**, perioperative events are the **second commonest adverse event**; anaesthesia has led safety since the 1970s (APSF 1985).",
+        "The **apprenticeship model exposes patients to first attempts**.",
+        "Simulation lets trainees **practise before patients** and **standardises experience** across regions."
+      ]},
+      {"h": "2. Fidelity spectrum", "points": [
+        "**Verbal scenarios** and screen-based vital signs.",
+        "**Part-task trainers**, such as gel CVC models and VR bronchoscopy.",
+        "**High-fidelity manikins**.",
+        "**Immersive virtual reality**."
+      ]},
+      {"h": "3. Evaluation", "points": [
+        "The **McGaghie translational framework**: **T1** is change in the simulation lab (knowledge, skills); **T2** is change in clinical behaviour and care; **T3** is change in patient outcomes.",
+        "**Judge programmes by T2/T3 outcomes, not satisfaction**.",
+        "Simulation has a **large effect versus nothing** but a **small effect versus other teaching**."
+      ]},
+      {"h": "4. Technical skills evidence", "points": [
+        "T2: **CPB weaning** was better after simulation than seminars; VR bronchoscopy warm-up sped junior intubation; task trainers improved fibreoptic success; TOE simulators improved image quality.",
+        "T3: **regional block success 64% vs 51%**.",
+        "T3: **CVC simulation reduced bloodstream infections by 58%**.",
+        "T3: **shoulder dystocia injury fell ~75%**, and laparoscopic hernia repair had fewer complications."
+      ]}
+    ],
+    "followup": "What barriers stop simulation gains in the lab translating into T2 and T3 outcomes?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital is opening a new hybrid theatre and introducing a new major haemorrhage protocol. You are asked to run interprofessional simulation before it opens.",
+    "questions": [
+      "Why train interprofessionally, and what is the evidence?",
+      "What are the principles of crisis resource management?",
+      "How can in situ simulation improve systems?",
+      "What is the difference between technical and non-technical skills?"
+    ],
+    "answer": [
+      {"h": "1. Interprofessional training", "points": [
+        "**Communication, human factors and leadership** are the **top root causes** of adverse events, so **train with the people you work with**.",
+        "A trauma course cut **time to critical operation from 2.6 to 0.55 h**.",
+        "In VA hospitals, team training reduced 30-day mortality: **1 fewer death per 2000 procedures per quarterly session**.",
+        "A **difficult airway response team** led to fewer deaths and claims. Interprofessional simulation is **not yet widely mandated**."
+      ]},
+      {"h": "2. Crisis resource management", "points": [
+        "**Call for help early** and **designate a leader**; ensure role clarity and distribute workload.",
+        "**Anticipate and plan**; know the environment.",
+        "Use **closed-loop communication** and avoid **'thin air' statements** addressed to nobody.",
+        "Use **cognitive aids** and **avoid fixation**."
+      ]},
+      {"h": "3. In situ simulation", "points": [
+        "In situ simulation **finds latent safety threats** before harm occurs.",
+        "An **IORT protocol had 20 threats fixed before go-live**.",
+        "A **NICU MRSA outbreak was stopped** after in situ probing.",
+        "So **test new protocols and spaces before patients** use them."
+      ]},
+      {"h": "4. Skills and culture", "points": [
+        "**Technical** skills are psychomotor, improved by **deliberate practice**.",
+        "**Non-technical** skills are situational awareness, task management, teamwork, decision-making and communication.",
+        "Single-specialty NTS evidence is **mostly T1 and self-reported**, though a CPB weaning study showed sustained T2 gains.",
+        "**Safety culture** (familiarity, role clarity, **speaking up**) is the barrier to moving from T1 to T2/T3; build a culture where anyone can speak up."
+      ]}
+    ],
+    "followup": "How would you design the debrief after an in situ simulation that uncovered a latent safety threat?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with type 2 diabetes and colorectal liver metastases is listed for an open right hepatectomy. He finished oxaliplatin-based chemotherapy 3 weeks ago. CT volumetry predicts a future liver remnant of 25%.",
+    "questions": [
+      "What does preoperative assessment of his liver involve?",
+      "Is his future liver remnant adequate? How could it be increased?",
+      "Is the timing of surgery appropriate?",
+      "What are his risk factors for post-hepatectomy liver failure?"
+    ],
+    "answer": [
+      {"h": "1. Liver assessment", "points": [
+        "Colorectal metastases are the **main indication**, with 5-year survival ~33%; morbidity is still **50–60%**.",
+        "**Child–Pugh C is an absolute contraindication**; a **MELD of 10–15** means increased risk.",
+        "**ICG retention >15% at 15 min** indicates impaired function.",
+        "**No single test predicts liver failure**, so these are combined with volumetry."
+      ]},
+      {"h": "2. Future liver remnant", "points": [
+        "**≥20%** is needed for a normal liver, but **30–40% after chemotherapy or steatohepatitis**, and **≥50% if cirrhotic**.",
+        "Having had chemotherapy, his **25% is likely inadequate**.",
+        "The FLR can be grown by **portal vein embolisation (PVE)**, **ALPPS** or **liver venous deprivation**.",
+        "The liver regenerates, regaining **function in 2–3 weeks**."
+      ]},
+      {"h": "3. Timing and optimisation", "points": [
+        "Chemotherapy causes **steatohepatitis and cardiotoxicity**.",
+        "Surgery should wait **4–6 weeks after chemotherapy**, so 3 weeks is too soon.",
+        "**Optimise anaemia, nutrition and diabetes**; diabetes raises operative mortality."
+      ]},
+      {"h": "4. Liver failure risk", "points": [
+        "Complications occur in **20–50%**.",
+        "Risks: **FLR <20%** and **>50% of the liver resected**.",
+        "Intraoperative: **blood loss >1200 ml** and **surgery >240 min**.",
+        "Patient: **diabetes, obesity, age >65 and cirrhosis**, of which he has diabetes and age."
+      ]}
+    ],
+    "followup": "What is the blood supply of the liver and how does it relate to the Pringle manoeuvre?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 58-year-old woman for an open left hepatectomy. The surgeon is about to start parenchymal transection and asks you to 'keep the CVP low'. She has an arterial line and a central line.",
+    "questions": [
+      "Why does a low CVP reduce bleeding, and what is the target?",
+      "How would you achieve it?",
+      "What surgical techniques limit blood loss, and what are their pitfalls?",
+      "What analgesic strategy would you use within an ERAS pathway?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "Bleeding comes from the **valveless hepatic veins**, which drain directly to the IVC, so their pressure follows CVP.",
+        "Target **CVP <5 cmH₂O during transection**.",
+        "Low CVP gives **less blood loss** but has **no clear outcome gain**; minimising blood loss is still central to reducing morbidity."
+      ]},
+      {"h": "2. Achieving low CVP", "points": [
+        "**Fluid restriction** until transection is complete.",
+        "**GTN, furosemide and remifentanil**.",
+        "**Trendelenburg** positioning and **avoid PEEP**.",
+        "**Then restore volume**: aim for euvolaemia with balanced crystalloids after resection."
+      ]},
+      {"h": "3. Surgical haemostasis", "points": [
+        "The **CUSA hides blood loss in its suction canister**, so watch it.",
+        "Bipolar or ultrasonic sealers, argon beam, **fibrin sealants and TXA**.",
+        "**Pringle manoeuvre**: inflow occlusion **10–20 min on, 5 min off**.",
+        "**Total vascular exclusion** causes **big haemodynamic swings**."
+      ]},
+      {"h": "4. Analgesia and ERAS", "points": [
+        "**TEA is no longer routine** under ERAS.",
+        "**Intrathecal morphine** means less fluid and a shorter stay; **wound catheters** (preperitoneal best) and TAP/ESP blocks are alternatives.",
+        "**Paracetamol** is safe in most; NSAIDs if appropriate.",
+        "ERAS: carbohydrate load, short fasting, **LMWH 2–12 h preop**, two antiemetics, normothermia, **eat on day 1 and mobilise next morning**."
+      ]}
+    ],
+    "followup": "How would your management differ if this resection were done laparoscopically?"
+  }
+]

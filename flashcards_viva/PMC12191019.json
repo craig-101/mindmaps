@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital wants to redesign its theatre nursing rota and test whether one anaesthetist could supervise two theatres. The examiner asks how operations research could help.",
+    "questions": [
+      "What is operations research and how are its models classified?",
+      "Explain optimisation using nurse scheduling as an example.",
+      "What is simulation and what types are there?",
+      "What are the limitations of these methods?"
+    ],
+    "answer": [
+      {"h": "1. Operations research", "points": [
+        "OR was **born in WWII military planning** and is an early form of AI.",
+        "It **models a system mathematically and solves it with algorithms**.",
+        "Models are **static or dynamic**, **deterministic or stochastic**, and **prescriptive or predictive**.",
+        "Four techniques: **optimisation, simulation, decision analysis and Markov decision processes**."
+      ]},
+      {"h": "2. Optimisation", "points": [
+        "It has **decision variables, an objective and constraints**; **feasible** solutions meet all constraints and the **optimal** one is the best of these.",
+        "**Integer linear programming**: minimise nurse numbers with 5 days on/2 off while meeting nightly demand; **LP** is used if variables are continuous (e.g. fluid volume).",
+        "**Non-linear programming**: minimise the variance in start days (a quadratic objective).",
+        "**Stochastic**: a **chance constraint** meets demand with **≥95% probability**."
+      ]},
+      {"h": "3. Simulation", "points": [
+        "Simulation **mimics a stochastic system** using probability distributions, e.g. **Poisson arrivals and exponential service times**; many replications give cheap **what-if analysis**.",
+        "**Monte Carlo**: one anaesthetist across more than one theatre gave a **high risk of staffing failure**.",
+        "**Discrete event**: **parallel induction** was more cost-efficient than baseline.",
+        "**Agent-based**: autonomous agents interacting, e.g. pandemic policy."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "Optimisation gives guaranteed optimal or near-optimal answers but needs **simplifying assumptions** and can be **computationally heavy**.",
+        "Simulation **guides, but does not replace, real experiments**; use it to choose which changes to pilot.",
+        "**Results are only as good as the assumptions and data**.",
+        "**Match the tool to the question**: prescribe, predict or compare."
+      ]}
+    ],
+    "followup": "How would a chance constraint change the nurse rota compared with a deterministic model?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a decision tree comparing continuing versus stopping aspirin before infrainguinal bypass surgery, and then asks about methods for sequential decisions such as closed-loop anaesthesia.",
+    "questions": [
+      "What are the steps of decision analysis?",
+      "How is a decision tree constructed and interpreted?",
+      "What is multi-criteria decision-making?",
+      "What is a Markov decision process, and how does reinforcement learning use it?"
+    ],
+    "answer": [
+      {"h": "1. Decision analysis", "points": [
+        "It handles **ill-structured problems** and incorporates **expert opinion**.",
+        "Steps: **structure objectives and alternatives**, then **assess outcomes with probabilities**.",
+        "Then **quantify preferences and risk attitude** as **utility**.",
+        "Finally **rank options by maximum expected utility**."
+      ]},
+      {"h": "2. Decision trees", "points": [
+        "**Decision nodes are squares**, **chance nodes circles** and **end nodes triangles**.",
+        "In the aspirin example, expected utility was **14.79 for continuing vs 14.72 for stopping**, so **continue aspirin**.",
+        "**Adding cost as a criterion may change the answer**."
+      ]},
+      {"h": "3. Multi-criteria decision-making", "points": [
+        "It **aggregates scores across criteria and experts**.",
+        "**Fuzzy logic** converts verbal ratings such as 'very good' into numbers.",
+        "It is **used by NICE**, with a **3.5% discount rate** in economic evaluation.",
+        "Example: **GA without penile block** was chosen for paediatric surgery."
+      ]},
+      {"h": "4. MDP and reinforcement learning", "points": [
+        "An MDP models **sequential decisions under uncertainty** with **states, actions, transition probabilities and rewards**.",
+        "The **Markov property**: the next state depends **only on the current state and action**; the aim is an **optimal policy maximising total expected reward**.",
+        "**Reinforcement learning** builds on MDPs, and **model-free** methods learn without known transitions.",
+        "Closed-loop propofol used **BIS and MAP as states**, targeting **65 and 80**, in **6-s epochs**; it needs large datasets and mathematical expertise."
+      ]}
+    ],
+    "followup": "Why might a decision with a marginally higher expected utility still not be the right choice for an individual patient?"
+  }
+]

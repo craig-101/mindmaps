@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blood gas analyser cartridge and says: 'Let's talk about how we measure acid–base status. Start with how the pH and PCO₂ electrodes work.'",
+    "questions": [
+      "How did blood gas analysis develop historically?",
+      "How does the pH electrode work?",
+      "How does the Severinghaus PCO₂ electrode work, and what errors affect it?",
+      "What is base excess and how is it defined?"
+    ],
+    "answer": [
+      {"h": "1. History", "points": [
+        "The **1952 Copenhagen polio epidemic** was the trigger: **Ibsen** recognised that the patients were hypoventilating with a high PCO₂.",
+        "**Astrup** estimated PCO₂ from pH by measuring sample pH, **equilibrating at two known PCO₂ values** and plotting a line to read off PCO₂ and HCO₃⁻; this was laborious.",
+        "The **first blood gas analyser appeared in 1959**.",
+        "Acid–base methods have always **followed the available technology**."
+      ]},
+      {"h": "2. pH electrode", "points": [
+        "It uses an **H⁺-sensitive glass membrane** with **Ag/AgCl and calomel half-cells**.",
+        "It generates about **60 mV per pH unit at 37°C**.",
+        "It measures H⁺ **activity, not concentration**.",
+        "It requires **two-point calibration with buffers of pH 6.841 and 7.383**."
+      ]},
+      {"h": "3. Severinghaus electrode", "points": [
+        "It is a **pH electrode behind a CO₂-permeable membrane**: CO₂ diffuses in and changes the pH of the solution.",
+        "A **bicarbonate buffer improved its stability**.",
+        "Results are **corrected to 37°C**.",
+        "Errors arise from **air bubbles, excess heparin and protein**."
+      ]},
+      {"h": "4. Base excess", "points": [
+        "**Siggaard-Andersen** added the **non-bicarbonate buffers (mainly Hb)**; total buffer base is about **48 mEq/L**.",
+        "**BE is the amount of acid needed to restore pH to 7.4 at a PCO₂ of 5.33 kPa.**",
+        "**Standard BE assumes an Hb of 50 g/L**, to represent the whole ECF rather than blood alone.",
+        "Like other traditional models, it **estimates unmeasured substances** rather than measuring them."
+      ]}
+    ],
+    "followup": "Why does the pH electrode measure activity rather than concentration, and does that matter clinically?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man is in ICU after an emergency laparotomy and 5 litres of 0.9% saline. Bloods: Na⁺ 140, K⁺ 4.0, Cl⁻ 116, HCO₃⁻ 18 mmol/L, albumin 22 g/L, lactate normal.",
+    "questions": [
+      "Calculate the anion gap and interpret it.",
+      "Explain this picture using the Stewart approach.",
+      "How does his low albumin affect the acid–base picture?",
+      "What role does point-of-care testing play?"
+    ],
+    "answer": [
+      {"h": "1. Anion gap", "points": [
+        "**Anion gap = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻)** = (140 + 4) − (116 + 18) = **10 mmol/L**, within the normal 8–16 mmol/L.",
+        "In health the gap is **mostly albumin**, so with albumin of 22 g/L the gap must be **corrected for the low albumin**, otherwise a raised-gap acidosis can be missed.",
+        "A raised gap points to **lactate, ketoacids or toxins**.",
+        "The traditional bicarbonate model (**Henderson–Hasselbalch, pKa 6.1**, CO₂ solubility 0.03 mmol/L/mmHg) matters because HCO₃⁻ is the **dominant buffer at high concentration**."
+      ]},
+      {"h": "2. Stewart approach", "points": [
+        "pH is determined by three **independent variables: PCO₂, ATOT (weak acids) and SID**.",
+        "**SID ≈ Na⁺ + K⁺ − Cl⁻**, normally about 40 mEq/L; here it is 140 + 4 − 116 = **28**, which is low.",
+        "**Low SID causes acidosis**, high SID alkalosis.",
+        "**0.9% saline has a SID of 0**, so large volumes cause a **hyperchloraemic acidosis**; HCO₃⁻ is a **follower, not a leader**."
+      ]},
+      {"h": "3. Albumin", "points": [
+        "Albumin is a weak acid, so **low albumin causes a metabolic alkalosis**.",
+        "**Albumin BE = 0.25 × (42 − albumin g/L)** = 0.25 × 20 = **+5**.",
+        "**Hypoalbuminaemia can therefore mask a metabolic acidosis**, making things look less abnormal than they are.",
+        "The complex Stewart maths is **now solved by apps**."
+      ]},
+      {"h": "4. Point-of-care testing", "points": [
+        "Bedside measurement of **lactate and β-hydroxybutyrate** is now possible, as are salicylate, paracetamol, ethanol and other drugs.",
+        "These use **enzymatic electrochemical biosensors**.",
+        "**Lactate guides sepsis resuscitation.**",
+        "Measuring former unknowns directly **eases the classical vs Stewart debate**."
+      ]}
+    ],
+    "followup": "What is a Davenport diagram and what does it plot?"
+  }
+]

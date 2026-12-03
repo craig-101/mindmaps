@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"In a randomised trial of a new analgesic for chronic back pain, 35% of patients in the placebo arm reported meaningful improvement. Let's discuss what that figure does and does not tell us.\"",
+    "questions": [
+      "Define placebo, placebo response, placebo effect and nocebo.",
+      "What else might explain improvement in a placebo arm?",
+      "What psychological mechanisms underlie the placebo effect?",
+      "What is known about the neurobiology of placebo and nocebo?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "A **placebo** is an inert treatment with no intended effect.",
+        "The **placebo response** is the improvement seen in the placebo arm.",
+        "The **placebo effect** is the difference between the placebo arm and a **no-treatment arm**, so it needs a no-treatment comparison to measure.",
+        "**Nocebo** is the negative counterpart. Beecher's 1955 ~35% placebo response figure has since had its methods questioned."
+      ]},
+      {"h": "2. Things mistaken for placebo", "points": [
+        "**Regression to the mean**: patients enrol when symptoms are at their worst.",
+        "The **natural history** of the condition.",
+        "**Co-treatments** and the **Hawthorne effect** of being studied.",
+        "**Patient response bias** and **clinician reporting bias**."
+      ]},
+      {"h": "3. Psychological mechanisms", "points": [
+        "**Conditioning**: unconscious Pavlovian pairing of a cue with a real treatment.",
+        "**Expectancy**: conscious, built from experience and social learning.",
+        "A **combined model** (Stewart-Williams and Podd), and **'contextual healing'** (Miller and Kaptchuk).",
+        "These may be unified in a psychobiological theory."
+      ]},
+      {"h": "4. Neurobiology", "points": [
+        "**Naloxone blocks opioid-conditioned placebo** analgesia, showing an endogenous opioid mechanism.",
+        "NSAID-conditioned placebo acts via **endocannabinoids (CB1)**.",
+        "**CCK opposes** placebo, and **proglumide enhances** it; dopamine, oxytocin and vasopressin, and the DLPFC, rACC, PAG and RVM are involved.",
+        "**Nocebo** involves CCK release, dopamine inhibition and **HPA activation** (raised ACTH and cortisol); diazepam blocks it, while proglumide blocks only the hyperalgesia."
+      ]}
+    ],
+    "followup": "Why is giving a deceptive placebo now considered unethical, and how can we still benefit from placebo mechanisms?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old anxious woman with chronic low back pain attends your pain clinic. She tends to catastrophise and has had poor experiences with previous medicines. You are planning medial branch blocks with a view to radiofrequency denervation, and to start a new analgesic.",
+    "questions": [
+      "Which individual factors influence placebo and nocebo responses, and how do they apply to her?",
+      "How does the context of treatment affect outcome?",
+      "How would you give her new medicine to maximise its effect?",
+      "How does placebo affect interventional procedures, and how would you plan her blocks?"
+    ],
+    "answer": [
+      {"h": "1. Individual factors", "points": [
+        "**Placebo** responses are associated with optimism, suggestibility, empathy and openness.",
+        "**Nocebo** is associated with **pessimism, anxiety and catastrophising** — all present in her.",
+        "**Higher anxiety and pain predict a smaller placebo response**.",
+        "Anticipatory anxiety can show as flinching before touch; consider these factors in usual care."
+      ]},
+      {"h": "2. Context", "points": [
+        "In IBS, sham acupuncture responses rose from **28% → 44% → 62%** as warmth and attention were added.",
+        "Patients told saline was an analgesic used **33% less buprenorphine**.",
+        "**Clinician expectations** change the placebo response.",
+        "A **positive consultation style** helps resolution."
+      ]},
+      {"h": "3. Giving drugs", "points": [
+        "**Open administration beats hidden** administration.",
+        "Give **positive but honest information**, which improves the effect.",
+        "**Past experiences shape use of medicines**, so explore her previous poor experiences.",
+        "Avoid nocebo language: **watch your words**."
+      ]},
+      {"h": "4. Procedures", "points": [
+        "Saline facet injection gives **>50% relief in 32%**.",
+        "Medial branch blocks have **false positive rates of 25–41%**.",
+        "So **repeat diagnostic blocks before radiofrequency** ablation.",
+        "Placebo is likely in **all needle interventions**; pain management programmes (CBT or ACT groups with peer support) add positive context too."
+      ]}
+    ],
+    "followup": "What is the neurobiological basis of the nocebo effect, and how might it explain her worsening pain with anxiety?"
+  }
+]

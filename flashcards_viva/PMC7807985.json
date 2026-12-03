@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man, BMI 31, with treated hypertension is listed for a robotic-assisted radical prostatectomy in steep Trendelenburg. Expected duration is 4 hours.",
+    "questions": [
+      "Why is CO₂ used for insufflation?",
+      "Describe the cardiovascular effects of the pneumoperitoneum.",
+      "What are the respiratory effects and how will you ventilate him?",
+      "What are the effects of his position?"
+    ],
+    "answer": [
+      {"h": "1. CO₂", "points": [
+        "CO₂ **does not support combustion**.",
+        "It is **highly blood soluble**, which **limits the size of any gas embolus**.",
+        "However, it is **absorbed from the large peritoneal surface**, and absorption **continues after deflation**."
+      ]},
+      {"h": "2. Cardiovascular: biphasic", "points": [
+        "At **IAP <10 mmHg**, venous return and cardiac output rise as blood is squeezed from the splanchnic bed.",
+        "At **10–20 mmHg**, CO falls and **SVR rises**; MAP is variable.",
+        "At **>20 mmHg**, **CO and MAP fall** markedly.",
+        "Relative contraindications therefore include severe RV or biventricular failure, right-to-left shunt and hypovolaemic shock."
+      ]},
+      {"h": "3. Respiratory", "points": [
+        "The diaphragm is splinted, causing **atelectasis, V/Q mismatch and higher airway pressures**.",
+        "The **PaCO₂–ETCO₂ gap** tracks atelectasis; hypercapnia develops unless minute ventilation is increased.",
+        "Use a **cuffed ETT** for robotic cases, **pressure-control ventilation with PEEP**, and **accept mild hypercapnia**.",
+        "**Avoid N₂O** because of PONV and bowel distension."
+      ]},
+      {"h": "4. Position", "points": [
+        "**Trendelenburg worsens lung mechanics but preserves CO**; reverse Trendelenburg spares the lungs but reduces venous return and MAP.",
+        "Head-down **raises ICP and IOP**, so raised ICP and retinal detachment are relative contraindications.",
+        "**Check ETT position after Trendelenburg** (it may migrate), and **leak-test before extubation** after a long head-down case because of airway oedema.",
+        "Pad the eyes, place and drain an NG tube, and **level legs periodically in lithotomy** to avoid compartment syndrome."
+      ]}
+    ],
+    "followup": "Why would you place all your lines before the robot is docked, and what is an undocking drill?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg, 60-year-old woman is having a laparoscopic anterior resection within an enhanced recovery programme. Mid-way through, her MAP falls to 58 mmHg; her stroke volume is unchanged after a fluid challenge. Urine output over the last hour is 25 ml.",
+    "questions": [
+      "What is your fluid strategy for this patient?",
+      "How will you manage her hypotension and the low urine output?",
+      "What are the splanchnic and renal effects of pneumoperitoneum?",
+      "What is your analgesic plan and why?"
+    ],
+    "answer": [
+      {"h": "1. Fluid strategy", "points": [
+        "Aim for a **near-zero fluid balance**: crystalloid **1–4 ml/kg/h plus losses**.",
+        "**Optimise stroke volume when she is level** at the end, as pneumoperitoneum and position distort readings.",
+        "**CVP is unreliable** with a pneumoperitoneum.",
+        "**DO₂I <400 ml/min/m²** predicts anastomotic leak, so oxygen delivery matters."
+      ]},
+      {"h": "2. Hypotension and oliguria", "points": [
+        "Her SV did not rise with fluid, so this is **non-hypovolaemic hypotension**, best treated with a **vasopressor**.",
+        "**Permissive oliguria of 0.3 ml/kg/h is acceptable**: for 70 kg that is 21 ml/h, so 25 ml/h is acceptable.",
+        "Reduced urine output is expected because of falls in renal blood flow plus ADH and RAAS activation."
+      ]},
+      {"h": "3. Splanchnic and renal", "points": [
+        "Increasing **IAP from 10 to 15 mmHg cuts gut and liver blood flow**, with a risk of **ischaemia–reperfusion** injury.",
+        "**Renal blood flow and function fall**, compounded by ADH and RAAS activation.",
+        "**Deep neuromuscular block may allow IAP of 8 rather than 15 mmHg**, though benefit over moderate block is unproven; rocuronium with sugammadex reversal suits this."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "**Multimodal and opioid sparing**.",
+        "**Epidurals slow mobilisation and lengthen stay**, so **spinal diamorphine 250 µg–1 mg** has largely replaced them.",
+        "Add **TAP blocks, paracetamol and NSAID**, ± IV lidocaine."
+      ]}
+    ],
+    "followup": "What complications related to access and gas insufflation should you be prepared for?"
+  }
+]

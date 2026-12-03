@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your ENT colleague wants to use a CO₂ laser in theatre today. Before we talk about the anaesthetic, tell me about the physics of lasers and why they are hazardous.'",
+    "questions": [
+      "What does LASER stand for and what are the properties of laser light?",
+      "Explain the principle of stimulated emission and how a laser is constructed.",
+      "Why is coherence so important to the power of a laser?",
+      "Give some examples of medical lasers and their wavelengths."
+    ],
+    "answer": [
+      {"h": "1. Definition and properties", "points": [
+        "**Light Amplification by Stimulated Emission of Radiation**.",
+        "Laser light is **monochromatic** (single wavelength), **coherent** (in phase) and **almost non-divergent**.",
+        "Photon energy is given by **E = hν**, so energy depends on frequency."
+      ]},
+      {"h": "2. Stimulated emission", "points": [
+        "The principle was described by **Einstein in 1917**.",
+        "An incoming photon triggers an excited atom to emit an **identical, in-phase photon**.",
+        "This requires a **population inversion**, with more atoms excited than in the ground state; in a ruby laser a **flash tube 'pumps'** the ions.",
+        "**Mirrors** at either end reflect photons back and forth, **amplifying the light along one axis**."
+      ]},
+      {"h": "3. Coherence", "points": [
+        "For incoherent light, intensity is proportional to **n** (number of photons); for coherent light it is proportional to **n²**.",
+        "This gives an **enormous power density**.",
+        "Because the beam barely diverges, **distance gives little safety**."
+      ]},
+      {"h": "4. Types", "points": [
+        "**Ruby** (Maiman 1960): chromium in Al₂O₃.",
+        "**Nd-YAG**: 1064 nm infrared and **fibre-deliverable**.",
+        "**He-Ne**: 633 nm red; **CO₂**: infrared; **argon**: green; semiconductor (GaAs) lasers are low power and liquid dye lasers are tunable.",
+        "Uses include central airway tumours, vocal cord lesions, prostate, endometriosis and skin, though the **evidence base is often sparse**."
+      ]}
+    ],
+    "followup": "Why does an infrared laser pose a particular risk to the eye that a visible laser does not?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man is listed for CO₂ laser excision of a vocal cord lesion. He is otherwise well. You are the anaesthetist and the theatre team is setting up.",
+    "questions": [
+      "How are lasers classified for safety?",
+      "What precautions protect staff and the patient's eyes?",
+      "How will you reduce the risk of an airway fire?",
+      "Describe the features of a laser-resistant tube and their drawbacks."
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**Class 1**: safe.",
+        "**Class 2**: visible light <1 mW, where the **blink reflex** is protective.",
+        "**Class 3b**: up to 0.5 W, where direct viewing is hazardous.",
+        "**Class 4**: >0.5 W, which can **ignite materials**; surgical lasers are high power."
+      ]},
+      {"h": "2. Eye and room safety", "points": [
+        "Visible lasers cause **retinal burns**; infrared lasers damage the **cornea and lens** and are **invisible**.",
+        "**Wavelength-specific goggles for everyone**; ordinary spectacles miss the periphery. The patient's eyes need **wet pads or goggles**.",
+        "Local rules (BS EN 60825) include a **laser protection supervisor**, locked doors, covered windows and a **non-water extinguisher**."
+      ]},
+      {"h": "3. Fire prevention", "points": [
+        "Keep **FiO₂ ≤25%** and use **air rather than N₂O**, since both oxygen and N₂O support combustion.",
+        "Use a **laser-resistant tube**, **matt-black instruments** to avoid reflection and **wet swabs on tissues**.",
+        "**Jet ventilation** avoids a tube altogether.",
+        "**Airway fires occur despite laser tubes**, so vigilance is still required."
+      ]},
+      {"h": "4. Laser tubes", "points": [
+        "Examples are **metal-wrapped silicone** tubes (Bivona, Laser-Flex).",
+        "Fill the cuff with **saline/methylene blue**, so a puncture both quenches heat and is visible.",
+        "Some have a **double cuff or foam cuff**.",
+        "Drawback: a **narrow lumen** produces **high airway pressures**."
+      ]}
+    ],
+    "followup": "During the case you see a flame in the airway. What do you do?"
+  }
+]

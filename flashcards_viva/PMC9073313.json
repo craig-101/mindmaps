@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with lung cancer has a tumour causing 70% obstruction of the lower trachea. He has stridor at rest, cannot lie flat and has an SpO₂ of 93% on air. He is listed for rigid bronchoscopy and airway stent insertion.",
+    "questions": [
+      "What features make this a high-risk case?",
+      "How would you plan and work him up?",
+      "When would you consider VV ECMO?",
+      "Describe your induction and maintenance."
+    ],
+    "answer": [
+      {"h": "1. Risk assessment", "points": [
+        "**>50% luminal obstruction is considered severe**; his is 70%.",
+        "**Inability to lie flat, rest stridor and hypoxia** mark a high-risk patient.",
+        "Predictors of complications include **ASA 4 and baseline SpO₂ <96%**, both relevant here.",
+        "Malignant central airway obstruction is the main indication; **20–30% of lung cancers obstruct the central airways**."
+      ]},
+      {"h": "2. MDT planning and workup", "points": [
+        "Plan with the **operator, anaesthetist, radiologist ± palliative care/ICU**: stent, site, technique, **rescue plan and ceiling of care**.",
+        "**MDCT with 3D reconstruction** is the optimal imaging.",
+        "FBC, biochemistry, ECG, CXR, **PFTs to distinguish fixed from dynamic obstruction**, TTE if cardiac risk.",
+        "Treat infection and bronchospasm where possible; **no unmonitored sedative premedication**."
+      ]},
+      {"h": "3. VV ECMO", "points": [
+        "Used for **extreme tracheal obstruction**.",
+        "It **can be started awake, before induction**.",
+        "**Elective use is better than rescue.**",
+        "Risks are cannulation injury, bleeding and thrombosis."
+      ]},
+      {"h": "4. Induction and maintenance", "points": [
+        "**Induce in theatre with the rigid bronchoscope open and the operator scrubbed**; arterial line, reliable IV and BIS with TIVA.",
+        "**GA reduces tracheal tone and airway calibre, and NMBDs worsen this**, so **keep spontaneous ventilation until the airway has been seen**.",
+        "For rigid bronchoscopy, **TIVA with propofol and remifentanil** is preferred; volatile via a rigid scope leaks, gives no ETAGs and pollutes.",
+        "**Avoid or minimise long-acting opioids.**"
+      ]}
+    ],
+    "followup": "How would you manage the case differently if a flexible bronchoscopic approach were planned?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During rigid bronchoscopy for insertion of a tracheal stent in a 58-year-old woman, you are using jet ventilation. Twenty minutes later her SpO₂ falls to 84% and airway pressures rise. Later, in recovery, she is drowsy and slow to wake.",
+    "questions": [
+      "Describe how you set up jet ventilation.",
+      "What are the causes of her intraoperative desaturation, and how do you respond?",
+      "Why is she drowsy in recovery and what must you do?",
+      "What stent types exist and what late complications occur?"
+    ],
+    "answer": [
+      {"h": "1. Jet ventilation", "points": [
+        "Driving pressure is **0.3–3 bar**; **air entrainment lowers the FiO₂**.",
+        "Low-frequency manual jetting is **8–30/min**; HFJV is **120–600/min**.",
+        "A starting point is **FiO₂ 1.0, 100 cpm, I-time 50%, 1.5 bar**.",
+        "Set **pause and peak pressure alarms at 25 mbar** to reduce barotrauma."
+      ]},
+      {"h": "2. Desaturation", "points": [
+        "Consider **barotrauma, tension pneumothorax or pneumomediastinum**, gas embolism, and airway obstruction from **stent dislodgement or bleeding**.",
+        "Response to hypoxaemia: **pause, intubate and get a CXR**.",
+        "Airway or dental trauma may also occur."
+      ]},
+      {"h": "3. Drowsy in recovery", "points": [
+        "Obstruction after stenting **looks like residual anaesthesia, with hypercarbia**.",
+        "**A drowsy patient after stenting is obstructed until proven otherwise.**",
+        "**Immediate rigid bronchoscopy is mandatory.**"
+      ]},
+      {"h": "4. Stents and late problems", "points": [
+        "**Silicone stents** are removable but need rigid bronchoscopy and migrate.",
+        "**Metallic (nitinol self-expanding) stents** can be inserted flexibly but **embed**, making removal hard, with granulation and perforation; **removing an old metallic stent risks major bleeding**.",
+        "Hybrid, Y-stents for the carina and custom-made stents exist.",
+        "Late problems are **migration, granuloma, plugging, erosion and fistula**."
+      ]}
+    ],
+    "followup": "What benign conditions may require airway stenting?"
+  }
+]

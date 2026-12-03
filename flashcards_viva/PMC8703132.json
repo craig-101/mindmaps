@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman is seen in the obstetric anaesthesia clinic at 32 weeks in her second pregnancy. She had an emergency caesarean section under general anaesthesia 2 years ago and still has burning pain and numbness near her Pfannenstiel scar. She also has long-standing back pain, migraine and is being treated for anxiety. An elective repeat caesarean section is planned.",
+    "questions": [
+      "How is persistent postsurgical pain defined, and why is the incidence after childbirth so variable?",
+      "What is the likely mechanism of her scar pain?",
+      "What risk factors for persistent pain after childbirth does she have?",
+      "What impact can persistent pain after childbirth have on mothers?"
+    ],
+    "answer": [
+      {"h": "1. Definition and incidence", "points": [
+        "The **IASP definition of chronic postsurgical pain** is pain lasting >3 months, localised to the surgical area, with other causes excluded.",
+        "Studies use **different durations (2 to >6 months)**, often do not separate pre-existing from new pain, and vary in whether neuropathic pain is included, so there is **no consensus definition**.",
+        "As a result the reported overall incidence ranges from **0.3–55%**.",
+        "Caesarean scar pain is reported in 6.9–30.7% at 3 months and 1.9–19% at 6 months; after vaginal delivery 4.4–55.7% at 3 months and 2–6.4% at 6 months."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "Persistent pain arises from a mix of **nociceptive, inflammatory and neuropathic inputs**, leading to **peripheral and then central sensitisation**.",
+        "Her burning and numbness near a Pfannenstiel incision suggest **ilioinguinal or iliohypogastric nerve entrapment**.",
+        "At 3 months, pain with neuropathic features (21.4%) is more common than surgical site pain (6.6%), so it is worth asking specifically about these features.",
+        "Overall the pathophysiology remains uncertain; oxytocin may be protective, but this is based on animal data only."
+      ]},
+      {"h": "3. Her risk factors", "points": [
+        "**Pre-existing pain** such as back pain and migraine is strongly associated (63% vs 19%).",
+        "**Psychological factors**: depression, anxiety, stress and catastrophising.",
+        "Surgical factors: a **repeat Pfannenstiel incision** is a risk; parietal peritoneum closure is also associated.",
+        "General anaesthesia and emergency caesarean section have been linked, but the evidence is **inconsistent**.",
+        "Other factors to ask about: social deprivation, lack of insurance and genetics (OPRM1 A118G increases opioid requirement)."
+      ]},
+      {"h": "4. Impact", "points": [
+        "Women report pain when **carrying objects (78–88%)**, climbing stairs and rising, which matters when caring for a baby.",
+        "It affects walking, sleep and mood, and these effects are **worse after caesarean section**.",
+        "It is **associated with postpartum depression**.",
+        "It is under-reported because of cultural barriers and recall bias, so it should be actively asked about."
+      ]}
+    ],
+    "followup": "What is the evidence linking severe acute postpartum pain to persistent pain, and does it prove causation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 29-year-old primigravida for an elective caesarean section. She is anxious about pain afterwards because her mother developed chronic pain after surgery. She asks what you will do to reduce her risk of long-term pain.",
+    "questions": [
+      "What anaesthetic and analgesic plan would you offer?",
+      "Which adjuncts have been studied for preventing persistent pain, and what did they show?",
+      "What is the relationship between acute pain and persistent pain after childbirth?",
+      "How would you follow her up?"
+    ],
+    "answer": [
+      {"h": "1. Analgesic plan", "points": [
+        "**Neuraxial anaesthesia is the technique of choice** for caesarean section.",
+        "Give neuraxial morphine: **intrathecal 50–100 µg or epidural 2–4 mg**.",
+        "Prescribe **regular, not as-needed, paracetamol and NSAID**, so that baseline analgesia is maintained.",
+        "Oral opioids as needed; reserve IV opioids for severe pain.",
+        "Good postpartum analgesia is a priority, although it has **not been proven to prevent persistent pain**."
+      ]},
+      {"h": "2. Adjuncts", "points": [
+        "**Gabapentin**: inconsistent results and no reduction in persistent pain after childbirth.",
+        "**Ketamine** reduces morphine use but does not reduce persistent pain.",
+        "**Intrathecal clonidine** reduces hyperalgesia at 48 h, but not persistent pain at 6 months.",
+        "So there is currently **no proven preventive strategy**, and I would be honest with her about this."
+      ]},
+      {"h": "3. Acute pain link", "points": [
+        "**Severe acute pain** is associated with a **2.5-fold risk** of persistent pain at 8 weeks.",
+        "After caesarean section the odds ratio is **1.3 per point** of acute pain score.",
+        "However, **causality is unproven**: the association does not show that treating acute pain prevents chronic pain.",
+        "Perineal trauma increases acute pain but is not associated with persistent pain."
+      ]},
+      {"h": "4. Follow-up", "points": [
+        "**Follow up women with severe early postpartum pain**, as they are at higher risk.",
+        "Ask about **neuropathic features** such as burning or numbness near the scar.",
+        "Screen for mood problems, given the association with postpartum depression.",
+        "Ideally, pre-existing pain and mood are identified at antenatal assessment so at-risk women are flagged early."
+      ]}
+    ],
+    "followup": "Why might a single-gene variant such as OPRM1 A118G be relevant to her postoperative analgesia?"
+  }
+]

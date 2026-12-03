@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man with acromegaly is listed for transsphenoidal resection of a 15-mm pituitary macroadenoma. He snores heavily, his wife reports apnoeas, and he has recently become hoarse. He is hypertensive and has type 2 diabetes.",
+    "questions": [
+      "What are the anaesthetic implications of acromegaly?",
+      "What preoperative assessment does he need?",
+      "How will you manage his airway?",
+      "Describe your set-up and intraoperative conduct."
+    ],
+    "answer": [
+      {"h": "1. Acromegaly", "points": [
+        "**Macroglossia, prognathism and laryngeal hypertrophy** make the **difficult airway risk 4–5× higher**.",
+        "**OSA in up to 80%**; goitre in 25%.",
+        "Cardiovascular: **hypertension, LVH, cardiomyopathy and arrhythmias**, plus diabetes.",
+        "His tumour is a **macroadenoma** (>10 mm) and may cause mass effect such as **bitemporal hemianopia**."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "**MDT**: endocrine, ophthalmology, ENT and neurosurgery.",
+        "**Hormone profile, electrolytes, glucose and visual fields**; MRI ± CT for navigation.",
+        "**Echo and cardiology review**.",
+        "**Hoarseness → flexible nasendoscopy**; discuss awake intubation in advance and clarify steroid doses."
+      ]},
+      {"h": "3. Airway", "points": [
+        "**Videolaryngoscopy first line**, with a SAD if mask ventilation fails.",
+        "**Awake bronchoscopic intubation if the larynx is involved**, which his hoarseness suggests.",
+        "**Oral reinforced tube** away from the surgical field, and a **throat pack** with retention checks.",
+        "SAD use is controversial because of **aspiration of blood**."
+      ]},
+      {"h": "4. Set-up and conduct", "points": [
+        "**Arterial line** (pre-induction if high risk), wide-bore IV; a CVC is rarely needed.",
+        "**20–30° head-up**; nasal preparation with **0.5% phenylephrine + 5% lidocaine**, and TXA.",
+        "**TIVA** with depth monitoring is preferred: less bleeding and a better view.",
+        "Smooth haemodynamics, **Valsalva on request**, simple analgesia ± short-acting opioid, **avoid NSAIDs**, and **strong PONV prophylaxis** because retching raises ICP."
+      ]}
+    ],
+    "followup": "How would you plan his extubation and where should he be nursed afterwards?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with Cushing's disease has had transsphenoidal surgery. In recovery she is awake and extubated. Over the next 12 hours on the ward she passes large volumes of dilute urine, and the next morning she complains of a salty taste and clear fluid dripping from her nose.",
+    "questions": [
+      "What are the anaesthetic concerns in Cushing's disease?",
+      "How would you manage her steroid cover?",
+      "What is the likely cause of her polyuria and how would you manage it?",
+      "What is the significance of the nasal fluid, and what advice should she receive?"
+    ],
+    "answer": [
+      {"h": "1. Cushing's disease", "points": [
+        "**Obesity, reflux, hypertension and diabetes**.",
+        "**Proximal myopathy**.",
+        "She is **prothrombotic**, so needs VTE prophylaxis.",
+        "Consider **preoperative cortisol-lowering therapy**."
+      ]},
+      {"h": "2. Steroids", "points": [
+        "An example regimen: **hydrocortisone 100 mg at induction**.",
+        "Then **15 mg in the morning and 5 mg in the evening on day 1**, with a **cortisol level on day 2**.",
+        "**Follow the local endocrine protocol**.",
+        "A **single prophylactic antibiotic dose** is enough."
+      ]},
+      {"h": "3. Polyuria", "points": [
+        "The posterior pituitary stores **ADH**, so **polyuria in the first 24 h suggests diabetes insipidus**.",
+        "Manage with **strict fluid balance and osmolality**, and **desmopressin**.",
+        "A **urinary catheter** is placed when DI is expected."
+      ]},
+      {"h": "4. CSF leak", "points": [
+        "Clear nasal fluid suggests a **CSF leak**, which complicates **2–12%**; intraoperatively it is repaired with a **fat or fascia graft** (prep thigh or abdomen).",
+        "**Avoid CPAP and vigorous mask ventilation** because of the risk of **pneumocephalus**; post-op hypoxia is treated with high-flow humidified O₂ instead.",
+        "She must avoid **straining or nose-blowing for 6 weeks**.",
+        "**New visual loss** after surgery suggests a **sella haematoma** and needs a return to theatre."
+      ]}
+    ],
+    "followup": "The surgeon reports sudden torrential arterial bleeding from the field. What has happened and what do you do?"
+  }
+]

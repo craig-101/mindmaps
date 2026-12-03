@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman presents with a perforated sigmoid diverticulum and faecal peritonitis on CT. She is confused, HR 118 beats/min, BP 85/50 mmHg, lactate 4.8 mmol/l, creatinine 190 µmol/l. Her NELA predicted 30-day mortality is 22%.",
+    "questions": [
+      "How would you resuscitate her before surgery?",
+      "How urgently should she go to theatre, and who should be present?",
+      "Describe your induction.",
+      "What does her NELA score mean for her postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Resuscitation", "points": [
+        "Give **antibiotics within 1 h** and **fluids up to 30 ml/kg**, targeting **MAP >65 mmHg**.",
+        "Sepsis causes **vasoplegia, glycocalyx damage and LV dysfunction**, so fluids alone may not restore her pressure; **start vasopressors early rather than over-filling**, with **noradrenaline first-line** for vasoplegia.",
+        "Use **balanced crystalloid and avoid starches**; she already has AKI.",
+        "**Resuscitation must not delay surgery**."
+      ]},
+      {"h": "2. Timing and seniority", "points": [
+        "Definitive surgery should occur **within 6 h of the decision**, and the most life-threatening cases **within 2 h**; she is septic and shocked.",
+        "Arrival in theatre should be **matched to urgency**.",
+        "With a risk **>5%**, NELA standards require a **consultant surgeon and consultant anaesthetist**.",
+        "She is **≥70 yr**, so she should have an **older-person (geriatrician) review**."
+      ]},
+      {"h": "3. Induction", "points": [
+        "Site an **arterial line before induction**; she will need a **CVC** for vasopressors, and a urinary catheter.",
+        "**Aspirate the NG tube before induction**: aspiration occurs in about **1 in 900 emergency cases**.",
+        "Use an **opioid to reduce the induction agent dose**, or **ketamine 1–2 mg/kg**, with a **vasopressor ready**.",
+        "**Rocuronium 1.2 mg/kg**, with sugammadex available."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "A risk **>10%** means she should go to **critical care**; the ELC bundle recommends ICU for all.",
+        "Extubate **awake after NG aspiration**, if appropriate.",
+        "Attend to **glucose, nutrition and VTE prophylaxis**.",
+        "The **ELC bundle cut mortality to 8.1%**, and NELA mortality fell to **9.5% by the 4th report**."
+      ]}
+    ],
+    "followup": "When might a patient with adhesive small-bowel obstruction be managed without surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man, 80 kg, is undergoing laparotomy for small-bowel obstruction. He is septic but stable on low-dose noradrenaline, with a mild metabolic acidosis. The surgeon plans a primary anastomosis.",
+    "questions": [
+      "How would you manage his fluids intraoperatively?",
+      "What ventilation strategy would you use?",
+      "What are your options for postoperative analgesia?",
+      "Which opioid-sparing adjuncts would you consider?"
+    ],
+    "answer": [
+      {"h": "1. Fluids", "points": [
+        "**Goal-directed fluid therapy** reduces complications and length of stay.",
+        "**Too much fluid** causes **oedema and anastomotic leak**, which matters with his planned anastomosis.",
+        "Use **balanced crystalloid**, avoid starches, and support vasoplegia with **noradrenaline** rather than more fluid."
+      ]},
+      {"h": "2. Ventilation", "points": [
+        "Tidal volume **6–8 ml/kg**: for an 80 kg man, about **480–640 ml**.",
+        "Keep **plateau pressure ≤30 cmH₂O**.",
+        "**Avoid permissive hypercapnia** because he is acidotic."
+      ]},
+      {"h": "3. Analgesia", "points": [
+        "The target is **somatic incisional pain**.",
+        "**Epidural analgesia is superior** but is **hazardous in sepsis**.",
+        "**TAP blocks or rectus sheath catheters** are alternatives.",
+        "**IV lidocaine 1–2 mg/kg**, then **0.5–3 mg/kg/h**.",
+        "**PCA oxycodone or morphine** with paracetamol."
+      ]},
+      {"h": "4. Opioid-sparing adjuncts", "points": [
+        "**Ketamine** is associated with **less chronic pain**.",
+        "**Magnesium** reduces opioid requirement but **prolongs block**.",
+        "**Paracetamol** is a routine component.",
+        "**NSAIDs are often contraindicated** because of **AKI**."
+      ]}
+    ],
+    "followup": "What are the main indications for emergency laparotomy and their relative frequency?"
+  }
+]

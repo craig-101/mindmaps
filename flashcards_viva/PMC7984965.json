@@ -1,0 +1,110 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the doctor on a pre-hospital team arriving at a shopping centre. Three people are lying on the ground near a café; others nearby have sore eyes, are sweating and vomiting, and there is an unusual smell. No cause is obvious.",
+    "questions": [
+      "What do you think is happening, and what tool guides your response?",
+      "What are your immediate actions for your own and the public's safety?",
+      "How and to whom would you report?",
+      "Describe the zones at the scene and who works in each."
+    ],
+    "answer": [
+      {"h": "1. Recognition", "points": [
+        "This may be a **chemical incident**, defined by the WHO as an uncontrolled release of a toxic substance. It may be accidental (industry, transport) or deliberate (CBRN).",
+        "Clues are **several dead or distressed people (or animals)**, unexplained irritation, sweating, seizures or vomiting, and an odd smell, vapour, mist or oily droplets.",
+        "Incidents may not be obvious at first, and may only become clear through **toxidrome recognition**.",
+        "**STEP 1-2-3 Plus**: one casualty – approach normally; two – be cautious, consider CBRN and report; **three or more with no obvious cause – use the CBRN flow chart**."
+      ]},
+      {"h": "2. Safety", "points": [
+        "Chemical incidents pose an **ongoing risk to responders**, so do not walk in.",
+        "**Withdraw**, and **evacuate upwind and uphill**, or shelter indoors.",
+        "Advise the public not to eat, drink, smoke or touch the face.",
+        "Only trained teams in PPE work in the contaminated area."
+      ]},
+      {"h": "3. Reporting", "points": [
+        "Send an early **METHANE / ETHANE** report.",
+        "Build **shared situational awareness** with the other services (JESIP).",
+        "**The police lead a CBRN response**.",
+        "**Contact the National Poisons Information Service (NPIS) early**; Public Health England advises on public health."
+      ]},
+      {"h": "4. Zones", "points": [
+        "**Hot zone**: the hazard is ongoing and PPE is needed. Only <C>AB interventions and evacuation happen here.",
+        "**Warm zone**: residual hazard, where decontamination takes place.",
+        "Casualties cross a **clean/dirty line** into the **cold zone**.",
+        "Only trained teams such as **HART and MERIT** work in the hot and warm zones."
+      ]}
+    ],
+    "followup": "Why might a single casualty from a chemical incident be missed, and what would make you reconsider?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Several casualties from a suspected deliberate chemical release reach the decontamination area. One has a heavily bleeding leg wound. Others are drowsy with pinpoint pupils, copious secretions and sweating. One patient has cyanosis despite oxygen, and blood taken looks chocolate-coloured.",
+    "questions": [
+      "What are the principles of initial decontamination?",
+      "In what order do you manage life threats, and how does decontamination fit in?",
+      "How will you identify the toxidromes here?",
+      "Which antidotes would you give?"
+    ],
+    "answer": [
+      {"h": "1. Remove, remove, remove", "points": [
+        "**Remove from the hazard**, then **remove clothing**: disrobe within 15 min.",
+        "**Disrobing removes up to 90% of contaminant**, so getting clothes off quickly does most of the decontamination.",
+        "**Dry decontamination (blot and rub) is the UK default**; use **wet** decontamination if a caustic or irritant is suspected, rinse–wipe–rinse with warm water, about 90 s per cycle.",
+        "Bag clothing as **evidence**."
+      ]},
+      {"h": "2. Treatment order", "points": [
+        "**<C> catastrophic haemorrhage first**: apply a tourniquet to the bleeding leg.",
+        "Then Airway, including clearing **secretions**, and give antidotes by auto-injector, IO or IV.",
+        "Then Breathing and Circulation, followed by decontamination and Disability.",
+        "**Treat life threats during, not after, decontamination**; in the hot zone, only <C>AB and evacuation."
+      ]},
+      {"h": "3. CRESS", "points": [
+        "Assess **Conscious level, Respiration, Eyes, Secretions and Skin**.",
+        "**Pinpoint pupils, secretions and sweating** point to a **nerve agent**.",
+        "**Chocolate-coloured blood with cyanosis despite oxygen** points to **methaemoglobinaemia**.",
+        "Sudden collapse with a **raised lactate** suggests cyanide."
+      ]},
+      {"h": "4. Antidotes", "points": [
+        "Nerve agent: **atropine, an oxime and a benzodiazepine**.",
+        "Methaemoglobinaemia: **methylene blue**.",
+        "Opioids (fentanyls): naloxone. Hydrofluoric acid: calcium. Lewisite: chelators.",
+        "Contact NPIS early for advice."
+      ]}
+    ],
+    "followup": "Why does dry decontamination remain the UK default, and when would you switch to wet?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A tanker lorry has overturned on a motorway and is leaking. Before anyone approaches, how would you find out what the chemical is, and what is the background to chemical incidents in the UK?'",
+    "questions": [
+      "What sources of hazard information would you use at the scene?",
+      "Give examples of UK and international chemical incidents.",
+      "Why are caustic assaults relevant to the hospital team?",
+      "Who provides expert advice?"
+    ],
+    "answer": [
+      {"h": "1. Hazard information", "points": [
+        "The **UK hazard sign** on the vehicle shows an **action code, UN number and an emergency phone line**.",
+        "A **transport emergency card** is kept in the vehicle cab.",
+        "**CLP hazard pictograms** and **safety data sheets** describe the substance's hazards.",
+        "This lets responders choose PPE and the type of decontamination before approaching."
+      ]},
+      {"h": "2. Examples", "points": [
+        "Chemical incidents may be **accidental** (industry, transport) or **deliberate** (CBRN).",
+        "**Sarin** was used in Syria.",
+        "The **Salisbury nerve agent** incident occurred in 2018."
+      ]},
+      {"h": "3. Caustic assaults", "points": [
+        "There were **501 caustic assaults in the UK in 2018**, often to the face.",
+        "For a caustic or irritant, **wet decontamination** is used rather than the dry default.",
+        "Facial involvement raises the possibility of airway problems, so airway is assessed early in the <C>ABC sequence."
+      ]},
+      {"h": "4. Advice", "points": [
+        "**National Poisons Information Service (NPIS)**: contact early.",
+        "**Public Health England** advises on public health.",
+        "The police lead any CBRN response, and the services share situational awareness under JESIP."
+      ]}
+    ],
+    "followup": "Which casualties would you prioritise in the hot zone, and what would you limit yourself to there?"
+  }
+]

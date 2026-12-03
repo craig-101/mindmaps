@@ -1,0 +1,85 @@
+[
+ {
+  "q": "Why might a Bayesian approach be preferred to null hypothesis significance testing when analysing a clinical trial?",
+  "a": [
+   "It answers direct clinical questions such as 'what is the probability mortality falls by at least 5%?'",
+   "NHST results are often misinterpreted",
+   "Modern computing power makes Bayesian analysis straightforward",
+   "Clinical reasoning, such as updating a diagnosis, is itself Bayesian"
+  ],
+  "topic": "Why Bayesian?"
+ },
+ {
+  "q": "State Bayes' theorem as applied to inference about a parameter, and explain how evidence accumulates across studies.",
+  "a": "Posterior is proportional to likelihood × prior: p(θ|x) = p(x|θ) × p(θ) / p(x). The posterior from one study becomes the prior for the next, so consistent data progressively narrow uncertainty.",
+  "topic": "Bayes' theorem"
+ },
+ {
+  "q": "Compare the Bayesian and frequentist views of a treatment-effect parameter.",
+  "a": [
+   "Bayesian: the parameter is uncertain and represented as a probability distribution",
+   "Frequentist: the parameter is fixed but unknown",
+   "Bayesian priors are explicit, whereas NHST subjectivity (choice of hypotheses, α, sample size) is hidden",
+   "There is no concept of 'statistical significance' in Bayesian analysis"
+  ],
+  "topic": "Bayesian vs frequentist"
+ },
+ {
+  "q": "What computational methods are used to perform Bayesian analyses?",
+  "a": [
+   "Conjugate models, for example beta-binomial for a proportion",
+   "Conjugate models plus simulation for differences between groups",
+   "Markov chain Monte Carlo for complex models",
+   "Free point-and-click software such as JASP"
+  ],
+  "topic": "Computational machinery"
+ },
+ {
+  "q": "How are priors described, and why should a range of priors be used?",
+  "a": "Priors are described by location (neutral versus enthusiastic/optimistic) and strength or spread (informative, weakly informative, flat). Strong priors can overwhelm the data, so a range of priors is used to test sensitivity.",
+  "topic": "The prior"
+ },
+ {
+  "q": "Define the likelihood in Bayesian analysis and explain how study size affects it.",
+  "a": "The likelihood is the probability of the observed data across values of θ and is not itself a probability distribution; a larger study gives a narrower likelihood and therefore more influence on the posterior.",
+  "topic": "Likelihood and posterior"
+ },
+ {
+  "q": "Where does the posterior distribution lie in relation to the prior and the likelihood?",
+  "a": "Between the two and narrower than either; a triple plot displays prior, likelihood and posterior together.",
+  "topic": "Likelihood and posterior"
+ },
+ {
+  "q": "What is a 95% credible interval, and how does it differ from a confidence interval?",
+  "a": "It is an interval within which the parameter lies with 95% probability (usually the highest-density interval), a direct probability statement unlike a confidence interval; 95% is only convention.",
+  "topic": "Interpreting the posterior"
+ },
+ {
+  "q": "What is a region of practical equivalence (ROPE), and what significance does zero within a credible interval carry?",
+  "a": "A ROPE is the range of parameter values regarded as equivalent to 'no effect'; zero lying inside the credible interval has no special meaning in Bayesian analysis.",
+  "topic": "Interpreting the posterior"
+ },
+ {
+  "q": "Describe how Bayesian reanalysis changed the interpretation of the OPTIMISE trial.",
+  "a": [
+   "Frequentist result: relative risk 0.84 (0.71-1.01), p = 0.07, called 'not significant'",
+   "With a neutral prior: 95% probability of benefit and a 55% chance of at least 5% benefit",
+   "With an optimistic prior: 99% probability of benefit and an 82% chance of at least 5% benefit"
+  ],
+  "topic": "OPTIMISE reanalysis"
+ },
+ {
+  "q": "What advantages does Bayesian analysis offer in trial design and interim analysis?",
+  "a": [
+   "The same analysis serves superiority, equivalence or non-inferiority questions",
+   "There is no type II error and interim looks do not inflate error rates",
+   "Simple stopping rules can be based on posterior probabilities"
+  ],
+  "topic": "Trial design and reporting"
+ },
+ {
+  "q": "How should a Bayesian analysis be reported?",
+  "a": "Following guidance such as BayesWatch, BARG or ROBUST, stating the priors used, the model and the code.",
+  "topic": "Trial design and reporting"
+ }
+]

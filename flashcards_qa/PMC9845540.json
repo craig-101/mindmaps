@@ -1,0 +1,75 @@
+[
+ {
+  "q": "Define electrical charge and current, and state the direction of conventional current.",
+  "a": "Charge is measured in coulombs, where 1 C is 6.24 × 10¹⁸ electrons, and current in amperes, where 1 A is 1 C/s. Conventional current flows from positive to negative while electrons flow in the opposite direction. A current produces heating, light and magnetism.",
+  "topic": "Charge & current"
+ },
+ {
+  "q": "Define voltage.",
+  "a": "Potential energy per unit charge (V = J/C) - the work needed to move unit charge from one point to another, analogous to a water pressure difference driving a turbine.",
+  "topic": "Voltage"
+ },
+ {
+  "q": "How is electrical power calculated, and why are power grids run at high voltage?",
+  "a": "P = V × I in watts (J/s). Transmission loss is I²R, so transmitting at high voltage and low current minimises losses.",
+  "topic": "Power"
+ },
+ {
+  "q": "State the basic principles of magnetism relevant to electrical equipment.",
+  "a": [
+   "Opposite poles attract and like poles repel",
+   "A current in a wire creates a magnetic field",
+   "Moving a wire in a magnetic field induces a current (the dynamo effect)",
+   "Coils and iron cores intensify the field"
+  ],
+  "topic": "Magnetism"
+ },
+ {
+  "q": "Contrast alternating and direct current.",
+  "a": "Direct current flows constantly in one direction (batteries), while alternating current oscillates around zero (mains); capacitors and inductors behave differently in each.",
+  "topic": "AC vs DC"
+ },
+ {
+  "q": "State Ohm's law and how resistances combine in series and in parallel.",
+  "a": [
+   "V = IR - for example 9 V across 1 MΩ gives 9 µA",
+   "In series, resistances add and the current is the same through each",
+   "In parallel, 1/R = Σ 1/Rₙ, and the total is always less than the smallest resistor"
+  ],
+  "topic": "Ohm's law"
+ },
+ {
+  "q": "Describe the properties of a resistor.",
+  "a": "A passive two-terminal component that reduces current and behaves identically in AC and DC; series pairs form voltage dividers, as used in bridge circuits.",
+  "topic": "Resistors"
+ },
+ {
+  "q": "Describe the structure and behaviour of a capacitor in DC and AC circuits.",
+  "a": "Two plates separated by an insulator. In DC it charges exponentially with time constant RC; in AC the current leads the voltage by 90° and reactance Xc = 1/(2πfC), which falls as frequency rises.",
+  "topic": "Capacitors"
+ },
+ {
+  "q": "Describe the structure and behaviour of an inductor.",
+  "a": "A coil around a magnetic core that opposes change in current by generating a back EMF, with time constant L/R. In AC the voltage leads the current by 90° and reactance XL = 2πfL.",
+  "topic": "Inductors"
+ },
+ {
+  "q": "How does a transformer work, and why is it important for patient safety?",
+  "a": "Two coils on an iron core with no direct electrical connection, so it blocks DC and isolates patient circuits. Vs/Vp = Ns/Np and NpIp = NsIs, so stepping voltage down steps current up.",
+  "topic": "Transformers"
+ },
+ {
+  "q": "Describe the UK mains supply and why its frequency is hazardous.",
+  "a": "230 V RMS (325 V peak) at 50 Hz (60 Hz in the USA), which lies in the frequency range most dangerous to humans. RMS is the equivalent DC value producing the same heating effect.",
+  "topic": "Mains supply"
+ },
+ {
+  "q": "How is electricity transmitted and distributed to a hospital socket?",
+  "a": [
+   "Transmission above 11 kV on tall pylons",
+   "At the substation the neutral is bonded to earth at the star point",
+   "Live, neutral and a separate earth conductor run to the socket"
+  ],
+  "topic": "Mains supply"
+ }
+]

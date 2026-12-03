@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A central venous catheter guidewire was retained in a patient in your ICU. You have been asked to help investigate. How would you approach it?'",
+    "questions": [
+      "What are the limitations of a traditional root cause analysis?",
+      "Describe the SEIPS model and apply it to this incident.",
+      "How would you decide which actions to recommend?",
+      "What is the national context for incident investigation in England?"
+    ],
+    "answer": [
+      {"h": "1. Limits of RCA", "points": [
+        "RCA **assumes a linear chain of events** and studies components **in isolation**.",
+        "A review of **302 RCAs** found the **same events recurring repeatedly**.",
+        "It mostly proposes **training and policy fixes**, which are weak.",
+        "Healthcare is a **complex system**: work can't be fully specified in advance, boundaries are poorly defined, staff change (rotational, temporary) and control is dispersed."
+      ]},
+      {"h": "2. SEIPS", "points": [
+        "SEIPS puts the **person at the centre**; design should support people.",
+        "The work system (**tasks, tools/technology, organisation, environment**) shapes processes, which shape **patient, staff and organisational outcomes**, with feedback.",
+        "Here: **person** (experience, workload, time of day); **tools** (CVC pack, ultrasound, bed); **environment** (bed-space layout, distractions); **organisation** (supervision, staffing, protocols).",
+        "Use SEIPS to **scope the terms of reference** of the investigation."
+      ]},
+      {"h": "3. Choosing actions", "points": [
+        "**Least effective**: education, retraining, rules and policies.",
+        "**Middle**: simplification, standardisation, checklists.",
+        "**Most effective**: **automation and forcing functions** (e.g. NRFit connectors).",
+        "**Culture change** is the most lasting but hardest; aim higher than 'retrain staff'."
+      ]},
+      {"h": "4. National context", "points": [
+        "**HSIB** became operational in England in **April 2017**: independent, learning-focused and **no blame**.",
+        "**PSIRF (March 2020)** moves away from RCA towards systems-based analysis that identifies **strengths as well as problems**.",
+        "A **national patient safety syllabus** was published in 2020."
+      ]}
+    ],
+    "followup": "Does a systems approach mean blaming the system instead of the individual?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A wrong-site nerve block happened in your theatre suite despite the Stop Before You Block policy. Your department wants to understand why. Tell me about Safety-I and Safety-II thinking.'",
+    "questions": [
+      "Compare Safety-I and Safety-II.",
+      "What is the difference between work-as-imagined and work-as-done, and how does it apply here?",
+      "What are workarounds and trade-offs, and why do they occur?",
+      "What is FRAM and how does it differ from finding a single cause?"
+    ],
+    "answer": [
+      {"h": "1. Safety-I vs Safety-II", "points": [
+        "**Safety-I** is reactive: safety is the **absence of incidents**, which are caused by deviation from prescribed work and remedied by **compliance and training**.",
+        "It assumes events are **predictable and decomposable**.",
+        "**Safety-II** (resilience): safety is the **ability to succeed under varying conditions**; **performance variability is a strength** and humans are a resource for flexibility.",
+        "Learn from **what normally goes right**: study successful days too."
+      ]},
+      {"h": "2. WAI vs WAD", "points": [
+        "**Work-as-imagined** assumes ideal conditions and is formalised as **work-as-prescribed**.",
+        "**Work-as-done** includes the real **adjustments and workarounds**.",
+        "Stop Before You Block **assumes an engaged assistant**, which may not be the reality.",
+        "**Observe the shop floor** and ask how work is actually done before recommending."
+      ]},
+      {"h": "3. Workarounds", "points": [
+        "Workarounds are **deviations from prescribed process to meet demand**.",
+        "**Efficiency is traded for thoroughness**.",
+        "They may **compensate for poor design or equipment**.",
+        "A system's **resilience depends on people's ability to adjust** to varying conditions."
+      ]},
+      {"h": "4. FRAM", "points": [
+        "FRAM models the system as **everyday functions**.",
+        "Each function has **six aspects** linking it to others.",
+        "Variability can be **human, technological or organisational**.",
+        "It describes **how variability combines**, not a single root cause."
+      ]}
+    ],
+    "followup": "Which action from your investigation would be most effective, and why is a forcing function better than retraining?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old frail man has had an open abdominal aortic aneurysm repair. On day 1 on the critical care unit his glucose is 13 mmol/l (not diabetic), urine output is 0.3 ml/kg/h despite a normal blood pressure, and he is 2 kg heavier than pre-operatively. His CRP is rising.",
+    "questions": [
+      "What is the surgical stress response, and why is it so marked after this operation?",
+      "Explain the sympathetic and hormonal changes that occur.",
+      "Explain his hyperglycaemia, oliguria and weight gain.",
+      "Describe the inflammatory–immune response and how you might monitor it."
+    ],
+    "answer": [
+      {"h": "1. Overview", "points": [
+        "The stress response has two parts: a **neuroendocrine–metabolic** response and an **inflammatory–immune** response.",
+        "It **scales with the magnitude and duration of surgery**, and is greatest with **open vascular surgery**, joint surgery and cardiac surgery with CPB.",
+        "Surgery causes **hypercatabolism** to mobilise energy.",
+        "The **elderly, frail and depressed** may have **HPA axis dysfunction**, which affects how they respond."
+      ]},
+      {"h": "2. Sympathetic and hormonal", "points": [
+        "Injury signals are relayed via the **paraventricular nucleus of the hypothalamus**; the **adrenal medulla releases adrenaline**.",
+        "This raises **HR, SVR and BP** and diverts blood from the gut and kidney; it also causes glycogenolysis, lipolysis and **hypercoagulability**.",
+        "The HPA axis: **CRH → ACTH → cortisol**; ACTH is normal by 24 h but **cortisol stays high for ≥7 days**.",
+        "**Growth hormone rises** (hyperglycaemia, insulin resistance); testosterone, T3 and T4 fall and prolactin rises."
+      ]},
+      {"h": "3. Metabolic and fluid effects", "points": [
+        "**Raised glucagon and reduced insulin** produce **hyperglycaemia**, with proteolysis and lipolysis.",
+        "**RAAS activation and ADH** cause **salt and water retention**.",
+        "This explains **postoperative oliguria and fluid accumulation**, so his weight gain and low urine output can be part of the normal response."
+      ]},
+      {"h": "4. Inflammatory–immune response", "points": [
+        "Innate cells (**macrophages, neutrophils, NK cells**) release pro-inflammatory **IL-6, IL-1β, TNF-α and IL-8**, balanced by anti-inflammatory **IL-4, IL-10 and TGF-β**.",
+        "A **Th1→Th2 shift impairs cell-mediated immunity**.",
+        "Marker peaks: **cortisol 0–4 h, IL-6 12–24 h, WCC 24–48 h, CRP 24–72 h**.",
+        "**Only IL-6 and CRP track the magnitude of surgery**, so **trend CRP** after major surgery."
+      ]}
+    ],
+    "followup": "Why might you consider steroid cover for a frail or critically ill patient undergoing major surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are planning anaesthesia for a patient having a major colorectal resection. How can your choice of anaesthetic and analgesic technique modify the stress response?'",
+    "questions": [
+      "How do hypnotic agents differ in their effects on the stress response?",
+      "What are the effects of opioids, benzodiazepines and α₂ agonists?",
+      "How do regional anaesthesia and surgical technique influence the response?",
+      "What other strategies can attenuate the response?"
+    ],
+    "answer": [
+      {"h": "1. Hypnotics", "points": [
+        "**Propofol TIVA (4–8 µg/ml) can block the cortisol response** and is associated with the **least proteolysis**.",
+        "**Etomidate inhibits 11β-hydroxylase for up to 8 h**, suppressing cortisol synthesis.",
+        "**Volatiles suppress ACTH, cortisol and GH more than TIVA**, reduce NK cell cytotoxicity, and sevoflurane reduces cytokine release.",
+        "Volatiles impair platelet aggregation more than propofol, but there was **no mortality difference vs TIVA in cardiac surgery**."
+      ]},
+      {"h": "2. Opioids, benzodiazepines, α₂ agonists", "points": [
+        "**Opioids reduce CRH, ACTH and GH**; **fentanyl >50 µg/kg abolishes the response** but requires postoperative ventilation.",
+        "**Morphine is immunosuppressive**, whereas **tramadol and oxycodone are not**.",
+        "**Benzodiazepines reduce cortisol** at the level of the HPA axis.",
+        "**Clonidine and dexmedetomidine reduce sympathetic outflow**; dexmedetomidine 0.5 µg/kg blunts the intubation response, and bolus plus infusion reduces IL-6, TNF-α, cortisol and glucose."
+      ]},
+      {"h": "3. Regional and surgical technique", "points": [
+        "**Neuraxial blockade blocks both afferent and efferent pathways**, reducing cortisol, catecholamines and hyperglycaemia.",
+        "**Laparoscopic and robotic surgery reduce IL-6 and CRP**.",
+        "**Neuraxial blockade and minimally invasive surgery inhibit the response most**, whereas **GA has little effect on cytokines** from direct tissue trauma.",
+        "With pneumoperitoneum, **permissive oliguria of 0.3 ml/kg/h** is acceptable."
+      ]},
+      {"h": "4. Steroids and ERAS", "points": [
+        "**Methylprednisolone 30 mg/kg reduces IL-6, IL-8 and CRP**; in cardiac surgery it shortened ventilation and reduced infection.",
+        "**Watch for hyperglycaemia in diabetic patients** given steroids.",
+        "**ERAS** elements attenuate catabolism: **carbohydrate loading, short fasting and early feeding**."
+      ]}
+    ],
+    "followup": "Why does general anaesthesia have so little effect on the cytokine response compared with neuraxial blockade?"
+  }
+]

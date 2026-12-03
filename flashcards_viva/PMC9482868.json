@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about acid–base physiology. Why does the body work so hard to keep pH within narrow limits, and how does it buffer acid?'",
+    "questions": [
+      "What is normal pH, and why does it matter?",
+      "How much acid does the body produce each day?",
+      "What is a buffer? Which buffers are important?",
+      "Why is bicarbonate such an effective buffer despite its pKa?"
+    ],
+    "answer": [
+      {"h": "1. Why pH matters", "points": [
+        "Normal pH is **7.35–7.45**, equivalent to **[H⁺] 35–45 nmol/L**.",
+        "**Enzyme function is pH-dependent**.",
+        "Acidosis **reduces muscle contractility** because less free Ca²⁺ is available.",
+        "**Bohr effect**: increased H⁺ stabilises the T-state of haemoglobin, shifting the O₂ curve right; at pH 7.2 the tissue a–v O₂ difference rises from 60 to 90 ml/L.",
+        "History: in the 1952 Copenhagen polio epidemic Ibsen showed deaths were from **hypoventilation, not alkalosis**, using Astrup's pH electrode; hand ventilation via tracheostomy led to the modern ICU."
+      ]},
+      {"h": "2. Acid production", "points": [
+        "About **13 mol/day**, mostly **volatile acid as CO₂**, removed by the lungs.",
+        "**Non-volatile acid ~80 mmol/day**, which the kidneys must handle.",
+        "Organic acids: lactate, fatty acids, ketones; inorganic: sulphuric and phosphoric acid."
+      ]},
+      {"h": "3. Buffers", "points": [
+        "A buffer is a **weak acid plus its conjugate base**; pH = pKa + log [A⁻]/[HA].",
+        "A buffer is **strongest near its pKa**.",
+        "Total buffer capacity is about **75 mmol/L at pH 7.4**.",
+        "ECF buffers: **bicarbonate and plasma proteins**; ICF buffers: **haemoglobin and phosphate**.",
+        "Buffers act in **seconds to minutes**, blunting acute acid loads while the lungs and kidneys respond."
+      ]},
+      {"h": "4. Bicarbonate system", "points": [
+        "CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺, catalysed by **carbonic anhydrase**.",
+        "pKa is 6.1, so HCO₃⁻:CO₂ is **20:1 at pH 7.4**, far from its pKa.",
+        "It works because it is the **most plentiful buffer** and an **open system**: the lungs remove CO₂, so the reaction keeps moving.",
+        "CO₂ is carried as **HCO₃⁻ 60%, carbamino 30%, dissolved 10%**."
+      ]}
+    ],
+    "followup": "Why is phosphate a better titratable acid in urine than in plasma?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A patient develops an acute metabolic acidosis. Describe how the lungs, kidneys and liver respond, and over what timescale.'",
+    "questions": [
+      "How does respiratory control respond to changes in CO₂ and pH?",
+      "How do the kidneys reabsorb filtered bicarbonate?",
+      "How do the kidneys excrete acid?",
+      "What role does the liver play?"
+    ],
+    "answer": [
+      {"h": "1. Respiratory control", "points": [
+        "CO₂ **crosses the blood–brain barrier** and forms H⁺ in the **poorly buffered CSF**; medullary chemoreceptors respond to H⁺.",
+        "Alveolar ventilation rises **1–2 L/min per 0.1 kPa rise in PCO₂**.",
+        "The response to **pH alone is only one-tenth as great**, so CO₂ is the dominant drive.",
+        "**Haldane effect**: deoxygenated Hb binds more H⁺.",
+        "The lungs act over **minutes to hours**."
+      ]},
+      {"h": "2. Bicarbonate reabsorption", "points": [
+        "**More than 4000 mmol/day** of HCO₃⁻ is filtered, so reclaiming it is essential.",
+        "**80–90% is reabsorbed in the PCT** by Na⁺/H⁺ exchange and luminal carbonic anhydrase.",
+        "The rest is reabsorbed in the **DCT** via H⁺/K⁺-ATPase, under aldosterone influence."
+      ]},
+      {"h": "3. Acid excretion", "points": [
+        "Urine pH ranges **4.5–8**, so **little free H⁺ is excreted**; acid must leave bound to buffers.",
+        "**Titratable acid** is mainly phosphate (pKa 6.8), carrying 30–40 mEq H⁺/day.",
+        "**Ammonium** carries 40–50 mmol/day.",
+        "The kidneys act over **hours to days**."
+      ]},
+      {"h": "4. Liver–kidney ammonium", "points": [
+        "The **urea cycle** uses NH₄⁺ and HCO₃⁻, so it is acid–base neutral.",
+        "The **glutamine route spares HCO₃⁻**: PCT glutaminase releases NH₄⁺ and α-ketoglutarate is converted to glucose.",
+        "In acidosis glutamine delivery rises and NH₄⁺ clearance **triples within 1–2 days**."
+      ]}
+    ],
+    "followup": "Why is lactate a marker rather than a direct measure of tissue perfusion?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old motorcyclist was thrown from his bike at about 60 kph. On arrival he is intubated by the pre-hospital team. Ventilator pressures are rising, BP 75/40 mmHg, HR 130 beats/min, and there are reduced breath sounds on the right. E-FAST is being performed.",
+    "questions": [
+      "What features of this case make him high risk, and how should the team be organised?",
+      "What is the most likely diagnosis and how will you treat it?",
+      "How useful are the supine CXR and E-FAST?",
+      "After the drain, 1700 ml of blood drains immediately. What next?"
+    ],
+    "answer": [
+      {"h": "1. High risk and teamwork", "points": [
+        "High-risk mechanisms include **fall >6 m, ejection, pedestrian and motorbike >32 kph**; RTCs dominate and often come with head or abdominal injury.",
+        "Use a structured **C-ABCDE survey with a team leader, defined roles and closed-loop communication**.",
+        "Elderly patients are especially vulnerable."
+      ]},
+      {"h": "2. Tension pneumothorax", "points": [
+        "In a **ventilated patient tension presents with hypotension and high airway pressures**; awake patients have air hunger.",
+        "Treat with **finger thoracostomy in the safe zone, then a chest drain**; finger thoracostomy beats needle decompression.",
+        "By contrast, a **simple pneumothorax in a ventilated patient has only a 3% risk of tension**, and **occult PTX <35 mm resolves without a drain in 90%**."
+      ]},
+      {"h": "3. Imaging", "points": [
+        "On a **supine CXR a haemothorax needs >200 ml to show**.",
+        "E-FAST for pneumothorax has **specificity >99% but sensitivity only 69%**, so use it to **rule in, not rule out**.",
+        "E-FAST of the pericardium is **>90% accurate**.",
+        "**CT once stable**, recognising that transfer carries risk and delay."
+      ]},
+      {"h": "4. Massive haemothorax", "points": [
+        "Insert a **24 Fr drain with blood resuscitation**.",
+        "**Surgery is indicated if >1500 ml drains initially** or **>200 ml/h for 2–4 h**; 1700 ml meets this threshold.",
+        "A **second drain is used if >700 ml**, and **VATS washout if not clear at 24 h**."
+      ]}
+    ],
+    "followup": "How would you recognise and manage cardiac tamponade after blunt trauma?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman fell down stairs. She has fractures of ribs 4–8 on the left, each broken in two places, with paradoxical chest wall movement. She is alert, RR 30 breaths/min, SpO₂ 90% on 15 L/min oxygen. Troponin is raised and the ECG shows new atrial fibrillation.",
+    "questions": [
+      "What is a flail chest and how would you manage her ventilation and analgesia?",
+      "How would you manage an associated pulmonary contusion?",
+      "How do you screen for blunt cardiac injury?",
+      "If a CT showed an aortic isthmus tear, how would you manage it?"
+    ],
+    "answer": [
+      {"h": "1. Flail chest", "points": [
+        "Flail chest is **≥3 ribs broken in ≥2 places**; she has five.",
+        "**HFNO or CPAP provide pneumatic splinting** of the chest wall.",
+        "**Paravertebral or ESP block is preferred over epidural**; choose regional analgesia early.",
+        "**Ketamine 0.1–0.15 mg/kg/h** can be added; consider **rib fixation within 72 h**."
+      ]},
+      {"h": "2. Pulmonary contusion", "points": [
+        "Manage with **HFNO, upright positioning, physiotherapy and avoiding fluid overload**.",
+        "**Do not use HFNO with a low GCS or a base of skull fracture.**",
+        "A **persistent air leak despite a drain** suggests tracheobronchial injury; secure the airway beyond the defect and consider ECMO."
+      ]},
+      {"h": "3. Blunt cardiac injury", "points": [
+        "Includes **contusion, arrhythmia, valve injury and rupture**, and accounts for **up to 25% of trauma deaths**.",
+        "**Screen with troponin and ECG, then echo**; her raised troponin and new AF warrant echo.",
+        "**TOE is used for valves, but not if there is an oesophageal injury.**",
+        "These injuries may only appear in the **secondary survey**."
+      ]},
+      {"h": "4. Aortic injury", "points": [
+        "Typically an **isthmus tear**, diagnosed by **CT arteriogram**.",
+        "**Control BP before repair: SBP <120 mmHg, HR 60–90 beats/min.**",
+        "**Endovascular repair is preferred.**"
+      ]}
+    ],
+    "followup": "In a blunt traumatic cardiac arrest, what are the priorities and when is a resuscitative thoracotomy indicated?"
+  }
+]

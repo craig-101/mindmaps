@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman taking sertraline for depression is listed for parathyroidectomy. The surgeon plans to give methylene blue intraoperatively to identify the parathyroid glands. In recovery after the operation she is agitated and sweating, with HR 130, temperature 38.6°C, tremor, brisk reflexes and inducible clonus.",
+    "questions": [
+      "What is the likely diagnosis and how would you confirm it?",
+      "Explain why this patient was at risk.",
+      "How would you distinguish this from other causes of perioperative hyperthermia and agitation?",
+      "How could this have been prevented?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Serotonin syndrome**: excess CNS serotonergic activity producing a triad of **mental status, neuromuscular and autonomic** changes, ranging from mild to life-threatening.",
+        "It is a **clinical diagnosis with no specific test**; use the **Hunter criteria** (sensitivity 84% vs 75% for Sternbach).",
+        "Hunter requires a serotonergic agent plus one of: spontaneous clonus; inducible or ocular clonus with agitation or sweating; **tremor with hyperreflexia**; or hypertonia with temperature >38°C and ocular or inducible clonus — she meets these.",
+        "**CK, creatinine, LFTs and acidosis** indicate severity rather than make the diagnosis."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "Her **SSRI blocks serotonin reuptake**; 65% of reported cases were taking an SSRI, and SSRIs also **inhibit CYP450**, so other drugs accumulate.",
+        "**Methylene blue inhibits MAO-A at ≥1 mg/kg**, reducing serotonin metabolism; it accounts for **52% of perioperative cases**.",
+        "Fentanyl and phenylpiperidines (15%) increase serotonin release; onset is usually **within 24–48 h** of the trigger."
+      ]},
+      {"h": "3. Differentials", "points": [
+        "**Malignant hyperthermia**: rigidity and **hyporeflexia with no myoclonus**.",
+        "**NMS**: **gradual onset** with lead-pipe rigidity.",
+        "**Opioid toxicity**: miosis and hyporeflexia.",
+        "**Delirium and sedative withdrawal**: no clonus. Under GA, the diagnosis is often missed, presenting as delayed waking or confusion."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "**Ask about SSRIs before giving methylene blue**; **do not stop psychotropics routinely**.",
+        "Screen and **avoid triggers in at-risk patients**; alternative dyes include **indigo carmine or indocyanine green**.",
+        "Make an **MDT plan** if methylene blue is likely to be needed."
+      ]}
+    ],
+    "followup": "Why do drug washout periods matter, for example with fluoxetine compared with paroxetine?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man on an SSRI is in cardiac ICU after CABG with high-dose fentanyl. On waking he has myoclonic jerks, nystagmus and clonus. His temperature climbs to 41.5°C, BP is 190/100, and his CK is rising.",
+    "questions": [
+      "Why is this group of patients particularly at risk?",
+      "Outline your initial supportive management.",
+      "How will you manage his blood pressure and temperature?",
+      "What specific therapies are available?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Most perioperative cases occur **after cardiac surgery** with **high-dose fentanyl**, which increases serotonin release.",
+        "Antidepressant prescriptions have **doubled in a decade**; **13.7% of major surgery patients take SSRIs**.",
+        "Features include agitation, delayed waking, nystagmus, clonus, myoclonus, hyperthermia, tachycardia and sweating."
+      ]},
+      {"h": "2. Supportive care", "points": [
+        "**Stop all triggers** and manage in **HDU or ICU** if more than mild.",
+        "Give **fluids, especially with rhabdomyolysis** (rising CK) to protect the kidneys.",
+        "**Benzodiazepines**, e.g. lorazepam 2–4 mg IV, for agitation and neuromuscular hyperactivity."
+      ]},
+      {"h": "3. BP and temperature", "points": [
+        "For hypertension use **esmolol or GTN** (short-acting, for haemodynamic swings) and **avoid hydralazine**.",
+        "For hypotension use **direct-acting agents** and **avoid ephedrine and dopamine**, which act by releasing amines.",
+        "**Hyperthermia is muscular in origin, so paracetamol does not work**.",
+        "In severe cases (>41°C), as here: **sedate, ventilate and paralyse with a non-depolarising NMB**; **avoid suxamethonium**; dantrolene is unproven."
+      ]},
+      {"h": "4. Specific therapy", "points": [
+        "**Cyproheptadine 12 mg, then 2 mg every 2 h**, maximum 32 mg in 24 h, crushed via an NG tube.",
+        "**Dexmedetomidine 0.7–1.4 µg/kg/h without a bolus** is useful in refractory cases.",
+        "Chlorpromazine or olanzapine have **little supporting data**."
+      ]}
+    ],
+    "followup": "Classify drugs that can precipitate serotonin syndrome by their mechanism, giving examples used in anaesthesia."
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man who had an orthotopic cardiac transplant 4 years ago presents for elective laparoscopic cholecystectomy. He takes ciclosporin, azathioprine and prednisolone. His resting heart rate is 96 beats/min, his ECG shows RBBB and two sets of P waves, and his creatinine is mildly raised.",
+    "questions": [
+      "What are the main long-term complications you would look for at preoperative assessment?",
+      "Explain his resting heart rate and ECG findings.",
+      "How will you manage his immunosuppression perioperatively?",
+      "What are the key points of your anaesthetic technique?"
+    ],
+    "answer": [
+      {"h": "1. Long-term complications", "points": [
+        "**Donor coronary artery disease** is the commonest cause of death after the first year; it starts in the microvasculature and causes **no angina because the heart is denervated**, so it presents as LV dysfunction or arrhythmia.",
+        "**Rejection** occurs mainly in the first year and presents with weight gain, fever or poor function on echo; arrhythmias may also signal rejection.",
+        "Immunosuppression brings **infection** (CMV, toxoplasma, PCP, Listeria, fungi), **skin cancer and lymphoma**, plus hypertension, diabetes and renal failure.",
+        "**Liaise with the transplant co-ordinator** and team before surgery."
+      ]},
+      {"h": "2. Heart rate and ECG", "points": [
+        "The denervated heart has **no vagal tone**, so the resting rate is **90–100 beats/min**.",
+        "The two sets of P waves come from the **recipient atrial remnant**, which persists alongside the donor atria.",
+        "**RBBB occurs in about 10%**, and about **10% need a permanent pacemaker**.",
+        "There are **no reflex heart rate changes**; the rate rises only slowly via circulating catecholamines, so the heart is **preload-dependent**."
+      ]},
+      {"h": "3. Immunosuppression", "points": [
+        "Plan immunosuppression in advance in case he is **nil by mouth** after surgery.",
+        "**Ciclosporin is nephrotoxic with variable absorption**; the **IV dose is one-third of the oral dose**.",
+        "**IV hydrocortisone** can cover both the steroid and the azathioprine.",
+        "Watch interactions: macrolides and fluconazole **raise** ciclosporin levels; rifampicin and anticonvulsants **lower** them; **NSAIDs and aminoglycosides** add nephrotoxicity; ACE inhibitors and K⁺-sparing drugs risk hyperkalaemia."
+      ]},
+      {"h": "4. Anaesthetic technique", "points": [
+        "**Strict asepsis** for every procedure, because he is immunosuppressed; remove lines and catheters early.",
+        "Ensure **normovolaemia before induction** because the heart depends on preload rather than a reflex tachycardia.",
+        "Use **oral rather than nasal intubation**; choose **cisatracurium** if renal function is impaired.",
+        "Treat hypotension **quickly** to protect coronary perfusion, using phenylephrine or metaraminol.",
+        "Avoid NSAIDs for analgesia given his renal impairment, and handle his **fragile skin and bones** carefully."
+      ]}
+    ],
+    "followup": "If he needed a central line, which vein would you avoid and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a laparotomy in a 60-year-old woman with a cardiac transplant, her heart rate falls to 45 beats/min and her blood pressure to 75/40 mmHg. A trainee draws up atropine.",
+    "questions": [
+      "Will atropine work? Explain why.",
+      "How would you treat the bradycardia and hypotension?",
+      "How are other drug responses altered in the transplanted heart?",
+      "What blood products considerations apply to this patient?"
+    ],
+    "answer": [
+      {"h": "1. Atropine", "points": [
+        "**Atropine and glycopyrrolate have no effect** because they act by blocking vagal tone, and the transplanted heart has none.",
+        "For the same reason, **neostigmine and suxamethonium do not cause bradycardia** in these patients.",
+        "Bradycardia should therefore be treated with **direct-acting drugs, not atropine**."
+      ]},
+      {"h": "2. Treatment", "points": [
+        "Use **isoprenaline or adrenaline** to increase the heart rate directly.",
+        "Treat hypotension fast with **phenylephrine or metaraminol**, because coronary perfusion of the transplanted heart is at stake.",
+        "Make sure she is **well filled**, since the denervated heart is preload-dependent.",
+        "If she is **pacemaker-dependent**, use external pacing."
+      ]},
+      {"h": "3. Altered drug effects", "points": [
+        "**Adenosine has about four times its usual effect**, so start with **1 mg**.",
+        "**Digoxin is ineffective** for controlling AV conduction rate.",
+        "The heart is **supersensitive to adrenaline and noradrenaline**, so expect an exaggerated response."
+      ]},
+      {"h": "4. Blood products and infection", "points": [
+        "**CMV-negative recipients need CMV-negative blood**.",
+        "She is at risk of opportunistic infection, including CMV, toxoplasma, PCP, Listeria and fungi, so maintain strict asepsis."
+      ]}
+    ],
+    "followup": "Why does donor coronary artery disease not present with angina?"
+  }
+]

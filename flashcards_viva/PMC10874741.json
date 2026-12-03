@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about skeletal muscle physiology, starting from the nerve impulse arriving at the neuromuscular junction.'",
+    "questions": [
+      "How is the muscle action potential generated and propagated?",
+      "Describe excitation–contraction coupling.",
+      "How does muscle generate energy for contraction?",
+      "What newly described calcium entry pathways exist?"
+    ],
+    "answer": [
+      {"h": "1. Action potential", "points": [
+        "Resting membrane potential is **−70 to −90 mV**.",
+        "**ACh at the NMJ acts on nicotinic receptors**, producing an endplate potential.",
+        "**Nav1.4 channels propagate the action potential** over the sarcolemma, and **T-tubules carry it deep into the fibre**.",
+        "This is the basis of **neuromuscular monitoring** and of direct depolarisation by suxamethonium."
+      ]},
+      {"h": "2. E–C coupling", "points": [
+        "**Cav1.1 (DHPR) senses voltage** in the T-tubule.",
+        "It is **mechanically coupled to RYR1**, so **no Ca²⁺ entry is needed** to trigger release.",
+        "**STAC3** is a newly recognised essential protein; the calcium release unit also includes calsequestrin, triadin and junctophilin.",
+        "SR total Ca²⁺ is **about 11 mM vs about 100 nM in the cytosol**; Ca²⁺ is removed by **SERCA re-uptake** and NCX and PMCA extrusion."
+      ]},
+      {"h": "3. Energy", "points": [
+        "**ATP stores last <1 s**, buffered by **phosphocreatine**.",
+        "**Anaerobic glycolysis gives 2 ATP per glucose**: fast and O₂-independent.",
+        "**Aerobic metabolism gives up to 38 ATP per glucose**.",
+        "Defects cause **metabolic and mitochondrial myopathies** such as Barth syndrome."
+      ]},
+      {"h": "4. New Ca²⁺ entry pathways", "points": [
+        "**Store-operated Ca²⁺ entry (SOCE)**: **STIM1 senses SR depletion** and opens **Orai1** channels, refilling stores during sustained activity.",
+        "**Excitation-coupled Ca²⁺ entry (ECCE)** is Cav1.1-dependent and sustains transients with repetitive depolarisation.",
+        "**Resting Ca²⁺ entry** maintains basal Ca²⁺, with an RYR1 leak contributing."
+      ]}
+    ],
+    "followup": "Why does skeletal muscle not require extracellular calcium entry to contract, unlike cardiac muscle?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Now apply this physiology to clinical problems. A 25-year-old develops rising end-tidal CO₂ and rigidity after a sevoflurane induction and suxamethonium.'",
+    "questions": [
+      "Explain the molecular basis of malignant hyperthermia.",
+      "How does dantrolene work?",
+      "What is ICU-acquired weakness and what is its mechanism?",
+      "Define sarcopenia and outline its mechanisms and management."
+    ],
+    "answer": [
+      {"h": "1. Malignant hyperthermia", "points": [
+        "Triggered by **volatile anaesthetics and succinylcholine**.",
+        "**RYR1 is the main gene**; CACNA1S and STAC3 are also implicated.",
+        "**Uncontrolled SR Ca²⁺ release causes store depletion, and SOCE then amplifies** Ca²⁺ entry.",
+        "**ECCE is increased in MH variants**; MH susceptibility is also linked to altered glucose handling and hyperglycaemia."
+      ]},
+      {"h": "2. Dantrolene", "points": [
+        "**Dantrolene inhibits RYR1**, reducing SR Ca²⁺ release.",
+        "It **also inhibits ECCE**, limiting additional Ca²⁺ entry."
+      ]},
+      {"h": "3. ICU-acquired weakness", "points": [
+        "Includes **critical illness myopathy, critical illness polyneuropathy** and combined neuromyopathy.",
+        "Mechanisms include **loss of membrane excitability from Nav1.4 inactivation** and **myosin loss**."
+      ]},
+      {"h": "4. Fatigue and sarcopenia", "points": [
+        "**Fatigue** results from energy supply failure or neuromuscular failure.",
+        "**Sarcopenia** is low muscle strength, quantity or quality, and performance.",
+        "Mechanisms: **anabolic resistance** (insulin, testosterone), **reduced autophagy, mitochondrial dysfunction and inflammation**.",
+        "**Exercise and nutrition are the mainstays** of management."
+      ]}
+    ],
+    "followup": "What proportion of body weight and body protein does skeletal muscle represent, and why does that matter in critical illness?"
+  }
+]

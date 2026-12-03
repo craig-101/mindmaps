@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to compare the right ventricle with the left ventricle, and to explain why the RV copes well with volume but poorly with pressure.",
+    "questions": [
+      "How do the anatomy and mechanics of the RV differ from the LV?",
+      "How is the RV perfused, and how does this change in pulmonary hypertension?",
+      "How does the RV respond to changes in preload and afterload?",
+      "What is ventricular interdependence?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy and mechanics", "points": [
+        "The RV is the **most anterior chamber** and is **crescent-shaped** in cross-section; it has **two fibre layers** compared with three in the LV, and the crista separates inflow and outflow.",
+        "It has about **one-sixth of the LV muscle mass** and performs about **one-quarter of its stroke work**.",
+        "It contracts in a **peristaltic** fashion and has a **triangular pressure–volume loop**.",
+        "With chronic pressure load the RV adapts and develops an **LV-like PV loop**."
+      ]},
+      {"h": "2. Perfusion", "points": [
+        "The **RCA supplies the RV in 80%**.",
+        "The normal RV is perfused in **both systole and diastole**.",
+        "In **pulmonary hypertension** it is perfused in **diastole only**, so it becomes vulnerable to ischaemia.",
+        "This is why you must **keep aortic pressure up** in RV failure."
+      ]},
+      {"h": "3. Preload and afterload", "points": [
+        "The RV is **tolerant of volume**, but **over-distension leads to failure**.",
+        "As it dilates, the **tricuspid annulus dilates, causing TR**, which in turn **worsens the volume overload**.",
+        "It is **intolerant of acute rises in afterload**; normal PVR is **<250 dyn·s/cm⁵**.",
+        "PVR = (mPAP − PCWP)/CO × 80."
+      ]},
+      {"h": "4. Interdependence", "points": [
+        "The ventricles share the **septum and pericardium**.",
+        "RV overload shifts the septum, giving a **D-shaped LV**, and the underfilled LV looks **'empty'**.",
+        "A **small hyperdynamic LV may therefore mean RV failure** rather than hypovolaemia.",
+        "**IPPV raises RV afterload**, which matters when the RV is already struggling."
+      ]}
+    ],
+    "followup": "Calculate the PVR for a patient with mPAP 30 mmHg, PCWP 10 mmHg and cardiac output 4 l/min, and say whether it is normal."
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is on ICU after emergency surgery, ventilated with high PEEP. He is hypotensive and his CVP has risen from 8 to 16 mmHg after two fluid boluses. He has marked pulse pressure variation. His ECG is unremarkable.",
+    "questions": [
+      "What clinical signs and tests suggest RV dysfunction?",
+      "How would you assess the RV with transthoracic echo?",
+      "What would the septum show, and what does it tell you?",
+      "What are your principles of management?"
+    ],
+    "answer": [
+      {"h": "1. Clinical signs and tests", "points": [
+        "RV dysfunction may have **few clinical signs**, so keep a high index of suspicion.",
+        "A **raised JVP is specific**; Kussmaul's sign and a **big v-wave in severe TR** may be seen; a **rising CVP is ominous**.",
+        "**BNP and troponin**, lactate and liver function may help.",
+        "The **ECG is often normal**, and S1Q3T3 is seen in **<10%**; on a lateral CXR there may be retrosternal filling."
+      ]},
+      {"h": "2. Echo assessment", "points": [
+        "Assess **size, function, septal position and PA pressure**; the **apical 4-chamber** view is key.",
+        "The normal RV is about **two-thirds the size of the LV**; RV = LV is moderate dilation; basal diameter **>42 mm**, mid **>35 mm** or length **>83 mm** is dilated.",
+        "**TAPSE <17 mm** indicates dysfunction.",
+        "**RVSP = 4v² + CVP** from the TR jet velocity; normal RVSP is **<35 mmHg**. CMR is the gold standard."
+      ]},
+      {"h": "3. The septum", "points": [
+        "Look in the **short-axis view**.",
+        "**Diastolic flattening** indicates **volume load**.",
+        "**Systolic flattening** indicates **pressure load**.",
+        "Either produces a **D-shaped LV**."
+      ]},
+      {"h": "4. Management principles", "points": [
+        "**Pulse pressure variation in RV failure is not just hypovolaemia**, so more fluid may over-distend the RV.",
+        "**Watch the CVP trend** with fluids and inotropes; his rising CVP is a warning sign.",
+        "**Avoid hypoxia, hypercapnia and high PEEP** in RV failure; remember that IPPV itself raises RV afterload.",
+        "**Keep aortic pressure up** to maintain RV coronary perfusion."
+      ]}
+    ],
+    "followup": "His TR jet velocity is 3 m/s and CVP 16 mmHg: what is his RVSP and is it raised?"
+  }
+]

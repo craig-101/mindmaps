@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old woman with a strong history of PONV is listed for a day-case wide local excision and axillary surgery for breast cancer. She has read online that 'having a nerve block stops cancer coming back' and asks for one for that reason.",
+    "questions": [
+      "What does regional anaesthesia reliably offer her in terms of acute pain and PONV?",
+      "What would you tell her about regional anaesthesia and cancer recurrence?",
+      "Could a block reduce her risk of chronic postsurgical pain?",
+      "What are the day-case and institutional advantages of a peripheral block?"
+    ],
+    "answer": [
+      {"h": "1. Analgesia and PONV", "points": [
+        "Peripheral nerve blocks **reduce opioid requirements and opioid side-effects**, so analgesia is better than GA with opioids.",
+        "Regional anaesthesia **reduces PONV compared with GA**, and peripheral blocks are **consistently beneficial**; this is now included in PONV guidelines.",
+        "She should be warned about **rebound pain after a single shot**, so regular multimodal analgesia should be prescribed before the block wears off."
+      ]},
+      {"h": "2. Cancer recurrence", "points": [
+        "Proposed mechanisms include a **reduced stress response and fewer opioids**, and local anaesthetic **may cause tumour apoptosis**.",
+        "The paravertebral and breast cancer data are **retrospective**.",
+        "There is **no definitive evidence** of benefit, and any apparent effect may simply reflect **less volatile anaesthetic** use.",
+        "So she should be told honestly that a block is offered for analgesia and PONV, not as a cancer treatment."
+      ]},
+      {"h": "3. Chronic postsurgical pain", "points": [
+        "A **paravertebral block helps reduce chronic pain after breast surgery**.",
+        "Epidural reduces chronic pain after thoracotomy, but **for other operations the evidence is lacking**.",
+        "The **timing of analgesia is only one factor among many** in the development of chronic pain."
+      ]},
+      {"h": "4. Day case and institution", "points": [
+        "**Satisfaction is higher with peripheral blocks than GA in day surgery**, driven largely by **less PONV**.",
+        "Peripheral blocks allow patients to **bypass PACU**, and block rooms improve throughput.",
+        "Regional anaesthesia leads to **fewer unplanned day-case admissions**, although length of stay is shortened only **by hours**."
+      ]}
+    ],
+    "followup": "Why are validated tools for measuring patient satisfaction with regional anaesthesia important, and what is the problem with current measures?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "An 80-year-old man with ischaemic heart disease and COPD is listed for open abdominal surgery. The surgical team asks you to justify using a combined epidural and general anaesthetic, citing better outcomes.",
+    "questions": [
+      "What is the evidence for central neuraxial block and pulmonary complications?",
+      "What are the cardiac concerns with combined epidural and GA?",
+      "What other morbidity outcomes have been linked to central neuraxial block?",
+      "Does regional anaesthesia reduce ICU admission or mortality?"
+    ],
+    "answer": [
+      {"h": "1. Pulmonary benefit", "points": [
+        "**Epidural combined with GA reduces pulmonary complications**, and spinal anaesthesia also reduces them.",
+        "This is one of the **clearest outcome benefits** of regional anaesthesia, which matters in a patient with COPD."
+      ]},
+      {"h": "2. Cardiac concerns", "points": [
+        "**Epidural plus GA has been associated with more perioperative myocardial infarction**.",
+        "**Central neuraxial block hypotension is worse when combined with GA**, a plausible link to cardiac events in a patient with ischaemic heart disease.",
+        "Notably, **central neuraxial block alone often beats central neuraxial block combined with GA**."
+      ]},
+      {"h": "3. Other morbidity", "points": [
+        "An **epidural shortens ileus**.",
+        "Central neuraxial block is associated with **fewer transfusions**.",
+        "The effect on **DVT/PE is unclear** in the era of routine prophylaxis.",
+        "Spinal with **intrathecal opioid causes more urinary retention**."
+      ]},
+      {"h": "4. ICU and mortality", "points": [
+        "Central neuraxial block **reduces ICU admission**.",
+        "**Meta-analyses show no mortality difference**, although arthroplasty may show a **small possible benefit**.",
+        "Obstetric regional anaesthesia did reduce maternal deaths, but links with ICU and mortality should generally be **treated cautiously**."
+      ]}
+    ],
+    "followup": "A meta-analysis suggests fewer surgical site infections with central neuraxial block: how would you weigh that evidence?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman is having an elective total knee arthroplasty under spinal anaesthesia with a peripheral nerve block. The orthopaedic surgeon asks whether the block will improve her function at one year and whether it could make her fall.",
+    "questions": [
+      "Does regional anaesthesia improve long-term functional outcome after arthroplasty?",
+      "What is the concern about falls and how do you mitigate it?",
+      "Does regional anaesthesia reduce postoperative delirium or cognitive dysfunction?",
+      "How would you avoid PONV and urinary retention with the spinal?"
+    ],
+    "answer": [
+      {"h": "1. Function after arthroplasty", "points": [
+        "Regional anaesthesia gives an **early functional benefit after arthroplasty but not at 1 year**.",
+        "In general, **short-term functional benefits are not sustained**, so she should not be promised a better long-term result."
+      ]},
+      {"h": "2. Falls", "points": [
+        "Peripheral nerve blocks have been **linked to falls**, because of motor weakness in the blocked limb.",
+        "The answer is to use **motor-sparing blocks** wherever possible."
+      ]},
+      {"h": "3. Cognition", "points": [
+        "Regional anaesthesia shows **no reduction in postoperative cognitive dysfunction**.",
+        "There is **no difference in delirium after hip fracture** between regional and general anaesthesia.",
+        "It also **does not prevent REM sleep disruption**, although patients with OSA have **fewer complications** with regional techniques."
+      ]},
+      {"h": "4. Spinal side-effects", "points": [
+        "Spinal does not always reduce PONV, because of **hypotension and intrathecal opioid**.",
+        "**Intrathecal opioid increases urinary retention**.",
+        "For day cases, **short-acting spinal drugs such as prilocaine** are recommended."
+      ]}
+    ],
+    "followup": "Why might a failing block in a high-risk patient be worse than a planned general anaesthetic?"
+  }
+]

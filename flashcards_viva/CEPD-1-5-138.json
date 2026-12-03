@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman with previous abdominal surgery presents with 2 days of colicky abdominal pain, early vomiting and distension. She is tachycardic with dry mucous membranes. The abdominal X-ray shows dilated small bowel loops, and the surgeons suspect adhesional small bowel obstruction.",
+    "questions": [
+      "What are the common causes of intestinal obstruction, and how is it classified?",
+      "Explain the pathophysiology and the metabolic consequences she may have.",
+      "Which investigations help you, and what findings would worry you?",
+      "Does she need surgery tonight?"
+    ],
+    "answer": [
+      {"h": "1. Causes and classification", "points": [
+        "Obstruction accounts for **20–30% of acute surgical referrals**, so it is a common emergency workload.",
+        "**Adhesions cause 45–60%** and typically produce small bowel obstruction; large bowel obstruction is usually due to **cancer or volvulus**.",
+        "Other causes include hernia, intussusception, gallstone and ileus.",
+        "It can be classified as dynamic vs adynamic, as **simple, strangulated or closed loop**, by level (high small, low small, large bowel), with pseudo-obstruction as a separate entity."
+      ]},
+      {"h": "2. Pathophysiology and metabolic effects", "points": [
+        "Proximal bowel first shows **hyperperistalsis and then dilatation**, accumulating gas (mainly N₂) and **up to 8 l/day of fluid**, which is lost from the circulation.",
+        "Progressive distension causes **wall oedema, ischaemia and eventually perforation**.",
+        "A distended abdomen **splints the diaphragm**, causing atelectasis.",
+        "A **high obstruction** produces a hypochloraemic alkalosis from vomiting, whereas a **low obstruction** produces a metabolic acidosis.",
+        "Hypokalaemia, low Mg²⁺ and protein loss are common, and sepsis adds acidosis and shock."
+      ]},
+      {"h": "3. Investigations", "points": [
+        "**WCC >25,000** suggests ischaemia or perforation.",
+        "Send U&E, amylase and osmolality to quantify the fluid and electrolyte derangement.",
+        "The **abdominal X-ray is diagnostic in only 60%**.",
+        "A contrast enema helps distinguish mechanical obstruction from pseudo-obstruction.",
+        "Clinically, **localised tenderness suggests impending perforation**."
+      ]},
+      {"h": "4. Timing of surgery", "points": [
+        "**90% of adhesional small bowel obstructions settle with drip and suck**, so many do not need surgery at all.",
+        "When surgery is needed it is usually **'urgent', within 24 h**, which allows resuscitation first.",
+        "NCEPOD favours a **daytime list**, and an **HDU bed** should be planned, especially in the elderly.",
+        "Meanwhile resuscitate, correct K⁺ and acid–base, and consider critical care optimisation with fluids and inotropes."
+      ]}
+    ],
+    "followup": "Why do measured losses underestimate her fluid deficit?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with large bowel obstruction from a sigmoid tumour is listed for laparotomy after resuscitation on the ward. His abdomen is grossly distended, he has a nasogastric tube in place and his urine output has improved with crystalloid.",
+    "questions": [
+      "How will you resuscitate and optimise him before theatre?",
+      "Describe your induction.",
+      "What are your intraoperative priorities?",
+      "How will you manage him postoperatively, including analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Resuscitation and optimisation", "points": [
+        "Remember **hidden third-space and luminal losses**: measured losses underestimate the deficit.",
+        "Give **crystalloid first, adding colloid if shocked**, guided by urine output and CVP; consider invasive monitoring.",
+        "**Correct K⁺ and acid–base** before induction.",
+        "In elderly high-risk patients, optimisation with fluids and inotropes in critical care reduced mortality from **17% to 3%**, although emergency evidence is still awaited."
+      ]},
+      {"h": "2. Induction", "points": [
+        "**Pass an NG tube and aspirate to decompress the stomach** before induction, as there is a high aspiration risk.",
+        "Use a **rapid sequence induction with cricoid pressure applied by a trained assistant**.",
+        "Tailor induction agents to his cardiovascular condition.",
+        "The use of **N₂O** (which diffuses into gas-filled bowel) and **neostigmine** remains debated."
+      ]},
+      {"h": "3. Intraoperative care", "points": [
+        "Keep him warm with **warmed fluids and warming blankets**.",
+        "Use an **oesophageal Doppler** to guide fluid therapy.",
+        "An **epidural reduces chest complications**, which matters as distension has already splinted his diaphragm.",
+        "**Opioid plus local anaesthetic mixtures** give the best epidural analgesia."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "Admit to **HDU**, especially as he is elderly.",
+        "Continue fluids, antibiotics and **VTE prophylaxis**, and start **early enteral feeding**.",
+        "Analgesia with epidural or PCA; take **care with NSAIDs**, and avoid them in dehydrated elderly patients because of renal risk.",
+        "Be aware that obstruction can cause **abdominal compartment syndrome**."
+      ]}
+    ],
+    "followup": "Why might you avoid nitrous oxide in this patient?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman is having a day-case laparoscopic cholecystectomy. She tells you codeine 'never works' for her, while her sister once became very drowsy after a single dose. She has also read about a home genetic test and asks whether she should take it.",
+    "questions": [
+      "How can genetics alter the response to analgesic drugs?",
+      "Explain her and her sister's responses to codeine.",
+      "Which other analgesics are affected and which are not?",
+      "How would you advise her about direct-to-consumer genetic testing?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacogenomics", "points": [
+        "Pharmacogenomics is the **nearest clinical application of pain genetics**.",
+        "Genetics alters **pharmacokinetics (metabolism) and pharmacodynamics (receptor)**.",
+        "**CYP2D6** phenotypes are **poor, intermediate, normal and ultrarapid metabolisers**."
+      ]},
+      {"h": "2. Codeine", "points": [
+        "Codeine is a prodrug converted to **morphine by CYP2D6**.",
+        "A **poor metaboliser gets no effect**, consistent with her experience.",
+        "An **ultrarapid metaboliser risks toxicity**, which could explain her sister's drowsiness.",
+        "**Codeine fails or harms at the CYP2D6 extremes**, and should be **avoided in children <12**."
+      ]},
+      {"h": "3. Other drugs", "points": [
+        "**Tramadol and oxycodone also depend on CYP2D6.**",
+        "**Fentanyl and buprenorphine are metabolised by CYP3A4** instead.",
+        "**Nortriptyline dose varies 10-fold with CYP2D6** status."
+      ]},
+      {"h": "4. Consumer testing", "points": [
+        "**Direct-to-consumer tests need expert interpretation.**",
+        "**Genotype results should be interpreted by a clinician or counsellor.**",
+        "Many variants found are **of uncertain significance**."
+      ]}
+    ],
+    "followup": "Why are SNPs often benign, and what proportion of the genome codes for protein?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A child is referred because he has never felt pain and cannot smell. Use this to talk me through the genetics of pain, from rare monogenic disorders to common chronic pain.'",
+    "questions": [
+      "What gene is likely involved, and what do gain- and loss-of-function mutations in it cause?",
+      "What other monogenic pain disorders are there, and how are mutations found?",
+      "How heritable is chronic pain and how is it measured?",
+      "What have GWAS shown, and what therapies might follow?"
+    ],
+    "answer": [
+      {"h": "1. SCN9A / NaV1.7", "points": [
+        "**SCN9A encodes NaV1.7**, the classic pain gene.",
+        "**Loss of function causes congenital insensitivity to pain (CIP) with anosmia**, matching this child.",
+        "**Gain of function causes erythromelalgia, paroxysmal extreme pain disorder (PEPD) and small fibre neuropathy**.",
+        "So **loss = painless, gain = painful**."
+      ]},
+      {"h": "2. Monogenic disorders and sequencing", "points": [
+        "**More than 20 genes** cause CIP/HSAN or inherited pain; e.g. **NGF/NTRK1 causes CIP with anhidrosis**, and **FAAH-OUT causes painlessness, low anxiety and fast healing**.",
+        "Mechanisms include **Na channels, neurotrophins, ER, axonal transport and epigenetics**.",
+        "**Exome/genome sequencing** has replaced linkage and Sanger sequencing; variants are filtered against **dbSNP and gnomAD** and predicted with MutationTaster.",
+        "Many are **variants of uncertain significance**, needing **functional validation in cell or animal models**."
+      ]},
+      {"h": "3. Heritability", "points": [
+        "Chronic pain (>3 months) affects **1 in 5** and is usually **polygenic**, interacting with environment and overlapping with mood and cognition.",
+        "**Family clustering 6.7–30%**; fibromyalgia **sibling risk ratio about 13**; Generation Scotland **h² 16% for chronic pain, 30% for severe**.",
+        "**Twin studies: 27% (TMD) to 59% (rheumatological)**.",
+        "**Falconer's formula: h² = 2(rMZ − rDZ)**, comparing identical with non-identical twin correlations."
+      ]},
+      {"h": "4. GWAS and therapies", "points": [
+        "GWAS find **common SNPs (>1%)** that modulate susceptibility; **most map to non-coding regulatory regions**; the 'winner's curse' inflates first effect sizes.",
+        "**Migraine: 123 loci including CGRP and 5-HT1F**, which are drug targets; **back pain: 13 loci for chronic, none for acute**.",
+        "**NaV1.7 blockers have been disappointing** (autonomic effects); lacosamide has some benefit in NaV1.7 SFN.",
+        "**CRISPR interference silencing Scn9a or FAAH-OUT** is preclinical; **AAV delivery to DRG** may avoid systemic effects, but cost, delivery and safety are hurdles."
+      ]}
+    ],
+    "followup": "What has transcriptomics suggested about neutrophils and NSAIDs in back pain?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man weighing 70 kg is listed for an elective midline laparotomy for a right hemicolectomy. He is on an enhanced recovery pathway. He declines a thoracic epidural, and the surgeon suggests rectus sheath catheters.",
+    "questions": [
+      "Describe the nerve supply of the anterior abdominal wall relevant to this block.",
+      "What does a rectus sheath catheter cover, and what does it not?",
+      "How would you insert the catheters under ultrasound guidance?",
+      "Give a dosing regimen for this patient."
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "The midline is supplied by the **T6–T11 intercostal nerves, T12 and L1**, which **run between internal oblique and transversus abdominis**.",
+        "They then **pierce the posterior rectus sheath** to supply the **midline skin and muscle**.",
+        "Rectus muscle lies in a fascial sheath either side of the **linea alba**; the **posterior sheath exists above the arcuate line**, and the **epigastric arteries lie in the posterior sheath**."
+      ]},
+      {"h": "2. What it covers", "points": [
+        "Rectus sheath catheters give **somatic (wound) pain relief only, not visceral pain**.",
+        "Visceral pain still needs **systemic multimodal analgesia**.",
+        "They are an **alternative to thoracic epidural**; **systemic LA absorption may contribute** to their benefit."
+      ]},
+      {"h": "3. Insertion", "points": [
+        "Use a **linear 13–6 MHz probe** and a **16–18 G Tuohy needle**.",
+        "In the **transverse view find the linea alba** and the **'tramlines'** of the sheath, then **rotate to longitudinal** and insert **in-plane**.",
+        "Place the **tip between rectus and the posterior sheath**, **hydrodissecting with saline or LA** to confirm the plane before threading.",
+        "**Leave 6–8 cm in the sheath**, and **tunnel if the incision may be extended**.",
+        "Secure with a **BIOPATCH** and **LOCKIT** dressing, away from the surgical field, and **label clearly**."
+      ]},
+      {"h": "4. Dosing (70 kg)", "points": [
+        "**Ropivacaine 0.2% 20 ml each side 6-hourly** (40 mg per side, 80 mg per 6 h in total).",
+        "Or **bupivacaine/levobupivacaine 0.25% 20 ml** per side.",
+        "With a pump, **40 ml 0.2% via a Y-connector 4-hourly**; an **infusion of 8 ml/h each side** has also been described.",
+        "**Intermittent boluses are common and may beat continuous infusion**."
+      ]}
+    ],
+    "followup": "How does the evidence for rectus sheath catheters compare with thoracic epidural analgesia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "On day 1 after laparotomy with bilateral rectus sheath catheters, a 58-year-old woman weighing 55 kg becomes agitated and complains of perioral tingling about 45 minutes after her ropivacaine boluses. The catheters were placed by the surgeon at the end of the operation.",
+    "questions": [
+      "What is the likely diagnosis and why are these patients at risk?",
+      "What other complications of rectus sheath catheters do you know?",
+      "What are the contraindications to the technique?",
+      "What are the concerns with surgically placed catheters?"
+    ],
+    "answer": [
+      {"h": "1. LAST", "points": [
+        "This suggests **local anaesthetic systemic toxicity**.",
+        "Risk comes from **bilateral, large volumes**; **ropivacaine Tmax is ~40–50 min**, which fits the timing.",
+        "**Calculate the total dose per kg**, which matters more in a 55 kg patient receiving the same fixed volumes.",
+        "**Chlorhexidine injected in error** through a catheter is another hazard, hence clear labelling."
+      ]},
+      {"h": "2. Other complications", "points": [
+        "**Catheter caught in the suture**.",
+        "**Haematoma**, from the **epigastric vessels**.",
+        "**Peritoneal or bowel puncture**."
+      ]},
+      {"h": "3. Contraindications", "points": [
+        "**Absolute: patient refusal and LA allergy**.",
+        "**Relative: coagulopathy and sepsis**; the **bleeding risk is lower than with neuraxial** techniques.",
+        "A **large incisional hernia distorts the anatomy**."
+      ]},
+      {"h": "4. Surgical placement", "points": [
+        "Surgeons place them **through a posterior sheath incision**.",
+        "**Percutaneous placement alone misplaces 37%**, and the **peritoneum is breached in 6%**.",
+        "**Confirm position with ultrasound** if possible."
+      ]}
+    ],
+    "followup": "What trial is under way in the UK and what question does it address?"
+  }
+]

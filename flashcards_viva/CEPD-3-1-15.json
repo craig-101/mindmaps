@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A patient on ICU is hypotensive and oliguric. The team are debating whether to measure cardiac output. Let's talk about the principles behind cardiac output measurement.'",
+    "questions": [
+      "Why measure cardiac output rather than rely on clinical signs?",
+      "State the Fick principle and how it is applied.",
+      "Explain indicator dilution and the Stewart–Hamilton equation.",
+      "Describe thermodilution and its sources of error."
+    ],
+    "answer": [
+      {"h": "1. Why measure", "points": [
+        "**Low cardiac output predicts poor outcome**, yet clinical estimation is unreliable.",
+        "Signs of low output include confusion and agitation, **tachypnoea from acidosis**, oliguria progressing to anuria, and cold, mottled skin with slow capillary refill.",
+        "**Blood pressure correlates poorly with CO**, so a normal BP does not mean adequate flow.",
+        "There is still **no ideal device**."
+      ]},
+      {"h": "2. Fick principle", "points": [
+        "**CO = VO₂ / (CaO₂ − CvO₂)**: oxygen uptake divided by the arteriovenous oxygen content difference.",
+        "The **mixed venous sample** comes from a pulmonary artery catheter and VO₂ is measured by spirometry.",
+        "It is the **basis of many methods**, including CO₂ partial rebreathing, which applies Fick to CO₂."
+      ]},
+      {"h": "3. Indicator dilution", "points": [
+        "A known dose of dye such as **indocyanine green** is injected and its concentration measured downstream.",
+        "**Stewart–Hamilton: CO = dose / area under the concentration–time curve**.",
+        "**Recirculation** distorts the tail of the curve, so a semi-log plot is used to extrapolate and correct for it."
+      ]},
+      {"h": "4. Thermodilution", "points": [
+        "The **gold standard**: cold saline is injected into the right atrium and a **thermistor in the PA** records the temperature change.",
+        "Errors arise from **intracardiac shunts and tricuspid or pulmonary regurgitation**.",
+        "Temperature shifts and the **phase of ventilation** also cause error, so inject the bolus at the same point in the breath each time.",
+        "Continuous CO is possible via a heating coil on the catheter, but its response is delayed."
+      ]}
+    ],
+    "followup": "What are the complications of a pulmonary artery catheter, and has it been shown to improve outcome?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is having a major laparotomy. You want to monitor cardiac output but a pulmonary artery catheter is felt to be too invasive. He takes lithium for bipolar disorder. You have a radial arterial line and are considering an oesophageal Doppler or a pulse contour device.",
+    "questions": [
+      "How does the oesophageal Doppler measure cardiac output, and what are its limitations?",
+      "How do pulse contour devices work, and which would be appropriate here?",
+      "Describe lithium dilution.",
+      "What other less invasive methods exist?"
+    ],
+    "answer": [
+      {"h": "1. Oesophageal Doppler", "points": [
+        "Measures **descending aortic flow velocity** using the Doppler shift: velocity = c·Fd / (2F₀ cosθ).",
+        "Because it samples the descending aorta it measures only **about 70% of CO**.",
+        "It is **operator-dependent**, and an angle of insonation **>20° causes errors**, so the probe must be aligned with flow."
+      ]},
+      {"h": "2. Pulse contour", "points": [
+        "**PiCCO** is calibrated by transpulmonary thermodilution and needs a femoral or axillary arterial catheter plus a CVC.",
+        "**LiDCO/PulseCO** is calibrated by lithium dilution and uses a radial line.",
+        "**Arrhythmias and arterial line damping** cause errors.",
+        "LiDCO calibration is **unsuitable here because he takes lithium**; PiCCO would need a different arterial site."
+      ]},
+      {"h": "3. Lithium dilution", "points": [
+        "A **0.15 mmol lithium chloride bolus** is given via a central or peripheral vein.",
+        "An **ion-selective electrode** on the arterial line measures the lithium concentration curve.",
+        "It must be **avoided in patients on lithium therapy**."
+      ]},
+      {"h": "4. Other methods", "points": [
+        "**CO₂ partial rebreathing (NICO)**: applies Fick to CO₂ using a cycling rebreathing loop; totally non-invasive but for **intubated, ventilated patients only**.",
+        "**Thoracic bioimpedance**: AC current across the thorax, impedance changes with ejection; good in volunteers but **unreliable in patients**.",
+        "**TOE**: SV = VTI × CSA and CO = SV × HR; also assesses function and valves but is **not continuous** and needs skill."
+      ]}
+    ],
+    "followup": "Why does the oesophageal Doppler underestimate total cardiac output?"
+  }
+]

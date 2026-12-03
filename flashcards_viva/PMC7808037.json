@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old, 60 kg man with sepsis from a perforated sigmoid diverticulum is listed for an emergency laparotomy (Hartmann's procedure). His platelet count is 65 × 10⁹/l and INR 1.6. The surgical team asks about a thoracic epidural.",
+    "questions": [
+      "Why might abdominal wall blocks be preferred to a thoracic epidural here?",
+      "Describe the nerve supply and muscle layers of the anterior abdominal wall.",
+      "Which blocks would cover a midline laparotomy wound, and how?",
+      "What can abdominal wall blocks not do, and how would you account for that?"
+    ],
+    "answer": [
+      {"h": "1. Why not an epidural", "points": [
+        "Abdominal wall blocks are an **alternative to thoracic epidural** that cause **no hypotension or motor block**.",
+        "They are **useful in coagulopathy or sepsis**, both of which apply here.",
+        "They avoid the epidural risks of **neuraxial injury**, and can also be used as **rescue after open conversion**."
+      ]},
+      {"h": "2. Anatomy", "points": [
+        "The layers are **external oblique, internal oblique and transversus abdominis**, then **transversalis fascia and peritoneum**.",
+        "The wall is supplied by the **T6–T12 anterior rami plus L1**, which **run in the transversus abdominis plane between IO and TA**.",
+        "**T6–T9 enter the plane medially**, and the nerves form TAP and rectus sheath plexuses."
+      ]},
+      {"h": "3. Blocks for a laparotomy", "points": [
+        "A **lateral TAP block** at the mid-axillary line between 12th rib and iliac crest only covers **T10–T12**, so it **misses the upper abdomen**.",
+        "A **subcostal TAP covers T6–T9**; combining both bilaterally (**dual TAP**) means **four catheters** for continuous analgesia.",
+        "Lateral TAP uses **20–30 ml between IO and TA** per side, so with bilateral blocks you must **calculate the maximum total local anaesthetic dose**.",
+        "Ultrasound with a **constant needle view** improves accuracy and safety."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "These blocks give **mainly somatic analgesia**.",
+        "Visceral pain travels via **sympathetic plexuses**, is diffuse and poorly localised, and is **not covered by TAP**.",
+        "So the blocks must be **part of a multimodal plan**, combined with systemic analgesia."
+      ]}
+    ],
+    "followup": "What is the evidence for TAP blocks after caesarean section, and does it change if intrathecal opioid has been given?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 55-year-old woman is listed for a laparoscopic nephrectomy. You are considering a quadratus lumborum block because you hope it may provide some visceral analgesia.",
+    "questions": [
+      "Describe the anatomy of the posterior abdominal wall relevant to the QL block.",
+      "What are the different QL approaches and where is local anaesthetic placed?",
+      "Why might a QL block provide visceral analgesia when a TAP block does not?",
+      "What other posterior or fascial plane blocks are available?"
+    ],
+    "answer": [
+      {"h": "1. Posterior wall anatomy", "points": [
+        "**Quadratus lumborum** runs from the **iliac crest to the 12th rib**, with **psoas anterior-medial** to it.",
+        "The **thoracolumbar fascia has three layers**.",
+        "The **transversalis fascia is continuous with the endothoracic fascia**, providing a route for cranial spread."
+      ]},
+      {"h": "2. QL approaches", "points": [
+        "**QL1 (lateral)**: at the transversus abdominis aponeurosis.",
+        "**QL2 (posterior)**: between QL and latissimus dorsi.",
+        "**QL3 (transmuscular)**: between QL and psoas.",
+        "Use a **curvilinear probe** and **20–30 ml**."
+      ]},
+      {"h": "3. Visceral analgesia", "points": [
+        "Unlike TAP, the **QL block may spread paravertebrally**, which could reach visceral (sympathetic) nerves.",
+        "It has been studied in **caesarean section, laparotomy and laparoscopy**, and lateral QL in **hip surgery**.",
+        "However the **mechanism is still debated** and the evidence is limited."
+      ]},
+      {"h": "4. Other plane blocks", "points": [
+        "The **transversalis fascia plane block** targets the **T12–L1 lateral branches**, for **iliac crest graft and hernia** surgery.",
+        "The **erector spinae plane block** places **local anaesthetic deep to erector spinae**; it is **novel with limited evidence**.",
+        "A **posterior TAP** may last **up to 48 h**, although the **triangle of Petit landmark is unreliable**."
+      ]}
+    ],
+    "followup": "How could you extend the duration of an abdominal wall block beyond a single shot?"
+  }
+]

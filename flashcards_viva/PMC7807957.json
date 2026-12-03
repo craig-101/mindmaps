@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman with drug-refractory temporal lobe epilepsy due to hippocampal sclerosis is listed for anterior temporal lobectomy with intraoperative electrocorticography (ECoG). She takes carbamazepine and levetiracetam and is on a ketogenic diet.",
+    "questions": [
+      "What workup will she have had before surgery?",
+      "What are the important pre-operative considerations related to her antiepileptic drugs?",
+      "How will you plan your anaesthetic to allow ECoG?",
+      "Which drugs activate or suppress the ECoG?"
+    ],
+    "answer": [
+      {"h": "1. Workup", "points": [
+        "**3T MRI, video EEG and neuropsychology** to localise the focus and assess function.",
+        "If MRI-negative, **FDG-PET and ictal SPECT (SISCOM)**.",
+        "**Wada test or functional MRI** to establish language dominance.",
+        "Some need **invasive grids or SEEG for 1–2 weeks**, which carries a **9% morbidity**. After temporal lobectomy about **25% develop memory impairment**."
+      ]},
+      {"h": "2. AED considerations", "points": [
+        "**Continue AEDs unless the epileptologist advises otherwise**, and know her usual seizure pattern.",
+        "Screen for long-term effects: **low Na⁺, platelets and WCC, and abnormal LFTs**.",
+        "**Sodium-channel AEDs can cause Brugada-type ECG changes**, so check the ECG.",
+        "**Chronic AEDs cause resistance to neuromuscular blockers**; on a ketogenic diet use **saline, not Hartmann's**."
+      ]},
+      {"h": "3. Anaesthetic plan", "points": [
+        "**Maintain CPP and avoid raised ICP and N₂O**; avoid hypocapnia, which provokes seizures.",
+        "**Sevoflurane or isoflurane ≤1 MAC plus remifentanil 0.1–0.5 µg/kg/min**; deepen anaesthesia for pin insertion.",
+        "**No benzodiazepines at induction**, as they suppress the ECoG.",
+        "For recording, **lighten anaesthesia and warn her about awareness**; cross-match blood as for all craniotomies."
+      ]},
+      {"h": "4. Drug effects on ECoG", "points": [
+        "**Activate**: methohexital, etomidate, sevoflurane, ketamine; **alfentanil 20–100 µg/kg** is used to activate spikes.",
+        "**Suppress**: benzodiazepines, **N₂O >50%** and isoflurane.",
+        "**Propofol is variable** and dexmedetomidine is neutral.",
+        "**Burst suppression occurs above 1.5 MAC**; laudanosine, from atracurium, is epileptogenic."
+      ]}
+    ],
+    "followup": "How would you manage a seizure that occurs during cortical stimulation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old man with drug-refractory epilepsy and frequent drop attacks is having a vagus nerve stimulator inserted. During lead testing his HR falls suddenly from 70 to 30 beats/min. In a different theatre, a patient having awake craniotomy for a lesion near eloquent cortex has a focal seizure during mapping.",
+    "questions": [
+      "What surgical options exist for drug-refractory epilepsy?",
+      "What is VNS and what has happened during lead testing?",
+      "How would you manage the intraoperative seizure during mapping?",
+      "What are the postoperative concerns after epilepsy surgery?"
+    ],
+    "answer": [
+      {"h": "1. Surgical options", "points": [
+        "Epilepsy has an incidence of **about 50 per 100,000 per year** and a **sudden death risk 5.4 times controls**, so refractory cases warrant surgery.",
+        "**Resection**: anterior temporal lobectomy is the commonest; **hemispherectomy gives 60–90% seizure freedom but large blood loss**.",
+        "**Disconnection**: corpus callosotomy for drop attacks, or functional hemispherotomy; MRI-guided laser ablation (LITT) is an alternative.",
+        "**Neuromodulation**: VNS, DBS of the thalamus or responsive stimulation. Repeat surgery means more bleeding."
+      ]},
+      {"h": "2. VNS", "points": [
+        "The stimulator is placed on the **left vagus nerve**.",
+        "It produces **≥50% seizure reduction in more than 60%** of patients.",
+        "**Lead testing can cause bradycardia or asystole**, which is what has happened here.",
+        "The anaesthetist must anticipate this during lead testing and be ready to treat it."
+      ]},
+      {"h": "3. Seizure during mapping", "points": [
+        "Seizures may follow **pharmacoactivation or mapping**; treat them together with the neurophysiologist.",
+        "**First-line is ice-cold saline irrigation** of the cortex by the surgeon.",
+        "If it continues, give **propofol 10–30 mg**, then midazolam or thiopental.",
+        "Under GA, **TIVA is used for SSEPs and MEPs with a bite block**; awake craniotomy is used for eloquent cortex."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Delayed emergence is common**, and postoperative seizures should be expected.",
+        "**Don't miss AED doses**, and watch for **enzyme interactions**.",
+        "A **raised lactate after a seizure may mislead**.",
+        "**Minimise opioids** and use NSAIDs if safe."
+      ]}
+    ],
+    "followup": "Why is it important to avoid hypocapnia during epilepsy surgery?"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man who had CABG with a LIMA–LAD graft 12 years ago now has severe stenosis of a bioprosthetic aortic valve inserted at the same operation. Valve-in-valve was deemed unsuitable because of a small annulus. He has an ICD. He is listed for redo AVR via repeat sternotomy.",
+    "questions": [
+      "How does the risk of repeat cardiac surgery compare with a primary operation?",
+      "What are the indications for redo surgery after CABG or valve replacement?",
+      "What preoperative planning and imaging is required?",
+      "How would you manage his blood and his ICD before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "30-day mortality is **2–6 times that of a primary operation**: redo CABG 2.6–6.7% vs about 1%, redo valve 6–7% vs 3.5%.",
+        "About **10% of cardiac surgery is repeat surgery**; redo CABG is falling because of PCI, while redo valve surgery is rising because of bioprostheses.",
+        "Patients are older with more comorbidity, and repeat surgery **independently increases mortality**."
+      ]},
+      {"h": "2. Indications", "points": [
+        "After CABG, **PCI is first-line**; redo CABG is for diffuse disease or no patent LIMA–LAD.",
+        "**Bioprosthetic stenosis**: redo surgery unless the risk is prohibitive.",
+        "Valve-in-valve is unsuitable with a **mechanical valve, small annulus or infective endocarditis**.",
+        "In endocarditis, surgery is indicated for heart failure, abscess, heart block or emboli."
+      ]},
+      {"h": "3. Planning and imaging", "points": [
+        "**MDT** of surgeon, cardiologist, anaesthetist and radiologist; review **previous operation notes for graft routes**.",
+        "Re-entry is hardest at **3 weeks to 6 months** (dense adhesions) and after radiation.",
+        "**Angiography for all prior CABG**, with plans for patent grafts such as his LIMA.",
+        "**CT**: if the RV or grafts lie **within 1 cm of the sternum**, establish peripheral bypass first. Score risk with EuroSCORE2, NYHA and CCS."
+      ]},
+      {"h": "4. Blood and ICD", "points": [
+        "**Cross-matched blood in theatre on arrival**; stop antiplatelets and anticoagulants per guidance and treat preoperative anaemia.",
+        "Autologous donation may be used for rare blood groups.",
+        "Check the CIED preoperatively; set **asynchronous pacing** if needed and **turn the ICD off only after defibrillator pads are on**.",
+        "Reprogramme the device after surgery."
+      ]}
+    ],
+    "followup": "What would happen if his patent LIMA graft were injured during re-entry, and how is this avoided?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient is in the anaesthetic room. CT shows the right ventricle adherent to the back of the sternum, less than 1 cm away. The surgeon plans peripheral cardiopulmonary bypass before re-entry.",
+    "questions": [
+      "What preparations would you make before induction?",
+      "Compare the options for peripheral cannulation.",
+      "What are the advantages and costs of going on bypass before re-entry?",
+      "How can you help the surgeon during sternal re-entry?"
+    ],
+    "answer": [
+      {"h": "1. Before induction", "points": [
+        "**Team brief with defined rescue roles**.",
+        "**Defibrillator pads on before induction**, because internal defibrillation is slow to achieve through adhesions.",
+        "**Two wide-bore lines** with a rapid infuser and a platelet giving set.",
+        "**Arterial line before induction**, and TOE is advised."
+      ]},
+      {"h": "2. Cannulation sites", "points": [
+        "**Femoro-femoral** is commonest but gives **retrograde aortic flow with a stroke risk**.",
+        "The **axillary artery** is usually atheroma-free and gives **antegrade flow**.",
+        "An alternative to full peripheral bypass is to **prep the groins or place sheaths in advance**."
+      ]},
+      {"h": "3. Advantages and costs", "points": [
+        "Peripheral bypass gives a **still, empty heart**, allows cooling and permits **low-flow re-entry**.",
+        "The cost is **longer heparin exposure**, which brings more bleeding, AKI and stroke."
+      ]},
+      {"h": "4. During re-entry", "points": [
+        "The surgeon uses an **oscillating saw under direct vision**; have **heparin drawn up and blood in the room**.",
+        "A **ventilatory pause and reverse Trendelenburg** drop the heart away from the sternum.",
+        "A **patent IMA must not be touched**: injury carries about a **40% risk of infarction**.",
+        "**Report ST changes immediately**, as they may reflect vein graft emboli; retrograde cardioplegia is used with vein grafts."
+      ]}
+    ],
+    "followup": "Why are re-entry adhesions thought to be most dangerous between 3 weeks and 6 months after the first operation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During sternal re-entry in a redo patient without peripheral cannulation, the surgeon enters the right ventricle and there is torrential bleeding. The systolic pressure falls to 50 mmHg.",
+    "questions": [
+      "How would you manage this catastrophic haemorrhage?",
+      "What strategies reduce bleeding and transfusion?",
+      "How would you correct coagulopathy?",
+      "What are the main postoperative problems?"
+    ],
+    "answer": [
+      {"h": "1. Immediate management", "points": [
+        "The surgeon applies **direct pressure or re-opposes the sternal edges**.",
+        "**Heparinise and go on bypass** using cardiotomy suction to return shed blood.",
+        "If no cannulae can be placed, activate the **major haemorrhage protocol**.",
+        "**Accept relative hypotension briefly**; hypothermia with or without circulatory arrest may be needed for the repair."
+      ]},
+      {"h": "2. Blood conservation", "points": [
+        "**Tranexamic acid 10–100 mg/kg**, though high doses can cause seizures.",
+        "**Aprotinin**: avoid re-exposure within 6 months.",
+        "**Cell salvage**, retrograde autologous priming and acute normovolaemic haemodilution."
+      ]},
+      {"h": "3. Coagulopathy", "points": [
+        "Guide treatment with **viscoelastic tests**, and give **fibrinogen and PCC**.",
+        "Maintain **calcium, normothermia and normal pH**; **watch ionised calcium during transfusion**.",
+        "**DDAVP** for platelet dysfunction."
+      ]},
+      {"h": "4. Postoperative problems", "points": [
+        "**Anticipate inotropes and mechanical support**.",
+        "Bleeding and coagulopathy are common on ICU, so **keep warming going**.",
+        "Higher rates of **sternal wound infection and mediastinitis**.",
+        "Reprogramme any CIED. At a primary operation, shielding grafts and covering the heart can make future re-entry safer."
+      ]}
+    ],
+    "followup": "Why would you have the defibrillator pads attached before induction in a redo sternotomy?"
+  }
+]

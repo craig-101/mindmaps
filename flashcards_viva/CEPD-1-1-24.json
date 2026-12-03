@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old man with end-stage renal failure from diabetic nephropathy is called in for a cadaveric renal transplant. He is on haemodialysis via a left forearm AV fistula, is hypertensive and takes erythropoietin. Pre-dialysis bloods show Hb 9.5 g/dl and K⁺ 5.9 mmol/l; he dialysed earlier today with heparin.",
+    "questions": [
+      "What co-morbidities do you expect in a patient with end-stage renal failure?",
+      "How would you prepare him for theatre?",
+      "How would you induce anaesthesia? Would you use suxamethonium?",
+      "Which drugs would you choose or avoid for maintenance and analgesia, and why?"
+    ],
+    "answer": [
+      {"h": "1. Effects of ESRF", "points": [
+        "**Cardiovascular disease** is common: hypertension in about 80%, ischaemic heart disease and left ventricular failure.",
+        "**Anaemia** with low and dysfunctional platelets; erythropoietin typically keeps Hb around 9.5 g/dl, so his Hb is as expected.",
+        "Respiratory: **pulmonary oedema and effusions** from fluid overload.",
+        "**Autonomic neuropathy and slow gastric emptying**, which raise aspiration risk; diabetes is the commonest cause of ESRF (44%), adding to this."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Joint review** by nephrologist, surgeon and anaesthetist to optimise him before surgery.",
+        "**Dialyse to within 0.5 kg of dry weight**, correcting K⁺ and acid–base, but avoid leaving him hypovolaemic because a full circulation is needed for the graft.",
+        "**Reverse dialysis heparin** before surgery.",
+        "Antacid prophylaxis and consider RSI because of delayed gastric emptying.",
+        "Immunosuppression (ciclosporin, azathioprine, steroid) is started, with **IV methylprednisolone at induction**."
+      ]},
+      {"h": "3. Induction", "points": [
+        "**Secure the airway** because of aspiration risk; GA is preferred because regional techniques are often converted.",
+        "Titrate propofol, thiopental or etomidate carefully given his cardiovascular disease.",
+        "Suxamethonium raises K⁺ by about **0.5 mmol/l**; avoid it if K⁺ >5.5 mmol/l or with uraemic neuropathy, so **check K⁺ first** — at 5.9 mmol/l it should not be used.",
+        "**Protect the AV fistula**: no cannulae or cuffs on that arm, lines in the other arm, and palpate it during surgery."
+      ]},
+      {"h": "4. Drug choice", "points": [
+        "**Atracurium or cisatracurium**, which undergo Hofmann degradation independent of the kidney.",
+        "**Avoid pancuronium**, which is 80% renally excreted.",
+        "Isoflurane is suitable; **avoid enflurane** because of fluoride production.",
+        "**Fentanyl is fine**, but morphine's active metabolite **M6G accumulates**, so use reduced-dose morphine PCA postoperatively.",
+        "**No NSAIDs**; intercostal blocks carry a pneumothorax risk."
+      ]}
+    ],
+    "followup": "Why is a CVP line considered essential here, and what might make it difficult to site?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a cadaveric renal transplant in a 70 kg patient, the surgeon warns you that the vascular anastomoses are nearly complete and the clamps will soon be released. CVP is 6 mmHg and MAP 70 mmHg. The surgeon asks whether you will give dopamine to protect the kidney.",
+    "questions": [
+      "What are your haemodynamic goals at clamp release and how will you achieve them?",
+      "Which fluid would you use and why?",
+      "How would you respond to the request for dopamine? Which other drugs might be used?",
+      "How would you manage fluids after surgery and what would you do about sudden oliguria?"
+    ],
+    "answer": [
+      {"h": "1. Graft perfusion", "points": [
+        "Aim for a **full circulation at clamp release**: CVP ≥10–12 mmHg or PA diastolic ≥15 mmHg; his CVP of 6 is too low.",
+        "This may need **60–100 ml/kg**, i.e. 4.2–7 litres in this 70 kg patient over the case.",
+        "**Hypotension or hypovolaemia risks ATN** in the new kidney, jeopardising early graft function.",
+        "**Expect sudden haemorrhage** at clamp release and be ready to replace it."
+      ]},
+      {"h": "2. Fluid choice", "points": [
+        "**0.9% saline** is used because it contains **no K⁺ or lactate**, important in a patient prone to hyperkalaemia whose new kidney may not work immediately.",
+        "Warm all fluids and use forced-air warming."
+      ]},
+      {"h": "3. Diuretics and pressors", "points": [
+        "**Low-dose dopamine has no proven benefit** for the graft.",
+        "**Avoid α-agonists**, which may compromise graft perfusion; if inotropic support is needed, **dobutamine** is preferred.",
+        "**Mannitol 20–50 g** may be given; it can raise K⁺ and lower Na⁺.",
+        "**Furosemide 200–500 mg** is also used to promote diuresis."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "Give **0.9% saline 30 ml/h plus the previous hour's urine output** to match the graft's output.",
+        "**Sudden oliguria**: check the vascular anastomosis, as this may indicate a surgical problem.",
+        "Plan for **delayed graft function**, which occurs in about 30% of cadaveric grafts, so dialysis may still be needed.",
+        "Analgesia with reduced-dose morphine PCA; avoid NSAIDs."
+      ]}
+    ],
+    "followup": "What graft survival figures would you quote for cadaveric versus living donor kidneys, and what are the risks to a living donor?"
+  }
+]

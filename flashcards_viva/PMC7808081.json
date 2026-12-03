@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man with a cholesteatoma is listed for a canal wall down mastoidectomy. The surgeon wants facial nerve monitoring and a dry surgical field. He is otherwise fit, BP 130/80 mmHg, and he had severe PONV after a previous anaesthetic.",
+    "questions": [
+      "Why is the facial nerve at risk and how is it monitored?",
+      "How does facial nerve monitoring affect your choice of muscle relaxant?",
+      "How will you achieve a good surgical field?",
+      "How will you manage PONV and recovery?"
+    ],
+    "answer": [
+      {"h": "1. Facial nerve", "points": [
+        "The facial nerve **crosses the medial wall of the middle ear** and may be dehiscent (exposed).",
+        "Injury is rare (~0.1%) but **devastating**; drill heat can injure it even without contact.",
+        "**EMG electrodes** are placed in orbicularis oris and oculi.",
+        "The surgeon's stimulator uses about 0.1 mA on a bare nerve and 0.5–2 mA otherwise."
+      ]},
+      {"h": "2. Relaxants", "points": [
+        "Neuromuscular blockers **block the facial EMG** response.",
+        "Use a tracheal tube or SAD; if a relaxant is needed, give a **single dose of atracurium at induction only**.",
+        "A **TOF count of 3–4 does not hinder monitoring**.",
+        "Use **quantitative NMT** to confirm recovery before monitoring starts."
+      ]},
+      {"h": "3. Surgical field", "points": [
+        "Aim first for a **MAP about 80% of baseline**, here about 77 mmHg (baseline MAP about 97 mmHg); hypotension **does not guarantee** a dry field.",
+        "**10° head-up**, no tube ties, avoid fluid overload.",
+        "**Short inspiration, low PEEP and normocapnia**; keep ventilation unchanged as ETCO₂ falls with hypotension.",
+        "**TIVA** gives a better field and smoother extubation. Options to lower BP: remifentanil +1–2 ng/ml, propofol +0.5–2 µg/ml, esmolol 0.5 mg/kg then 50–200 µg/kg/min, labetalol 10–20 mg, magnesium 50 mg/kg or dexmedetomidine 0.5 µg/kg/h.",
+        "Put the BP cuff on the **opposite arm**."
+      ]},
+      {"h": "4. PONV and recovery", "points": [
+        "Middle ear surgery carries **high PONV risk from vestibular stimulation**.",
+        "Give **ondansetron plus dexamethasone** and use TIVA; cyclizine as rescue, betahistine for vertigo.",
+        "Avoid coughing at emergence; remifentanil helps.",
+        "An LA-soaked canal pack helps analgesia, and **most patients go home the same day**."
+      ]}
+    ],
+    "followup": "Why should nitrous oxide be avoided in middle ear surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old boy with congenital severe–profound sensorineural hearing loss is listed for a cochlear implant. His parents say he has been told he has a 'syndrome' but are unsure of the name. He weighs 12 kg.",
+    "questions": [
+      "What is a cochlear implant and why is timing important?",
+      "What specific issues would you look for preoperatively?",
+      "How is electrode placement confirmed and how does that influence your anaesthetic?",
+      "How does the normal middle ear amplify sound?"
+    ],
+    "answer": [
+      {"h": "1. Cochlear implant", "points": [
+        "Used for **severe–profound sensorineural hearing loss**.",
+        "Children should be implanted **before 30 months**, so this child is within the window.",
+        "An **electrode is inserted into the scala tympani** of the cochlea."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "Look for **syndromes** such as Stickler or Klippel–Feil, which affect the airway.",
+        "**Congenital deafness: check the ECG for long QT**.",
+        "Communication: face the patient in good light to aid lip reading (for older patients and parents).",
+        "Flag patients unsuited to deliberate hypotension."
+      ]},
+      {"h": "3. Confirming placement", "points": [
+        "Placement is checked by **neural response telemetry (NRT) or the stapedius reflex**.",
+        "**Volatiles suppress the stapedius reflex; TIVA does not**, so TIVA is helpful.",
+        "Facial nerve monitoring also requires limited use of relaxants.",
+        "**Avoid N₂O** because it changes middle ear pressure; desflurane alters pressure more than isoflurane."
+      ]},
+      {"h": "4. Middle ear physiology", "points": [
+        "Sound passes from the **tympanic membrane via the malleus, incus and stapes**.",
+        "The stapes sits in the oval window; the **round window relieves pressure**.",
+        "The area ratio gives a **gain of up to 27 dB**.",
+        "The Eustachian tube links the middle ear to the nasopharynx. Middle ear sensation is from the glossopharyngeal nerve."
+      ]}
+    ],
+    "followup": "Which hypotensive drugs could you use if the field is still bloody despite positioning and TIVA?"
+  }
+]

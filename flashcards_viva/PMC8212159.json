@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old ASA 1 woman is having hysteroscopic resection of a large submucous fibroid under general anaesthesia with a supraglottic airway. The procedure has been going for 70 minutes. The nurse reports that the fluid deficit of 0.9% saline distension medium has just reached 1,600 ml.",
+    "questions": [
+      "How are hysteroscopic procedures classified by complexity, and where does this case sit?",
+      "Why is fluid absorbed during hysteroscopy, and what are the risks?",
+      "What should happen now?",
+      "How would your concerns differ if glycine 1.5% were being used?",
+      "What other immediate complications might occur?"
+    ],
+    "answer": [
+      {"h": "1. RCOG levels", "points": [
+        "**Level 1**: diagnostic, biopsy, simple polyp. **Level 2**: tubal cannulation, pedunculated fibroid, large polyp.",
+        "**Level 3**: septum, endometrial resection/ablation, **submucous fibroid**, so this is a level 3 case.",
+        "Risk also rises with cervical stenosis, malposition and a poor view.",
+        "Patients are often ASA 1–2 and seen as low risk, yet **near-fatal and fatal events** are reported."
+      ]},
+      {"h": "2. Fluid absorption", "points": [
+        "Medium is absorbed via **venous sinuses and the tubes**, increasing with **time, pressure and deep fibroids**: all present here.",
+        "With isotonic media the risk is **fluid overload**; a deficit **above 2,500 ml** defines isotonic overload and **above 1,000 ml is high risk**.",
+        "Hypotonic media add **hyponatraemia, a TURP-like syndrome and glycine toxicity**."
+      ]},
+      {"h": "3. What to do now", "points": [
+        "The **alert-and-stop threshold for saline is 1,500 ml**, so the surgeon should be told and the procedure stopped.",
+        "These limits should have been **agreed with the surgeon at the team brief**.",
+        "**Restrict IV fluids** and **keep MAP normal** during long resections.",
+        "Assess for overload; **check sodium** with a large deficit."
+      ]},
+      {"h": "4. Glycine 1.5%", "points": [
+        "Glycine is hypotonic, so the **alert-and-stop threshold is lower: 750 ml**.",
+        "Absorption causes **hyponatraemia** and a **TURP-like syndrome** with **glycine toxicity**.",
+        "**Check sodium** whenever hypotonic media are used; **0.9% saline** is the preferred medium where possible."
+      ]},
+      {"h": "5. Other immediate complications", "points": [
+        "**Arrhythmias** with cervical dilatation.",
+        "**Uterine perforation (0.8–1.5%)** and **haemorrhage (2.4%)** are the commonest serious complications.",
+        "**Venous gas embolism** and **electrosurgical burns**."
+      ]}
+    ],
+    "followup": "What features would make you suspect a uterine perforation, and how would you respond?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During operative hysteroscopy with electrocautery in a 45-year-old woman, the end-tidal CO₂ suddenly falls from 4.8 to 2.1 kPa. Her BP drops to 65/30 mmHg and SpO₂ falls to 86%. She is in a head-down position.",
+    "questions": [
+      "What is the likely diagnosis, and why does it occur in hysteroscopy?",
+      "How would you recognise it?",
+      "How would you manage it?",
+      "How can it be prevented?"
+    ],
+    "answer": [
+      {"h": "1. Venous gas embolism", "points": [
+        "**Venous gas embolism is the leading cause of death** in operative hysteroscopy and the most serious complication.",
+        "Emboli were seen on **TOE in 49 of 50 patients**, so subclinical emboli are almost universal.",
+        "Gas comes from **room air or electrocautery**, entering through open venous sinuses."
+      ]},
+      {"h": "2. Recognition", "points": [
+        "A **sudden fall in ETCO₂** is the warning sign.",
+        "**Hypotension and hypoxia** follow.",
+        "A **mill-wheel murmur** may be heard."
+      ]},
+      {"h": "3. Management", "points": [
+        "**Stop surgery, lie her supine**, disconnect the distension media and **occlude the cervix** to prevent more gas entering.",
+        "Give **FiO₂ 1.0** and support MAP.",
+        "If massive, **CPR or ECMO**.",
+        "Consider **aspiration via a central venous catheter**, the left lateral position and hyperbaric oxygen."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "**Avoid steep Trendelenburg** and keep the fluid bag **less than 1 m above the patient**.",
+        "Keep **distension pressure below 100 mmHg** and **maintain normal MAP**.",
+        "**Avoid nitrous oxide**, which would expand gas emboli.",
+        "Most complications can be prevented by **attention to risk factors**."
+      ]}
+    ],
+    "followup": "What late complications of operative hysteroscopy might present after discharge?"
+  }
+]

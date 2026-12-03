@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with COPD (predicted body weight 70 kg) is undergoing a right upper lobectomy via thoracotomy in the left lateral position with a left double-lumen tube. Twenty minutes into one-lung ventilation on FiO₂ 0.6, his SpO₂ has drifted gradually from 96% to 88%. BP is 115/70 mmHg and airway pressures are stable.",
+    "questions": [
+      "Why does hypoxaemia occur during one-lung ventilation?",
+      "What features put this patient at risk?",
+      "How would you manage this gradual desaturation?",
+      "What ventilation strategy would you use for his dependent lung?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Hypoxaemia (SaO₂ <90% on FiO₂ 1.0) occurs in about **5% of OLV cases**.",
+        "OLV creates an **obligatory right-to-left shunt** through the non-ventilated lung, but **low V/Q regions are the main mechanism**.",
+        "GA and neuromuscular block **lower FRC below closing capacity**, and positive pressure ventilation favours the non-dependent lung, worsening V/Q in the dependent lung.",
+        "**Hypoxic pulmonary vasoconstriction** limits the shunt: it starts at PAO₂ ~11–12 kPa, is maximal at ~9 kPa, and cuts non-dependent lung flow to ~20% of cardiac output.",
+        "HPV is biphasic, plateauing at 20–30 min with a second phase from 40 min."
+      ]},
+      {"h": "2. His risk factors", "points": [
+        "**Chronic lung disease** and **age**.",
+        "**Right-sided surgery**, so the smaller left lung is dependent and ventilated.",
+        "Other risk factors to check: obesity, poor oxygenation before OLV, previous resection of the dependent lung, and supine or alternating OLV."
+      ]},
+      {"h": "3. Managing gradual hypoxaemia", "points": [
+        "Increase **FiO₂ to 1.0**, check tube position with the **bronchoscope**, suction secretions and look for bleeding.",
+        "In COPD, consider **gas trapping**: disconnect briefly and slow the rate.",
+        "**Recruit the dependent lung and titrate PEEP** (recruitment may briefly drop SaO₂ and BP).",
+        "Keep **cardiac output at baseline**: low output lowers SvO₂ and PaO₂, while high output increases shunt fraction; phenylephrine 100–200 µg bolus can help.",
+        "Then treat the operative lung: **O₂ insufflation, CPAP 2–10 cmH₂O, or intermittent two-lung ventilation**; finally the surgeon can clamp the pulmonary artery, or use inhaled NO or epoprostenol."
+      ]},
+      {"h": "4. Lung-protective OLV", "points": [
+        "**Pressure control** is preferred.",
+        "Tidal volume **4–5 ml/kg PBW (280–350 ml for him)** with peak pressure <25 cmH₂O.",
+        "Rate 15–20 with **permissive hypercapnia**, but **avoid hypocapnia**, which blunts HPV.",
+        "FiO₂ ≤0.6 where possible; PEEP 3–5 cmH₂O individualised, avoiding >8–10.",
+        "Ventilate the dependent lung **near FRC, where PVR is lowest**; recruitment at 30–40 cmH₂O for 10–25 s."
+      ]}
+    ],
+    "followup": "Which anaesthetic drugs and physiological changes inhibit hypoxic pulmonary vasoconstriction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a left lower lobectomy in the right lateral position, a 59-year-old woman's SpO₂ falls abruptly from 97% to 78% over one minute. Her BP drops to 75/40 mmHg and the surgeon is dissecting near the hilum.",
+    "questions": [
+      "What are your immediate actions?",
+      "What causes of sudden severe hypoxaemia would you consider?",
+      "How can hypoxaemia during OLV be prevented in the first place?",
+      "How do special situations such as VATS, robotic surgery and previous bleomycin alter your approach?"
+    ],
+    "answer": [
+      {"h": "1. Immediate actions", "points": [
+        "**Tell the surgeon and resume two-lung ventilation on FiO₂ 1.0**.",
+        "Support the circulation with **fluids and vasopressors**.",
+        "Perform **bronchoscopy** to check the tube and airway.",
+        "Use **TOE** if a cardiac or embolic cause is suspected."
+      ]},
+      {"h": "2. Causes of abrupt hypoxaemia", "points": [
+        "**Haemorrhage** – particularly relevant with hilar dissection.",
+        "**Malpositioned double-lumen tube**.",
+        "**Tension pneumothorax in the dependent lung**.",
+        "**Gas embolism, RV failure or pulmonary embolism**, which TOE can help identify."
+      ]},
+      {"h": "3. Prevention", "points": [
+        "Ventilate the dependent lung near FRC and ensure **full collapse of the operative lung**.",
+        "**Bronchoscopic check and suction** after positioning.",
+        "**Treat hypertension with opioid rather than vasodilators**, because vasodilators inhibit HPV.",
+        "Apply **CPAP 2–5 cmH₂O to the non-dependent lung** if needed.",
+        "Preserve HPV with IV agents and epidural; volatiles inhibit HPV but only minimally at clinical doses. Avoid severe anaemia and excess fluid.",
+        "**Preoxygenate head-up** to prolong safe apnoea."
+      ]},
+      {"h": "4. Special situations", "points": [
+        "**VATS**: CO₂ insufflation is used; CPAP 2 cmH₂O barely obscures the surgical view.",
+        "**Robotic surgery**: the table is turned away, so the procedure should be **abandoned if hypoxaemia is refractory**.",
+        "**Bilateral surgery**: the second side is worse because of atelectasis and persistent HPV.",
+        "**Previous bleomycin**: target SaO₂ 88–92% (85–90% if severe).",
+        "**ECMO** should only be used when planned electively."
+      ]}
+    ],
+    "followup": "What is the incidence and mortality of acute lung injury after lung resection, and how does your ventilation strategy aim to reduce it?"
+  }
+]

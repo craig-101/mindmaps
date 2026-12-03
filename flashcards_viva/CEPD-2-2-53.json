@@ -1,0 +1,111 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man is undergoing posterior fossa craniotomy in the sitting position under GA with volume-controlled ventilation. An hour into the case the ETCO₂ falls suddenly from 4.8 to 2.9 kPa, SpO₂ drops to 91%, HR rises to 118 beats/min and BP falls to 85/50 mmHg.",
+    "questions": [
+      "What is the likely diagnosis, and what else could cause this picture?",
+      "Explain the pathophysiology of what is happening.",
+      "How would you manage this immediately?",
+      "How could this have been anticipated or prevented?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and differentials", "points": [
+        "This is most likely **venous air embolism (VAE)**: the sitting craniotomy has an incidence **up to 100%**.",
+        "Signs include a **falling ETCO₂ and SpO₂, tachycardia, hypotension and arrhythmia**; the mill-wheel murmur is a late sign.",
+        "Differentials include **PE, pneumothorax, bronchospasm, cardiogenic or septic shock, hypovolaemia and anaphylaxis**.",
+        "**Clinical signs are late indicators** of VAE, so the monitor changes should prompt action before they appear."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "A large bolus causes an **'air lock' in the RV outflow tract**, obstructing cardiac output.",
+        "Slower entry produces **pulmonary hypertension and RV failure**.",
+        "**Microbubbles activate neutrophils** and can cause pulmonary oedema.",
+        "Air can cross to the arterial side **paradoxically via a PFO (present in ~27%) or transpulmonary**, so paradoxical embolism can occur without a PFO."
+      ]},
+      {"h": "3. Immediate management", "points": [
+        "**ABC and 100% oxygen**; start CPR if needed and do not delay CPR to place a line.",
+        "**Stop further entry**: tell the surgeon, flood the field with saline, lower the site, and use Valsalva or jugular compression.",
+        "**Stop N₂O**, which is 34 times more soluble than N₂ and would expand the bubbles.",
+        "**Aspirate via a right atrial CVC**, ideally a multi-orifice catheter; give inotropes and consider left lateral (Durant) or head-down positioning to clear the air lock."
+      ]},
+      {"h": "4. Anticipation and prevention", "points": [
+        "**Identify high-risk cases and screen for PFO** before sitting procedures.",
+        "**Keep the surgical site close to heart level**, fluid load the patient and use jugular compression.",
+        "**Avoid PEEP in sitting cases**, because it increases the risk of paradoxical air embolism (PAE).",
+        "Watch the **ETCO₂ in every high-risk case**."
+      ]}
+    ],
+    "followup": "Why are steroids and heparin not recommended in the treatment of gas embolism?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner tells you that gas embolism is not confined to neurosurgery and asks you to discuss the monitoring and the high-risk situations you would consider in general anaesthetic practice.",
+    "questions": [
+      "Outside neurosurgery, which procedures carry a risk of gas embolism?",
+      "Compare the monitors available to detect venous air embolism.",
+      "What precautions reduce air entry during central line insertion and use?",
+      "What factors determine how harmful an embolus will be?"
+    ],
+    "answer": [
+      {"h": "1. High-risk procedures", "points": [
+        "**Caesarean section (40%) and hip arthroplasty (30%)** have a high incidence.",
+        "**CVC insertion or disconnection** can entrain air.",
+        "**Laparoscopy, endoscopy and use of hydrogen peroxide** can introduce gas.",
+        "This is why **air embolism risk is not confined to neurosurgery**."
+      ]},
+      {"h": "2. Monitors", "points": [
+        "**TOE is the most sensitive**, detecting about 0.02 ml/kg.",
+        "**Precordial Doppler** detects about 0.2 ml/kg.",
+        "**ETCO₂** detects about 0.4 ml/kg and is the most practical routine monitor.",
+        "**End-tidal N₂ is specific** for air; clinical signs appear late. **No single monitor is fully sensitive and specific.**"
+      ]},
+      {"h": "3. Line precautions", "points": [
+        "Place patients **head-down for neck CVCs** so venous pressure at the site is positive.",
+        "Use **air-free giving sets** and **occlusive dressings**.",
+        "**Close open veins quickly**.",
+        "Site the **CVC tip 2 cm below the SVC–RA junction**."
+      ]},
+      {"h": "4. Determinants of harm", "points": [
+        "Harm depends on the **rate and volume of entry and the patient's position**.",
+        "A **14 G cannula with a 5 cmH₂O gradient can entrain 100 ml/s**, so large volumes can enter quickly.",
+        "**Children are more vulnerable**.",
+        "Arterial emboli to the **coronary or cerebral circulation** cause harm with far smaller volumes than venous emboli."
+      ]}
+    ],
+    "followup": "Why is the end-tidal CO₂ reduced in venous air embolism?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman has had a laparoscopic procedure with CO₂ insufflation. During the case there was a sudden fall in ETCO₂ and hypotension that recovered after the insufflation was stopped. In recovery she is slow to wake and then becomes confused; fundoscopy shows bubbles in the retinal vessels.",
+    "questions": [
+      "What has happened?",
+      "How can gas reach the arterial circulation?",
+      "What are the features of arterial gas embolism?",
+      "What is the definitive treatment?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is **arterial (paradoxical) gas embolism** following a venous gas embolism during insufflation.",
+        "**Delayed waking, confusion and retinal bubbles** point to cerebral arterial involvement.",
+        "Stopping insufflation was correct, as it **stops further gas entry**."
+      ]},
+      {"h": "2. Route to the arterial side", "points": [
+        "Gas may cross a **patent foramen ovale, present in about 27%** of people.",
+        "It can also pass **transpulmonary**, so **paradoxical embolism can occur without a PFO**.",
+        "PEEP increases the risk of paradoxical air embolism, which is why it is avoided in sitting cases."
+      ]},
+      {"h": "3. Features", "points": [
+        "**Coronary embolism** causes ischaemia and cardiac arrest.",
+        "**Cerebral embolism** causes anything from confusion to coma.",
+        "**Delayed waking and retinal bubbles** may be seen.",
+        "Patients **can improve and then relapse**, so apparent recovery should not reassure."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "Start with **ABC and 100% oxygen**, and **stop N₂O**, which would expand the bubbles.",
+        "Support the circulation with **inotropes** as needed.",
+        "**Hyperbaric oxygen is the treatment of choice for arterial gas embolism**, so early referral is needed.",
+        "Steroids and heparin are **not recommended**."
+      ]}
+    ],
+    "followup": "Why does nitrous oxide make gas embolism worse?"
+  }
+]

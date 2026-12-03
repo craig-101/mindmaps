@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A fit 19-year-old man is having an arthroscopic shoulder procedure under general anaesthesia with sevoflurane after an uneventful induction. Forty minutes in, his ETCO₂ climbs from 5.0 to 8.5 kPa despite increased minute ventilation, heart rate rises to 135 beats/min and SpO₂ falls to 93%. His temperature is 37.6°C. He has had three previous uneventful anaesthetics.",
+    "questions": [
+      "What is your differential diagnosis?",
+      "Why do you suspect malignant hyperthermia, and what is the underlying mechanism?",
+      "Describe your immediate management.",
+      "How do you give dantrolene and what supportive measures are required?"
+    ],
+    "answer": [
+      {"h": "1. Differentials", "points": [
+        "**Light anaesthesia** or **circuit problems** can raise ETCO₂ and heart rate.",
+        "Sepsis, tourniquet, anaphylaxis.",
+        "**Phaeochromocytoma, thyroid storm**, cerebral ischaemia and other myopathies."
+      ]},
+      {"h": "2. MH and its mechanism", "points": [
+        "The **first signs are rising ETCO₂ and tachycardia**, followed by unstable BP, falling SpO₂ and then temperature rise — **temperature is a late sign**, so a near-normal temperature does not exclude MH.",
+        "Typical patients are **young males**, often after about **3 prior uneventful GAs**.",
+        "Mechanism: an **uncontrolled rise in muscle Ca²⁺** causes continuous actin–myosin interaction (rigidity) and hypermetabolism (glycolysis, ATP demand); muscle is 40% of body mass, so CO₂ and heat production are huge.",
+        "Rhabdomyolysis via phospholipases leads to **hyperkalaemia** (arrhythmias), **myoglobin** (renal failure) and **DIC**."
+      ]},
+      {"h": "3. Immediate treatment", "points": [
+        "**Stop volatiles** and hyperventilate with **100% O₂ at high flows**.",
+        "**Switch to TIVA** and ask the surgeon to finish quickly.",
+        "**Active cooling**, avoiding vasoconstriction.",
+        "Know where the MH box is and **assign one person to mix dantrolene**."
+      ]},
+      {"h": "4. Dantrolene and supportive care", "points": [
+        "Dantrolene acts at the **T-tubule/sarcoplasmic reticulum interface**; each vial is 20 mg with 3 g mannitol, so mixing is labour-intensive.",
+        "**Repeat until signs settle**: average total 3 mg/kg, up to 10 mg/kg; current practice is a **2.5 mg/kg initial bolus**.",
+        "**Bicarbonate** for acidosis and **insulin–dextrose** for hyperkalaemia.",
+        "Maintain urine output **≥2 ml/kg/h** and alkalinise to protect the kidneys from myoglobin.",
+        "**Avoid calcium channel blockers**."
+      ]}
+    ],
+    "followup": "Recurrence after successful treatment is rare — so what would you want to monitor in the 24 hours after this event and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 7-year-old boy receives suxamethonium for a rapid sequence induction for an appendicectomy. Two minutes later you cannot open his mouth to intubate. His father later tells you that a cousin was diagnosed with malignant hyperthermia.",
+    "questions": [
+      "How do you interpret this masseter spasm?",
+      "How would you refer and investigate this family?",
+      "What do you know about the genetics of MH?",
+      "How would you anaesthetise a known MH-susceptible patient?"
+    ],
+    "answer": [
+      {"h": "1. Masseter spasm", "points": [
+        "Defined as **inability to open the mouth 2 min after suxamethonium**, or resistance persisting at 4 min.",
+        "About **25% prove MH-susceptible**, so excessive rigidity after suxamethonium **warrants MH investigation**.",
+        "**Generalised rigidity is never normal**."
+      ]},
+      {"h": "2. Investigation", "points": [
+        "**Refer all suspected cases** to the specialist unit (Leeds).",
+        "Send the anaesthetic charts and a **24 h CK**.",
+        "Definitive test is the **in vitro contracture test (IVCT)** with halothane and caffeine on a **vastus muscle biopsy**."
+      ]},
+      {"h": "3. Genetics", "points": [
+        "**Autosomal dominant** inheritance.",
+        "**RYR1** (ryanodine receptor) mutations account for more than 60% of families.",
+        "A DNA test can **confirm** susceptibility in relatives with a known family mutation but **cannot exclude** it.",
+        "Linked to **central core disease**.",
+        "Genetic prevalence is 1 in 5000–10 000, but reactions occur in only 1 in 40 000–100 000 anaesthetics."
+      ]},
+      {"h": "4. Anaesthetising MH-susceptible patients", "points": [
+        "**Avoid volatiles and suxamethonium**.",
+        "Prepare the machine: **remove vaporisers, flush for 20–30 min and use a new circuit**; activated charcoal filters now allow faster preparation.",
+        "**Regional anaesthesia, TIVA, N₂O and non-depolarising relaxants are all safe**.",
+        "**No prophylactic dantrolene**."
+      ]}
+    ],
+    "followup": "A patient develops a pyrexia on the ward after an uneventful anaesthetic. Is this MH?"
+  }
+]

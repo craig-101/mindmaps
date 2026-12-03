@@ -1,0 +1,117 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old man sustained 40% total body surface area flame burns in a house fire 3 weeks ago and is intubated on the burns ICU. He is listed for tangential excision and grafting of 10% TBSA. He is pyrexial and vasodilated, and the theatre team ask whether they can use suxamethonium for re-intubation if the tube is lost.",
+    "questions": [
+      "How has his burn altered his response to neuromuscular blocking drugs?",
+      "How do the burn and its sequelae alter drug handling more generally?",
+      "How would you manage his existing airway and ventilation in theatre?",
+      "What are the implications of the planned excision for blood loss and access?"
+    ],
+    "answer": [
+      {"h": "1. Neuromuscular blockers", "points": [
+        "Burns cause proliferation of **extrajunctional acetylcholine receptors**, so suxamethonium causes an exaggerated K⁺ efflux.",
+        "**Hyperkalaemia** is seen from about 9 days and **cardiac arrest** has been reported from 21 days, so at 3 weeks suxamethonium is contraindicated.",
+        "It should be avoided for up to 10 weeks, and some authorities say up to 1 year.",
+        "Conversely there is **resistance to non-depolarising relaxants** from about 1 week, lasting around 8 weeks, because of the receptor proliferation.",
+        "The vecuronium ED50 is about **3 times normal**, so higher doses titrated to effect are needed."
+      ]},
+      {"h": "2. Altered pharmacology", "points": [
+        "**Big fluid shifts** and a **high metabolic rate** alter pharmacokinetics.",
+        "**Low albumin** increases the free fraction of acidic drugs, whereas **raised α1-acid glycoprotein** reduces the free fraction of basic drugs.",
+        "Total plasma drug levels may therefore mislead, because it is the free drug that acts.",
+        "Sepsis, SIRS and altered compartments and receptors make drug effects **unpredictable**, so titrate everything to effect."
+      ]},
+      {"h": "3. Airway and ventilation", "points": [
+        "**Check and secure the existing tube** before moving him, as facial swelling, dressings and prone positioning make loss of the tube dangerous.",
+        "Smoke inhalation may have left **secretions, bronchospasm or ARDS**.",
+        "He is hypermetabolic and needs a **high minute volume**, so an ICU ventilator with PEEP may be required.",
+        "Because he is hypermetabolic, fasting should be minimised; intubated patients can be **fed in theatre**.",
+        "ICU patients should be transferred to theatre **fully monitored**."
+      ]},
+      {"h": "4. Blood loss and access", "points": [
+        "Expect to lose **3–4% of blood volume per 1% TBSA excised**, so a 10% excision could cost 30–40% of his blood volume.",
+        "**Red cells and clotting factors** should be available before starting.",
+        "Access may need **unusual sites or central lines**, which carry infection and thrombosis risks in burns patients.",
+        "Surgeons can reduce loss with **topical or infiltrated adrenaline**."
+      ]}
+    ],
+    "followup": "Why can SpO₂ be misleading in a patient with recent smoke inhalation, and how would you confirm oxygenation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman with 30% TBSA scalds is returning to theatre for her fourth dressing change and grafting under general anaesthesia. She has burns over her chest and all four limbs. Theatre is cool, and the surgeons expect a long case including a period prone.",
+    "questions": [
+      "How would you monitor her when there is little intact skin?",
+      "How will you maintain her temperature, and why does it matter?",
+      "What fasting and positioning considerations apply?",
+      "How would you manage her pain around repeated procedures?"
+    ],
+    "answer": [
+      {"h": "1. Monitoring", "points": [
+        "ECG electrodes can be attached with **staples or needles** where there is no intact skin.",
+        "SpO₂ probes can be placed on the **lips or tongue**; **carboxyhaemoglobin causes SpO₂ error**, so readings may be unreliable.",
+        "**End-tidal CO₂ under-reads** in these patients, so check arterial blood gases.",
+        "Invasive lines carry **infection and thrombosis risks**, so weigh their benefit carefully."
+      ]},
+      {"h": "2. Temperature", "points": [
+        "**Hypothermia worsens outcome** in burns, and large exposed areas lose heat rapidly.",
+        "Warm the theatre to around **30°C**.",
+        "Use **warmed rapid infusers and forced-air warming**.",
+        "Regional anaesthesia is unhelpful in major burns, so it is not a solution to thermal or pain problems here.",
+        "Do not take a patient to theatre until **resuscitated and warm**."
+      ]},
+      {"h": "3. Fasting and positioning", "points": [
+        "She is **hypermetabolic**, so fasting should be minimised.",
+        "A **1-hour fast** has been used without aspiration being seen.",
+        "Long and prone cases require **meticulous padding and positioning**.",
+        "Major burns need anaesthesia many times, so each episode must be planned to limit cumulative harm."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "Background analgesia: **IV opioids or PCA**, stepping down to oral as she improves.",
+        "For dressings use **titrated opioid**, or **TCI alfentanil** at high targets.",
+        "Titrate IV opioids and **avoid IM or SC routes** in the face of large fluid shifts.",
+        "Use NSAIDs with **caution** because of the risks to the kidneys and stomach.",
+        "**Lidocaine spray to donor sites** reduces opioid requirements.",
+        "Entonox may be used only if her FiO₂ requirement is **below 50%**."
+      ]}
+    ],
+    "followup": "Which induction agents would you consider for her, and does the choice of volatile agent alter outcome?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old man is brought in from a warehouse fire involving burning PVC and polyurethane foam. He has facial burns and singed nasal hair, and his voice is becoming hoarse. He is haemodynamically stable at present.",
+    "questions": [
+      "What airway and respiratory problems do you anticipate, and over what time course?",
+      "What toxic products of combustion concern you?",
+      "How would you approach securing his airway?",
+      "Describe the circulatory changes you expect over the coming days."
+    ],
+    "answer": [
+      {"h": "1. Airway problems", "points": [
+        "The **upper airway swells for days**, so an airway that is adequate now may become impossible to secure later.",
+        "Smoke inhalation causes **secretions, bronchospasm and ARDS**.",
+        "Weeks to months later, **scarring and contractures** can make airway management difficult again.",
+        "Airway compromise together with suxamethonium hyperkalaemia and NDMR resistance makes airway management in burns particularly difficult."
+      ]},
+      {"h": "2. Toxic products", "points": [
+        "Burning PVC and polyurethane release **hydrogen chloride, phosgene and cyanide**.",
+        "Carboxyhaemoglobin causes **SpO₂ error**, so pulse oximetry can be falsely reassuring.",
+        "Arterial blood gases should be checked, since end-tidal CO₂ also under-reads."
+      ]},
+      {"h": "3. Securing the airway", "points": [
+        "Where there is doubt about the airway, use an **awake fibreoptic or gas induction**.",
+        "Suxamethonium-induced hyperkalaemia is seen **from about 9 days**, so it is not yet a concern at this early stage.",
+        "Once secured, the tube must be **checked and fixed carefully**, as swelling will make re-intubation harder.",
+        "Late contractures are best managed with a **fibreoptic** technique."
+      ]},
+      {"h": "4. Circulation", "points": [
+        "**Local and systemic capillary leak** produce early **relative hypovolaemia**.",
+        "Later he becomes **hyperdynamic and vasodilated**, consistent with SIRS.",
+        "**Circulating factors depress the myocardium**, which may limit his ability to compensate.",
+        "Anaesthetists lead on resuscitation, intensive care and analgesia in these patients."
+      ]}
+    ],
+    "followup": "Should he receive prophylactic antibiotics, and how should antibiotic therapy be managed in burns?"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old man is brought to the emergency department after an assault. He has gross facial swelling, a mobile maxilla, blood in the mouth and loose teeth. He smells of alcohol, is agitated, and has a GCS of 13. SpO₂ is 89% on a face mask; a cervical collar is in place.",
+    "questions": [
+      "What are the threats to this man's airway?",
+      "What simple measures would you take immediately?",
+      "How would you secure his airway, and what preparations would you make?",
+      "What would you do if you could neither intubate nor ventilate him?",
+      "What other injuries must you not miss?"
+    ],
+    "answer": [
+      {"h": "1. Airway threats", "points": [
+        "**Disrupted anatomy** and foreign bodies make both mask ventilation and laryngoscopy unpredictable.",
+        "**Blood, teeth and oedema** can obstruct the airway or be aspirated, and swelling worsens over time.",
+        "**Intoxication, head injury and any opioids** given depress airway reflexes and consciousness.",
+        "He must be treated as having a **full stomach** and a **possible cervical spine injury**, which limits positioning."
+      ]},
+      {"h": "2. Simple manoeuvres", "points": [
+        "Manage him by **ABC** like every trauma patient; **treat hypoxia first**, because agitation often improves once he is oxygenated.",
+        "If he is conscious and the spine allows, **let him sit up** so blood drains forwards and the airway stays open.",
+        "**Jaw thrust** and the **lateral position** help clear blood and secretions.",
+        "A mobile maxilla that has fallen back can be **pulled forward** to relieve obstruction."
+      ]},
+      {"h": "3. Securing the airway", "points": [
+        "**RSI and tracheal intubation** is the technique of choice in most trauma and is usually safest, though not always.",
+        "Preoxygenate, apply **cricoid pressure** and **manual in-line stabilisation**, with the **most senior anaesthetist** present.",
+        "Have a **bougie, alternative blades and a failed-intubation plan** ready, and a **cricothyroidotomy kit open**.",
+        "**Gas induction** is an option where obstruction is the main concern; **awake fibreoptic** intubation with topical local anaesthetic and no sedation if laryngoscopy looks impossible.",
+        "If he cannot be safely anaesthetised, an **awake tracheostomy under local anaesthesia** is the preferred surgical airway."
+      ]},
+      {"h": "4. Can't intubate, can't ventilate", "points": [
+        "Proceed to a **cricothyroid cannula**, using a **purpose-made cannula** rather than an improvised one.",
+        "Oxygenate by **jet ventilation**, watching closely for **barotrauma**.",
+        "Retrograde intubation, a laryngeal mask or a light wand are other described options in the difficult airway.",
+        "This 2001 review predates current guidance, so current **DAS and trauma airway guidance** should be followed."
+      ]},
+      {"h": "5. Don't miss", "points": [
+        "**Basal skull fracture** (Battle's sign, raccoon eyes): avoid the **nasal route** for tubes.",
+        "**Hidden haemorrhage elsewhere**: hypotension with an apparently isolated facial injury means look elsewhere.",
+        "**Head injury**: he needs an **early CT**."
+      ]}
+    ],
+    "followup": "Why might an awake fibreoptic intubation be particularly difficult in this patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman fell from a bicycle 5 days ago and sustained a Le Fort I maxillary fracture and a fracture of the mandibular angle. The facial swelling has settled and her head injury has been assessed. She is listed for open reduction, plating and intermaxillary fixation (IMF). She has trismus on examination.",
+    "questions": [
+      "Why has surgery been delayed, and when is the best time to operate?",
+      "How would you assess and plan for her airway?",
+      "Which route would you choose for the tracheal tube, and when would you change it?",
+      "What are your intraoperative and postoperative priorities?"
+    ],
+    "answer": [
+      {"h": "1. Timing", "points": [
+        "Repair is **delayed until swelling settles**, which makes the airway and the surgery easier.",
+        "The patient should be **sober** and her **head injury assessed** before elective anaesthesia.",
+        "Surgery is best done in **daytime with an experienced team**; **microplating** is now common.",
+        "For context, the commonest mandibular fracture site is the **condylar neck (35%)**, followed by the angle and body (20% each)."
+      ]},
+      {"h": "2. Airway plan", "points": [
+        "This is a **shared airway**, so the plan must be agreed with the surgeon in advance.",
+        "**Trismus is often due to pain** and may ease after induction, but this cannot be relied upon.",
+        "If a difficult airway is predicted, use **awake fibreoptic intubation or deep gas induction**.",
+        "A **surgical airway** must be available as backup."
+      ]},
+      {"h": "3. Tube route", "points": [
+        "IMF means the teeth are wired together, so a **nasal tube** is usually used.",
+        "A nasal tube is **contraindicated with a skull-base fracture** or when **naso-ethmoid repair** is planned (e.g. a Le Fort III, which is high and involves the skull base).",
+        "In those cases use **submental intubation or tracheostomy**.",
+        "**Submental intubation** has less morbidity than tracheostomy."
+      ]},
+      {"h": "4. Intra- and postoperative care", "points": [
+        "It may be a **long case**: keep her warm and monitored.",
+        "**Moderate hypotension** reduces bleeding, but BP is **restored before closure** to check haemostasis.",
+        "**Extubate awake** with protective reflexes, because the jaws are wired and she cannot clear her own airway.",
+        "With IMF keep **wire cutters at the bedside** and nurse her on **HDU**; a **nasopharyngeal airway** helps after IMF."
+      ]}
+    ],
+    "followup": "She vomits on HDU two hours after surgery with her jaws wired. What do you do?"
+  }
+]

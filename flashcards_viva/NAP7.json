@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Tell me about the Seventh National Audit Project, NAP7, on perioperative cardiac arrest.'",
+    "questions": [
+      "How was NAP7 designed and what was its incidence of perioperative cardiac arrest?",
+      "What were the commonest causes and which patients were at highest risk?",
+      "What did it find about airway-related arrests?",
+      "What were the outcomes, and what did it find about quality of care and staff wellbeing?"
+    ],
+    "answer": [
+      {"h": "1. Design and incidence", "points": [
+        "Baseline **surveys of departments and staff**, a **4-day national activity survey**, and a **1-year registry (June 2021 to June 2022)**.",
+        "Cardiac arrest was defined as **≥5 chest compressions or defibrillation**, from WHO sign-in to 24 h after handover, including cardiology and radiology lists.",
+        "There were **881 arrests, about 3 per 10,000 anaesthetics**."
+      ]},
+      {"h": "2. Causes and risk", "points": [
+        "Commonest causes: **major haemorrhage 17%, bradyarrhythmia 9%, cardiac ischaemia 7%**, then anaphylaxis and hypoxaemia.",
+        "Patients were older, male and **ASA 3–5 (73% of arrests vs 27% of activity)**; **frail over-65s arrested in about 1 in 1,200**; neonates and infants were high risk.",
+        "**Non-elective surgery was 65% of arrests vs 30% of activity**; also out of hours, weekends, cardiac surgery, cardiology and vascular.",
+        "Patient factors were key in **82%**, and **anaesthesia contributed in 40%**."
+      ]},
+      {"h": "3. Airway", "points": [
+        "Airway and respiratory causes accounted for **13% of arrests and 9% of deaths**.",
+        "**Hypoxaemia was the commonest primary cause** in this group.",
+        "There were **6 unrecognised oesophageal intubations, 3 of which led to arrest**."
+      ]},
+      {"h": "4. Outcomes, quality and staff", "points": [
+        "**75% survived the initial event**; survival to discharge was **88% for elective vs 37% for non-elective** patients, with good function in 88% of survivors.",
+        "Care was **good overall in 53%** with poor elements in 28%; **care before the arrest was most often poor**.",
+        "**Preoperative DNACPR existed in only 3% of adults**, and 29% of those were suspended, so resuscitation should be discussed as part of consent.",
+        "**Debrief was available in 79%** of departments but **peer support in only 29%**; arrests affect staff deeply."
+      ]}
+    ],
+    "followup": "What changes to preoperative assessment would you introduce in your department in response to NAP7?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old frail man is having an emergency laparotomy. After a further bolus of induction agent his heart rate falls to 35 bpm and systolic BP to 45 mmHg. The ECG still shows organised complexes.",
+    "questions": [
+      "How would you interpret and manage this situation?",
+      "What initial rhythms were seen in NAP7 and which did best?",
+      "What resuscitation practice did NAP7 describe?",
+      "What are this patient's risk factors?"
+    ],
+    "answer": [
+      {"h": "1. Immediate management", "points": [
+        "**Profound bradycardia and hypotension should be treated as peri-arrest**.",
+        "**Start chest compressions when systolic BP falls below 50 mmHg**, as here.",
+        "**Treat the cause**: bleeding, hypoxia and drugs."
+      ]},
+      {"h": "2. Initial rhythm", "points": [
+        "The rhythm was **non-shockable in 82%**, with **PEA the commonest**.",
+        "**Bradycardia often preceded arrest**.",
+        "**Shockable rhythms did best**, and bradycardic arrests did better than PEA."
+      ]},
+      {"h": "3. Resuscitation practice", "points": [
+        "**Sustained ROSC was achieved in 78%** intraoperatively.",
+        "**Adrenaline was given in 65%** of PEA/bradycardic arrests.",
+        "Early **recognition and treatment of deterioration** is the key lesson."
+      ]},
+      {"h": "4. Risk factors", "points": [
+        "He is **older, male and having non-elective surgery**, all over-represented.",
+        "**Frailty markedly raises both arrest and death risk**, so routine preoperative frailty screening is recommended.",
+        "Non-elective patients had only **37% survival to discharge**."
+      ]}
+    ],
+    "followup": "How would you support the theatre team after this event?"
+  }
+]

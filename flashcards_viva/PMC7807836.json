@@ -1,0 +1,96 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old woman with hypertension and diabetes has symptomatic persistent atrial fibrillation of 3 months' duration despite rate control. She is on a DOAC. The cardiologists plan pulmonary vein isolation by cryoballoon in the cardiac catheter laboratory and ask you to provide general anaesthesia.",
+    "questions": [
+      "Outline the mechanism of AF and how it is classified.",
+      "How is stroke and bleeding risk assessed in AF?",
+      "What does catheter ablation involve, and what energy sources are used?",
+      "Halfway through, her blood pressure falls suddenly to 60/30 mmHg. What do you do, and what other complications are you watching for?"
+    ],
+    "answer": [
+      {
+        "h": "1. Mechanism and classification",
+        "points": [
+          "AF affects about **2% of people**, rising with age, and causes about **20% of strokes**.",
+          "It is driven by **atrial remodelling and re-entry**, often with **pulmonary vein triggers**.",
+          "Left atrial dilation causes **stasis**, and the **left atrial appendage is the main thrombus site**.",
+          "**Paroxysmal** AF lasts <7 days, **persistent** >7 days and **long-standing** persistent >1 year, so hers is persistent."
+        ]
+      },
+      {
+        "h": "2. Stroke vs bleeding",
+        "points": [
+          "Anticoagulation is indicated with a **CHA₂DS₂-VASc ≥1 in men or ≥2 in women**.",
+          "**Warfarin reduces stroke by 66%**; **DOACs cause less intracranial bleeding**.",
+          "A **HAS-BLED score ≥3** indicates high bleeding risk.",
+          "Management follows five steps: rate control, treat precipitants, treat cardiovascular comorbidity, anticoagulate, then rhythm control."
+        ]
+      },
+      {
+        "h": "3. Ablation",
+        "points": [
+          "**Pulmonary vein isolation** is the core of AF ablation and is **better than antiarrhythmic drugs**; persistent AF may need ablation of extra substrate.",
+          "Access to the left atrium is by **transseptal puncture guided by TOE**.",
+          "**Radiofrequency** ablates with heat; **cryoablation** uses −50 to −70 °C, with the cryoballoon applied for **180–300 s per vein**.",
+          "Cryo lesions are **reversible near the AV node**, which is a safety advantage."
+        ]
+      },
+      {
+        "h": "4. Complications",
+        "points": [
+          "**Sudden hypotension in the lab: echo for tamponade**, which is the key life-threatening complication.",
+          "Other complications are **stroke and air emboli** and **atrio-oesophageal fistula**.",
+          "**Phrenic nerve palsy** is a risk with cryo, so **watch the diaphragm during right-sided cryoablation**.",
+          "The cath lab is a **remote site**, so preparation is essential."
+        ]
+      }
+    ],
+    "followup": "What mapping and navigation systems are used in the electrophysiology lab?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man is listed for an elective laparoscopic hemicolectomy. His chest X-ray shows a cardiac device with three leads. He also has a left atrial appendage occlusion device because of a previous major gastrointestinal bleed on warfarin.",
+    "questions": [
+      "What does the chest X-ray tell you about his heart?",
+      "Why might he have had a left atrial appendage occlusion, and what devices exist?",
+      "What newer cardiac rhythm devices might you encounter?",
+      "How will you plan his device management for surgery?"
+    ],
+    "answer": [
+      {
+        "h": "1. Three leads = CRT",
+        "points": [
+          "**Three pacing leads on a chest X-ray means cardiac resynchronisation therapy**.",
+          "CRT implies **severe heart failure**, which shapes the whole anaesthetic plan."
+        ]
+      },
+      {
+        "h": "2. LAA closure",
+        "points": [
+          "The **left atrial appendage is the main site of thrombus** in AF, so closing it reduces stroke risk.",
+          "It is an option where anticoagulation is problematic, e.g. a **high bleeding risk (HAS-BLED ≥3)**.",
+          "Devices include **Watchman, Amplatzer and Amulet**; the **Lariat** uses a suture with no implant.",
+          "**TOE is used before and after**; complications include **tamponade and device embolisation**."
+        ]
+      },
+      {
+        "h": "3. Newer devices",
+        "points": [
+          "**Leadless pacemakers** and **subcutaneous ICDs** are now used.",
+          "Both **reduce the need for lead extraction**.",
+          "Cath lab procedures have grown rapidly with new mapping, ablation and pacing technology."
+        ]
+      },
+      {
+        "h": "4. Device plan",
+        "points": [
+          "**Know the device type before non-cardiac surgery**.",
+          "**Plan device management for surgery** in advance with the cardiology team.",
+          "His CRT means severe heart failure, so treat his cardiovascular comorbidity as a major risk."
+        ]
+      }
+    ],
+    "followup": "If he developed new fast AF on the ward after surgery, how would cardioversion be approached?"
+  }
+]

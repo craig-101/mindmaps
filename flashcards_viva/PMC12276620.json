@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A trial of a perioperative intervention reports a relative risk of 0.84 with a 95% confidence interval of 0.71–1.01 and p = 0.07. The authors conclude it is not effective. Let's discuss how a Bayesian approach might interpret this.'",
+    "questions": [
+      "What is Bayes' theorem, and how does it apply to research?",
+      "How do Bayesian and frequentist approaches differ?",
+      "How would a Bayesian reanalysis interpret this result?",
+      "Why might a Bayesian approach be preferred?"
+    ],
+    "answer": [
+      {"h": "1. Bayes' theorem", "points": [
+        "**Posterior ∝ likelihood × prior**; formally p(θ|x) = p(x|θ) × p(θ) / p(x).",
+        "The **posterior from one study becomes the prior for the next**, so consistent data **progressively narrow uncertainty**.",
+        "**Clinical reasoning is Bayesian**: we update a diagnosis as new information arrives."
+      ]},
+      {"h": "2. Bayesian vs frequentist", "points": [
+        "Bayesian: the **parameter is uncertain and represented as a distribution**; frequentist: the parameter is **fixed but unknown**.",
+        "Bayesian **priors are explicit**, whereas in NHST **subjectivity is hidden** in the choice of hypotheses, α and sample size.",
+        "There is **no 'statistical significance'** in Bayesian analysis.",
+        "NHST is **often misinterpreted**."
+      ]},
+      {"h": "3. OPTIMISE reanalysis", "points": [
+        "These figures are from **OPTIMISE**: frequentist RR 0.84 (0.71–1.01), p = 0.07, 'not significant'.",
+        "With a **neutral prior** there was a **95% chance of benefit** and a 55% chance of ≥5% benefit.",
+        "With an **optimistic prior**, a **99% chance of benefit** and 82% chance of ≥5% benefit.",
+        "This illustrates reporting the **probability of a clinically important effect** rather than a binary verdict."
+      ]},
+      {"h": "4. Advantages", "points": [
+        "Answers direct questions such as **'what is the probability mortality falls by ≥5%?'**.",
+        "**Computing power** now makes it easy, with free point-and-click software such as **JASP**.",
+        "In trials: one analysis serves superiority, equivalence or non-inferiority; there is **no type II error**; **interim looks don't inflate error**; stopping rules are simple.",
+        "Reporting guidance (**BayesWatch, BARG, ROBUST**) requires stating priors, model and code."
+      ]}
+    ],
+    "followup": "Why can a strong prior be dangerous, and how would you guard against it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a 'triple plot' showing three curves: a prior, a likelihood and a posterior distribution for a treatment effect, and asks you to explain it.",
+    "questions": [
+      "How can a prior be described?",
+      "What is the likelihood and how does study size affect it?",
+      "Where does the posterior lie, and how is it summarised?",
+      "How is a credible interval different from a confidence interval?"
+    ],
+    "answer": [
+      {"h": "1. The prior", "points": [
+        "**Location**: neutral vs enthusiastic or optimistic.",
+        "**Strength (spread)**: informative, weakly informative or flat.",
+        "**Strong priors can overwhelm the data**, so use a **range of priors to test sensitivity**.",
+        "A **weak neutral prior gives results close to frequentist** analysis."
+      ]},
+      {"h": "2. The likelihood", "points": [
+        "The likelihood is the **probability of the observed data across values of θ**; it is **not itself a probability distribution**.",
+        "A **bigger study gives a narrower likelihood**, which therefore has more influence on the posterior."
+      ]},
+      {"h": "3. The posterior", "points": [
+        "The posterior **lies between the prior and the likelihood and is narrower** than either.",
+        "It is summarised with a **95% credible interval**, usually the **highest-density interval**; 95% is only convention.",
+        "A **ROPE (region of practical equivalence)** defines values equivalent to 'no effect'.",
+        "Computation uses **conjugate models** (e.g. beta-binomial), simulation, or **Markov chain Monte Carlo** for complex models."
+      ]},
+      {"h": "4. Credible vs confidence interval", "points": [
+        "A credible interval means **θ lies within it with 95% probability**, a direct statement about the parameter.",
+        "**Credible ≠ confidence interval**, which concerns the long-run behaviour of the method.",
+        "**Zero inside the credible interval has no special meaning** in Bayesian analysis."
+      ]}
+    ],
+    "followup": "How can Bayesian posterior probabilities be used to design stopping rules in a trial?"
+  }
+]

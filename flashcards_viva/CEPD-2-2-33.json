@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old obese man with ischaemic heart disease is listed for an open rotator cuff repair. He has mild COPD but is not breathless at rest. You are considering an interscalene brachial plexus block.",
+    "questions": [
+      "What are the advantages of a brachial plexus block in this patient?",
+      "Why choose the interscalene approach for shoulder surgery, and what are its limitations?",
+      "Describe how you would perform the block using a nerve stimulator.",
+      "What complications would you discuss with him?"
+    ],
+    "answer": [
+      {"h": "1. Advantages", "points": [
+        "It is an **alternative to GA**, avoiding **airway and awareness risks**.",
+        "It is particularly useful in **obese, cardiac and respiratory patients**, all of which apply here.",
+        "There is **no PONV, hangover or sore throat**."
+      ]},
+      {"h": "2. Choice of block", "points": [
+        "**Interscalene covers the shoulder and upper humerus**; axillary covers the elbow, forearm and hand.",
+        "The interscalene **only blocks reliably above C5**, so it is not suited to hand surgery.",
+        "The **phrenic nerve is always blocked**, so it must **never be done bilaterally**, and you should **check respiratory reserve beforehand**.",
+        "The supraclavicular alternative is **riskier**, with pneumothorax in 2–5%."
+      ]},
+      {"h": "3. Technique", "points": [
+        "Find the **interscalene groove at the level of the cricoid (C6)** and direct the needle **slightly caudad**.",
+        "Use a **short-bevel needle**; **locate the plexus at 2 mA** and **inject at 0.3–0.5 mA**; **paraesthesia is not needed**.",
+        "Give a **2 ml test dose to detect vertebral artery** placement, and **add adrenaline to detect IV injection**.",
+        "**Ropivacaine or levobupivacaine 5 mg/ml lasts 6–8 h** (lidocaine 1.5% with adrenaline ~3 h), though **interscalene injections absorb faster, so blocks are shorter**.",
+        "(This is a 2002 review: **ultrasound guidance is now standard**.)"
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Phrenic block** reduces **FVC and FEV1 by up to 25%**.",
+        "**Vertebral artery injection causes fits (~0.3%)**.",
+        "**Epidural or intrathecal spread**.",
+        "**Warn about prolonged numbness**."
+      ]}
+    ],
+    "followup": "How could he have prolonged analgesia lasting days after surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman is listed for a carpal tunnel release and a forearm tendon transfer on a busy day-case list. You plan a multi-injection axillary brachial plexus block with a nerve stimulator.",
+    "questions": [
+      "Why use multiple injections rather than a single injection in the axilla?",
+      "How would you position her and identify each nerve? Give the volumes you would use.",
+      "How quickly will the block work and why does that matter?",
+      "Why not use a supraclavicular or infraclavicular block instead?"
+    ],
+    "answer": [
+      {"h": "1. Multiple injections", "points": [
+        "**Septa in the axillary sheath limit spread** from a single injection.",
+        "**Multiple injections give up to 97% success**.",
+        "Onset is also **faster than with a single injection**."
+      ]},
+      {"h": "2. Position and nerves", "points": [
+        "**Abduct the arm 90°** and keep a **finger on the axillary artery throughout**.",
+        "**Musculocutaneous: biceps contraction, 5 ml**.",
+        "**Median: wrist flexion, 15 ml**.",
+        "**Radial: finger extension, 10 ml**.",
+        "Inject in **5 ml aliquots, aspirating before each**, to detect intravascular placement."
+      ]},
+      {"h": "3. Onset", "points": [
+        "**50% of blocks are complete in 10 min** and **most within 20 min**.",
+        "This **helps list flow** on a busy day-case list."
+      ]},
+      {"h": "4. Alternatives", "points": [
+        "**Supraclavicular** gives **the whole arm with one injection**, but **pneumothorax occurs in 2–5%** and **phrenic block in ~67%**, so it is **not for day cases or occasional users**.",
+        "**Infraclavicular** blocks the cords near the coracoid and **needs no arm abduction**, but **vessel puncture occurs in up to 50%** and it **misses the ulnar nerve more** than the axillary approach; it **adds little**."
+      ]}
+    ],
+    "followup": "What are the keys to a successful brachial plexus block service?"
+  }
+]

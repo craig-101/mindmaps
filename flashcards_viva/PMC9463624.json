@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 80-year-old man with severe aortic stenosis and severe COPD is listed for a revision hip arthroplasty expected to last 3–4 hours. Both the cardiologist and respiratory physician would prefer GA to be avoided.",
+    "questions": [
+      "Why is continuous spinal anaesthesia (CSA) attractive here?",
+      "How does CSA compare with other techniques for haemodynamics and efficacy?",
+      "Describe how you would insert the catheter using an 18 G Tuohy needle.",
+      "How would you dose and maintain the block?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "An intrathecal catheter allows **titrated LA at lower doses than a single-shot spinal**, and the block **can be extended for long surgery** such as a **revision arthroplasty**.",
+        "It **avoids GA** in **severe respiratory disease**.",
+        "It suits **cardiac disease such as severe AS**, because it gives a **titratable, haemodynamically stable** neuraxial block."
+      ]},
+      {"h": "2. Comparison", "points": [
+        "There is **less hypotension than with single-shot spinal or CSE**; a **0.5–0.8 ml load of 0.5% bupivacaine caused no hypotension**.",
+        "It needs **less vasopressor than volatile GA or TIVA**, and is comparable to nerve blocks for hip fracture.",
+        "**Onset is faster than CSE**, and failure with the **Tuohy technique is 1.7%**, versus up to 7.4% with microcatheters.",
+        "By contrast, with **continuous epidural 9% were converted to GA**."
+      ]},
+      {"h": "3. Insertion", "points": [
+        "Choose a space **at or below L3/4**.",
+        "**Advance the Tuohy in 0.5 cm steps, checking for CSF**.",
+        "**Thread the catheter 3–4 cm intrathecally** and **confirm a steady CSF drip** with the catheter below the insertion level.",
+        "Paraesthesia occurs in up to 17%: **stop advancing if paraesthesia persists**.",
+        "**Label clearly as intrathecal and use non-Luer connectors** to prevent wrong-route injection."
+      ]},
+      {"h": "4. Dosing", "points": [
+        "Give **1 ml of isobaric bupivacaine 0.5%** with the patient supine and **check the level after 5–10 min**.",
+        "**Top up 0.5 ml every 5–10 min** until the required height is reached.",
+        "**Maintain with 0.5 ml every 45–60 min**.",
+        "**Remove the catheter at the end of surgery** to avoid later errors; offer music, video or light sedation for a long case."
+      ]}
+    ],
+    "followup": "How common is PDPH after CSA, and why might the published figures not apply to a younger patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A colleague asks you to supervise their first CSA. They intend to use a microcatheter and hyperbaric bupivacaine, giving larger top-ups if the block seems patchy.",
+    "questions": [
+      "What is the neurological concern with this plan?",
+      "How has practice changed to address it?",
+      "What are the PDPH rates with different CSA techniques?",
+      "What is the commonest current use of CSA, and what other safety measures apply?"
+    ],
+    "answer": [
+      {"h": "1. Neurological risk", "points": [
+        "**Cauda equina syndrome** has occurred with **microcatheters plus hyperbaric LA**.",
+        "The LA **pools caudally**, and a patchy block prompts **large repeat doses**, concentrating drug around the sacral roots."
+      ]},
+      {"h": "2. Change in practice", "points": [
+        "Use **isobaric bupivacaine 0.5%**, not concentrated hyperbaric LA: there have been **no cases since** this change.",
+        "Use **small increments of 0.5 ml** rather than large top-ups.",
+        "CSA should be **performed under experienced supervision**."
+      ]},
+      {"h": "3. PDPH", "points": [
+        "PDPH has been **mostly studied in older patients**.",
+        "With **microcatheters it is ~1.5%**.",
+        "With the **Tuohy technique, 0–9.2%** in small, old studies."
+      ]},
+      {"h": "4. Current use and safety", "points": [
+        "The **commonest current use is after an accidental dural puncture**.",
+        "Other indications include **peripartum cardiomyopathy** and lower abdominal, pelvic and lower limb surgery.",
+        "**Label as intrathecal, use non-Luer connectors** and **remove at the end of surgery** to prevent wrong-route injection."
+      ]}
+    ],
+    "followup": "What would you do if you were unable to obtain a steady CSF drip after threading the catheter?"
+  }
+]

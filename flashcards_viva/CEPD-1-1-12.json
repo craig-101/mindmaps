@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man with a traumatic brain injury is intubated and ventilated in your district general hospital emergency department. CT shows an extradural haematoma and the regional neurosurgical centre, 40 miles away, has accepted him. You are asked to transfer him.",
+    "questions": [
+      "What category of transfer is this, and what are the other categories?",
+      "Why is inter-hospital transfer dangerous?",
+      "Describe a structured approach to organising this transfer.",
+      "What will you do before you leave the department?"
+    ],
+    "answer": [
+      {"h": "1. Categories", "points": [
+        "This is a **category 1** transfer: moving for specialist care such as neurosurgery, burns or cardiac surgery.",
+        "Category 2: organ support not available locally; category 3: moving closer to home or repatriation.",
+        "**Category 4: no local ICU bed** is the most criticised and should be reduced.",
+        "Secondary transfers are intra- or inter-hospital; primary transfers are from scene to A&E."
+      ]},
+      {"h": "2. Dangers", "points": [
+        "**Adverse physiological responses**: arrhythmia, hypotension, hypoxia and hypercarbia from postural change and inertial forces.",
+        "Gentleman and Jennett (1981) found incidents in **41%** of transfers; in the North West audit of 1023 transfers, **4.4%** had critical incidents, **hypotension commonest (2.8%)**.",
+        "A **hostile, unfamiliar environment** with limited resources.",
+        "**Equipment failure**: monitor power 1.8%, infusion pumps 1.4%, capnograph 0.7%; movement artefact hides ECG and NIBP.",
+        "**Loss of continuity of care** at handover."
+      ]},
+      {"h": "3. ACCEPT", "points": [
+        "**Assessment, Control, Communication**: assess the patient and whole situation, name a team leader, talk to referring and receiving teams, and keep relatives informed.",
+        "**Evaluation**: is transfer needed, where is best to stabilise, how urgent is it and what expertise must travel.",
+        "**Prepare and package**, then **Transport**.",
+        "A checklist serves as an aide-memoire."
+      ]},
+      {"h": "4. Prepare and package", "points": [
+        "**Stabilise first (ABCD)** and ask 'what if…?', because intervention in a moving vehicle is nearly impossible.",
+        "Take **spare drugs, fluids and O₂** to cover delays; check battery life.",
+        "**Secure the tube and lines**, splint fractures, and 'mummy wrap' against heat loss.",
+        "Get a full history so the handover maintains continuity."
+      ]}
+    ],
+    "followup": "His blood pressure falls halfway through the journey. What will you do?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'More than 11,000 adult critically ill patients are transferred in the UK each year and the numbers are rising. Let's talk about how a transfer service should be organised and how you would conduct the journey itself.'",
+    "questions": [
+      "What principles apply during the transport phase?",
+      "What monitoring problems can occur en route?",
+      "What should the transferring team carry and arrange for themselves?",
+      "What system-level measures improve transfer safety?"
+    ],
+    "answer": [
+      {"h": "1. Transport phase", "points": [
+        "**Intervention in a moving vehicle is near impossible**, so meticulous stabilisation before departure is what prevents problems en route.",
+        "**Stop the vehicle** if an intervention is needed.",
+        "The journey should be **smooth and steady, not fast**, to limit inertial forces and physiological upset.",
+        "Use **capnography** for every ventilated patient."
+      ]},
+      {"h": "2. Monitoring problems", "points": [
+        "**Movement artefact** can hide the ECG and NIBP.",
+        "Equipment failures in the North West audit included **monitor power (1.8%)** and **infusion pumps (1.4%)**.",
+        "Capnograph failure occurred in 0.7% and oximeter failure in 0.4%.",
+        "Hypothermia during transfer is poorly documented, so it should be actively prevented."
+      ]},
+      {"h": "3. Self-sufficiency", "points": [
+        "The team must be **self-sufficient**: phone, warm clothes and money to get home.",
+        "**Check battery life and carry spare O₂**, as delays happen.",
+        "**Check your personal accident insurance**."
+      ]},
+      {"h": "4. Systems", "points": [
+        "**Transfer forms** support audit and protect in litigation.",
+        "**Structured training** such as the STaR course.",
+        "Dedicated **transfer teams** must be balanced against local deskilling.",
+        "Reducing **category 4** (no local bed) transfers."
+      ]}
+    ],
+    "followup": "What are the arguments for and against a dedicated regional transfer team?"
+  }
+]

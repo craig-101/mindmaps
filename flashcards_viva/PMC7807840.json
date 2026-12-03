@@ -1,0 +1,80 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an ultrasound machine with a high-frequency linear probe and a low-frequency curvilinear probe. 'You are about to perform an ultrasound-guided nerve block. Tell me how this machine makes an image.'",
+    "questions": [
+      "What is ultrasound and how is it generated and detected?",
+      "How is an image formed, and what are B-mode and M-mode?",
+      "How does frequency affect the image, and which probe would you choose for a superficial block?",
+      "Is ultrasound safe?"
+    ],
+    "answer": [
+      {"h": "1. Ultrasound and the transducer", "points": [
+        "Ultrasound is sound with a **frequency above 20 kHz**, extending into the MHz range; it is **low-energy and non-ionising**.",
+        "A **piezoelectric crystal converts an AC electrical input into a vibrating pressure wave**, and converts a **returning pressure wave back into an electrical output**.",
+        "The **same crystal transmits and receives**.",
+        "**Pulsing** allows each echo to be linked to its transmitted wave, and hence to a depth."
+      ]},
+      {"h": "2. Image formation", "points": [
+        "Echoes arise from **reflection at interfaces between tissues of different density**.",
+        "**B-mode (brightness mode)** displays echoes as a **real-time 2-D image**, built up by **linear arrays** of crystals.",
+        "**M-mode** rapidly samples **motion along a single line**.",
+        "The wave equation **c = fλ** applies: velocity is 1460–1630 m/s in soft tissue and 2700–4100 m/s in bone, and **bone attenuates about 10× more** than soft tissue."
+      ]},
+      {"h": "3. Frequency trade-off", "points": [
+        "**Attenuation rises with frequency.**",
+        "**Low frequency gives deep penetration but poor resolution**; **high frequency gives fine detail but is shallow**.",
+        "For example, about **3 MHz for kidneys** and **20 MHz for needles and catheters**.",
+        "For a superficial block, choose the **high-frequency linear probe**."
+      ]},
+      {"h": "4. Safety", "points": [
+        "Ultrasound is **less hazardous than ionising imaging**.",
+        "Absorbed energy causes **mild local tissue heating**.",
+        "**Pulsed beams limit exposure.**",
+        "Choose the **lowest frequency that gives adequate detail**."
+      ]}
+    ],
+    "followup": "Why does bone cast an acoustic shadow on the ultrasound image?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'An oesophageal Doppler probe is being used to estimate cardiac output in a patient having major bowel surgery. Explain the principles.'",
+    "questions": [
+      "What is the Doppler effect?",
+      "State the Doppler equation and explain its terms.",
+      "Why does the angle of insonation matter?",
+      "How is flow calculated from velocity?",
+      "Compare continuous-wave and pulsed-wave Doppler, and explain aliasing."
+    ],
+    "answer": [
+      {"h": "1. Doppler effect", "points": [
+        "A **stationary reflector returns the same frequency** that was transmitted.",
+        "A reflector **moving towards the probe raises the frequency**; one **moving away lowers it**.",
+        "In blood flow, **red cells act as the moving reflectors**."
+      ]},
+      {"h": "2. Doppler equation", "points": [
+        "**Doppler shift = 2vf₀cosθ / c**, where v is reflector velocity, f₀ the transmitted frequency, θ the angle of insonation and c the speed of sound.",
+        "The shift is **proportional to both velocity and transmitted frequency**.",
+        "The **factor of 2** arises because the reflector acts as a moving receiver and then as a **moving source**.",
+        "The shift can be **made audible or converted to a velocity**."
+      ]},
+      {"h": "3. Angle of insonation", "points": [
+        "**cosθ falls as the angle widens**, so velocity is underestimated.",
+        "**A perpendicular beam gives no shift at all** (cos 90° = 0).",
+        "**Align the beam with the vessel**: the smallest angle gives the greatest accuracy — hence the oesophageal probe sits alongside the descending aorta."
+      ]},
+      {"h": "4. Flow", "points": [
+        "**Flow = mean velocity × cross-sectional area**, so the **vessel diameter must also be measured** or estimated.",
+        "In the **aorta** this gives an **estimate of cardiac output**.",
+        "The velocity profile may be **flat (turbulent) or parabolic (laminar)**, which affects the mean velocity."
+      ]},
+      {"h": "5. CW vs PW and aliasing", "points": [
+        "**Continuous wave** uses **separate transmitting and receiving crystals**.",
+        "**Pulsed wave** uses one crystal and **samples at a chosen depth**, so it can interrogate specific structures, but it is **limited by sampling rate**.",
+        "**Aliasing** occurs when the **velocity exceeds half the sampling rate**, so flow direction can be misread — recognise it before interpreting direction.",
+        "**Duplex** combines B-mode with **colour flow** showing speed and direction; **spectral analysis** shows the velocity distribution."
+      ]}
+    ],
+    "followup": "Why is continuous-wave Doppler not affected by aliasing in the same way as pulsed-wave Doppler?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old man with a non-seminomatous germ cell tumour has a residual retroperitoneal mass after orchidectomy and bleomycin, etoposide and cisplatin chemotherapy. He is listed for open retroperitoneal lymph node dissection (RPLND). He smokes and has a mild cough.",
+    "questions": [
+      "Why is RPLND performed and what will the mass contain?",
+      "What are the anaesthetic implications of his chemotherapy?",
+      "How will you assess him preoperatively?",
+      "How will you manage oxygen during induction?"
+    ],
+    "answer": [
+      {"h": "1. Why RPLND", "points": [
+        "Testicular cancer is **chemosensitive** (10-year survival 98%), so few patients need RPLND.",
+        "It is done for a **residual mass after chemotherapy** or as salvage after heavy treatment, in **specialist high-volume centres**.",
+        "The mass is typically **50% teratoma, 40% necrosis and 10% cancer**."
+      ]},
+      {"h": "2. Chemotherapy", "points": [
+        "**Bleomycin pneumonitis** occurs in 2–42%; risks are >300 U, renal impairment and **smoking**. **Cough best predicts lung damage**; DLCO falls.",
+        "**Cisplatin** causes hypertension, VTE and cardiac events, **prolongs the QT** (torsade), and causes neuropathy (20–40% permanent) and deafness.",
+        "**Etoposide** causes myelosuppression only acutely.",
+        "Platinum chemotherapy **accelerates cardiovascular disease**."
+      ]},
+      {"h": "3. Work-up", "points": [
+        "**ECG** (check QT); echo if cardiotoxicity is suspected.",
+        "**PFTs** because he has had bleomycin and smokes.",
+        "**CPET**, as chemotherapy reduces VO₂max.",
+        "Treat iron deficiency with **IV iron**."
+      ]},
+      {"h": "4. Oxygen after bleomycin", "points": [
+        "**Limit FiO₂ for life**: many avoid preoxygenation and use FiO₂ 0.21, up to 0.3.",
+        "Accept **SpO₂ ≥92% or PaO₂ >8 kPa**.",
+        "Desaturation to 70–80% is common without preoxygenation, so **optimise position for rapid intubation**.",
+        "**Avoid tranexamic acid** with bleomycin."
+      ]}
+    ],
+    "followup": "What surgical approach is used for RPLND, and why is a nerve-sparing technique preferred?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During an open RPLND via a midline laparotomy in a 30-year-old man, the surgeon is mobilising the great vessels when the blood pressure suddenly falls from 120/70 to 60/35 mmHg. Pulse pressure variation was 11% before this event.",
+    "questions": [
+      "What are the likely causes and your immediate actions?",
+      "How do you prepare lines and blood for this operation?",
+      "How do you interpret pulse pressure variation here?",
+      "What analgesic options are there?"
+    ],
+    "answer": [
+      {"h": "1. Sudden hypotension", "points": [
+        "**IVC compression** causes brief profound hypotension; **major sudden haemorrhage** must also be expected.",
+        "**Communicate with the surgeon** straight away.",
+        "Around 5% need vascular repair and 11% need a nephrectomy."
+      ]},
+      {"h": "2. Lines and blood", "points": [
+        "**Arterial line and CVC after induction**, plus a **rapid infusion line** such as a vascath.",
+        "**Crossmatch ≥4 units**; cell salvage is rarely used.",
+        "Warm fluids and forced-air warming."
+      ]},
+      {"h": "3. Fluid responsiveness", "points": [
+        "These patients are often fluid responsive; use **PPV or SPV** to guide fluids.",
+        "**PPV >20% suggests hypovolaemia**; **9–13% is a grey zone**, so his baseline 11% was indeterminate."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "**Intrathecal morphine 5 µg/kg** (in saline).",
+        "**Rectus sheath** block with levobupivacaine 2 mg/kg in 100 ml, with **catheters for 3 days**.",
+        "Or a low thoracic epidural, which has a **24.8% failure rate**.",
+        "Most patients go to HDU afterwards."
+      ]}
+    ],
+    "followup": "How will you position him, and why is he at particular risk of positioning injury?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a pair of log dose–response curves for two opioids, fentanyl and buprenorphine, and says: 'Let's talk about how drugs interact with receptors.'",
+    "questions": [
+      "What are the main drug targets, and the four main classes of receptor? Give anaesthetic examples.",
+      "Define affinity, potency and efficacy.",
+      "What is the difference between a full agonist, a partial agonist and an inverse agonist?",
+      "What is receptor reserve and why does it matter for a partial agonist?"
+    ],
+    "answer": [
+      {"h": "1. Targets and receptor classes", "points": [
+        "Drug targets include **enzymes** (COX for NSAIDs, PDE-5, acetylcholinesterase), **ion channels** (Ca²⁺ channel blockers), **carriers** (monoamine reuptake transporters) and **receptors**.",
+        "**GPCRs** are the largest membrane protein class with 7 transmembrane domains and an αβγ G-protein, acting via cAMP, Ca²⁺ and DAG; opioids reduce cAMP, increase K⁺ efflux and reduce Ca²⁺ entry, causing **hyperpolarisation**.",
+        "**Ligand-gated ion channels** include the nicotinic ACh receptor (NMBDs), **GABA-A** (Cl⁻; propofol, benzodiazepines) and **NMDA** (glutamate; ketamine); drugs shift the open–closed gating equilibrium.",
+        "**Intracellular receptors** (steroids, lipophilic vitamins) alter transcription, and **tyrosine kinase receptors** respond to insulin, growth factors and cytokines.",
+        "Receptors show **selectivity, not specificity**; sugammadex works by **encapsulation**, not a receptor action."
+      ]},
+      {"h": "2. Affinity, potency, efficacy", "points": [
+        "**Affinity** is the strength of binding, the balance of association and dissociation; **K_D is the concentration occupying 50% of receptors**, measured by radioligand binding.",
+        "**Potency** is described by the **EC50/ED50** on the dose–response curve, i.e. its position on the dose axis.",
+        "**Efficacy** is the response produced per drug–receptor complex, i.e. the maximum height of the curve.",
+        "**Potency is not efficacy**: a more potent drug isn't necessarily more effective."
+      ]},
+      {"h": "3. Agonist types", "points": [
+        "A **full agonist** such as **fentanyl** produces the maximal response.",
+        "A **partial agonist** such as **buprenorphine** cannot produce a full response even at full occupancy, and **partial agonists antagonise full agonists**.",
+        "An **inverse agonist** produces the opposite effect, e.g. **β-carbolines at the benzodiazepine site**."
+      ]},
+      {"h": "4. Receptor reserve", "points": [
+        "Receptor reserve means a **full response is achieved without 100% occupancy**.",
+        "In tissue with high reserve, a **partial agonist can look 'full'**; where reserve is low, it **falls short**.",
+        "So **receptor reserve determines how a partial agonist behaves in a given tissue**."
+      ]}
+    ],
+    "followup": "Why would you expect a reduced effect from fentanyl in a patient taking buprenorphine?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 60-year-old man is slow to breathe after an anaesthetic that included a long-acting opioid. Naloxone is given and his breathing improves. The examiner uses this to explore antagonists and newer opioids.",
+    "questions": [
+      "Define an antagonist. How does a competitive antagonist differ from a non-competitive one?",
+      "What is the clinical concern after giving naloxone in this case?",
+      "What is biased agonism and why is it of interest for opioids?",
+      "Describe buprenorphine and cebranopadol as mixed opioids."
+    ],
+    "answer": [
+      {"h": "1. Antagonists", "points": [
+        "An antagonist has **affinity without efficacy**.",
+        "**Competitive antagonists are surmountable**, so increasing agonist concentration overcomes them; examples are **naloxone and flumazenil**.",
+        "**Non-competitive antagonists** are not overcome by more agonist: **ketamine blocks the NMDA channel**, so more glutamate cannot overcome it."
+      ]},
+      {"h": "2. After naloxone", "points": [
+        "**Naloxone reversal can wear off before a long-acting opioid**, so watch for **renarcotisation**.",
+        "Naloxone **does not act at the NOP receptor**."
+      ]},
+      {"h": "3. Biased agonism", "points": [
+        "At opioid receptors, **G-protein signalling is linked to analgesia**, while **β-arrestin signalling is linked to adverse effects**.",
+        "A biased agonist favouring G-protein signalling aims to **separate analgesia from adverse effects**.",
+        "**Oliceridine** is described as biased, but it is debated whether it is **biased or simply a partial agonist**."
+      ]},
+      {"h": "4. Mixed opioids", "points": [
+        "**Buprenorphine** is a **partial agonist at MOP and NOP** receptors and shows a **ceiling to respiratory depression**.",
+        "**Cebranopadol** acts at **MOP and NOP** and is associated with **less tolerance and respiratory depression**."
+      ]}
+    ],
+    "followup": "Explain at the level of the cell how an opioid acting via a GPCR reduces neuronal excitability."
+  }
+]

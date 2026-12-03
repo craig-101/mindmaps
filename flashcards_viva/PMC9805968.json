@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a diagram of a ventricular myocyte action potential next to a sinoatrial node action potential and says: 'Talk me through these, and then tell me how arrhythmias arise.'",
+    "questions": [
+      "Describe the phases of the ventricular myocyte action potential.",
+      "How does the nodal action potential differ?",
+      "What are the three mechanisms of arrhythmia?",
+      "What is transmural dispersion of repolarisation and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Myocyte action potential", "points": [
+        "The **resting membrane potential is about −90 mV, set by K⁺** (Nernst) via the **IK1** current.",
+        "**Phase 0** is rapid depolarisation by **INa to +30 mV in about 1 ms**; **phase 1** is the **Ito notch**.",
+        "**Phase 2 (plateau)** is a balance of inward **ICaL** against outward **IKr/IKs**; **phase 3** is repolarisation.",
+        "The cell has an **absolute then relative refractory period**; in ischaemia, raised extracellular K⁺ causes **partial depolarisation**."
+      ]},
+      {"h": "2. Nodal action potential", "points": [
+        "**Phase 4** spontaneous depolarisation is driven by the **funny current (If) through HCN channels**, then **ICaT at about −50 mV** brings it to threshold.",
+        "**Phase 0 is due to slow ICaL**, which explains **slow conduction** through nodal tissue.",
+        "The **SA node overdrive-suppresses latent pacemakers**.",
+        "**AV delay of about 0.15 s** allows ventricular filling."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "**Enhanced automaticity**: normal (sinus tachycardia from β stimulation, vagolysis, low K⁺) or abnormal, in **injured cells with RMP −60 to −40 mV**, causing ectopic atrial and ventricular tachycardias.",
+        "**Triggered activity**: **DADs from Ca²⁺ overload** (ischaemia, catecholamines, digoxin) and **EADs from a prolonged AP/long QT**; EADs lead to **torsade de pointes**.",
+        "**Re-entry** needs **slow conduction plus unidirectional block**, either anatomical (accessory pathway) or functional (ischaemia).",
+        "**Multiple re-entry circuits produce AF or VF.**"
+      ]},
+      {"h": "4. Heterogeneity and TDR", "points": [
+        "**Atrial APs are shorter** because of a larger Ito.",
+        "Epicardial, endocardial and **M-cells** differ; **M-cells and Purkinje fibres have the longest APs**.",
+        "These differences create **transmural dispersion of repolarisation (TDR)**.",
+        "**Increased TDR drives torsade in long QT**; vagal bradycardia, ketamine and methadone all increase it."
+      ]}
+    ],
+    "followup": "Why do ischaemic cells conduct slowly, and how does that predispose to re-entry?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is having a laparoscopic colectomy. Preoperative ECG showed QTc 480 ms. Shortly after insufflation he develops bradycardia, and later runs of polymorphic VT appear. Bloods taken earlier: K⁺ 3.1 mmol/L, Mg²⁺ 0.6 mmol/L, ionised Ca²⁺ 1.05 mmol/L.",
+    "questions": [
+      "What perioperative factors trigger arrhythmias?",
+      "How do his electrolytes contribute?",
+      "Which anaesthetic drugs are safe or should be avoided in long QT?",
+      "What are your principles of treatment, and should you start an antiarrhythmic?"
+    ],
+    "answer": [
+      {"h": "1. Physiological triggers", "points": [
+        "**Sympathetic surges** at laryngoscopy, incision or with ketamine.",
+        "**Vagal bradycardia, e.g. at laparoscopy, increases TDR**, which in long QT promotes torsade.",
+        "**Ischaemia** causes DADs and slow conduction; also **hypoxaemia, hypercarbia and acidosis**.",
+        "Drugs: **alfentanil/remifentanil boluses cause severe bradycardia**, induction agents reduce sympathetic tone, and **neostigmine must be given with an anticholinergic**."
+      ]},
+      {"h": "2. Electrolytes", "points": [
+        "**K⁺ <3.5 mmol/L should be replaced**; <2.5 causes EADs and DADs.",
+        "**Ionised Ca²⁺ <1.17 mmol/L prolongs the AP and predisposes to torsade**; his is 1.05.",
+        "**Mg²⁺ <0.74 mmol/L causes long QT**; his is 0.6.",
+        "So all three need correcting; at the other extreme, K⁺ >7 causes conduction block, VF and asystole, and Mg²⁺ >4 causes block and bradycardia."
+      ]},
+      {"h": "3. Drugs in long QT", "points": [
+        "**QT risk applies if QTc >450 ms in men** (>460 ms in women); he is at 480 ms.",
+        "**Volatiles, thiopental, midazolam and etomidate are safe.**",
+        "**Ketamine and methadone increase TDR and should be avoided in long QT.**"
+      ]},
+      {"h": "4. Treatment principles", "points": [
+        "**Most perioperative arrhythmias need no antiarrhythmic** and resolve once the cause is treated.",
+        "**Find and remove the cause** (sepsis, ischaemia, hypoxia, electrolytes) and **make an accurate diagnosis** first.",
+        "**CAST, SWORD and AFFIRM showed antiarrhythmic drugs can increase mortality.**",
+        "Consider **structural heart disease** before choosing a drug; new postoperative AF or AV block needs monitoring and cardiology input."
+      ]}
+    ],
+    "followup": "Which preoperative ECG findings would make you postpone elective surgery?"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with moderate COPD and obstructive sleep apnoea is listed as a day case for a knee arthroscopy expected to take about 30 minutes. He would like to go home the same day and asks about having a spinal.",
+    "questions": [
+      "What are the features of an ideal ambulatory spinal, and what are the advantages for this patient?",
+      "Which intrathecal agent and dose would you choose, and why?",
+      "Which agents would you avoid and why?",
+      "Would you add an intrathecal opioid?"
+    ],
+    "answer": [
+      {"h": "1. Ideal spinal and advantages", "points": [
+        "The ideal day-case spinal has **rapid onset and predictable offset**, early mobility and micturition, good pain and PONV control, and **discharge the same day (before midnight)**.",
+        "In **COPD** a spinal gives **fewer pulmonary complications provided the block stays below T6**.",
+        "In **OSA** it allows an **opioid- and sedation-free** technique.",
+        "Generally there is **less early pain, less PONV**, a smooth transition to oral analgesia and lower cost."
+      ]},
+      {"h": "2. Choice of agent", "points": [
+        "**Prilocaine and 2-chloroprocaine are the agents of choice**.",
+        "For a block ≤T10 lasting **≤40 min**, **plain 2-chloroprocaine 1% 40–50 mg** is appropriate: onset 3–5 min, metabolised by plasma cholinesterase.",
+        "**Include surgical prep time** when estimating duration; if it may exceed 40 min, **hyperbaric prilocaine 2% 40–60 mg** covers procedures up to ~90 min with discharge at ~4 h.",
+        "Chloroprocaine should be given **without adrenaline**, which causes flu-like symptoms and back pain."
+      ]},
+      {"h": "3. Agents to avoid", "points": [
+        "**Lidocaine causes transient neurological symptoms in ~1 in 7**, so avoid it; mepivacaine shares this problem.",
+        "**Bupivacaine delays discharge**, and low doses risk failure (although 4–5 mg unilateral is acceptable).",
+        "Ropivacaine and levobupivacaine are **unlicensed and long**; articaine and procaine are experimental."
+      ]},
+      {"h": "4. Intrathecal opioid", "points": [
+        "**Fentanyl or sufentanil** (off-label) improve block quality and analgesia.",
+        "But they cause **more pruritus, nausea and urinary retention**.",
+        "Given his OSA and the aim of an opioid-free technique, there is a case for omitting them."
+      ]}
+    ],
+    "followup": "Why is 2-chloroprocaine unreliable for producing a saddle block?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 45-year-old woman of African-Caribbean origin with sickle cell disease is listed for a day-case perianal procedure. The surgeon asks for a quick-onset saddle block so the list keeps moving.",
+    "questions": [
+      "What dose and technique would you use for a saddle block, and is prilocaine appropriate here?",
+      "How would you reduce the risk of urinary retention and other complications before discharge?",
+      "How common is permanent nerve injury after spinal, and how would you minimise PDPH?",
+      "What is needed to run a successful ambulatory spinal service?"
+    ],
+    "answer": [
+      {"h": "1. Saddle block", "points": [
+        "A saddle block uses **prilocaine 10–20 mg with the patient sitting**, as hyperbaric prilocaine settles caudally.",
+        "However, **prilocaine needs caution in sickle cell disease because of methaemoglobinaemia**.",
+        "**Isobaric chloroprocaine makes a saddle block unreliable**, so the choice requires weighing these factors."
+      ]},
+      {"h": "2. Urinary retention and recovery", "points": [
+        "Voiding needs the **block to recede below S3**; retention is **less with prilocaine than bupivacaine**.",
+        "**Limit IV fluid to ≤500 ml**; **low-risk patients may go home without voiding**.",
+        "**Supervise the first walk** after the block wears off, because of delayed mobilisation.",
+        "Watch for **hypotension and bradycardia** from sympathetic block."
+      ]},
+      {"h": "3. Nerve injury and PDPH", "points": [
+        "Nerve injury is rare: **permanent injury ≤1 in 160 000 (NAP3)**.",
+        "Use a **25–27 G pencil-point needle** to limit PDPH, and **give advice** on discharge."
+      ]},
+      {"h": "4. Running a service", "points": [
+        "Have **prilocaine and chloroprocaine on the formulary**.",
+        "**Educate surgeons, theatre and recovery staff**.",
+        "Short-acting spinals should be a **core competency in anaesthesia training**."
+      ]}
+    ],
+    "followup": "What dose of prilocaine would you need for an epigastric hernia repair, and why is it higher?"
+  }
+]

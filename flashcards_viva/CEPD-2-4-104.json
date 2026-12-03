@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man on the surgical ward, day 2 after a laparotomy, becomes acutely unwell. The ECG monitor shows a regular broad complex tachycardia at 180 bpm. He is pale and clammy with BP 80/45 and has a pulse. His K⁺ this morning was 3.0 mmol/l.",
+    "questions": [
+      "How do you approach analysing a peri-arrest rhythm?",
+      "What are the adverse signs and are any present here?",
+      "How will you treat him?",
+      "How would management differ if he were stable?"
+    ],
+    "answer": [
+      {"h": "1. Rhythm analysis", "points": [
+        "Give **oxygen, obtain IV access and correct electrolytes** while assessing.",
+        "Ask: is it **fast (>100) or slow (<60)**?",
+        "Is the QRS **broad (≥120 ms) or narrow**?",
+        "Is it **regular or irregular**? A broad complex tachycardia should be **treated as VT**."
+      ]},
+      {"h": "2. Adverse signs", "points": [
+        "**Shock**: SBP <90 mmHg, pale and clammy — present here.",
+        "**Heart failure** and **chest pain** (ischaemia).",
+        "**Rate >150 for broad complex**, >200 for narrow complex or <40 for bradycardia — also present here.",
+        "Adverse signs decide **shock versus drugs**. (The 2002 review predates RCUK 2021, which lists four adverse features.)"
+      ]},
+      {"h": "3. Treatment", "points": [
+        "He has a pulse and adverse signs, so give a **synchronised DC shock** under sedation or GA.",
+        "Synchronisation to the R wave **avoids an R-on-T shock precipitating VF**; synchronise every shock for a pulsed rhythm.",
+        "Energy sequence in the review: **100, 200, 360 J** or biphasic equivalent.",
+        "His low K⁺ needs correcting: the review suggests **KCl 60 mmol and MgSO₄ 5 ml of 50%**.",
+        "If he loses his pulse, switch to the **VF protocol**."
+      ]},
+      {"h": "4. If stable", "points": [
+        "Give **amiodarone 150 mg over 10 min**.",
+        "Amiodarone is first line because it is **less negatively inotropic**.",
+        "Antiarrhythmics are themselves pro-arrhythmic and the risk **escalates when they are combined**, so seek **expert help early**."
+      ]}
+    ],
+    "followup": "Which underlying causes of peri-arrest arrhythmia would you look for in this patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman in recovery after a laparoscopy develops a regular narrow complex tachycardia at 210 bpm. She is talking, BP 115/70, with no chest pain. She takes no regular medications.",
+    "questions": [
+      "What is your first-line treatment?",
+      "How would you give adenosine and what cautions apply?",
+      "What if adenosine fails?",
+      "What would you do if she developed adverse signs?"
+    ],
+    "answer": [
+      {"h": "1. Vagal manoeuvres", "points": [
+        "Start with **vagal manoeuvres**, for example **Valsalva by blowing into a 20 ml syringe**.",
+        "**Carotid sinus massage** carries a **stroke risk**."
+      ]},
+      {"h": "2. Adenosine", "points": [
+        "Review dosing: **6 mg then 12 mg** (up to three doses); RCUK 2021 now uses 6, 12 then 18 mg.",
+        "Give it **fast with a flush**.",
+        "Use with **caution in WPW**.",
+        "**Theophylline blocks** its effect; **dipyridamole, carbamazepine and a transplanted heart** exaggerate it."
+      ]},
+      {"h": "3. Next steps", "points": [
+        "Options include **esmolol, verapamil, amiodarone or digoxin**.",
+        "**Never give verapamil in WPW or with β-blockers**.",
+        "Seek **expert help early**."
+      ]},
+      {"h": "4. Adverse signs", "points": [
+        "Rate >200 with a narrow complex is itself an adverse sign in this review.",
+        "With adverse signs, give a **synchronised DC shock plus amiodarone**, under sedation or GA."
+      ]}
+    ],
+    "followup": "Why is verapamil contraindicated in a patient taking a β-blocker?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man is in the emergency department with fast AF at 160 bpm, chest pain and cold peripheries. A second patient on the coronary care unit has a heart rate of 35 bpm with complete heart block and broad QRS complexes.",
+    "questions": [
+      "How are patients with AF risk-stratified?",
+      "How would you treat the man with AF?",
+      "How would you manage AF of unknown onset in a stable patient?",
+      "How would you manage the patient with complete heart block?"
+    ],
+    "answer": [
+      {"h": "1. AF risk groups", "points": [
+        "**High risk**: HR >150, chest pain or poor perfusion.",
+        "**Intermediate**: HR 100–150 or breathlessness.",
+        "**Low risk**: HR <100 with good perfusion.",
+        "Whether **onset is <24 h** guides the decision to cardiovert."
+      ]},
+      {"h": "2. High-risk AF", "points": [
+        "He is high risk, so give **heparin and an immediate DC shock**.",
+        "The shock must be **synchronised** and needs sedation or GA."
+      ]},
+      {"h": "3. Unknown onset", "points": [
+        "If onset is **<24 h**, amiodarone or flecainide ± DC shock is appropriate.",
+        "If onset is unknown, use **rate control and anticoagulation**, because cardioversion without anticoagulation risks embolism.",
+        "Elective DC cardioversion can then be planned **3–4 weeks later**."
+      ]},
+      {"h": "4. Bradycardia", "points": [
+        "Give **atropine 500 µg**, repeated up to **3 mg**.",
+        "Features of **asystole risk**: recent asystole, Mobitz II, complete block with broad QRS, or a pause >3 s — this patient has one.",
+        "He therefore needs **pacing**, or **adrenaline 2–10 µg/min** as a bridge; percussion pacing can bridge too.",
+        "Pacing is also indicated for **bradycardia refractory to atropine** and for torsades (overdrive pacing)."
+      ]}
+    ],
+    "followup": "How would you treat torsades de pointes?"
+  }
+]

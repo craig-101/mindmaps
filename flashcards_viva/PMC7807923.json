@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man attends the pain clinic with refractory painful diabetic neuropathy despite trials of several first- and second-line agents. He asks whether he can be prescribed medical cannabis, having read that UK law has changed.",
+    "questions": [
+      "What is the legal and epidemiological context?",
+      "What does the clinical evidence show for cannabinoids in chronic and acute pain?",
+      "What are the harms and contraindications?",
+      "If a trial were considered, how would you prescribe and monitor it?"
+    ],
+    "answer": [
+      {"h": "1. Context", "points": [
+        "The UK moved cannabis products to **Schedule 2 in 2018**; cannabis is legal in Canada and many US states.",
+        "About **2.5% of the world population** use cannabis, and **pain is the commonest reason** for medical use.",
+        "**NICE/BPS advise against routine use for chronic pain**; it may be continued if benefit is shown in a clinical trial."
+      ]},
+      {"h": "2. Evidence", "points": [
+        "In chronic pain, 57 observational studies (5,678 patients) and 47 RCTs (4,271 patients) show **30% pain relief with an NNT of 24** and **no benefit at the 50% threshold**.",
+        "It may have a role as an **adjuvant for refractory neuropathic pain** (third-line in Canada); evidence is not convincing for fibromyalgia, spinal pain or RA, and the **IASP recommends against**.",
+        "Trials are **short (<8–12 weeks) and small**, mostly of nabilone and nabiximols, with heterogeneous products and few function or quality-of-life outcomes.",
+        "In acute pain, **5 of 7 postoperative studies showed no benefit** and one showed worse pain."
+      ]},
+      {"h": "3. Harms", "points": [
+        "Lifetime **cannabis use disorder risk is about 9%**.",
+        "**Psychosis risk is 4× in heavy users**, and cannabis **worsens mania**.",
+        "**Avoid** in those **<25 years**, in pregnancy, psychosis or cannabis use disorder, and in serious heart disease or hepatic or renal impairment."
+      ]},
+      {"h": "4. Prescribing", "points": [
+        "Ask openly about cannabis use and **screen for psychosis and substance use** before any trial.",
+        "**'Start low, go slow'**: THC **1–2.5 mg/day**; most patients need **≤30 mg/day** THC.",
+        "Prefer **vaporised or oral routes** over smoking.",
+        "**Measure function and quality of life, not just pain**."
+      ]}
+    ],
+    "followup": "Why might vaping be preferred to smoking cannabis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's turn to the science. Tell me about the endocannabinoid system and how cannabinoids might modulate pain.'",
+    "questions": [
+      "Describe the endocannabinoid system and its mode of neurotransmission.",
+      "Where are cannabinoid receptors found and what other receptors are involved?",
+      "Compare THC and CBD, and list the available cannabinoid products and routes.",
+      "What do preclinical and human experimental studies show?"
+    ],
+    "answer": [
+      {"h": "1. Endocannabinoid system", "points": [
+        "It works by **retrograde neurotransmission**: ligands are released from the postsynaptic neurone and act presynaptically.",
+        "The ligands **anandamide and 2-AG are made on demand** rather than stored.",
+        "They are degraded by **FAAH and MAGL**.",
+        "The net effect is to **reduce glutamate and GABA release**, modulating pain throughout the nervous system."
+      ]},
+      {"h": "2. Receptors", "points": [
+        "**CB1** is in the CNS and pain pathways: DRG, dorsal horn, PAG and RVM.",
+        "**CB2** is on immune cells and microglia and is **anti-inflammatory**.",
+        "GPR55, PPARs and **TRPV-1** are also involved, and the system interacts with opioid, 5-HT and other GPCRs."
+      ]},
+      {"h": "3. THC, CBD and products", "points": [
+        "**THC** is psychotropic, analgesic, anti-inflammatory and stimulates appetite; **CBD** is anti-inflammatory and **may offset THC's psychiatric effects**.",
+        "**Heat decarboxylates** the acid forms into active compounds; the **'entourage effect'** describes interaction of many compounds.",
+        "Smoking (>500°C) produces toxins and loses 30–50%; **vaping at 200–230°C extracts 60–70%**.",
+        "**Nabiximols** is a THC + CBD oromucosal spray; **nabilone and dronabinol** are synthetics."
+      ]},
+      {"h": "4. Preclinical vs human", "points": [
+        "Cannabinoids are **effective in animal inflammatory and neuropathic models**.",
+        "**CB1 knockout animals are hypersensitive**, whereas **FAAH knockouts are protected**, supporting an endogenous analgesic role.",
+        "In humans they produce only a **small rise in pain threshold** and **reduce unpleasantness more than intensity**.",
+        "Preclinical promise **has not translated** into robust clinical benefit."
+      ]}
+    ],
+    "followup": "Why might a drug that reduces the unpleasantness rather than the intensity of pain still be of value to some patients, and how would you measure that?"
+  }
+]

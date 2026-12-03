@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old woman is listed for a mastectomy with axillary clearance. She had severe PONV with a previous general anaesthetic and is worried about chronic pain after surgery. She is not on anticoagulants and has no spinal deformity.",
+    "questions": [
+      "What is the evidence for paravertebral block in breast surgery?",
+      "Describe the anatomy of the thoracic paravertebral space.",
+      "How would you perform the block with ultrasound, and what is your endpoint?",
+      "What drug, volume and levels would you use?"
+    ],
+    "answer": [
+      {"h": "1. Evidence", "points": [
+        "In breast surgery PVB gives **less pain, less opioid and less PONV**, relevant to her history.",
+        "It reduces **chronic post-surgical pain at 6 months (RR ↓54%)**.",
+        "It can be the **sole anaesthetic for breast surgery**.",
+        "There is **no proven effect on cancer recurrence**."
+      ]},
+      {"h": "2. Anatomy", "points": [
+        "A **wedge-shaped space beside the thoracic vertebrae**: **pleura anterolaterally**, the **superior costotransverse ligament (SCTL) posteriorly**, vertebrae and foramina medially, and rib heads above and below.",
+        "It **communicates with the epidural and intercostal spaces**, explaining epidural spread.",
+        "Contents: **spinal and intercostal nerves, dorsal rami, intercostal vessels, rami communicantes and the sympathetic chain**.",
+        "The **endothoracic fascia splits it in two**."
+      ]},
+      {"h": "3. Ultrasound technique", "points": [
+        "Either a **parasagittal oblique view, in-plane caudal→cranial**, or a **transverse view, in-plane lateral→medial**.",
+        "The **endpoint is the pleura being pushed down by the injectate**.",
+        "Ultrasound gives **faster onset, less volume and fewer failures** (failure **0–2.3%** versus **2–5.6%** with landmarks).",
+        "Perform it **awake with light sedation**, using a **16G Tuohy (18G for a catheter)**."
+      ]},
+      {"h": "4. Drug and dose", "points": [
+        "Breast surgery needs **T2–T6**; **inject at the mid-dermatome of the incision**.",
+        "**Single shot 20–25 ml covers ~4–5 dermatomes**, or **4–5 ml per level**.",
+        "Use **0.25% bupivacaine, levobupivacaine or ropivacaine**, and **0.5% if it is the sole anaesthetic**.",
+        "The space is **highly vascular with rapid absorption**, so **reduce the dose in the frail**; a single shot lasts **up to 18 h**."
+      ]}
+    ],
+    "followup": "What are the contraindications to paravertebral block?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man is having a left thoracotomy for lobectomy. The thoracic surgeon asks whether you will use a thoracic epidural or a paravertebral catheter. He has mild hypotension tendency and prostatism.",
+    "questions": [
+      "How does paravertebral block compare with thoracic epidural for thoracotomy?",
+      "Describe the landmark technique.",
+      "What are the complications of paravertebral block?",
+      "How would you run a paravertebral catheter postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. PVB versus epidural", "points": [
+        "PVB is **as good as epidural for thoracotomy with less hypotension, urinary retention and PONV**, relevant to his hypotension tendency and prostatism.",
+        "Similar benefits over epidural are seen in **cardiac surgery**.",
+        "Thoracic surgery requires block at **T4–T5**."
+      ]},
+      {"h": "2. Landmark technique", "points": [
+        "Insert **2.5–3 cm lateral to the spinous process**.",
+        "**Contact the transverse process (~4 cm deep)**, walk off it and **advance 1–1.5 cm**, feeling a **'pop' through the SCTL**.",
+        "**Stop if there is no bone contact by ~4 cm**.",
+        "The **spinous process lies at the level of the transverse process below**, so adjust the level accordingly."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Hypotension, vascular puncture, pneumothorax and nerve injury each <1%**.",
+        "**Epidural spread 2.1%**, via the communication with the epidural space.",
+        "**Bilateral blocks raise pneumothorax risk from 0.4% to 3%**.",
+        "**Multi-injection techniques increase vascular puncture**."
+      ]},
+      {"h": "4. Catheter", "points": [
+        "Insert via an **18G needle**.",
+        "Infuse at **0.1–0.2 ml/kg/h for 3–4 days**.",
+        "**Reduce the dose in elderly and frail patients** because absorption from the vascular space is rapid."
+      ]}
+    ],
+    "followup": "What newer paraspinal alternatives to paravertebral block exist, and what are their advantages and limitations?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old man is admitted with multiple unilateral rib fractures. A colleague suggests an erector spinae plane block instead of a paravertebral block because it is 'easier and safer'. A week later you see a patient for open inguinal hernia repair who wants to avoid GA.",
+    "questions": [
+      "What are the indications for paravertebral block?",
+      "Describe the paraspinal alternatives.",
+      "How do they compare with paravertebral block?",
+      "What dermatomes would you target for hernia and renal surgery?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Thoracic (T4–T5) and breast (T2–T6) surgery**.",
+        "**Rib fractures and herpetic neuralgia**.",
+        "It can be the **sole anaesthetic for breast or hernia surgery**."
+      ]},
+      {"h": "2. Paraspinal alternatives", "points": [
+        "**Erector spinae plane**: LA deposited on the transverse process **under erector spinae**.",
+        "**Retrolaminar**: LA deposited **onto the lamina**.",
+        "**Mid-point transverse process to pleura** and **intercostal paraspinal** blocks."
+      ]},
+      {"h": "3. Comparison", "points": [
+        "They are **easier and further from the pleura**.",
+        "But their **efficacy is unproven** and they **need more evidence**.",
+        "PVB itself **matches thoracic epidural analgesia with fewer side-effects**."
+      ]},
+      {"h": "4. Dermatomes", "points": [
+        "**Hernia: T10–L2**.",
+        "**Renal: T10–L1**.",
+        "Inject at the **mid-dermatome of the incision**."
+      ]}
+    ],
+    "followup": "How do failure rates compare between landmark, predetermined-distance and ultrasound-guided paravertebral techniques?"
+  }
+]

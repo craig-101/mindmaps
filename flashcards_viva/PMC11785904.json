@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old motorcyclist is admitted to ICU from theatre after a damage-control laparotomy. He has a severe traumatic brain injury, bilateral lung contusions, a small right pneumothorax without a drain, and he remains intubated in a cervical collar. His whole-body CT has been provisionally reported.",
+    "questions": [
+      "What would you do on his arrival in ICU?",
+      "Why are secondary and tertiary surveys important?",
+      "How would you ventilate him?",
+      "Does his pneumothorax need a drain now that he is ventilated?"
+    ],
+    "answer": [
+      {"h": "1. Arrival", "points": [
+        "Take a **clear handover**, confirm identity and obtain a **collateral history**.",
+        "Consider a **medical cause of the incident** (cardiac, diabetic, drugs).",
+        "**Log-roll examination**, read the **operation notes**, and check **tube, line and drain positions**.",
+        "**Always read the final radiology report**, not just the provisional one."
+      ]},
+      {"h": "2. Surveys", "points": [
+        "Secondary and tertiary surveys **must be completed early**.",
+        "**Missed injuries occur in 22%** of ICU trauma patients, **three-quarters orthopaedic**.",
+        "Use them to plan **ICP monitoring, blood products and relooks**.",
+        "**Reassess in the first 72 h**: managing competing injuries is the core challenge."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "**Contusions worsen over 24–48 h** and resolve after about 3 days.",
+        "**Lung-protective ventilation**: 6 ml/kg IBW, ARDSnet PEEP, accepting pH >7.2.",
+        "With **TBI, target PaCO₂ 4.5–5.0 kPa**, so permissive hypercapnia conflicts with his brain injury.",
+        "**PEEP does not meaningfully raise ICP** in non-obese patients."
+      ]},
+      {"h": "4. Pneumothorax", "points": [
+        "A **small pneumothorax does not mandate a drain** just because he is ventilated.",
+        "**<10%** of conservatively managed ones later need a drain; **large size predicts failure**.",
+        "**Mark the side on the patient** and have a **low threshold** to drain if he deteriorates.",
+        "Secure any drains and **repeat the CXR on admission**."
+      ]}
+    ],
+    "followup": "His CT cervical spine is reported as normal by a consultant. Can you remove the collar, and what if his ICP is raised?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman on apixaban fell down stairs at home. She has a subdural haematoma, multiple rib fractures and a pelvic fracture. She was taken to the nearest trauma unit and the team now asks whether she should be transferred to the major trauma centre and admitted to ICU.",
+    "questions": [
+      "How are UK trauma systems organised, and where should she be treated?",
+      "Which factors predict mortality in major trauma admitted to ICU?",
+      "How would you approach decisions about the intensity of her care?",
+      "When are palliative considerations appropriate?"
+    ],
+    "answer": [
+      {"h": "1. Trauma systems", "points": [
+        "There are **22 000 UK cases a year**; trauma is the **leading cause of death under 40**. **ISS >15** defines major trauma (retrospectively).",
+        "**MTCs and networks since 2012** give ~**20% higher odds of survival**.",
+        "Patients should **go direct to an MTC even if further**; a TU is only for stabilisation.",
+        "**Older, anticoagulated** patients (and children and pregnant women) should go to an MTC; she is both."
+      ]},
+      {"h": "2. Predicting mortality", "points": [
+        "In a German cohort with ISS >15, ICU mortality was **20.4%**.",
+        "Risk factors: **age >70, BE >6, prehospital GCS 3–8, SBP ≤90 and INR >1.4**.",
+        "With none, mortality is **3.1%**; with all five, **86%**.",
+        "**Brain injury** is now the leading cause of trauma death in Europe."
+      ]},
+      {"h": "3. Older patients", "points": [
+        "**Over-60s are more than half** of TARN major trauma.",
+        "Balance **aggressive support against burden** (delirium, loss of function).",
+        "**Score frailty (CFS)** and **explore acceptable outcomes**, talking to families early.",
+        "Use **time-limited trials** when uncertain."
+      ]},
+      {"h": "4. Palliative considerations", "points": [
+        "**Catastrophic injury**, such as herniation.",
+        "**Disabling injury** with poor expected quality of life.",
+        "**Severe frailty**, with likely death within 12 months.",
+        "An **underlying terminal illness**."
+      ]}
+    ],
+    "followup": "Why does a provisional whole-body CT report not end your search for injuries?"
+  }
+]

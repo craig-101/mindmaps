@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old diver completed two dives to 25 m within the limits of his dive computer. Forty minutes after surfacing he developed numbness of both legs, inability to pass urine and a mottled rash over his trunk. His SpO₂ is 98% on air. His friends say he seemed drunk.",
+    "questions": [
+      "What is the likely diagnosis, and how is it explained when the dive was 'safe'?",
+      "Describe the mechanism of bubble formation.",
+      "What are the manifestations and typical timing?",
+      "How would you manage him now and before he dives again?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is **spinal decompression sickness** with cutaneous involvement; look for **urinary retention and sensory levels**, as spinal DCS is easily missed.",
+        "**Most DCS follows theoretically safe dives**.",
+        "It is caused by **venous bubbles crossing a right-to-left shunt** — a large PFO or pulmonary shunt (5–10%) — so-called paradoxical gas embolism.",
+        "**Supersaturated tissue amplifies arriving bubbles**; spinal cord and skin stay susceptible longer than brain."
+      ]},
+      {"h": "2. Bubble formation", "points": [
+        "At depth, **Henry's law** means more inert gas dissolves in blood and tissues.",
+        "On ascent, tissues become **supersaturated**, and bubbles form if decompression is too rapid.",
+        "Haldane assumed a **pressure ratio P1/P2 ≥0.5 was safe**; wrist dive computers use **Bühlmann models**."
+      ]},
+      {"h": "3. Manifestations and timing", "points": [
+        "Cerebral, **spinal (paraplegia, urinary retention)**, vestibular, cardiorespiratory ('chokes'), **cutaneous mottled rash** and musculoskeletal 'bends'.",
+        "**50% present within 1 h and 90% within 6 h**; 85% of neurological DCS within 1 h; skin and joint DCS is often delayed.",
+        "**Cerebral DCS can be mistaken for alcohol or drugs**, as his friends suggested.",
+        "DCS and arterial gas embolism together are **decompression illness**, as they are often indistinguishable."
+      ]},
+      {"h": "4. Management", "points": [
+        "**100% O₂ during transfer, even if SpO₂ is normal**, because it washes out nitrogen.",
+        "**Recompress as quickly as practicable**.",
+        "Give **oral or IV fluids**, since dehydration is common; **ask for the dive computer**, which records the profile.",
+        "Before he returns to diving, **assess for a shunt**; PFO closure may be considered."
+      ]}
+    ],
+    "followup": "Why does oxygen help even when his saturations are already normal?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"A diver descends from the surface to 30 m and later ascends. Using the gas laws, talk me through the physiological problems that arise on the way down, at depth and on the way up.\"",
+    "questions": [
+      "What happens to gas spaces on descent?",
+      "How does breathing change at depth?",
+      "What problems arise from nitrogen, oxygen, CO₂ and CO at depth?",
+      "What barotrauma can occur on ascent?"
+    ],
+    "answer": [
+      {"h": "1. Descent (Boyle's law)", "points": [
+        "Lung gas volume **halves at 10 m (2 bar)** and falls to **one-third at 20 m**.",
+        "At about 30 m lung volume reaches **residual volume**, and blood shifts into the chest.",
+        "**Middle-ear squeeze** can rupture the tympanic membrane, causing vertigo and risking drowning; a **blocked sinus implodes** with bleeding."
+      ]},
+      {"h": "2. Breathing at depth", "points": [
+        "**Work of breathing rises with gas density**.",
+        "**Maximum voluntary ventilation halves at 30 m (4 bar)**.",
+        "This risks **CO₂ retention**."
+      ]},
+      {"h": "3. Gas toxicity", "points": [
+        "**Nitrogen narcosis**: the lipid-rich, well-perfused brain loads quickly, with an anaesthetic-like action (e.g. GABA-A); some effect at 20 m, severe impairment >50 m; cured by ascent and avoided with helium.",
+        "**CNS oxygen toxicity** occurs from **PO₂ 1.6 bar**; an unheralded seizure causes a lost mouthpiece and drowning, so PO₂ is limited to ~1.3 bar since exercise, CO₂ and immersion lower the threshold.",
+        "**Hypercapnia** (exertion, rebreather failure, helmet dead space) progresses from dyspnoea to raised HR/BP, confusion and loss of consciousness.",
+        "**CO** contamination, from compressor intake near an exhaust, has 200× the affinity of O₂ for Hb and blocks cytochrome oxidase; it is limited to <5 ppm by law."
+      ]},
+      {"h": "4. Ascent barotrauma", "points": [
+        "An **obstructed sinus can explode**; swallowed air causes abdominal pain or gastric rupture.",
+        "**Breath-holding ascent bursts the lung** at about 70 mmHg, 115% of TLC.",
+        "This causes **arterial gas embolism, pneumothorax (which may tension) and pneumomediastinum**."
+      ]}
+    ],
+    "followup": "Why is helium used beyond 50 m, and what problems does it bring?"
+  }
+]

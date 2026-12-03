@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A trial compares postoperative pain scores in two independent groups of patients and reports a difference with p = 0.03. Let us talk about what that means.'",
+    "questions": [
+      "Why do we need hypothesis tests at all?",
+      "What is the difference between the standard deviation and the standard error of the mean?",
+      "Explain the null hypothesis and define the p-value.",
+      "What are the common misconceptions about p-values?"
+    ],
+    "answer": [
+      {"h": "1. Why test?", "points": [
+        "We **cannot measure whole populations**, so we take samples and use **statistics (x̄, SD) to estimate population parameters (μ, σ)**.",
+        "Every sample mean differs from the next because of **sampling error**.",
+        "A hypothesis test asks whether an observed difference reflects a **real population difference or just sampling error**."
+      ]},
+      {"h": "2. SD vs SEM", "points": [
+        "The **SD describes the spread of the data**: x̄ ± 1.96 SD contains 95% of the data.",
+        "The **SEM describes the precision of the mean**: **SEM = SD/√n**, so it gets smaller with larger samples.",
+        "The **95% confidence interval = x̄ ± 1.96 × SEM**.",
+        "**Non-overlapping confidence intervals suggest a difference**; quote confidence intervals, not just p-values."
+      ]},
+      {"h": "3. Null hypothesis and p-value", "points": [
+        "Following Fisher, we **assume both samples come from one population** (the null hypothesis), then calculate the probability of these data.",
+        "If that probability is low, we **reject the null**; the alternate hypothesis must be **mutually exclusive** with it.",
+        "The **p-value is the probability of this result, or one more extreme, if the null is true**.",
+        "The **alpha cut-off is usually 0.05**, an easy, well-defined starting point; p = 0.03 is below it."
+      ]},
+      {"h": "4. Misconceptions", "points": [
+        "The p-value is **not the probability that the null is true** — assuming so is **'flipping the conditional'**: P(data|null) ≠ P(null|data).",
+        "**When the null is true, all p-values are equally likely**, so the **type I error rate equals alpha**.",
+        "When the null is false, p-values tend to be small.",
+        "**Statistical significance is not clinical significance**: decide whether the difference matters, and report effect sizes."
+      ]}
+    ],
+    "followup": "What is a Bayes factor, and how might it complement a p-value?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are planning a study and need to choose a statistical test. Talk me through how you would do that, using a few examples.'",
+    "questions": [
+      "What systematic approach would you use to choose a test?",
+      "Which tests would you use for categorical outcomes?",
+      "Which tests apply to continuous data, both normally distributed and non-parametric?",
+      "What should you decide at the planning stage, and why?"
+    ],
+    "answer": [
+      {"h": "1. GOST approach", "points": [
+        "**Groups**: how many, and are they **paired or independent**?",
+        "**Outcome**: is it **categorical or continuous**?",
+        "**Summary statistic** appropriate to the data.",
+        "**Test statistic**, which gives the p-value; a table of data type against number of groups helps."
+      ]},
+      {"h": "2. Categorical tests", "points": [
+        "**χ² compares observed with expected** frequencies.",
+        "**Fisher's exact test** is used for 2×2 tables.",
+        "**McNemar's test** is for paired categorical data; the **binomial test** compares against a standard.",
+        "Example: the PROXI trial reported **131 vs 141 surgical site infections, p = 0.64** — no significant difference."
+      ]},
+      {"h": "3. Continuous tests", "points": [
+        "Normally distributed: **one-sample t** against a standard, **paired t** for before/after data, **independent t** for two groups and **ANOVA** for more than two.",
+        "Non-parametric: **sign or Wilcoxon test** for paired data, **Mann–Whitney U** for two groups, **Kruskal–Wallis** for more than two.",
+        "**Spearman's rank correlation** for non-parametric association.",
+        "After ANOVA or Kruskal–Wallis, **post hoc tests are needed to find which group differs**."
+      ]},
+      {"h": "4. Planning", "points": [
+        "**Choose the test before the study** and **name a primary outcome**.",
+        "**Correct for multiple comparisons** — don't hunt through many outcomes for p < 0.05, because each test carries a type I error risk.",
+        "**Calculate the sample size (power)**: with **80% power, 1 in 5 real effects is missed**."
+      ]}
+    ],
+    "followup": "What is a type II error, and how does it relate to the power of a study?"
+  }
+]

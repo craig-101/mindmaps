@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old man is listed for an open right hemicolectomy expected to last 3 hours. The plan is general anaesthesia combined with a thoracic epidural. The theatre is cool and he arrives with a tympanic temperature of 36.6°C.",
+    "questions": [
+      "Why is this patient at high risk of hypothermia?",
+      "Describe how core temperature changes during general anaesthesia.",
+      "What are the consequences of mild perioperative hypothermia?",
+      "How will you keep him warm?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors", "points": [
+        "**Combined GA and epidural carries the greatest risk**: GA lowers thermoregulatory thresholds and the epidural adds about 0.5°C loss with **no plateau**.",
+        "The **elderly and those having major surgery** are most vulnerable.",
+        "Hypothermia under GA is mainly due to **impaired thermoregulation**: thresholds fall by 2–3°C while gain is unchanged."
+      ]},
+      {"h": "2. Three phases", "points": [
+        "**Phase 1, redistribution**: core falls 1–1.5°C in 30–45 min as vasodilatation lets core heat flow to the periphery, normally 2–3°C cooler.",
+        "**Phase 2, linear loss**: about 1°C over 2–3 h, as heat loss exceeds production; radiation accounts for 60% of loss and convection 25%.",
+        "**Phase 3, plateau**: when core falls far enough for vasoconstriction to return.",
+        "Normally vasoconstriction triggers at **36.5°C** and shivering at about **36°C**."
+      ]},
+      {"h": "3. Consequences", "points": [
+        "**Cardiac**: myocardial ischaemia or arrhythmia rose from 1% to 6%, with raised catecholamines and hypertension, even at core temperatures of only 35–35.7°C.",
+        "**Bleeding**: platelet dysfunction and slowed clotting enzymes; blood loss 1.7 → 2.2 L and transfusion 1 → 8 units.",
+        "**Infection**: wound infection 6% → 19%, due to low tissue PO₂ and impaired neutrophils.",
+        "**Recovery**: neuromuscular block prolonged from 44 to 68 min, with longer recovery and hospital stay."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "**Pre-warm the periphery for more than 1 h** to reduce redistribution.",
+        "**Forced-air warming** is the most practical method; resistive blankets are equally effective, but a water mattress is poor because the back loses little heat.",
+        "**Warm IV fluids**: 1 L of room-temperature fluid lowers core temperature by 0.25°C, but warming fluids alone is insufficient.",
+        "**Monitor core temperature** in cases over 30 min; NICE now asks for core temperature >36°C before induction."
+      ]}
+    ],
+    "followup": "Which site would you choose to measure his core temperature, and why are rectal and bladder readings less useful?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to describe normal human thermoregulation and then to discuss what happens when a patient shivers in recovery.",
+    "questions": [
+      "Describe the core and peripheral compartments.",
+      "How is heat produced, and how is it lost?",
+      "How is temperature controlled?",
+      "Should postoperative shivering be treated?"
+    ],
+    "answer": [
+      {"h": "1. Compartments", "points": [
+        "The **core** (trunk organs and brain) holds about two-thirds of body heat and is kept at **36.5–37.5°C**.",
+        "The **periphery** (skin and limbs) holds one-third and is normally **2–3°C below core**.",
+        "This gradient is what drives redistribution once anaesthesia causes vasodilatation."
+      ]},
+      {"h": "2. Production and loss", "points": [
+        "Basal metabolic rate is about **40 kcal/m²/h**.",
+        "**Shivering increases heat production 6-fold**; non-shivering thermogenesis in brown fat 3-fold, important in neonates; exercise up to 20-fold.",
+        "Losses: **radiation 60%**, convection 25%, evaporation 10% and the respiratory tract less than 10%."
+      ]},
+      {"h": "3. Control", "points": [
+        "Afferent input comes from **skin and visceral receptors**.",
+        "The spinal cord and brainstem integrate it, with the **pre-optic anterior hypothalamus** as the controller.",
+        "Effector responses include vasoconstriction at 36.5°C and shivering at about 36°C."
+      ]},
+      {"h": "4. Shivering", "points": [
+        "Shivering is **not itself harmful**.",
+        "But it should be **treated anyway** because it greatly increases **oxygen demand**.",
+        "**Pre-operative nifedipine halves phase 1** redistribution, and amino acid infusion increases metabolic heat production."
+      ]}
+    ],
+    "followup": "During an open aortic aneurysm repair, why would you switch off a lower-body forced-air warmer while the aorta is clamped?"
+  }
+]

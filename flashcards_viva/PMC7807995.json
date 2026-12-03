@@ -1,0 +1,97 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with type 2 diabetes is referred to the pain clinic with burning pain and allodynia in both feet from painful diabetic neuropathy. His GP started amitriptyline 10 mg at night 6 months ago, which helped a little. He has tried no other drugs.",
+    "questions": [
+      "Define neuropathic pain and describe its features.",
+      "What first-line drugs do NICE and NeuPSIG recommend, and at what doses?",
+      "How effective are these drugs, and how do you interpret the NNTs?",
+      "He has a partial response to amitriptyline. What would you do next?"
+    ],
+    "answer": [
+      {
+        "h": "1. Definition",
+        "points": [
+          "Neuropathic pain arises from a **lesion or disease of the somatosensory system**, and may be **central or peripheral**.",
+          "Features include **allodynia, hyperalgesia and dysaesthesia**.",
+          "It is often poorly managed: **first-line drugs help only 33–50%** of patients."
+        ]
+      },
+      {
+        "h": "2. First-line drugs",
+        "points": [
+          "**NICE** first line is **amitriptyline, duloxetine, gabapentin or pregabalin**, trying all four if needed; **carbamazepine** is used for trigeminal neuralgia.",
+          "**NeuPSIG** first-line doses: **gabapentin 1200–3600 mg**, **pregabalin 300–600 mg**, **duloxetine 60–120 mg** and a **TCA 25–150 mg**.",
+          "NICE advises **tramadol only for rescue**, **capsaicin cream** if pain is localised, no specialist drugs in primary care, and **regular review**.",
+          "Limit amitriptyline to **75 mg in over-65s**."
+        ]
+      },
+      {
+        "h": "3. Efficacy (NNTs)",
+        "points": [
+          "**Amitriptyline NNT 3.6**, **gabapentin 6.3**, **pregabalin 7.7**.",
+          "**Strong opioids 4.3** and **botulinum toxin 1.9**, but these are third-line choices in NeuPSIG guidance.",
+          "A lower NNT means fewer patients need treating for one to benefit, so the TCA is more effective than the gabapentinoids on these figures."
+        ]
+      },
+      {
+        "h": "4. Next step: sequential combination",
+        "points": [
+          "**Combination therapy beats monotherapy**: drugs with **different mechanisms add up**, and COMBO-DN showed combination beat maximal monotherapy.",
+          "Use **sequential combination**: start monotherapy, then **add a second drug if the response is partial**.",
+          "**Avoid overlapping side effects**; combinations allow **lower doses and fewer harms**.",
+          "Evidence-based pairs include **nortriptyline + pregabalin** and **gabapentin + morphine**.",
+          "**Pair drug treatment with psychological support**."
+        ]
+      }
+    ],
+    "followup": "Which drugs does NeuPSIG specifically advise against in neuropathic pain?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman has severe localised neuropathic pain along a thoracic dermatome after thoracic surgery. She has failed adequate trials of duloxetine and pregabalin, and is asking about cannabis and 'stronger painkillers'.",
+    "questions": [
+      "What second- and third-line options does NeuPSIG recommend?",
+      "What is tapentadol, and what advantages might it have?",
+      "What would you tell her about cannabinoids?",
+      "What novel, invasive or future approaches might be considered for refractory pain?"
+    ],
+    "answer": [
+      {
+        "h": "1. Second and third line",
+        "points": [
+          "**Second line**: **lidocaine plaster**, **capsaicin 8%** patch (repeated every 3 months) and **tramadol**; topical agents suit localised pain like hers.",
+          "**Third line**: **botulinum toxin A** and **strong opioids**.",
+          "NeuPSIG advises **avoiding levetiracetam and mexiletine**."
+        ]
+      },
+      {
+        "h": "2. Tapentadol",
+        "points": [
+          "Tapentadol is a **mu-opioid agonist and noradrenaline reuptake inhibitor**, so it combines two mechanisms in one drug.",
+          "It has **better GI tolerance** than conventional opioids.",
+          "It is **glucuronidated**, so has **few drug interactions**.",
+          "In back pain it was **equal to combination therapy**."
+        ]
+      },
+      {
+        "h": "3. Cannabinoids",
+        "points": [
+          "Cannabinoids act at **CB1 and CB2 receptors** and show **synergy with opioids**.",
+          "**NeuPSIG recommends against** them.",
+          "In **Canada** they are a **third-line** option."
+        ]
+      },
+      {
+        "h": "4. Novel and invasive options",
+        "points": [
+          "Novel delivery: **subcutaneous lidocaine at home**, **topical clonidine gel** and compounded topical creams.",
+          "An **erector spinae plane block** has been used for thoracic neuropathic pain, which suits her distribution.",
+          "Refractory pain may need **DREZ lesioning** or **deep brain stimulation of the anterior cingulate cortex**.",
+          "Refractory pain may ultimately need **interventional or neuromodulation techniques**."
+        ]
+      }
+    ],
+    "followup": "How might quantitative sensory testing change the way we choose drugs for neuropathic pain in future?"
+  }
+]

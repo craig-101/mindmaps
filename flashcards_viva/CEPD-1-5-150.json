@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old man is brought to the emergency department after being found in a garage with a car engine running. He is now drowsy but rousable, has had a witnessed loss of consciousness and complains of chest pain; his ECG shows new ST changes. His carboxyhaemoglobin is only modestly raised. The nearest hyperbaric unit is 90 minutes away.",
+    "questions": [
+      "How does carbon monoxide cause harm, and how much weight do you put on his COHb level?",
+      "Does he meet the criteria for hyperbaric oxygen, and how urgently?",
+      "How would you prepare him for transfer?",
+      "What treatment will he receive in the chamber?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism and COHb", "points": [
+        "In the UK, CO poisoning is **mostly self-harm with vehicle exhaust**, so the history here is typical.",
+        "CO binds both **haemoglobin and cytochrome a3**, so it impairs oxygen carriage and cellular oxygen use.",
+        "**COHb correlates poorly with severity**, so a modest level must not reassure; severity is assessed clinically.",
+        "Delayed neurological sequelae can appear **up to 3 weeks** later, which is why apparently recovering patients still need treatment and follow-up."
+      ]},
+      {"h": "2. Indications for HBO", "points": [
+        "HBO is indicated for **any neurological abnormality, cognitive impairment or loss of consciousness**: he has had LOC and remains drowsy.",
+        "**Chest pain, ECG change or raised cardiac enzymes** are a further indication, and he has both chest pain and ST changes.",
+        "Other indications are **pregnancy** and a patient who cannot be assessed.",
+        "Symptomatic patients should be treated **within 6 h**, so the transfer must not be delayed.",
+        "The 2001 review acknowledged that the **evidence for HBO in CO poisoning remains debated**."
+      ]},
+      {"h": "3. Transfer", "points": [
+        "Give **100% oxygen by a tight-fitting mask** throughout transfer, so treatment effectively starts before he reaches the chamber.",
+        "If he needs cardiovascular support, **start inotropes before transfer** rather than in the vehicle or chamber.",
+        "If he becomes unconscious, a **myringotomy** may be needed because he cannot equalise his middle ear pressures and is at risk of barotrauma.",
+        "Avoid IM and SC drug routes, which are listed among the HBO drug interactions to avoid."
+      ]},
+      {"h": "4. Treatment in the chamber", "points": [
+        "The **Royal Navy Table 60** is the usual treatment table for CO poisoning.",
+        "Treatments are generally **200–300 kPa for 1–2 h**, with **5 min air breaks every 20–30 min** to reduce the risk of oxygen toxicity.",
+        "A **multiplace chamber** lets an attendant stay with him, with an air lock and oxygen by demand mask or hood; a monoplace chamber is cheaper but gives **no access if problems arise**.",
+        "If he has an oxygen-toxicity seizure, the response is to **switch him to air**."
+      ]}
+    ],
+    "followup": "Why is a multiplace chamber preferable to a monoplace chamber for a critically ill, ventilated patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to explain the physiological basis of hyperbaric oxygen therapy. A patient breathes 100% oxygen in a chamber pressurised to 300 kPa.",
+    "questions": [
+      "What determines the inspired PO₂, and what is the main way HBO increases oxygen delivery?",
+      "What other physiological effects does a high PO₂ have?",
+      "How does HBO help in infection and reperfusion injury?",
+      "What are the main hazards of HBO?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "HBO is oxygen at **more than 1 atmosphere**; the inspired PO₂ equals **FO₂ × ambient pressure**.",
+        "At 300 kPa about **60 ml O₂ per litre of plasma** is dissolved, which can **meet resting needs without haemoglobin**.",
+        "Venous blood therefore leaves the tissues **nearly fully saturated**, which is why HBO has been used in severe anaemia, for example in a Jehovah's Witness.",
+        "Pressure alone is only therapeutic in **gas embolism**; otherwise it is the oxygen that matters, so oxygen should be treated as a **drug with a dose and a duration**."
+      ]},
+      {"h": "2. Other physiological effects", "points": [
+        "A high PO₂ creates a **bigger diffusion gradient** for oxygen into tissues.",
+        "It stimulates **angiogenesis**; radiation injury such as osteoradionecrosis may need **30 or more sessions**.",
+        "It causes **arteriolar vasoconstriction** with a **reflex bradycardia**.",
+        "Vasoconstriction in normal tissue may divert flow to ischaemic tissue, an **'inverse steal'** effect."
+      ]},
+      {"h": "3. Infection and reperfusion", "points": [
+        "HBO **kills anaerobes and stops clostridial toxin production**, so it is used in gas gangrene and necrotising fasciitis, where it may be **limb- or life-saving**.",
+        "It **restores leucocyte function** in hypoxic tissue.",
+        "It **limits reperfusion injury and 'no-reflow'**, and helps **flaps and grafts** survive."
+      ]},
+      {"h": "4. Hazards", "points": [
+        "Pressure effects include **middle ear barotrauma**; attendants risk **decompression illness**, and rapid decompression is hazardous.",
+        "**CNS oxygen toxicity** presents with twitching and nausea, then seizures, in about **1.3 per 10,000 treatments**.",
+        "**Pulmonary toxicity** shows as a fall in vital capacity; the **UPTD** (unit pulmonary toxic dose) is used to predict the cumulative dose.",
+        "Drug interactions: **catecholamines are potentiated** (reduce the dose), **steroids lower the seizure threshold**, and diabetics may become **hypoglycaemic**; doxorubicin, cisplatin and disulfiram are best avoided."
+      ]}
+    ],
+    "followup": "Which conditions make up most of the UK hyperbaric workload?"
+  }
+]

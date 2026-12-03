@@ -1,0 +1,98 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with type 2 diabetes and peripheral vascular disease, who smokes, is listed for a hand tendon repair under an axillary brachial plexus block. At the pre-assessment he asks how likely he is to be left with nerve damage.",
+    "questions": [
+      "How would you consent him for the risk of nerve injury?",
+      "What patient factors increase his risk, and why?",
+      "What are the mechanisms of nerve injury after peripheral nerve block?",
+      "Relate these mechanisms to the anatomy of a peripheral nerve."
+    ],
+    "answer": [
+      {"h": "1. Consent", "points": [
+        "Explain that **permanent or severe injury after peripheral nerve block is very rare**: 0.014–0.04%.",
+        "Early **postoperative neurological symptoms (PONS) are common, up to 15%**, but **most resolve**.",
+        "Quote the time course: symptoms in **0–2.2% at 3 months, 0–0.8% at 6 months and 0–0.2% at 1 year**.",
+        "Put it in context: nerve injury occurs in about **3 in 10 000 of all surgery**, and the **surgery or patient is 9× more likely** to be the cause than the block."
+      ]},
+      {"h": "2. Patient risk factors", "points": [
+        "**Diabetes carries a ≥10× risk** of nerve injury.",
+        "The **double crush theory** suggests that a nerve already compromised at one point is more vulnerable to a second insult.",
+        "**Vascular disease and smoking** add risk, consistent with ischaemia being one mechanism of injury.",
+        "**Anticoagulation** adds the risk of haematoma; for deep blocks in anticoagulated patients follow neuraxial rules."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "Injury is **complex and multifactorial**.",
+        "**Mechanical needle trauma** to the nerve.",
+        "**Pressure and ischaemia**, which matters because the nerve depends on its vasa nervorum.",
+        "**Local anaesthetic neurotoxicity**, and **adrenaline lowers nerve blood flow**."
+      ]},
+      {"h": "4. Anatomy", "points": [
+        "The **epineurium** is a compliant outer layer; **extraneural** injection is safe and **intraneural extrafascicular** injection carries lower risk.",
+        "The **perineurium is a protective barrier** around fascicles, and **perineurial damage is likely the most important factor** in injury.",
+        "**Intrafascicular** injection, inside the perineurium among endoneurium-wrapped axons, causes **axon loss**.",
+        "Therefore you should **not deliberately seek nerve contact**."
+      ]}
+    ],
+    "followup": "Why do the time-course figures (3, 6 and 12 months) matter when you follow up a patient with symptoms after a block?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are supervising a trainee performing an ultrasound-guided sciatic block with nerve stimulation in an anaesthetised 65-year-old. The trainee asks which monitors can tell them the needle is in the wrong place.",
+    "questions": [
+      "How reliable is paraesthesia, and how does that influence awake vs asleep blocks?",
+      "What does nerve stimulation add, and what current thresholds would you use?",
+      "What can and cannot ultrasound tell you?",
+      "What is the role of injection pressure monitoring and needle choice?"
+    ],
+    "answer": [
+      {"h": "1. Paraesthesia", "points": [
+        "Paraesthesia is an **unreliable indicator** of needle–nerve contact.",
+        "If the patient reports it, **stop and reposition** the needle.",
+        "**Awake blocks are preferred** where possible, because the patient can report paraesthesia and **early symptoms of LAST**."
+      ]},
+      {"h": "2. Nerve stimulation", "points": [
+        "There may be **no twitch at ≤0.5 mA in 25% of cases with needle–nerve contact**, so absence of a twitch does not exclude contact.",
+        "A **twitch at <0.2 mA suggests an intraneural** needle tip, so **reposition if a response is seen at ≤0.2 mA**.",
+        "**Aim for 0.2–0.5 mA with a 0.1 ms pulse width**."
+      ]},
+      {"h": "3. Ultrasound", "points": [
+        "Ultrasound shows the **needle tip and LA spread**, and allows **less LA, reducing LAST**.",
+        "**Nerve swelling** on injection indicates intraneural injection: **stop**.",
+        "It **cannot show a fascicle breach**, so it does not eliminate injury; **document the needle-tip view**."
+      ]},
+      {"h": "4. Pressure and equipment", "points": [
+        "An opening pressure **<15 psi suggests extrafascicular** placement; **high pressure means stop**.",
+        "**Syringe feel is inaccurate**, so objective monitoring is better; pressure monitoring is **sensitive but not specific**.",
+        "Use **short-bevel blunt needles**, with **smaller gauges causing less damage**, plus needle-tip visibility aids.",
+        "This supports the idea of **triple monitoring** (ultrasound, stimulation, pressure) to reduce risk."
+      ]}
+    ],
+    "followup": "Why is nerve stimulation alone a poor safeguard against needle–nerve contact?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Two days after a femoral nerve block for knee surgery, a 70-year-old woman reports numbness and weakness of the quadriceps that seems to be getting worse.",
+    "questions": [
+      "How would you assess her?",
+      "What investigations and referrals would you arrange?",
+      "How should block follow-up be organised in your department?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "**Examine** her to define the deficit and **exclude a surgical cause**, as surgery and patient factors are 9× more likely than the block to cause injury.",
+        "Consider patient factors such as **diabetes, vascular disease and anticoagulation** (haematoma)."
+      ]},
+      {"h": "2. Investigation", "points": [
+        "A **progressive** deficit needs **urgent imaging**.",
+        "Refer to **neurology** for **nerve conduction studies and EMG**.",
+        "Use **society guidelines for suspected injury**."
+      ]},
+      {"h": "3. Follow-up", "points": [
+        "Have a **robust block follow-up** system so that symptoms are picked up early.",
+        "**Reassure** patients appropriately, as **most PONS resolve**, with only 0–0.2% still symptomatic at 1 year."
+      ]}
+    ],
+    "followup": "What is the double crush theory and how might it apply to this patient?"
+  }
+]

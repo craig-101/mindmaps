@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman finished treatment for breast cancer 2 years ago (mastectomy, axillary radiotherapy, paclitaxel chemotherapy) and is now on an aromatase inhibitor. She is referred with burning pain in both feet, aching joints and pain around her chest wall scar.",
+    "questions": [
+      "Why is cancer survivorship pain an increasing problem?",
+      "What are the likely causes of her pains?",
+      "What other causes must be considered?",
+      "What principles would guide your management?"
+    ],
+    "answer": [
+      {"h": "1. Scale", "points": [
+        "There are **about 375,000 UK diagnoses a year**, and 10-year survival has doubled in 40 years.",
+        "**About 50% now live >10 years**, so cancer is a long-term condition.",
+        "**Moderate–severe pain affects 10–40% of survivors**, more so in breast cancer, age <65, smokers and those with insomnia."
+      ]},
+      {"h": "2. Likely causes", "points": [
+        "**Chronic post-surgical pain** (>3 months) is common after breast surgery.",
+        "**CIPN** from taxanes such as paclitaxel causes **glove and stocking** symptoms; it affects about **60% at 3 months and 30% at 6 months**.",
+        "**Aromatase inhibitor arthralgia** occurs in about **50%**, and **20% stop treatment**.",
+        "Radiotherapy can cause **radiation-induced peripheral neuropathy**, which is progressive and irreversible, and late radiation fibrosis."
+      ]},
+      {"h": "3. Other causes", "points": [
+        "**10–15% of pain is unrelated to cancer**, so always consider non-cancer causes.",
+        "Associated causes: **osteoporosis, hypercalcaemia, pressure damage, immobility, infection and herpes zoster reactivation**.",
+        "**Recurrence** with tumour-related pain, e.g. cancer-induced bone pain.",
+        "**Depression (20%) and anxiety (10%) amplify pain**."
+      ]},
+      {"h": "4. Principles", "points": [
+        "A **biopsychosocial and spiritual approach** delivered by a **holistic MDT**.",
+        "**Prehabilitation** with physio and psychology before treatment; adjuncts such as massage, physiotherapy, hypnotherapy and music.",
+        "**Guidelines are a start, not an algorithm**; each patient needs a personalised approach.",
+        "**Neuropathic pain needs adjuvants, not just opioid escalation**."
+      ]}
+    ],
+    "followup": "Which topical treatments might help her chemotherapy-induced neuropathy and how do they act?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with prostate cancer and painful bone metastases in his lumbar spine is struggling despite regular paracetamol and codeine. His eGFR is 25 ml/min/1.73 m².",
+    "questions": [
+      "What is the mechanism of cancer-induced bone pain?",
+      "How would you manage his pain pharmacologically?",
+      "What are the concerns about opioids in cancer patients?",
+      "What interventional options exist for refractory pain?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "**Tumour mediators** (ATP, cytokines, NGF, endothelin) sensitise nociceptors.",
+        "**RANK-L-driven osteoclast activity** and **periosteal microneuromas** drive bone pain.",
+        "Pain is often **mixed neuropathic and inflammatory**, with possible mass effect on nerves."
+      ]},
+      {"h": "2. Pharmacology", "points": [
+        "The **WHO ladder suits acute nociceptive pain**, less so chronic or neuropathic pain.",
+        "ESMO recommends **oral morphine first line for severe pain**, but with **eGFR <30 use fentanyl or buprenorphine**, as here.",
+        "For bone pain: **single 8 Gy fraction radiotherapy** and **denosumab**.",
+        "Neuropathic component: **gabapentinoid, TCA or duloxetine** (duloxetine has the best evidence); NSAIDs are well tolerated in palliative care."
+      ]},
+      {"h": "3. Opioid concerns", "points": [
+        "Start with the **lowest dose, immediate release first**.",
+        "Concerns include addiction, hyperalgesia and possible worse survival via **TLR4**, which is **unproven**.",
+        "**Uncontrolled pain may itself be pro-oncogenic**.",
+        "**Pragmatic multimodal use** remains best practice."
+      ]},
+      {"h": "4. Interventions and services", "points": [
+        "**Intrathecal drug delivery** (oral:IT morphine 300:1) or ziconotide; **refer refractory pain early**.",
+        "Access to **cordotomy** through specialist cancer pain services with clear referral routes.",
+        "**TENS** is low cost and low risk; **spinal cord stimulation has limited cancer evidence**; acupuncture with drugs is ASCO-recommended.",
+        "Care is often **fragmented across primary and secondary care**."
+      ]}
+    ],
+    "followup": "What is the evidence for cannabinoids in cancer pain, and what is the specific concern with immunotherapy?"
+  }
+]

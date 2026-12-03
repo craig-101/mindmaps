@@ -1,0 +1,108 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"You have just induced anaesthesia with propofol in a healthy 40-year-old and he is now breathing spontaneously on sevoflurane via a facemask. Let's talk about how anaesthesia affects the control of breathing.\"",
+    "questions": [
+      "Where is breathing controlled and what are the phases of the respiratory cycle?",
+      "Compare the peripheral and central chemoreceptors.",
+      "Describe the normal ventilatory responses to oxygen and carbon dioxide.",
+      "How do volatile agents, propofol, ketamine and opioids alter respiratory control?"
+    ],
+    "answer": [
+      {"h": "1. Respiratory centres", "points": [
+        "The **medulla** contains a dorsal group, which is inspiratory, and a ventral group, which is mostly expiratory.",
+        "The **pons fine-tunes the rhythm** generated in the medulla.",
+        "The cycle has **inspiratory, post-inspiratory and expiratory phases**.",
+        "Normally expiration is **passive**, so anything that recruits active expiration changes the breathing pattern."
+      ]},
+      {"h": "2. Chemoreceptors", "points": [
+        "**Peripheral chemoreceptors** are in the carotid bodies (more important) and the aortic bodies; they sense low PaO₂, high CO₂ and H⁺.",
+        "They have a **very high blood flow**, which is why they respond rapidly.",
+        "They are **blocked by dopamine and driven by doxapram**, which is relevant to drugs given perioperatively.",
+        "**Central chemoreceptors** lie in the ventrolateral medulla behind the blood–brain barrier: CO₂ diffuses in and lowers CSF pH, so their response is slower.",
+        "CSF HCO₃⁻ **resets over days**, so the central response adapts to a sustained change in CO₂."
+      ]},
+      {"h": "3. Response curves", "points": [
+        "The **O₂ response is a hyperbola**: ventilation rises only once PaO₂ falls below about 7–8 kPa.",
+        "The **CO₂ response is linear**, but ventilation becomes depressed at very high CO₂ (13–26 kPa).",
+        "**Acidosis shifts the CO₂ curve left**, and hypoxaemia steepens its slope, so the two stimuli interact."
+      ]},
+      {"h": "4. Effect of anaesthetic drugs", "points": [
+        "**Volatiles** cause faster, shallower breathing and a flatter CO₂ response; even low doses may blunt the hypoxic drive, and they produce active expiration and ribcage paradox.",
+        "**IV induction** gives brief stimulation followed by apnoea; **propofol abolishes the hypoxic response**.",
+        "**Ketamine is less depressant**.",
+        "**Opioids** produce a long respiratory pause and a slow rate, and shift the CO₂ curve to the right, as do volatiles."
+      ]}
+    ],
+    "followup": "Why might a patient with a chronically raised CO₂ respond differently once their CSF bicarbonate has reset?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old obese woman is having an upper abdominal laparotomy under general anaesthesia with controlled ventilation. Twenty minutes after induction her SpO₂ has fallen from 97% to 91% on FiO₂ 1.0. A CT done previously in another patient under anaesthesia showed posterobasal densities.",
+    "questions": [
+      "What happens to FRC on lying supine and on induction, and why?",
+      "Why does atelectasis develop, and why is she at particular risk?",
+      "How does anaesthesia affect shunt and V/Q matching?",
+      "How would you manage her intraoperatively and after surgery?"
+    ],
+    "answer": [
+      {"h": "1. FRC", "points": [
+        "FRC is about 3 l; lying **supine reduces it by ~700 ml**.",
+        "**Anaesthesia removes a further 300–500 ml**, within 15–40 s of induction.",
+        "The cause is **loss of chest wall tone**, allowing the diaphragm to move up into the chest.",
+        "The result is that FRC falls **to or below closing volume**, so airways close during normal tidal breathing."
+      ]},
+      {"h": "2. Atelectasis", "points": [
+        "Mechanisms are **absorption, compression and loss of surfactant**.",
+        "It occurs once **FRC reaches closing volume**.",
+        "It is **worse at the extremes of age and in obesity**, both of which apply to her.",
+        "On CT it is **posterobasal**, and it is **worse with 100% O₂** because oxygen is absorbed from poorly ventilated units."
+      ]},
+      {"h": "3. Shunt and V/Q", "points": [
+        "Shunt is about **1% awake**, rising to **11% with spontaneous breathing** and **14% with ventilation** under anaesthesia.",
+        "Anaesthesia increases V/Q mismatch with both spontaneous and positive-pressure ventilation.",
+        "**Volatiles impair hypoxic pulmonary vasoconstriction**, adding to the mismatch."
+      ]},
+      {"h": "4. Management", "points": [
+        "**Recruit** collapsed lung: re-opening needs about **40 cmH₂O for 15 s**.",
+        "Apply **PEEP** and use **FiO₂ <1** to limit absorption atelectasis.",
+        "**Upper abdominal surgery is the worst** for postoperative respiratory problems, so plan good analgesia, warming, sitting her up, PEEP and CPAP.",
+        "Consider **regional anaesthesia**, which reduces respiratory complications and cuts mortality by about one-third."
+      ]}
+    ],
+    "followup": "If she had an extensive neuraxial block instead, what would happen to her inspiratory capacity and expiratory reserve volume?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 85-year-old man is having a TURP under spinal anaesthesia with propofol sedation. The surgeon notices he has started snoring, and there are paradoxical chest and abdominal movements with no capnography trace.",
+    "questions": [
+      "Which muscles keep the upper airway open and how does anaesthesia affect them?",
+      "Why does the airway obstruct more easily when he is sedated?",
+      "Describe the roles of the respiratory muscles in normal breathing.",
+      "What should you watch for at the end of a general anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Upper airway dilators", "points": [
+        "Dilators include **levator veli palatini and geniohyoid**.",
+        "**Anaesthesia reduces dilator tone**, so the airway is less well supported.",
+        "**Ketamine preserves** upper airway tone, unlike most other agents."
+      ]},
+      {"h": "2. Collapsibility", "points": [
+        "Awake, the airway stays patent down to about **–60 cmH₂O**; asleep, it collapses at about **–13 cmH₂O**.",
+        "So **reduced tone lets the airway obstruct at much less negative pressures**.",
+        "The elderly sedated under a regional block are a recognised group in whom to **watch for obstruction**."
+      ]},
+      {"h": "3. Respiratory muscles", "points": [
+        "The **diaphragm** acts through the zone of apposition, which also lifts the ribs.",
+        "The **intercostals stabilise the rib cage**.",
+        "Expiration is **normally passive**; the **abdominal muscles hold the diaphragm's shape**."
+      ]},
+      {"h": "4. Emergence", "points": [
+        "**Airway reflexes and upper airway tone recover after the diaphragm**, so the patient may breathe vigorously against a still-collapsible airway.",
+        "**Watching the undisturbed patient breathe** after anaesthesia is a valuable assessment.",
+        "Remember residual opioid and volatile shift the CO₂ curve right, reducing drive."
+      ]}
+    ],
+    "followup": "Why might ketamine be a useful choice of sedative in a patient with a vulnerable upper airway?"
+  }
+]

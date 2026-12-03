@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman with ischaemic heart disease and COPD is booked for a prolonged ERCP under sedation. The gastroenterologist asks if you will provide propofol sedation. She is anxious and asks whether she will \"be asleep\".",
+    "questions": [
+      "Who should provide procedural sedation, and what standards apply?",
+      "How would you talk to her about the sedation?",
+      "Which drugs would you use, and what are their drawbacks?",
+      "What monitoring and equipment would you use?"
+    ],
+    "answer": [
+      {"h": "1. Standards", "points": [
+        "Sedation is increasingly needed for **older, more comorbid patients and longer procedures** in endoscopy, radiology, cardiology and ED.",
+        "The **AoMRC standards (2013, updated 2021)** apply.",
+        "Who sedates is based on **competency, not job title**; **propofol given by trained non-anaesthetists can be safe**.",
+        "The sedationist must be able to **rescue from deeper-than-intended sedation**."
+      ]},
+      {"h": "2. Communication", "points": [
+        "**Language matters**: avoid promising she will 'be asleep'.",
+        "This sets accurate expectations of sedation rather than general anaesthesia."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Propofol** is the anaesthetist's drug of choice, but **hypotension is common, especially in the elderly**; IV **lidocaine reduces the dose**.",
+        "**Hypnotic plus opioid combinations** predominate; **remifentanil** is titratable.",
+        "**Ketamine** is analgesic and preserves breathing but has psychiatric effects, so is combined with propofol.",
+        "**Dexmedetomidine** has slow onset and causes bradycardia/hypotension with no clear advantage."
+      ]},
+      {"h": "4. Monitoring and equipment", "points": [
+        "Sedation score, BP, ECG and SpO₂, plus **capnography, now core monitoring**: it detects apnoea, bradypnoea and obstruction early, **before desaturation, especially when on oxygen**.",
+        "A **nasal cannula with O₂ delivery and CO₂ sampling**.",
+        "**TCI** for propofol and remifentanil; BIS optionally to avoid unnecessarily deep sedation and delirium.",
+        "**Hypotension prediction** from non-invasive waveforms is an emerging tool."
+      ]}
+    ],
+    "followup": "Why does capnography detect respiratory depression earlier than pulse oximetry in a patient receiving oxygen?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man is listed for an urgent day-case colonoscopy under sedation. He ate a light breakfast 3 hours ago and the endoscopy nurse wants to cancel. He will be going home after the procedure.",
+    "questions": [
+      "What is your view on fasting for procedural sedation?",
+      "What are the newer drugs and techniques that may expand sedation practice?",
+      "What are the issues around recovery and discharge?",
+      "How can anaesthetists support safe sedation more widely?"
+    ],
+    "answer": [
+      {"h": "1. Fasting", "points": [
+        "International consensus is that **aspiration risk is negligible** with procedural sedation.",
+        "Concerns are **out of proportion to the risk**.",
+        "Use an **algorithm-based, individualised approach** rather than automatic cancellation."
+      ]},
+      {"h": "2. Newer drugs and techniques", "points": [
+        "**Remimazolam**: a fast on/fast off benzodiazepine.",
+        "**Oliceridine**: a biased μ-agonist that may cause **less respiratory depression**.",
+        "**Entonox** is underused; **methoxyflurane (Penthrox)** is an inhaled option; sevoflurane sedation is off-label.",
+        "**Patient-controlled sedation** results in **fewer adverse events**."
+      ]},
+      {"h": "3. Recovery and discharge", "points": [
+        "He needs an **escort** and appropriate discharge timing.",
+        "Advise on **driving, operating machinery and making important decisions**.",
+        "Guidance varies and there is **little evidence-based relaxation** of these restrictions."
+      ]},
+      {"h": "4. Anaesthetists' wider role", "points": [
+        "**Demand exceeds anaesthetist capacity**, so most sedation is given by others.",
+        "Anaesthetists support safety through **standards, training, simulation and audit**.",
+        "**Adverse event reporting tools** help monitor safety."
+      ]}
+    ],
+    "followup": "Why might remifentanil be useful for sedation during awake tracheal intubation?"
+  }
+]

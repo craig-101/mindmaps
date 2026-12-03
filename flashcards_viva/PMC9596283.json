@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old motorcyclist arrives in the major trauma centre with an unstable pelvic fracture. He is agitated, HR 140 bpm, BP 70/40 mmHg despite blood products. There is no suspicion of thoracic vascular injury. The trauma team plans REBOA.",
+    "questions": [
+      "What is REBOA and what is its rationale?",
+      "Which aortic zone would you use here and why?",
+      "How is it deployed and confirmed?",
+      "What are the contraindications and complications?"
+    ],
+    "answer": [
+      {"h": "1. Concept", "points": [
+        "A **balloon inflated in the descending aorta** reduces sub-diaphragmatic bleeding.",
+        "It **raises coronary and cerebral perfusion**.",
+        "It is an **alternative to a thoracotomy aortic clamp** for non-compressible truncal haemorrhage.",
+        "**Evidence is limited**, including the UK-REBOA trial."
+      ]},
+      {"h": "2. Zone selection", "points": [
+        "**Zone 3** (lowest renal artery to bifurcation) is used for **pelvic or junctional bleeding**, as here.",
+        "**Zone 1** (left subclavian to coeliac) is for abdominal bleeding or cardiac arrest.",
+        "**Never inflate in Zone 2** (coeliac to lowest renal)."
+      ]},
+      {"h": "3. Deployment", "points": [
+        "Ideally **early 4 Fr common femoral sheath under ultrasound** in high-risk patients, upsized to 8 Fr.",
+        "A **6 Fr ER-REBOA catheter** is passed; length is estimated to the **umbilicus for Zone 3** (mid-sternum for Zone 1).",
+        "**Inflate with saline**: proximal BP rises and the distal trace flatlines."
+      ]},
+      {"h": "4. Contraindications and complications", "points": [
+        "Contraindicated with **suspected thoracic vascular injury** or if the **CFA is not visible on ultrasound**.",
+        "**Vascular injury, limb ischaemia and amputation**.",
+        "**Visceral and spinal cord infarction**.",
+        "**Sheath thrombus is universal**, requiring open closure and thrombectomy; remove the 8 Fr sheath early for limb perfusion."
+      ]}
+    ],
+    "followup": "Why must a REBOA balloon never be inflated in Zone 2?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A Zone 1 REBOA balloon has been fully inflated for a patient with intra-abdominal haemorrhage who is now being transferred to theatre for laparotomy. He is not yet intubated.",
+    "questions": [
+      "How long can complete occlusion be maintained, and what then?",
+      "How would you induce anaesthesia?",
+      "What are your priorities during occlusion?",
+      "How would you prepare for balloon deflation?"
+    ],
+    "answer": [
+      {"h": "1. Occlusion time", "points": [
+        "**Complete occlusion is limited to 15 min in Zone 1** (20 min in Zone 3).",
+        "Then move to **partial occlusion**: deflate until distal pulsatility returns, aiming for a **distal MAP 10 mmHg above the complete-REBOA value**.",
+        "**Zone 1 complete occlusion for 45 min has been consistently fatal**.",
+        "**Track inflation times aloud** so the team is aware."
+      ]},
+      {"h": "2. Induction", "points": [
+        "**Induce after balloon inflation if possible**, to avoid cardiovascular collapse.",
+        "**Rocuronium 1 mg/kg ± ketamine 0.5–1 mg/kg**.",
+        "Maintain **permissive hypotension until haemostasis**, using proximal catheter BP and blood gases."
+      ]},
+      {"h": "3. During occlusion", "points": [
+        "**Flush damped transducer lines often**.",
+        "**Avoid over-transfusion**, which causes proximal hyperaemia, lung congestion and reduced compliance.",
+        "**Anaesthetic requirement is higher**: sevoflurane 0.3–0.5 MAC plus fentanyl.",
+        "**Delegate head-down tasks** and don't neglect warming and standard care."
+      ]},
+      {"h": "4. Deflation and reperfusion", "points": [
+        "**Deflate as soon as haemostasis is achieved**.",
+        "Expect **vasoplegia, arrhythmia and rising K⁺**.",
+        "**Optimise volume beforehand** and give **pre-emptive bicarbonate and CaCl₂** guided by point-of-care tests.",
+        "Treat hyperkalaemia with **insulin–dextrose**; afterwards replace with a standard arterial line and restore normal physiology."
+      ]}
+    ],
+    "followup": "What organisational and human factors are needed for a REBOA service to be safe?"
+  }
+]

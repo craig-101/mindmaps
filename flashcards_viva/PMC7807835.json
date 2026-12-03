@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 22-year-old soldier has stepped on an improvised explosive device. He has bilateral lower limb traumatic amputations with a bleeding groin wound, and is pale with a weak radial pulse. You arrive as part of the MERT team on a Chinook helicopter.",
+    "questions": [
+      "What injury pattern do you expect, and how do military patients differ from civilian trauma?",
+      "How do you approach his bleeding?",
+      "Describe your resuscitation strategy, including blood pressure targets.",
+      "What is the care pathway from point of injury to the UK?"
+    ],
+    "answer": [
+      {"h": "1. Injury patterns and patients", "points": [
+        "IED blast causes **amputations and junctional injury**, plus blast lung, burns, TBI and coagulopathy.",
+        "Military patients are **young and fit, so shock is masked** until late.",
+        "The **preventable deaths are from limb bleeding and airway** problems.",
+        "Patients include enemy and local civilians, may carry unfamiliar endemic infections, and **everyone must be searched for weapons**."
+      ]},
+      {"h": "2. Catastrophic haemorrhage", "points": [
+        "Follow **<C>ABC: catastrophic bleeding is controlled before the airway**.",
+        "**Tourniquets can be applied by any soldier** as buddy aid.",
+        "Use **Celox (haemostatic dressing) for junctional bleeding** such as his groin wound, where tourniquets cannot be applied.",
+        "**IO access** is commonly used."
+      ]},
+      {"h": "3. Damage control resuscitation", "points": [
+        "Give **warmed blood products and tranexamic acid**, and **avoid crystalloid**, which worsens coagulopathy.",
+        "This approach has produced more **'unexpected survivors'**.",
+        "**Hybrid resuscitation**: military practice targets a **radial pulse for up to 1 h**, then normotension (civilian practice aims for a central pulse).",
+        "Target **normotension in TBI and children**."
+      ]},
+      {"h": "4. Care pathway", "points": [
+        "Point of injury buddy aid → team and field medics → **MERT MEDEVAC** → **Role 2 → Role 3 → Role 4 (UK)**.",
+        "Zones: a **hot zone** has immediate threat, a **warm zone** secondary threat.",
+        "Delays may require **prolonged field care**: pressure areas, warmth and analgesia."
+      ]}
+    ],
+    "followup": "Why does the military accept a radial pulse rather than a central pulse as the initial target?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are the doctor on a military helicopter at night, with three critically injured casualties on board. Talk me through the challenges of assessing and treating them in this environment.'",
+    "questions": [
+      "What treatment models exist for prehospital care, and which does MERT use?",
+      "What environmental challenges affect your assessment?",
+      "How will you assess these patients in flight?",
+      "How are military PHEM practitioners trained?"
+    ],
+    "answer": [
+      {"h": "1. Treatment models", "points": [
+        "**Scoop and run**: transport first; **stay and play**: treat on scene.",
+        "**Scoop and play**: resuscitation in transit, as used by **MERT**, which **needs a large aircraft**.",
+        "The **Chinook allows 360° access** and up to **8 critical patients at once**.",
+        "Platforms include vehicles, boats and helicopters, but they are **rarely dedicated medical assets**."
+      ]},
+      {"h": "2. The environment", "points": [
+        "Body armour, helmets and weapons obstruct access; a **casualty's back plate extends the neck**.",
+        "**Noise and vibration prevent auscultation.**",
+        "**Red light hides blood and skin colour**, so have **lower thresholds to intervene in the dark**.",
+        "Multiple casualties and threat add to the workload."
+      ]},
+      {"h": "3. In-flight assessment", "points": [
+        "Confirm the airway with **mask misting and ETCO₂**.",
+        "Obtain **HR from the defibrillator pads**.",
+        "Rely on **injury pattern and mechanism**, with a simplified neurological assessment.",
+        "**Rehearse non-verbal team communication**, since speech is difficult."
+      ]},
+      {"h": "4. Training", "points": [
+        "**PHEM levels 1–9 (RCSEd)**, the FIMC and GMC subspecialty training.",
+        "Courses include **BATLS and the MERT course**.",
+        "Emphasis on **CRM and non-technical skills**.",
+        "Practitioners work in **civilian PHEM between deployments**."
+      ]}
+    ],
+    "followup": "How would you confirm tracheal tube placement when you cannot auscultate?"
+  }
+]

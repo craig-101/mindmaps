@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman with a fractured neck of femur is listed for hemiarthroplasty this afternoon. She takes rivaroxaban for atrial fibrillation (last dose 26 h ago) and clopidogrel for a previous stroke. Creatinine clearance is 45 ml/min. She has moderate cognitive impairment.",
+    "questions": [
+      "What is the risk you are worried about with a spinal, and what patient factors increase it?",
+      "Can she have a spinal anaesthetic today? Use the AoA hip fracture guidance.",
+      "How would the answer differ if she were taking warfarin or dabigatran?",
+      "When could her anticoagulant be restarted after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Vertebral canal haematoma", "points": [
+        "**Rare but catastrophic**: it causes **paraplegia if not treated within 8–12 h**.",
+        "NAP3 found **1 in 117,000 across all central neuraxial blocks**; a **spinal carries much lower risk than an epidural or CSE**.",
+        "Her risk factors include **age >65, female sex and anticoagulant use**.",
+        "**Renal insufficiency** and **spinal stenosis or scoliosis** also increase risk; check **last dose time, renal function and drug class** every time."
+      ]},
+      {"h": "2. Spinal today?", "points": [
+        "AoA hip fracture guidance allows a **spinal 24 h after the last dose of a xaban if CrCl >30**: at 26 h with CrCl 45 ml/min, she meets this.",
+        "A **single antiplatelet is not a contraindication** to spinal in hip fracture.",
+        "**Dual antiplatelet therapy is not an absolute contraindication**, but there must be a **compelling reason against GA**.",
+        "**Involve senior colleagues and document the risk–benefit discussion**."
+      ]},
+      {"h": "3. Warfarin or dabigatran", "points": [
+        "On warfarin, hip fracture surgery can proceed at **INR ≤1.8**, but a **spinal needs INR ≤1.5**.",
+        "Reverse warfarin with **vitamin K (6–8 h) or prothrombin complex concentrate**; **FFP is not recommended**.",
+        "On dabigatran, **check the thrombin time at 08:00** on the day of surgery.",
+        "**Idarucizumab**, a monoclonal antibody, reverses dabigatran in minutes."
+      ]},
+      {"h": "4. Restarting", "points": [
+        "**Restart most agents 6 h after the block** or catheter removal.",
+        "Most antiplatelets and DOACs should **not be dosed with a catheter in situ**."
+      ]}
+    ],
+    "followup": "Which reversal agent exists for apixaban and rivaroxaban, and why is it not routinely used?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old woman is having a total knee replacement under combined spinal–epidural with a postoperative epidural infusion. She is on prophylactic enoxaparin, and the surgeons want to start treatment-dose LMWH after surgery for a newly diagnosed DVT.",
+    "questions": [
+      "What is the risk of vertebral canal haematoma in this group?",
+      "What are the timing rules for LMWH and unfractionated heparin around neuraxial blocks?",
+      "How would you manage the catheter and the treatment-dose plan?",
+      "What alternatives to heparin cause particular problems for neuraxial blocks?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Women having **knee arthroplasty with epidural/CSE have a risk of 1 in 3,600**, far higher than average.",
+        "This compares with **1 in 16,321 for perioperative epidurals** and **~1 in 168,000–200,000 in obstetrics**; NAP3 put all central neuraxial blocks at 1 in 117,000.",
+        "**Epidural/CSE carries far more risk than single-shot spinal**."
+      ]},
+      {"h": "2. Heparin timings", "points": [
+        "**Prophylactic LMWH: 12 h before** a central neuraxial block; **treatment dose: 24 h**.",
+        "**After the block or catheter removal**, LMWH can be given after **4 h (AoA), or 24 h after a traumatic tap**.",
+        "**Low-dose s.c. UFH: 4–6 h** (AoA 4 h or normal APTTR).",
+        "**UFH for >4 days**: check the **platelet count to exclude HIT**."
+      ]},
+      {"h": "3. Catheter management", "points": [
+        "ASRA accepts **once-daily prophylactic LMWH with a catheter**, removing it **12 h after a dose**.",
+        "Treatment-dose LMWH should therefore be **delayed until 4 h after catheter removal**."
+      ]},
+      {"h": "4. Heparin alternatives", "points": [
+        "**Fondaparinux prophylaxis: 36–42 h (AoA)**; **avoid at treatment dose**. ASRA allows only a **single atraumatic pass with no catheter**.",
+        "**Danaparoid: avoid neuraxial block**.",
+        "**Argatroban 4 h, bivalirudin 10 h or normal APTTR (AoA)**; ASRA advises avoidance."
+      ]}
+    ],
+    "followup": "If she were on warfarin instead, what INR would you need before removing the epidural catheter, and what monitoring follows?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man on ticagrelor after recent coronary stenting needs foot surgery. The surgeon asks whether a regional technique is possible. Later you are asked about a uraemic patient and a septic patient for lower limb surgery.",
+    "questions": [
+      "How long before neuraxial block should P2Y12 inhibitors be stopped?",
+      "Is bleeding after peripheral nerve blocks a concern?",
+      "How do you rank blocks by bleeding risk?",
+      "How would you approach patients with uraemia, sepsis, haemophilia or DIC?"
+    ],
+    "answer": [
+      {"h": "1. Antiplatelets", "points": [
+        "**Aspirin and NSAIDs need no additional precautions** for neuraxial block.",
+        "**Ticagrelor 5–7 days (AoA 5)**; **clopidogrel 5–7 days (AoA 7)**; **prasugrel 7–10 days**.",
+        "**Avoid loading doses of P2Y12 inhibitors with catheters in situ**.",
+        "GP IIb/IIIa: **abciximab 24–48 h**; **eptifibatide/tirofiban 4–8 h**."
+      ]},
+      {"h": "2. Peripheral block bleeding", "points": [
+        "There are **32 case reports of serious bleeding, 18 on antithrombotics**.",
+        "Complications were mainly **blood loss rather than neurological deficit**, and **all recovered by 12 months**.",
+        "ASRA advises managing **deep plexus or deep peripheral blocks as for neuraxial block**.",
+        "Consider **vascularity, compressibility and the consequence of bleeding** at each site."
+      ]},
+      {"h": "3. AoA hierarchy", "points": [
+        "**Highest risk: paravertebral, deep cervical plexus and lumbar plexus**.",
+        "**Deep blocks**, e.g. supraclavicular brachial plexus.",
+        "Then **superficial perivascular (popliteal sciatic)** and **fascial (TAP)** blocks; **fascia iliaca is relatively low risk**.",
+        "**Lowest: superficial blocks (forearm, ankle)**, so an ankle block would suit his foot surgery."
+      ]},
+      {"h": "4. Special groups", "points": [
+        "**Uraemia** causes platelet dysfunction, treatable with **DDAVP**.",
+        "**Sepsis**: neuraxial block is **relatively contraindicated**; **liver failure**: formally assess clotting.",
+        "**Haemophilia**: haematology should **normalise coagulation** first.",
+        "**DIC: neuraxial block is unsafe**; in trauma/massive transfusion assess coagulation and platelet function."
+      ]}
+    ],
+    "followup": "What precautions do ASRA and AoA advise before neuraxial block in a patient who has received thrombolysis?"
+  }
+]

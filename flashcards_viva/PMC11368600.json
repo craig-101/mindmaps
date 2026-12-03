@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old man, 165 kg, BMI 52 (ideal body weight 70 kg), is listed for laparoscopic sleeve gastrectomy. He has untreated suspected obstructive sleep apnoea, knee osteoarthritis and fatty liver disease (NASH).",
+    "questions": [
+      "Why is analgesia so important in severe obesity, and why does OSA matter?",
+      "How would you prepare him using the '4 Es'?",
+      "Which dosing scalars would you use for analgesic drugs?",
+      "Describe a suitable multimodal analgesic plan."
+    ],
+    "answer": [
+      {"h": "1. Importance and OSA", "points": [
+        "Severe (class III) obesity is **BMI >40**. The main perioperative killers are **VTE, chest infection and respiratory failure**, so analgesia that enables **mobilisation, eating and discharge** (ERAS) is vital.",
+        "**Opioids blunt arousal, worsen obstruction and cause apnoea**; OSA also **increases pain perception and opioid sensitivity**.",
+        "The **first 24 h after a long-acting opioid** is the most dangerous period.",
+        "**CPAP reduces respiratory complications by 28% and unplanned ICU admission by 56%**, so diagnosing and treating his OSA is key."
+      ]},
+      {"h": "2. The 4 Es", "points": [
+        "**Evaluate**: comorbidities (NASH, renal, gastroparesis, chronic pain) and predictors of poor pain control.",
+        "**Educate**: set realistic expectations and reduce catastrophising.",
+        "**Engage**: prehabilitation and activity.",
+        "**Empower**: a daily 6-minute walk and peak flow, aiming to 'return to baseline' after surgery."
+      ]},
+      {"h": "3. Dosing scalars", "points": [
+        "**Opioids, lidocaine and local anaesthetics: lean body weight**.",
+        "**Dexmedetomidine, ketamine, magnesium and dexamethasone: ideal body weight**; for example dexamethasone 0.1 mg/kg × 70 kg = 7 mg.",
+        "**Paracetamol: maximum 1 g IV per dose / 4 g per day**.",
+        "Never use total body weight for these drugs."
+      ]},
+      {"h": "4. Multimodal plan", "points": [
+        "**Pre-emptive and regular IV paracetamol**, reduced because of his NASH; NSAIDs reduce opioid use and PACU stay, but **avoid prolonged NSAIDs after bariatric surgery** (marginal ulcer).",
+        "**Dexmedetomidine 0.4–0.7 µg/kg/h** by IBW (28–49 µg/h for 70 kg) causes no respiratory depression; **ketamine** is the preferred non-opioid, with 2–5 mg rescue boluses.",
+        "**Lidocaine 1–2 mg/kg/h** by LBW, delayed 4–8 h after blocks; **don't start gabapentinoids** (respiratory depression, no benefit).",
+        "**Short- or intermediate-acting opioids** (fentanyl, hydromorphone) via IV PCA, **never a background infusion**, with a naloxone protocol ready: opioid-sparing, not opioid-free."
+      ]}
+    ],
+    "followup": "How would you modify your plan if he were already using CPAP at home?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman, BMI 46, with treated OSA on CPAP and chronic back pain on regular oral opioids, needs a total knee replacement. She asks whether a spinal or nerve block is possible.",
+    "questions": [
+      "How feasible are regional and neuraxial techniques in severe obesity?",
+      "What intrathecal morphine dose would you consider and what monitoring is required?",
+      "What special considerations apply given her age and opioid tolerance?",
+      "What discharge arrangements would you make?"
+    ],
+    "answer": [
+      {"h": "1. Regional techniques", "points": [
+        "Blocks are harder but have about **95% success with ultrasound**.",
+        "Use a **curvilinear probe, long needles and good ergonomics**.",
+        "**Ultrasound for neuraxial techniques reduces the number of attempts**."
+      ]},
+      {"h": "2. Intrathecal morphine", "points": [
+        "**Intrathecal morphine ≤0.3 mg is safer than IV opioids**, and **0.1 mg is safe in OSA**.",
+        "**Monitor for ≥24 h** after intrathecal morphine.",
+        "She should **bring her CPAP to hospital and use it after surgery**."
+      ]},
+      {"h": "3. Elderly and opioid-tolerant", "points": [
+        "Older patients are at risk of **delirium: avoid gabapentinoids, tramadol and pethidine**.",
+        "Opioid-tolerant and chronic pain patients **remain at risk of central apnoea**.",
+        "Opioid doses should not be increased **unless the patient is opioid tolerant**, so she may need her usual requirement, with careful monitoring.",
+        "Chronic pain conditions like OA, back pain and fibromyalgia, and psychosocial factors, are common in obesity and predict poor pain control."
+      ]},
+      {"h": "4. Discharge", "points": [
+        "**Prescribe paracetamol and NSAIDs explicitly on discharge**.",
+        "Day case surgery is acceptable only if **OSA is treated and pain can be managed without opioids**.",
+        "Adequate monitoring for long enough improves safety."
+      ]}
+    ],
+    "followup": "How does bariatric surgery alter the absorption of oral opioids such as morphine and methadone?"
+  }
+]

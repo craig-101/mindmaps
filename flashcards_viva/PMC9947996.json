@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 80-kg 64-year-old man with infective endocarditis, who has been on an unfractionated heparin infusion for 5 days, is having mitral valve surgery. After 24 000 IU of heparin (300 IU/kg) the ACT is 390 s. His platelet count is 340 × 10⁹/l.",
+    "questions": [
+      "How does heparin work, and what is the standard dose and target before bypass?",
+      "Why might he be heparin resistant?",
+      "How would you manage this?",
+      "How is heparin monitored, and what are the limitations of each test?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism and dosing", "points": [
+        "UFH (3–30 kDa, porcine intestine) binds **antithrombin via a pentasaccharide**, increasing its activity **up to 1000×**.",
+        "It inhibits **IIa and Xa** but not **fibrin-bound thrombin**; above 4 IU/ml heparin cofactor II and TFPI effects contribute.",
+        "STS/SCA 2018: **300–400 IU/kg total body weight**, targeting **ACT >480 s before CPB**.",
+        "Response is variable: **6 in 100 had an ACT <350 s at 300 IU/kg**."
+      ]},
+      {"h": "2. Heparin resistance", "points": [
+        "Resistance is **ACT not >480 s despite 300–400 U/kg**.",
+        "**AT deficiency**: <80% is low and **<60% makes resistance likely**; **preop heparin lowers AT 5–7% per day**, so 5 days' infusion matters.",
+        "AT-independent causes include **endocarditis, sepsis and platelets >300 × 10⁹/l**, all present here.",
+        "**Pseudo-resistance**: high FVIII or fibrinogen prolongs ACT poorly although **anti-Xa is normal**."
+      ]},
+      {"h": "3. Management", "points": [
+        "Give **more heparin**, up to a ceiling of about 4 U/ml (400 IU/kg is 32 000 IU for him).",
+        "**AT concentrate**: one **1000 U vial usually corrects resistance**; half-life 2–4 days. Dose = (100 − AT%) × weight × 0.8, e.g. AT 55% gives 45 × 80 × 0.8 = **2880 U**.",
+        "**FFP** contains ~1 IU/ml AT (2 units ≈ 500 U).",
+        "Adjuvant: **low-dose bivalirudin 0.1 mg/kg boluses**."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**ACT (celite or kaolin)** is the standard of care; the historic safe zone was 300–600 s.",
+        "**Avoid celite ACT with aprotinin**.",
+        "**aPTT is inaccurate above 1 IU/ml**.",
+        "**Anti-Xa is not point-of-care** (~30 min). Heparin half-life is dose-dependent (30 → 60 → 150 min), so **redose a third of the bolus at 90 min, then every 60 min**."
+      ]}
+    ],
+    "followup": "What side effects of heparin other than bleeding might you see at induction of bypass?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "After separation from bypass, a 72-year-old man on NPH insulin for diabetes is given protamine. Within 5 minutes his systolic pressure falls to 80 mmHg, PA pressure rises sharply and the TOE shows a dilating, poorly contracting right ventricle.",
+    "questions": [
+      "How does protamine reverse heparin?",
+      "What types of protamine reaction occur and what are the risk factors?",
+      "How would you manage this reaction?",
+      "How should protamine be dosed, and why does excess matter?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacology", "points": [
+        "**Cationic protamine binds anionic heparin**, freeing antithrombin; this is enhanced by PF4.",
+        "The complex is cleared by the **reticuloendothelial system**.",
+        "Elimination half-life is **7.4 min**."
+      ]},
+      {"h": "2. Reactions", "points": [
+        "Haemodynamic reactions occur in **0.1–13%, mostly within 10 min**: **hypotension** is SBP <100 mmHg or MAP fall >10 mmHg.",
+        "**Rapid injection** raises risk; other risks are **NPH insulin, fish allergy and previous reaction**.",
+        "**Anaphylaxis 0.19%** (IgE/IgG, complement).",
+        "**Protamine-induced pulmonary hypertension (PIPH)**, incidence 0.6%, is mediated by **thromboxane A₂**: PA rise >7 mmHg or RV failure with SBP <90 mmHg, as here."
+      ]},
+      {"h": "3. Management of PIPH", "points": [
+        "**Stop the protamine**.",
+        "Provide **RV support**.",
+        "Give **iNO or prostacyclin**.",
+        "**Return to CPB if refractory**. Aspirin may reduce risk, and protamine should be **given slowly while watching PA pressure**."
+      ]},
+      {"h": "4. Dosing", "points": [
+        "**Titrate to residual heparin, not the initial dose**: STS/SCA say never exceed **2.6:1**; EACTS say **≤1:1 of the initial bolus**.",
+        "**0.6:1 may beat 0.8:1**, but below 0.6 causes more bleeding; HepCon titration has little proven benefit.",
+        "**Excess protamine is itself anticoagulant**: above 1:1 platelet aggregation falls up to 50%, thrombin generation is downregulated above 1.3:1, and it prolongs ACT and INTEM, enhances fibrinolysis and weakens clot.",
+        "**Heparin rebound**: 10–15% is detectable at 2 h after >400 IU/kg (fat sequestration, protein binding); a **protamine infusion of 25 mg/h for 6 h** limits it."
+      ]}
+    ],
+    "followup": "An hour later in ICU his ACT has crept up again and the drains are filling. What is your explanation?"
+  }
+]

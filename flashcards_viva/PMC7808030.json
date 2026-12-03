@@ -1,0 +1,115 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a nerve action potential and a voltage-gated sodium channel and asks you to explain how local anaesthetics work.",
+    "questions": [
+      "Describe the nerve action potential.",
+      "Describe the structure of the voltage-gated sodium channel.",
+      "How do local anaesthetics block the channel?",
+      "What is differential block, and how is it seen clinically?",
+      "Why is bupivacaine more cardiotoxic than other agents?"
+    ],
+    "answer": [
+      {"h": "1. Action potential", "points": [
+        "Resting membrane potential is about **−70 mV**, and an action potential fires at a **threshold of −55 mV**.",
+        "**Na⁺ influx** depolarises the membrane, peaking at **+40 mV**.",
+        "**K⁺ efflux repolarises** it, and the **Na⁺/K⁺ pump restores** the ionic gradients.",
+        "Subtypes differ by tissue: **NaV1.7 and 1.8 in sensory nerves, NaV1.5 in the heart**."
+      ]},
+      {"h": "2. Na⁺ channel structure", "points": [
+        "The **α subunit has 4 domains, each with 6 segments**.",
+        "**S4 is the voltage sensor**.",
+        "The **loop between domains III and IV forms the inactivation gate**.",
+        "The channel exists in **resting, open and inactivated states**."
+      ]},
+      {"h": "3. Mechanism of block", "points": [
+        "The **unionised form crosses the membrane**.",
+        "Inside the cell the **ionised form binds S6 of domain IV from the inside**.",
+        "Block is **use-dependent (phasic)**: channels that open more often are blocked more.",
+        "Local anaesthetics **stabilise the inactivated state**."
+      ]},
+      {"h": "4. Differential block", "points": [
+        "Fibres include **Aα motor, Aβ touch, Aγ muscle spindles, Aδ sharp pain and cold, B preganglionic autonomic and C unmyelinated dull pain**.",
+        "**Sympathetic fibres are blocked first and to the highest level**, then temperature, pinprick and proprioception.",
+        "**Motor fibres are blocked last**.",
+        "Clinically, **touch may persist at Caesarean section** despite a block to cold and pinprick."
+      ]},
+      {"h": "5. Bupivacaine cardiotoxicity", "points": [
+        "Bupivacaine **binds cardiac Na⁺ channels avidly and is slow to leave**.",
+        "So block **accumulates during diastole**, causing **re-entry arrhythmias**.",
+        "**Levobupivacaine and ropivacaine are less cardiotoxic**, and ropivacaine is more sensory-selective."
+      ]}
+    ],
+    "followup": "Why does use-dependent block matter for local anaesthetic cardiotoxicity at fast heart rates?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you the structures of lidocaine and chloroprocaine and asks you to relate the physicochemical properties of local anaesthetics to their clinical behaviour. A 70 kg patient is then described who needs a large-volume field block with lidocaine.",
+    "questions": [
+      "Describe the general structure of local anaesthetics and how they are classified.",
+      "Which properties determine onset, potency and duration?",
+      "How are esters and amides metabolised, and why does it matter?",
+      "What is the maximum lidocaine dose for this patient, and what affects plasma levels after injection?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "An **aromatic ring joined by an ester or amide link to a tertiary amine**.",
+        "**Esters**: chloroprocaine, cocaine, tetracaine.",
+        "**Amides**: lidocaine, prilocaine, bupivacaine, ropivacaine.",
+        "**Longer carbon chains increase lipid solubility and duration**."
+      ]},
+      {"h": "2. Key properties", "points": [
+        "**pKa determines onset**: lidocaine (pKa 7.8) is faster than bupivacaine (8.1), because more of it is unionised at body pH and can cross the membrane.",
+        "**Lipid solubility determines potency**, and **protein binding determines duration**.",
+        "**Acidic, inflamed tissue slows onset**, so blocks in infected tissue are slower and weaker.",
+        "**Adding bicarbonate speeds epidural onset**."
+      ]},
+      {"h": "3. Metabolism", "points": [
+        "**Esters are hydrolysed by plasma cholinesterase to PABA**, which is responsible for allergy.",
+        "**Amides are metabolised in the liver**, more slowly, and **accumulate in liver failure**.",
+        "**Lidocaine clearance depends on hepatic blood flow**, so doses are reduced in hepatic impairment and low cardiac output.",
+        "**Prilocaine is partly metabolised in the lungs**; its metabolite o-toluidine causes methaemoglobinaemia."
+      ]},
+      {"h": "4. Dose and absorption", "points": [
+        "Maximum lidocaine is **3 mg/kg (210 mg for 70 kg)**, or **7 mg/kg with adrenaline (490 mg)**; 9 mg/kg applies to airway topical use only.",
+        "Absorption by site: **intrapleural > intercostal > epidural > brachial plexus > subcutaneous > sciatic > femoral**.",
+        "**Adrenaline 1:800,000 is enough to vasoconstrict** and slow absorption.",
+        "**Hypoxia, acidosis and infants under 6 months** have less protein binding, so more free drug."
+      ]}
+    ],
+    "followup": "Why are patients who report an 'allergy' to amide local anaesthetics rarely truly allergic?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 26-year-old woman in labour with an epidural needs an emergency Caesarean section for fetal distress. The fetus is thought to be acidotic. The anaesthetist tops up the epidural; the obstetric team then asks whether a local anaesthetic can be injected into the knee joint of a different patient, and which agent is best.",
+    "questions": [
+      "How could fetal acidosis affect local anaesthetic transfer to the fetus?",
+      "How would you speed onset of the epidural top-up?",
+      "What are the concerns with intra-articular local anaesthetic?",
+      "What newer local anaesthetic formulations are being developed?"
+    ],
+    "answer": [
+      {"h": "1. Placental ion trapping", "points": [
+        "The **unionised form crosses the placenta**.",
+        "In an **acidotic fetus** more drug becomes ionised and cannot cross back, so it is **trapped**.",
+        "This **ion trapping** raises fetal local anaesthetic levels."
+      ]},
+      {"h": "2. Speeding onset", "points": [
+        "**Adding bicarbonate speeds epidural onset**, because more drug is unionised and crosses the nerve membrane.",
+        "**Lidocaine (pKa 7.8) has a faster onset than bupivacaine (8.1)**.",
+        "Remember **touch may persist at Caesarean** because of differential block, even with an adequate block to cold."
+      ]},
+      {"h": "3. Intra-articular use", "points": [
+        "Local anaesthetics are **chondrotoxic when given intra-articularly**.",
+        "**Ropivacaine is the least chondrotoxic**.",
+        "All local anaesthetics carry a **risk of systemic toxicity**, so maximum doses still apply (ropivacaine 3 mg/kg)."
+      ]},
+      {"h": "4. New agents", "points": [
+        "**Liposomal bupivacaine**.",
+        "**Neosaxitoxin**.",
+        "**HTX-011** and **SABER** extended-release formulations."
+      ]}
+    ],
+    "followup": "What is the mechanism of prilocaine-induced methaemoglobinaemia?"
+  }
+]

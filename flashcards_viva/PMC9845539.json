@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A sedated 78-year-old woman with diabetes on ICU has a noradrenaline infusion running through a cannula in her left antecubital fossa while central access is awaited. The nurse notices the arm is swollen and pale around the cannula, with resistance on flushing and no backflow.",
+    "questions": [
+      "Which patient and site factors increase the risk of extravasation here?",
+      "What are your immediate actions?",
+      "How would you grade the injury and decide whether to refer?",
+      "What specific antidote or compress would you use, and why does the choice matter?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors", "points": [
+        "Extravasation affects **0.1–6.5%** of peripheral IV use; most are minor but **vesicants can be catastrophic**.",
+        "Patient factors: **age extremes**, fragile skin, **reduced sensation** (diabetes) and **inability to communicate** (sedation).",
+        "Site factors: cannulas over **joints such as the antecubital fossa**, hidden sites and prolonged infusion.",
+        "**Noradrenaline is a vasoactive vesicant**; avoid cannulas over joints for vesicants."
+      ]},
+      {"h": "2. Immediate actions", "points": [
+        "**Stop the infusion** and disconnect the line.",
+        "**Aspirate as much as possible** with a 5–10 ml syringe **before removing the cannula**.",
+        "**Mark and photograph** the area.",
+        "Elevate, give analgesia and apply the **correct compress**; document and report as a clinical incident."
+      ]},
+      {"h": "3. Grading and referral", "points": [
+        "**Millam grading**: 1 pain without swelling; 2 pain with some swelling; **3 marked swelling and blanching**; 4 reduced capillary refill ± pulse loss or blistering.",
+        "She is at least **grade 3**.",
+        "Refer to **plastics** for **any vesicant volume**, grade 3–4 with any agent, >50 ml or suspected compartment syndrome.",
+        "The **window of opportunity is 4–6 h**."
+      ]},
+      {"h": "4. Antidote", "points": [
+        "Vasoconstrictor extravasation is treated with **phentolamine s.c.**, **GTN 2%** or **terbutaline**.",
+        "**Hyaluronidase** is for non-vasoactive agents.",
+        "**Cool compresses localise and neutralise**; **warm compresses dilute and disperse**.",
+        "The **wrong compress worsens injury**, so check which the drug needs."
+      ]}
+    ],
+    "followup": "What surgical options are available to the plastic surgeons, and what decides between them?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During a gas induction for a day-case child, a colleague later gives propofol through a cannula on the dorsum of the foot. The child cries out, and the area becomes slightly swollen. The examiner asks about extravasation in general.",
+    "questions": [
+      "How would you recognise extravasation?",
+      "How are drugs categorised by extravasation risk? Give anaesthetic examples.",
+      "How would you manage a low-risk event?",
+      "Which events are high risk?"
+    ],
+    "answer": [
+      {"h": "1. Recognition", "points": [
+        "**Pain, burning or stinging on injection**.",
+        "**Swelling, blanching, induration** or leakage at the site.",
+        "**No backflow**, resistance on the plunger, or an infusion slowing or stopping.",
+        "Later signs: **blisters, necrosis and CRPS**. Early recognition limits irreversible injury."
+      ]},
+      {"h": "2. Drug categories", "points": [
+        "**Hyperosmolar vesicants**: calcium, glucose ≥10%, bicarbonate and contrast.",
+        "**Vasoactive vesicants**: adrenaline and noradrenaline. **Acid/alkaline vesicants**: phenytoin, thiopental and amiodarone.",
+        "**Irritants**: antibiotics, **propofol**, KCl and opioids.",
+        "**Neutrals**: 0.9% saline, Hartmann's and glucose <10%. Many common anaesthetic drugs are vesicants."
+      ]},
+      {"h": "3. Low-risk care", "points": [
+        "Only **11–21%** of extravasations need surgery.",
+        "**Day cases: observe for 4 h** before discharge.",
+        "Inpatients have **4-hourly observations for 72 h**.",
+        "Give **clear return advice** on discharge."
+      ]},
+      {"h": "4. High risk", "points": [
+        "Any volume of **vesicant**.",
+        "An **irritant in moderate volume (≥5 ml)**.",
+        "**Millam grade 3–4** with any agent.",
+        "**>50 ml** or **suspected compartment syndrome**; these go to plastics."
+      ]}
+    ],
+    "followup": "Why are sites distal to a previous venepuncture, or in a limb with lymphoedema, avoided?"
+  }
+]

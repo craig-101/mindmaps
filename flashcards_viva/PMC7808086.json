@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old, 80 kg man is having a day-case open reduction and internal fixation of a distal radius fracture under a supraclavicular block with ropivacaine. He lives alone and wants analgesia to last 'through the night'. A colleague suggests adding perineural dexamethasone.",
+    "questions": [
+      "Why consider an adjunct rather than a catheter, and what would the ideal adjunct do?",
+      "How much does dexamethasone prolong the block, and what dose would you use?",
+      "What practical and safety issues arise with perineural dexamethasone?",
+      "Is the perineural route better than intravenous dexamethasone?"
+    ],
+    "answer": [
+      {"h": "1. Why an adjunct", "points": [
+        "A single-shot block lasts only **8–16 h**, and **rebound pain at 16–24 h** is common, often in the night after discharge.",
+        "Catheters extend duration but bring **cost, displacement and LAST risk**; adjuncts are a **simple, cheap alternative**.",
+        "The ideal adjunct is **preservative free and compatible with local anaesthetic**, gives **sensory block ≥24 h** **without longer motor block**, and has **no systemic or neurotoxic effects**."
+      ]},
+      {"h": "2. Dexamethasone effect and dose", "points": [
+        "It prolongs analgesia by about **4 h with short-acting and 8 h with long-acting local anaesthetics**.",
+        "It also prolongs **motor block by 2.5–4 h**, so it falls short of the ideal.",
+        "There is a **ceiling dose of 4 mg**, so perineural dexamethasone should be capped there.",
+        "Head to head, **dexamethasone beats dexmedetomidine by about 2.5 h** with less hypotension and sedation."
+      ]},
+      {"h": "3. Practical and safety issues", "points": [
+        "Use a **preservative-free** preparation, and **do not mix it with ropivacaine** because it **crystallises**.",
+        "It causes a **small rise in blood glucose**, with **no proven infection or wound risk**.",
+        "Some **in vitro studies show neurotoxicity**, and around **16,000 patients** would be needed to prove safety.",
+        "**No adjunct is licensed for perineural use**, so this is off-label and should be discussed."
+      ]},
+      {"h": "4. Perineural vs systemic", "points": [
+        "**IV dexamethasone 0.1–0.2 mg/kg also prolongs block**; for this 80 kg man that is **8–16 mg IV**.",
+        "The **additional benefit of the perineural route is inconsistent**.",
+        "The **systemic route avoids any risk to the nerve**, so IV dexamethasone is a reasonable alternative."
+      ]}
+    ],
+    "followup": "Why should adrenaline be reduced or avoided as an adjunct in a patient with a pre-existing neuropathy?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to compare the α2 agonists clonidine and dexmedetomidine as perineural adjuncts for an interscalene block in a 68-year-old man on a β-blocker with a resting heart rate of 54 beats/min.",
+    "questions": [
+      "How do α2 agonists prolong a peripheral nerve block?",
+      "Compare the doses and effects of clonidine and dexmedetomidine.",
+      "What side-effects concern you in this patient?",
+      "What other adjuncts are available, and what are their drawbacks?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "The effect is **not via α2 receptors on axons**.",
+        "Instead they **block HCN channels**, which **holds the neurone hyperpolarised**.",
+        "This **inhibits Aδ and C fibres**, prolonging analgesia."
+      ]},
+      {"h": "2. Clonidine vs dexmedetomidine", "points": [
+        "**Clonidine**: typical dose **150 µg (range 30–300 µg)**; prolongs analgesia by about **2 h** and motor block by **2.5 h**, with **no dose–response** found.",
+        "**Dexmedetomidine**: optimal dose **50–60 µg**; prolongs analgesia by about **4.5 h** and sensory block by **4 h**.",
+        "Head to head, **dexmedetomidine beats clonidine by about 3.5 h**.",
+        "Dexmedetomidine is **possibly neuroprotective in rats**."
+      ]},
+      {"h": "3. Side-effects", "points": [
+        "α2 agonists cause **bradycardia, hypotension and sedation**.",
+        "With dexmedetomidine the odds ratio for **bradycardia is 7.4** and for **sedation 11.8**, which matters in a β-blocked patient with a slow resting rate.",
+        "**Dexamethasone causes less hypotension and sedation** and is more effective, so it may be the better choice here."
+      ]},
+      {"h": "4. Other adjuncts", "points": [
+        "**Buprenorphine** adds about **8.5 h** of analgesia with only **13 min** of extra motor block, but causes **PONV (RR 5) and pruritus (RR 6)**; it acts on Na⁺ channels and MOP receptors.",
+        "**Adrenaline** adds only about **1 h**; it slows uptake and marks IV injection but **reduces nerve blood flow**.",
+        "**Magnesium** adds about **2 h** but its safety is unclear; **bicarbonate speeds onset**, and **hyaluronidase** is used for eye blocks."
+      ]}
+    ],
+    "followup": "Why is it so difficult to prove the neurological safety of perineural dexamethasone?"
+  }
+]

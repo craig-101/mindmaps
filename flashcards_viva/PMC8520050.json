@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man, a smoker with type 2 diabetes, is listed for laparoscopic anterior resection for a rectal tumour 4 cm from the anal verge. He had neoadjuvant pelvic radiotherapy. He has lost 12% of his body weight and his Hb is 89 g/L. Surgery is planned in 6 weeks.",
+    "questions": [
+      "What is an anastomotic leak and how common is it?",
+      "List his risk factors, separating modifiable from non-modifiable.",
+      "How would you optimise him before surgery?",
+      "What elements of the perioperative pathway reduce leak risk?"
+    ],
+    "answer": [
+      {"h": "1. Anastomotic leak", "points": [
+        "Incidence **2–20%** – the **commonest serious complication** of intestinal surgery, significantly increasing morbidity and mortality.",
+        "**Rectal anastomoses carry the highest risk**: colorectal 5–15%, ileorectal 5–20%.",
+        "Extraperitoneal anastomoses leak **twice** as often as intraperitoneal; emergency surgery carries **2–3×** the risk.",
+        "ISGRC grades: **A** needs no intervention, **B** needs intervention, **C** needs relaparotomy."
+      ]},
+      {"h": "2. His risk factors", "points": [
+        "**Modifiable**: anaemia (Hb <94 g/L), weight loss >10%, **smoking (RR 3.18)** and diabetes; also hypoalbuminaemia, obesity and alcohol >3 units/day.",
+        "**Non-modifiable**: male sex, age >60, **tumour <5 cm from the anal verge** and **pelvic radiotherapy**.",
+        "Others include long-term steroids, bevacizumab and emergency surgery.",
+        "The cause is often **multifactorial**."
+      ]},
+      {"h": "3. Optimisation", "points": [
+        "**Prehabilitation** addresses the modifiable risks, through MDT work.",
+        "**Stop smoking 4–6 weeks** before surgery – feasible in his 6-week window.",
+        "**Correct anaemia before surgery rather than transfusing afterwards**, as transfusion is itself a risk factor.",
+        "Address nutrition given his weight loss."
+      ]},
+      {"h": "4. Pathway", "points": [
+        "**ERAS compliance**: high versus low compliance gives an **OR for leak of 0.48**.",
+        "**IV antibiotics within 60 min** of incision and **carbohydrate loading**.",
+        "Maintain **normothermia**.",
+        "Quality programmes such as **PQIP and NELA**."
+      ]}
+    ],
+    "followup": "How long before surgery should bevacizumab be stopped, and why does it matter?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising the same patient. Baseline BP is 150/90 mmHg. After induction it falls to 95/50 mmHg. The surgeon is about to form the anastomosis and the trainee wants to give another litre of crystalloid.",
+    "questions": [
+      "Why does blood pressure matter for the anastomosis, and how would you set targets?",
+      "What is your fluid strategy?",
+      "Is a vasopressor safe for the anastomosis?",
+      "How would you manage oxygenation and ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Blood pressure", "points": [
+        "A **fall in diastolic pressure of >40% from baseline** is a risk factor for leak; here diastolic has fallen from 90 to 50 mmHg, **about 44%**.",
+        "Use **individualised BP targets within protocols** and avoid big diastolic swings.",
+        "**Watershed areas** (splenic flexure, rectosigmoid) are vulnerable to poor perfusion.",
+        "**Fluorescence angiography reduces leak** and changes the anastomotic site in 9.7%, because **visual inspection of bowel can mislead**."
+      ]},
+      {"h": "2. Fluids", "points": [
+        "**Excess crystalloid causes oedema and a weaker anastomosis** – don't drown it.",
+        "**>8 L in 72 h** gives an **OR of 3.2** for leak.",
+        "**GDFT** shows no clear benefit in low-risk ERAS laparoscopy.",
+        "But adequate flow matters: **DO₂ <400 ml/min/m²** is linked to leak."
+      ]},
+      {"h": "3. Vasopressors", "points": [
+        "The theoretical worry is **splanchnic vasoconstriction**.",
+        "One ICU study found an **OR of 3.26**, but in few patients.",
+        "There is **no association in fluid-optimised patients**.",
+        "**Untreated hypotension also harms perfusion**, so a vasopressor is reasonable once he is not hypovolaemic."
+      ]},
+      {"h": "4. Oxygen and CO₂", "points": [
+        "**Tissue PO₂ <2.6 kPa predicts leak**.",
+        "Raising FiO₂ from 0.3 to 1.0 **doubles colonic PO₂**.",
+        "Aim for **SpO₂ >93% with FiO₂ 0.3–0.8**.",
+        "**Mild hypercapnia raises colonic tissue PO₂**."
+      ]}
+    ],
+    "followup": "What is the evidence for epidural analgesia, NSAIDs and dexamethasone in relation to anastomotic leak?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On day 4 after an open right hemicolectomy, a 74-year-old woman becomes tachypnoeic and tachycardic with abdominal pain. Her CRP is 210 mg/L. She had been on track for ERAS discharge.",
+    "questions": [
+      "How does anastomotic leak present and when?",
+      "How would you confirm the diagnosis?",
+      "How is a leak managed according to grade?",
+      "What is the anaesthetist's role?"
+    ],
+    "answer": [
+      {"h": "1. Presentation", "points": [
+        "**Median day 7**, often **after ERAS discharge**.",
+        "**Early** leaks present with peritonitis; **late** leaks with abscess.",
+        "**Think leak in any patient with rising CRP or new tachypnoea on days 3–7.**"
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "**CRP >150 mg/L on day 3–4 suggests a leak** – hers is 210 mg/L.",
+        "The **modified DULK score** helps.",
+        "**CT** has a sensitivity of only **~70%**, so a negative scan does not exclude a leak."
+      ]},
+      {"h": "3. Management by grade", "points": [
+        "**Grade A**: radiological only – observe.",
+        "**Grade B**: antibiotics with or without **CT-guided drainage**.",
+        "**Grade C**: **emergency laparotomy**."
+      ]},
+      {"h": "4. Anaesthetist's role", "points": [
+        "**Resuscitation** and **ICU care**.",
+        "Supporting **early diagnosis** – early recognition minimises serious consequences.",
+        "Anaesthesia for relaparotomy if grade C."
+      ]}
+    ],
+    "followup": "Does the choice between sugammadex and neostigmine for reversal matter after bowel surgery?"
+  }
+]

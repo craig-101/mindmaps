@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with a history of severe PONV is listed for a laparoscopic cholecystectomy. You plan total intravenous anaesthesia with target-controlled propofol and a remifentanil infusion. She weighs 70 kg.",
+    "questions": [
+      "What are the advantages and disadvantages of TIVA?",
+      "Explain how target-controlled infusion works and what is meant by effect-site targeting.",
+      "How do propofol and remifentanil interact?",
+      "How will you use remifentanil, and what must you plan before it is stopped?"
+    ],
+    "answer": [
+      {"h": "1. Pros and cons", "points": [
+        "The top perceived benefit is **quality of recovery**, with **less PONV**, cardiovascular stability and no atmospheric pollution.",
+        "Disadvantages include **expense and equipment**, set-up time and the risk of disconnection.",
+        "There is **no end-tidal target**, so fear of awareness is a major concern."
+      ]},
+      {"h": "2. TCI", "points": [
+        "The pharmacokinetic model **targets a plasma concentration** (Diprifusor for propofol).",
+        "The effect site **lags behind plasma (hysteresis)**; targeting the effect site allows **faster control** of depth.",
+        "The model is imperfect: **measured levels exceed predicted at high targets**, and the effect site itself cannot be measured.",
+        "Propofol lowers cardiac output and liver blood flow, which alters its own kinetics."
+      ]},
+      {"h": "3. Interaction", "points": [
+        "The interaction is **synergistic**: the more opioid given, the less propofol is needed.",
+        "Opioids also **raise propofol blood levels**.",
+        "**Pharmacodynamic variability is 300–400%**, much greater than pharmacokinetic variability of 15–20%, so models cannot predict individual response.",
+        "Because of this, **the choice of opioid drives recovery**."
+      ]},
+      {"h": "4. Remifentanil", "points": [
+        "Remifentanil is hydrolysed by **tissue esterases**, so it is unaffected by liver, kidney function or age, with a **context-sensitive half-time of 3–5 min**.",
+        "Typical use: about **0.5 µg/kg/min to intubation** (35 µg/min for her), then about **0.25 µg/kg/min** (17.5 µg/min); the range is 0.05–2 µg/kg/min, a 40-fold range.",
+        "A **bolus may cause chest rigidity**.",
+        "Its offset is so rapid that **longer-acting analgesia must be given before stopping** it."
+      ]}
+    ],
+    "followup": "Why might she need only a dose of muscle relaxant for intubation and none thereafter?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a syringe driver set up for a propofol infusion and asks you about the equipment hazards of TIVA and how you would avoid awareness.",
+    "questions": [
+      "What features should a pump for TIVA have?",
+      "What hazards can interrupt drug delivery?",
+      "How should the infusion line be set up safely?",
+      "How do you minimise the risk of awareness with TIVA?"
+    ],
+    "answer": [
+      {"h": "1. Pump features", "points": [
+        "A **bolus function** and accurate delivery from **0.1 to 1200 ml/h**.",
+        "**Occlusion and syringe alarms**.",
+        "A **secure syringe clamp** and battery backup."
+      ]},
+      {"h": "2. Hazards", "points": [
+        "**Siphoning** if the pump is raised and the syringe is loose.",
+        "**Backlash** in the mechanism delays the start of delivery.",
+        "**Air** in the system delays the occlusion alarm.",
+        "**Dead space** in the line interrupts drug delivery."
+      ]},
+      {"h": "3. Safe set-up", "points": [
+        "**Connect close to the patient** using one-way valves.",
+        "Use a **dedicated line** with no vasoactive drugs.",
+        "**Purge the line** before starting, and **never place the pump above the patient**.",
+        "**Always be able to see the cannula** and check the line is running before induction, because IV failure means awareness."
+      ]},
+      {"h": "4. Awareness", "points": [
+        "There is **no end-tidal monitor** of anaesthetic concentration, and **clinical signs are unreliable**.",
+        "You must **know PK/PD principles** to deliver adequate doses.",
+        "Processed EEG depth monitoring was emerging in 2002 and is **now recommended with TIVA and neuromuscular blockade**."
+      ]}
+    ],
+    "followup": "Why is the risk of awareness greater when TIVA is combined with neuromuscular blockade?"
+  }
+]

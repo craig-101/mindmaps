@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a scatter plot of body weight against height for a group of adult surgical patients, with a straight line fitted through the points. The regression output gives a slope of 0.5 kg per cm. They ask you to explain what has been done.",
+    "questions": [
+      "What is regression, and why is it described as a unified framework?",
+      "Explain the regression equation and how to interpret the slope.",
+      "What assumptions does linear regression make, and how would you check them?",
+      "How are categorical predictors and additional variables handled?"
+    ],
+    "answer": [
+      {"h": "1. What regression is", "points": [
+        "Regression **quantifies how a response (outcome, dependent) variable varies with one or more explanatory (predictor, independent) variables**.",
+        "It is a **unified framework** that can replace the t-test, ANOVA, χ² and similar tests.",
+        "The term comes from **Galton's 'regression to the mean'**."
+      ]},
+      {"h": "2. The equation", "points": [
+        "Simple linear regression is **y = β₀ + β₁x**, where β₀ is the intercept and β₁ the slope.",
+        "**β₁ is the change in y per unit change in x**: here weight rises 0.5 kg for each cm of height, so a patient 10 cm taller is predicted to be 5 kg heavier.",
+        "Inference tests the **null hypothesis β₁ = 0** using the t-distribution, with a 95% confidence interval.",
+        "**Interpolation** within the range of the data is acceptable, but **extrapolation beyond the data is risky**."
+      ]},
+      {"h": "3. Assumptions", "points": [
+        "**Independence** of observations.",
+        "**Linearity** of the relationship.",
+        "**Residuals normally distributed, with mean 0 and constant variance**.",
+        "Check with **residual plots and normal probability plots**, and transform the data if needed."
+      ]},
+      {"h": "4. Categorical and multiple predictors", "points": [
+        "Categorical predictors use **dummy coding (0/1)**: for weight by sex, females average 71.4 kg and males 12.7 kg more – equivalent to a t-test or ANOVA.",
+        "In **multivariable regression each coefficient is the effect holding the others constant**: after adjusting for height, the sex effect falls to 9.8 kg, because part of the difference was explained by height.",
+        "**Interactions** appear as non-parallel lines.",
+        "The required **sample size grows with the number of variables**.",
+        "An **'independent predictor' is not necessarily causal**."
+      ]}
+    ],
+    "followup": "Why does the effect of sex on weight fall from 12.7 kg to 9.8 kg once height is added to the model?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you an observational study of patients receiving VA-ECMO. The authors used logistic regression and report that age had an odds ratio of 1.04 per year and non-transplant patients an odds ratio of 2.26. CKD was significant on unadjusted analysis but not after adjustment. Data came from 12 centres.",
+    "questions": [
+      "What are generalised linear models, and when are they used?",
+      "Explain logistic regression and how to interpret these odds ratios.",
+      "Why might CKD lose significance after adjustment, and how should variables be selected for a model?",
+      "How should the multicentre nature of the data be handled?"
+    ],
+    "answer": [
+      {"h": "1. Generalised linear models", "points": [
+        "GLMs extend regression to **binary, count, ordinal and categorical responses**, so they handle virtually all data types.",
+        "A **link function maps the linear predictor to the response scale**.",
+        "**Poisson or negative binomial** models are used for counts; **multinomial** models for unordered categories."
+      ]},
+      {"h": "2. Logistic regression", "points": [
+        "Used for a **binary outcome**, with a **logit link**.",
+        "The **exponentiated coefficient is an odds ratio**.",
+        "An OR of **1.04 per year** means the odds of the outcome increase by 4% for each additional year of age, holding other variables constant.",
+        "An OR of **2.26** means non-transplant patients have about 2.3 times the odds compared with transplant patients.",
+        "It is used univariably in RCTs and with adjustment in observational studies."
+      ]},
+      {"h": "3. Adjustment and model building", "points": [
+        "CKD was significant unadjusted but not adjusted because its apparent effect was **explained by other variables in the model**, i.e. confounding.",
+        "**Don't select variables only by univariable p-values**.",
+        "Consider **multicollinearity** between predictors.",
+        "**Underfitting misses confounding; overfitting produces a model that won't generalise**.",
+        "Model fit can be compared with **adjusted R² and AIC**."
+      ]},
+      {"h": "4. Clustered data", "points": [
+        "Patients within the same centre are not independent, so use a **mixed effects model** with **random effects for centre**.",
+        "This gives **wider standard errors and confidence intervals** than a standard model, which is more honest.",
+        "Mixed models need **≥5 levels of the clustering factor** – 12 centres is sufficient.",
+        "**Propensity scores** are an alternative approach to confounding."
+      ]}
+    ],
+    "followup": "If a variable is described as an 'independent predictor' of mortality, can you conclude that changing it will change outcome? Why not?"
+  }
+]

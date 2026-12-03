@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman, 70 kg, presented 2 days ago with a good-grade subarachnoid haemorrhage from a wide-necked middle cerebral artery aneurysm. The neurovascular MDT recommends surgical clipping. Her BP is 135/80 mmHg.",
+    "questions": [
+      "Why has clipping been chosen over coiling?",
+      "What is the key haemodynamic principle during anaesthesia?",
+      "How would you induce and maintain anaesthesia?",
+      "What neurophysiological monitoring may be used and how does it affect your technique?"
+    ],
+    "answer": [
+      {"h": "1. Clipping vs coiling", "points": [
+        "Aneurysms cause **about 85% of non-traumatic SAH**; the MCA is the commonest site (36%). After SAH, **rebleeding occurs in 30–40% within a month**, so treatment is urgent.",
+        "**ISAT**: coiling was better at 1 year, but outcomes were similar at 5 years.",
+        "**Clipping is favoured for wide-necked, complex and MCA aneurysms and younger patients**, all of which apply to her; coiling is preferred for posterior circulation.",
+        "Clipping has **lower recurrence but higher morbidity**."
+      ]},
+      {"h": "2. Haemodynamic principle", "points": [
+        "**Transmural pressure (TMP) = MAP − ICP = CPP**, so the goals oppose each other: raising MAP increases rupture risk, lowering it risks ischaemia.",
+        "In unruptured or **good-grade** patients, keep **SBP ≤ baseline**.",
+        "Poor-grade patients with raised ICP may need a **higher MAP to maintain CPP**.",
+        "Place an **arterial line before induction**, with central and wide-bore access and processed EEG; **agree BP targets with the surgeon** before key steps."
+      ]},
+      {"h": "3. Induction and maintenance", "points": [
+        "**Smooth induction**, blunting responses to laryngoscopy and pin fixation; use a **scalp block or local anaesthetic at the pin sites**.",
+        "**TIVA is often preferred** for cerebral haemodynamics and monitoring.",
+        "For a **relaxed brain**: 30° head-up, mannitol or hypertonic saline, and avoid high volatile concentrations.",
+        "Maintain **normoglycaemia**; **hypothermia gives no benefit (IHAST)**."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**SSEPs** are affected by volatiles; propofol has minimal effect.",
+        "**MEPs** require **avoiding neuromuscular block and dexmedetomidine**.",
+        "**BAEPs** are used for posterior circulation aneurysms.",
+        "**Indocyanine green** (0.2–0.5 mg/kg) angiography checks vessel patency and causes a **transient drop in SpO₂**."
+      ]}
+    ],
+    "followup": "How would you protect the brain during temporary clipping of the parent vessel?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During dissection of an anterior communicating artery aneurysm in a 60-year-old man, 70 kg, there is sudden profuse bleeding in the surgical field. The surgeon cannot see the aneurysm neck.",
+    "questions": [
+      "How common is intraoperative rupture and how should the team prepare for it?",
+      "How would you manage this rupture?",
+      "How would management differ if rupture happened during coiling?",
+      "What postoperative complications would you anticipate?"
+    ],
+    "answer": [
+      {"h": "1. Risk and preparation", "points": [
+        "Intraoperative rupture is **highest during dissection (15%)**, with **mortality up to 40%**.",
+        "**Rehearse it at the team brief**.",
+        "**Have adenosine drawn up** and communicate clip times out loud."
+      ]},
+      {"h": "2. Management", "points": [
+        "A **brief MAP reduction of 10–20%** to reduce bleeding.",
+        "A **propofol or thiopental bolus** to reduce CMRO₂.",
+        "**Adenosine 0.3–0.6 mg/kg** (21–42 mg for 70 kg) produces **up to 40 s of flow arrest**, giving the surgeon a clear field.",
+        "Temporary clipping: aim for **<7 min**, intermittent rather than one long clip, with **induced hypertension (MAP +20–30%)** and burst-suppression drugs **before** the clip goes on; staggered release gives ischaemic post-conditioning."
+      ]},
+      {"h": "3. Rupture during coiling", "points": [
+        "Here the opposite applies: **raise MAP to protect CPP**, because ICP rises and there is no open field to control."
+      ]},
+      {"h": "4. Postoperative deterioration", "points": [
+        "Any **deterioration needs an urgent CT**.",
+        "**Hydrocephalus (20–30%)** → external ventricular drain; **cerebral oedema** → neuroprotection or craniectomy.",
+        "**Delayed cerebral ischaemia peaks at days 3–14**: euvolaemic induced hypertension, angioplasty or milrinone; **no triple-H therapy**.",
+        "**Levetiracetam** if seizure risk; **avoid phenytoin**, which interacts with nimodipine."
+      ]}
+    ],
+    "followup": "What features determine the rupture risk of an unruptured aneurysm, and what score is used?"
+  }
+]

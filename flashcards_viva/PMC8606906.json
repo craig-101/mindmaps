@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A team of climbers is attempting Everest without supplemental oxygen. At the summit, 8849 m, inspired PO₂ is about 30% of its sea-level value. Talk me through how the body responds to this hypobaric hypoxia.'",
+    "questions": [
+      "What are the ventilatory responses to altitude, and how do the kidneys contribute?",
+      "What happens to the circulation?",
+      "How do haemoglobin, oxygen saturation and the oxygen dissociation curve change?",
+      "What happens to exercise capacity and why can climbers not adapt fully?"
+    ],
+    "answer": [
+      {"h": "1. Ventilation and kidneys", "points": [
+        "Hypoxia stimulates the **carotid and aortic bodies**, increasing minute ventilation (the **hypoxic ventilatory response**).",
+        "Lower PACO₂ allows a **higher PAO₂**, but causes **respiratory alkalosis**, which **brakes central respiratory drive**.",
+        "Over days, **renal HCO₃⁻ excretion** corrects the alkalosis, freeing further increases in ventilation — metabolic compensation preserves respiratory drive."
+      ]},
+      {"h": "2. Circulation", "points": [
+        "**Sympathetic activation** raises heart rate, cardiac output and BP.",
+        "**Hypovolaemia** from respiratory and renal fluid losses.",
+        "**Global hypoxic pulmonary vasoconstriction** causes pulmonary hypertension.",
+        "**Cerebral blood flow increases**, because hypoxic vasodilation outweighs hypocapnic vasoconstriction."
+      ]},
+      {"h": "3. Blood and O₂ carriage", "points": [
+        "**EPO raises Hb over about 2 weeks**.",
+        "SaO₂ is about 92% at 2500 m but **75–80% at 5000 m**.",
+        "Alkalaemia shifts the curve **left** while 2,3-DPG shifts it **right**; at extreme altitude the **left shift wins**, aiding O₂ loading in the lungs."
+      ]},
+      {"h": "4. Performance", "points": [
+        "**VO₂max falls about 1% per 100 m above 1500 m** and is severely reduced above 4500 m.",
+        "Climbers ascend and descend slowly with **no physiological reserve**; less heat production increases **hypothermia** risk.",
+        "Ambient PO₂ becomes limiting for O₂ delivery, and **complete adaptation is impossible above 5500 m**, where PO₂ is 50% of sea level.",
+        "Everest mortality is 1.3% above base camp and 3.4% in summiters."
+      ]}
+    ],
+    "followup": "Why does a left shift of the oxyhaemoglobin dissociation curve help at extreme altitude, when it would normally impair oxygen unloading?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are the expedition doctor on a trek. A 40-year-old climber flew in and ascended rapidly to 4500 m. He has a severe headache, vomiting, ataxia and confusion. His companion, at the same camp, is breathless at rest, out of proportion to exertion, with a cough producing pink frothy sputum.",
+    "questions": [
+      "What is acute mountain sickness, and how is it diagnosed?",
+      "What is the first climber's likely diagnosis and how would you treat him?",
+      "What is the pathophysiology and treatment of the second climber's condition?",
+      "How could these illnesses have been prevented?"
+    ],
+    "answer": [
+      {"h": "1. AMS", "points": [
+        "**Headache plus GI upset**, fatigue or dizziness; **Lake Louise score ≥3 including headache**.",
+        "Affects about 25% at 2000–3000 m and **>50% above 4000 m**.",
+        "Risk factors are **fast ascent and previous high-altitude illness — not fitness or age**.",
+        "Mild AMS: stop ascent, paracetamol, NSAID and antiemetic."
+      ]},
+      {"h": "2. HACE", "points": [
+        "**Ataxia, lassitude and confusion progressing to coma** indicate HACE; treat any severe AMS that doesn't respond as HACE.",
+        "It may occur **without an AMS prodrome**; a 'tight fit' brain-to-skull volume ratio matters; death is usually from falls or inability to descend.",
+        "**Descend ≥1000 m immediately**.",
+        "**Dexamethasone 8 mg, then 4 mg 6-hourly**, plus oxygen and/or a portable hyperbaric chamber; dexamethasone masks symptoms but does not aid acclimatisation."
+      ]},
+      {"h": "3. HAPE", "points": [
+        "**Uneven hypoxic pulmonary vasoconstriction** causes capillary overperfusion and leak; hypoxia also **inhibits alveolar Na⁺ fluid clearance**.",
+        "Presents with breathlessness out of proportion, progressing to pink frothy sputum; individual susceptibility matters.",
+        "**Descend**, with oxygen or a hyperbaric bag.",
+        "**Nifedipine SR 30 mg 12-hourly**; or tadalafil 10 mg 12-hourly or sildenafil 50 mg 8-hourly."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "**Gradual ascent is key**: avoid sleeping abruptly above 3000 m.",
+        "**'Climb high, sleep low'**: sleeping altitude <500 m higher each night, with a rest day every 1000 m.",
+        "**Acetazolamide** only for prior intolerance or an unavoidably rushed ascent; salbutamol can prevent HAPE in the susceptible.",
+        "**Never use drug prophylaxis to allow a faster non-emergency ascent**."
+      ]}
+    ],
+    "followup": "Why does cerebral blood flow increase at altitude despite hypocapnia, and how might this relate to HACE?"
+  }
+]

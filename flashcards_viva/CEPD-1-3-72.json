@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man is undergoing a laparotomy under general anaesthesia when he becomes progressively hypotensive (BP 70/40 mmHg) despite fluids and vasopressor boluses. The cause is not clinically obvious. A TOE probe is available and a cardiac anaesthetist offers to scan.",
+    "questions": [
+      "Is TOE indicated here, and how are TOE indications categorised?",
+      "What must you consider before inserting the probe, and what are the complications?",
+      "Describe how you would obtain basic views.",
+      "What patterns would distinguish the main causes of his hypotension?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Life-threatening unexplained haemodynamic instability** is a **Category 1** indication.",
+        "Other Category 1 indications are suspected thoracic aortic dissection, valve repair and HOCM repair, and endocarditis with suspected extension.",
+        "Category 2 includes patients at risk of ischaemia, valve replacement, tumours, foreign bodies and assist devices.",
+        "Category 3 includes assessing coronary anatomy, graft patency and orthopaedic emboli."
+      ]},
+      {"h": "2. Safety and complications", "points": [
+        "Check for **oesophageal disease** before insertion, as oesophageal trauma is a recognised complication.",
+        "Overall complication rate is **1–3%**, rising to **13% in the emergency department**.",
+        "Airway problems include **sore throat, airway obstruction and ETT displacement**, which matter in an intubated patient.",
+        "Others include dental, oesophageal and gastric trauma, sympathetic reflexes, ischaemia and infection."
+      ]},
+      {"h": "3. Basic examination", "points": [
+        "Advance to the **mid-oesophagus, about 20 cm from the incisors**.",
+        "At **0°** you obtain the **four-chamber view**.",
+        "At **30–60°** you see the **aortic valve in short axis** (the 'Mercedes-Benz' sign).",
+        "TOE avoids the chest wall and lung, and gives the best views of **posterior structures** such as the left atrium, mitral valve and aorta."
+      ]},
+      {"h": "4. Hypotension patterns", "points": [
+        "**Hypovolaemia**: hyperdynamic with EF > 0.8 and a **small LV end-diastolic area**, sometimes with 'kissing' ventricular walls.",
+        "**LV failure**: EF < 0.2 with a **large LVEDA**.",
+        "**Low SVR**: EF > 0.8 with a **normal LVEDA**, because filling is adequate but afterload is low.",
+        "Also look for **tamponade** and **LVOT obstruction**.",
+        "The RV is normally a crescent in cross-section; a **circular RV** suggests it is dilated."
+      ]}
+    ],
+    "followup": "How would you assess regional wall motion, and what grades of abnormality are described?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a TOE machine and says: 'Let's talk about the physics behind echocardiography and Doppler. Explain how the machine builds an image, and how Doppler can be used to grade a stenotic valve.'",
+    "questions": [
+      "How does an echo machine generate an image, and what determines image quality?",
+      "What is temporal resolution and what reduces it?",
+      "State the Doppler equation and explain its practical implications.",
+      "How would you estimate valve gradients and areas?"
+    ],
+    "answer": [
+      {"h": "1. Image generation", "points": [
+        "The probe emits a **pulse, then pauses and listens for reflections**; the echo time is converted to depth.",
+        "A **longer pause** allows deeper structures to be seen but gives **fewer frames**.",
+        "Frequencies are **3.5–7.5 MHz**: **higher frequency gives a better image but less penetration**.",
+        "**M-mode** displays one scan line over time."
+      ]},
+      {"h": "2. Temporal resolution", "points": [
+        "Temporal resolution is the **number of frames per second**.",
+        "It is reduced by **greater depth, a wide sector and adding Doppler**."
+      ]},
+      {"h": "3. Doppler", "points": [
+        "**Doppler shift = 2 × v × f × cosθ / c**; the **red cells** are the reflectors.",
+        "At **90° to flow** cos θ is zero, so there is **no shift**: the beam must be aligned with flow.",
+        "A **multiplane probe** sweeps 0–180°, which helps achieve alignment.",
+        "**Continuous wave Doppler** is used across a valve to measure high velocities."
+      ]},
+      {"h": "4. Gradients and areas", "points": [
+        "**Modified Bernoulli: ΔP = 4v²**; a jet of 5 m/s gives a gradient of 100 mmHg.",
+        "Mitral stenosis: **MVA = 220 / pressure half-time**; a longer half-time means a tighter valve.",
+        "**Continuity equation**: flow = velocity × area, so **AV area = LVOT area × LVOT velocity / AV velocity**.",
+        "The LVOT is used because it is **easier to image than the valve** itself.",
+        "E.g. LVOT 3.0 cm², LVOT velocity 0.8 m/s, AV velocity 5 m/s → AV area 0.48 cm², which is **severe** (normal 1.6–2.6 cm²; severe < 0.5 cm²)."
+      ]}
+    ],
+    "followup": "What advantages does TOE have over transthoracic echo, and when would you still choose TTE?"
+  }
+]

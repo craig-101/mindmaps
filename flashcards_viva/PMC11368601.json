@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A pain clinic patient with postherpetic neuralgia has normal nerve conduction studies, yet reports burning pain and sensitivity to light touch. The examiner asks you about quantitative sensory testing (QST).",
+    "questions": [
+      "What is QST and how does it differ from nerve conduction studies?",
+      "What is the difference between static and dynamic QST?",
+      "Outline the DFNS protocol.",
+      "How can QST be used to phenotype patients such as this one?"
+    ],
+    "answer": [
+      {"h": "1. QST vs NCS", "points": [
+        "QST is a set of **standardised psychophysical tests of somatosensory function**, measuring **thresholds and tolerance** to thermal and mechanical stimuli.",
+        "It tests the **whole pathway from receptor to cortex, including small fibres**, and needs the **patient's active participation**.",
+        "**NCS assess only large myelinated fibres** and are passive, which is why her NCS can be normal.",
+        "They are **complementary, not substitutes**; QST **cannot localise a lesion** along the neuraxis."
+      ]},
+      {"h": "2. Static vs dynamic", "points": [
+        "**Static QST** measures detection and pain thresholds, identifying **hypo- or hyperalgesia**.",
+        "**Dynamic QST**, such as **temporal summation (wind-up)** and **conditioned pain modulation**, assesses **central processing**."
+      ]},
+      {"h": "3. DFNS protocol", "points": [
+        "Takes about **1 h**. **Thermal tests (C and Aδ fibres)**: cold and warm detection, cold and heat pain thresholds, thermal sensory limen and paradoxical heat sensations.",
+        "**Mechanical tests**: von Frey detection (Aβ), pinprick pain threshold (Aδ), pain sensitivity and dynamic allodynia, and the **wind-up ratio** (central sensitisation).",
+        "**Vibration** with a 64 Hz tuning fork (Aβ) and **pressure pain threshold** (deep tissue).",
+        "The test site is compared with a **contralateral control**, and results are expressed as **Z-scores against age-, sex- and site-matched reference data**."
+      ]},
+      {"h": "4. Phenotyping", "points": [
+        "In postherpetic neuralgia, patients can be classified as having an **irritable or non-irritable nociceptor** pattern.",
+        "**Baron's three phenotypes**: sensory loss, thermal hyperalgesia and mechanical hyperalgesia.",
+        "**Phenotypes may predict drug response**, supporting targeted treatment.",
+        "IMMPACT, NeuPSIG and the EMA recommend QST for profiling and **stratifying trials**."
+      ]}
+    ],
+    "followup": "Why might evoked pain on QST not reflect the spontaneous pain a patient experiences?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hospital is considering using QST before total knee replacement to identify patients at risk of chronic postsurgical pain. The examiner asks for your view.",
+    "questions": [
+      "How well does QST predict acute and chronic postsurgical pain?",
+      "Should it be introduced for routine preoperative screening?",
+      "What bedside alternatives exist to full QST?",
+      "What are the clinical uses and limitations of QST?"
+    ],
+    "answer": [
+      {"h": "1. Predictive value", "points": [
+        "QST **predicts acute pain in about 13 of 23 studies**.",
+        "It **predicts chronic postsurgical pain in 58–68% of studies**.",
+        "**Dynamic measures** (temporal summation and conditioned pain modulation) are the **most predictive**.",
+        "Most data come from **orthopaedic surgery**, which is relevant here."
+      ]},
+      {"h": "2. Routine screening?", "points": [
+        "QST is **not yet recommended for routine preoperative risk screening**.",
+        "It is **resource-intensive and needs training**; the full DFNS protocol takes about 1 h.",
+        "**Methods are variable** between centres, limiting comparison."
+      ]},
+      {"h": "3. Bedside QST", "points": [
+        "**Cheap tools** such as **warmed coins** and a **10 ml syringe algometer**.",
+        "The **Kiel and clinical bedside tests**.",
+        "**Fewer repetitions** save time.",
+        "Some modalities **still lack reliable bedside versions**."
+      ]},
+      {"h": "4. Uses and limits", "points": [
+        "Useful for **diagnosis and monitoring of small fibre neuropathy**, which NCS cannot assess.",
+        "Requires the patient's **active participation**.",
+        "**Evoked pain is not the same as spontaneous pain**."
+      ]}
+    ],
+    "followup": "What does the wind-up ratio measure, and which mechanism does it reflect?"
+  }
+]

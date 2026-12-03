@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman is listed as a day case for wide local excision and sentinel lymph node biopsy for breast cancer. She is very anxious. She takes aspirin and ramipril. Twenty minutes after the surgeon injects blue dye, her BP falls to 70/40 mmHg with a tachycardia, and SpO₂ reads 91%.",
+    "questions": [
+      "How would you prepare her preoperatively for this day-case procedure?",
+      "What is the likely cause of her collapse, and why?",
+      "What else might explain the low SpO₂ reading?",
+      "What regional techniques would you consider for analgesia in breast surgery?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative preparation", "points": [
+        "Anxiety is high in breast cancer patients, so **talk to her and reassure** her; preoperative assessment both eases anxiety and spots problems.",
+        "Assess **day-case suitability**.",
+        "**Continue aspirin** as a rule, but **omit the ACE inhibitor on the day** to reduce intraoperative hypotension.",
+        "Ask about **cardiotoxic chemotherapy** if she has had neoadjuvant treatment."
+      ]},
+      {"h": "2. Blue dye anaphylaxis", "points": [
+        "Sentinel node biopsy uses **isotope plus blue dye** and has replaced routine axillary clearance, with less lymphoedema.",
+        "**Patent Blue V** was the **4th commonest cause** of perioperative anaphylaxis in NAP6.",
+        "Reactions occur in about **1% overall, severe in 0.17%**, and can be **delayed and severe**, which is why it appears well after injection.",
+        "So **think blue dye if a patient collapses during SLNB**, and treat as anaphylaxis."
+      ]},
+      {"h": "3. Low SpO₂", "points": [
+        "Blue dyes can interfere with pulse oximetry; **methylene blue affects SpO₂** readings.",
+        "A low reading in this context may therefore be partly artefact, but it must not be assumed so in a hypotensive patient.",
+        "Sitting the patient up for surgery can also cause **hypotension**, an alternative contributor to consider."
+      ]},
+      {"h": "4. Regional analgesia", "points": [
+        "**PECS I and II** blocks.",
+        "**Serratus anterior plane** block.",
+        "**Paravertebral** block.",
+        "These give **good day-case analgesia**; PONV is common, so give prophylaxis as well."
+      ]}
+    ],
+    "followup": "Is there any evidence that your choice of anaesthetic technique affects cancer recurrence?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman is listed for mastectomy and immediate free DIEP flap reconstruction. She completed neoadjuvant chemotherapy with doxorubicin and trastuzumab 4 weeks ago and reports some breathlessness on exertion.",
+    "questions": [
+      "What are the implications of her chemotherapy?",
+      "What intraoperative considerations are there for a long reconstruction case?",
+      "How would you optimise flap perfusion?",
+      "What postoperative issues would you plan for?"
+    ],
+    "answer": [
+      {"h": "1. Chemotherapy", "points": [
+        "**Doxorubicin causes cardiomyopathy** and **trastuzumab is cardiotoxic**; with symptoms she needs an **echocardiogram**.",
+        "Trastuzumab also increases **VTE** risk.",
+        "**Myelosuppression lasts about 6 weeks**, so at 4 weeks check her blood count."
+      ]},
+      {"h": "2. Intraoperative considerations", "points": [
+        "A **DIEP free flap takes more than 8 hours**; its main risk is **microvascular thrombosis**.",
+        "Site the **cannula in the contralateral arm**.",
+        "Arms are often abducted in a crucifix position: **check them regularly** to avoid brachial plexus injury.",
+        "A **tracheal tube** is needed for long or lateral cases (e.g. latissimus dorsi flap); an SGA suits short cases."
+      ]},
+      {"h": "3. Flap perfusion", "points": [
+        "Keep her **warm, well filled and vasodilated**; maintaining **normothermia** is key.",
+        "Maintain **normal PaCO₂ and PaO₂**.",
+        "**Avoid excess fluid**, which causes flap oedema.",
+        "These measures protect flow through the microvascular anastomosis and reduce thrombosis."
+      ]},
+      {"h": "4. Postoperative plan", "points": [
+        "**HDU flap monitoring for at least 24 h**.",
+        "**VTE prophylaxis**, particularly given trastuzumab and a long case.",
+        "**PONV prophylaxis** and planning for **chronic post-surgical pain**.",
+        "Sitting up postoperatively can cause hypotension."
+      ]}
+    ],
+    "followup": "When might a positive sentinel node biopsy lead to further axillary surgery?"
+  }
+]

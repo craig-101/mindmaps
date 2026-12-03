@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 19-year-old man is listed for bilateral cataract extraction under general anaesthesia. He has mild weakness of the face and hands, and finds it hard to let go after a handshake. His father has a similar problem and has a pacemaker.",
+    "questions": [
+      "What is the likely underlying diagnosis, and why is the eye condition relevant?",
+      "What systemic features would you look for preoperatively?",
+      "How would his condition affect your choice of anaesthetic drugs?",
+      "What general principles apply to anaesthetising patients in an eye unit?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Myotonic dystrophy**: cataract occurs in **90% by age 20**.",
+        "A **young patient with cataract or squint** should make you think of a **myopathy**.",
+        "Eye disease may be the **presenting feature of a systemic condition**, so the non-ophthalmic features must be assessed."
+      ]},
+      {"h": "2. Systemic features", "points": [
+        "**Cardiomyopathy and arrhythmias**: ask about symptoms, review the ECG and any pacing history.",
+        "**Respiratory failure**: respiratory muscle weakness may limit reserve and recovery.",
+        "Muscle disease, cardiac disease and difficult airway are the **common problems** in ophthalmic comorbidity."
+      ]},
+      {"h": "3. Drug choice", "points": [
+        "**Suxamethonium can be fatal** in myotonic dystrophy and should be avoided.",
+        "He is **sensitive to non-depolarising relaxants**, so use smaller doses with monitoring, or avoid them.",
+        "Muscle diseases respond **abnormally to volatiles and relaxants**; the 2002 review advised avoiding volatiles and sux in suspected myopathy."
+      ]},
+      {"h": "4. Eye theatre principles", "points": [
+        "Eye theatres are often **isolated**, so the anaesthetist must be **self-sufficient**.",
+        "Be ready for **both extremes of age**.",
+        "**Look up rare syndromes before the list**."
+      ]}
+    ],
+    "followup": "What other causes of acquired cataract might you see in an adult on the same list?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 4-year-old child weighing 16 kg is listed for strabismus surgery as a day case. She has a history of a squint since infancy and no other known problems. The surgeon also mentions a 60-year-old with poorly controlled diabetes and hypertension listed for vitreoretinal surgery later the same day.",
+    "questions": [
+      "What are the anaesthetic concerns for strabismus surgery?",
+      "What conditions are associated with squint that you should consider?",
+      "What are the anaesthetic concerns for the vitreoretinal patient?",
+      "Which ocular conditions suggest associated cardiovascular or thromboembolic risk?"
+    ],
+    "answer": [
+      {"h": "1. Strabismus surgery", "points": [
+        "The **oculocardiac reflex** causes bradycardia with traction on the extraocular muscles, so have **atropine drawn up**.",
+        "**PONV is high** after squint surgery and should be anticipated.",
+        "There is a **possible association with MH**.",
+        "**Botulinum toxin** is an alternative to surgery in some patients."
+      ]},
+      {"h": "2. Squint associations", "points": [
+        "**Myopathies and mitochondrial disease** (e.g. Kearns-Sayre).",
+        "**Myasthenia gravis**: the eye muscles are involved in **90%**.",
+        "**Thyroid eye disease**: look for goitre and the risk of thyroid storm.",
+        "**Cranial nerve palsy** from diabetes, aneurysm or raised ICP."
+      ]},
+      {"h": "3. Vitreoretinal patient", "points": [
+        "**Hypertension and diabetes are common** in this group.",
+        "A **diastolic pressure above 110 mmHg** risks **expulsive haemorrhage**, so check BP before eye blocks.",
+        "**Sickle cell disease**: avoid hypoxia and dehydration.",
+        "**Retinopathy of prematurity** brings preterm infants for laser treatment at the other extreme of age."
+      ]},
+      {"h": "4. Cardiovascular and thrombotic associations", "points": [
+        "**Marfan's** (lens dislocation): aortic dissection and mitral valve prolapse.",
+        "**Homocystinuria**: **50% have thromboembolism**; Weill-Marchesani is also associated with thrombosis.",
+        "**Von Hippel-Lindau and NF1** (glaucoma/tumours): screen for **phaeochromocytoma**.",
+        "**Tuberous sclerosis**: cardiac rhabdomyoma; **Turner's**: coarctation; **Fabry's** corneal disease: IHD and renal failure."
+      ]}
+    ],
+    "followup": "Which syndromes seen in eye theatres are associated with a difficult airway?"
+  }
+]

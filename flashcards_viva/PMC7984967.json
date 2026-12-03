@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner explains that the College is considering adding a high-fidelity simulation station to a national certification examination, and asks for your view on how simulation can be used for assessment.",
+    "questions": [
+      "What simulation modalities are available?",
+      "What criteria would you use to judge any assessment method?",
+      "What problems arise when using technology-based simulation in certification exams?",
+      "Where does simulation fit best in assessment?"
+    ],
+    "answer": [
+      {"h": "1. Modalities", "points": [
+        "**Standardised patients** are trained actors, used since the 1960s, who play patients, relatives or colleagues with the **same history and findings for every candidate**.",
+        "**Part-task trainers** cover an anatomical region or single procedure, with or without haptic feedback.",
+        "**Virtual and augmented reality**: dynamic VR simulates bleeding, breathing and pain, and virtual patients are reproducible with unlimited practice.",
+        "**Computer-enhanced mannequins** are full-body and respond to drugs and procedures, preprogrammed or operator-driven, and can assess individuals and teams."
+      ]},
+      {"h": "2. Van der Vleuten's criteria", "points": [
+        "**Validity and reliability**.",
+        "**Educational impact**: learners study to the test, so the assessment shapes learning.",
+        "**Acceptability** to faculty and learners.",
+        "**Cost and feasibility**; **trade-offs between criteria are inevitable**."
+      ]},
+      {"h": "3. Technology in certification", "points": [
+        "Mannequins can assess **teamwork, leadership and crisis management**.",
+        "But **simulator familiarity varies between centres**, and there is a **learning curve with each device**.",
+        "So **results may reflect exposure rather than ability**; candidates should be oriented to the simulator.",
+        "No modality fully reproduces clinical performance, so simulation **may not be valid or cost-effective for a certification exam**."
+      ]},
+      {"h": "4. Best role", "points": [
+        "**Rare critical events** such as **MH, cardiac arrest and CICV**, which trainees never get to lead in real life.",
+        "These need both **technical and non-technical skills**.",
+        "The trainee should **act as the responsible doctor**.",
+        "Simulation should be **embedded in programmes of assessment rather than national exams**."
+      ]}
+    ],
+    "followup": "Why is the distinction between formative and summative assessment now considered outdated?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are the College tutor designing a programme of assessment for anaesthetic trainees. The examiner asks how you would decide whether to use standardised patients, workplace-based assessment or simulation for different competencies.",
+    "questions": [
+      "Explain the concept of the stakes continuum.",
+      "How do you build a validity argument for a simulation-based assessment?",
+      "What are the strengths and limitations of standardised patients in certification exams?",
+      "What is the role of workplace-based assessment in competency-based education?"
+    ],
+    "answer": [
+      {"h": "1. Stakes continuum", "points": [
+        "The **formative versus summative divide is outdated**; assessments lie on a continuum.",
+        "**Low-stakes** assessments are a single data point used mainly for feedback.",
+        "**High-stakes** decisions are for **selection, progression and certification**.",
+        "**High-stakes decisions need many data points**."
+      ]},
+      {"h": "2. Validity inferences", "points": [
+        "**Scoring**: use comprehensive, reliable scoring tools.",
+        "**Generalisation**: sample cases broadly.",
+        "**Extrapolation** to real-life performance.",
+        "**Implications** for patient safety and quality of care."
+      ]},
+      {"h": "3. Standardised patients", "points": [
+        "SPs are **valid for assessing communication and examination skills**, where they beat other methods.",
+        "**Complex roles such as grief or anger vary more** between performances.",
+        "**SP fatigue and the use of multiple SPs add variability**.",
+        "**Workplace assessment may be a better use of time** for some competencies."
+      ]},
+      {"h": "4. Competency-based education", "points": [
+        "Relies on **workplace-based assessment and coaching**.",
+        "**Reliability grows with more observations across more contexts**.",
+        "It **may lessen the need for one-off exams**.",
+        "But **rare crises can't be observed in practice**, which is where simulation adds value."
+      ]}
+    ],
+    "followup": "How would you ensure a simulation assessment tests the candidate's skill rather than their familiarity with the simulator?"
+  }
+]

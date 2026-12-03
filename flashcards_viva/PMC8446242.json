@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man is brought to the emergency department with a sudden right-sided hemiplegia affecting face and arm more than leg, and expressive aphasia, which began 2 hours ago. CT angiography shows a left M1 occlusion and he is referred for mechanical thrombectomy. BP is 165/90 mmHg.",
+    "questions": [
+      "Which vascular territory is involved, and how do the clinical features map to it?",
+      "How common is this pattern among ischaemic strokes?",
+      "Describe the circle of Willis and its role here.",
+      "What is your key haemodynamic goal while he awaits thrombectomy, and why?"
+    ],
+    "answer": [
+      {"h": "1. Territory", "points": [
+        "This is a **middle cerebral artery** stroke: the MCA is the largest branch and supplies the lateral frontal, parietal and temporal cortex, basal ganglia and internal capsule.",
+        "The MCA territory carries **face and arm motor and sensory function and speech**, so occlusion gives hemiplegia, aphasia, neglect and hemianopia.",
+        "A useful rule: **leg = ACA, face/arm/speech = MCA, vision = PCA**."
+      ]},
+      {"h": "2. Epidemiology", "points": [
+        "Stroke is the 4th commonest cause of death in the UK and **85% are ischaemic**.",
+        "70% of ischaemic strokes involve the anterior circulation, and **90% of those involve the MCA** (M1/M2).",
+        "Large vessel occlusion accounts for 24–46% of cases, and these are the patients for thrombectomy."
+      ]},
+      {"h": "3. Circle of Willis", "points": [
+        "The internal carotids provide about **70% of cerebral flow** and the vertebrobasilar system 30%.",
+        "The vertebral arteries join to form the basilar, which divides into the posterior cerebral arteries; these join the ICAs via the **posterior communicating arteries**.",
+        "The two anterior cerebral arteries are joined by the **anterior communicating artery**.",
+        "The ring allows **collateral flow if one side is occluded**."
+      ]},
+      {"h": "4. Haemodynamic goal", "points": [
+        "**Maintain MAP** so that the ischaemic territory can be perfused via collaterals until the vessel is reopened.",
+        "Neurons die after about **5 minutes of circulatory arrest**, and the brain receives 20% of cardiac output, so it is highly vulnerable to any fall in perfusion."
+      ]}
+    ],
+    "followup": "Why are pure anterior cerebral artery infarcts so uncommon?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman presents with a sudden severe headache. CT shows subarachnoid haemorrhage and angiography demonstrates an aneurysm. The neuroradiologist mentions she also has an incidental finding suggestive of moyamoya on a previous scan.",
+    "questions": [
+      "Where do intracranial aneurysms typically arise, and what are the commonest sites?",
+      "How common are aneurysms and how often do they rupture? How are they treated?",
+      "How does an arteriovenous malformation differ, and how does it present?",
+      "What is moyamoya disease and what conditions is it associated with?"
+    ],
+    "answer": [
+      {"h": "1. Sites", "points": [
+        "Aneurysms form at **arterial bifurcations**, and **85% are in the anterior circulation**.",
+        "The anterior communicating artery is the commonest site (**30%**), then the posterior communicating (25%) and MCA (20%).",
+        "The **basilar tip** accounts for about 10%."
+      ]},
+      {"h": "2. Prevalence and treatment", "points": [
+        "Prevalence is about **3.2%**, but rupture occurs in only about 10 per 100,000.",
+        "Treatment is by surgical **clipping or endovascular coiling**."
+      ]},
+      {"h": "3. AVM", "points": [
+        "An AVM has **no capillary bed**, so arterial blood passes directly into veins.",
+        "Prevalence is about 0.14%, with a **lifetime bleed risk of 2–4%**.",
+        "They present with **haemorrhage or seizures**."
+      ]},
+      {"h": "4. Moyamoya", "points": [
+        "Moyamoya is progressive **ICA narrowing** with fine collateral vessels that look like a **'puff of smoke'** on angiography.",
+        "It is associated with **Down syndrome, NF1 and sickle cell disease**.",
+        "It is treated with aspirin or surgical bypass."
+      ]}
+    ],
+    "followup": "What deficits would you expect from occlusion of the posterior cerebral artery, and of the anterior choroidal artery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman on the combined oral contraceptive pill presents with a worsening headache over several days and has a generalised seizure in the emergency department. MRI venography is requested.",
+    "questions": [
+      "What diagnosis must you consider and how is it managed?",
+      "Describe the venous drainage of the brain.",
+      "What is special about the cavernous sinus?",
+      "How does venous anatomy influence your anaesthetic practice?"
+    ],
+    "answer": [
+      {"h": "1. Cerebral venous sinus thrombosis", "points": [
+        "**CVST** should be considered in headache with seizures, especially in a prothrombotic patient.",
+        "It accounts for **0.5–1% of strokes** and presents with headache and seizures.",
+        "The treatment is **anticoagulation**."
+      ]},
+      {"h": "2. Venous drainage", "points": [
+        "Cerebral veins are **valveless and bidirectional** and do not follow the arteries.",
+        "Deep veins drain to the **vein of Galen** and then the straight sinus.",
+        "Superficial veins drain to the superior sagittal, transverse and cavernous sinuses.",
+        "Drainage is to the **internal jugular veins**, with the vertebral venous plexus carrying up to 30%."
+      ]},
+      {"h": "3. Cavernous sinus", "points": [
+        "It is the **only place an artery runs through a venous structure**: the ICA passes through it.",
+        "It also contains cranial nerves **III, IV, V1, V2 and VI**.",
+        "**Emissary veins** connect extracranial and intracranial veins and allow infection to spread inwards."
+      ]},
+      {"h": "4. Anaesthetic relevance", "points": [
+        "Because the veins are valveless, **head position and jugular venous compression change ICP**.",
+        "Positioning that avoids compressing or obstructing jugular venous outflow therefore matters whenever ICP is a concern."
+      ]}
+    ],
+    "followup": "Which embryological structures give rise to the internal carotid artery?"
+  }
+]

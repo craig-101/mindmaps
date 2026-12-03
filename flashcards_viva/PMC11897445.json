@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old 80-kg man is brought to the ED after a stab wound to the abdomen. HR 130/min, SBP 82 mmHg, GCS 14, with abdominal distension. Venous gas: lactate 6 mmol/l, BE −9. A major haemorrhage protocol has been activated.",
+    "questions": [
+      "What are the principles of damage-control resuscitation and what triggers it?",
+      "What are your priorities in the ED, and should he go to CT, IR or theatre?",
+      "What blood pressure will you target and how will you resuscitate?",
+      "How will you anaesthetise him?"
+    ],
+    "answer": [
+      {"h": "1. Damage-control resuscitation", "points": [
+        "DCR combines **damage-control surgery, permissive hypotension and blood products**.",
+        "Triggers: **SBP <90** (<110 if over 65), **shock index >1**, **lactate >2.5**, **BE < −6**, abnormal INR/VHA, positive FAST. His shock index is 130/82 ≈ 1.6.",
+        "It targets the **lethal diamond**: coagulopathy, hypothermia, acidosis and **hypocalcaemia**; acute traumatic coagulopathy (shock + tissue injury) occurs in ~1/3 of bleeding patients.",
+        "Exsanguination is the commonest cause of death; **52% of deaths occur in theatre**."
+      ]},
+      {"h": "2. ED and destination", "points": [
+        "ATLS with **only life-saving interventions**; **large-bore access above the diaphragm**, a subclavian MAC line if peripheral access fails, and **IO for drugs, not volume**.",
+        "Consider mimics: **tamponade, TBI, spinal shock**.",
+        "**In extremis, bypass CT** (60–75 min) and go to theatre; **the sickest patients belong in theatre, not IR**.",
+        "Laparotomy indications include peritonitis, evisceration and impalement; eFAST picks the cavity, not the need for CT."
+      ]},
+      {"h": "3. Resuscitation targets", "points": [
+        "Accept **MAP ~50 / SBP ~70 until haemostasis**, limited to **~1 hour**; haemorrhage control takes priority over TBI.",
+        "**Avoid crystalloid/colloid** (dilution) and **avoid vasopressors** (they increase bleeding).",
+        "**PRBC:FFP 1:1**, then platelets and cryo; **TXA 1 g + 1 g over 8 h** (or 2 g bolus) **within 3 h**; ROTEM-guided therapy.",
+        "**Ca²⁺ >1.0** (CaCl₂ ~10 mmol per 4–6 units, as citrate chelates calcium), **K⁺ <5.8**, and keep warm with a rapid infuser and mattress; gases every 15 min."
+      ]},
+      {"h": "4. Induction", "points": [
+        "Induce **on the table with surgeons scrubbed**, following a modified WHO checklist led by a senior anaesthetist.",
+        "He is shocked: **ketamine 0.5–1 mg/kg (40–80 mg) + rocuronium 1–2 mg/kg (80–160 mg), no fentanyl**; even 2 mg/kg ketamine can cause collapse.",
+        "**VL**, MILS if C-spine risk, **FONA ready**.",
+        "Ventilate gently: **200–300 ml, rate 10, no PEEP**, then build up; arterial line once BP allows but **don't delay surgery**."
+      ]}
+    ],
+    "followup": "What is BASTE and how does it structure communication during the laparotomy?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman after a high-speed car crash is undergoing trauma laparotomy for a liver laceration and mesenteric tear. After 90 minutes she is cold (34.5°C), acidotic and coagulopathic, and has received 10 units of red cells. The surgeon wants to pack and leave the abdomen open.",
+    "questions": [
+      "What is damage-control surgery and why is it appropriate now?",
+      "How would you organise the team and monitor her physiology?",
+      "What metabolic problems do you anticipate and how will you correct them?",
+      "What is her postoperative plan?"
+    ],
+    "answer": [
+      {"h": "1. Damage-control surgery", "points": [
+        "Control **bleeding and contamination**, **pack**, and **close temporarily**, ideally in **<90 min**: **physiology over anatomy**.",
+        "**Relook and definitive repair at 24–48 h**; **30–60% cannot be closed at relook**.",
+        "Beware **reperfusion**: vasoplegia, arrhythmia and high K⁺.",
+        "**Blunt trauma mortality is 16.6% vs 3.8%** for penetrating, so her risk is high."
+      ]},
+      {"h": "2. Team and monitoring", "points": [
+        "Allocate roles: **rapid infuser, blood runner, tally keeper, gases**.",
+        "Use **BASTE after each pack**: **B**lood, **A**cid–base, **S**urgery, **T**emperature, **E**lectrolytes.",
+        "**Anticipate the next blood pack** before you need it; keep the theatre warm.",
+        "**Repeat antibiotics and TXA** after big bleeds."
+      ]},
+      {"h": "3. Metabolic correction", "points": [
+        "**Hypocalcaemia**: give calcium early because **citrate chelates it**; keep Ca²⁺ >1.0 (CaCl₂ ~10 mmol per 4–6 units).",
+        "**Hyperkalaemia**: keep K⁺ <5.8.",
+        "**Coagulopathy**: 1:1 PRBC:FFP then platelets and cryo, guided by ROTEM; **no benefit from PCC or empirical cryo**.",
+        "**Hypothermia**: rapid infuser warming and a warming mattress."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Stand down the MHP** but **still treat ongoing coagulopathy**.",
+        "**ICU** after DCS or with deranged physiology.",
+        "Then crystalloid, and **vasopressors once filled**.",
+        "**Multimodal analgesia**, rectus sheath catheters and PCA; ERAS is for isolated penetrating injury, not her."
+      ]}
+    ],
+    "followup": "Why are vasopressors avoided during permissive hypotension but used after surgery?"
+  }
+]

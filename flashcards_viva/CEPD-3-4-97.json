@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old, 14 kg boy with developmental delay needs an MRI brain scan. Previous attempts with sedation have failed and you are asked to provide general anaesthesia in the MRI suite.",
+    "questions": [
+      "What are the arguments for sedation versus general anaesthesia here?",
+      "How would you set up and induce anaesthesia safely?",
+      "What equipment would you use, and what does 'MR compatible' mean?",
+      "What are the problems with monitoring during the scan?"
+    ],
+    "answer": [
+      {"h": "1. Sedation or GA", "points": [
+        "Most patients needing anaesthesia for MRI are **children**, mostly for neurological scans.",
+        "**Dedicated sedation teams** can succeed, but sedation has already failed in this child.",
+        "**GA gives controlled, guaranteed stillness**, which is what produces a usable scan.",
+        "**Sedation should not be used if there is raised ICP**."
+      ]},
+      {"h": "2. Setting up", "points": [
+        "**Induce in a room outside the 5 G line**, then transfer on an **MR-compatible trolley**.",
+        "The **airway is inaccessible once he is in the bore**, so it must be **secured before the scan** starts.",
+        "Staffing and equipment must be of the **same standard as theatre**, and there must be a **rapid evacuation plan**.",
+        "Give **ear protection**, because scanner noise exceeds 85 dB."
+      ]},
+      {"h": "3. Equipment", "points": [
+        "**MR compatible** means the equipment is **safe in the field, functions normally and does not interfere with the image**.",
+        "Use an **MR-compatible anaesthetic machine and ventilator**, or a **long Bain's or T-piece**.",
+        "A **non-ferrous LMA** can be used, but the **pilot balloon valve spring** must be taped away from the scan field.",
+        "Keep **infusion pumps outside**, with lines passed through the **waveguide** in the Faraday cage."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "Use **fibre-optic pulse oximetry**, because **burns have been reported** with conventional probes.",
+        "The ECG shows **artefact that can mimic hyperkalaemia**; use **short braided leads in a narrow triangle** and **never loop cables**, which can cause burns.",
+        "**Capnography is delayed by about 20 s**, so changes in ventilation appear late.",
+        "The scanner is noisy, so rely on **visual alarms**."
+      ]}
+    ],
+    "followup": "How would you keep an infant warm during a long MRI scan?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a plan of an MRI suite with the gauss lines marked and asks you about the physics and hazards of the scanner.",
+    "questions": [
+      "Briefly, how does MRI produce an image?",
+      "Describe the magnet. What happens in a quench?",
+      "What is the significance of the 5, 30 and 50 gauss lines?",
+      "Which patients and staff are at risk, and what precautions are needed?"
+    ],
+    "answer": [
+      {"h": "1. Physics", "points": [
+        "**Hydrogen nuclei align** in the strong static magnetic field.",
+        "**Radiofrequency pulses flip them**, and as they relax they **emit a signal** that is used to build T1- and T2-weighted images.",
+        "**Gradient coils** provide spatial information and are the source of the scanner's noise.",
+        "**Gadolinium** contrast gives T1 enhancement."
+      ]},
+      {"h": "2. The magnet", "points": [
+        "It is **superconducting**, cooled with **liquid helium at 4.2 K**, with field strengths of **0.1–2 Tesla** (1 T = 10 000 G).",
+        "**The field is always on**, so the magnet must be treated as permanently live.",
+        "In a **quench**, helium is released and the room can become **hypoxic**."
+      ]},
+      {"h": "3. Gauss lines", "points": [
+        "**5 G** is the **pacemaker line**; it is also the line outside which you induce anaesthesia.",
+        "At **30 G infusion pumps fail**, so ICU pumps must stay outside it.",
+        "At **50 G** ferromagnetic objects become **projectiles (missile effect)**.",
+        "Anaesthetists must **know where each line lies** in their own unit."
+      ]},
+      {"h": "4. Patient and staff safety", "points": [
+        "**Absolute contraindications** include pacemakers, cochlear implants, orbital metal and ferromagnetic aneurysm clips.",
+        "Remove jewellery and **patches such as GTN**; in ICU patients remove non-essential lines, **PA catheters and epicardial wires**; **CVCs appear safe**.",
+        "Staff complete a **screening questionnaire**, remove bleeps and stethoscopes, and **leave the room during scanning**.",
+        "**Pregnant staff should avoid the scanner in the first trimester**."
+      ]}
+    ],
+    "followup": "What is the purpose of the Faraday cage and the waveguide?"
+  }
+]

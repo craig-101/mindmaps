@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner holds up two breathing system filters: one pleated, one a flat electrostatic type. 'Tell me why we use these and how they work.'",
+    "questions": [
+      "Why do we put filters in breathing systems?",
+      "By what routes can infection be transmitted through a breathing system?",
+      "What mechanisms do filters use to trap particles, and what is the most penetrating particle size?",
+      "Compare the two filters I am holding."
+    ],
+    "answer": [
+      {"h": "1. Purpose", "points": [
+        "A tracheal tube bypasses the nose, so the filter **replaces nasal filtering** after intubation.",
+        "Some filters are combined with a heat and moisture exchanger and so **warm and humidify** the gas.",
+        "They **protect the circuit, the equipment and the room air**, and are recommended if the circuit is reused."
+      ]},
+      {"h": "2. Cross-infection routes", "points": [
+        "**Gas-borne**: droplets of 1–5 µm carrying organisms such as TB and influenza.",
+        "**Liquid-borne**: sputum and blood carrying HBV, HCV and HIV; liquid carries **far more microbes** than gas.",
+        "**Coughing causes most contamination**.",
+        "Circle systems carry a **higher cross-infection risk** because exhaled gas is returned to the patient and condensate can carry microbes, so the filter goes at the **Y-piece**."
+      ]},
+      {"h": "3. Mechanisms and MPPS", "points": [
+        "Particles are trapped by **interception, inertial impaction, diffusion** (Brownian motion, for particles <0.1 µm), gravitational settling and electrostatic attraction.",
+        "The **most penetrating particle size is 0.05–0.5 µm**: too big to be caught by diffusion, too small for interception.",
+        "Bacteria are larger than this range and naked viruses smaller.",
+        "Testing with **NaCl particles at the MPPS** therefore represents the worst case; efficiency is reported as penetration or percentage efficiency."
+      ]},
+      {"h": "4. Pleated vs electrostatic", "points": [
+        "**Pleated hydrophobic** filters use dense resin-bonded ceramic fibres, pleated to give a large area; they have the **best gas-borne efficiency**.",
+        "Liquid needs **>10 kPa** to pass a pleated filter, so they stop liquid.",
+        "**Electrostatic** filters use a charged polypropylene (electret) wad in a flat layer: **lower resistance but less efficient**.",
+        "Liquid passes an electrostatic filter at **about 1.6 kPa**, and its liquid protection depends on volume, area and orientation, so keep the layer **vertical**.",
+        "Pleated filters are therefore best for **TB or blood-stained secretions**."
+      ]}
+    ],
+    "followup": "How is filter efficiency tested, and why is a sodium chloride challenge considered the worst case?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old, 14 kg, is being ventilated in theatre via a tracheal tube with an HME filter at the tube connector. Twenty minutes in, after a salbutamol nebuliser has been given through the circuit, peak airway pressure rises sharply and tidal volumes fall.",
+    "questions": [
+      "What is your immediate concern and how will you manage it?",
+      "What other hazards do filters introduce into a breathing system?",
+      "How would you choose a filter for this child?",
+      "Is there evidence that filters reduce infection rates in theatre or ICU?"
+    ],
+    "answer": [
+      {"h": "1. Blocked filter", "points": [
+        "**Check filter patency when ventilation suddenly fails**: filters can **block with water, secretions or nebulised drugs**.",
+        "Viscous secretions may also block a filter, so it should be **inspected regularly**.",
+        "The HME filter should be **removed during nebulisation**."
+      ]},
+      {"h": "2. Other hazards", "points": [
+        "Filters **increase resistance and work of breathing**.",
+        "They **add dead space**, which matters more as tidal volume gets smaller.",
+        "They **may affect ventilator triggering** in spontaneously breathing or assisted modes."
+      ]},
+      {"h": "3. Choosing a filter", "points": [
+        "The filter's **internal volume must be much less than the tidal volume**, so use **small filters for children**.",
+        "If an electrostatic filter is used, keep the layer **vertical**.",
+        "Filters may be used for **up to 24 h**, but a **new filter is needed for each patient**.",
+        "Long-term patients should be **humidified**, as dry secretions are more likely to block the filter."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "In ICU, **ventilator-associated pneumonia comes mostly from the patient's own flora**, and ventilator gas is already clean.",
+        "In anaesthesia, the filter mainly **protects the interior of the circuit**.",
+        "There is **no proven fall in infection rate** from filter use."
+      ]}
+    ],
+    "followup": "Why does the orientation of an electrostatic filter matter for protection against liquid?"
+  }
+]

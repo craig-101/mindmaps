@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old, 70 kg woman with a BMI of 42 is having an awake carpal tunnel and trigger finger release under a supraclavicular brachial plexus block with bupivacaine. Twenty minutes after the block she can still feel the ulnar side of her hand, and the surgeon is scrubbed.",
+    "questions": [
+      "How would you define a failed peripheral nerve block, and how common is it?",
+      "What patient, anatomical and anaesthetist factors may have contributed here?",
+      "How would you assess the block?",
+      "How would you rescue the block before incision?"
+    ],
+    "answer": [
+      {"h": "1. Definition and incidence", "points": [
+        "Failure means **not achieving the expected anaesthesia in the expected time**, so that **unplanned blocks, analgesia, sedation or GA** are needed.",
+        "Success is **about 89%** in more than 7000 patients, so roughly 1 in 10 fails.",
+        "Choosing the **wrong block for the surgery is not the same as technical failure**."
+      ]},
+      {"h": "2. Contributing factors", "points": [
+        "**Obesity** increases depth, gives **poor images and beam distortion** – an axillary block **may beat supraclavicular in obesity**.",
+        "Anatomy varies: at the supraclavicular level **plexus elements can lie medial to the artery**, and **pre- or post-fixed plexuses** should be traced back.",
+        "The anaesthetist may be **rushing without enough onset time**, using the **wrong local anaesthetic**, or have **poor ultrasound settings and ergonomics**."
+      ]},
+      {"h": "3. Testing the block", "points": [
+        "Block develops in the order **sympathetic → sensory → motor**, and a **temperature change is the best predictor** of success.",
+        "Test motor function with **rock–paper–scissors: median, radial, ulnar**.",
+        "Above all, **allow enough onset time** before declaring failure."
+      ]},
+      {"h": "4. Rescue before incision", "points": [
+        "First **wait longer, then reassess**.",
+        "Give **distal top-ups**: here an **ulnar** nerve block, as median and radial are working.",
+        "Take **caution because the area is already partly insensate**: use **injection pressure monitoring**.",
+        "Stay within maxima: **bupivacaine ≤400 mg in 24 h**."
+      ]}
+    ],
+    "followup": "Why do you not shorten the onset time by mixing a short-acting with a long-acting local anaesthetic?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 70-year-old man is 50 minutes into an awake forearm fracture fixation under an axillary block with an upper arm tourniquet. He becomes restless and says his arm hurts. Separately, a femoral catheter on the ward is reported as 'not working' in another patient.",
+    "questions": [
+      "How would you manage pain during awake surgery?",
+      "Why might tourniquet pain occur despite a good block, and how would you treat it?",
+      "How should plan B be prepared before the block?",
+      "How would you troubleshoot the failed perineural catheter?"
+    ],
+    "answer": [
+      {"h": "1. Pain during awake surgery", "points": [
+        "**Pause the surgery** and establish whether this is **pain or anxiety**.",
+        "**Never treat pain with sedation alone**.",
+        "The surgeon can **infiltrate local anaesthetic within the maxima**.",
+        "Convert to **GA if local anaesthetic maxima are reached**, or abandon the procedure."
+      ]},
+      {"h": "2. Tourniquet pain", "points": [
+        "Tourniquet pain typically appears at **30–60 min** and is **C fibre mediated**.",
+        "Treat with **ketamine 0.1 mg/kg** and **deflate the tourniquet** if possible.",
+        "Planning helps: use **short-acting local anaesthetic proximally for the tourniquet and long-acting distally**."
+      ]},
+      {"h": "3. Plan B", "points": [
+        "**Consent for plan B, including GA**, beforehand.",
+        "**Discuss the plan and backup at the team brief**, since surgery may **outlast the block** or the incision may be extended.",
+        "Prepare with the right **equipment, assistant and ergonomics in line**, use **Prep–Stop–Block**, and pre-scan optimising **probe, preset, gain and depth**."
+      ]},
+      {"h": "4. Failed catheters", "points": [
+        "Catheters should be **secured with glue and the depth documented**.",
+        "**Check the pump and connections** first.",
+        "Give a **saline bolus under ultrasound/Doppler** to confirm the tip position.",
+        "**Exclude compartment syndrome**, then **re-site or switch analgesia**."
+      ]}
+    ],
+    "followup": "What does the PART acronym stand for in probe handling, and how does it improve your images?"
+  }
+]

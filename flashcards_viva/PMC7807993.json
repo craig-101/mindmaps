@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your hospital's emergency laparotomy mortality, as reported by NELA, is higher than the national average. Your clinical director asks you to lead the response. First, tell me what national clinical audits are.'",
+    "questions": [
+      "What are national clinical audits, and give examples.",
+      "How do quality assurance, quality improvement and research differ in the context of NCAs?",
+      "How would you interpret your hospital's apparent outlier status?",
+      "What makes a good audit measure, and what limits data quality?"
+    ],
+    "answer": [
+      {"h": "1. What NCAs are", "points": [
+        "They answer **questions about care processes and outcomes**, ranging from snapshot projects to multi-year audits.",
+        "The UK has **more than 50 NHS-funded NCAs**, commissioned through HQIP and NHS Digital.",
+        "Examples include **NSQIP, PQIP**, Rikshöft and the Danish safer hospital programme.",
+        "NCA data also **build risk models**, for example for hip fracture, bowel cancer and laparotomy, to identify high-risk patients and inform shared decisions."
+      ]},
+      {"h": "2. QA, QI and research", "points": [
+        "**Quality assurance** benchmarks care against standards.",
+        "**Quality improvement** involves iterative change, for example using the **Model for Improvement**.",
+        "**Research** can use the huge purpose-built datasets.",
+        "Historically, **annual reports alone produced limited change**."
+      ]},
+      {"h": "3. Interpreting outliers", "points": [
+        "**Adjust for case mix** before interpreting mortality.",
+        "**Funnel plots allow for chance**, so random variation is not mistaken for poor care.",
+        "**Negative outliers are reported to the CQC**.",
+        "Learn from **positive outliers** too, not just negative ones."
+      ]},
+      {"h": "4. Measures and data quality", "points": [
+        "Good measures are **relevant to patients and commissioners**, accurate and transparent, **frequent enough to show variation**, and are processes **linked to outcomes**.",
+        "**Analyses are only as good as local data entry**, and large datasets add burden.",
+        "**Linking to ONS and HES** reduces data-collection burden.",
+        "**Poor coding hampers case capture.**"
+      ]}
+    ],
+    "followup": "How does a funnel plot help distinguish true poor performance from chance?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Continuing the scenario, the examiner asks: 'You have confirmed that your unit is a genuine outlier for emergency laparotomy. How would you use audit data to improve care locally, and what levers exist nationally?'",
+    "questions": [
+      "What local tools would you use to drive improvement?",
+      "How have NCAs changed care for complex, high-risk patients?",
+      "What role do standards and care bundles play?",
+      "What national levers exist, and what does the future of NCAs look like?"
+    ],
+    "answer": [
+      {"h": "1. Local improvement", "points": [
+        "Use **real-time dashboards** and **run and control charts to track PDSA cycles**.",
+        "Use the **NELA web tool** and risk tools (NELA, NSQIP) for local QI.",
+        "Join regional collaboratives: **AHSNs, QUARCs and IHI** collaboratives.",
+        "As the saying goes, **without data you're just another person with an opinion**."
+      ]},
+      {"h": "2. Breaking down silos", "points": [
+        "Patients are increasingly **older, frail and multimorbid**.",
+        "**Ortho-geriatric care improved hip fracture outcomes.**",
+        "**MDT pathways reduced variation in laparotomy care.**",
+        "This has driven the **rise of perioperative medicine**."
+      ]},
+      {"h": "3. Standards and bundles", "points": [
+        "**Expert panels choose topics** and recommend minimum standards.",
+        "**Bundles are linked to better outcomes**.",
+        "However, the benefit may partly **reflect a culture of consistency** rather than the bundle elements alone."
+      ]},
+      {"h": "4. National levers and future", "points": [
+        "**Benchmarking reports** and showing **commissioners where to invest**.",
+        "**Best practice tariffs** exist for hip fracture and laparotomy; **penalties achieve little**.",
+        "Whether NCAs themselves improve outcomes is **hard to separate from secular trends**; the HQIP impact tool assesses national, local, system and public domains.",
+        "The future is **near-real-time data, patient-centred outcomes and intuitive displays**; large annual reports are outmoded."
+      ]}
+    ],
+    "followup": "What is the difference between a run chart and a control chart?"
+  }
+]

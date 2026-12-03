@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old diabetic, hypertensive man with a previous stroke is listed for combined CABG and aortic valve replacement on cardiopulmonary bypass. His daughter asks you about the risk of brain injury from the operation.",
+    "questions": [
+      "How common are neurological complications after cardiopulmonary bypass?",
+      "How are cerebral injuries classified, and what is his risk?",
+      "What are the main mechanisms of brain injury?",
+      "What are the risk factors, and which apply to him?"
+    ],
+    "answer": [
+      {"h": "1. Incidence", "points": [
+        "Stroke occurs in **1–6%**, rising to **up to 9% with valve surgery**.",
+        "Stroke raises the **mortality of CABG to 20%**.",
+        "**Short-term cognitive deficit** affects 10–80% and **long-term deficit** 5–20%.",
+        "Preoperative cognitive deficits are common, so a baseline assessment is useful."
+      ]},
+      {"h": "2. Classification", "points": [
+        "**Type 1**: death, stroke or TIA (3.1%).",
+        "**Type 2**: cognitive decline or seizures (3%).",
+        "For **CABG combined with an open-chamber procedure** the rate is about **16%**, relevant to his valve surgery.",
+        "Delirium and visual defects also occur."
+      ]},
+      {"h": "3. Mechanisms", "points": [
+        "**Embolism**: macroemboli cause focal injury, microemboli diffuse injury.",
+        "**Hypoperfusion** causes watershed infarcts, typically parieto-occipital.",
+        "The **inflammatory response** to bypass.",
+        "**Genetics**, e.g. ApoE-ε4."
+      ]},
+      {"h": "4. Risk factors", "points": [
+        "**Aortic atheroma (OR 4.5)** and **previous stroke (OR 3.2)** are the strongest.",
+        "Diabetes, hypertension and age — all present here.",
+        "IABP, previous CPB and alcohol.",
+        "Emboli sources include proximal aortic atheroma, **air and debris in valve surgery**, cardiotomy suction and CPB longer than 2 h."
+      ]}
+    ],
+    "followup": "Which biochemical markers have been used to detect brain injury after bypass, and what are their limitations?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 68-year-old woman for CABG on bypass. An epiaortic scan shows significant atheroma in the ascending aorta. The perfusionist asks what targets you want for MAP, PaCO₂, temperature and blood glucose during bypass.",
+    "questions": [
+      "What MAP would you target and why?",
+      "How would you manage PaCO₂ and acid–base?",
+      "How would you manage temperature, haemodilution and rewarming?",
+      "What other measures might reduce emboli, and is there a role for neuroprotective drugs?"
+    ],
+    "answer": [
+      {"h": "1. Perfusion pressure", "points": [
+        "Cerebral autoregulation normally holds between **50 and 150 mmHg**.",
+        "A **higher MAP of 80–100 mmHg** has been associated with fewer complications.",
+        "Many aim for **≥50 mmHg**, but **higher if there is atheroma**, as here, to protect against hypoperfusion and watershed infarcts."
+      ]},
+      {"h": "2. CO₂ and pH", "points": [
+        "Reducing PaCO₂ from 5 to 4.3 kPa **lowers cerebral blood flow by about 30%**.",
+        "Use **alpha-stat** management in adults.",
+        "Maintain **normoglycaemia** as well."
+      ]},
+      {"h": "3. Temperature and haematocrit", "points": [
+        "At 27°C **CMRO₂ falls by more than 50%**; below 22°C flow and metabolism become **uncoupled**.",
+        "**Mild hypothermia (33–35°C)** is acceptable; **avoid hyperthermia on rewarming**, keeping blood ≤37°C and a maximum exchanger gradient of 7°C.",
+        "The **brain is hotter than the nasopharyngeal probe** reads, so rewarming must be cautious.",
+        "**Haemodilution increases CBF**, and the critical haematocrit falls with temperature."
+      ]},
+      {"h": "4. Emboli and drugs", "points": [
+        "Use the **epiaortic or TOE scan to guide cannulation** away from proximal atheroma.",
+        "Circuit: **membrane oxygenator and arterial filter**; a **centrifugal pump avoids spallation**.",
+        "**Off-pump CABG** gives fewer emboli, lower S-100β and less early cognitive dysfunction, but ROOBY/CORONARY found no long-term cognitive benefit.",
+        "**Barbiturates and propofol give no benefit**; remacemide a small benefit; nimodipine none."
+      ]}
+    ],
+    "followup": "Why might a nasopharyngeal temperature underestimate brain temperature during rewarming, and what is the consequence?"
+  }
+]

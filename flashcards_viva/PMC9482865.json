@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man, ASA 3, with ischaemic heart disease, COPD and a BMI of 33 needs ERCP for common bile duct stones causing cholangitis. The list is in the remote endoscopy suite. The endoscopist would like him prone and asks whether you can 'just give some sedation'.",
+    "questions": [
+      "What is ERCP and what are its indications?",
+      "What are the challenges of the environment?",
+      "What sedation options exist, and which would you choose for him?",
+      "How does positioning affect your plan?"
+    ],
+    "answer": [
+      {"h": "1. ERCP and indications", "points": [
+        "ERCP combines **endoscopy and fluoroscopy via the ampulla of Vater**; it is **now mainly therapeutic**, as MRCP and EUS are used for diagnosis.",
+        "Interventions include **stone retrieval, stenting and sphincterotomy**.",
+        "Indications include CBD stones in unfit or post-cholecystectomy patients, **cholangitis or pancreatitis needing drainage**, inoperable malignant obstruction, bile leaks, strictures and sphincter of Oddi problems.",
+        "Patients are often comorbid: **63% are ASA ≥3**."
+      ]},
+      {"h": "2. Environment", "points": [
+        "It is a **remote site** with a **crowded room, X-ray equipment and a non-tilting table**.",
+        "**Patient access is limited**, and the patient is often prone.",
+        "Requirements include **full monitoring including capnography**, a skilled assistant, the WHO checklist and proper recovery."
+      ]},
+      {"h": "3. Sedation vs GA", "points": [
+        "**Conscious sedation (midazolam + fentanyl) fails in up to 14%**.",
+        "**Propofol deep sedation** gives faster recovery and more success, but in the UK **requires an anaesthetist**; use **TCI rather than boluses**, as boluses are worse.",
+        "**GA** is chosen for failed sedation, **high-risk patients (OSA, COPD, BMI ≥30, ASA ≥3)** and complex, painful or long procedures.",
+        "He has **COPD, BMI ≥30 and ASA 3**, so **GA is the safer choice** here."
+      ]},
+      {"h": "4. Positioning", "points": [
+        "**Prone gives the easiest cannulation** for the endoscopist.",
+        "**Supine** is more comfortable but harder for the endoscopist.",
+        "**Supine or lateral** should be considered in **obese, ascitic or critically ill** patients, so discuss this with the endoscopist given his BMI and sepsis."
+      ]}
+    ],
+    "followup": "Which sedation-related adverse events would worry you if he had been given propofol sedation instead, and how common are they?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During ERCP under GA for a 65-year-old woman with a hilar stricture, the endoscopist asks for a drug to stop duodenal peristalsis and then proceeds to cholangioscopy. The procedure has now run beyond an hour, and her BP has been low since induction.",
+    "questions": [
+      "Which drug would you give to reduce peristalsis, and what cautions apply?",
+      "How common is hypotension, and how does it compare with sedation?",
+      "What procedural complications of ERCP do you need to know about?",
+      "How would you manage her analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Reducing peristalsis", "points": [
+        "**Hyoscine butylbromide reduces peristalsis**.",
+        "Use it **with caution in cardiac disease and glaucoma**.",
+        "**Glucagon** is an alternative."
+      ]},
+      {"h": "2. Hypotension", "points": [
+        "**Expect hypotension with GA**: it occurs in about **50% with GA vs 12% with propofol sedation**.",
+        "Sedation adverse events overall occur in 2–26% and **rise with duration (>1 h)**, so long cases carry more risk."
+      ]},
+      {"h": "3. Procedural complications", "points": [
+        "**Post-ERCP pancreatitis 3–10%** is the commonest.",
+        "**Haemorrhage 0.3–2%** and **perforation 0.1–0.6%**.",
+        "**Cholangitis 0.5–3%**.",
+        "**Venous air embolism <2.4%**: remember it particularly with **cholangioscopy**, as in this case."
+      ]},
+      {"h": "4. Analgesia", "points": [
+        "Use **multimodal analgesia**.",
+        "**Opioids are not contraindicated**."
+      ]}
+    ],
+    "followup": "What are the risks of endoscopist-delivered sedation compared with anaesthetist-delivered sedation?"
+  }
+]

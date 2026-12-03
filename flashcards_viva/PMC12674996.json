@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 54-year-old man with persistent back and leg pain after lumbar spinal surgery 4 years ago is seen in the pain clinic. Despite physiotherapy and a pain management programme, he still takes high-dose opioids. The pain team is considering spinal cord stimulation.",
+    "questions": [
+      "How does spinal cord stimulation work?",
+      "What newer waveforms and closed-loop systems are available, and what evidence supports them?",
+      "How strong is the overall evidence for SCS, and what are the real-world outcomes?",
+      "How would you approach patient selection and judge success?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "SCS **activates large Aβ fibres** in the dorsal columns.",
+        "**Antidromic** conduction produces **GABAergic inhibition in the dorsal horn**.",
+        "**Orthodromic** conduction reaches the thalamus, primary somatosensory cortex, cingulate and insula.",
+        "It also enhances **descending serotonergic and noradrenergic inhibition**."
+      ]},
+      {"h": "2. Newer waveforms and closed-loop", "points": [
+        "**10 kHz stimulation** is paraesthesia-free: in SENZA-RCT 85% of back-pain patients responded vs 44% with conventional SCS; in diabetic neuropathy 85% vs 5%.",
+        "**Burst stimulation** (500 Hz in 40 Hz bursts) was superior to tonic in SUNBURST; **DTM**, which targets glia, gave 83.7% vs 51.1% responders.",
+        "**Closed-loop (ECAP) systems** adjust output to the evoked compound action potential with each pulse, **compensating for posture and movement**.",
+        "The **EVOKE RCT** showed better responder rates, function and opioid reduction at 24 months; in Avalon, 89.5% had ≥50% relief at 2 years."
+      ]},
+      {"h": "3. Evidence base", "points": [
+        "**Cochrane reviews** concluded SCS is **probably no better than placebo for back pain**, but these reviews have been criticised.",
+        "Trials are limited by **size, length of follow-up and blinding**.",
+        "In the **RELIEF registry**, 7.6% were explanted over 3 years, with infection <1%.",
+        "The **Swedish registry** found 21% explanted by 10 years."
+      ]},
+      {"h": "4. Selection and success", "points": [
+        "SCS is **effective for a small, highly selected group**, and **patient selection drives outcome**.",
+        "It should be treated as **palliation within a biopsychosocial model**, not a cure.",
+        "**Machine learning** can predict 1-year responders (~73% vs ~40% by clinical judgement) and may replace trial stimulation.",
+        "**Judge success beyond pain scores alone**, for example function and opioid reduction."
+      ]}
+    ],
+    "followup": "What is DRG stimulation, which patients is it suited to, and what are its drawbacks?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 47-year-old woman with a spinal cord stimulator implanted 5 years ago for neuropathic leg pain is referred for an MRI of her brain to investigate new headaches. The radiographer contacts you, as the on-call pain anaesthetist, for advice.",
+    "questions": [
+      "What are the risks of MRI in a patient with an SCS?",
+      "Why might a device that was MRI-conditional at implantation no longer be safe?",
+      "What hardware choices at implantation influence later management?",
+      "What role does remote care play in SCS management?"
+    ],
+    "answer": [
+      {"h": "1. MRI risks", "points": [
+        "**Torque** on the device.",
+        "**Induced currents** in the leads.",
+        "**Radiofrequency heating at the lead tip**."
+      ]},
+      {"h": "2. Loss of conditionality", "points": [
+        "**Lead impedance rises over time**: by 18.5% at 2.25 years and 43% by 5 years.",
+        "As a result, **MRI-conditional status can be lost**.",
+        "So **check lead impedance before any MRI** – particularly important at 5 years, as in her case.",
+        "If future MRI is likely, an **impedance-independent system** should be chosen at implantation."
+      ]},
+      {"h": "3. Hardware choices", "points": [
+        "Modern IPGs are smaller with Bluetooth; **wireless systems avoid an IPG pocket**.",
+        "A **rechargeable IPG lasts a median 7.2 years vs 3.7 years** for a primary cell.",
+        "**Primary cell** devices suit patients with **cognitive impairment, disability or at end of life**, who may struggle to recharge.",
+        "New electrode materials remain experimental."
+      ]},
+      {"h": "4. Remote care", "points": [
+        "**Remote monitoring and programming are now recommended**.",
+        "Wearables may enable **closed-loop tuning** of stimulation.",
+        "Barriers include **broadband access, data security and regulation**."
+      ]}
+    ],
+    "followup": "Why might closed-loop ECAP stimulation give more consistent analgesia than conventional open-loop SCS?"
+  }
+]

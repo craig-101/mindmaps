@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 86-year-old frail woman with severe aortic stenosis is scheduled for transfemoral TAVI in the cardiac catheter lab under local anaesthesia with sedation. The heart team has requested a standby anaesthetist at the team brief because of her borderline respiratory function.",
+    "questions": [
+      "How is a patient planned for TAVI, and what does the procedure involve?",
+      "Describe the anaesthetic pathways and the 'minimalist' approach.",
+      "How would you provide sedation and monitoring?",
+      "What happens during valve deployment and why?"
+    ],
+    "answer": [
+      {"h": "1. Planning and access", "points": [
+        "The **heart team integrates frailty, function and anatomy**; **gated CT** assesses the root, valve sizing and iliofemoral access.",
+        "Valves are **balloon-expandable (SAPIEN) or self-expanding (Evolut)**, and **transfemoral access is preferred**.",
+        "A **14–20 Fr femoral sheath** is placed under ultrasound guidance, with **6 Fr radial access** to guide deployment.",
+        "Give **heparin 3000–5000 U** to an **ACT ≥250 s**, checked hourly; closure device ± protamine at the end."
+      ]},
+      {"h": "2. Pathways", "points": [
+        "**~90% are done under LA ± sedation without an anaesthetist.**",
+        "A **standby anaesthetist** attends the team brief for higher-risk cases; **GA** is used for alternative access or when LA is unsuitable.",
+        "Minimalist TAVI takes **~60 min** with less vasopressor, ICU use and length of stay; an **RCT found outcomes similar to GA**.",
+        "**Sedation errors can cause hypoxia, RV failure and arrest**, so a dedicated 'head end' team member is needed."
+      ]},
+      {"h": "3. Sedation and monitoring", "points": [
+        "Infiltrate with **lidocaine 2%** and **avoid mixing local anaesthetics** to keep doses correct.",
+        "Lab staff may give **fentanyl 25–50 µg or midazolam 1–2 mg**; **propofol TCI** if an anaesthetist is present.",
+        "Use **capnography with sedation**; no urinary catheter.",
+        "**Defibrillator pads on from the start**, and **TOE is no longer routine**."
+      ]},
+      {"h": "4. Deployment", "points": [
+        "A **super-stiff wire is placed in the LV**, ± balloon valvuloplasty.",
+        "**Rapid ventricular pacing at 180–220/min drops SBP below 50 mmHg for 5–10 s**, stabilising the valve during deployment.",
+        "Pacing is via a balloon-tipped wire or via the LV guidewire.",
+        "Risks include **embolisation, paravalvular leak, coronary ostial obstruction and asystole**; TTE checks the result, with post-dilation or a second valve if needed."
+      ]}
+    ],
+    "followup": "Why does an awake patient offer an advantage in detecting stroke during TAVI?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Immediately after valve deployment in an 82-year-old man undergoing transfemoral TAVI under sedation, his BP falls to 70/40 mmHg and he becomes agitated. The ECG shows a new rhythm change.",
+    "questions": [
+      "What are your differential diagnoses?",
+      "Describe the conduction and coronary complications of TAVI.",
+      "What vascular and annular complications can occur and how are they managed?",
+      "How would you convert to general anaesthesia safely?"
+    ],
+    "answer": [
+      {"h": "1. Differential diagnosis", "points": [
+        "New hypotension after deployment: think **tamponade, coronary occlusion or bleeding**.",
+        "Also consider **complete heart block**, annular rupture and vascular injury.",
+        "**Stroke** (~2% now vs ~8% early on) may present with agitation; it is due to atheroma, calcium, thrombus or hypotension and is **not related to device or anaesthetic**."
+      ]},
+      {"h": "2. Conduction and coronaries", "points": [
+        "**LBBB is the commonest conduction problem**; **complete heart block needs a PPM**.",
+        "Risk factors are **baseline conduction disease and a deep valve position**.",
+        "Remove the pacing wire if PR and QRS are normal after TAVI; use an **IJ wire if permanent pacing is likely**.",
+        "**Coronary occlusion (<1%)** occurs when a leaflet covers the ostium; protect with a wire or stent if ostia are low; risk is **3× higher in valve-in-valve**."
+      ]},
+      {"h": "3. Vascular and annular complications", "points": [
+        "**Vascular complications occur in ~3%**; femoral artery injury may need **open repair under GA**.",
+        "Have a **bailout kit and occlusion balloon** ready.",
+        "**Annular rupture (<1%)** is linked to oversizing and LVOT calcium and may need **emergency sternotomy and CPB**."
+      ]},
+      {"h": "4. Converting to GA", "points": [
+        "**Be ready to convert at any moment**, with pads already on.",
+        "In tight AS aim for **HR ~55, sinus rhythm and adequate preload**.",
+        "**Keep SVR and diastolic pressure up** to maintain coronary perfusion.",
+        "Use an **opioid-based** technique with an **α-agonist ± inotropes**."
+      ]}
+    ],
+    "followup": "Where would this patient be cared for after an uncomplicated TAVI, and when would he go home?"
+  }
+]

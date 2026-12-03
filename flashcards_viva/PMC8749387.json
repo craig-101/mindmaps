@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about how respiratory viruses spread and what makes a procedure aerosol-generating.'",
+    "questions": [
+      "What are the routes of transmission of respiratory pathogens?",
+      "What is the difference between droplets and aerosols, and what physical factors govern their behaviour?",
+      "How are aerosols generated naturally and during procedures?",
+      "Compare the transmissibility of SARS-CoV-2 with other viruses."
+    ],
+    "answer": [
+      {"h": "1. Routes", "points": [
+        "**Droplet**: large, ballistic particles travelling <2 m.",
+        "**Contact**: direct or via fomites.",
+        "**Airborne**: small particles that stay suspended.",
+        "**Few viruses use a single route**, so droplet and contact precautions remain crucial."
+      ]},
+      {"h": "2. Droplets vs aerosols", "points": [
+        "Large droplets are **>10–20 µm** and fall quickly; particles **<5–10 µm** behave as aerosols (droplet nuclei) and float for minutes to hours — but **size is a continuum**.",
+        "Droplets **shrink by about 50% by evaporation within seconds**.",
+        "A 58.5 µm droplet settles 1 m in 10 s, whereas a **0.9 µm particle takes 10 h**.",
+        "A turbulent cough cloud may travel **8 m**; humidity, airflow and temperature all matter."
+      ]},
+      {"h": "3. Generation", "points": [
+        "Aerosols form when **high-velocity gas passes over a thin liquid film**.",
+        "Natural: violent (coughing, sneezing) and quiescent (talking, singing, breathing); **a cough makes more aerosol than intubation**.",
+        "Particles **<5 µm reach the alveoli**; <10 µm pass the glottis."
+      ]},
+      {"h": "4. Viruses and R0", "points": [
+        "**COVID-19 R0 2.4–3.4**, viable in aerosol for 3 h, with a high viral load in the upper airway.",
+        "**Measles R0 12–18**; varicella 10–12.",
+        "Influenza spreads by mixed routes; **Ebola mainly by contact**.",
+        "Transmission depends on the pathogen, the mode of transmission and the recipient."
+      ]}
+    ],
+    "followup": "Why might coughing at extubation pose a greater aerosol risk than the extubation itself?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man with confirmed COVID-19 pneumonia is deteriorating on high-flow nasal oxygen in the emergency department and needs tracheal intubation before transfer to ICU. You are the anaesthetist.",
+    "questions": [
+      "Which procedures are considered aerosol-generating, and how good is the evidence?",
+      "What is the risk to you and your team?",
+      "How would you plan the environment and the procedure?",
+      "What PPE would you wear, and what are its drawbacks?"
+    ],
+    "answer": [
+      {"h": "1. AGPs", "points": [
+        "Evidence-based AGPs: **tracheal intubation (OR 6.6 for SARS)**, NIV/CPAP, tracheostomy and manual ventilation before intubation — but the evidence is **very low quality and confounded**.",
+        "PHE adds extubation, open suctioning, bronchoscopy, upper airway surgery, high-speed devices, dental drilling, HFOV, sputum induction and **HFNO**.",
+        "Emerging evidence: intubation, extubation, mask and SAD generate **less aerosol than a cough**, and NIV and HFNO may even reduce aerosol; policy has not yet changed."
+      ]},
+      {"h": "2. Staff risk", "points": [
+        "About **1 in 10 intubators** of COVID-19 patients were infected, which may reflect **cumulative exposure**.",
+        "Swabs have a **false-negative rate of about 13%**, so a negative swab does not exclude infection.",
+        "Pathway risk: green 1:10,000, amber 1:2,000, red 1:1."
+      ]},
+      {"h": "3. Environment and procedure", "points": [
+        "**Single negative-pressure room** with minimal staff.",
+        "**Most experienced operator** using a **videolaryngoscope**, to stay at arm's length.",
+        "**Avoid coughing** at intubation — it is the biggest aerosol source.",
+        "Theatres have **≥15 air changes/h**, ICU 6/h; **5 air changes clear >99%** of aerosol, so know your room's rate before opening doors."
+      ]},
+      {"h": "4. PPE", "points": [
+        "**FFP3/N95 respirator, fluid-resistant gown, visor and gloves**.",
+        "PPE **impairs communication, vision and dexterity**.",
+        "Maintain **respiratory hygiene and hand washing**, and droplet and contact precautions alongside airborne PPE.",
+        "Avoid inappropriate PPE use when supplies are limited."
+      ]}
+    ],
+    "followup": "How long after an AGP in a theatre with 25 air changes per hour would you wait before opening the doors, and how did you work it out?"
+  }
+]

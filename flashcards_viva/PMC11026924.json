@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old woman with moderate knee osteoarthritis has persistent pain despite physiotherapy, analgesics and intra-articular injections. She does not want a knee replacement. She is referred to the pain clinic for radiofrequency denervation.",
+    "questions": [
+      "How common is knee OA, and when is RFA indicated?",
+      "Describe the innervation of the knee relevant to RFA.",
+      "Which nerves are targeted and how are the targets identified?",
+      "Which patients do best?"
+    ],
+    "answer": [
+      {"h": "1. Background and indication", "points": [
+        "About **30% of over-45s have radiographic knee OA**, and half have pain, stiffness or walking difficulty.",
+        "RFA is offered **when conservative care fails and arthroplasty is not preferred**, as for her.",
+        "The **first RCT (Choi, 2011)** targeted the SMGN, SLGN and IMGN."
+      ]},
+      {"h": "2. Innervation", "points": [
+        "**Femoral, sciatic and obturator branches** all innervate the knee.",
+        "Anteriorly, four quadrants: **superomedial** (nerve to vastus medialis, medial NVI, SMGN); **superolateral** (NVL, lateral NVI, fibular branch, SLGN); **inferomedial** (IPBSN, IMGN); **inferolateral** (ILGN, recurrent fibular).",
+        "The **inferolateral quadrant is often avoided** because of the common peroneal nerve.",
+        "Posteriorly, the **popliteal plexus** and a posterior obturator branch are rarely targeted because the sciatic nerve and popliteal vessels are close."
+      ]},
+      {"h": "3. Targets", "points": [
+        "**Classic fluoroscopic targets** are the shaft–epicondyle junction; the **revised SMGN target lies just anterior to the adductor tubercle**, and the revised SLGN needs 3 lesions.",
+        "Revised targets captured the **SMGN in 100% vs 0%** with classic targets, and the **SLGN in 64% vs 35%**.",
+        "**Ultrasound** targets the genicular artery at the metaphyseal–diaphyseal junction with the needle in-plane onto periosteum; it is radiation-free with visible vessels and outcomes similar to fluoroscopy.",
+        "**Six-nerve ablation improved 6-month outcomes**."
+      ]},
+      {"h": "4. Better outcomes", "points": [
+        "**No mental health comorbidity and not on opioids**.",
+        "**Milder arthritis and lower baseline pain**.",
+        "**Cooled RFA, ≥18G 10 mm tips and multiple lesions**, with **more than three nerves targeted**.",
+        "A **prognostic block adds little** (64% vs 59% success)."
+      ]}
+    ],
+    "followup": "Why are several contiguous lesions recommended for the superolateral genicular nerve?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's discuss the radiofrequency modalities used for knee denervation and the evidence for their effectiveness.'",
+    "questions": [
+      "Describe conventional radiofrequency ablation and the shape of its lesion.",
+      "How does cooled RFA differ?",
+      "What is the clinical evidence for RFA in knee pain?",
+      "What uncertainties remain?"
+    ],
+    "answer": [
+      {"h": "1. Conventional RFA", "points": [
+        "Tissue is heated to **>80°C for ≥90 s**.",
+        "The monopolar lesion is **prolate around the tip**, so the needle should be **laid parallel** to the nerve.",
+        "**Pulsed RF** also helps for up to 6 months."
+      ]},
+      {"h": "2. Cooled RFA", "points": [
+        "The probe is kept at **60°C for 150 s with a 4 mm tip**.",
+        "This produces a **larger spherical lesion**, more likely to capture variable nerves.",
+        "Cooled and conventional RFA have **similar long-term outcomes**."
+      ]},
+      {"h": "3. Clinical evidence", "points": [
+        "Cooled RFA: **74% achieved ≥50% relief at 6 months vs 16% with steroid** injection.",
+        "Cooled RFA vs hyaluronic acid: **71% vs 38%**.",
+        "**Relief lasts 3–12 months**; 12 of 25 patients still had ≥50% relief at 18 months.",
+        "The **IPBSN** can be targeted for neuropathic pain after TKA."
+      ]},
+      {"h": "4. Uncertainties", "points": [
+        "There is **no standardised needle, temperature or lesion number** yet.",
+        "The **SKOAP trial is testing 9–10-nerve lesioning**.",
+        "One RCT favours ultrasound over fluoroscopy, but overall outcomes appear similar."
+      ]}
+    ],
+    "followup": "Why is the posterior knee rarely targeted during radiofrequency denervation?"
+  }
+]

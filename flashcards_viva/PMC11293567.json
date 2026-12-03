@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 56-year-old man, 70 kg, BMI 33, neck circumference 42 cm, is listed for total thyroidectomy for a large goitre with tracheal deviation. He has Graves' disease; current FT4 is 34 pmol/l despite carbimazole. The surgeon plans intraoperative nerve monitoring (IONM).",
+    "questions": [
+      "Is he ready for surgery? How would you optimise his thyroid status?",
+      "How would you assess and plan for his airway?",
+      "How does IONM influence your anaesthetic technique?",
+      "How would you manage intraoperative thyroid storm?"
+    ],
+    "answer": [
+      {"h": "1. Thyroid optimisation", "points": [
+        "Aim for a **euthyroid** state: **defer if FT4 >30 or FT3 >10**, so with FT4 34 he is not ready.",
+        "Use **antithyroid drugs (PTU, methimazole), propranolol and Lugol's iodine**.",
+        "If still abnormal, **add cholestyramine or dexamethasone**.",
+        "**Plasmapheresis** if drugs fail."
+      ]},
+      {"h": "2. Airway", "points": [
+        "Difficult airway occurs in **about 10%**. His risk factors are **male sex, BMI >30, goitre, tracheal deviation and neck circumference ≥40 cm**.",
+        "**Image with CT and perform nasendoscopy**; preoperative laryngoscopy also detects an existing vocal cord palsy.",
+        "If obstruction is present, **awake intubation** (fibreoptic or VL) sitting or semi-recumbent.",
+        "Plan B: **FONA, or a high-risk GA by the most skilled operator**; plan a DAS 'at risk' extubation. If retrosternal, check for SVC obstruction, Pemberton's sign and Horner's, and preserve spontaneous ventilation if obstructive."
+      ]},
+      {"h": "3. Technique with IONM", "points": [
+        "EMG electrodes on the tube sit **between the vocal cords**; **place the tube with VL** so everyone can see the electrodes (fewer poor EMG signals: 9% vs 23%).",
+        "**NMBDs reduce the EMG signal**: rocuronium 0.3 mg/kg (21 mg for him) still allows a signal, or 0.6 mg/kg with sugammadex 1 mg/kg; neostigmine/glycopyrrolate is effective and cheap. Keep block light or fully reversed during nerve stimulation.",
+        "**Volatiles depress IONM more than TIVA**, so TIVA has benefits.",
+        "For a **smooth extubation** that reduces bleeding: remifentanil, or lidocaine 1.5 mg/kg + 1.5 mg/kg/h, or dexmedetomidine 0.5 µg/kg + 0.4 µg/kg/h."
+      ]},
+      {"h": "4. Thyroid storm", "points": [
+        "**Propranolol or esmolol, PTU and hydrocortisone**.",
+        "**Avoid sympathetic stimulation**, such as ketamine or repeated laryngoscopy.",
+        "**Cooling and antipyretics**.",
+        "**Deep extubation** and admission to ICU."
+      ]}
+    ],
+    "followup": "What is the incidence of vocal fold impairment after thyroid surgery, and how does revision surgery change it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Four hours after a total thyroidectomy, a 50-year-old woman on the ward becomes anxious, short of breath and complains of difficulty swallowing. Her NEWS has risen and her neck is visibly swollen. The next day another patient after bilateral neck exploration for parathyroid adenomas reports perioral tingling.",
+    "questions": [
+      "What is the likely diagnosis in the first patient and how would you manage it?",
+      "How would you secure her airway if needed?",
+      "How would you recognise and manage hypocalcaemia?",
+      "What preoperative issues arise in hyperparathyroidism?"
+    ],
+    "answer": [
+      {"h": "1. Neck haematoma", "points": [
+        "**Haematoma** occurs in about **0.6%**; triggers include **dysphagia, rising NEWS, swelling, anxiety, breathlessness and stridor**.",
+        "**Neck swelling plus distress means opening the wound at the bedside**.",
+        "Follow **'SCOOP'**: Skin exposure, Cut sutures, Open skin, Open muscles, Pack.",
+        "Reoperation for bleeding occurs in 0.8–5% (UKRETS)."
+      ]},
+      {"h": "2. Airway", "points": [
+        "**VL by the most experienced operator**.",
+        "Limit to **≤3+1 attempts, then FONA**.",
+        "If stridor is due to **bilateral recurrent laryngeal nerve palsy**, reintubation (likely difficult), ICU and possibly tracheostomy are needed."
+      ]},
+      {"h": "3. Hypocalcaemia", "points": [
+        "Occurs in **7–8.5%** (UKRETS); features are **perioral tingling, Chvostek's and Trousseau's signs and a long QT**.",
+        "Risks: **bilateral surgery, neck dissection, malabsorption**.",
+        "Treat with **oral calcium plus calcitriol**, and **IV calcium gluconate if severe**.",
+        "**Check calcium and vitamin D before surgery**."
+      ]},
+      {"h": "4. Hyperparathyroidism", "points": [
+        "Ideally the patient is **normocalcaemic before surgery**; surgery is urgent if **Ca >3 mmol/l**, in pregnancy or with septic stones.",
+        "Treat with **rehydration, denosumab, cinacalcet or bisphosphonates**.",
+        "Use **quantitative neuromuscular monitoring**.",
+        "A **rapid fall in calcium after excision** can cause vasodilation and cardiac depression."
+      ]}
+    ],
+    "followup": "How would you manage a patient presenting in myxoedema coma who needs urgent surgery?"
+  }
+]

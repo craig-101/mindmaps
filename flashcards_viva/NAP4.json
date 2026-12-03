@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'NAP4 was the 4th National Audit Project. Tell me about it.'",
+    "questions": [
+      "How was NAP4 designed, and what did it count?",
+      "What were the headline findings in anaesthesia?",
+      "What recurring themes emerged?",
+      "What are the limitations of the incidence figures?"
+    ],
+    "answer": [
+      {"h": "1. Design", "points": [
+        "Run by the **RCoA with the Difficult Airway Society** as a **1-year registry** across all NHS hospitals.",
+        "Included airway events leading to **death, brain damage, emergency surgical airway or unplanned ICU admission**.",
+        "A **census** estimated **2.9 million GAs a year**, giving a denominator for rates.",
+        "It covered theatre, **ICU and the emergency department**."
+      ]},
+      {"h": "2. Headline numbers", "points": [
+        "**184 events** met the criteria: **133 in anaesthesia, 36 in ICU, 15 in ED**.",
+        "In anaesthesia the rate was **46 per million (about 1 in 22,000)**, with death or brain damage about **1 in 180,000**.",
+        "Anaesthesia: **16 deaths** and 3 persistent brain injuries.",
+        "Rates were **similar for facemask, SAD and tracheal tube**; care was good in only **19%**, with poor elements in three-quarters."
+      ]},
+      {"h": "3. Themes", "points": [
+        "**Aspiration** was the commonest cause of death, and **SADs were used in high-risk patients**.",
+        "**Obesity** was heavily over-represented, and head and neck pathology was common.",
+        "Planning failures: poor assessment, **no backup plan**, and **awake intubation underused**.",
+        "Emergency front of neck access: **needle/cannula techniques often failed**, while **surgical cricothyroidotomy was more reliable**, showing a training gap."
+      ]},
+      {"h": "4. Limitations", "points": [
+        "As few as **25% of events** may have been reported.",
+        "So the incidence is a **lower limit**, and the true harm is likely higher.",
+        "There was **room for improvement in most cases**, so the lessons matter more than the exact rates."
+      ]}
+    ],
+    "followup": "NAP4 found that needle cricothyroidotomy often failed. How did this influence later practice?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "At 03:00 you are called to ICU. A 56-year-old man with a BMI of 45 has a tracheostomy after prolonged ventilation. While he was being repositioned his SpO₂ fell to 78%, and the capnograph shows a flat trace. The resident doctor has been trying to ventilate through the tracheostomy for several minutes.",
+    "questions": [
+      "What does the flat capnograph trace tell you?",
+      "Why did NAP4 find that events in ICU and ED had such poor outcomes?",
+      "What human factors may be at play here?",
+      "What were NAP4's key recommendations for ICU and ED?"
+    ],
+    "answer": [
+      {"h": "1. Flat trace", "points": [
+        "A **flat trace means a misplaced or blocked tube** until proven otherwise: here the tracheostomy is likely **displaced**.",
+        "**No trace = wrong place, even in cardiac arrest**.",
+        "Failure to use or interpret capnography contributed to **74% of deaths and brain injury in ICU and ED**.",
+        "Capnography must be used for **every intubated patient**, wherever patients are ventilated."
+      ]},
+      {"h": "2. ICU and ED outcomes", "points": [
+        "At least a quarter of events happened in ICU or ED, with **much worse outcomes**: ICU had **36 events with 61% death or brain damage**, ED had **15 with 31%**.",
+        "ICU events were often **out of hours** with **less experienced staff**, and involved **displaced tubes and tracheostomies**.",
+        "**Obese patients** were especially vulnerable in ICU.",
+        "ED events often occurred during RSI, with **difficult airway equipment lacking** and **senior help delayed**."
+      ]},
+      {"h": "3. Human factors", "points": [
+        "**Task fixation** and poor **situational awareness**: continuing to ventilate a misplaced tracheostomy.",
+        "**Persisting with failing techniques** instead of moving on.",
+        "**Failure to call for help early**.",
+        "These are addressed by **team training and checklists**."
+      ]},
+      {"h": "4. Recommendations", "points": [
+        "**Capnography wherever patients are ventilated**.",
+        "**Airway assessment and a stated plan**: plan A to D before induction, not during the crisis.",
+        "A **difficult airway trolley in ICU and ED**.",
+        "**Training in rescue techniques**, including front of neck access."
+      ]}
+    ],
+    "followup": "A patient with a predicted difficult airway is listed for elective surgery. What did NAP4 say about awake intubation?"
+  }
+]

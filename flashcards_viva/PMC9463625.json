@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman, BMI 22, has an infected dual-chamber ICD system with a vegetation on the lead. The ICD leads were implanted 12 years ago. She has CKD and is anticoagulated for AF. She is listed for transvenous lead extraction.",
+    "questions": [
+      "What are the indications for lead extraction, and how is her risk assessed?",
+      "Where and with which team should this be done?",
+      "Describe your anaesthetic set-up.",
+      "What extraction techniques may be used, and what is the role of TOE?"
+    ],
+    "answer": [
+      {"h": "1. Indications and risk", "points": [
+        "**Infection is the commonest indication (53%)**; others are recall, malfunction, severe TR and MRI access.",
+        "On the **EROS score** she is **EROS 3** (ICD >10 years), which carries **4 times the risk of major complications**.",
+        "Further risk factors: **female, BMI <25, older age, anticoagulation**, and dual-coil leads.",
+        "Assess **pacing dependency**; echo for LV function, vegetations, PFO and TR; **CT** for fibrosis, calcification and RV–sternum distance; FBC, coagulation and cross-match."
+      ]},
+      {"h": "2. Team and location", "points": [
+        "A **hybrid theatre** is ideal, with a **cardiologist, surgeon, anaesthetist and perfusionist**.",
+        "Hold a **pre-procedure brief including the CPB cannulation plan**.",
+        "**Confirm blood and an ICU bed** before high-risk cases.",
+        "**Low-volume centres** have more complications and deaths; prior sternotomy makes rescue surgery harder."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "Usually **GA with a tracheal tube**, with **TOE** for high risk (EROS 1–2, about 1% risk, may allow sedation).",
+        "**Arterial line** and **CVC** (contralateral IJ or femoral), plus a **large-bore femoral venous sheath**.",
+        "**Defibrillator pads** on all patients.",
+        "**Drape for sternotomy and femoral access**; in high risk, pre-place a **12 Fr femoral sheath and wire** for an SVC balloon."
+      ]},
+      {"h": "4. Technique and TOE", "points": [
+        "**Manual traction** first, then a **locking stylet**, **powered sheaths** (laser, electrosurgical, rotational), and **snares or a femoral approach**; success is about **96–97%**.",
+        "TOE **confirms baseline findings** and **diagnoses the cause of instability**.",
+        "Traction can **invert the RA/RV**: release tension.",
+        "TOE identifies **effusion, haemothorax and new TR**, and afterwards **fragments and 'ghosts' (8–14%)**."
+      ]}
+    ],
+    "followup": "After extraction, how do you manage the infected patient who still needs a device?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During laser sheath extraction of a 17-year-old pacing lead in a 68-year-old man under general anaesthesia, his BP suddenly falls from 120/70 to 55/30 mmHg. TOE is in place.",
+    "questions": [
+      "What is your immediate response?",
+      "What are the likely causes and how will TOE help?",
+      "How is an SVC tear managed?",
+      "What other complications must you look for after the procedure?"
+    ],
+    "answer": [
+      {"h": "1. Immediate response", "points": [
+        "**Release lead traction first** if BP drops, because traction can invert the RA/RV.",
+        "Call for the surgical team and prepare for **immediate sternotomy and CPB**.",
+        "Resuscitate through the **large-bore femoral line**, with blood available.",
+        "**Delay of more than 5–10 min to open the chest may be fatal**."
+      ]},
+      {"h": "2. Causes and TOE", "points": [
+        "Major complications occur in **2–4%**, with mortality **0.5–1.5%**.",
+        "A **pericardial bleed** can cause **tamponade within minutes**; a **venous tear** causes **haemothorax**.",
+        "The **SVC tear** is the most serious, presenting with **sudden severe hypotension**.",
+        "TOE quickly identifies **tamponade, haemothorax or new TR**."
+      ]},
+      {"h": "3. SVC tear", "points": [
+        "An **endovascular SVC occlusion balloon** bridges to surgical repair.",
+        "Survival is **88% with correct balloon use versus 60%** without.",
+        "In high-risk cases, **pre-place a 12 Fr femoral sheath and wire** so the balloon can be deployed quickly.",
+        "His long lead dwell time (>15 years for a pacing lead, EROS 3) made him high risk."
+      ]},
+      {"h": "4. After the procedure", "points": [
+        "**New or worse TR occurs in 11.5%**; dwell time is key, and **leaflet avulsion needs surgery**.",
+        "Get a **CXR after every extraction** for pneumothorax or haemothorax.",
+        "Look on TOE for retained **fragments and 'ghosts'**.",
+        "Give **antibiotics** and plan **delayed reimplantation** if infected."
+      ]}
+    ],
+    "followup": "Which patients might be suitable for lead extraction under sedation, and why?"
+  }
+]

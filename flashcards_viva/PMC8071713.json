@@ -1,0 +1,80 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman with pseudomyxoma peritonei is listed for cytoreductive surgery and HIPEC with mitomycin C. She is otherwise well, a non-smoker and active. The surgeons expect an operation of about 10 h including peritonectomy, splenectomy and liver capsulectomy.",
+    "questions": [
+      "What do CRS and HIPEC involve, and why is complete cytoreduction essential?",
+      "How are patients selected, and what are the expected outcomes?",
+      "How will you set up for this case?",
+      "How would you manage her fluids and coagulation?"
+    ],
+    "answer": [
+      {"h": "1. The procedure", "points": [
+        "**Cytoreduction removes all macroscopic tumour** at laparotomy: right hemicolon, spleen, omenta, gallbladder, parts of stomach, peritonectomy including diaphragm and pelvis, liver capsule, ovaries and uterus.",
+        "**HIPEC** delivers chemotherapy at **40–43 °C for 30–120 min**, giving a **high regional dose with low systemic uptake**.",
+        "**Heat (≥39 °C) potentiates the drugs**.",
+        "Chemotherapy **penetrates only 2–5 mm**, so **complete cytoreduction is needed** for it to work."
+      ]},
+      {"h": "2. Selection and outcomes", "points": [
+        "Consider **fitness, performance status, smoking and prior surgery**; complete cytoreduction must be possible with **no extra-abdominal disease**.",
+        "The **peritoneal cancer index** scores 13 regions to a maximum of 39; **prehabilitation** addresses iron, nutrition and physiotherapy.",
+        "Mortality is **0.5–5%** and major morbidity **~17%** (leak, fistula, sepsis, AKI, VTE).",
+        "For **PMP, 10-year survival exceeds 60% versus <10%** without it; for colorectal metastases CRS+HIPEC showed **no survival gain over CRS alone**."
+      ]},
+      {"h": "3. Set-up", "points": [
+        "**ETT, wide-bore IV access, arterial line and CVC**, with **cardiac output monitoring** because fluid needs vary hugely.",
+        "**Thoracic epidural**, NG tube, urinary catheter and temperature probe.",
+        "Surgery lasts **5–15 h**, so **careful pressure-area care** is essential.",
+        "Plan **ICU for 2–3 days** afterwards."
+      ]},
+      {"h": "4. Fluids and coagulation", "points": [
+        "Fluid requirements are often **>12 ml/kg/h (range 5–24)**; she will be **hyperdynamic from SIRS** before HIPEC.",
+        "Target **MAP within 20% of baseline and SVV <10%**, using crystalloid, albumin and blood with an **Hb trigger of 70–80 g/L**.",
+        "**Coagulopathy is common** with PMP, liver capsulectomy and pelvic surgery, from dilution, consumption and **low fibrinogen**.",
+        "**Test every 2–4 h ± TEG/ROTEM**, give **regular TXA**, and give **FFP and cryoprecipitate proactively**, checking fibrinogen early."
+      ]}
+    ],
+    "followup": "Why is the peritoneal cancer index important in deciding whether to proceed?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 60-year-old man for CRS and HIPEC with cisplatin via the open (coliseum) technique. As the heated perfusate is circulated his core temperature rises to 38.7 °C, HR is 115 beats/min and BP falls to 85/45 mmHg. His blood glucose is 13 mmol/l.",
+    "questions": [
+      "Explain the physiological changes during the HIPEC phase and how you would manage them.",
+      "Why is his glucose raised, and what other metabolic effect might occur?",
+      "How would you protect his kidneys?",
+      "What staff safety measures are needed?",
+      "How would you manage his analgesia after surgery?"
+    ],
+    "answer": [
+      {"h": "1. HIPEC physiology", "points": [
+        "**Core temperature rises**: keep it **below 39 °C** with **active cooling**, started before the HIPEC phase.",
+        "He becomes **hyperdynamic**, needing **fluids plus vasopressors**.",
+        "**Watch the perfusate colour** for bleeding."
+      ]},
+      {"h": "2. Metabolic effects", "points": [
+        "A **dextrose carrier solution** causes **hyperglycaemia**.",
+        "It can also cause **hyponatraemia**.",
+        "Check glucose and sodium regularly during the HIPEC phase."
+      ]},
+      {"h": "3. Renal protection", "points": [
+        "**Cisplatin causes AKI**; oxaliplatin is associated with bleeding.",
+        "Maintain **normovolaemia**.",
+        "**Sodium thiosulphate** is used to protect against cisplatin AKI."
+      ]},
+      {"h": "4. Staff safety", "points": [
+        "The **open technique gives better mixing but a spill risk**; closed holds heat and reduces exposure.",
+        "Staff wear **FFP3 masks, goggles, visor, gloves and shoe covers**.",
+        "Maintain **full neuromuscular block** so he cannot cough and cause spills.",
+        "Body fluids remain **cytotoxic for 1–7 days**."
+      ]},
+      {"h": "5. Analgesia and aftercare", "points": [
+        "**Epidural or intrathecal opioid plus PCA**, with **ketamine and lidocaine** as adjuncts.",
+        "He will usually be **extubated in theatre** and go to **ICU for 2–3 days**.",
+        "**Chest drains** may be needed after diaphragm stripping.",
+        "A **dedicated MDT** and fatigue management support recovery."
+      ]}
+    ],
+    "followup": "What are the advantages and disadvantages of the closed HIPEC technique compared with the open technique?"
+  }
+]

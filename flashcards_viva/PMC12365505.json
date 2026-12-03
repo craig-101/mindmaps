@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 88-year-old frail woman dies on the ICU 10 days after hip fracture fixation, from hospital-acquired pneumonia. You are the consultant who looked after her and are asked to complete the medical certificate of cause of death (MCCD).",
+    "questions": [
+      "What is the medical examiner system, and why was it introduced?",
+      "What are your duties as attending practitioner?",
+      "Does this death need referral to the coroner?",
+      "What does the medical examiner do with your proposed certificate?"
+    ],
+    "answer": [
+      {"h": "1. The ME system", "points": [
+        "**Statutory since September 2024** (Coroners and Justice Act 2009): MEs independently scrutinise **all deaths not investigated by the coroner**.",
+        "MEs are **consultant-grade, GMC-registered ≥5 yr**, working 1–2 sessions/week, **independent of the deceased's care** and supported by ME officers.",
+        "It followed the **Shipman Inquiry (2003)**, which highlighted a lone doctor certifying death, and the **Francis (Mid Staffs, 2013)** and **Kirkup (Morecambe Bay, 2015)** reports.",
+        "In 2023 ~300 000 deaths were scrutinised: ~8% went to the coroner and ~8% to governance."
+      ]},
+      {"h": "2. AP duties", "points": [
+        "Propose causes **'to the best of your knowledge and belief'**: **certainty is not required**, so don't delay certification.",
+        "Part **1a–1d is the causal chain**; **Part 2 lists contributing conditions**.",
+        "The **28-day rule is abolished**: any prior care qualifies you to be the AP.",
+        "**Declare hazardous implants** (pacemakers, ICDs, pumps) and record **ethnicity and pregnancy**."
+      ]},
+      {"h": "3. Coroner referral", "points": [
+        "Refer if death is **violent or unnatural**, the **cause is unknown**, or in **custody or state detention**.",
+        "A **frail faller dying after hip fixation is not necessarily referred**.",
+        "There is **no set post-operative time window**; **suspicion, not mere possibility,** triggers referral.",
+        "But recognised complications still need referral if **unexpected or erroneous**."
+      ]},
+      {"h": "4. ME scrutiny", "points": [
+        "The ME **agrees an accurate MCCD** with you and **decides whether coroner referral is needed**.",
+        "They **hear the bereaved family's concerns** and **flag clinical governance issues**, improving mortality data.",
+        "The ME **confirms and countersigns** all non-coronial certificates; the **5-day registration period starts after the ME confirms**."
+      ]}
+    ],
+    "followup": "A death occurs during ECT given under the Mental Health Act. Does this need referral, and how does that differ for a patient under a DoLS?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man on the ICU after a catastrophic intracerebral haemorrhage while on an appropriately dosed anticoagulant is expected to die. His family are supportive of organ donation and, for religious reasons, want his body released quickly after death.",
+    "questions": [
+      "Is his death likely to be natural or unnatural?",
+      "What is the role of the ME and coroner in organ donation?",
+      "How would you handle the request for quick release?",
+      "How do the principles apply to children and stillbirths?"
+    ],
+    "answer": [
+      {"h": "1. Natural or unnatural", "points": [
+        "**ICH on an appropriate anticoagulant dose may be natural**.",
+        "**Treatment that only fails to prevent death is natural**; treatment that **causes death in a non-fatal condition** should be referred.",
+        "**Touche case**: human failure can make a natural death unnatural.",
+        "Compare: a **death during 'consolidation' chemotherapy** gives a stronger case to refer."
+      ]},
+      {"h": "2. Organ donation", "points": [
+        "The **ME may give an early opinion before death**, but reviews the record only after death.",
+        "**Neither the ME nor the coroner authorises donation**: consent is required.",
+        "The **coroner may veto** if organs are needed for investigation.",
+        "For **DCD, discuss before withdrawal of treatment**; talk to the ME or coroner before raising donation with the family."
+      ]},
+      {"h": "3. Quick release", "points": [
+        "**Speak to the ME before death** if quick release is needed for religious reasons.",
+        "Propose a cause of death to the best of your knowledge without waiting for certainty.",
+        "Registration (5 days) runs from ME confirmation, so early ME involvement avoids delay."
+      ]},
+      {"h": "4. Children, stillbirth, assisted dying", "points": [
+        "**Children: same referral criteria as adults**; **HIE after fetal compromise → refer**.",
+        "**Stillbirth is not under the coroner's jurisdiction**, but **signs of life at any gestation** make it a death to certify.",
+        "**RCPath**: assisted dying deaths should be notified."
+      ]}
+    ],
+    "followup": "How does a UK medical examiner differ from a US 'medical examiner'?"
+  }
+]

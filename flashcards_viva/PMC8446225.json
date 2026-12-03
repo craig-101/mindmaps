@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man is referred for elective CABG. He has type 2 diabetes with an HbA1c of 8.1%, smokes 20 cigarettes a day and has an Hb of 9.8 g/dl with low ferritin. His surgery is planned in 6 weeks within a cardiac enhanced recovery (ERAS) pathway.",
+    "questions": [
+      "What is cardiac ERAS, and how does it differ from fast-tracking?",
+      "How would you optimise him before surgery?",
+      "What does prehabilitation involve?",
+      "What happens on the day of surgery within the pathway?"
+    ],
+    "answer": [
+      {"h": "1. ERAS principles", "points": [
+        "An **evidence-based, multidisciplinary pathway** running from when surgery is first considered through to recovery.",
+        "It is **not just fast-track early extubation**; many small interventions add up.",
+        "**Greater compliance with the pathway is associated with better outcomes**."
+      ]},
+      {"h": "2. Optimisation", "points": [
+        "Optimisation should **start early, in primary care**, with risk scored by EuroSCORE or STS; albumin is a useful risk marker.",
+        "Target **HbA1c ≤6.5%**; his is above target.",
+        "**Hb ≤10 g/dl carries a 5-fold mortality**, so investigate and treat his anaemia: **IV iron (e.g. ferric carboxymaltose) beats oral iron**, and should start as soon as anaemia is found.",
+        "An ESA can be considered in anaemia of chronic disease."
+      ]},
+      {"h": "3. Prehabilitation", "points": [
+        "**Cardiac surgery school**, face to face or online.",
+        "Individualised **high-intensity interval training**, with or without strength training, to enhance functional capacity to withstand surgical stress.",
+        "**Stop smoking 3–8 weeks before surgery**: his 6-week window allows this.",
+        "Nutritional, psychological and social support."
+      ]},
+      {"h": "4. Day of surgery", "points": [
+        "Admit the night before or on the day.",
+        "**Clear fluids up to 2 h** with **carbohydrate loading**.",
+        "**Avoid routine sedative premedication**; gabapentin and a PPI per pathway."
+      ]}
+    ],
+    "followup": "Which intraoperative interventions in the ERAS pathway reduce surgical site infection and bleeding?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient arrives on cardiac ICU after uncomplicated CABG. He is ventilated, normothermic at 36.4°C, his blood glucose is 11.2 mmol/l and his mediastinal drains are draining moderately.",
+    "questions": [
+      "How will you provide opioid-sparing analgesia?",
+      "What are your goals for extubation and mobilisation?",
+      "How will you manage his glucose, temperature and PONV risk?",
+      "How will you screen for and prevent delirium?",
+      "How should his chest drains be managed?"
+    ],
+    "answer": [
+      {"h": "1. Analgesia", "points": [
+        "Paracetamol, gabapentinoids, **dexmedetomidine and ketamine**.",
+        "**Magnesium 50 mg/kg reduces opioid use**.",
+        "Ask the surgeon to **infiltrate sternal and drain sites** or place catheters; parasternal, ESP or paravertebral blocks are options.",
+        "**Avoid NSAIDs**."
+      ]},
+      {"h": "2. Extubation and mobilisation", "points": [
+        "**Extubation within 6 h** is the benchmark, but the **process of optimising matters more than the exact timing**.",
+        "**Sit up within 4 h of extubation**.",
+        "Start **chemical VTE prophylaxis once the drains are out**."
+      ]},
+      {"h": "3. Glucose, temperature and PONV", "points": [
+        "Start an **insulin infusion if glucose exceeds 8.8–9.9 mmol/l**, as his does, while **avoiding hypoglycaemia**.",
+        "Maintain **normothermia above 36°C** to reduce bleeding and infection risk.",
+        "**PONV affects up to 67%**, so give prophylaxis."
+      ]},
+      {"h": "4. Delirium", "points": [
+        "Occurs in **about 50%** after cardiac surgery and is linked to **mortality and cognitive decline**.",
+        "Screen with **CAM-ICU or ICDSC every nursing shift**.",
+        "Prevent with sedation holds, orientation, sleep promotion and sensory aids."
+      ]},
+      {"h": "5. Drains", "points": [
+        "**Retained mediastinal blood** causes AF, effusions and AKI.",
+        "**Milking or stripping drains is ineffective**; active chest tube clearance is preferred.",
+        "Remove drains when serous, and remove lines as soon as not needed."
+      ]}
+    ],
+    "followup": "How can urinary biomarkers and goal-directed therapy reduce postoperative AKI?"
+  }
+]

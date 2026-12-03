@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman is having an emergency caesarean section under general anaesthesia after a failed regional block. She receives a rapid sequence induction and is paralysed with a non-depolarising relaxant. Midway through surgery she becomes tachycardic and hypertensive, with lacrimation.",
+    "questions": [
+      "What is the incidence of awareness, and which groups are at higher risk?",
+      "How reliable are her clinical signs as indicators of depth of anaesthesia?",
+      "What types of memory may be involved, and how can awareness under paralysis be detected?",
+      "What would be the properties of an ideal depth-of-anaesthesia monitor?"
+    ],
+    "answer": [
+      {"h": "1. Incidence", "points": [
+        "Awareness occurs in about **0.07–0.2%** of general surgical cases.",
+        "Rates are higher in **emergency caesarean section (0.4%)** and **cardiac surgery (1.1–1.5%)**, so she is in a higher-risk group.",
+        "Later data from NAP5 (2014) put the incidence at about **1 in 19 000**."
+      ]},
+      {"h": "2. Clinical signs", "points": [
+        "Tachycardia, hypertension, lacrimation and sweating may suggest light anaesthesia.",
+        "However, they are **neither sensitive nor specific**.",
+        "They are **useless with paralysis**, so in her case clinical signs alone are **unreliable**."
+      ]},
+      {"h": "3. Memory and detection", "points": [
+        "Awareness may involve **explicit** or **implicit** memory, so absence of recall does not exclude awareness.",
+        "The **isolated forearm test** detects awareness during paralysis.",
+        "**No EEG threshold protects all patients** from awareness, though a BIS below 60 makes recall unlikely."
+      ]},
+      {"h": "4. Ideal monitor", "points": [
+        "It should be **agent independent**, so readings mean the same whatever drug is used.",
+        "It should show **no hysteresis**.",
+        "It should **predict lightening** before awareness occurs.",
+        "It should have a **fast response** and be **cheap**."
+      ]}
+    ],
+    "followup": "Why can very deep anaesthesia also be harmful, and how would a processed EEG monitor help avoid it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a bispectral index (BIS) sensor and says: 'Tell me how the raw EEG has been processed over the years to measure depth of anaesthesia, and how this device works.'",
+    "questions": [
+      "What does the EEG represent, and why is the raw EEG difficult to use in theatre?",
+      "What are the cerebral function monitor and spectral analysis, and what are their limitations?",
+      "How does BIS work and how are its values interpreted?",
+      "What are the strengths and limitations of BIS?"
+    ],
+    "answer": [
+      {"h": "1. EEG basics", "points": [
+        "The EEG is the **summed dendritic potentials of cortical pyramidal cells**.",
+        "Interpreting the raw EEG **needs expertise**, and different agents produce **agent-specific signatures**.",
+        "It is also affected by **hypoxia, hypotension and CO₂**, which can confound interpretation."
+      ]},
+      {"h": "2. CFM and spectral analysis", "points": [
+        "The **cerebral function monitor** displays single-channel voltage over time.",
+        "It has a **biphasic dose response**, and **burst suppression gives a false rise**, so it is not useful for depth.",
+        "**Spectral analysis** uses a **Fourier transform** to break the EEG into sine waves, displayed as CSA or DSA.",
+        "It yields the **median frequency and spectral edge frequency**, but **multimodal spectra** limit these single numbers."
+      ]},
+      {"h": "3. BIS", "points": [
+        "BIS uses the **bispectrum**, which analyses **phase relationships** between frequencies.",
+        "The algorithm is **proprietary**, derived from volunteer data, and gives a **0–100** scale from frontotemporal electrodes, with a signal quality index and EMG display.",
+        "**85–100 awake; 60–85 sedated; 40–60 surgical anaesthesia; < 40 burst suppression**."
+      ]},
+      {"h": "4. Strengths and limitations", "points": [
+        "It is **agent independent for hypnotics**, tracks the hypnotic effect-site, and **recall is rare below 60**.",
+        "Using it leads to **less drug and faster wake-up**.",
+        "**Opioids, N₂O and ketamine** are poorly reflected, and it **does not predict movement**, which is spinally mediated.",
+        "There is **large inter-patient overlap**, **EMG raises the value**, and its validity in **children under 2 years** is uncertain.",
+        "B-Aware was positive, but B-Unaware and BAG-RECALL found **no benefit over end-tidal anaesthetic concentration monitoring**; NICE DG6 supports processed EEG in TIVA."
+      ]}
+    ],
+    "followup": "What are auditory evoked potentials, and what advantages might the AEP index have over BIS?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'An alternative to processed EEG is the auditory evoked potential. Describe how it is recorded and how it changes with anaesthesia.'",
+    "questions": [
+      "How are auditory evoked potentials recorded?",
+      "Which component reflects depth of anaesthesia, and how does it change?",
+      "How is the AEP index interpreted, and how does it compare with BIS?",
+      "Why might AEPs allow individualised monitoring?"
+    ],
+    "answer": [
+      {"h": "1. Recording", "points": [
+        "**Repetitive clicks** are delivered to the ears and responses recorded with **mastoid electrodes**.",
+        "The responses are analysed according to their latency after the stimulus."
+      ]},
+      {"h": "2. Mid-latency response", "points": [
+        "The **mid-latency AEP (10–50 ms)** reflects depth of anaesthesia.",
+        "With deepening anaesthesia the **Pa and Nb waves fall in amplitude and increase in latency**.",
+        "These changes are **agent independent**."
+      ]},
+      {"h": "3. AEP index", "points": [
+        "An index **≥ 80 indicates awake** and **≤ 50 indicates anaesthetised**.",
+        "It shows a **sudden jump on waking**, making the transition to consciousness easier to detect.",
+        "There is **less inter-patient overlap than with BIS**."
+      ]},
+      {"h": "4. Individualised monitoring", "points": [
+        "The AEP index shows **minimal hysteresis**.",
+        "This allows **individual thresholds** to be set for each patient.",
+        "This matters because **no single EEG threshold protects all patients** from awareness."
+      ]}
+    ],
+    "followup": "Why does burst suppression cause problems for older EEG-derived indices?"
+  }
+]

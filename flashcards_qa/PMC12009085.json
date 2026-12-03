@@ -1,0 +1,90 @@
+[
+ {
+  "q": "What are the types of ionising radiation, and how are diagnostic x-rays produced?",
+  "a": "Ionising radiation includes x-rays, γ-rays, α and β particles and neutrons. X-rays are produced by bremsstrahlung and characteristic radiation from a tungsten target.",
+  "topic": "Radiation physics"
+ },
+ {
+  "q": "What is the main source of radiation exposure to the anaesthetist in the interventional suite, and what principle governs its intensity?",
+  "a": "Scatter from the patient is the main source of staff exposure, and intensity falls according to the inverse square law. Paper stops α particles but x-rays require lead.",
+  "topic": "Radiation physics"
+ },
+ {
+  "q": "Define absorbed, equivalent and effective dose, and state their units.",
+  "a": [
+   "Absorbed dose: gray (J/kg)",
+   "Equivalent dose: sievert = gray × radiation weighting factor (x-ray 1, α 20)",
+   "Effective dose: sievert, weighted by tissue sensitivity (marrow, breast and lung each 0.12)",
+   "Dosimeters report Hp(10) for whole body, Hp(0.07) for skin and Hp(3) for the lens"
+  ],
+  "topic": "Measurement"
+ },
+ {
+  "q": "Distinguish deterministic from stochastic effects of radiation, and explain the linear no-threshold model.",
+  "a": "Deterministic effects such as burns are dose-related, while stochastic effects such as cancer occur by chance; the linear no-threshold model holds that there is no safe dose.",
+  "topic": "Biological effects"
+ },
+ {
+  "q": "Which tissues are most radiosensitive, and what is the estimated cancer risk per sievert?",
+  "a": "The lens is very radiosensitive and radiation cataracts may have no threshold; cancer risk is about 6.65% per sievert and the fetus is most at risk in the first trimester.",
+  "topic": "Biological effects"
+ },
+ {
+  "q": "What are the UK regulations and annual dose limits for staff exposed to ionising radiation?",
+  "a": [
+   "IRR17 covers staff (enforced by the HSE); IR(ME)R covers patients (CQC)",
+   "Whole-body limit 20 mSv/yr (maximum 50); lens 20 mSv; pregnancy 1 mSv",
+   "Classified worker status if over 6 mSv/yr or over 15 mSv to the lens"
+  ],
+  "topic": "Regulation (UK)"
+ },
+ {
+  "q": "How does occupational radiation exposure compare with background radiation and common imaging in the UK?",
+  "a": "UK background exposure is about 2.7 mSv per year and a CT chest delivers about 6.6 mSv.",
+  "topic": "Regulation (UK)"
+ },
+ {
+  "q": "List factors that increase scattered radiation dose to the anaesthetist.",
+  "a": [
+   "Large patients and complex, prolonged procedures",
+   "X-ray tube on the anaesthetist's side - left anterior oblique, lateral and caudal views",
+   "Detector positioned far from the patient, and lack of collimation",
+   "Cine and digital subtraction angiography more than pulsed fluoroscopy; O-arm gives twice the dose of a C-arm"
+  ],
+  "topic": "What increases scatter"
+ },
+ {
+  "q": "Which procedures expose the anaesthetist to particularly high radiation doses?",
+  "a": [
+   "TAVI - anaesthetist eye dose 13 times the cardiologist's",
+   "Neurointervention - up to 3 times the radiologist's dose",
+   "EVAR - anaesthetist dose twice the radiologist's",
+   "ERCP lists, pain procedures and cone-beam CT of spine or pelvis"
+  ],
+  "topic": "High-exposure settings"
+ },
+ {
+  "q": "Describe the three main principles of radiation protection and the effect of distance.",
+  "a": "Time, distance and shielding: minimise time near the source, and doubling the distance quarters the dose - the single most effective step - while using appropriate shielding.",
+  "topic": "Time, distance, shielding"
+ },
+ {
+  "q": "What personal protective equipment should be worn in the interventional suite, and how effective is it?",
+  "a": [
+   "Lead apron of 0.5 mm, noting lightweight aprons may fail above 100 kV",
+   "Thyroid collar reduces thyroid dose 12-fold",
+   "Lead glasses 0.75 mm with side shields reduce eye dose by over 85%"
+  ],
+  "topic": "Time, distance, shielding"
+ },
+ {
+  "q": "What practical steps reduce the anaesthetist's radiation dose during interventional procedures?",
+  "a": [
+   "Ceiling-suspended shields protect the operator, not the anaesthetist - use a mobile shield",
+   "Stand on the image-detector side and step back during acquisitions",
+   "Inspect aprons and replace if a defect exceeds 15 mm²",
+   "Wear dosimeters, with joined-up dosimetry for staff working across sites"
+  ],
+  "topic": "Practical protection"
+ }
+]

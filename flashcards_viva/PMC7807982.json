@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old, 80 kg woman is anaesthetised for elective laparoscopic cholecystectomy. Three minutes after induction with propofol, fentanyl and rocuronium, followed by co-amoxiclav, her BP falls to 55/30 mmHg with HR 135 beats/min and ETCO₂ falls. There is no rash.",
+    "questions": [
+      "What is your differential and most likely diagnosis?",
+      "How would you grade this reaction?",
+      "Describe your immediate management.",
+      "Her BP remains low despite three adrenaline boluses. What next?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is most likely **perioperative anaphylaxis**, which usually occurs **minutes after induction**; NAP6 found 1 in 11,752 anaesthetics with mortality ~4%.",
+        "In the UK the commonest culprits are **antibiotics (48%) and NMBAs (25%)**; **co-amoxiclav** and teicoplanin are important antibiotics.",
+        "**Skin signs may be absent until BP is restored**, so their absence does not exclude anaphylaxis.",
+        "**Hypotension unresponsive to usual vasopressors** is another clue."
+      ]},
+      {"h": "2. Grading", "points": [
+        "Ring and Messmer **grade I is skin signs only**, and grade II is moderate multi-organ involvement.",
+        "**Grade III is life-threatening hypotension with or without bronchospasm**: collapse, tachycardia and erythema; this is the **commonest presentation**.",
+        "**Grade IV is cardiac arrest**, often PEA.",
+        "Grades III–IV constitute anaphylaxis; she is grade III."
+      ]},
+      {"h": "3. Immediate management", "points": [
+        "**Stop the culprit, call for help**, lighten or stop anaesthesia, raise the legs and give **100% oxygen** with a secure airway.",
+        "Give **crystalloid 20 ml/kg (1600 ml for 80 kg)** and repeat, via large-bore access **not on the BP cuff arm**, because **up to 73% of plasma can leak in 15 min**.",
+        "**Adrenaline (ISPAR): 50 µg, then 100 µg, then 200 µg**, titrated, because overdose causes arrhythmia and pulmonary oedema.",
+        "If **SBP <50 mmHg start CPR**; in grade IV give **1 mg every 3–5 min**."
+      ]},
+      {"h": "4. Refractory hypotension", "points": [
+        "After 3 boluses start an **adrenaline infusion of 0.05–0.1 µg/kg/min**.",
+        "**Check adrenaline dose, fluid volume and that the culprit is removed**.",
+        "Add **noradrenaline or metaraminol**, or **vasopressin 1–2 IU bolus**.",
+        "Give **glucagon if she is β-blocked**, and consider **ECMO**."
+      ]}
+    ],
+    "followup": "If a rash appears during resuscitation, what does that tell you?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old man had a grade III reaction after induction with atracurium and teicoplanin; he was resuscitated with adrenaline and fluids and the surgery was abandoned. He is now stable in recovery and his relatives ask what happened and how it will be investigated.",
+    "questions": [
+      "Explain the mechanisms of perioperative hypersensitivity reactions.",
+      "What role do antihistamines, steroids and sugammadex play?",
+      "How do you confirm the diagnosis in the hours after the event?",
+      "What follow-up is required?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms", "points": [
+        "Reactions are **allergic (immune) or non-allergic**; immediate reactions are **IgE-mediated (1–6 h)** and delayed ones are T-cell mediated. 'Anaphylactoid' is no longer used.",
+        "In IgE reactions, IgE bound to **FcεRI on mast cells and basophils** triggers release of **histamine, tryptase and leukotrienes**.",
+        "Some drugs cause **direct release**, for example **atracurium and vancomycin**.",
+        "Other pathways include **MRGPRX2** and **COX-1 inhibition (NSAIDs)**."
+      ]},
+      {"h": "2. Adjuncts", "points": [
+        "**Antihistamines and steroids have no acute benefit**; adrenaline and fluids are the cornerstones.",
+        "For bronchospasm give **salbutamol**; steroids act too slowly.",
+        "**Avoid atropine in paradoxical bradycardia** (Bezold–Jarisch reflex).",
+        "**Sugammadex does not reliably treat rocuronium anaphylaxis**, and chlorhexidine-coated lines should be removed."
+      ]},
+      {"h": "3. Tryptase", "points": [
+        "Take **tryptase at 1–4 h** after the event, **plus a baseline** level.",
+        "It is significant if **>1.2 × baseline + 2 µg/L**.",
+        "Diagnosis combines the **clinical picture, tryptase and skin testing**."
+      ]},
+      {"h": "4. Follow-up", "points": [
+        "**The anaesthetist refers him to an allergy clinic**.",
+        "He will have **skin tests** to identify the culprit.",
+        "Give **written information** to him.",
+        "After large adrenaline doses check **echo, ECG and troponin**, including for **Takotsubo** cardiomyopathy."
+      ]}
+    ],
+    "followup": "Apart from antibiotics and NMBAs, which agents used perioperatively can trigger anaphylaxis?"
+  }
+]

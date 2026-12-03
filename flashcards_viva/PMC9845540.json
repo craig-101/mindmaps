@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's start with the basics of electricity. A 9 V battery is connected across a 1 MΩ resistor.'",
+    "questions": [
+      "Define charge, current and voltage.",
+      "What current flows through the resistor? State the law you used.",
+      "How do resistances combine in series and in parallel?",
+      "Define electrical power, and explain why the national grid transmits at high voltage."
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "Charge is measured in **coulombs**: 1 C is the charge of 6.24 × 10¹⁸ electrons.",
+        "Current is the flow of charge: **1 ampere = 1 coulomb per second**. Conventional current flows from + to −, while electrons flow the opposite way.",
+        "Voltage is **potential energy per unit charge (V = J/C)**, the work needed to move a unit charge from A to B, like a water pressure difference driving a turbine."
+      ]},
+      {"h": "2. Ohm's law", "points": [
+        "**V = IR**, so I = V/R = 9 V ÷ 1,000,000 Ω = **9 µA**.",
+        "Ohm's law solves most simple circuits.",
+        "Resistors are passive two-terminal components that reduce current and **behave the same in AC and DC**."
+      ]},
+      {"h": "3. Series and parallel", "points": [
+        "In **series, resistances add** and the same current flows through each.",
+        "In **parallel, 1/R = Σ 1/Rₙ**, so the total is always **less than the smallest** resistor.",
+        "Series pairs of resistors form **voltage dividers**, the basis of bridge circuits."
+      ]},
+      {"h": "4. Power and transmission", "points": [
+        "**P = V × I**, measured in watts (J/s).",
+        "Transmission loss is **I²R**, so it rises with the square of current.",
+        "Transmitting at **high voltage and low current reduces loss**, which is why lines run at >11 kV on tall pylons."
+      ]}
+    ],
+    "followup": "What are the three effects of an electric current?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Tell me about capacitors and inductors, and how they behave differently with alternating and direct current.'",
+    "questions": [
+      "What is the difference between AC and DC?",
+      "Describe a capacitor and its behaviour with DC and AC.",
+      "Describe an inductor and its behaviour with DC and AC.",
+      "How does reactance vary with frequency for each?"
+    ],
+    "answer": [
+      {"h": "1. AC and DC", "points": [
+        "**DC flows in a constant direction**, as from a battery.",
+        "**AC oscillates around zero**, as in the mains supply.",
+        "Capacitors and inductors behave differently in each, whereas resistors do not."
+      ]},
+      {"h": "2. Capacitor", "points": [
+        "A capacitor is **two plates separated by an insulator**.",
+        "With DC it **charges exponentially** with a **time constant of RC**.",
+        "With AC the **current leads the voltage by 90°**."
+      ]},
+      {"h": "3. Inductor", "points": [
+        "An inductor is a **coil around a magnetic core**.",
+        "It **opposes change in current** by generating a back EMF; its time constant is L/R.",
+        "With AC the **voltage leads the current by 90°**.",
+        "This follows from magnetism: a current in a wire creates a magnetic field, a changing field induces current, and coils with iron cores intensify the field."
+      ]},
+      {"h": "4. Reactance", "points": [
+        "Capacitive reactance **Xc = 1/(2πfC)**, so it **falls as frequency rises**.",
+        "Inductive reactance **XL = 2πfL**, so it **rises with frequency**.",
+        "Memory aid: **capacitor, current leads; inductor, voltage leads**."
+      ]}
+    ],
+    "followup": "What is meant by a root mean square value?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A transformer has 230 V applied to its primary coil, which has 10 times as many turns as its secondary coil. Tell me about transformers and the mains supply.'",
+    "questions": [
+      "How does a transformer work?",
+      "What is the secondary voltage, and what happens to the current?",
+      "Why are transformers useful in medical equipment?",
+      "Describe the UK mains supply from power station to socket.",
+      "Why is the mains frequency particularly dangerous?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "A transformer has **two coils on an iron core with no direct electrical connection** between them.",
+        "An alternating current in the primary creates a changing magnetic field that **induces a current in the secondary**, as in a dynamo."
+      ]},
+      {"h": "2. Calculation", "points": [
+        "**Vs/Vp = Ns/Np**, so Vs = 230 × 1/10 = **23 V**.",
+        "Because **NpIp = NsIs**, stepping the voltage down by 10 steps the **current up by 10**."
+      ]},
+      {"h": "3. Medical use", "points": [
+        "A transformer **blocks DC**.",
+        "Because the coils are not directly connected, it **isolates patient circuits** from the mains."
+      ]},
+      {"h": "4. Mains supply", "points": [
+        "Power is transmitted at **>11 kV on tall pylons**.",
+        "At the substation the **neutral is bonded to earth at the star point**.",
+        "**Live, neutral and a separate earth** run to the socket.",
+        "UK mains is **230 V RMS, which is 325 V peak**."
+      ]},
+      {"h": "5. Frequency", "points": [
+        "UK mains is **50 Hz** (60 Hz in the USA).",
+        "This lies in the **most dangerous frequency range for humans**."
+      ]}
+    ],
+    "followup": "Two 10 Ω resistors are connected in parallel. What is the total resistance?"
+  }
+]

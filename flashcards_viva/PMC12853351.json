@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You want to know whether intravenous lidocaine reduces chronic postsurgical pain, so you decide to conduct a systematic review and meta-analysis.'",
+    "questions": [
+      "What is the difference between a systematic review and a meta-analysis, and why do them?",
+      "How would you conduct the review?",
+      "How would you assess the risk of bias in included trials?",
+      "How would you summarise the certainty of the evidence?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "A **systematic review** uses **explicit methods to find and appraise all the evidence**; a **meta-analysis** statistically pools the results.",
+        "Pooling **increases power** and allows subgroups to be explored.",
+        "They traditionally sit at the **top of the evidence hierarchy**, but bias and error make **high-certainty evidence rare**."
+      ]},
+      {"h": "2. Conducting the review", "points": [
+        "Frame a **PICOS** question.",
+        "**Register the protocol** (PROSPERO or OSF).",
+        "Run a **comprehensive search including grey literature**.",
+        "Use **two reviewers** for study selection and data extraction."
+      ]},
+      {"h": "3. Risk of bias (RoB 2)", "points": [
+        "Use the **Cochrane Risk of Bias 2 tool**.",
+        "Domains: **randomisation and concealment**, deviations from intended intervention (blinding), **missing outcome data**, outcome measurement and **selective reporting**.",
+        "A 'high' rating in **any domain makes the whole study high risk**."
+      ]},
+      {"h": "4. GRADE", "points": [
+        "GRADE summarises certainty, downgrading for **risk of bias, inconsistency, indirectness, imprecision and publication bias**.",
+        "For this very question, the evidence for **IV lidocaine for chronic postsurgical pain is low certainty**."
+      ]}
+    ],
+    "followup": "What is a network meta-analysis, and what assumption does it depend on?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a forest plot pooling 12 RCTs of an antiemetic, with an I² of 65%, and a funnel plot that looks asymmetrical.",
+    "questions": [
+      "How are study results pooled, and how is each study weighted?",
+      "What effect measures would you use for binary and continuous outcomes?",
+      "Compare fixed-effect and random-effects models. How would you choose?",
+      "How do you assess and explore heterogeneity?",
+      "What does the funnel plot suggest?"
+    ],
+    "answer": [
+      {"h": "1. Pooling", "points": [
+        "**Inverse variance weighting**: w = 1/SE², so **larger, more precise studies weigh more**.",
+        "The pooled estimate has a **smaller SE** than the individual studies.",
+        "Results are displayed on a **forest plot**."
+      ]},
+      {"h": "2. Effect measures", "points": [
+        "Binary outcomes: **odds ratio, relative risk or risk difference**.",
+        "Continuous outcomes: **mean difference**, or **standardised mean difference** when studies use different scales."
+      ]},
+      {"h": "3. Fixed vs random effects", "points": [
+        "**Fixed effect** assumes **one common true effect**.",
+        "**Random effects** assumes a **distribution of true effects**, adding the between-study variance **τ²**.",
+        "Choose **by assumptions, not by the heterogeneity statistic**."
+      ]},
+      {"h": "4. Heterogeneity", "points": [
+        "**Clinical heterogeneity**: differences in patients, interventions and conduct.",
+        "**Statistical**: τ² and **I²**, the percentage of variability due to between-study differences – here 65%.",
+        "Look at **prediction intervals, not just I²**.",
+        "Explore with **subgroup analysis and meta-regression** (bubble plot)."
+      ]},
+      {"h": "5. Publication bias", "points": [
+        "**Positive studies are published more often and faster**.",
+        "**Funnel plot asymmetry** suggests publication bias.",
+        "**Egger's test** assesses asymmetry formally."
+      ]}
+    ],
+    "followup": "What does trial sequential analysis add to a conventional meta-analysis?"
+  }
+]

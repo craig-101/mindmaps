@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw a nephron. 'Talk me through how the kidney handles sodium and water, and then show me where each class of diuretic acts.'",
+    "questions": [
+      "What is the normal GFR and what forms the filtration barrier?",
+      "What happens to sodium, water and bicarbonate in the proximal tubule?",
+      "How do the loop of Henle and distal nephron handle sodium, potassium and water?",
+      "Where do loop diuretics, thiazides and potassium-sparing diuretics act?"
+    ],
+    "answer": [
+      {"h": "1. Filtration", "points": [
+        "GFR is about **180 l/day (125 ml/min)**; the nephron runs from Bowman's capsule through the PCT, loop, DCT and collecting duct.",
+        "The filter has three layers – endothelium, basement membrane and podocytes – but the **basement membrane is the main filter**.",
+        "The cut-off is about **70 kDa**; albumin (69 kDa) is just below this but is **repelled by the negative charge** of the barrier.",
+        "The filtrate is therefore near protein-free."
+      ]},
+      {"h": "2. Proximal tubule", "points": [
+        "The **Na⁺K⁺ATPase** drives most tubular transport.",
+        "60–70% of filtered water is reabsorbed here (overall, 99% of filtered Na⁺ is reabsorbed).",
+        "Glucose is reabsorbed but **spills into the urine above ~10 mmol/l**.",
+        "HCO₃⁻ reabsorption depends on **carbonic anhydrase** in the brush border and cell: H⁺ is secreted in exchange for Na⁺, and HCO₃⁻ crosses as CO₂.",
+        "An **organic acid pump** here secretes diuretics into the lumen, which matters because diuretics (except osmotic) must reach the lumen to act."
+      ]},
+      {"h": "3. Loop and distal nephron", "points": [
+        "The loop is a **countercurrent multiplier**; juxtamedullary nephrons (~15%) concentrate the urine.",
+        "The thick ascending limb reabsorbs Na⁺ via **Na⁺K⁺2Cl⁻** but is impermeable to water, so it delivers **hypotonic fluid to the DCT**.",
+        "In the DCT NaCl is reabsorbed and K⁺ secreted; **K⁺ loss rises with flow and Na⁺ delivery**.",
+        "Collecting duct water permeability is set by **ADH**; aldosterone reabsorbs Na⁺ and secretes K⁺/H⁺."
+      ]},
+      {"h": "4. Sites of action", "points": [
+        "**Loop diuretics** block Na⁺K⁺2Cl⁻ from the lumen and are the most powerful, excreting >30% of filtered Na⁺.",
+        "**Thiazides** block NaCl co-transport in the DCT.",
+        "**Amiloride and triamterene** block DCT Na⁺ channels independent of aldosterone; **spironolactone** is an aldosterone receptor antagonist and takes days to work.",
+        "Acetazolamide inhibits carbonic anhydrase (weak diuretic, HCO₃⁻ and Na⁺ lost); mannitol is filtered and not reabsorbed, so it acts osmotically."
+      ]}
+    ],
+    "followup": "Why does a loop diuretic increase potassium loss even though it acts upstream of the DCT?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman with resistant heart failure is on high-dose furosemide. Metolazone was added a week ago. She is now confused and her bloods show Na⁺ 121 mmol/l and K⁺ 2.8 mmol/l. She is listed for a hip hemiarthroplasty.",
+    "questions": [
+      "Explain why her electrolytes are so deranged.",
+      "What are the side-effects of loop diuretics and thiazides?",
+      "How could hypokalaemia be limited when diuresis is still needed?",
+      "Is there a role for 'renal dose' dopamine in such patients?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "**Metolazone plus a loop diuretic** is used in resistant heart failure because thiazide-type drugs act **synergistically with loops**.",
+        "Thiazides can cause **severe hyponatraemia and hypokalaemia**.",
+        "Loops cause low K⁺, Na⁺ and Mg²⁺ with alkalosis.",
+        "Both increase Na⁺ delivery and flow to the distal nephron, and **K⁺ loss rises with flow and Na⁺ delivery**."
+      ]},
+      {"h": "2. Side-effects", "points": [
+        "Loop diuretics: hypokalaemia, hyponatraemia, hypomagnesaemia, **metabolic alkalosis** and **ototoxicity**.",
+        "Loops also **venodilate**, which is why breathlessness can ease before the diuresis begins.",
+        "Thiazides: severe hyponatraemia and hypokalaemia, **gout and hyperglycaemia**.",
+        "Paradoxically, thiazides produce **less urine in nephrogenic diabetes insipidus**."
+      ]},
+      {"h": "3. Limiting K⁺ loss", "points": [
+        "**Combine a loop with a K⁺-sparing diuretic** to limit hypokalaemia.",
+        "Amiloride or triamterene block DCT Na⁺ channels and act independently of aldosterone.",
+        "Spironolactone antagonises the aldosterone receptor but **takes days** to work.",
+        "The risk of K⁺-sparing drugs is **hyperkalaemia**."
+      ]},
+      {"h": "4. Dopamine", "points": [
+        "Dopamine acting at DA1 receptors causes natriuresis via the Na⁺K⁺ATPase.",
+        "However, there is **no RCT evidence that dopamine protects the kidney**.",
+        "It can cause **arrhythmias** and may worsen ischaemia, so it is not justified for renal protection."
+      ]}
+    ],
+    "followup": "Why do diuretics other than mannitol depend on renal tubular secretion to work?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old man was trapped under rubble for 14 hours. On ICU he has dark urine, a rising creatinine and a markedly raised CK. A colleague suggests giving mannitol to 'flush the kidneys'.",
+    "questions": [
+      "How does mannitol work as a diuretic?",
+      "What dose would you use and how long does it act?",
+      "Why might mannitol fail in this patient?",
+      "What are its main risks?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Mannitol is **filtered but not reabsorbed**, so it stays in the tubule and holds water osmotically.",
+        "As a result **more water than Na⁺ is lost** – osmotic diuretics increase water excretion more than sodium excretion.",
+        "Unlike other diuretics, it does not need to be secreted into the lumen by the organic acid pump."
+      ]},
+      {"h": "2. Dose", "points": [
+        "**0.5–1 g/kg over 30 min**.",
+        "Its effect lasts about **6 h**."
+      ]},
+      {"h": "3. Why it may fail", "points": [
+        "Mannitol needs filtrate to flow through patent tubules.",
+        "It **fails if the tubules are blocked**, for example in **late rhabdomyolysis** as here after 14 hours of crush."
+      ]},
+      {"h": "4. Risks", "points": [
+        "**Fluid overload and pulmonary oedema**, particularly if the diuresis does not occur and the osmotic load stays in the circulation.",
+        "This is why mannitol is unsuitable once tubules are blocked: without a diuresis the patient is left with the fluid load."
+      ]}
+    ],
+    "followup": "Which diuretic would you use for altitude sickness, and what acid–base disturbance does it cause?"
+  }
+]

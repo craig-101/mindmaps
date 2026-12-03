@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "At 03:00, after being awake for 20 hours, you induce anaesthesia for an emergency laparotomy. The non-invasive BP then reads 'unrecordable' twice. Your first thought is that the cuff is faulty, and you notice the surgeon leaning on the arm. When an arterial line is finally sited, the BP is 68/50 mmHg.",
+    "questions": [
+      "What cognitive biases might have been operating here?",
+      "Explain dual process theory.",
+      "Why might fatigue have contributed?",
+      "What is the key lesson for monitor readings?"
+    ],
+    "answer": [
+      {"h": "1. Biases", "points": [
+        "**Confirmation bias**: blaming the cuff and the surgeon, seeking supporting information for a benign explanation.",
+        "**Anchoring**: over-weighting the early information.",
+        "**Premature closure**: stopping the search too early.",
+        "Other common biases include **availability**, framing, commission versus omission, **overconfidence** and sunk costs; over 100 have been described in healthcare."
+      ]},
+      {"h": "2. Dual process theory", "points": [
+        "**System-1** is fast, automatic, pattern-recognising and emotive; **system-2** is slow, effortful and rational.",
+        "**Both run in parallel** in most tasks and both usually work well — **both can be biased**.",
+        "**Implicit bias** lies in system-1 (unconscious); **explicit bias** in system-2 (beliefs, attitudes).",
+        "System-2 is **not inherently less error-prone**: the same mechanisms underlie biased and unbiased thought."
+      ]},
+      {"h": "3. Fatigue", "points": [
+        "**Fatigue and workload drive error**.",
+        "Shifts over 24 h are associated with **5.6× more serious diagnostic errors**.",
+        "Being **awake for 17 h is comparable to being over the drink-drive limit** — he has been awake 20 h.",
+        "Fatigue should be **managed actively**, and you should recognise when it is degrading your judgement."
+      ]},
+      {"h": "4. Lesson", "points": [
+        "When a monitor reading is 'wrong', **assume the patient is the problem first**.",
+        "**Consider the dangerous explanation first**.",
+        "Diagnostic error is common (10–15%) and time pressure and uncertainty in anaesthesia and ICU make it more likely."
+      ]}
+    ],
+    "followup": "In the case of a trauma patient labelled as having a 'panic attack', which bias led to the missed deterioration?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"Your department wants to reduce diagnostic error and asks you to design an intervention. Some suggest teaching trainees about cognitive biases. Let's discuss the strategies available.\"",
+    "questions": [
+      "What is the evidence for self-checking strategies such as bias training and slowing down?",
+      "Why might self-checking fail?",
+      "What external strategies are more promising?",
+      "How would you address the working environment?"
+    ],
+    "answer": [
+      {"h": "1. Self-checking", "points": [
+        "**Bias training increases knowledge** but has **no proven reduction in error**.",
+        "Only **42.5% of debiasing studies** were supportive.",
+        "**Slowing down** makes decisions slower but **not more accurate**.",
+        "'Consider the opposite' and mindfulness have **weak evidence**."
+      ]},
+      {"h": "2. Why it fails", "points": [
+        "It asks **an imperfect system to check itself**.",
+        "It **adds load to limited system-2 capacity**.",
+        "Studies are mostly in **students and laboratory settings**.",
+        "**Experts benefit more**: reflection gave 52% versus 43% correct answers."
+      ]},
+      {"h": "3. External strategies", "points": [
+        "**Second opinion and team decision-making**: ask a colleague 'what else could this be?'.",
+        "**Checklists**: the surgical checklist reduced complications by 36%; use emergency checklists and cognitive aids in crises.",
+        "**Clinical decision support systems** and augmented cognition.",
+        "**Test these in simulation** before implementation."
+      ]},
+      {"h": "4. Environment", "points": [
+        "Fatigue and workload drive error, so **rota design and fatigue management** matter.",
+        "Shifts **>24 h** carry 5.6× serious diagnostic errors.",
+        "Human error is a major cause of preventable harm, so system-level changes are more reliable than relying on individual vigilance."
+      ]}
+    ],
+    "followup": "Why might experienced clinicians benefit more from reflection than students?"
+  }
+]

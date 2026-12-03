@@ -1,0 +1,108 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old man with metastatic lung cancer, now bed-bound and deteriorating over days, is admitted with pneumonia. He is drowsy but able to talk. The medical team ask you, as the ICU registrar, whether he should be for CPR.",
+    "questions": [
+      "What are the two first questions in any CPR decision?",
+      "Distinguish physiological futility from a benefit-versus-burden judgement. Who decides each?",
+      "How would you assess his competence?",
+      "How would you communicate a DNAR decision?"
+    ],
+    "answer": [
+      {"h": "1. First questions", "points": [
+        "**Will CPR give medical benefit?** and **Is the patient competent?**",
+        "If CPR is futile because the patient is dying, the key clinical skill is **diagnosing dying**.",
+        "There is **no duty to give futile treatment**."
+      ]},
+      {"h": "2. Futility vs quality of life", "points": [
+        "**Physiological futility** – CPR will not work – is a medical judgement, so **the doctor decides**.",
+        "Where CPR might work but the question is **benefit versus burden**, the patient must be involved.",
+        "**Quality of life judgements belong to the patient**, not the doctor.",
+        "Prolonging suffering is itself a harm."
+      ]},
+      {"h": "3. Competence", "points": [
+        "Competence is **presumed in adults over 16**.",
+        "He must be able to **understand, weigh, retain and communicate** the information, free from coercion.",
+        "Competence is **decision-specific and may fluctuate**, so drowsiness from sepsis may mean reassessing later."
+      ]},
+      {"h": "4. Communication", "points": [
+        "Explain DNAR **within the overall goals of care**, not as withdrawal of care.",
+        "**Do not offer futile CPR as an option.**",
+        "Explore fear and denial.",
+        "If the decision is not discussed with him, **document the reasons**."
+      ]}
+    ],
+    "followup": "Is there an ethical difference between withholding and withdrawing treatment?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman with a DNAR order for advanced heart failure needs a dynamic hip screw for a fractured neck of femur. She has capacity. Her daughter tells you that 'everything must be done' and that she will decide for her mother.",
+    "questions": [
+      "How would you approach the DNAR order before theatre?",
+      "What legal role does the daughter have?",
+      "What if the patient lacked capacity – how would you decide?",
+      "How do advance statements fit in?"
+    ],
+    "answer": [
+      {"h": "1. Peri-operative DNAR", "points": [
+        "**Clarify peri-operative DNAR status before theatre**, not during an emergency.",
+        "Clarify the **scope of any advance directive** pre-operatively and **agree the response to an intra-operative arrest**.",
+        "The anaesthetist **may decline to proceed** if the risk is too high.",
+        "**Document the discussions fully.**"
+      ]},
+      {"h": "2. Relatives", "points": [
+        "In the 2002 review, relatives had **no legal proxy power in England and Wales**; Scotland introduced a welfare proxy from 2002.",
+        "Relatives should be asked about the patient's wishes and values, **not asked to decide**.",
+        "Avoid placing the burden of the decision on them.",
+        "The update notes the **Mental Capacity Act 2005 now allows Lasting Powers of Attorney**."
+      ]},
+      {"h": "3. Best interests", "points": [
+        "For incompetent patients, decide in their **best interests**: benefit versus harm plus their known wishes.",
+        "Ask family and the team about the patient's values.",
+        "**Defer decisions if competence may return.**",
+        "The responsible doctor holds the final decision, though team views are valuable."
+      ]},
+      {"h": "4. Advance statements", "points": [
+        "**Advance refusals are legally binding if valid**: made when competent, clear and relevant to the situation.",
+        "**Requests for treatment are not binding.**",
+        "**Contemporaneous wishes override** advance statements – as she has capacity, her current view governs."
+      ]}
+    ],
+    "followup": "A competent patient refuses CPR for reasons you think are irrational. What do you do?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man collapses in the emergency department. Nobody knows his wishes or history. Later that week, the family of another patient disagree with the consultant's DNAR decision and no consensus can be reached.",
+    "questions": [
+      "What is your default in an emergency when wishes are unknown?",
+      "Which human rights are relevant?",
+      "What should happen when there is disagreement about a DNAR decision?",
+      "How has the law and guidance moved on since this 2002 review?"
+    ],
+    "answer": [
+      {"h": "1. Emergency default", "points": [
+        "When wishes are unknown, **presume in favour of CPR**.",
+        "The exception is the **terminally ill**.",
+        "Seek any advance directive if it is known to exist."
+      ]},
+      {"h": "2. Human Rights Act", "points": [
+        "The **right to life**.",
+        "The right **not to be subjected to degrading treatment**.",
+        "Both must be weighed: futile, undignified CPR can itself be degrading."
+      ]},
+      {"h": "3. Disagreement", "points": [
+        "2001 guidance: **seek a second opinion**.",
+        "**If no consensus is reached, CPR is normally provided.**",
+        "A patient may decline to discuss DNAR but should still be given basic information.",
+        "The team performs the resuscitation, so its views are valuable, but the responsible doctor holds the final decision."
+      ]},
+      {"h": "4. Update", "points": [
+        "The **Mental Capacity Act 2005** now allows Lasting Powers of Attorney.",
+        "The **Tracey (2014)** judgment requires discussion with the patient.",
+        "**ReSPECT** is now used to record recommendations.",
+        "Guidelines aid, rather than overrule, good practice."
+      ]}
+    ],
+    "followup": "What makes consent 'a process, not an event'?"
+  }
+]

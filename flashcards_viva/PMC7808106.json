@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 88-year-old woman with moderate dementia has a displaced intracapsular hip fracture after a fall. She takes apixaban for atrial fibrillation; her last dose was 30 h ago and her creatinine clearance is 45 ml/min. Hb 104 g/l. The registrar asks whether surgery can wait until the weekend list in 3 days.",
+    "questions": [
+      "Why should she have surgery, and how quickly?",
+      "Can she have a spinal anaesthetic?",
+      "GA or spinal: which is better, and how would you do a spinal?",
+      "How will you reduce her risk of postoperative delirium and treat her pain?"
+    ],
+    "answer": [
+      {"h": "1. Why and when", "points": [
+        "Without surgery, in-hospital mortality is **48.6%**, against **6.6% with surgery** (24.8% even in ASA 5); **repair is good analgesia**.",
+        "Proceed unless death is expected within about **48 h**.",
+        "The England Best Practice Tariff standard is surgery **within 36 h**; surgery after **24 h** carries a **9.4% relative increase in 30-day mortality**.",
+        "**Delay of more than a day doubles delirium risk**; HIP ATTACK showed faster surgery gave less delirium. A 3-day wait is not acceptable, and any delay needs a **time-bound MDT plan**."
+      ]},
+      {"h": "2. Anticoagulant", "points": [
+        "With a DOAC, spinal is acceptable after **2 half-lives** if **CrCl >30 ml/min**.",
+        "For **Xa inhibitors** like apixaban this is about **24 h**; at 30 h with CrCl 45 ml/min, a spinal is reasonable.",
+        "For comparison: a single antiplatelet, including clopidogrel, allows spinal; warfarin needs **INR ≤1.5** with early vitamin K; dabigatran needs a **thrombin time** check."
+      ]},
+      {"h": "3. GA vs spinal", "points": [
+        "In ASAP, **GA 51% and spinal 44%**; **neither is superior**, and **how you give it matters most**.",
+        "Regional gives **less VTE** when no prophylaxis is used.",
+        "Spinal: **bupivacaine ≤10 mg** (towards 7.5 mg), or a **mini-dose of bupivacaine 4 mg + fentanyl 20 µg**.",
+        "**Avoid intrathecal diamorphine**, and use **minimal sedation** (TCI propofol if needed).",
+        "Lower lowest MAP raises 5- and 30-day mortality, with risk rising when **MAP <80 mmHg for >10 min**; have a low threshold for an arterial line."
+      ]},
+      {"h": "4. Delirium and analgesia", "points": [
+        "Delirium affects **a quarter** of patients; 30% have severe cognitive impairment, so screen with **AMTS and 4AT** with geriatrician review.",
+        "Give a **fascia iliaca block before positioning**; it can be **repeated after 6 h**.",
+        "Block the **lateral femoral cutaneous nerve** for the incision.",
+        "**Avoid long-acting opioids and anticholinergics**."
+      ]}
+    ],
+    "followup": "Her Hb falls to 85 g/l after surgery. What transfusion threshold would you use and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 81-year-old man with ischaemic heart disease, on furosemide, is having a cemented hemiarthroplasty for a hip fracture under general anaesthesia. A previously unknown systolic murmur was noted on admission. The surgeon is about to insert the cement.",
+    "questions": [
+      "Should the murmur have delayed surgery?",
+      "What is his risk of bone cement implantation syndrome and how will you manage cementing?",
+      "Describe your general anaesthetic technique.",
+      "What Hb target would you use, and what matters most for his recovery?"
+    ],
+    "answer": [
+      {"h": "1. Murmur", "points": [
+        "An unknown murmur **should not delay surgery for an echo**.",
+        "Delay increases mortality and delirium.",
+        "Use a careful, low-dose technique with a **low threshold for an arterial line**."
+      ]},
+      {"h": "2. BCIS", "points": [
+        "Risk factors: **male, old age, diuretics and cardiopulmonary disease**; he has all of them.",
+        "The **surgeon should announce cementing** so the team is ready.",
+        "Keep **systolic BP within 20% of baseline**, with **vasopressors ready**.",
+        "In high-risk patients, consider an **uncemented** prosthesis; use an **arterial line** for cemented cases."
+      ]},
+      {"h": "3. GA technique", "points": [
+        "Titrate with **depth-of-anaesthesia monitoring** and use **age-adjusted MAC**.",
+        "**Spontaneous ventilation** where possible.",
+        "**Low threshold to intubate**; use a **second-generation SGA** otherwise.",
+        "Use the **lowest practical anaesthetic dose** to avoid hypotension."
+      ]},
+      {"h": "4. Hb and recovery", "points": [
+        "Target **Hb 9 g/dl**, or **10 g/dl if IHD or symptomatic**, so 10 g/dl for him.",
+        "**Structured rehabilitation matters more than critical care**.",
+        "Falls, bone health and nutrition assessments are part of the standards.",
+        "For consent, **involve the family** and discuss **material risks**."
+      ]}
+    ],
+    "followup": "How has 30-day mortality after hip fracture changed, and what is the scale of the problem in the UK and Ireland?"
+  }
+]

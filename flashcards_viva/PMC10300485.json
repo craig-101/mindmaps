@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man is undergoing a posterior fossa craniotomy in the sitting position. Midway through, the end-tidal CO₂ falls suddenly from 4.8 to 3.2 kPa, SpO₂ drops to 91% and BP falls to 80/45 mmHg.",
+    "questions": [
+      "What is the likely diagnosis and how is it detected?",
+      "How would you manage it?",
+      "If he arrested, how does cardiac arrest management differ in neurosurgery?",
+      "How would you prepare the team for this in advance?"
+    ],
+    "answer": [
+      {"h": "1. Venous air embolism", "points": [
+        "VAE is a risk in the **sitting position, posterior fossa and spinal surgery**.",
+        "The cardinal sign is a **sudden fall in ETCO₂**; set the **alarm to trigger at a 0.25 kPa drop**.",
+        "**TOE is the most sensitive monitor**; precordial Doppler gives a **'mill wheel'** murmur.",
+        "VAE is rarer than bradyarrhythmias but important to recognise."
+      ]},
+      {"h": "2. Management", "points": [
+        "Stop entrainment: **flood the field, apply bone wax and put the head down**.",
+        "Give **FiO₂ 1.0, stop N₂O** and **aspirate the CVC**.",
+        "Support with **fluids and adrenaline**.",
+        "Start **early CPR if peri-arrest**."
+      ]},
+      {"h": "3. Cardiac arrest in neurosurgery", "points": [
+        "**Confirm tube position and give FiO₂ 1.0.**",
+        "**CPR can be given prone if effective; otherwise turn supine.** Release the head clamp from the table and don't touch it during defibrillation.",
+        "Protect the wound and secure any femoral sheath.",
+        "Give **adrenaline in 50–100 µg increments up to 1 mg total**; small boluses avoid rebound hypertension."
+      ]},
+      {"h": "4. Preparation", "points": [
+        "**Flag high-VAE-risk cases at the team brief.**",
+        "**Pre-assign repositioning roles and simulate** urgent repositioning.",
+        "Use the **Cardiac Arrest in Neurosurgery algorithm** and **SNACC cognitive aids** in real time.",
+        "**Debrief and support staff afterwards.**"
+      ]}
+    ],
+    "followup": "How would you recognise and manage a seizure during a craniotomy in a patient under neuromuscular block?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman is having endovascular coiling of a ruptured anterior communicating artery aneurysm under general anaesthesia. She is heparinised. Suddenly her BP rises from 120/70 to 190/100 mmHg and HR falls to 45 beats/min.",
+    "questions": [
+      "What has happened and how will you manage it?",
+      "How would management differ for an occlusive complication?",
+      "If she develops raised ICP, what are your targets and treatments?",
+      "During an open clipping, what techniques help the surgeon control an intraoperative rupture?"
+    ],
+    "answer": [
+      {"h": "1. Aneurysm rupture", "points": [
+        "Neuroradiology complications are either **occlusive or haemorrhagic**.",
+        "**Sudden hypertension ± bradycardia signals an ICP spike** from rupture.",
+        "**Lower BP to baseline and deepen anaesthesia.**",
+        "Reverse heparin with **protamine 1 mg per 100 units heparin, guided by ACT**; insert an **EVD for hydrocephalus**."
+      ]},
+      {"h": "2. Occlusive complications", "points": [
+        "Causes are **thromboembolism, vasospasm or a misplaced coil/stent**.",
+        "**Raise MAP 30–40% above baseline**.",
+        "**Maintain normocarbia.**",
+        "Give **anticoagulant or antiplatelet drugs as requested** by the radiologist."
+      ]},
+      {"h": "3. Raised ICP", "points": [
+        "TBI targets: **treat ICP >22 mmHg, CPP 60–70 mmHg**.",
+        "**Head up, neutral neck; PaCO₂ 4.5–5.0 kPa**, with 4.0–4.5 kPa as rescue only.",
+        "**Deepen anaesthesia with propofol**; give **3% saline 2–5 ml/kg (if Na⁺ <160) or mannitol 0.25–1 g/kg**.",
+        "**Steroids only for tumour oedema**; consider EVD/CSF drainage."
+      ]},
+      {"h": "4. Open clipping", "points": [
+        "After the dura is opened, rupture is managed with a **MAP of 50–60 mmHg**.",
+        "**Adenosine 0.3–0.4 mg/kg produces flow arrest** to allow clipping.",
+        "**Defibrillator pads must be on** before giving adenosine."
+      ]}
+    ],
+    "followup": "During tumour resection the MEP amplitude falls by 70%. What would you do?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "Following a near miss in which the wrong drug was drawn up from a similar-looking ampoule, your department proposes a teaching session for all anaesthetists 'to improve human factors'. The examiner asks for your view.",
+    "questions": [
+      "What is human factors?",
+      "Is human factors the same as non-technical skills or common sense?",
+      "Using the hierarchy of interventions, how effective is the proposed teaching?",
+      "What framework could you use to analyse the incident?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "Human factors is the **scientific discipline** concerned with interactions between humans and other elements of a system.",
+        "It aims to optimise both **wellbeing and system performance**: make it **'easy to do the right thing and hard to do the wrong thing'**.",
+        "Ergonomics (physical) is broadly equivalent to human factors (cognitive, organisational); it grew from military work after WWII and the CIEHF was chartered in 2014.",
+        "It is **not new to anaesthesia**, but healthcare lags other high-risk industries in embedded HF expertise."
+      ]},
+      {"h": "2. Fallacies", "points": [
+        "**HF is not just non-technical skills**: CRM and ANTS (teamwork, communication, decisions, awareness) are only part; this view ignores systems thinking about people, process and technology.",
+        "**HF is not common sense**: good design goes unnoticed, and it needs **specialist, chartered expertise** and user-centred design methods.",
+        "**HF is not about individuals**: people are one element of the system, so **design the work, not the behaviour**.",
+        "**HF does not eliminate human error**: error is not the same as harm, and **'zero harm' is unmeasurable and demoralising**."
+      ]},
+      {"h": "3. Hierarchy of interventions", "points": [
+        "Most effective are **forcing functions and automation**.",
+        "Next are **simplification and standardisation**, for example changing how look-alike ampoules are stocked.",
+        "Then **rules, policies, checklists and reminders**.",
+        "**Education and training are the least effective**: training is the weakest fix, so redesign the system."
+      ]},
+      {"h": "4. Analysing the incident", "points": [
+        "**SEIPS** puts **people at the centre** of a work system of tasks, tools and technology, environment and organisation, within an external environment.",
+        "These shape **processes**, which lead to **outcomes for patients, staff and the organisation**.",
+        "SEIPS can be used **retrospectively and prospectively**.",
+        "**PSIRF**, which replaces the Serious Incident Framework, moves away from root cause analysis towards SEIPS and systems tools."
+      ]}
+    ],
+    "followup": "What is the difference between Safety-I and Safety-II, and why use both?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner tells you that a new departmental SOP for checking the anaesthetic machine is widely ignored, and that colleagues say they 'do it their own way'. Your clinical director wants a stricter rule.",
+    "questions": [
+      "Describe Shorrock's varieties of work and apply them here.",
+      "Why is healthcare described as a complex adaptive system?",
+      "How does Safety-II thinking change your response?",
+      "How do human factors and quality improvement differ?"
+    ],
+    "answer": [
+      {"h": "1. Varieties of work", "points": [
+        "**Work-as-imagined** is the idealised version held by managers and designers.",
+        "**Work-as-prescribed** is what policies and SOPs say.",
+        "**Work-as-done** is reality, including **workarounds**.",
+        "**Work-as-disclosed** is what people say they do. **Find out why work-as-done differs before writing a new rule**."
+      ]},
+      {"h": "2. Complex adaptive system", "points": [
+        "Healthcare operates at **micro** (individual and task, e.g. intubating), **meso** (the theatre team) and **macro** (whole organisation) levels.",
+        "It is **unpredictable, interdependent and socio-technical**.",
+        "So simple linear fixes often fail to produce the intended effect."
+      ]},
+      {"h": "3. Safety-II", "points": [
+        "**Safety-I** counts failures and uses root cause analysis and barriers.",
+        "**Safety-II** learns from **everyday success**: people's adaptability is the source of **resilience**.",
+        "The workarounds may reveal why the SOP does not fit the real task; **learn from what goes right**, not just incidents.",
+        "**Use both together**."
+      ]},
+      {"h": "4. HF versus QI", "points": [
+        "**QI targets flow and waste**.",
+        "**HF puts humans at the centre** of the design.",
+        "User-centred design means **observing, interviewing and analysing workload**; accident tools include **FRAM, AcciMap and STAMP**.",
+        "**Involve chartered HF specialists**."
+      ]}
+    ],
+    "followup": "Where does a checklist sit in the hierarchy of interventions, and what would be more effective?"
+  }
+]

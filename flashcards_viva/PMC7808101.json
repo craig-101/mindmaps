@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"Many of our surgical patients take ramipril or losartan. Let's start with the physiology. Describe the renin–angiotensin system and how these drugs act on it.\"",
+    "questions": [
+      "What triggers renin release, and how is angiotensin II formed?",
+      "What are the effects of angiotensin II at its receptors?",
+      "How do ACE inhibitors and ARBs differ in mechanism and side-effects?",
+      "What are natriuretic peptides, and how does an ARNI work?"
+    ],
+    "answer": [
+      {"h": "1. Formation of angiotensin II", "points": [
+        "Renin is released in response to **reduced renal blood flow or reduced tubular Na⁺**.",
+        "**Renin converts angiotensinogen to angiotensin I**.",
+        "**ACE, found mainly in the lung**, converts angiotensin I to angiotensin II.",
+        "ACE **also breaks down bradykinin**, which matters for ACE inhibitor side-effects."
+      ]},
+      {"h": "2. Angiotensin II receptors", "points": [
+        "**AT1**: vasoconstriction, increased sympathetic activity and **aldosterone** release.",
+        "AT1 also drives **hypertrophy, fibrosis, inflammation and oxidative stress**, which is why angiotensin II is central to the pathogenesis of hypertension.",
+        "**AT2 is protective**, reducing fibrosis and remodelling.",
+        "AT2 receptors are **sparse, so AT1 effects dominate**."
+      ]},
+      {"h": "3. ACEIs vs ARBs", "points": [
+        "ACEIs (captopril first approved in 1981) **block angiotensin II formation**, so remove both AT1 and AT2 effects.",
+        "Because they **increase bradykinin**, they cause a **dry cough in up to 20%** and angioedema.",
+        "**ARBs block AT1 only** and have **no bradykinin effect**, so a patient with an ACEI cough can be **switched to an ARB**.",
+        "Both cause **hyperkalaemia** via reduced aldosterone, so **check potassium**."
+      ]},
+      {"h": "4. Natriuretic peptides and ARNIs", "points": [
+        "**ANP (atria) and BNP (ventricles)** are released on stretch; they cause natriuresis, vasodilation, reduced sympathetic tone and inhibit the RAS. **NT-proBNP** is used to diagnose heart failure.",
+        "**Neprilysin** breaks down ANP, BNP and bradykinin.",
+        "**Sacubitril/valsartan** combines a neprilysin inhibitor with an ARB; it is well tolerated and **first line in HFrEF (NYHA II–IV)**.",
+        "**Never combine a neprilysin inhibitor with an ACEI**: bradykinin accumulates and causes **severe angioedema**."
+      ]}
+    ],
+    "followup": "Why are ACE inhibitors not used for hypertension in pregnancy?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with hypertension and type 2 diabetes is listed for elective laparoscopic colectomy. He takes ramipril 10 mg daily. A second patient on the list has stable HFrEF and takes sacubitril/valsartan. The pre-assessment nurse asks whether to stop these drugs.",
+    "questions": [
+      "What is the evidence that these drugs improve outcomes in cardiometabolic disease?",
+      "What do the guidelines say about perioperative continuation?",
+      "What does the perioperative evidence show?",
+      "What is your practical approach for these two patients?"
+    ],
+    "answer": [
+      {"h": "1. Outcome evidence", "points": [
+        "**HOPE**: ramipril reduced CV death, MI and stroke; **PROGRESS**: perindopril reduced recurrent stroke by **28%**.",
+        "**CONSENSUS and SOLVD**: enalapril reduced deaths in heart failure; **Val-HeFT**: valsartan reduced morbidity/mortality by **13%**.",
+        "**PARADIGM-HF**: the ARNI reduced CV death or admission by **20%**.",
+        "NICE recommends them **first line if diabetic or under 55** (not Afro-Caribbean); SPRINT showed SBP <120 gave 25% fewer CV events and 27% fewer deaths."
+      ]},
+      {"h": "2. Guidelines disagree", "points": [
+        "**US**: continuing is reasonable; if held, **restart as soon as possible**.",
+        "**Europe**: continue in **stable heart failure with LV dysfunction**, but **consider stopping in hypertension**.",
+        "In stable HFrEF, treatment should be **started at least 1 week preoperatively**."
+      ]},
+      {"h": "3. The evidence", "points": [
+        "There are **few RCTs**; the data are mostly observational.",
+        "A **systematic review of 6022 patients** found **no mortality difference** between continuing and stopping.",
+        "The effect of stopping on **intraoperative hypotension is unclear**.",
+        "**Failure to restart** after surgery is associated with **excess mortality**."
+      ]},
+      {"h": "4. Practical approach", "points": [
+        "**Decide case by case**: for the hypertensive man, withholding is reasonable; for the HFrEF patient, continuing fits European guidance.",
+        "Whatever you decide preoperatively, **make a plan to restart**, using **clear MAP thresholds** to guide when.",
+        "**Check potassium** in both.",
+        "Trials such as **SPACE and STOP-or-NOT** are ongoing."
+      ]}
+    ],
+    "followup": "Why do you think failing to restart these drugs is associated with higher mortality?"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man with hypertension and diabetes had a left hemisphere TIA 5 days ago. Carotid duplex shows a 75% left internal carotid artery stenosis with an echolucent plaque. He is referred for carotid endarterectomy (CEA).",
+    "questions": [
+      "How is carotid stenosis classified, and what does his result mean for timing of surgery?",
+      "What are the roles of duplex and CTA in assessing carotid disease?",
+      "What is the significance of an echolucent plaque?",
+      "What postoperative complications can imaging detect after CEA?"
+    ],
+    "answer": [
+      {"h": "1. Classification and timing", "points": [
+        "Internal carotid disease causes **10–20% of ischaemic strokes**.",
+        "Stenosis **>50% is significant**; 50–69% is moderate and **70–99% severe**, so his 75% is severe.",
+        "He is **symptomatic with 50–99% (NASCET) stenosis**, so CEA should be performed **within 14 days**.",
+        "By contrast, asymptomatic patients have CEA only if stenosis is **>60% with high-risk features**. The degree and symptom status drive timing."
+      ]},
+      {"h": "2. Imaging modalities", "points": [
+        "**Duplex is first line**, with sensitivity 98% and specificity 88%; findings should be **confirmed with a second scan**.",
+        "The **rSNI** estimates the NASCET percentage stenosis.",
+        "**CTA is the gold standard**, imaging from the arch to the intracranial vessels and showing the **height of the bifurcation**, which matters to the surgeon.",
+        "Check eGFR before contrast studies; MRA may suit renal impairment."
+      ]},
+      {"h": "3. Plaque characteristics", "points": [
+        "**Echolucent, lipid-rich plaques are less stable**.",
+        "Unstable plaque leads to **acute events**, whereas stable stenosis causes chronic symptoms.",
+        "Atherosclerosis is a chronic inflammatory disease that **usually affects multiple arterial beds**, so consider coronary and peripheral disease; optimal medical therapy underpins care."
+      ]},
+      {"h": "4. After CEA", "points": [
+        "**Restenosis occurs mostly in the first 3–6 months** and is followed with duplex.",
+        "CTA assesses **thrombosis, embolism** and helps plan for patch infection.",
+        "**Cerebral hyperperfusion syndrome** occurs in ≤2%; a **new headache or seizure with hypertension** suggests it.",
+        "On **transcranial Doppler, an MCA velocity rise of ×1.5** suggests hyperperfusion syndrome."
+      ]}
+    ],
+    "followup": "Why might calcified vessels mislead you on CT or ankle–brachial index assessment?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old male ex-smoker had a 6.0 cm infrarenal abdominal aortic aneurysm repaired by EVAR 2 years ago. He now presents for elective hernia repair and mentions that his surveillance CT showed 'a leak'. His eGFR is 40 ml/min/1.73m².",
+    "questions": [
+      "What are the risk factors for AAA, and when is repair indicated?",
+      "How are AAAs screened and planned for using imaging?",
+      "What is an endoleak, and how are they classified?",
+      "What surveillance is needed after EVAR compared with open repair?"
+    ],
+    "answer": [
+      {"h": "1. Risk and indications", "points": [
+        "Risk factors: **male sex (4:1), age >65, smoking**, hypertension, PAD and family history.",
+        "**Rupture mortality is up to 90%**.",
+        "Repair is indicated at **≥5.5 cm**, so his 6.0 cm aneurysm qualified.",
+        "**EVAR has lower early risk but more reintervention** than open repair."
+      ]},
+      {"h": "2. Screening and planning", "points": [
+        "The **NAAASP screens men at 65 with duplex**.",
+        "Diameter is measured **inner-to-inner**, with up to **4 mm interobserver variation**.",
+        "**3D CTA is the gold standard for planning**: assessing **neck length and angle, landing zones and femoral access**.",
+        "His eGFR of 40 is relevant because **contrast nephrotoxicity** limits CTA."
+      ]},
+      {"h": "3. Endoleaks", "points": [
+        "Endoleak occurs in **up to 25%** after EVAR, with up to 10% needing reintervention.",
+        "**Type I**: at the graft ends (Ia proximal, Ib distal). **Type II**: retrograde branch flow, **the commonest**.",
+        "**Type III**: graft defect or modular junction. **Type IV**: porous graft. **Type V**: endotension.",
+        "**DSA or contrast ultrasound** is used to find the source of the endoleak."
+      ]},
+      {"h": "4. Surveillance", "points": [
+        "After EVAR: **CT at 30 days, then annual surveillance**, and endoleak needs **lifelong surveillance**.",
+        "After open repair, CTA is used for complications: **abdominal compartment syndrome, bowel ischaemia, pseudoaneurysm and aorto-enteric fistula**."
+      ]}
+    ],
+    "followup": "In a patient with renal impairment, which imaging modality might you prefer and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old diabetic smoker presents with calf pain on walking 100 m. His resting ankle–brachial index (ABI) is 0.7 on the right. The vascular team ask for your input on imaging before possible revascularisation.",
+    "questions": [
+      "How do you interpret ABI, and what are its pitfalls?",
+      "What imaging sequence does NICE recommend, and how is duplex interpreted?",
+      "How does TASC II guide the choice of revascularisation?",
+      "How is the patient followed up after revascularisation?"
+    ],
+    "answer": [
+      {"h": "1. ABI", "points": [
+        "Distinguish **claudication**, as here, from **chronic limb-threatening ischaemia (CLTI)**; in CLTI the **WIfI score** guides revascularisation.",
+        "**ABI <0.8 suggests disease**, so 0.7 is consistent with lower extremity arterial disease.",
+        "A **post-exercise ABI <0.85 is significant**.",
+        "**ABI >1.3 indicates calcified vessels**, which give falsely high readings, a particular pitfall in diabetics."
+      ]},
+      {"h": "2. Imaging", "points": [
+        "NICE sequence: **duplex → MRA → CTA**.",
+        "On duplex, a **peak systolic velocity ratio (PSVR) >2.0 indicates >50% stenosis**.",
+        "CTA is limited by **contrast nephrotoxicity and calcification**, which can exaggerate stenosis.",
+        "**DSA** is used for the tibial vessels."
+      ]},
+      {"h": "3. TASC II", "points": [
+        "**TASC A/B lesions: endovascular** treatment.",
+        "**TASC C: either** endovascular or surgical.",
+        "**TASC D: surgical**.",
+        "Imaging combined with patient and procedural risk supports **shared decision-making**."
+      ]},
+      {"h": "4. Follow-up", "points": [
+        "**Restenosis or thrombosis develops over weeks**.",
+        "**Duplex with PSVR is first line**.",
+        "**Acute limb ischaemia needs urgent CTA or MRA**.",
+        "CTA is used where **metal stents or grafts** are present."
+      ]}
+    ],
+    "followup": "Why is it important to look for coronary and carotid disease in this patient?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about the control of ventilation and carbon dioxide. Draw me a CO₂ response curve and tell me what affects it.'",
+    "questions": [
+      "What are the normal values and how is CO₂ carried in blood?",
+      "Which chemoreceptors respond to CO₂ and what does the response look like?",
+      "What shifts or alters the slope of the curve?",
+      "Why might a hypocapnic patient under GA fail to breathe?"
+    ],
+    "answer": [
+      {"h": "1. CO₂ basics", "points": [
+        "Normal **pH 7.35–7.45, [H⁺] 40 nmol/L, PaCO₂ 4.1–6.1 kPa**, which is **not affected by age**.",
+        "CO₂ is carried as **HCO₃⁻, dissolved and carbamino** compounds.",
+        "**Carbamino carriage is about ⅓ of transport**, which underlies the **Haldane effect**."
+      ]},
+      {"h": "2. Chemoreceptors", "points": [
+        "**Central (medullary) chemoreceptors provide 80% of the CO₂ response**: CO₂ crosses the BBB and generates H⁺ in the ECF.",
+        "**Peripheral (carotid) chemoreceptors are fast** and show an **interaction between hypoxia and CO₂**.",
+        "The response is **linear with a slope of about 15 L/min/kPa**."
+      ]},
+      {"h": "3. Modifiers", "points": [
+        "Sensitivity is **reduced by opioids, volatiles, sedatives and obesity**.",
+        "**Volatiles shift the curve right and flatten it** (but not at 0.2 MAC).",
+        "**Pregnancy (progesterone) increases sensitivity**; **chronic hypercapnia (submarines, COPD) reduces it**.",
+        "**Doxapram increases the slope**, but side effects limit its use; the response also varies with circadian rhythm."
+      ]},
+      {"h": "4. Apnoeic threshold", "points": [
+        "Below the **apnoeic threshold**, ventilation stops.",
+        "**When awake, the cortex overrides** this and drives breathing, but **not under GA**.",
+        "So **hypocapnic patients under GA stay apnoeic** with no cortical drive.",
+        "After weaning from prolonged hypocapnia, **expect hyperventilation for hours**."
+      ]}
+    ],
+    "followup": "How does cerebral blood flow change with PaCO₂, and where is it controlled?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman with ARDS is ventilated on ICU with lung-protective ventilation, tidal volume 6 ml/kg. Her PaCO₂ is 9.5 kPa, pH 7.21. The registrar asks whether to give bicarbonate or increase tidal volume.",
+    "questions": [
+      "What are the causes of a respiratory acidosis?",
+      "How does dead space contribute here?",
+      "What are the physiological effects of hypercapnia?",
+      "What is permissive hypercapnia and how can you limit CO₂ if needed?"
+    ],
+    "answer": [
+      {"h": "1. Causes of respiratory acidosis", "points": [
+        "**Raised inspired CO₂** from rebreathing or equipment fault.",
+        "**Raised CO₂ production**: sepsis, laparoscopy, MH, thyrotoxicosis; so check production as well as ventilation.",
+        "**Alveolar hypoventilation** anywhere along centre → nerve → muscle → chest wall → airway.",
+        "**Increased dead space**: low Vt, low cardiac output, PE, emphysema; renal compensation takes hours to days."
+      ]},
+      {"h": "2. Dead space", "points": [
+        "Normal dead space is about **150 ml (⅓ of Vt)**; anatomical dead space is 3.3 ml/kg in infants falling to 2 ml/kg in adults.",
+        "**Alveolar dead space arises from high V̇/Q̇ regions.**",
+        "With **small tidal volumes, dead space becomes a larger fraction** of each breath, raising PaCO₂.",
+        "Apparatus dead space matters particularly in small children."
+      ]},
+      {"h": "3. Effects of hypercapnia", "points": [
+        "**Sympathetic activation opposes direct depression**; at 7 kPa CO rises with a small rise in BP and flushing.",
+        "**PVR rises by about ⅓, causing RV strain and acute cor pulmonale**, so watch the right ventricle.",
+        "**Narcosis** occurs, with unconsciousness above about 12 kPa; the **O₂ curve shifts right (Bohr effect)**.",
+        "At a cellular level CO₂ is **anti-inflammatory (↓NF-κB, IL-6, TNF)** but **impairs phagocytosis, bacterial killing, alveolar fluid clearance and epithelial repair**."
+      ]},
+      {"h": "4. Permissive hypercapnia", "points": [
+        "**PaCO₂ >6.1 kPa is accepted as part of LPV**, which **reduces ARDS mortality**; increasing tidal volume would abandon this.",
+        "Large cohorts link hypercapnia to increased mortality, so the **benefit is only as part of LPV** and **severe hypercapnia should be avoided**.",
+        "Limit CO₂ with **recruitment, PEEP and driving pressure, increased rate and prone positioning**.",
+        "**Bicarbonate has no proven benefit** and can cause a **paradoxical acidosis**; **ECCO₂R showed no 90-day mortality benefit**."
+      ]}
+    ],
+    "followup": "What is the commonest cause of respiratory alkalosis, and how does the body adapt to altitude?"
+  }
+]

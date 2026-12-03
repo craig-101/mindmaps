@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman with severe aortic stenosis is listed for a total hip replacement. She is breathless on minimal exertion and the cardiologists have declined valve intervention. You are considering continuous spinal anaesthesia (CSA).",
+    "questions": [
+      "What is continuous spinal anaesthesia and why might it suit this patient?",
+      "What equipment is available and what technical problems might you meet?",
+      "How would you place the catheter and dose it safely?",
+      "What are your options for postoperative analgesia through the catheter?"
+    ],
+    "answer": [
+      {"h": "1. What and why", "points": [
+        "CSA uses an **indwelling intrathecal catheter** through which local anaesthetic is given in incremental doses.",
+        "Because each dose is small you can **titrate to the minimal effective dose** rather than committing to one large single shot.",
+        "The **gradual onset gives cardiovascular stability**, which is why **severe aortic stenosis** is a listed indication, along with vascular and high-risk surgery, respiratory disease and obstetric cardiac disease or pre-eclampsia.",
+        "The block can also be **prolonged** by further doses if surgery overruns."
+      ]},
+      {"h": "2. Equipment", "points": [
+        "The traditional approach is a **catheter through a needle** via a ~19 G Tuohy needle; the **commonest problem is that the catheter will not thread**.",
+        "The **Spinocath** is a catheter-over-needle design using a 22 G needle, which gives **less CSF leak** and an easy CSF flashback.",
+        "Microcatheters have a **20% technical failure** rate, and the FDA banned catheters finer than 24 G in 1992 after reports of neurological injury."
+      ]},
+      {"h": "3. Placement and dosing", "points": [
+        "**Insert only 3 cm** of catheter and **avoid directing it caudally**, because sacral pooling of drug is linked to cauda equina syndrome.",
+        "Use **plain bupivacaine 0.5% or 0.25%**, which is the safest choice; plain solutions spread by diffusion, whereas heavy solutions flow to the lowest point.",
+        "**Start with 0.5 ml** and extend with small top-ups, titrating in 0.5 ml steps and **injecting <1 ml at a time**, since larger first doses cause hypotension.",
+        "If there is **no block after 3 ml, abandon** rather than keep injecting, as a maldistributed block risks toxic local concentrations.",
+        "**Label the catheter clearly as intrathecal**, and the technique is only for those experienced in single-shot spinals."
+      ]},
+      {"h": "4. Postoperative analgesia", "points": [
+        "The catheter can be used for an **infusion, boluses or PCA**.",
+        "A described regimen is **10 ml of 0.25% plain bupivacaine over 24 h**.",
+        "For **hip replacement CSA analgesia was better than epidural**, but **safety data are still limited**."
+      ]}
+    ],
+    "followup": "Why might a heavy solution behave unpredictably through an intrathecal catheter in a patient with marked lumbar lordosis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The day after a CSA for femoro-popliteal bypass, a 72-year-old man complains of perineal numbness and difficulty passing urine after the catheter is removed. He is also on anticoagulation for his graft. The trainee who placed the catheter used microcatheter equipment and remembers giving several top-ups.",
+    "questions": [
+      "What complication are you worried about and what is its mechanism?",
+      "How could the technique have been modified to reduce the risk?",
+      "What other complications of CSA should be discussed at consent?",
+      "Why did CSA fall out of favour historically, and why has it been revived?"
+    ],
+    "answer": [
+      {"h": "1. Cauda equina syndrome", "points": [
+        "CSA has been **linked to severe neurological damage**, notably **cauda equina syndrome**.",
+        "Cases followed **large doses of 5% heavy lidocaine** and the use of **microcatheters**, which cause **sacral pooling** of drug.",
+        "The proposed mechanism is a **toxic local concentration of LA or ischaemia** of the cauda equina roots.",
+        "In an anticoagulated patient you must also consider a **haematoma**, which is a recognised CSA problem."
+      ]},
+      {"h": "2. Reducing the risk", "points": [
+        "**Avoid caudal catheters and big doses**: insert ≤3 cm, no caudal placement, small doses of plain LA.",
+        "**Avoid hyperbaric lidocaine**; lidocaine is linked to cauda equina syndrome, whereas plain bupivacaine is safest.",
+        "Inject <1 ml at a time and **abandon after 3 ml** without a block, rather than chasing a poor block with repeated top-ups.",
+        "**Remove the catheter with the back flexed** and never use force, to avoid breakage."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "**PDPH** is reported in 1–47%, but is **<1% in the elderly** and higher in young ambulant patients; a catheter in situ may help seal the dura.",
+        "**Infection**: about **6% of catheters are colonised**.",
+        "**Technical failure**: microcatheters fail in about 20%.",
+        "**Haematoma** in patients on anticoagulants, and hypotension with larger initial doses."
+      ]},
+      {"h": "4. History", "points": [
+        "Described by **Dean in 1906**, with Tuohy catheters from 1944.",
+        "It was **abandoned because of PDPH, catheter breakage and neurological injury**, and the **FDA banned catheters <24 G in 1992**.",
+        "It was **revived after safer studies in 1998**, and PDPH appears much less common than feared."
+      ]}
+    ],
+    "followup": "What is the evidence base for adding intrathecal opioids or adjuncts to a CSA catheter?"
+  }
+]

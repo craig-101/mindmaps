@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are designing a study comparing two analgesic regimens after knee replacement and need to choose how to measure pain. Talk me through the options.'",
+    "questions": [
+      "What is the basic principle of measuring pain, and when should postoperative pain be measured?",
+      "Describe the verbal rating, numerical rating and visual analogue scales, with their pros and cons.",
+      "What are pain relief scales and when are they useful?",
+      "How would you analyse data from each type of scale?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "**Pain can only be measured by patient report**.",
+        "A scale must be **easy to use and valid**, across cultures and diseases.",
+        "Postoperative pain should be **measured on movement**, which reflects function better than at rest.",
+        "Use the **same scale throughout a study**."
+      ]},
+      {"h": "2. Simple scales", "points": [
+        "**Verbal rating scale** (none, mild, moderate, severe): easiest for patients and good for audit standards, but **ordinal**, so needs non-parametric tests.",
+        "**Numerical rating scale** (0 = no pain, 10 = worst): robust, easy to record and preferred by the elderly; its discrete numbers allow **anchoring**.",
+        "**VAS**: a 100 mm horizontal line giving **continuous data** suitable for parametric tests and culture-independent, but hard for the very young and very old."
+      ]},
+      {"h": "3. Pain relief scales", "points": [
+        "Ask the patient **how much relief** they have obtained.",
+        "**More sensitive, especially in chronic pain**, where pain scores may reflect learned behaviour.",
+        "Show the relief scale **separately** from the pain scale."
+      ]},
+      {"h": "4. Analysis", "points": [
+        "VRS: **χ² or exact tests** for categorical data.",
+        "NRS: **Mann–Whitney or Wilcoxon** tests.",
+        "VAS: a **t-test if fewer than 25% of scores lie at the extremes**; otherwise the distribution is distorted.",
+        "Repeated scores over time: summarise as **area under the curve**."
+      ]}
+    ],
+    "followup": "Why must you not explain the meaning of the words in the McGill Pain Questionnaire to patients?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are asked to assess pain in two patients: a 2-year-old after hypospadias repair, and a 50-year-old with chronic low back pain referred to the pain clinic. How does your approach differ?'",
+    "questions": [
+      "How would you assess pain in a child under 3 years?",
+      "How do pain tools change as children get older?",
+      "Why is a single intensity score inadequate for chronic pain, and which multidimensional tools exist?",
+      "What other domains would you assess in the chronic pain patient?"
+    ],
+    "answer": [
+      {"h": "1. Neonates to 3 years", "points": [
+        "Pain is present from about **23 weeks' gestation**.",
+        "Use **behaviour** (face, cry) and **physiology** (heart rate, BP), since the child cannot self-report.",
+        "The **Objective Pain Scale** combines these."
+      ]},
+      {"h": "2. Older children", "points": [
+        "**3–7 years**: a simple 4–5 point verbal scale, **faces scale**, Oucher photographs or the Poker Chip Tool; a vertical coloured VAS from about 5 years.",
+        "**Over 7**: a standard VAS and they can describe pain quality, much like adults; adolescents are reliable.",
+        "**Match the scale to the child's age**."
+      ]},
+      {"h": "3. Multidimensional tools", "points": [
+        "Chronic pain should be assessed with **multidimensional measures** because intensity alone misses its impact.",
+        "**McGill Pain Questionnaire**: sensory, affective and evaluative dimensions; there is a short form.",
+        "**Neuropathic Pain Scale** for neuropathic features.",
+        "**Oswestry** assesses function in back pain — **function matters more than scores**."
+      ]},
+      {"h": "4. Mood, beliefs and QoL", "points": [
+        "**Anxiety and depression are common** in chronic pain: HADS, Beck and Zung scales.",
+        "**Depression blunts the response to opioids**, so it affects treatment.",
+        "Beliefs: **Survey of Pain Attitudes**.",
+        "Quality of life: **SF-36** (8 domains); chronic pain QoL is worse than in cancer or heart disease, though no practical chronic-pain-specific QoL tool exists."
+      ]}
+    ],
+    "followup": "What are the limitations of using physiological variables such as heart rate to assess pain in a toddler?"
+  }
+]

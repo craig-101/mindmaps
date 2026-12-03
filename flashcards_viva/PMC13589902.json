@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old ex-smoker with COPD, BMI 36 kg/m² and a 1.5-cm peripheral lung nodule is booked for robotic navigational bronchoscopy and biopsy. He takes clopidogrel after a coronary stent. The respiratory physician asks whether sedation would be enough.",
+    "questions": [
+      "Why does timely diagnosis matter, and what preoperative issues does he raise?",
+      "Sedation or general anaesthesia? Justify your choice.",
+      "Why is atelectasis a problem in navigational bronchoscopy, and how would you ventilate him?",
+      "What complications might follow and how would you recover him?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative", "points": [
+        "Lung cancer is the **leading cause of cancer death**; navigational biopsy enables early diagnosis, and a delay **>40 days increases mortality**.",
+        "Patients are often **smokers and elderly** with cardiorespiratory disease.",
+        "**Up to 25% take anticoagulants or antiplatelets**, so his clopidogrel needs a plan.",
+        "Assess the upper and lower airway and **review imaging and previous scopes**: **central airway disease** is present in up to 30%."
+      ]},
+      {"h": "2. GA versus sedation", "points": [
+        "**GA is strongly preferred** for navigational and robotic bronchoscopy.",
+        "Favour GA for **obesity**, aspiration risk, patient preference, **long or complex procedures** and when **stillness or controlled ventilation** is needed.",
+        "GA is **TIVA with neuromuscular block**.",
+        "In the UK, **87% of bronchoscopy sedation is led by non-anaesthetists**, and AoMRC and BTS set monitoring and recovery standards."
+      ]},
+      {"h": "3. Atelectasis", "points": [
+        "Atelectasis occurs in **up to 90%** under GA.",
+        "It causes **CT-to-body divergence**: the lung no longer matches the planning CT, so the target may be missed.",
+        "Prevent it with **high PEEP, recruitment and a lower FiO₂**."
+      ]},
+      {"h": "4. Complications and recovery", "points": [
+        "Overall complications are **~5%**, serious **<1%**, and mortality **<0.1%**.",
+        "**Bronchospasm, bleeding, pneumothorax and hypoxaemia**.",
+        "Apply **full recovery standards, even in remote sites**."
+      ]}
+    ],
+    "followup": "How would your approach differ for a patient having EBUS-TBNA for mediastinal staging?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old woman with a tumour occluding her left main bronchus is listed for rigid bronchoscopy with laser debulking and stent insertion. During the procedure she begins to bleed heavily from the airway.",
+    "questions": [
+      "How would you anaesthetise her for rigid bronchoscopy?",
+      "What is the main hazard of thermal ablation and how do you reduce it?",
+      "What therapeutic options does the interventional pulmonologist have?",
+      "How would you manage massive haemoptysis?"
+    ],
+    "answer": [
+      {"h": "1. Rigid bronchoscopy", "points": [
+        "Rigid bronchoscopy (Killian, 1897) needs **TIVA and paralysis**.",
+        "Ventilate with **jet or open ventilation** through the shared airway.",
+        "**Silicone stents** are placed via a rigid scope, whereas metal stents can be placed otherwise.",
+        "Review imaging for **central airway disease** beforehand."
+      ]},
+      {"h": "2. Airway fire", "points": [
+        "Thermal ablation (**electrocautery, laser, APC**) risks **airway fire**.",
+        "Keep **FiO₂ <0.4** during ablation to reduce it.",
+        "**Cryotherapy and cryorecanalisation** are non-thermal alternatives."
+      ]},
+      {"h": "3. Therapeutic options", "points": [
+        "Thermal ablation and **cryotherapy**.",
+        "**Stents**: silicone or metal.",
+        "**Foreign body removal**.",
+        "**Endobronchial valves**, which carry a **pneumothorax risk**."
+      ]},
+      {"h": "4. Massive haemoptysis", "points": [
+        "Massive haemoptysis is **>100 ml/h or >500 ml/day**.",
+        "Place the **bleeding side down** to protect the good lung and **isolate the lung**.",
+        "Use **bronchoscopic tamponade, cold saline and tranexamic acid**.",
+        "Escalate to **bronchial artery embolisation**."
+      ]}
+    ],
+    "followup": "For a simple diagnostic flexible bronchoscopy under sedation, how would you use topical anaesthesia and what is the maximum lidocaine dose?"
+  }
+]

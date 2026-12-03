@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man with ischaemic heart disease, on bisoprolol and ramipril, is having an elective knee replacement. Teicoplanin is given just after induction with propofol and atracurium. Three minutes later his systolic pressure is 45 mmHg with a heart rate of 50 beats/min. There is no rash and no wheeze.",
+    "questions": [
+      "What is your differential, and could this be anaphylaxis without a rash?",
+      "How do you manage him?",
+      "Which features put him at risk of a poor outcome?",
+      "Which drug is the most likely culprit, and why?"
+    ],
+    "answer": [
+      {
+        "h": "1. Recognition",
+        "points": [
+          "**Isolated hypotension after induction can be anaphylaxis**: in NAP6 hypotension was the **first feature in 46%** and **every patient became hypotensive**.",
+          "Bronchospasm was the first feature in only 18%, and **a rash may be absent at first**.",
+          "Both NMBAs and antibiotics typically cause **rapid onset** reactions, which fits the timing here.",
+          "Atracurium reactions present **mainly with hypotension**."
+        ]
+      },
+      {
+        "h": "2. Management",
+        "points": [
+          "**Start CPR if systolic pressure is <50 mmHg**, so he needs chest compressions now; in NAP6 compressions were omitted in half of patients with no recordable BP.",
+          "**Titrate IV adrenaline and start an infusion early**; 11% of NAP6 patients received no adrenaline.",
+          "Give **large-volume fluids**: fluids were inadequate in 19%.",
+          "In **refractory** cases consider **vasopressin or glucagon**.",
+          "Take **mast cell tryptase as soon as possible** after treatment has started."
+        ]
+      },
+      {
+        "h": "3. Poor outcome",
+        "points": [
+          "Deaths occurred mainly in **older patients with cardiovascular disease**.",
+          "**High ASA grade and obesity** were also associated with poor outcome.",
+          "**β-blockers and ACE inhibitors**, both of which he takes, were associated with worse outcome.",
+          "The usual arrest rhythm was **PEA with bradycardia**, as in this man."
+        ]
+      },
+      {
+        "h": "4. Likely culprit",
+        "points": [
+          "**Antibiotics were the commonest trigger** (94 of 199 identified), then NMBAs (65), chlorhexidine (18) and patent blue (9).",
+          "**Teicoplanin** accounted for only 12% of antibiotic exposures but **38% of antibiotic anaphylaxis**.",
+          "Giving antibiotics **before induction where practical** helps attribute a reaction to the right drug.",
+          "Here both teicoplanin and atracurium were given close together, so allergy clinic testing is needed."
+        ]
+      }
+    ],
+    "followup": "Why is it helpful to give prophylactic antibiotics before induction where practical?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'NAP6 was the Sixth National Audit Project of the Royal College of Anaesthetists. Tell me about what it found and what we should do after a suspected perioperative anaphylaxis.'",
+    "questions": [
+      "How was NAP6 designed, and what was the incidence of perioperative anaphylaxis?",
+      "Which agents caused reactions, and which were notably absent?",
+      "How do the different culprit drugs differ in their presentation?",
+      "What should happen after the event?"
+    ],
+    "answer": [
+      {
+        "h": "1. Design and incidence",
+        "points": [
+          "A **1-year registry of grade 3–5 reactions** with **266 reports** from all UK NHS hospitals, linked to allergy clinic results.",
+          "An **allergen survey** estimated **3.1 million anaesthetics a year**, providing the denominator.",
+          "Incidence was about **1 in 10,000 anaesthetics**, though the true rate may be **about 70% higher**.",
+          "There were **10 deaths (3.8%)** and **40 cardiac arrests (15%)**."
+        ]
+      },
+      {
+        "h": "2. Culprits",
+        "points": [
+          "Of 199 identified culprits: **antibiotics 94, NMBAs 65, chlorhexidine 18, patent blue dye 9**.",
+          "**Teicoplanin** was over-represented and **co-amoxiclav** was also frequent; 18 patients reacted to a test dose.",
+          "**No latex** and **no local anaesthetic** anaphylaxis was reported."
+        ]
+      },
+      {
+        "h": "3. Presentation by drug",
+        "points": [
+          "**Succinylcholine** caused about **twice as many** reactions as other NMBAs and often presented with **bronchospasm**.",
+          "**Atracurium** reactions were **mainly hypotension**; the non-depolarisers were broadly similar.",
+          "**NMBAs and antibiotics cause rapid-onset** reactions, whereas **chlorhexidine and patent blue have a delayed onset**.",
+          "**Chlorhexidine reactions can be delayed and recurrent**, so they are easily missed."
+        ]
+      },
+      {
+        "h": "4. After the event",
+        "points": [
+          "Take **mast cell tryptase as soon as possible**, then repeat at **1–2 h and at ≥24 h**.",
+          "**Refer every case to an allergy clinic**: the trigger was identified in **72%** at clinic.",
+          "**Tell the patient and give written details** of the event.",
+          "**Report to the MHRA Yellow Card scheme**: only **24%** were reported. Support the staff involved."
+        ]
+      }
+    ],
+    "followup": "A patient becomes hypotensive 30 minutes into surgery, long after induction. Which NAP6 culprits would you consider?"
+  }
+]

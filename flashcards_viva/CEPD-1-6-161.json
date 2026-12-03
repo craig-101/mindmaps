@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old man, 80 kg, is listed for urgent repair of a penetrating eye injury sustained in an assault 2 hours ago. He ate a large meal shortly before the injury. He is otherwise fit and well.",
+    "questions": [
+      "What determines intra-ocular pressure (IOP), and what is the normal value?",
+      "How do the commonly used anaesthetic drugs affect IOP?",
+      "How will you balance the risk to the eye against the risk of aspiration at induction?",
+      "How can you blunt the IOP rise caused by laryngoscopy and intubation?"
+    ],
+    "answer": [
+      {"h": "1. IOP physiology", "points": [
+        "Normal IOP is **16 ± 5 mmHg**.",
+        "It depends on the **balance between aqueous production and drainage**, so anything that impairs drainage raises it.",
+        "**Intraocular blood volume** also contributes, which is why venous congestion from coughing or straining raises IOP.",
+        "**Scleral rigidity and extraocular muscle tone** compress the globe and add to the pressure; with an open globe, a rise in IOP can expel ocular contents."
+      ]},
+      {"h": "2. Drugs and IOP", "points": [
+        "**All IV induction agents except ketamine lower IOP**; ketamine raises it.",
+        "Volatile agents lower IOP by **up to 50%**; opioids and non-depolarising relaxants (vecuronium, rocuronium, pancuronium) also lower it, as do IV lidocaine and sublingual nifedipine.",
+        "**Suxamethonium raises IOP by 8–10 mmHg for 5–10 min**, and may worsen an open eye injury; metoclopramide causes a small rise.",
+        "Oral benzodiazepines, IV midazolam, anticholinergics, atracurium and neostigmine have **no effect**; N₂O does not change IOP but should be avoided if intravitreal gas has been used."
+      ]},
+      {"h": "3. Induction plan", "points": [
+        "The core dilemma is to **balance the risk to the eye against the risk of aspiration** in a patient with a full stomach.",
+        "**Rocuronium 0.9 mg/kg causes no IOP rise**, making it attractive here — for 80 kg that is 72 mg.",
+        "The drawback is a **long block if intubation fails**, so airway assessment and a failed-intubation plan are essential.",
+        "**Avoid etomidate**, as its myoclonus may raise IOP; ondansetron is a suitable antiemetic (metoclopramide raises IOP slightly).",
+        "Avoid **coughing and straining at emergence** as well as at induction."
+      ]},
+      {"h": "4. Blunting the pressor response", "points": [
+        "Laryngoscopy, coughing and straining all **raise IOP**, so the intubation response should be attenuated.",
+        "Opioid options: **alfentanil 10–40 µg/kg, fentanyl 5 µg/kg or remifentanil 1 µg/kg**.",
+        "**Lidocaine 2 mg/kg IV given 90 s before** laryngoscopy is an alternative."
+      ]}
+    ],
+    "followup": "Why should nitrous oxide be avoided in a patient who has had intravitreal gas injected?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman with glaucoma and asthma is seen at pre-assessment before a general anaesthetic for eye surgery. She uses several eye drops, one of which she cannot name. In the same week, a 3-year-old child on the ward becomes flushed, tachycardic and confused after mydriatic drops.",
+    "questions": [
+      "How are topically applied eye drugs absorbed systemically, and how can absorption be reduced?",
+      "What are the systemic effects of topical β-blockers and sympathomimetic drops?",
+      "Which glaucoma drug has implications for neuromuscular block?",
+      "Explain what has happened to the child."
+    ],
+    "answer": [
+      {"h": "1. Systemic absorption", "points": [
+        "Drops are absorbed via the **conjunctiva, nasal mucosa and gut**.",
+        "The **nasal route is roughly equivalent to IV**, because there is no first-pass metabolism.",
+        "**Drop size varies (15–40 drops per ml)**, so the dose delivered is unpredictable.",
+        "**Punctal pressure for 5 min cuts absorption by two-thirds**, by stopping drainage to the nose."
+      ]},
+      {"h": "2. β-blockers and sympathomimetics", "points": [
+        "**Timolol and betaxolol** are used for glaucoma and can cause **bronchospasm, bradycardia and heart failure**; avoid in asthma and heart block — highly relevant to this asthmatic patient.",
+        "Topical β-blockers also **interact with verapamil**.",
+        "Sympathomimetics (phenylephrine, adrenaline, brimonidine) can cause **hypertension, arrhythmias and coronary spasm**.",
+        "**10% phenylephrine should not be used before GA**; effects are worse with halothane, hypoxia or β-blockers."
+      ]},
+      {"h": "3. Ecothiopate and other cholinergic drops", "points": [
+        "Cholinergic drops (pilocarpine, carbachol) can cause **bronchospasm, bradycardia and sweating**.",
+        "**Ecothiopate prolongs the action of suxamethonium and mivacurium**, so think of a prolonged block.",
+        "It should be **stopped 3–4 weeks before suxamethonium** is used.",
+        "This is why every patient should be **asked about eye drops at pre-assessment**."
+      ]},
+      {"h": "4. Anticholinergic toxicity", "points": [
+        "Anticholinergic drops (atropine, cyclopentolate, tropicamide) cause **tachycardia, flushing and confusion**.",
+        "**Children are most at risk** of systemic effects.",
+        "**Cyclopentolate can cause psychosis.**",
+        "Punctal pressure after instillation would reduce absorption in future."
+      ]}
+    ],
+    "followup": "What precautions apply when cocaine is used topically for ocular or nasal anaesthesia?"
+  }
+]

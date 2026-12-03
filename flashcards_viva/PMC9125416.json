@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man presents to a spoke hospital with sudden back pain and collapse. Bedside ultrasound shows a 7 cm abdominal aortic aneurysm. He is alert, GCS 15, with a blood pressure of 85/50 mmHg and heart rate 110 bpm. The vascular hub is 40 minutes away.",
+    "questions": [
+      "What is the outlook for ruptured AAA, and what evidence supports endovascular repair?",
+      "How would you organise his transfer and initial resuscitation?",
+      "What blood pressure would you target and why?",
+      "What are the limitations of bedside ultrasound and what imaging is needed?"
+    ],
+    "answer": [
+      {"h": "1. Outlook and evidence", "points": [
+        "Overall mortality from ruptured AAA is **about 80%**.",
+        "**IMPROVE** showed 30-day mortality of **35% for REVAR vs 37% for open repair**, so survival is comparable.",
+        "REVAR offers **shorter stay, more home discharge and lower cost**.",
+        "**NICE recommends REVAR first line for men over 70 and all women**, which includes this patient if anatomy is suitable."
+      ]},
+      {"h": "2. Networks and transfer", "points": [
+        "Care is delivered via **hub-and-spoke vascular centres**.",
+        "The **30:30:30 approach** aims for intervention within **90 min**.",
+        "A **'turn down' register** guides decisions about who is offered intervention.",
+        "Patients who **arrest or are intubated before transfer** have a poor outcome, so avoid intubating him at the spoke if possible."
+      ]},
+      {"h": "3. Blood pressure target", "points": [
+        "**Retroperitoneal tamponade** may be limiting bleeding, so **avoid over-transfusion** and don't chase normotension.",
+        "Use **1:1:1 blood products**.",
+        "**SBP <70 mmHg carries a mortality of 51% vs 34%**, so avoid going that low.",
+        "UK practice targets **SBP 90–120 mmHg guided by GCS**; his GCS of 15 is reassuring.",
+        "**Tranexamic acid only within trials** (NICE)."
+      ]},
+      {"h": "4. Imaging", "points": [
+        "Bedside ultrasound **shows the AAA but misses free fluid**.",
+        "**Arterial-phase CT angiography**, ideally at the hub, defines anatomy.",
+        "EVAR requires a **suitable neck and landing zones**."
+      ]}
+    ],
+    "followup": "What criteria are used to refer a man under surveillance in the UK screening programme for repair?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient arrives in the hybrid theatre for REVAR. He is awake, SBP 95 mmHg, with two large-bore cannulae. The vascular surgeon asks whether you plan local or general anaesthesia.",
+    "questions": [
+      "What challenges does the hybrid theatre present?",
+      "How would you prepare?",
+      "Would you choose local or general anaesthesia? Justify your answer.",
+      "What complications may occur during and after repair?"
+    ],
+    "answer": [
+      {"h": "1. Hybrid theatre", "points": [
+        "It is **crowded, unfamiliar and isolated**.",
+        "The **table does not tilt** and access to the patient is limited.",
+        "**Warming devices can obscure imaging**, and radiation protection is needed.",
+        "A **second anaesthetist is recommended**."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Large-bore access**, and an arterial line **only if it causes no delay**.",
+        "**Rapid infuser and cell salvage** ready.",
+        "**Vasopressors and inotropes** drawn up.",
+        "**Prepare for GA even if LA is planned**, because conversion may be needed urgently."
+      ]},
+      {"h": "3. LA vs GA", "points": [
+        "In IMPROVE, **LA was associated with 13% mortality vs 34% with GA**.",
+        "**GA abolishes sympathetic tone**, which may cause cardiovascular collapse and loss of tamponade.",
+        "Use **LA groin infiltration ± low-dose TCI sedation**, converting to GA if needed.",
+        "If GA is required, **induce on the table with the surgeons scrubbed** and ready to gain control."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Type I endoleak** causes continued bleeding into the sac.",
+        "**Access-site and retroperitoneal bleeding**.",
+        "**Abdominal compartment syndrome**, which may require laparotomy.",
+        "**Ischaemic colitis** (19% after open repair vs 6% after REVAR), plus hyperkalaemia, acidosis and coagulopathy."
+      ]}
+    ],
+    "followup": "How might REBOA be used during REVAR, and what are its risks?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old woman is having excision of a facial skin lesion under sedation. She is receiving 6 l/min oxygen via a facemask, the skin was prepped with an alcohol-based solution, and the surgeon plans to use monopolar diathermy. You are the anaesthetist.",
+    "questions": [
+      "What is the fire triad, and who is responsible for each element?",
+      "Calculate her fire risk score. What does it mean?",
+      "How would you reduce the risk of fire in this case?",
+      "The drapes catch fire. What do you do?"
+    ],
+    "answer": [
+      {"h": "1. Fire triad", "points": [
+        "**Fuel**: drapes, gauze, alcohol prep, ETT and hair; owned by the **nurses**.",
+        "**Ignition**: the electrosurgical unit (ESU) causes **~90%** of fires, also lasers and light sources; owned by the **surgeon**.",
+        "**Oxidiser**: O₂ and N₂O; owned by the **anaesthetist**.",
+        "Because each team member owns one side, **communication is the first defence**."
+      ]},
+      {"h": "2. Silverstein score", "points": [
+        "Site above the xiphoid: 1; ignition source present: 1; open O₂ >30% via mask or cannula: 1.",
+        "Her score is **3 = high risk**: this is the classic set-up of open oxygen near the head during sedation.",
+        "With a score of 3, **remove one element** and assign roles."
+      ]},
+      {"h": "3. Prevention", "points": [
+        "**Oxidiser**: risk rises when FiO₂ >30%, so **blend air and O₂ to <30%** for sedation; if she needs more than 30%, **secure the airway** with an ETT or SAD.",
+        "**Fuel**: let alcohol prep **dry for 3–5 min**, remove pooled prep, and remember wet hair can stay flammable for up to 1 h; avoid the 26 ml applicator on the head and neck.",
+        "**Ignition**: bipolar or harmonic devices carry much lower risk than monopolar; **holster the ESU** when not in use, or consider pressure or a haemostat instead.",
+        "Include fire risk in the **WHO checklist**."
+      ]},
+      {"h": "4. Fire on the drapes", "points": [
+        "Clues may be an odour, pops, a flash or a restless patient; the **alcohol flame is almost invisible**.",
+        "**Announce the fire and stop surgery**; douse with saline or pat it out and **remove burning drapes**.",
+        "If it is not out in seconds: use a **CO₂ extinguisher**, turn off oxidising gases, activate the fire alarm early and evacuate per the local plan."
+      ]}
+    ],
+    "followup": "How common are surgical fires and which sites are most affected?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 50-year-old man is having CO₂ laser resection of a laryngeal papilloma under general anaesthesia with a cuffed tracheal tube. Midway through, the surgeon reports a flash in the airway and smoke appears in the tube.",
+    "questions": [
+      "How would you have prepared the airway to reduce the fire risk?",
+      "What are your immediate actions?",
+      "What will you do once the fire is out?",
+      "How can a team culture reduce the risk of operating room fires?"
+    ],
+    "answer": [
+      {"h": "1. Preparation", "points": [
+        "A **cuffed ETT isolates the oxidiser** from the surgical field.",
+        "Use a **laser tube matched to the laser wavelength**, with the cuff filled with **saline plus methylene blue**.",
+        "Place **wet swabs** near the laser.",
+        "**Reduce FiO₂ to <30% several minutes before** ESU or laser use in the airway: FEO₂ takes up to **5–6 min to fall at 2 l/min** fresh gas flow."
+      ]},
+      {"h": "2. Airway fire", "points": [
+        "**Remove the ETT and stop the gas together**.",
+        "**Pour saline into the airway**.",
+        "Only then re-ventilate, avoiding a 'bellows' effect fanning the fire.",
+        "Look for debris, using **rigid bronchoscopy**."
+      ]},
+      {"h": "3. Afterwards", "points": [
+        "**Assess for thermal airway injury**.",
+        "Check for **carbon monoxide and cyanide exposure**.",
+        "Consider **transfer to a burns centre**.",
+        "**Report and debrief**."
+      ]},
+      {"h": "4. Safety culture", "points": [
+        "**Communication is the first defence**, because the elements of the triad are owned by different people.",
+        "**Anyone can 'stop the line'**.",
+        "Run **OR fire drills** and education.",
+        "Build fire risk into the **WHO checklist**."
+      ]}
+    ],
+    "followup": "What would his Silverstein fire risk score be, and why is it lower than in a patient sedated with open oxygen?"
+  }
+]

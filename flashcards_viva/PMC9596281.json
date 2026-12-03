@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old, 85 kg woman is listed as a day case for a first metatarsal osteotomy (bunion correction). She wishes to avoid general anaesthesia, wants to walk out on the day and lives in a first-floor flat. The surgeon plans an ankle tourniquet.",
+    "questions": [
+      "Which nerves supply the foot, and which must be blocked for this operation?",
+      "Would you choose a popliteal sciatic or an ultrasound-guided ankle block, and why?",
+      "Describe how you would block the tibial nerve at the ankle.",
+      "How would you block the remaining nerves, and what if you cannot see one?"
+    ],
+    "answer": [
+      {"h": "1. Innervation", "points": [
+        "The **saphenous nerve** (from the femoral) supplies the medial ankle and foot; the **superficial fibular** the dorsum; the **deep fibular** the first web space.",
+        "The **sural nerve** supplies the lateral foot and lateral malleolus, and the **tibial nerve** the sole and heel via calcaneal branches.",
+        "**Overlap is common**, so sensation should be tested before surgery rather than assumed."
+      ]},
+      {"h": "2. Ankle block preferred", "points": [
+        "A **popliteal sciatic block causes foot drop and limits mobility**, and the patient needs a boot or non-weight bearing until it wears off.",
+        "An **ankle block preserves mobility better than a popliteal block**, which suits a day case going home to stairs.",
+        "The **ultrasound-guided ankle block is placed more proximally**, so it **covers the heel and an ankle tourniquet**, which is **well tolerated with an ankle block**."
+      ]},
+      {"h": "3. Tibial nerve", "points": [
+        "**Block the tibial nerve first**: it is the **largest and slowest in onset**.",
+        "It lies **behind the medial malleolus with the posterior tibial artery**; scanning **5–10 cm proximally covers the heel**.",
+        "Use a **posterior-to-anterior in-plane** approach with a high-frequency linear probe and 22G short-bevel needle, injecting **up to 5 ml**.",
+        "**Don't mistake the flexor hallucis longus tendon for the nerve**."
+      ]},
+      {"h": "4. Remaining nerves", "points": [
+        "**Deep fibular**: beside the anterior tibial artery, **1–3 ml**.",
+        "**Superficial fibular**: where it pierces the fascia between EDL and fibularis, **1–3 ml**.",
+        "**Sural**: with the small saphenous vein beside the Achilles, **1–3 ml**; **saphenous** at the ankle perivenous to the long saphenous vein, **up to 5 ml**, with light probe pressure to keep the vein open.",
+        "If a nerve cannot be seen, use a **perivenous injection**."
+      ]}
+    ],
+    "followup": "Why is Stop Before You Block repeated after the patient has been repositioned?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 40-year-old man is listed for an open reduction and internal fixation of an ankle fracture. You plan a popliteal sciatic and subsartorial saphenous block. He has a BMI of 38, and the surgeon wants a thigh tourniquet.",
+    "questions": [
+      "Describe your technique for the popliteal sciatic block, including in a patient with a high BMI.",
+      "How would you block the saphenous nerve proximally?",
+      "How will you manage the tourniquet, and what are your intraoperative options?",
+      "What are your key postoperative instructions?"
+    ],
+    "answer": [
+      {"h": "1. Popliteal sciatic", "points": [
+        "Find the **tibial nerve behind the popliteal vessels** and trace the common fibular nerve to the bifurcation.",
+        "With a **high BMI**, find the **apex formed by biceps femoris and semimembranosus**.",
+        "Inject **just distal to the bifurcation within the paraneural sheath**, piercing the septum, using **up to 20 ml**.",
+        "Agree the **compartment syndrome risk** with the surgeon beforehand."
+      ]},
+      {"h": "2. Saphenous", "points": [
+        "Use the **subsartorial approach at mid-thigh beside the superficial femoral artery**, with **up to 10 ml**.",
+        "This covers the medial ankle (medial malleolus) territory missed by the sciatic block."
+      ]},
+      {"h": "3. Tourniquet and intraoperative care", "points": [
+        "A **thigh tourniquet is most effective**, at about **100 mmHg above systolic**, but **needs GA or spinal for tolerance**; a **calf tourniquet after popliteal plus saphenous blocks** is less effective.",
+        "**Neuraxial anaesthesia is an excellent alternative** to GA and **covers the thigh tourniquet**.",
+        "Tourniquet pain can be managed with **opioid boluses or remifentanil TCI**; **IV dexamethasone prolongs the block** and is antiemetic.",
+        "**Protect the skin** and **avoid pressure on the common fibular nerve at the fibular neck**; the patient keeps the option of GA."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "Use a **boot or non-weight bearing until the popliteal block wears off**, and give **VTE prophylaxis** while non-weight bearing.",
+        "**Pad the heels** and provide pressure care, as the foot is insensate.",
+        "Prescribe **paracetamol plus an NSAID** and **immediate-release opioids with a stop date**, avoiding modified-release opioids after discharge.",
+        "**Perineural catheters** are an option for severe pain."
+      ]}
+    ],
+    "followup": "After a popliteal block, the toes remain patchy at incision: how would you rescue this?"
+  }
+]

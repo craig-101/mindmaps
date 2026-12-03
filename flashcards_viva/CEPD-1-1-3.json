@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a Magill circuit and asks you to set it up for a 70 kg adult breathing spontaneously through a facemask during a short procedure. You are then asked how this compares with the other Mapleson systems.",
+    "questions": [
+      "What are the jobs of an anaesthetic breathing system?",
+      "How are the Mapleson systems classified?",
+      "Explain why System A is efficient during spontaneous breathing and what fresh-gas flow it needs.",
+      "How do Systems B, C, D and E compare during spontaneous breathing?"
+    ],
+    "answer": [
+      {"h": "1. Jobs of a system", "points": [
+        "A breathing system must **remove CO₂**, supply enough oxygen and deliver the right dose of anaesthetic.",
+        "If there is **no rebreathing**, the fresh gas does all three jobs: alveolar gas then equals fresh gas.",
+        "This means oxygen and agent concentrations can simply be set in the fresh gas.",
+        "With a CO₂ absorber, low flows are allowed, but oxygen and agent delivery then become more complex."
+      ]},
+      {"h": "2. Classification", "points": [
+        "Each system has **five components**: fresh-gas inlet, reservoir bag, tube, mask and valve.",
+        "There are only five sensible ways to arrange these, labelled **A to E**; drawn by Mushin and analysed by Mapleson in 1954.",
+        "Miller described them in terms of an **afferent vs efferent reservoir**.",
+        "The **position of the valve decides the system**, not its outward appearance: the Lack is functionally an A and the Bain functionally a D."
+      ]},
+      {"h": "3. System A (Magill)", "points": [
+        "The bag is at the machine end and the **spill valve is at the mask**.",
+        "Dead-space gas is kept in the tube and re-used; **alveolar gas is vented late in expiration** once the bag is full.",
+        "So it needs an FGF only **≥ alveolar ventilation, about 70% of minute volume**, making it a near maximum-efficiency system.",
+        "Its efficiency is **independent of the breathing waveform**; Kain and Nunn found rebreathing with FGF below 70% of MV.",
+        "The Lack is a coaxial A with a remote valve."
+      ]},
+      {"h": "4. Other systems", "points": [
+        "**B and C**: fresh gas enters at the mask end, so there is both rebreathing and wasted fresh gas; they need about **2× alveolar ventilation**, worse with a long expiration, and are rarely used.",
+        "**D and E**: expired and fresh gas mix in the tube; an FGF of **1.5× MV limits rebreathing to about 10%**.",
+        "In D and E a **long expiratory pause helps**, because fresh gas has time to wash the tube clear.",
+        "The E (T-piece) needs an adequate expiratory limb, because a short limb lets air in."
+      ]}
+    ],
+    "followup": "How would you define 'rebreathing' in a study of these systems, and why does the choice of definition matter?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to start intermittent positive-pressure ventilation by hand in a patient who has been breathing spontaneously on a Magill (Mapleson A) circuit. A colleague suggests switching to a Bain circuit instead.",
+    "questions": [
+      "What happens to the efficiency of System A when you ventilate through it?",
+      "Can System A be used for controlled ventilation, and how?",
+      "Describe the Bain system and the fresh-gas flows you would use.",
+      "Why is System D efficient during IPPV?"
+    ],
+    "answer": [
+      {"h": "1. System A under IPPV", "points": [
+        "When you squeeze the bag, the **valve opens during inflation** rather than in expiration.",
+        "Fresh gas is lost through the valve while **alveolar gas goes back to the patient** on the next breath.",
+        "This makes it **almost a minimum-efficiency system** for controlled ventilation."
+      ]},
+      {"h": "2. Rescuing System A", "points": [
+        "**Hold the valve shut during inflation** and let it open lightly during expiration.",
+        "With this technique a normal ETCO₂ is possible, for example **MV 8 l/min with FGF 8 l/min**.",
+        "Some commercial systems are built to do this automatically.",
+        "Otherwise the rule is **Magill/Lack for spontaneous breathing, Bain for IPPV**."
+      ]},
+      {"h": "3. Bain system", "points": [
+        "A **coaxial Mapleson D**: fresh gas runs in the inner tube to the patient end.",
+        "Fresh-gas flow: **100 ml/kg/min spontaneous** and **70 ml/kg/min controlled**.",
+        "It is **lighter than the Lack** and scavenging is easy."
+      ]},
+      {"h": "4. D when ventilated", "points": [
+        "You squeeze the bag with the valve tightened.",
+        "An **I:E ratio of 1:2–1:3** gives a pause during which fresh gas pools at the patient end, ready for the next breath.",
+        "Large tidal volumes use more fresh gas, but overall **D is efficient for IPPV**.",
+        "B, C, D and E still remain somewhat inefficient and **waveform-dependent** under IPPV."
+      ]}
+    ],
+    "followup": "Why does the efficiency of Systems D and E depend on the breathing waveform whereas System A in spontaneous breathing does not?"
+  }
+]

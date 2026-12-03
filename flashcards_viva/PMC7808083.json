@@ -1,0 +1,100 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman on the neuro-ICU, 4 days after a subarachnoid haemorrhage with intraventricular extension, has an external ventricular drain in place. She needs to be transferred to CT and you are asked to supervise. The nurse asks how to manage the drain.",
+    "questions": [
+      "What type of hydrocephalus is she likely to have, and how does it differ from the other type?",
+      "Where is an EVD zeroed and how do you find that point?",
+      "How will you manage the drain during transfer?",
+      "What are the other practical issues with EVDs?"
+    ],
+    "answer": [
+      {"h": "1. Type of hydrocephalus", "points": [
+        "SAH and IVH typically cause **communicating hydrocephalus** through **impaired CSF absorption**; it can drain via the lumbar route, though it may become non-communicating.",
+        "**Non-communicating** hydrocephalus is a block within the ventricles (aqueduct stenosis, tumour, haematoma) and often causes **acutely raised ICP**.",
+        "Non-communicating hydrocephalus **needs an EVD, not a lumbar drain**, because draining below a block risks a pressure gradient."
+      ]},
+      {"h": "2. Zeroing", "points": [
+        "The EVD is zeroed at the **foramen of Monro**.",
+        "Supine, the surface landmark is the **external auditory meatus**; in the lateral position it is **between the eyebrows**.",
+        "**Re-zero after any change in position**."
+      ]},
+      {"h": "3. Transfer", "points": [
+        "**Clamp, re-level and re-zero** whenever the patient is moved.",
+        "The EVD is **not routinely clamped for transport** and should be **kept open during transport**, to avoid dangerous rises in ICP.",
+        "Normal drainage is roughly **10–20 ml/h**, matching CSF production."
+      ]},
+      {"h": "4. Other issues", "points": [
+        "**Infection occurs in 5–20%**.",
+        "Sample CSF from the **proximal port using aseptic technique**; **never sample from the drain bag**."
+      ]}
+    ],
+    "followup": "Why do enlarged ventricles stay enlarged even once the pressure has normalised?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man presents with gait disturbance, memory decline and urinary incontinence. CT shows enlarged ventricles. The neurosurgeons perform a lumbar infusion test and then list him for a ventriculoperitoneal shunt.",
+    "questions": [
+      "What is the likely diagnosis and how do the presentations of hydrocephalus vary?",
+      "Describe normal CSF physiology.",
+      "What is the lumbar infusion test and how is it interpreted?",
+      "What are the key points of anaesthesia for VP shunt insertion?"
+    ],
+    "answer": [
+      {"h": "1. Presentation", "points": [
+        "The triad of **gait disturbance, dementia and incontinence** suggests **normal pressure hydrocephalus**.",
+        "Acute hydrocephalus presents with **headache, vomiting and drowsiness**, Parinaud's syndrome, VI nerve palsy and seizures.",
+        "A **colloid cyst** can cause **sudden death**.",
+        "Presentation depends on cause, site, speed of onset and age."
+      ]},
+      {"h": "2. CSF physiology", "points": [
+        "Total CSF is about **150 ml, ~25 ml in the ventricles**, made mainly by the **choroid plexus**.",
+        "It flows lateral ventricles → third ventricle → aqueduct → fourth ventricle and is **absorbed via arachnoid granulations**, driven by ICP.",
+        "Flow is **pulsatile with the cardiac cycle**, and CSF moves freely between cranial and spinal compartments, mediating intracranial compliance.",
+        "By **Laplace (P = 2T/R)**, larger ventricles need less pressure to stay distended, so **big ventricles stay big at normal pressure**."
+      ]},
+      {"h": "3. Lumbar infusion test", "points": [
+        "Ventricle size alone can mislead, so CSF dynamics are tested.",
+        "Fluid is infused into the lumbar CSF space at **1 ml/min** and the pressure response used to calculate resistance to outflow.",
+        "**Rout >15 mmHg/ml/min predicts benefit from shunting**."
+      ]},
+      {"h": "4. Anaesthesia for VP shunt", "points": [
+        "Preoperatively **assess consciousness and seizures**.",
+        "**Intubate and ventilate**.",
+        "**Tunnelling is very stimulating**, so anticipate a haemodynamic response.",
+        "Analgesia: **paracetamol + COX-2 inhibitor ± oral opioid**."
+      ]}
+    ],
+    "followup": "When would endoscopic third ventriculostomy be preferred to a shunt?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman with a VP shunt inserted in childhood is listed for a laparoscopic cholecystectomy. A week later a colleague asks whether a spinal anaesthetic is safe for her forthcoming knee arthroscopy.",
+    "questions": [
+      "What shunt options exist and why is the VP shunt most common?",
+      "What are your concerns during laparoscopy?",
+      "Is spinal anaesthesia contraindicated?",
+      "What special considerations apply to children with hydrocephalus?"
+    ],
+    "answer": [
+      {"h": "1. Shunt options", "points": [
+        "The **VP shunt is most common**; CSF diversion is often to the peritoneum.",
+        "**Pleural or atrial** shunts are used if the abdomen is unsuitable.",
+        "A **lumbar shunt** avoids brain penetration.",
+        "**ETV** treats obstruction without shunt dependence."
+      ]},
+      {"h": "2. Laparoscopy", "points": [
+        "Raised intra-abdominal pressure may impede shunt drainage, so **watch CSF flow** and use **low insufflation pressure**."
+      ]},
+      {"h": "3. Spinal anaesthesia", "points": [
+        "**Spinal anaesthesia is not contraindicated** in a patient with a shunt."
+      ]},
+      {"h": "4. Children", "points": [
+        "Neonatal ICP is normally **0–6 mmHg** and raised ICP may present with **apnoeas**.",
+        "**Avoid VA shunts** in children because of **shunt nephritis**.",
+        "**Correct dehydration in vomiting children** before anaesthesia."
+      ]}
+    ],
+    "followup": "List the indications for a lumbar drain."
+  }
+]

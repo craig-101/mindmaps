@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man with COPD is listed for a right lower lobectomy via an open posterolateral thoracotomy through the 5th intercostal space. He takes no anticoagulants. The surgeon asks whether you will be placing a thoracic epidural.",
+    "questions": [
+      "What are the sources of pain after thoracotomy and how is the chest wall innervated?",
+      "Why does good analgesia matter for this patient?",
+      "Would you choose a thoracic epidural or a paravertebral block? Justify your choice.",
+      "How would you dose your chosen technique postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Pain pathways", "points": [
+        "Pain comes from the **incision, rib retraction, rib fractures and nerve damage**, as well as **chest drains** and haemothorax.",
+        "Each spinal nerve gives a **dorsal ramus to the back** and a **ventral ramus that becomes the intercostal nerve**; T3–6 are the 'typical' intercostal nerves, with lateral cutaneous branches at the mid-axillary line.",
+        "A **posterolateral incision divides muscle but involves a single dermatome**, whereas anterolateral incisions need more rib spread across several dermatomes.",
+        "**Ipsilateral shoulder pain** is referred via the **phrenic nerve** (central diaphragm, mediastinal pleura) and is **not blocked** by regional techniques, so needs systemic analgesia; the vagus supplies bronchi, pericardium and visceral pleura."
+      ]},
+      {"h": "2. Why it matters", "points": [
+        "Poor analgesia leads to **poor cough, atelectasis, pneumonia and PE**, which matters with his COPD.",
+        "**Chronic pain is common: 57% at 3 months and 47% at 6 months**.",
+        "**Regional analgesia is integral to ERAS**, as one part of multimodal analgesia."
+      ]},
+      {"h": "3. TEA vs PVB", "points": [
+        "**Analgesia is equivalent** after open thoracotomy.",
+        "**TEA causes more hypotension, urinary retention, pruritus and PONV**, needs LA plus opioid and often a critical care bed.",
+        "**PVB has a lower haematoma risk**, with anticoagulation only a relative contraindication.",
+        "**PROSPECT prefers PVB**, so PVB is first-line for thoracotomy; note it is **less reliable after pleurectomy or pleurodesis**.",
+        "A surgeon-placed **PVB under direct vision is about as good** as an anaesthetist-placed one."
+      ]},
+      {"h": "4. Dosing", "points": [
+        "Inject **at the incision level** (here the 5th space).",
+        "A **single shot lasts 8–12 h**, using **30–40 ml levobupivacaine 0.25% ± adrenaline 1:400 000**.",
+        "Leave a **catheter for 2–3 days**; a **programmed intermittent bolus (20 ml every 8 h) beats a continuous infusion**."
+      ]}
+    ],
+    "followup": "Is there any evidence that placing the block before incision reduces pain more than placing it afterwards?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 72-year-old woman on apixaban for atrial fibrillation needs a video-assisted thoracoscopic (VATS) wedge resection. The anticoagulant has been withheld but the surgical team want to restart it early, and you are reluctant to place a deep block.",
+    "questions": [
+      "Is a thoracic epidural appropriate for VATS?",
+      "Describe the erector spinae plane block: where is it placed and how does it work?",
+      "What is the role of the serratus anterior plane block?",
+      "What other techniques have been tried, and what is their status?"
+    ],
+    "answer": [
+      {"h": "1. TEA for VATS", "points": [
+        "**PROSPECT does not recommend TEA routinely for VATS**; **PVB or ESPB are preferred**.",
+        "VATS **reduces acute but not chronic pain**, so regional analgesia remains important."
+      ]},
+      {"h": "2. ESPB", "points": [
+        "LA is injected **deep to erector spinae, on the transverse process**; **confirm craniocaudal hydrodissection**.",
+        "It **spreads to the paravertebral space** ('PVB by proxy') and **reliably blocks the dorsal rami**.",
+        "It is **non-inferior to PVB in some VATS trials** and gives **better quality of recovery scores**.",
+        "As a **'superficial' block it is acceptable with antithrombotics**, which suits this patient."
+      ]},
+      {"h": "3. SAPB", "points": [
+        "**Superficial** plane: between latissimus dorsi and serratus; **deep** plane: between serratus and rib, which is **better for catheters**.",
+        "It targets the **lateral cutaneous branches**, so is **unlikely to work for posterolateral incisions**.",
+        "It is **second-line for VATS**; there is a **rare risk of pneumothorax**, and it is also acceptable with antithrombotics."
+      ]},
+      {"h": "4. Other techniques", "points": [
+        "**Intercostal catheters miss the dorsal rami** and carry a **LAST risk**; ICNB is **inferior to PVB at 48 h** after VATS.",
+        "**Intrathecal morphine is no longer recommended**.",
+        "**Intrapleural catheters have been abandoned**.",
+        "If PVB or TEA is impossible, an **ESPB or ICNB catheter** is the fallback."
+      ]}
+    ],
+    "followup": "Why will none of these blocks relieve her ipsilateral shoulder-tip pain?"
+  }
+]

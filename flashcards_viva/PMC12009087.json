@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man with peripheral vascular disease is listed for CABG. He has a left forearm AV fistula planned for future dialysis. You need to site an arterial line before induction.",
+    "questions": [
+      "What are the uses of an arterial line?",
+      "Which site would you choose, and what factors affect your choice?",
+      "How would you optimise your insertion technique?",
+      "What complications may occur and what increases their risk?"
+    ],
+    "answer": [
+      {"h": "1. Uses", "points": [
+        "**Continuous BP monitoring and blood sampling**.",
+        "Management of arrhythmias, assist devices and jet ventilation.",
+        "**Cardiac output and stroke volume variation monitors**.",
+        "Increasingly used for **ECMO and mechanical support**."
+      ]},
+      {"h": "2. Site selection", "points": [
+        "**Radial (94.5%)**: accessible, compressible, with an ulnar collateral supply.",
+        "Check **grafts, fistula plans, radial harvest for CABG and coarctation**, all relevant here, so avoid the left forearm and confirm with the surgeon which radial may be harvested.",
+        "**Brachial/axillary** is accurate but a haematoma threatens arm perfusion; **femoral** best reflects central pressure but risks retroperitoneal bleeding; **dorsalis pedis** risks dislodgement and thrombosis.",
+        "**Allen's test is specific but unreliable**; ultrasound is better."
+      ]},
+      {"h": "3. Insertion technique", "points": [
+        "**Wire techniques** (Seldinger or modified Seldinger) are more successful than direct puncture; **single-wall puncture** is preferred.",
+        "**Extend the wrist about 45°, then relieve it**, to avoid median nerve injury; don't leave it hyperextended.",
+        "**Dynamic ultrasound** increases first-pass success with fewer punctures and haematomas.",
+        "A **micropuncture kit** gives a smaller arteriotomy and less femoral bleeding."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Temporary thrombosis/occlusion about 20%** and **haematoma about 14%**.",
+        "**Haemorrhage 0.5%**; pseudoaneurysm and permanent ischaemia about 0.09%.",
+        "Emboli (axillary/brachial), nerve injury, AV fistula and retained wire.",
+        "Risks: **multiple attempts, PVD, hypotension, large catheter and coagulopathy**, so he is higher risk; seek **early vascular surgery or IR input** if a complication occurs."
+      ]}
+    ],
+    "followup": "How would you remove a femoral arterial catheter, and how long should pressure be applied?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A patient on ICU has had a radial arterial line for 6 days. He is on high-dose noradrenaline. The trace looks flattened, the nurse has recently repositioned him, and blood cultures have grown an organism.",
+    "questions": [
+      "How would you check the accuracy of the arterial trace?",
+      "How does radial pressure compare with central pressure here?",
+      "What is the risk of line infection and how is it prevented?",
+      "How common is arterial line failure and when do incidents occur?"
+    ],
+    "answer": [
+      {"h": "1. Trace accuracy", "points": [
+        "The transducer should be at the **4th intercostal space (right atrial level)** and **zeroed to air**; **re-zero after moving the patient or transducer**.",
+        "Flush with a **300 mmHg bag**; heparin is no better than saline.",
+        "Perform a **square-wave test**: an **overdamped trace underestimates systolic**, while an **underdamped trace overestimates systolic and underestimates diastolic**."
+      ]},
+      {"h": "2. Radial vs central", "points": [
+        "On **high vasopressors, femoral MAP is 3–15 mmHg higher than radial**.",
+        "A femoral line **best reflects central pressure**, so may be considered here."
+      ]},
+      {"h": "3. Infection", "points": [
+        "Bloodstream infection rate is **1–3.4 per 1000 catheter days**, similar to short-term CVCs, so **treat arterial lines like CVCs for infection**.",
+        "**Femoral is 8× radial**, and emergency or theatre insertion carries higher risk.",
+        "**Duration is the strongest predictor**: review daily and **remove promptly when no longer needed**.",
+        "**Scrub the stopcock with alcohol before sampling**."
+      ]},
+      {"h": "4. Failure and incidents", "points": [
+        "Failure includes inaccurate waveform, occlusion and dislodgement; **radial failure 26–31% vs femoral about 5%**.",
+        "**Most incidents occur during maintenance (66%) rather than insertion (15%)**.",
+        "**Accidental intra-arterial drug injection** occurs in 1:3440 to 1:56,000, so **label arterial lines clearly**.",
+        "**Secure the line well** and watch transducer height."
+      ]}
+    ],
+    "followup": "What does a square-wave flush test show, and how would you correct an overdamped trace?"
+  }
+]

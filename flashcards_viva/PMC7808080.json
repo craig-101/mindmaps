@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old, fit man is listed as a day case for an arthroscopic subacromial decompression in the beach chair position. He wants to stay awake and watch the arthroscopy. He is anxious about needles.",
+    "questions": [
+      "What nerves supply the shoulder, and what are the benefits of awake surgery?",
+      "Describe how you would perform an interscalene block.",
+      "How would you conduct the awake case?",
+      "What would you tell him about going home with the block?"
+    ],
+    "answer": [
+      {"h": "1. Innervation and awake benefits", "points": [
+        "The shoulder is supplied by the **cervical (C3–4) and brachial (C5–6) plexuses**; the **suprascapular and axillary nerves are the main supply**, with the **supraclavicular nerves to the cape**.",
+        "Awake surgery **avoids airway and GA complications** and causes **less hypotension in the beach chair**.",
+        "It also means **less PONV and faster recovery**, and he can **watch the arthroscopy**."
+      ]},
+      {"h": "2. Interscalene technique", "points": [
+        "Perform it awake, with **midazolam 1–2 mg** for his anxiety.",
+        "**Trace the plexus up from the subclavian artery**; **C5 lies over a bifid C6**, and **C7 sits on its transverse process**.",
+        "Use an **in-plane posterolateral approach**, avoiding the **dorsal scapular and long thoracic nerves** in middle scalene.",
+        "Inject **ropivacaine 0.75% 10–15 ml** around C5/C6 or the upper trunk (onset about **20 min**), plus **2–3 ml for the supraclavicular nerves**."
+      ]},
+      {"h": "3. Awake conduct", "points": [
+        "Confirm the block by checking **deltoid and biceps weakness**.",
+        "The surgeon should **infiltrate the posterior port site**.",
+        "**10–20% need alfentanil** for pain.",
+        "Sedation is with **midazolam plus propofol TCI with ETCO₂ monitoring**."
+      ]},
+      {"h": "4. Discharge advice", "points": [
+        "**Most arthroscopies go home the same day**.",
+        "**Protect the numb limb in a sling**.",
+        "**1 in 5 describe the 'worst pain imaginable' as the block wears off**, so warn him about rebound pain.",
+        "**Start oral multimodal analgesia early**, before offset."
+      ]}
+    ],
+    "followup": "Shortly after sitting up in the beach chair, his heart rate falls suddenly with hypotension: what is happening and how do you treat it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 74-year-old woman with COPD (FEV1 1.1 litres) is listed for a total shoulder arthroplasty. She is breathless on minimal exertion. The surgeon asks for 'the usual interscalene'.",
+    "questions": [
+      "Why is phrenic nerve palsy a concern after interscalene block, and how common is it?",
+      "What phrenic-sparing options are there and what are their limitations?",
+      "How could you prolong analgesia after shoulder arthroplasty?",
+      "If she has a GA in the beach chair position, what are the key risks?"
+    ],
+    "answer": [
+      {"h": "1. Phrenic nerve palsy", "points": [
+        "Phrenic palsy occurs in **100% with >20 ml using a landmark technique** and in **25–50% even with lower volumes**.",
+        "**FEV1 may fall by up to 40%**, which she may not tolerate.",
+        "**SpO₂ is insensitive**, so **scan the diaphragm** to detect it."
+      ]},
+      {"h": "2. Phrenic-sparing options", "points": [
+        "A **superior trunk block with 10–15 ml** is one option.",
+        "The **supraclavicular block carries a similar phrenic risk** and **may miss the suprascapular nerve**.",
+        "**Suprascapular block** is worse than ISB but better than local anaesthetic; adding an **axillary nerve block (5–7 ml deep to deltoid)** helps, but it is **an analgesic option with GA, not for awake surgery**, and **up to 40% fail**.",
+        "**CPAP or HFNO** can support high-risk patients."
+      ]},
+      {"h": "3. Prolonging analgesia", "points": [
+        "An **interscalene catheter** is used for arthroplasty; **check the tip by ultrasound** and secure it well.",
+        "**Dexamethasone extends a single shot to 20–24 h**.",
+        "**Intra-articular local anaesthetic gives little benefit and risks chondrolysis**."
+      ]},
+      {"h": "4. Beach chair under GA", "points": [
+        "A **second-generation SAD often suffices**, with spontaneous or pressure support ventilation.",
+        "**Keep BP near baseline**, because the **head is above the heart**.",
+        "There is a **risk of cerebral ischaemia and air embolism**.",
+        "**Avoid needling deeply anaesthetised patients**."
+      ]}
+    ],
+    "followup": "What other adverse effects of interscalene block would you include in her consent discussion?"
+  }
+]

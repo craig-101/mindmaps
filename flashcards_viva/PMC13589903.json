@@ -1,0 +1,96 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Two identical patients have the same interscalene block with the same local anaesthetic, one at 08:00 and one at 15:00. The afternoon block lasts longer. Let's talk about circadian rhythms and anaesthesia.'",
+    "questions": [
+      "Describe the body clock.",
+      "How does the clock affect drug action?",
+      "How does it affect pain and analgesia?",
+      "How might anaesthesia affect the clock?"
+    ],
+    "answer": [
+      {
+        "h": "1. The clock",
+        "points": [
+          "The **central clock is the suprachiasmatic nuclei** (~50,000 cells); **clock genes** include period, timeless, cryptochrome, clock and bmal1.",
+          "The **intrinsic period is ~24.3 h**, **reset daily by light**; food and exercise also shift clocks.",
+          "**Peripheral clocks** exist in liver, gut, heart and fat.",
+          "**Melatonin** from the pineal peaks at night (~100 pg/ml) and is **suppressed by light**."
+        ]
+      },
+      {
+        "h": "2. Drug effects",
+        "points": [
+          "There are rhythms in **absorption, distribution, hepatic clearance and excretion**.",
+          "**Local anaesthetics last longest at ~15:00**, explaining the scenario.",
+          "**Neuromuscular blockers** show time-of-day variation in duration, which can **change PACU recovery times**.",
+          "This explains **part of inter-patient variability**."
+        ]
+      },
+      {
+        "h": "3. Pain",
+        "points": [
+          "**Opioid analgesia varies with time of day**.",
+          "**Pain perception is rhythmic**.",
+          "**Chronic pain patterns differ between patients**."
+        ]
+      },
+      {
+        "h": "4. Anaesthesia → clock",
+        "points": [
+          "In animal studies **GA shifts the clock**, by an amount that varies by agent, with **greater shifts during the active phase**.",
+          "Shifts are larger **without strong light cycles**, and GA **may block light entrainment**.",
+          "**Sevoflurane alters period gene acetylation**; **ketamine affects clock genes**; many common drugs target clock-gene products."
+        ]
+      }
+    ],
+    "followup": "Why might ICU patients lose their normal cortisol rhythm?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 79-year-old man is on the ward 2 days after an emergency laparotomy under general anaesthesia. He is sleeping poorly in a brightly lit, noisy bay, is fatigued in the day and has become intermittently confused at night. He received dexamethasone intraoperatively.",
+    "questions": [
+      "How does surgery and anaesthesia disturb sleep and circadian rhythms?",
+      "What features of the hospital environment contribute?",
+      "What interventions could help?",
+      "Would regional anaesthesia have made a difference?"
+    ],
+    "answer": [
+      {
+        "h": "1. Effects in patients",
+        "points": [
+          "Disturbed **sleep timing, quality and architecture**, with **lost REM** and postoperative fatigue.",
+          "**Sleep disruption lasts weeks in 11% after GA vs 5% after regional**.",
+          "**Heart-rate and cortisol rhythms are altered**.",
+          "**Melatonin suppression is associated with postoperative delirium**; **dexamethasone suppresses melatonin** and shifts peripheral clocks."
+        ]
+      },
+      {
+        "h": "2. Environment",
+        "points": [
+          "**Constant dim light, noise and night-time care**.",
+          "**Pain, anxiety and illness**.",
+          "**ICU patients lose their cortisol rhythm**."
+        ]
+      },
+      {
+        "h": "3. Interventions",
+        "points": [
+          "**Bright morning light (>10,000 lux, ≥30 min)** and **dark, quiet nights**.",
+          "**Timed meals and mobilisation** to reinforce peripheral clocks.",
+          "**Melatonin** before and after surgery has **limited evidence**.",
+          "**Dexmedetomidine** promotes natural sleep pathways and is associated with **less delirium**."
+        ]
+      },
+      {
+        "h": "4. Regional anaesthesia",
+        "points": [
+          "**Regional anaesthesia is less disruptive** to sleep and circadian rhythm.",
+          "Prolonged sleep disruption was **less than half as common** after regional (5%) as after GA (11%).",
+          "Dexamethasone **suppresses melatonin and shifts peripheral clocks**, which is relevant given his intraoperative dose."
+        ]
+      }
+    ],
+    "followup": "How do neuromuscular blocking drugs vary with time of day, and why does it matter in recovery?"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {"q": "Give key epidemiological facts and the classification of atrial fibrillation.", "a": ["Prevalence ~2%, rising with age", "~20% of strokes due to AF", "Paroxysmal <7 days", "Persistent >7 days; long-standing persistent >1 year"], "topic": "AF facts"},
+  {"q": "Describe the mechanisms of atrial fibrillation.", "a": ["Atrial remodelling and re-entry", "Pulmonary vein triggers", "Left atrial dilation and stasis", "Left atrial appendage is the main thrombus site"], "topic": "Mechanism"},
+  {"q": "Outline the five steps of AF management.", "a": ["Rate control", "Treat precipitants", "Treat cardiovascular comorbidity", "Anticoagulate", "Then rhythm control"], "topic": "Five steps"},
+  {"q": "How are stroke and bleeding risks balanced in AF?", "a": ["Anticoagulate if CHA₂DS₂-VASc ≥1 in males, ≥2 in females", "Warfarin reduces stroke by 66%", "DOACs cause less intracranial bleeding", "HAS-BLED ≥3 indicates high bleeding risk"], "topic": "Stroke vs bleed"},
+  {"q": "What precautions are needed before DC cardioversion of AF?", "a": "If AF has lasted >48 h, give 3 weeks of oral anticoagulation first or perform TOE to exclude thrombus. DCCV is best for acute AF; drug options include flecainide and amiodarone.", "topic": "Cardioversion"},
+  {"q": "Describe left atrial appendage closure and its complications.", "a": ["Devices: Watchman, Amplatzer, Amulet; Lariat uses a suture without implant", "TOE before and after", "Complications: tamponade, device embolisation"], "topic": "LAA closure"},
+  {"q": "What is the principle of catheter ablation for AF?", "a": "Pulmonary vein isolation via transseptal puncture guided by TOE; it is better than antiarrhythmic drugs, and persistent AF needs additional substrate ablation.", "topic": "Catheter ablation"},
+  {"q": "Compare radiofrequency and cryoablation energy sources.", "a": ["Radiofrequency: heat", "Cryoablation: −50 to −70 °C", "Cryo is reversible near the AV node", "Cryoballoon 180–300 s per vein; risk of phrenic nerve palsy"], "topic": "Energy"},
+  {"q": "List the complications of AF catheter ablation.", "a": ["Cardiac tamponade", "Stroke and air emboli", "Phrenic nerve palsy (cryo)", "Atrio-oesophageal fistula"], "topic": "Ablation complications"},
+  {"q": "A patient becomes suddenly hypotensive during AF ablation in the catheter lab. What is your immediate concern and investigation?", "a": "Cardiac tamponade; perform echocardiography urgently.", "topic": "Ablation complications"},
+  {"q": "What is the significance of three pacing leads on a preoperative chest X-ray?", "a": "It indicates cardiac resynchronisation therapy, implying severe heart failure; know the device type and plan device management before surgery.", "topic": "Devices"},
+  {"q": "What newer cardiac rhythm devices reduce the need for lead extraction?", "a": "Leadless pacemakers and subcutaneous ICDs.", "topic": "Devices"},
+  {"q": "What are the anaesthetic considerations for electrophysiology procedures?", "a": ["Sedation or GA in the lab", "Remote site: prepare accordingly", "Watch the diaphragm during right-sided cryoablation", "Check anticoagulation before DCCV"], "topic": "Anaesthesia"}
+]

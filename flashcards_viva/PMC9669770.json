@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman is on day 6 after aneurysmal subarachnoid haemorrhage. Her Na⁺ has fallen from 138 to 124 mmol/l over 36 hours and she is becoming drowsy. She is in negative fluid balance, with a urine Na⁺ of 65 mmol/l.",
+    "questions": [
+      "How is sodium normally regulated, and how common is hyponatraemia in neurosurgical patients?",
+      "What are the causes, and how do you distinguish SIADH from cerebral salt wasting?",
+      "How would you treat her?",
+      "How fast would you correct her sodium and why?"
+    ],
+    "answer": [
+      {"h": "1. Homeostasis and epidemiology", "points": [
+        "Normal Na⁺ is **135–145 mmol/l** and osmolality **280–295 mOsm/kg**.",
+        "**ADH** drives water reabsorption in the collecting duct; **RAAS** retains Na⁺ and water; **ANP/BNP** cause natriuresis.",
+        "Hyponatraemia affects up to 15% of inpatients, but **50% after SAH**, 15–20% after TBI and 10–15% with tumours.",
+        "Hers is **severe (<125)** and **acute (<48 h)**, which risks cerebral oedema."
+      ]},
+      {"h": "2. Causes", "points": [
+        "**SIADH**: euvolaemic, urine Na⁺ >20 mmol/l.",
+        "**Cerebral salt wasting**: **hypovolaemic**, urine Na⁺ >40 mmol/l — her negative balance and high urine Na⁺ fit CSWS.",
+        "**Adrenal insufficiency**, e.g. with pituitary tumours.",
+        "**Drugs**: carbamazepine, SSRIs, thiazides."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "CSWS: **replace with 0.9% saline**, hypertonic saline if needed, and **fludrocortisone 0.1–0.4 mg/day**; **no DDAVP**.",
+        "She is symptomatic: give **150 ml 3% saline over 20 min**, repeated as needed.",
+        "Even if this were SIADH, **never fluid-restrict after SAH**, because hypovolaemia risks **vasospasm-related ischaemia**.",
+        "Know the sodium content of your fluids."
+      ]},
+      {"h": "4. Rate of correction", "points": [
+        "**Aim for +5 mmol/l in the first hour**.",
+        "**Stop at Na⁺ 130** or a rise of **10 mmol/l in 24 h**.",
+        "Faster correction risks **osmotic demyelination**."
+      ]}
+    ],
+    "followup": "How would your management differ if she were euvolaemic with a urine sodium of 30 mmol/l and no vasospasm risk?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man has had transsphenoidal resection of a pituitary macroadenoma. Twelve hours later he has passed 1300 ml of urine in 4 hours. His serum Na⁺ is 149 mmol/l and serum osmolality 310 mOsm/kg; urine osmolality is 180 mOsm/kg and specific gravity 1.003. Blood glucose is normal.",
+    "questions": [
+      "What is the diagnosis and how is it confirmed?",
+      "What are the causes of cranial diabetes insipidus and their implications?",
+      "How would you treat him?",
+      "What might happen to his sodium over the next week?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "This is **cranial diabetes insipidus** from ADH failure.",
+        "Criteria: **urine >1000 ml in 4 h**, **specific gravity ≤1.005**, **serum osmolality >305 with urine osmolality <350 mOsm/kg** — he meets all of them.",
+        "**Exclude hyperglycaemia and hypercalcaemia** as causes of polyuria.",
+        "Hypernatraemia is Na⁺ >145 (severe >160); brain dehydration can cause seizures and coma."
+      ]},
+      {"h": "2. Causes", "points": [
+        "**Pituitary or craniopharyngioma surgery**; stalk transection gives **permanent** DI.",
+        "DI after **brain injury** carries a poor prognosis.",
+        "**Adipsic DI** has a high mortality.",
+        "Hypernatraemia also follows SAH, TBI and osmotherapy (mannitol, hypertonic saline, 8.4% bicarbonate)."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "If awake, let him **drink to thirst**; otherwise **NG water or 5% glucose**.",
+        "**DDAVP in small doses**: IV 1–2 µg or nasal 10–20 µg.",
+        "**Lower Na⁺ by <10 mmol/l per 24 h**.",
+        "Intraoperative polyuria should be monitored and treated after surgery."
+      ]},
+      {"h": "4. Triphasic response", "points": [
+        "Post-pituitary DI occurs **within 48 h (4–30%)**.",
+        "Around **days 3–4** an **SIADH-like hyponatraemia** can follow — so beware over-treating with DDAVP.",
+        "Then there may be **permanent DI**.",
+        "**Involve endocrinology if it lasts >1 week**; monitor fluid balance and sodium daily."
+      ]}
+    ],
+    "followup": "Is there a safe minimum sodium level for elective surgery, and how would you approach a patient with chronic mild hyponatraemia at preassessment?"
+  }
+]

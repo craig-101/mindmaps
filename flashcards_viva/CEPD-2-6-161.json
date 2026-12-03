@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Nitric oxide was identified as an endogenous mediator in 1987, although nitroglycerine had been used for angina since 1879. Tell me about its physiology and the drugs that work through it.'",
+    "questions": [
+      "How is nitric oxide synthesised and eliminated?",
+      "Describe the isoforms of NO synthase and their roles.",
+      "How does NO relax vascular smooth muscle?",
+      "Compare sodium nitroprusside and the organic nitrates."
+    ],
+    "answer": [
+      {"h": "1. Synthesis", "points": [
+        "Made from **L-arginine by NO synthase**; about 1 mM is produced per day.",
+        "It is **metabolised to nitrite and nitrate**, which are excreted by the kidney.",
+        "Atmospheric NOx is a pollutant but is not biologically active at atmospheric levels."
+      ]},
+      {"h": "2. NOS isoforms", "points": [
+        "**eNOS** (endothelial) responds to shear stress and produces vasodilatation.",
+        "**nNOS** (neuronal) acts as a NANC neurotransmitter.",
+        "**iNOS** (inducible) is involved in inflammation and host defence, and **may cause the vasodilatation of septic shock**."
+      ]},
+      {"h": "3. Mechanism", "points": [
+        "NO **activates guanylate cyclase**, raising cGMP.",
+        "**Raised cGMP lowers smooth-muscle Ca²⁺**, causing relaxation.",
+        "Arteries are thereby kept partly relaxed, and vessel **calibre is matched to flow**."
+      ]},
+      {"h": "4. NO donors", "points": [
+        "**Sodium nitroprusside** is a direct donor with a very short half-life and is an **equal arterial and venous dilator**.",
+        "It is light-sensitive and releases **5 cyanides per NO**, so monitor for cyanide toxicity (acidosis); it also reverses HPV and causes reflex tachycardia.",
+        "**Organic nitrates** (GTN, isosorbide) need **thiol groups** to release NO and are more venodilator than arterial.",
+        "Nitrates have high first-pass metabolism, so are given IV, SL or transdermally; **tolerance from thiol depletion** means nitrate-free intervals are needed."
+      ]}
+    ],
+    "followup": "Why does sodium nitroprusside worsen oxygenation in some patients?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man on the cardiac ICU after mitral valve replacement has a failing right ventricle with high pulmonary artery pressures and a PaO₂ of 8 kPa on FiO₂ 0.6. The cardiac surgeon asks about inhaled nitric oxide.",
+    "questions": [
+      "Why might inhaled NO help him?",
+      "How does inhaled NO improve V/Q matching, and what dose would you use?",
+      "What are its side-effects and how will you monitor it?",
+      "What is the evidence for inhaled NO in adults and neonates?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "Inhaled NO is a **selective pulmonary vasodilator**: it is inactivated by haemoglobin, so causes **no systemic hypotension**.",
+        "**RV failure after MVR** or transplant is an accepted adult indication.",
+        "It can also be used to test the reversibility of pulmonary hypertension."
+      ]},
+      {"h": "2. V/Q and dose", "points": [
+        "Inhaled NO reaches the **best-ventilated alveoli** and diverts blood flow to them, improving V/Q matching.",
+        "Effect begins from **0.5 ppm**, with a maximum at **10–20 ppm**.",
+        "**Excess dose reaches poorly ventilated areas** too, so higher doses can worsen PaO₂.",
+        "It is supplied as 1000 ppm in nitrogen."
+      ]},
+      {"h": "3. Side-effects and monitoring", "points": [
+        "**Methaemoglobinaemia**.",
+        "**Rebound** on abrupt cessation, so **wean slowly**.",
+        "It may **raise left atrial pressure** in NYHA IV failure.",
+        "**Monitor NO and NO₂** concentrations."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "In neonates with **PPHN** (right-to-left shunting), iNO **reduces the need for ECMO**: a proven benefit, replacing older treatments such as alkalosis and tolazoline.",
+        "In adult type 1 respiratory failure, PaO₂ rises **≥25% in about two-thirds** of patients.",
+        "But **no mortality benefit** has been shown in adults."
+      ]}
+    ],
+    "followup": "The team wants to block NO production in a patient with septic shock. What does the evidence say?"
+  }
+]

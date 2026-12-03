@@ -1,0 +1,133 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with severe aortic stenosis and known three-vessel coronary disease is having a hemicolectomy. After induction his BP falls to 80/40 mmHg and HR rises to 115 bpm. ST depression appears in V5.",
+    "questions": [
+      "What determines coronary blood flow?",
+      "Why is this patient particularly vulnerable to ischaemia?",
+      "What are the determinants of myocardial oxygen demand?",
+      "How do anaesthetic agents affect the coronary circulation, and which would you avoid?"
+    ],
+    "answer": [
+      {
+        "h": "1. Determinants of flow",
+        "points": [
+          "Perfusion pressure is the **aortic diastolic pressure (or MAP)**; the downstream pressure is the **zero-flow pressure, not coronary sinus pressure**.",
+          "**CPP = DBP − LVEDP**; here a DBP of 40 mmHg leaves little perfusion pressure.",
+          "The **subendocardium is perfused only in diastole**.",
+          "Flow is also controlled by **metabolic (O₂, CO₂, adenosine), neural and humoral** factors; **autoregulation** holds flow constant at MAP 60–140 mmHg, and his MAP (~53 mmHg) is below that range."
+        ]
+      },
+      {
+        "h": "2. Vulnerability",
+        "points": [
+          "**Aortic stenosis** causes **concentric LVH and a high LVEDP**: more wall stress and less perfusion, often with **coexisting coronary disease**.",
+          "With a **critical stenosis flow can't rise with demand**; symptoms appear at >50% stenosis and flow is impaired at >75%.",
+          "**Tachycardia shortens diastole**, cutting subendocardial perfusion while raising demand."
+        ]
+      },
+      {
+        "h": "3. Demand",
+        "points": [
+          "Demand depends on **HR, contractility and wall stress**.",
+          "**Wall stress = pressure × radius / thickness**.",
+          "So **protect diastolic pressure and avoid tachycardia**."
+        ]
+      },
+      {
+        "h": "4. Anaesthetic agents",
+        "points": [
+          "**Propofol** causes less myocardial depression than thiopentone; **etomidate** is the most stable but causes adrenal suppression.",
+          "**Ketamine raises HR and MAP**, which is **bad with fixed stenoses** (though useful in tamponade).",
+          "**Volatiles** cause mild coronary dilation and **anaesthetic preconditioning**.",
+          "Anaemia, tachycardia and dipyridamole are poorly tolerated with critical stenoses."
+        ]
+      }
+    ],
+    "followup": "Describe the three theories of coronary autoregulation."
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman who had an orthotopic heart transplant 4 years ago is having a laparoscopic cholecystectomy. During insufflation her HR falls to 45 bpm and BP to 85/50 mmHg.",
+    "questions": [
+      "Why is the transplanted heart different, and how would you treat this bradycardia?",
+      "What coronary disease would you expect, and how would it present?",
+      "How does a continuous-flow LVAD alter the coronary circulation?"
+    ],
+    "answer": [
+      {
+        "h": "1. Denervation and treatment",
+        "points": [
+          "The **transplanted heart is denervated**, so there is **no reflex response** to changes in pressure.",
+          "**Ephedrine and atropine are ineffective**: atropine won't speed a transplanted heart.",
+          "Use **direct-acting agents: adrenaline or isoprenaline**."
+        ]
+      },
+      {
+        "h": "2. Allograft vasculopathy",
+        "points": [
+          "**Allograft vasculopathy affects >50% at 3 yrs and >80% at 5 yrs**.",
+          "**Ischaemia is silent**, so **assume coronary artery disease after 2 years**; at 4 years she should be managed as having CAD.",
+          "So **protect diastolic pressure and avoid tachycardia**, as for any patient with coronary disease."
+        ]
+      },
+      {
+        "h": "3. LVAD",
+        "points": [
+          "**Non-pulsatile flow blunts coronary flow reserve**.",
+          "**Flow-mediated vasodilation is reduced**: **less NO is made and more is degraded**.",
+          "**Free haemoglobin and microparticles** contribute."
+        ]
+      }
+    ],
+    "followup": "Which papillary muscle is more vulnerable after MI, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a coronary angiogram and says: 'Describe the anatomy of the coronary circulation and its clinical relevance.'",
+    "questions": [
+      "Describe the coronary arteries and what they supply.",
+      "What is coronary dominance, and what variations are important?",
+      "How does the heart drain its venous blood?",
+      "What mechanical complications can follow an MI?"
+    ],
+    "answer": [
+      {
+        "h": "1. Arteries",
+        "points": [
+          "The **RCA and left main** arise from ostia in the aortic root.",
+          "**LAD** gives diagonals and septals and supplies **most of the LV**; the **circumflex** gives obtuse marginals to the **lateral wall**.",
+          "**RCA** supplies the RA, RV, **SA node and usually the AV node**.",
+          "The **PDA** supplies the **posterior third of the septum**."
+        ]
+      },
+      {
+        "h": "2. Dominance and variants",
+        "points": [
+          "**Right dominant ~70%, left ~10%, codominant 20%**.",
+          "**Myocardial bridging** occurs in 0.15–25%, usually the LAD.",
+          "**Abnormal ostia** are more common with a **bicuspid aortic valve**.",
+          "**Collaterals** may be intra- or intercoronary."
+        ]
+      },
+      {
+        "h": "3. Venous drainage",
+        "points": [
+          "**Great cardiac vein → coronary sinus → RA**.",
+          "**Anterior cardiac veins** drain directly to the RA.",
+          "**Thebesian veins** drain into the chambers."
+        ]
+      },
+      {
+        "h": "4. Post-MI complications",
+        "points": [
+          "**Papillary muscle rupture** occurs in <0.25% with ~40% mortality; the **posteromedial muscle has a single blood supply** so is more vulnerable.",
+          "**VSD at 3–5 days**, 70% with anterior/apical infarcts.",
+          "**Delay surgery if stable**, so the scar can hold sutures.",
+          "Atherosclerosis **starts in childhood**, is inflammatory, and plaques rupture at the **shoulder**."
+        ]
+      }
+    ],
+    "followup": "What is the zero-flow pressure, and why is it the true downstream pressure for coronary flow?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman is having resection of a glioma adjacent to the motor cortex. The neurosurgeons request motor evoked potential (MEP) and SSEP monitoring. She weighs 70 kg and is otherwise well.",
+    "questions": [
+      "What modalities of neuromonitoring are available, and why is it used here?",
+      "How would you plan your anaesthetic to allow monitoring?",
+      "What physiological factors affect the signals?",
+      "What safety issues are specific to MEP monitoring?"
+    ],
+    "answer": [
+      {"h": "1. Modalities and rationale", "points": [
+        "Monitoring is **free-running (EMG) or evoked**: **SSEPs** (dorsal columns → sensory cortex), **MEPs** (transcranial or direct cortical → muscle), corticobulbar MEPs, BAEPs, VEPs and brainstem reflexes; language mapping needs an awake patient.",
+        "Anatomy varies and **imaging misses white-matter tracts**, so monitoring **allows a wider resection more safely**.",
+        "**MEPs detect ischaemia about 15 min before SSEPs**, because motor pathways have **less perfusion redundancy**.",
+        "There is **no UK consensus**, so practice varies."
+      ]},
+      {"h": "2. Anaesthetic technique", "points": [
+        "**Propofol–remifentanil TIVA is preferred**, as volatiles cause **dose-dependent depression, with MEPs most sensitive**.",
+        "**NMBAs abolish MEPs and EMG**, and **rocuronium's effect on MEPs can outlast clinical block**.",
+        "**Dexmedetomidine 0.3–0.5 µg/kg/h is acceptable**; low-dose midazolam has minimal effect; ketamine enhances signals but a large bolus reduces MEPs.",
+        "**Record baselines once anaesthesia is stable** and **avoid changing technique during monitoring**; use a vasopressor infusion to support MAP."
+      ]},
+      {"h": "3. Physiology", "points": [
+        "**Hypothermia slows conduction by 15% per °C**, so keep temperature **within about 2°C of baseline**.",
+        "**Hypocapnia causes vasoconstriction and signal loss.**",
+        "Keep **haematocrit >30%** and avoid hypoxia.",
+        "**Below the autoregulation threshold, falling MAP reduces SSEPs and MEPs.**"
+      ]},
+      {"h": "4. Safety", "points": [
+        "A **bite block is needed for all MEP cases**.",
+        "**Patient movement can dislodge lines**, so take care near the tracheal tube and lines.",
+        "**Needle electrodes** require sharps care and can cause bleeding."
+      ]}
+    ],
+    "followup": "Which neuromonitoring modalities are most resistant to anaesthetic agents?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During the same resection, the neurophysiologist announces that the left-hand MEP amplitude has fallen by 60% from baseline. The right side is unchanged. MAP is 65 mmHg, temperature 36.0°C, PaCO₂ 4.6 kPa.",
+    "questions": [
+      "What are the alert criteria for SSEPs and MEPs?",
+      "What is the team response to a signal change?",
+      "What does the pattern of change suggest?",
+      "What happens if the signals don't recover?"
+    ],
+    "answer": [
+      {"h": "1. Alert criteria", "points": [
+        "Signals are judged on **amplitude, latency and waveform pattern**.",
+        "**SSEP alert: amplitude ↓50% or latency ↑10%.**",
+        "**MEP (and BAEP) alert: about 50% fall in amplitude**, so a 60% fall qualifies.",
+        "**Needing a stronger stimulus** to get the same response is also a warning."
+      ]},
+      {"h": "2. Team response", "points": [
+        "**Pause, announce the alert and inform seniors**.",
+        "**Neurophysiologist**: repeat, check electrodes and artefact.",
+        "**Anaesthetist**: check depth, NMB, position, Hb, CO₂ and temperature; raise **MAP to ≥70 mmHg or 10–20% above baseline**, which applies with MAP 65.",
+        "**Surgeon**: stop and reverse the last manoeuvre, irrigate, consider papaverine."
+      ]},
+      {"h": "3. Interpretation", "points": [
+        "**Anaesthetic causes produce global change**, whereas **surgical injury produces focal or asymmetrical change**.",
+        "A unilateral loss like this suggests a surgical cause, but also **check neck and limb position**.",
+        "Hypocapnia can cause vasoconstriction and signal loss, so PaCO₂ is worth reviewing."
+      ]},
+      {"h": "4. If no recovery", "points": [
+        "**Recovery may take 30 min or more.**",
+        "Consider **burst suppression** as a contributing factor.",
+        "The team should **review whether to continue** the resection; multidisciplinary communication is key."
+      ]}
+    ],
+    "followup": "Why might clonidine be a problem in a patient having MEP monitoring?"
+  }
+]

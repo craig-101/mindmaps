@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man had an out-of-hospital VF arrest while jogging. Bystander CPR was started and he had ROSC after two shocks. He arrives on ICU intubated and sedated, with a temperature of 37.8 °C and a BP of 85/50 mmHg. ECHO shows global LV hypokinesia.",
+    "questions": [
+      "What are the survival figures for out-of-hospital and in-hospital arrest?",
+      "What is the post-resuscitation syndrome?",
+      "What are your priorities for his early ICU care?",
+      "How would you interpret the poor LV function?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology", "points": [
+        "Out-of-hospital arrest: **~30 000 a year in England**, with survival to discharge of **7.9%** (up to 25% in parts of Europe).",
+        "In-hospital arrest: **1.6 per 1000 admissions**, survival **18.4%** – **49% for shockable** and **11% for non-shockable** rhythms.",
+        "**Rhythm and location matter** for survival.",
+        "The chain of survival is early recognition, early CPR, early defibrillation and post-resuscitation care."
+      ]},
+      {"h": "2. Post-resuscitation syndrome", "points": [
+        "**Brain injury**.",
+        "**Myocardial dysfunction (stunning)**.",
+        "A systemic **ischaemia–reperfusion response**.",
+        "The **precipitating pathology** that caused the arrest."
+      ]},
+      {"h": "3. Early ICU care", "points": [
+        "ABC and **treat the cause** of the arrest.",
+        "Control temperature at **32–36 °C** and **avoid fever** – his 37.8 °C needs addressing.",
+        "**TTM at 36 °C still needs active control**; it is not simply 'no cooling'.",
+        "Use a **care bundle on admission**."
+      ]},
+      {"h": "4. LV function", "points": [
+        "**Early cardiac stunning often recovers**, so early poor LV function should not drive pessimistic decisions.",
+        "In the **first 72 h**, futility judgements rest on **non-neurological factors**: severity of illness, physiological reserve and reversibility.",
+        "Any such discussion should include the family."
+      ]}
+    ],
+    "followup": "If treatment is withdrawn on non-neurological grounds in the first 72 h, what else should you consider?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Four days after an in-hospital asystolic arrest with a long downtime, a 67-year-old woman remains unresponsive. She was cooled and has been rewarmed, and sedation was stopped 48 h ago. Her family ask whether she will wake up.",
+    "questions": [
+      "When is it appropriate to prognosticate, and what must be excluded first?",
+      "Which clinical signs suggest a poor outcome?",
+      "What electrophysiological, biomarker and imaging tests can help?",
+      "How should these be combined, and what pitfalls exist?"
+    ],
+    "answer": [
+      {"h": "1. Timing", "points": [
+        "**Not before 72 h after ROSC**.",
+        "Only **after rewarming** and once **sedation has cleared**.",
+        "**Exclude confounders** that could depress neurological function.",
+        "If uncertain, **repeat the assessment**."
+      ]},
+      {"h": "2. Clinical examination", "points": [
+        "**Absent pupil and corneal reflexes**.",
+        "**Motor response no better than extension**.",
+        "**Status myoclonus early** after arrest.",
+        "**Single signs are not enough** on their own."
+      ]},
+      {"h": "3. Investigations", "points": [
+        "**SSEP**: bilaterally absent N20 responses.",
+        "**EEG**: suppression or burst suppression, an **unreactive EEG**, or status epilepticus.",
+        "**Neuron-specific enolase**: high or rising levels are concerning, but **haemolysis affects NSE**, so use with other tests.",
+        "**CT**: loss of grey–white ratio and diffuse oedema; **MRI DWI** on days 2–5 showing widespread injury."
+      ]},
+      {"h": "4. Multimodal approach", "points": [
+        "**Combine at least two predictors** – prognostication must be multimodal.",
+        "**Avoid the self-fulfilling prophecy**, where withdrawal based on a premature prediction causes the poor outcome.",
+        "Measure outcomes using **CPC or mRS**.",
+        "Survivors need **coordinated neurorehabilitation**; if withdrawing, **offer organ donation**."
+      ]}
+    ],
+    "followup": "Why might a single high NSE value be misleading?"
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man is on ICU 5 days after a laparotomy. He has high nasogastric drainage, has been on furosemide and gentamicin, and has an alcohol history. Despite 3 days of potassium replacement his K⁺ is 3.1 mmol/l, and he now has runs of polymorphic VT with a twisting pattern. Plasma Mg²⁺ is 0.45 mmol/l.",
+    "questions": [
+      "What is the normal plasma magnesium, and how is magnesium distributed and regulated in the body?",
+      "What has caused his hypomagnesaemia?",
+      "What clinical features of hypomagnesaemia would you look for?",
+      "How will you replace his magnesium now and afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Physiology", "points": [
+        "Normal plasma magnesium is **0.7–1.05 mmol/l**; only the **ionised fraction is active**.",
+        "It is the **4th commonest cation** and the **2nd commonest intracellular cation**; about half is in soft tissue and most of the rest in bone, so plasma levels reflect a small part of the total.",
+        "The kidney controls balance: it is reabsorbed mainly in the **thick ascending limb**, and only about **1% of the filtered load** is excreted.",
+        "**PTH** increases absorption and reduces excretion, whereas **aldosterone increases excretion**."
+      ]},
+      {"h": "2. Causes in this patient", "points": [
+        "**GI losses**: his high nasogastric drainage loses magnesium.",
+        "**Renal losses**: loop diuretics such as furosemide and **gentamicin** increase renal wasting (ciclosporin does the same).",
+        "**Poor intake**: alcohol excess is a classic cause, as are old age and TPN.",
+        "**Shift into cells** can also occur with insulin and massive citrated transfusion.",
+        "It is very common in this setting: hypomagnesaemia is found in about **65% of ICU patients**, which is why levels should be checked routinely in ICU and post-bypass patients."
+      ]},
+      {"h": "3. Clinical features", "points": [
+        "**Arrhythmias, including torsades de pointes**, which is the likely rhythm here, and increased susceptibility to **digoxin toxicity**.",
+        "Neuromuscular excitability: **myoclonus, stridor, tetany and fits**; psychiatric disturbance may also occur.",
+        "It is associated with **hypokalaemia and hypocalcaemia**: a low K⁺ that will not correct despite replacement should make you **think of low magnesium**."
+      ]},
+      {"h": "4. Replacement", "points": [
+        "Acutely, for a malignant arrhythmia: **8 mmol over 15 minutes**, repeated if malignant tachyarrhythmias persist.",
+        "For chronic losses: **35–70 mmol over 12–15 hours**.",
+        "Then **maintenance of 10–20 mmol/day** while losses continue.",
+        "Remember magnesium is a **physiological calcium antagonist** and vasodilator, so monitor blood pressure, reflexes, breathing and levels during infusions."
+      ]}
+    ],
+    "followup": "If he needed a laparotomy for a leak tomorrow, how would his magnesium status and its replacement affect your anaesthetic?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old primigravida, 70 kg, had an eclamptic fit 2 hours ago and is on a magnesium sulfate infusion. The obstetricians now want a category 2 caesarean section and the platelet count precludes neuraxial block, so general anaesthesia is planned. The midwife reports she has become weak and drowsy and her breathing seems shallow.",
+    "questions": [
+      "What is the evidence for magnesium in eclampsia, and what regimen is used?",
+      "What concerns you about her weakness, and how would you manage magnesium toxicity?",
+      "How does magnesium affect your induction?",
+      "How does magnesium interact with neuromuscular blocking drugs?"
+    ],
+    "answer": [
+      {"h": "1. Magnesium in eclampsia", "points": [
+        "The **Collaborative Eclampsia Trial** showed magnesium was superior to **diazepam and phenytoin** for preventing recurrent fits.",
+        "Regimen: a **4 g loading dose then 1 g/h**, continued for **24 hours after the last fit**.",
+        "The target plasma level is about **2–4 mmol/l**, which is well above the normal range of 0.7–1.05 mmol/l."
+      ]},
+      {"h": "2. Possible hypermagnesaemia", "points": [
+        "Hypermagnesaemia is **mostly iatrogenic**, and overdose during pre-eclampsia treatment is the classic cause; renal failure, antacids and purgatives are others.",
+        "It progresses from **nausea to weakness to cardiorespiratory arrest**, so weakness with shallow breathing is a warning sign.",
+        "Stop the infusion, check a level, and support breathing.",
+        "The antidote is **IV calcium 2.5–5 mmol**, because magnesium is a physiological calcium antagonist; diuresis and, if needed, dialysis remove it.",
+        "Infusions should always be monitored with **reflexes, breathing and plasma levels**."
+      ]},
+      {"h": "3. Induction", "points": [
+        "Magnesium vasodilates, so **expect more hypotension** with induction agents.",
+        "It **blunts the pressor response to intubation** (40 mg/kg has been used for this), which is useful in a hypertensive pre-eclamptic.",
+        "**Avoid hyperventilation**, which shifts magnesium into cells.",
+        "If she is also on **nifedipine**, expect more hypotension and more neuromuscular block."
+      ]},
+      {"h": "4. Neuromuscular block", "points": [
+        "Magnesium **reduces acetylcholine release at the neuromuscular junction**.",
+        "It **potentiates all non-depolarising neuromuscular blockers**; in one case rocuronium lasted **four times longer**.",
+        "A **single dose of suxamethonium is unaffected**.",
+        "Reduce non-depolarising doses and **use a nerve stimulator** to guide dosing and reversal."
+      ]}
+    ],
+    "followup": "Which patients with neuromuscular disease need extreme care if magnesium is given, and why?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Magnesium is used for many things in anaesthesia and intensive care. Let us talk about its uses beyond eclampsia and electrolyte replacement, and when you would be cautious with it.'",
+    "questions": [
+      "What are the main physiological actions of magnesium that explain its uses?",
+      "Give some perioperative and critical care indications, with doses where known.",
+      "When should magnesium be avoided or used with caution?",
+      "Is there a role for magnesium after myocardial infarction?"
+    ],
+    "answer": [
+      {"h": "1. Actions", "points": [
+        "Magnesium is a **physiological calcium antagonist**.",
+        "It is a **co-factor for ATP and the Na⁺/K⁺-ATPase**, which helps explain its links with potassium handling and arrhythmias.",
+        "It **reduces acetylcholine release at the neuromuscular junction**.",
+        "It **vasodilates and inhibits platelets**."
+      ]},
+      {"h": "2. Indications", "points": [
+        "**Arrhythmia prophylaxis after cardiopulmonary bypass**; magnesium should be checked in post-bypass patients.",
+        "**Phaeochromocytoma**: 40–60 mg/kg then 2 g/h, using its vasodilator and calcium-antagonist effects.",
+        "**Refractory bronchospasm**.",
+        "**Autonomic instability in tetanus**.",
+        "Blunting the **pressor response to intubation** at 40 mg/kg."
+      ]},
+      {"h": "3. Cautions", "points": [
+        "**Avoid in AV block**, given its calcium-antagonist action.",
+        "**Myasthenia and muscular dystrophy** need extreme care because magnesium reduces acetylcholine release and potentiates block.",
+        "With **nifedipine** there is more hypotension and neuromuscular block.",
+        "Correct low magnesium **before non-urgent surgery**, and reduce non-depolarising relaxant doses when it has been given."
+      ]},
+      {"h": "4. After MI", "points": [
+        "**ISIS-4 showed no benefit** from magnesium after myocardial infarction, so it is not used routinely for that."
+      ]}
+    ],
+    "followup": "How would you recognise and treat magnesium toxicity during a phaeochromocytoma infusion?"
+  }
+]

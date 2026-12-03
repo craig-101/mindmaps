@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman in established labour requests an epidural. Her husband has read online that 'epidurals cause paralysis' and asks you what the real risk is. Later the same day, a 74-year-old man on enoxaparin is listed for a laparotomy and you consider a thoracic epidural.",
+    "questions": [
+      "What was NAP3 and how was it designed?",
+      "What figures would you quote for permanent harm and for death or paraplegia?",
+      "How does the risk differ between obstetric and perioperative epidurals, and why?",
+      "What reassurance can you give about outcome if a complication does occur?"
+    ],
+    "answer": [
+      {"h": "1. NAP3 design", "points": [
+        "NAP3 combined a **2-week national census** of activity, to provide the denominator, with a **1-year registry of major complications**.",
+        "The census estimated **707,455 central neuraxial blocks a year** in the UK NHS, dominated by spinals and obstetric epidurals, but including CSE, caudal, perioperative epidural, chronic pain and paediatric blocks.",
+        "An **expert panel** judged causation, severity and outcome.",
+        "**Permanent harm was defined as symptoms lasting >6 months**."
+      ]},
+      {"h": "2. Headline figures", "points": [
+        "There were 84 reports, of which **52 met inclusion criteria**.",
+        "Permanent harm: **4.2 per 100,000 (pessimistic) to 2.0 per 100,000 (optimistic)** — roughly 1 in 24,000 to 1 in 50,000.",
+        "Death or paraplegia: **1.8 per 100,000 (pessimistic) to 0.7 per 100,000 (optimistic)** — roughly 1 in 55,000 to 1 in 140,000 (13 or 5 cases).",
+        "**Quote both pessimistic and optimistic figures** when consenting; they are a lower limit if events were under-reported."
+      ]},
+      {"h": "3. Obstetric vs perioperative", "points": [
+        "**Obstetric blocks are the largest share but have the lowest rate of permanent harm** — commonly quoted as about 1 in 80,000–320,000, which is reassuring for this woman.",
+        "**Perioperative epidurals cause the most harm**, commonly quoted as about 1 in 5,800–12,200.",
+        "This is because these patients are **often older, comorbid and anticoagulated**, and have **prolonged ward catheters** — exactly the profile of the second patient."
+      ]},
+      {"h": "4. Outcome", "points": [
+        "CNB has a **low rate of major harm**.",
+        "**Two-thirds of initially disabling injuries resolved fully.**",
+        "These data provide a sound basis for **informed consent**."
+      ]}
+    ],
+    "followup": "What types of complication were included in the NAP3 registry?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man had a thoracic epidural for an open colectomy 2 days ago and is receiving thromboprophylaxis. The ward nurse calls because he now has a dense motor block of both legs, new back pain and a temperature of 38.4°C. His epidural infusion is running.",
+    "questions": [
+      "What serious complications must you consider?",
+      "What are the risk factors for vertebral canal haematoma and how can it be prevented?",
+      "How would you manage this patient now?",
+      "How can infection and wrong route errors be prevented?"
+    ],
+    "answer": [
+      {"h": "1. Differential diagnosis", "points": [
+        "**Vertebral canal haematoma** and **epidural abscess** are the key concerns.",
+        "Other complications captured by NAP3 include meningitis, nerve injury and spinal cord ischaemia.",
+        "A **dense or new motor block is a red flag**, and **back pain, fever and weakness** demand escalation."
+      ]},
+      {"h": "2. Haematoma", "points": [
+        "Haematoma is linked to **coagulopathy and anticoagulants**.",
+        "**Follow timing guidance for anticoagulant drugs** relative to insertion.",
+        "**Catheter removal is also a risk point**, so the same timing rules apply when removing it.",
+        "Ward monitoring should **check motor block regularly**."
+      ]},
+      {"h": "3. Immediate management", "points": [
+        "Escalate urgently: **delay worsens neurological outcome**.",
+        "An **unexpected dense or prolonged block needs urgent MRI**.",
+        "If haematoma or abscess is confirmed, **urgent decompression** is required."
+      ]},
+      {"h": "4. Prevention of infection and wrong route errors", "points": [
+        "**Abscess is linked to prolonged catheters**; meningitis follows dural puncture.",
+        "Use **full asepsis — hat, mask, gown and gloves** — and **chlorhexidine skin preparation allowed to dry**.",
+        "Wrong route errors include epidural drugs given IV and vice versa, because **Luer connections allow misconnection**.",
+        "**Non-Luer neuraxial connectors** reduce these errors; label and separate neuraxial lines."
+      ]}
+    ],
+    "followup": "What features of the ward epidural service would help detect this complication earlier?"
+  }
+]

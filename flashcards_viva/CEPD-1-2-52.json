@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman is admitted from her nursing home at 22:00 with a subtrochanteric fracture of the left femur after a fall. She has type 2 diabetes and mild dementia and takes multiple medications. She has eaten little for two days; HR 104 beats/min, BP 108/62 mmHg.",
+    "questions": [
+      "What are your priorities on her arrival in hospital?",
+      "How much blood might she have lost, and how does fracture type influence this?",
+      "When should she go to theatre, and who should be operating and anaesthetising?",
+      "Which features of her age make anaesthesia higher risk?"
+    ],
+    "answer": [
+      {"h": "1. Resuscitation from arrival", "points": [
+        "**Resuscitation should start as soon as she arrives in hospital**, not when she reaches the anaesthetic room.",
+        "Secure IV access and give crystalloid, moving to **colloid if the loss is large**.",
+        "**Catheterise if fluid balance is unclear**, because accurate urine output guides replacement in a dehydrated elderly patient.",
+        "Give **early analgesia**; a careful pre-operative assessment is needed because these patients are high risk."
+      ]},
+      {"h": "2. Blood loss", "points": [
+        "Intracapsular fractures cause **minimal** blood loss, because bleeding is contained within the capsule.",
+        "Extracapsular fractures commonly lose **0.5–1 l**, so a crossmatch is advisable.",
+        "A **subtrochanteric fracture can lose more than 1 l (about 20% of blood volume)**, so she may already be significantly hypovolaemic.",
+        "This is **added to dehydration from poor oral intake**, which fits her tachycardia and borderline BP."
+      ]},
+      {"h": "3. Timing and seniority", "points": [
+        "She should go on the **earliest available daytime trauma list**; night-time operating should be avoided.",
+        "Best outcomes are seen with surgery at **24–36 h**, which allows resuscitation without prolonged delay.",
+        "Delay **beyond 48 h** increases VTE, pressure sores, pneumonia and urinary tract infection.",
+        "Surgery should be done or supervised by a **senior surgeon and senior anaesthetist**, and prolonged pre-operative fasting avoided."
+      ]},
+      {"h": "4. Physiology of the elderly", "points": [
+        "A **stiff heart, rigid vessels and a poor baroreflex** mean she tolerates hypovolaemia and vasodilatation badly.",
+        "**Closing volume exceeds FRC**, so airways close during tidal breathing and she becomes hypoxic easily.",
+        "**Reduced GFR and hepatic clearance** prolong drug action, so doses need care.",
+        "Diabetes (up to 25%), **dementia and polypharmacy** are common and complicate assessment and recovery."
+      ]}
+    ],
+    "followup": "Why does closing volume exceeding FRC make her prone to hypoxaemia, and how long would you give her oxygen after surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 79-year-old man is listed for dynamic hip screw fixation of an extracapsular fracture on the morning trauma list. He received his first dose of prophylactic LMWH at 21:00 last night. The surgeon asks whether a spinal or a general anaesthetic is better for him.",
+    "questions": [
+      "What does the evidence say about regional versus general anaesthesia for hip fracture?",
+      "How does his LMWH affect your plan?",
+      "What is the role of peripheral nerve blocks?",
+      "What else can you do intra-operatively to improve outcome?"
+    ],
+    "answer": [
+      {"h": "1. Regional vs general", "points": [
+        "A **meta-analysis of 15 RCTs including 2162 patients** compared the two techniques.",
+        "Regional anaesthesia was associated with **lower 1-month mortality only**; the benefit did not persist beyond that.",
+        "Regional anaesthesia was also associated with **less DVT and fatal PE**.",
+        "General anaesthesia gave **shorter surgery** but a **trend towards more MI and confusion**."
+      ]},
+      {"h": "2. LMWH timing", "points": [
+        "Untreated, hip fracture carries a **DVT rate of 40–80% and fatal PE of 1–5%**, so prophylaxis matters, yet only 45% received it in one East Anglian survey.",
+        "**Neuraxial block should be performed more than 12 h after LMWH**.",
+        "His dose was at 21:00, so a spinal would be appropriate **from 09:00**; LMWH timing must be coordinated with the spinal.",
+        "Calf compression and **early mobilisation** add to pharmacological prophylaxis."
+      ]},
+      {"h": "3. Nerve blocks", "points": [
+        "Options include **femoral, lateral cutaneous, 3-in-1 and psoas** blocks.",
+        "They **delay the first IM opioid**, from 1.75 h to 24 h in one study.",
+        "They give **lower pain scores and less opioid use**.",
+        "However there is **no proven outcome benefit**."
+      ]},
+      {"h": "4. Intra-operative care", "points": [
+        "**Pad carefully**, as these patients are at high risk of pressure sores.",
+        "**Oesophageal Doppler fluid optimisation** improved stroke volume and gave faster recovery and a shorter stay.",
+        "The limitation is that the Doppler **requires GA** and the evidence came from a small study.",
+        "Avoid fluid overload and haemodilution."
+      ]}
+    ],
+    "followup": "How would you manage his postoperative analgesia, and why should NSAIDs be used with great care?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner explains that hip fracture is very common in England, with around 49,000 cases a year at the time of this review, a mean hospital stay of 21 days and hospital mortality of 5–24%. You are asked how care after surgery and the service as a whole can be organised to improve outcome.",
+    "questions": [
+      "What are the main postoperative concerns in the first few days?",
+      "How should rehabilitation be organised?",
+      "What service-level changes improve hip fracture care?"
+    ],
+    "answer": [
+      {"h": "1. Postoperative care", "points": [
+        "Give **oxygen for at least 12 h and for the next 3 nights**, because **30% are still hypoxaemic on day 3**.",
+        "**Avoid fluid overload and haemodilution**, which the elderly heart tolerates poorly.",
+        "Use **titrated opioids**, and **NSAIDs only with great care** given reduced renal function in the elderly.",
+        "Continue thromboprophylaxis with calf compression and early mobilisation."
+      ]},
+      {"h": "2. Rehabilitation", "points": [
+        "Rehabilitation should be led by a **multidisciplinary team**.",
+        "Patients should **weight-bear early**; up to 50% can do so on day 1.",
+        "**Nutritional supplements reduce complications**.",
+        "**Intensive rehabilitation helps patients with mild to moderate dementia**, so dementia is not a reason to withhold it."
+      ]},
+      {"h": "3. Service organisation", "points": [
+        "Patients should be **treated as high risk** from admission.",
+        "A **dedicated multidisciplinary hip fracture unit** is recommended.",
+        "**Avoid night-time operating** and use the earliest daytime trauma list with senior staff.",
+        "**Avoid prolonged pre-operative fasting**. This is a 2001 review, so current AAGBI/NICE hip fracture guidance should also be consulted."
+      ]}
+    ],
+    "followup": "Which complications become more common if surgery is delayed beyond 48 hours, and why?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman, 52 kg, with severe COPD (home oxygen) and frailty is listed for a mastectomy and axillary node clearance. The surgeon asks if it can be done awake.",
+    "questions": [
+      "Which patients benefit from awake breast surgery?",
+      "How would you prepare her and the theatre team?",
+      "Which regional technique would you choose, and how would you test it?",
+      "How would you sedate her safely?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "Patients at **high risk from GA**, such as those with cardiorespiratory disease like her COPD.",
+        "A **difficult or impossible airway**, **frailty** and **pregnancy**.",
+        "Anxiety about GA or **patient choice**.",
+        "Avoiding opioids and volatile agents where there are **oncological concerns**."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "Meet her early, **explain what to expect** including **pressure and pulling sensations**, consent for the blocks and exclude contraindications.",
+        "Warn that **rarely surgery may be postponed**.",
+        "Remind the team she is awake: **nobody should lean on her or rest instruments on her**.",
+        "Ask the surgeon to **mark the incision beforehand**; prepare arm boards, pillows and gel pads.",
+        "Have a **plan for incomplete block and conversion to GA**."
+      ]},
+      {"h": "3. Block and testing", "points": [
+        "Know the innervation of the breast and axilla. The main technique is an **ultrasound-guided multilevel thoracic paravertebral** block at 2–3 levels using 20–30 ml.",
+        "For axillary surgery, **add interpectoral and pectoserratus plane blocks**; parasternal intercostal plane blocks cover the medial breast.",
+        "Alternatives are thoracic epidural or spinal.",
+        "Allow **30–40 min for onset**, then test with **pinprick and cold over the whole site, then an artery clip**, then the surgeon tests with toothed forceps before incision."
+      ]},
+      {"h": "4. Sedation", "points": [
+        "Many patients benefit from small doses: **ketamine 5 mg or midazolam 0.5 mg increments**, or propofol TCI.",
+        "Monitor with **capnography**, with or without processed EEG.",
+        "**Non-drug anxiolysis**, such as music, video and conversation, is key.",
+        "Lift drapes away from her face, **keep the airway accessible at all times** and warn her before exposing her chest or moving her limbs."
+      ]}
+    ],
+    "followup": "When would you leave a paravertebral or ESP catheter for postoperative analgesia?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Twenty minutes into an awake wide local excision under paravertebral and pectoral plane blocks, a 70-year-old woman, 60 kg, complains of sharp pain near the sternum. You have already given a substantial volume of local anaesthetic.",
+    "questions": [
+      "How would you manage her breakthrough pain?",
+      "How do you keep local anaesthetic dosing safe in this setting?",
+      "When would you postpone surgery?",
+      "What postoperative advice and analgesia would you give?"
+    ],
+    "answer": [
+      {"h": "1. Breakthrough pain", "points": [
+        "**Pause surgery and assess** the site and cause before treating the pain.",
+        "The commonest areas are the **anterior midline and infraclavicular** regions, consistent with her symptoms.",
+        "The surgeon can infiltrate **local anaesthetic up to a pre-agreed dose**.",
+        "Systemic options are **ketamine 5 mg or alfentanil/fentanyl**."
+      ]},
+      {"h": "2. Local anaesthetic safety", "points": [
+        "**Weigh the patient** and dose on **lean body mass**.",
+        "**Calculate the combined LA dose** across all the blocks and the surgical infiltration.",
+        "**Leave a reserve** for surgical infiltration.",
+        "**Tell the surgeon exactly how much LA they may use**, which protects against LAST."
+      ]},
+      {"h": "3. Postponing", "points": [
+        "If the block is **inadequate and the maximum dose is nearly reached**, surgery should be postponed.",
+        "This is why patients are warned at preassessment that **surgery may rarely be postponed**.",
+        "A **plan for conversion to GA** should have been agreed in advance with the team."
+      ]},
+      {"h": "4. After surgery", "points": [
+        "She can **eat and drink immediately**.",
+        "**Paracetamol and an NSAID for 48 h**, with codeine as required.",
+        "**Warn her about pain as the block wears off**.",
+        "Consider a **paravertebral or ESP catheter** for high-risk or frail patients."
+      ]}
+    ],
+    "followup": "How would you sedate a patient who becomes anxious during surgery without compromising her airway?"
+  }
+]

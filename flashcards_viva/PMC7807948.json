@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with COPD is on ICU, 2 days after an inferior myocardial infarction. He becomes hypotensive (BP 80/45 mmHg) with a raised JVP, rising lactate and creatinine, and deranged LFTs. Bedside echo shows a dilated, poorly contracting right ventricle.",
+    "questions": [
+      "How does RV dysfunction present, and what mechanisms can cause it?",
+      "What are the likely causes in this patient?",
+      "How will you manage his rate, rhythm and perfusion?",
+      "How will you manage his preload?"
+    ],
+    "answer": [
+      {"h": "1. Presentation and mechanisms", "points": [
+        "**Acute right heart syndrome** presents with systemic congestion and low output (raised lactate, LFTs, creatinine); chronic disease presents with ascites, oedema and reduced exercise tolerance.",
+        "Request an **early echo** when it is suspected.",
+        "**Volume overload** (TR, ASD) is well tolerated, but **acute pressure overload** (e.g. PE) causes rapid failure; chronic pressure overload adapts and then dilates.",
+        "**Reduced contractility** occurs with infarction or sepsis."
+      ]},
+      {"h": "2. Likely causes", "points": [
+        "**RV infarction** from RCA occlusion, which causes arrhythmias and shock.",
+        "**COPD can cause cor pulmonale even when mild**, and COPD patients may collapse after intubation.",
+        "Consider PE: **>30% obstruction dilates the RV**.",
+        "**Find and treat the underlying cause.**"
+      ]},
+      {"h": "3. Rate, rhythm and perfusion", "points": [
+        "Keep **HR relatively high** and **maintain sinus rhythm**; cardiovert new or unstable arrhythmias with **amiodarone ± DC cardioversion**.",
+        "**Systemic hypotension impairs RV coronary perfusion**, creating a spiral of worsening function.",
+        "Use **noradrenaline 0.02–0.2 µg/kg/min**; **vasopressin causes less rise in PVR**.",
+        "An **IABP improves coronary flow**."
+      ]},
+      {"h": "4. Preload", "points": [
+        "Give **small boluses of 50–100 ml while watching the CVP**, as an overdistended RV fails.",
+        "If overfilled, use **diuretics or CVVH**.",
+        "**Pulse pressure variation misleads** in RV failure; judge by the **change in SV/CO**.",
+        "Do not mistake ventilation-induced SV swings for fluid responsiveness."
+      ]}
+    ],
+    "followup": "Why might fluid loading make a failing right ventricle worse?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with severe ARDS is ventilated on ICU. Her echo now shows acute cor pulmonale, and despite noradrenaline she remains hypotensive. Her plateau pressure is 32 cmH₂O and PaCO₂ is 7.5 kPa.",
+    "questions": [
+      "How common is RV dysfunction in ARDS and why does ventilation matter?",
+      "How will you reduce RV afterload?",
+      "Describe an RV-protective ventilation strategy.",
+      "What inotropic and mechanical support options exist?"
+    ],
+    "answer": [
+      {"h": "1. ARDS and the RV", "points": [
+        "**Acute cor pulmonale occurs in 20–25% of ARDS.**",
+        "**Conventional ventilation strategies can worsen RV dysfunction** by increasing afterload.",
+        "Other contributors include hypoxia, hypercapnia and acidosis, all of which raise PVR."
+      ]},
+      {"h": "2. Afterload reduction", "points": [
+        "**Avoid hypoxia, hypercapnia and acidosis.**",
+        "**Minimise airway pressure** and use judicious PEEP.",
+        "**Inhaled NO improves V/Q** but has a **rebound risk**, so wean slowly.",
+        "**IV vasodilators worsen V/Q and BP**, so are less suitable."
+      ]},
+      {"h": "3. RV-protective ventilation", "points": [
+        "**Plateau pressure <27 cmH₂O** and **driving pressure <18 cmH₂O**: her plateau of 32 is too high.",
+        "**PaCO₂ <48 mmHg** (about 6.4 kPa); hers is above this, so hypercapnia is adding to PVR.",
+        "**Avoid intrinsic PEEP.**",
+        "**Prone positioning reduces RV afterload.**"
+      ]},
+      {"h": "4. Contractility and support", "points": [
+        "**Dobutamine 2.5–10 µg/kg/min**, or **milrinone 0.375–0.75 µg/kg/min**, which causes hypotension.",
+        "**Pair inodilators with a vasopressor** to protect systemic and RV perfusion.",
+        "Levosimendan is an option; **sildenafil** is used in stable disease.",
+        "Consider **VA-ECMO or RVAD early** if refractory to drugs."
+      ]}
+    ],
+    "followup": "What is the definition of pulmonary hypertension and why does it matter for elective surgery?"
+  }
+]

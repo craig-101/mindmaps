@@ -1,0 +1,95 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "During an emergency list a trainee gives the wrong drug from two look-alike ampoules stored side by side. The patient comes to no harm. The theatre manager suggests the trainee should attend a non-technical skills course.",
+    "questions": [
+      "How common are medication errors and harm in anaesthesia?",
+      "How would a systems approach analyse this incident?",
+      "Is non-technical skills training the right response?",
+      "What can clinicians do about design-induced error?"
+    ],
+    "answer": [
+      {
+        "h": "1. Scale",
+        "points": [
+          "Anaesthetic death risk is ~**1 in 100,000**, but **12.5% of anaesthetists report having harmed a patient**.",
+          "A **medication error occurs every 20–450 doses**; ~80% reach the patient and **30–40% cause harm**.",
+          "Human factors is **not new to anaesthesia**, but these figures show the scale of the problem."
+        ]
+      },
+      {
+        "h": "2. Systems approach (SEIPS)",
+        "points": [
+          "SEIPS considers **people, tasks, technology, environment and organisation** and their interactions.",
+          "Success relies on **adaptation and trade-offs**; an 'error' seen in hindsight may be a **failed trade-off** under emergency pressure.",
+          "**Look-alike labels** are a technology problem: **half of device recalls are design flaws that lead to user error**.",
+          "A **just culture** with **no-blame systems investigation** fits the **Patient Safety Incident Response Framework**."
+        ]
+      },
+      {
+        "h": "3. NTS training",
+        "points": [
+          "NTS training is a **common starting point** for human factors, but **generic NTS has variable success**.",
+          "It works **best combined with system interventions**; **training is a weak intervention** on its own.",
+          "It risks a **'blame and retrain' culture**, treating the human as the cause rather than the solution."
+        ]
+      },
+      {
+        "h": "4. What clinicians can do",
+        "points": [
+          "**Recognise design-induced error** and **include design in incident reports**: report system contributors, not just the person.",
+          "Use **tactile cues, colour and tall-man lettering**.",
+          "Use **usability heuristics and mock-ups when buying**, check new equipment before use, and **join device design with HF experts**."
+        ]
+      }
+    ],
+    "followup": "What is the difference between work-as-imagined and work-as-done, and why does it matter?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your hospital is building a new theatre suite and you have been asked to represent anaesthesia on the project. How would you apply human factors principles?'",
+    "questions": [
+      "What aspects of the physical environment affect safety?",
+      "What problems arise with technology such as alarms and electronic health records?",
+      "What organisational features support safety?",
+      "How does clinical expertise contribute to safety?"
+    ],
+    "answer": [
+      {
+        "h": "1. Physical environment",
+        "points": [
+          "**Lighting**: ward 50–100 lux, theatre 1,000 lux, operating table 40,000+ lux.",
+          "**Noise, echo and music impair communication**.",
+          "**Layout**: clutter, congestion, disconnections and trip hazards.",
+          "**Poor workstation ergonomics cause musculoskeletal strain**; get involved in new theatre builds."
+        ]
+      },
+      {
+        "h": "2. Technology",
+        "points": [
+          "**Look-alike labels and identical knobs** invite error.",
+          "**EHRs drive burnout and inefficiency**.",
+          "**Alarm fatigue** leads to a 'cry wolf' response.",
+          "When new technology arrives, **redesign the task** using task and reliability analysis."
+        ]
+      },
+      {
+        "h": "3. Organisation",
+        "points": [
+          "**Safety is traded against cost and throughput**.",
+          "**High-reliability organisations** show **deference to expertise and preoccupation with failure**.",
+          "**Just culture** and no-blame investigation; introduce systems thinking slowly to managers and advocate for HF in procurement."
+        ]
+      },
+      {
+        "h": "4. People",
+        "points": [
+          "**Expertise and autonomy manage risk**; there is **no single 'best way'**, and diversity adds robustness.",
+          "**Naturalistic decision-making** draws on mental models and tacit knowledge, with **situational awareness**.",
+          "**Distributed cognition** spreads thinking across people and artefacts: see the **human as the solution**, not just the cause."
+        ]
+      }
+    ],
+    "followup": "Misalignment between work-as-imagined and work-as-done may be useful adaptation or drift to failure. How would you tell the difference?"
+  }
+]

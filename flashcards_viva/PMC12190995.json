@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman with a 30 mm left vestibular schwannoma compressing the brainstem is listed for translabyrinthine resection. She has left-sided hearing loss, tinnitus and imbalance. The surgeons warn the case will take about 10 hours and want facial nerve monitoring.",
+    "questions": [
+      "What is a vestibular schwannoma and what are the management options?",
+      "Why has surgery been chosen, and what do the surgical approaches mean for you?",
+      "How would you induce and maintain anaesthesia?",
+      "What monitoring would you use?"
+    ],
+    "answer": [
+      {"h": "1. Disease and options", "points": [
+        "A **benign Schwann cell tumour of the vestibular nerve in the IAM/CPA**; incidence 3.2/100,000/yr, mean age 52; bilateral tumours mean NF2-related schwannomatosis.",
+        "Presents with **ipsilateral hearing loss (95%), tinnitus (70%) and imbalance (50%)**; facial weakness occurs in only 1%, so suggests a facial schwannoma.",
+        "**Serial MRI** is reasonable as **only 25% grow**; **stereotactic radiosurgery for tumours ≤~25 mm gives 95% growth control**.",
+        "**Surgery is for brainstem compression, growth or young patients**; her 30 mm tumour compressing the brainstem fits."
+      ]},
+      {"h": "2. Approaches", "points": [
+        "**Translabyrinthine: supine with the head turned**, and an **abdominal fat graft** is taken.",
+        "**Retrosigmoid or middle fossa: lateral with head pins.**",
+        "Choice is guided by **serviceable hearing (speech discrimination >70%)**.",
+        "**Pre-op gentamicin chemical labyrinthectomy reduces PONV**; **don't infiltrate LA before the fat graft is taken**."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "The case is **8–12 h with variable stimulation and needs absolute immobility**.",
+        "Give a **short-acting NMBD at induction only** to allow facial EMG; **no relaxant top-ups – use remifentanil for stillness**.",
+        "**Reinforced tube taped, not tied**, to preserve venous return.",
+        "**Propofol–remifentanil TIVA** reduces ICP and PONV and doesn't interfere with evoked potentials; desflurane gives faster emergence but more PONV, and net-zero goals limit its use."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**Arterial line**; **processed EEG is mandatory with TIVA**.",
+        "**Facial nerve EMG (orbicularis oculi/oris) is mandatory**, because facial palsy is the commonest complication.",
+        "**Place electrodes before final tube fixation and eye taping.**",
+        "**EMG is affected by cautery, cold irrigation and light anaesthesia.**"
+      ]}
+    ],
+    "followup": "How would you position this patient safely for 10 hours?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During dissection of the same tumour off the brainstem, HR suddenly falls from 70 to 38 beats/min and MAP from 80 to 55 mmHg. Later, at the end of surgery, you plan to wake her.",
+    "questions": [
+      "What has happened and how will you manage it?",
+      "What intraoperative measures protect the brain and reduce PONV?",
+      "How would you plan emergence?",
+      "What complications must be detected early after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Trigeminocardiac reflex", "points": [
+        "TCR is a **sudden >20% fall in HR and MAP during CPA manipulation**; both have fallen by more than 20% here.",
+        "It can cause **AV block, asystole or VF**.",
+        "**Tell the surgeon at once to stop the stimulus**; give **atropine or glycopyrrolate**.",
+        "**Prophylactic atropine is unreliable**; **light anaesthesia, hypercapnia and hypoxia increase risk**."
+      ]},
+      {"h": "2. Brain and PONV", "points": [
+        "**ETCO₂ 4.0–4.5 kPa**; **mannitol 0.25–1 g/kg if ICP is raised**; dexamethasone.",
+        "**Maintain CPP and euvolaemia.**",
+        "PONV prophylaxis: **TIVA, hyoscine patch, dexamethasone, droperidol and ondansetron**; treat vertigo and PONV proactively.",
+        "**LA with adrenaline at incision only, not at closure**, because of the risk of dural breach."
+      ]},
+      {"h": "3. Emergence", "points": [
+        "Ensure **normotension and haemostasis before waking**.",
+        "Aim for a **smooth extubation**: low-dose remifentanil, lidocaine or **LMA exchange**.",
+        "This allows **early neurological assessment including the facial nerve**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "Complications occur in about 20%: **facial palsy 2–20% (size-dependent)**, graded by House–Brackmann; **CSF leak 5%, meningitis 3%**, stroke 1%, bleed 1%, death 0.2%.",
+        "**Haematoma is most likely in the first 6 h**, so monitor **GCS and BP**; **MAP >110 mmHg risks bleeding**.",
+        "Provide **eye care for facial palsy**.",
+        "Start **LMWH from 24 h**."
+      ]}
+    ],
+    "followup": "What is the Koos grading system, and what does a grade 4 tumour imply?"
+  }
+]

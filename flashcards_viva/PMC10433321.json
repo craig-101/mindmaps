@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man has had a mitral valve replacement. As you wean from cardiopulmonary bypass he is in complete heart block with a ventricular rate of 35/min. The surgeon places atrial and ventricular epicardial wires.",
+    "questions": [
+      "Why do patients need pacing after cardiac surgery, and how common is it?",
+      "Explain the NBG pacing code.",
+      "How would you pace him in theatre, and how do you assess the wires?",
+      "What is his risk of needing a permanent pacemaker, and what are the risk factors?"
+    ],
+    "answer": [
+      {"h": "1. Why pace", "points": [
+        "Causes include **hypothermia, oedema, ischaemia and electrolyte disturbance**, sutures near the AV node or His bundle, and antiarrhythmic drugs.",
+        "**17.5% of patients are paced on arrival in ICU**.",
+        "AV block occurs after 2.4% of CABG, 10.3% of mechanical AVR and **23.5% of MVR**.",
+        "Pacing optimises cardiac output, **atrial pacing reduces AF**, and wires protect against bradycardic death."
+      ]},
+      {"h": "2. NBG code", "points": [
+        "**First letter**: chamber paced; **second**: chamber sensed; **third**: response to sensing – inhibited (I), triggered (T), dual (D) or none (O).",
+        "**Asynchronous modes (VOO/DOO)** are used only in emergencies or in theatre."
+      ]},
+      {"h": "3. In theatre", "points": [
+        "**Pace at 70–90/min** when weaning from bypass.",
+        "Use **AOO/DOO while diathermy is in use**, to avoid oversensing; AOO is preferred if the PR interval is <200 ms, but he has heart block so needs ventricular pacing.",
+        "Capture threshold **<5 mA is good**, 5–10 mA should be discussed, and **>10 mA means the wires should be replaced**.",
+        "**Switch to a demand mode once diathermy has finished**."
+      ]},
+      {"h": "4. Permanent pacemaker risk", "points": [
+        "PPM rates: AVR+MVR 11.3%, **MVR 8.6%**, AVR 5.2%.",
+        "Risk factors: older age, high EuroSCORE, low EF, pulmonary hypertension.",
+        "Pre-operative conduction disease or root abscess.",
+        "Long bypass time, reoperation and multiple valve surgery."
+      ]}
+    ],
+    "followup": "Why is AAI pacing not suitable for him, and what would you lose by pacing VVI?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On ICU the next morning, the same patient is in DDD mode. His underlying rhythm has returned to sinus with first-degree heart block. The nurse asks you to check the pacing system before he goes to the ward. His temperature is 36.8°C and K⁺ 4.4 mmol/l.",
+    "questions": [
+      "What is the difference between sensing threshold and sensitivity?",
+      "How would you perform a pacing check?",
+      "How would you set the sensitivity after the check?",
+      "When should pacing be switched off or the patient kept on ICU?"
+    ],
+    "answer": [
+      {"h": "1. Threshold vs sensitivity", "points": [
+        "The **sensing threshold is measured**: it is the size of the intrinsic signal.",
+        "**Sensitivity is the value you set** on the box, derived from the threshold.",
+        "A **lower sensitivity value detects smaller signals**.",
+        "Good sensing means a **high threshold** (a large signal)."
+      ]},
+      {"h": "2. Pacing check", "points": [
+        "Check at least daily, with the patient **normothermic (>36°C) and normokalaemic** – he meets both.",
+        "Patient in bed with a **defibrillator close**; check the **ventricular wire first**, with the other output set to 0.",
+        "**Sensing first**: set the rate below the intrinsic rate and output to 0.1 mA, then find the threshold.",
+        "**Capture**: set output to twice the threshold, with a minimum of 5 mA."
+      ]},
+      {"h": "3. Setting sensitivity", "points": [
+        "Generally set sensitivity at **30–50% of the threshold**.",
+        "A **ventricular threshold <2 mV is high risk** – consider turning pacing off.",
+        "An **atrial threshold <1 mV** calls for caution with atrial or dual modes.",
+        "If pacing-dependent and sensing cannot be checked, use the **lowest value and involve EP**."
+      ]},
+      {"h": "4. Safety before discharge", "points": [
+        "**Never discharge to the ward on back-up pacing with poor sensing**, because undersensing risks R-on-T.",
+        "**Pacing-dependent patients need EP review** before leaving ICU."
+      ]}
+    ],
+    "followup": "What is the difference between DDD and DDI, and when would you choose DDI?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old woman on day 1 after CABG is being backup-paced VVI at 50/min. She suddenly develops polymorphic VT and loses her output. Two days later, after successful resuscitation, her wires are to be removed.",
+    "questions": [
+      "What is the likely mechanism of the arrhythmia, and how would you manage it?",
+      "What other dangerous pacing-related rhythms do you know?",
+      "How would you approach failure to pace or capture, and oversensing?",
+      "How would you remove the epicardial wires safely?"
+    ],
+    "answer": [
+      {"h": "1. R-on-T", "points": [
+        "**Undersensing** means the pacemaker fires regardless of intrinsic beats, delivering a pacing spike on the T wave (**R-on-T**), which triggers polymorphic VT or VF.",
+        "Management: **pause the pacing box**, defibrillate and start CPR.",
+        "Use the **pause button rather than unplugging leads**."
+      ]},
+      {"h": "2. Other dangerous rhythms", "points": [
+        "**Atrial undersensing in DDD** combined with blanking periods can also cause R-on-T.",
+        "**Pacemaker-mediated tachycardia**: a retrograde P wave is sensed and triggers a ventricular beat, setting up a loop; pause the box and **increase the PVARP**.",
+        "**DDD tracking AF** drives fast ventricular pacing – switch to **DDI or VVI**."
+      ]},
+      {"h": "3. Troubleshooting", "points": [
+        "**Failure to pace**: check connections, oversensing and the box.",
+        "**Failure to capture**: wire migration, effusion or a rising threshold.",
+        "**Oversensing** from shivering or diathermy: raise the sensitivity value.",
+        "Apparent intermittent pacing may simply mean the native rate is close to the paced rate; crosstalk with a permanent pacemaker can also occur."
+      ]},
+      {"h": "4. Wire removal", "points": [
+        "Remove **after day 2 and at least 24 hours before discharge**.",
+        "**Heparin held, platelets >100, INR <3**, and remove before starting DOACs.",
+        "Tamponade occurs in **9–18 per 10,000**, so observe for 24 hours; **new hypotension after removal needs an urgent echo**.",
+        "If a wire resists, stop pulling; it may be **cut flush** with the skin."
+      ]}
+    ],
+    "followup": "How would you use rapid atrial pacing to treat atrial flutter?"
+  }
+]

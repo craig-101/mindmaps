@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man is having a total knee replacement and you plan a continuous femoral nerve catheter for postoperative analgesia. Your trainee asks which needle and catheter to choose and how to place it. He weighs 85 kg and has no anticoagulation issues.",
+    "questions": [
+      "What are the benefits and limitations of peripheral nerve catheters?",
+      "How would you choose your needle and catheter?",
+      "Describe your placement technique, including what to do if the catheter will not thread.",
+      "Would a low concentration infusion avoid quadriceps weakness?"
+    ],
+    "answer": [
+      {"h": "1. Benefits and limits", "points": [
+        "Catheters give **longer, better analgesia than opioids or a single shot**.",
+        "They reduce **opioid use** and improve **satisfaction and physiotherapy**.",
+        "Limitations include **motor block**, conflict with **ERAS minimal-equipment** goals, and **workload**."
+      ]},
+      {"h": "2. Equipment", "points": [
+        "Use the **shortest suitable needle, 18–22 G**: larger needles are **stiffer and more visible**.",
+        "A **short-bevel (Tuohy) needle** lets fascicles roll away, but **causes worse injury if a fascicle is penetrated**.",
+        "**Catheter-over-needle** systems leak less (**6.1% vs 34.4%**) and have **~7× the holding force**.",
+        "Choose **single-opening catheters for nerves** and **multi-orifice for fascial planes**."
+      ]},
+      {"h": "3. Placement", "points": [
+        "**In-plane** gives a continuous view and a more stable catheter, e.g. **femoral under fascia iliaca**.",
+        "**Hydrodissect first** (using **dextrose if using a stimulating catheter**).",
+        "If there is resistance, **rotate 45° and withdraw 0.5 cm**.",
+        "**Thread 3–5 cm** beyond the needle tip: leave **3 cm for superficial and 5 cm for deep** blocks."
+      ]},
+      {"h": "4. Motor block", "points": [
+        "No: **ropivacaine 0.1% does not prevent motor block** with femoral catheters.",
+        "Motor block is one of the recognised **limitations** of catheter techniques."
+      ]}
+    ],
+    "followup": "Which approach, in-plane or out-of-plane, would you use for a popliteal sciatic catheter, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman had an interscalene catheter placed for shoulder surgery two days ago. The ward reports the catheter has partly pulled back, and she wants to go home. The orthopaedic team asks if she can be discharged with the catheter in place.",
+    "questions": [
+      "How common is dislodgement and how would you secure catheters to prevent it?",
+      "What are the risks of peripheral nerve catheters, and how long should they stay in?",
+      "What pumps and regimens can be used?",
+      "What is needed to discharge her home with an ambulatory catheter?"
+    ],
+    "answer": [
+      {"h": "1. Securing", "points": [
+        "**Dislodgement occurs in up to 40%**, so securing is key to preventing failure.",
+        "A **longer muscle path or tunnelling** adds stability.",
+        "**Dermabond seals for 5–10 days and reduces leak**, and is preferred.",
+        "**Loop the catheter**, use adhesive beyond the dressing, tape the border and **clip hair**."
+      ]},
+      {"h": "2. Risks and duration", "points": [
+        "**Vascular puncture ~6%** with femoral or sciatic catheters.",
+        "**LAST up to 0.48%** with truncal catheters.",
+        "**Infection risk rises after 48 h**, and is higher in the **neck and groin**.",
+        "Keep catheters **3–4 days**, with **daily monitoring if longer**."
+      ]},
+      {"h": "3. Pumps and regimens", "points": [
+        "**Electronic pumps** are accurate and programmable; **elastomeric pumps** are portable but have no alarms.",
+        "**Programmed intermittent bolus** is generally preferred.",
+        "Example: **interscalene ropivacaine 0.2% 2–5 ml/h plus patient-controlled bolus**.",
+        "Fascial plane catheters: **15–20 ml of 0.2% every 3–6 h**."
+      ]},
+      {"h": "4. Ambulatory catheters", "points": [
+        "Ambulatory catheters allow a **shorter stay and same-day discharge**, with low **leak (5.9%)** and **infection (1.2%)** rates.",
+        "Give the **first bolus before discharge** and use a **low-concentration reservoir**.",
+        "Provide **education, a 24-h contact number and daily follow-up**.",
+        "**98% of patients are happy to remove the catheter themselves**."
+      ]}
+    ],
+    "followup": "What type of catheter tip might reduce dislodgement, and what determines which orifices of a multi-orifice catheter are used?"
+  }
+]

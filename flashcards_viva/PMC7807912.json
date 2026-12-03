@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old man, 80 kg, has a traumatic brain injury with a GCS of 7 and an acute subdural haematoma. He also has a closed femoral fracture and a small left pneumothorax on CT. The regional neurosurgical centre, 90 minutes away by road, has accepted him. You are the anaesthetist asked to transfer him.",
+    "questions": [
+      "What must happen before he leaves, working through ABCDE?",
+      "His ventilator uses 1 l/min of driving gas and he needs 5 l/min of oxygen. How much oxygen will you take?",
+      "What monitoring and equipment do you need?",
+      "How will you package him and document the transfer?"
+    ],
+    "answer": [
+      {"h": "1. ABCDE preparation", "points": [
+        "Airway: **intubate before departure, not in transit**, and **confirm the tube position on chest X-ray**; anticipate deterioration.",
+        "Breathing: **drain the pneumothorax before leaving**.",
+        "Circulation: **resuscitate before leaving**, with **two secured IV lines** and an arterial line plus NIBP; **avoid femoral central lines**.",
+        "Disability: **propofol plus opioid with paralysis**, **check glucose**, **control seizures** and **agree an ICP strategy** with the receiving team.",
+        "Exposure: **immobilise the femoral fracture** and **keep him warm**."
+      ]},
+      {"h": "2. Oxygen calculation", "points": [
+        "Requirement = **2 × (patient use + ventilator use) × duration**.",
+        "(5 + 1) l/min × 90 min = **540 litres**; doubled, take at least **1080 litres**.",
+        "Doubling builds in a safety margin, and you must carry a **bag-valve-mask in case of gas or ventilator failure**."
+      ]},
+      {"h": "3. Monitoring and kit", "points": [
+        "**ETCO₂ is mandatory** in an intubated patient, alongside arterial pressure and NIBP.",
+        "Use a **ventilator and monitor you are familiar with**; missing or unfamiliar kit causes incidents.",
+        "**Drugs drawn up** and running on **pumps**.",
+        "Beware **power and oxygen failures**, which are common technical problems in transfer."
+      ]},
+      {"h": "4. Packaging and records", "points": [
+        "**Secure the patient to the trolley**; **no spinal board** for inter-hospital transfer.",
+        "Record **vital signs every 5 minutes** and **document events and drugs**.",
+        "Give a **structured handover** at the receiving hospital and carry **phone numbers** for both units.",
+        "**Blue lights rarely gain speed**; return unused blood products to the referring laboratory."
+      ]}
+    ],
+    "followup": "Halfway through the journey his ETCO₂ trace disappears and his SpO₂ starts to fall. What do you do?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your ICU is full and a stable patient must be moved to another hospital overnight to make room for a new admission. Let us discuss the risks of transfer and how a hospital should organise transfers safely.'",
+    "questions": [
+      "How are transfers classified, and what is the process?",
+      "What are the risks of transferring critically ill patients?",
+      "Is it appropriate to do this capacity transfer overnight, and which patient should go?",
+      "What governance and training arrangements should be in place?"
+    ],
+    "answer": [
+      {"h": "1. Types and process", "points": [
+        "Transfers are **primary, secondary or tertiary**; **intra- or inter-hospital**; for **clinical or capacity** reasons; by **road, air or bed**.",
+        "The process: **identify the need**, obtain **senior agreement at both ends**, hand over to the transfer team, transfer, hand over, and **return the team to base**."
+      ]},
+      {"h": "2. Risks", "points": [
+        "Problems occur in **two-thirds of intra-hospital moves**: ventilation problems, hypotension and arrhythmias.",
+        "Around **2% of reported transfer incidents result in death**, yet **52–91% are preventable**.",
+        "Technical causes: **power and oxygen failures**, missing or unfamiliar kit.",
+        "Human causes: **small, isolated teams** and **poor communication**."
+      ]},
+      {"h": "3. Capacity transfers", "points": [
+        "Transfer only when the **benefit outweighs the risk** and the patient's best interests are served.",
+        "**Capacity transfers should take place in daytime**, not overnight.",
+        "Move the **most stable patient**.",
+        "Do not **strip the base unit** of staff to provide an escort."
+      ]},
+      {"h": "4. Governance and training", "points": [
+        "A **designated transfer consultant**, with policies based on **AAGBI and ICS guidelines** plus local policy.",
+        "**Audit and incident reporting** of all transfers.",
+        "Training through **supervised transfers first** and **transfer courses**, covering both **technical and non-technical skills**, with reflection.",
+        "Use **pre-departure checklists**."
+      ]}
+    ],
+    "followup": "What non-technical skills matter most to a transfer team, and why?"
+  }
+]

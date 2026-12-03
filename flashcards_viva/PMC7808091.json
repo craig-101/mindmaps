@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old woman with metastatic lung cancer presents with 5 days of worsening breathlessness and orthopnoea. HR 118 beats/min, BP 92/70 mmHg, raised JVP. Her systolic pressure falls by 15 mmHg on inspiration. The ECG shows low-voltage complexes.",
+    "questions": [
+      "What is the likely diagnosis, and what are the causes of a pericardial effusion?",
+      "Explain the pathophysiology, including pulsus paradoxus.",
+      "Why can a large effusion be tolerated while a small one causes tamponade?",
+      "How would you confirm the diagnosis with echocardiography, and what pitfalls are there?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and causes", "points": [
+        "This is **cardiac tamponade**, most likely from a **malignant pericardial effusion**.",
+        "Causes include **infection** (viral, bacterial, TB), **trauma, cardiac surgery and type A dissection**, uraemia, malignancy, autoimmune disease, Dressler's syndrome, hypothyroidism and irradiation.",
+        "Dyspnoea is usually the first symptom; signs are **low cardiac output with a high JVP**, and **Beck's triad is rarely complete**.",
+        "ECG may show **low voltage and electrical alternans**."
+      ]},
+      {"h": "2. Pathophysiology", "points": [
+        "Raised intrapericardial pressure **compresses the chambers**, so the ventricles **fill at each other's expense**.",
+        "On inspiration the **septum shifts left and LV filling falls**.",
+        "This gives **pulsus paradoxus**: a fall in systolic pressure of **>10 mmHg** on inspiration; hers is 15 mmHg.",
+        "Tamponade **exaggerates the normal respiratory haemodynamic changes**."
+      ]},
+      {"h": "3. Rate of accumulation", "points": [
+        "Tamponade depends on **how fast fluid gathers compared with how much the pericardium can stretch**.",
+        "An **acute bleed** can cause tamponade with a **small volume**; a **slow effusion can reach up to 2 l** without tamponade.",
+        "Compensation is by **tachycardia, raised SVR and RAAS activation**, as seen here.",
+        "Normally the pericardium contains only **20–30 ml** of fluid."
+      ]},
+      {"h": "4. Echo", "points": [
+        "Effusion size: **small <10 mm, moderate 10–20 mm, large >20 mm**.",
+        "Signs of tamponade: **RA systolic and RV diastolic collapse**, a **plethoric IVC**, and **mitral E-wave falling >30% on inspiration** (less reliable on PPV).",
+        "**Pericardial fluid lies anterior to the descending aorta; pleural fluid lies posterior** to it.",
+        "**Epicardial fat can mimic fluid**, and **TOE is best after cardiac surgery**."
+      ]}
+    ],
+    "followup": "What features would make you suspect tamponade in a patient with chest trauma?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient's ESC triage score is 7. The cardiologist attempts subxiphoid pericardiocentesis but cannot reach a loculated posterior collection, so the cardiothoracic surgeons plan a surgical drainage under general anaesthesia. She remains tachycardic and hypotensive.",
+    "questions": [
+      "How is pericardiocentesis performed, and what are its complications?",
+      "What are the options for surgical drainage?",
+      "What are your anaesthetic goals and how will you prepare?",
+      "Describe your induction and ventilation strategy, and what you expect after the pericardium is opened."
+    ],
+    "answer": [
+      {"h": "1. Pericardiocentesis", "points": [
+        "The aim is to **relieve the pressure and restore forward flow**; an **ESC triage score ≥6 means urgent drainage**.",
+        "It is done **subxiphoid and echo-guided** with a **16–18 G needle at 45° towards the left shoulder**; **agitated saline** confirms position.",
+        "**Removing just 50 ml can transform the haemodynamics**.",
+        "Major complications occur in about **1.5%**: laceration, arrhythmia and pulmonary oedema."
+      ]},
+      {"h": "2. Surgical drainage", "points": [
+        "Options are a **subxiphoid window, thoracotomy or VATS**.",
+        "**Sternotomy** is needed for clots, trauma or **posterior collections**.",
+        "**Send fluid for culture and cytology**.",
+        "If she decompensates, drainage can be done under **local anaesthetic**."
+      ]},
+      {"h": "3. Goals and preparation", "points": [
+        "Keep her **'fast, full and squeezed tight'**: maintain **preload, heart rate, SVR and contractility**.",
+        "**Avoid hypovolaemia before induction**, and avoid bradycardia and myocardial depression.",
+        "Have an **arterial line, large-bore access and defibrillator pads** on before induction.",
+        "**Induce with the surgeon scrubbed and draped**, ready to decompress immediately."
+      ]},
+      {"h": "4. Induction and after drainage", "points": [
+        "Use **ketamine 0.5–1 mg/kg with metaraminol 0.5–1 mg**; **spontaneous ventilation at induction** can be considered.",
+        "Positive pressure further impairs filling, so use **low PEEP and small tidal volumes until drained**.",
+        "Expect **rebound hypertension** after the tamponade is released.",
+        "Use **TOE to confirm complete drainage**."
+      ]}
+    ],
+    "followup": "A patient with a stable, chronic moderate effusion needs an unrelated elective operation. Does it need draining first?"
+  }
+]

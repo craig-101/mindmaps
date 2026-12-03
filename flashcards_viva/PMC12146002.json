@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman who does not smoke is listed for day-case laparoscopic cholecystectomy. She suffers from motion sickness and was very sick after a previous general anaesthetic. Postoperative opioids are expected to be needed.",
+    "questions": [
+      "Describe the pathophysiology of PONV.",
+      "Calculate her Apfel score and predicted risk.",
+      "What surgical and anaesthetic factors contribute to PONV here, and which can you modify?",
+      "What is PDNV, and what is her risk of it?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "Inputs come from the **cortex** (anxiety, smell, pain), the **vestibular system**, the **chemoreceptor trigger zone in the area postrema**, and **vagal afferents** stimulated by 5-HT released from enterochromaffin cells.",
+        "These are integrated in the **nucleus tractus solitarius** and brainstem nuclei.",
+        "The output is a sequence of prodrome, retching and vomiting.",
+        "Multiple receptors are involved – **5-HT₃, D₂, H₁, M₁, μ-opioid and NK₁** – which is why **multimodal prophylaxis** is used."
+      ]},
+      {"h": "2. Apfel score", "points": [
+        "The Apfel score has four factors: **female sex, non-smoker, history of PONV or motion sickness, and postoperative opioids**.",
+        "She has all four, giving a score of **4 and a predicted risk of 79%** (0 → 10%, 1 → 21%, 2 → 39%, 3 → 61%).",
+        "Prophylaxis is **most cost-effective in high-risk patients** like her.",
+        "Some use simplified algorithms, such as triple prophylaxis for all women."
+      ]},
+      {"h": "3. Contributing factors", "points": [
+        "Surgical: **laparoscopic surgery and cholecystectomy**, pneumoperitoneum, and duration (PONV rises from 2.8% for <30 min to 27.7% for >3 h). These are not modifiable.",
+        "Modifiable anaesthetic factors: **avoid volatiles and nitrous oxide**, and minimise postoperative opioids.",
+        "Use **sugammadex rather than neostigmine**.",
+        "Avoid **hypotension, orthostatic hypotension and dehydration**.",
+        "GA carries more risk than regional, so prefer regional techniques where possible."
+      ]},
+      {"h": "4. PDNV", "points": [
+        "**Post-discharge nausea and vomiting** – important after day-case surgery.",
+        "The Apfel PDNV score uses **female sex, age <50, PONV history, opioids in PACU and nausea in PACU**.",
+        "She already has three factors (female, <50, PONV history); risk ranges from **7% with none to 89% with all five**.",
+        "PONV and PDNV affect satisfaction, cost and morbidity."
+      ]}
+    ],
+    "followup": "How can departments improve adherence to PONV prophylaxis guidelines?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old boy is listed for strabismus surgery expected to last 45 minutes. His mother tells you that she and his older sister were both very sick after their anaesthetics.",
+    "questions": [
+      "How does PONV in children differ from adults?",
+      "Calculate his POVOC score and predicted risk.",
+      "Which paediatric operations carry a high risk of POV, and why?",
+      "How would you use risk scores to decide on prophylaxis?"
+    ],
+    "answer": [
+      {"h": "1. Children vs adults", "points": [
+        "In children the outcome usually measured is **POV (vomiting)**, as nausea is hard to assess.",
+        "Overall incidence in children is **~40–45%**.",
+        "Risk increases from **age ≥3** (whereas in adults risk is higher at age <50).",
+        "Girls have about **3 times the risk after puberty**, and a **family history of PONV** is a risk factor in children."
+      ]},
+      {"h": "2. POVOC score", "points": [
+        "Factors: **surgery >30 min, age ≥3 years, strabismus surgery, and personal or family history** of PONV.",
+        "He has all four: **score 4, predicted risk 70%**.",
+        "Scores of 0 and 1 → 10%, 2 → 30%, 3 → 50%.",
+        "The VPOP score is an alternative paediatric score; polygenic risk scores are a research tool."
+      ]},
+      {"h": "3. High-risk paediatric surgery", "points": [
+        "**Strabismus surgery** and **adenotonsillectomy** carry a high risk.",
+        "**Swallowed blood** after adenotonsillectomy is a trigger.",
+        "Longer surgery increases risk."
+      ]},
+      {"h": "4. Using risk scores", "points": [
+        "Use **Apfel in adults and POVOC or VPOP in children**.",
+        "Prophylaxis is **more cost-effective in high-risk patients**.",
+        "The alternative approach is **liberal, universal multimodal prophylaxis** rather than risk-adapted prophylaxis.",
+        "**Performance feedback and electronic reminders** increase adherence to protocols."
+      ]}
+    ],
+    "followup": "Why do nitrous oxide and volatile anaesthetics matter so much in a high-risk child, and what alternatives would you consider?"
+  }
+]

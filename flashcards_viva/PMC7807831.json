@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 79-year-old woman is having a laparotomy under propofol TIVA with rocuronium. Your monitor shows the raw EEG and a spectrogram. Twenty minutes after induction you notice the spectrogram shows strong slow-δ power but very little α power, and periods of a flat trace interrupted by bursts are starting to appear.",
+    "questions": [
+      "What is a spectrogram and what are the main EEG frequency bands?",
+      "What EEG signature would you expect in adequate propofol anaesthesia, and where does it come from?",
+      "How do you interpret the low α power in this patient?",
+      "What are the flat periods with bursts, and why do they matter?"
+    ],
+    "answer": [
+      {"h": "1. The spectrogram", "points": [
+        "A spectrogram displays **frequency on the y-axis, time on the x-axis and power in colour**, so it tracks how the EEG oscillations change over time.",
+        "Bands: **slow-δ 0.1–4 Hz, θ 4–8 Hz, α 8–12 Hz, spindles 13–16 Hz, β 13–33 Hz and γ >33 Hz**.",
+        "Many monitors now show the raw EEG and spectrogram alongside the index, and the two should be **used together**.",
+        "A 0–100 index **hides the oscillations**, which is like monitoring heart rate without looking at the rhythm."
+      ]},
+      {"h": "2. Propofol signature", "points": [
+        "Sedation with propofol or sevoflurane produces **increased β and slow-δ** activity.",
+        "At anaesthetic depth the pattern becomes **increased α plus slow-δ**, which is what you expect in adequate anaesthesia.",
+        "The α rhythm arises from **thalamocortical coupling mediated by GABA-A** receptors.",
+        "Sevoflurane additionally adds frontal θ, giving more even power from δ to α."
+      ]},
+      {"h": "3. Effect of age", "points": [
+        "**α and δ power fall with age**, and α may be nearly absent in some patients over 60 years.",
+        "So **lower α power in an older patient does not mean light anaesthesia**, and you should not deepen the anaesthetic on that basis alone.",
+        "There is also **large variation between individuals**, which is why reading the raw signature is better than a single number.",
+        "At the other extreme, infants aged 0–3 months show slow-δ only."
+      ]},
+      {"h": "4. Burst suppression", "points": [
+        "Burst suppression is **isoelectric periods interrupted by bursts** of activity, seen at **high anaesthetic concentrations**.",
+        "It is **associated with postoperative delirium**, so here it suggests she is too deep and the propofol dose should be reduced.",
+        "Older patients are the group in whom you should particularly **watch for burst suppression**.",
+        "Its presence can be used to **flag patients for focused postoperative care**; burst suppression is deliberately used in status epilepticus and raised ICP."
+      ]}
+    ],
+    "followup": "How does dexmedetomidine change the EEG, and how might this explain its association with less delirium?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are anaesthetising a fit 30-year-old with sevoflurane and a full neuromuscular block. Midway through, your colleague gives a ketamine bolus for analgesia and the processed EEG index rises to 70. They want to turn up the sevoflurane.'",
+    "questions": [
+      "Why do processed EEG indices have limitations?",
+      "What did studies of BIS in paralysed volunteers show, and why?",
+      "What does ketamine do to the EEG, and how should you respond to the high index?",
+      "What changes would you see when ketamine is added to sevoflurane or propofol?"
+    ],
+    "answer": [
+      {"h": "1. Limits of indices", "points": [
+        "Indices compress the EEG into a **0–100 number that hides the oscillations**, and use **proprietary algorithms**.",
+        "They are **unreliable with ketamine, in children and with drug combinations**.",
+        "In RCTs, **BIS was no better than end-tidal anaesthetic monitoring** at preventing awareness.",
+        "The context is that anaesthetics are usually titrated to HR and BP: overdose risks cardiorespiratory effects and slow recovery, underdose risks **awareness and PTSD**, and EEG allows more personalised dosing."
+      ]},
+      {"h": "2. BIS and paralysis", "points": [
+        "**Awake, paralysed volunteers produced 'anaesthetic' BIS values.**",
+        "This is because the algorithm weights **β activity, which includes muscle artefact**; removing muscle activity lowers the index even though the subject is awake.",
+        "This matters because **NAP5 found most awareness occurred under neuromuscular block**."
+      ]},
+      {"h": "3. Ketamine", "points": [
+        "Ketamine is an **NMDA antagonist acting on inhibitory interneurones**.",
+        "At anaesthetic doses it produces **γ bursts alternating with slow waves**, then increased θ and γ with reduced α–β.",
+        "The **high β/γ activity makes indices read high**, so a rising index after ketamine does not mean the patient is light.",
+        "**Don't chase a high index after ketamine**: look at the raw EEG and spectrogram instead of increasing sevoflurane."
+      ]},
+      {"h": "4. Combinations", "points": [
+        "With sevoflurane plus ketamine, **α and δ power are reduced** and there is a **broadband β increase**.",
+        "The propofol α rhythm **shifts to β** when ketamine is added.",
+        "Adjunct ketamine can also **cause burst suppression**, so a combination may be deeper than the index suggests."
+      ]}
+    ],
+    "followup": "What EEG changes with age would you expect in a 2-month-old infant compared with an adult?"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old man is brought to the ED after a 'clothesline' injury while riding a motorbike. He is alert and cooperative, SpO₂ 96% on oxygen, HR 100 beats/min, BP 128/76 mmHg. He has a hoarse voice, inspiratory stridor and surgical emphysema over the anterior neck.",
+    "questions": [
+      "What features here are red flags for an airway injury?",
+      "Why are your usual emergency airway techniques potentially hazardous in this patient?",
+      "How would you secure his airway?",
+      "How would you manage his cervical spine and any supplementary oxygen?"
+    ],
+    "answer": [
+      {"h": "1. Red flags", "points": [
+        "A clothesline injury is a classic **blunt mechanism**, along with RTC, strangulation, sport and assault.",
+        "Red flags include **stridor, dysphonia, dysphagia and odynophagia**.",
+        "Also **surgical emphysema, tracheal deviation, haemoptysis**, ecchymosis and a **rapidly expanding haematoma**.",
+        "He has stridor, a hoarse voice and surgical emphysema, so this is **impending airway obstruction**."
+      ]},
+      {"h": "2. Hazards of usual techniques", "points": [
+        "A **blind tube or bougie can create a false passage** through a disrupted airway.",
+        "**Cricoid pressure can displace laryngeal fractures.**",
+        "**Positive pressure via a mask or SAD can worsen surgical emphysema** by forcing gas through the injury.",
+        "**Cricothyroidotomy may worsen a laryngotracheal injury**, so the rescue plan should be tracheostomy instead."
+      ]},
+      {"h": "3. Securing the airway – cooperative patient", "points": [
+        "**Brief the team, write the plan on a whiteboard and have a head and neck surgeon present before induction.**",
+        "**Awake fibreoptic intubation** allows the **tube tip to be placed distal to the injury** under direct vision.",
+        "**Awake tracheostomy under LA** is regarded by some as the 'gold standard'.",
+        "Load a **snug 6.0 tube or a Parker Flex-Tip** on the scope to reduce the gap and the risk of catching on the injury."
+      ]},
+      {"h": "4. C-spine and oxygen", "points": [
+        "After **blunt** trauma the C-spine should be immobilised, but immobilisation can be **relaxed if oxygenation fails**.",
+        "**HFNO should be kept below 30 L/min**, because it generates roughly **1 cmH₂O per 10 L/min** and positive pressure risks worsening emphysema.",
+        "By contrast, a stable patient with **no red flags** would have **nasendoscopy and contrast CT**, and minor injuries are managed in critical care with re-scoping at least daily for 5 days."
+      ]}
+    ],
+    "followup": "If he became uncooperative and agitated, how would your airway approach change?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man presents with a stab wound to the left side of the neck just above the clavicle. The knife is still in place. He is pale and anxious, HR 125 beats/min, BP 88/50 mmHg, with oozing around the blade and reduced breath sounds on the left.",
+    "questions": [
+      "How is penetrating neck injury defined, and what zone is this?",
+      "What is your approach to breathing and circulation?",
+      "What neurological assessment would you perform and why?",
+      "What happens next, and what about the knife?"
+    ],
+    "answer": [
+      {"h": "1. Definition and zones", "points": [
+        "Injury is **penetrating if the platysma is breached**.",
+        "**Zone 1 runs from clavicle to cricoid** and contains trachea, oesophagus, great vessels and thoracic duct; it has the **highest mortality**.",
+        "Zone 2 is cricoid to mandible angle (larynx, carotid, jugular); zone 3 is angle to skull base (pharynx, ICA, cranial nerves).",
+        "Projectiles cross zones, so **the entry site does not equal the injury**; the deep cervical fascia is continuous with the mediastinum, risking **mediastinitis**."
+      ]},
+      {"h": "2. Breathing and circulation", "points": [
+        "**Exclude pneumothorax and haemothorax**, especially in zone 1–2 injuries; his reduced left breath sounds need urgent attention.",
+        "Gain **large-bore access remote from the injury, e.g. femoral**, since neck or arm veins on that side may be damaged.",
+        "Activate the **major haemorrhage protocol and give TXA**.",
+        "For bleeding wounds a **20 FG Foley catheter in the wound, inflated with 10–15 ml water and clamped**, can tamponade; the deep fascia may also tamponade bleeding."
+      ]},
+      {"h": "3. Disability", "points": [
+        "**Examine before sedation**, since findings are lost once the patient is anaesthetised.",
+        "**Hemiparesis suggests vascular injury and stroke.**",
+        "**Horner's syndrome indicates sympathetic chain injury.**",
+        "Zone 3 injuries involve cranial nerves and brain injury; also **check the brachial plexus**."
+      ]},
+      {"h": "4. Further management", "points": [
+        "**Hard signs or haemodynamic instability mean theatre**, which applies here.",
+        "**Never remove an impaled knife outside theatre** – leave it for controlled removal.",
+        "Routine C-spine immobilisation is **not advised in penetrating trauma**.",
+        "If stable with only soft signs, a **'no zones' CT angiography** approach guides open repair, IR or conservative care."
+      ]}
+    ],
+    "followup": "If you found an open tracheal wound on arrival, how would you secure the airway?"
+  }
+]

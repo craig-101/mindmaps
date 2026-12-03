@@ -1,0 +1,112 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old frail woman with severe secondary mitral regurgitation, LVEF 35% and recurrent heart failure admissions has been accepted by the heart team for transcatheter edge-to-edge repair (MitraClip). She takes bisoprolol, aspirin, furosemide and apixaban.",
+    "questions": [
+      "What is the burden of mitral regurgitation, and what types are there?",
+      "What evidence supports edge-to-edge repair?",
+      "What anatomical features make a valve less suitable?",
+      "How would you manage her medications and what particular risk does her LVEF pose?"
+    ],
+    "answer": [
+      {"h": "1. Mitral regurgitation", "points": [
+        "Moderate or severe MR affects **10% of people at age 75**.",
+        "It is **primary** (disease of the valve) or **secondary** (altered LV geometry), as in her case.",
+        "It carries an **excess mortality of 6.3% per year** and up to 50% more heart failure admissions."
+      ]},
+      {"h": "2. Evidence", "points": [
+        "**EVEREST II**: edge-to-edge repair was safer but reduced MR less than surgery.",
+        "**Mitra-FR** showed no benefit.",
+        "**COAPT** showed a 42% per year reduction in admissions and reduced death at 2 years.",
+        "In **secondary MR, medical therapy must be optimised first**."
+      ]},
+      {"h": "3. Relative contraindications", "points": [
+        "Valve area **<3 cm²** or leaflet length <6 mm.",
+        "Mean gradient **>5 mmHg**.",
+        "Calcification at the grasp zone, clefts or perforation.",
+        "A septal puncture height of less than 35 mm above the valve."
+      ]},
+      {"h": "4. Preoperative management", "points": [
+        "**Continue β-blockers, antiplatelets and diuretics**.",
+        "**Stop DOACs 2 days** before (warfarin 5 days).",
+        "With **LVEF <40% there is a risk of afterload mismatch** once the regurgitant leak is reduced.",
+        "Emergency cardiac surgery is rarely needed."
+      ]}
+    ],
+    "followup": "Why do you need to restore her awake haemodynamics before the cardiologist judges the residual regurgitation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient is anaesthetised for the MitraClip procedure in the cath lab. During the case her BP falls to 80/45 mmHg, and later she develops AF at 140/min. The cardiologist asks you to make leaflet grasping easier.",
+    "questions": [
+      "Describe your anaesthetic technique.",
+      "What are your haemodynamic goals and how will you treat the hypotension?",
+      "How would you manage the fast AF?",
+      "What can you do to make clipping easier?",
+      "Outline the procedural steps and the endpoint."
+    ],
+    "answer": [
+      {"h": "1. Technique", "points": [
+        "**General anaesthesia with a tracheal tube** is needed for TOE and fluoroscopy.",
+        "Induce with propofol, **remifentanil 0.5–1 µg/kg** and rocuronium; maintain with remifentanil 0.1–0.2 µg/kg/min plus volatile or TCI.",
+        "**Avoid benzodiazepines** in frail patients because of delirium.",
+        "Arterial line and defibrillator pads; a CVC is rarely needed."
+      ]},
+      {"h": "2. Haemodynamic goals", "points": [
+        "Keep **afterload low and heart rate >60/min**, which reduces the regurgitant fraction.",
+        "Treat hypotension with **ephedrine rather than phenylephrine**, which would raise afterload and worsen MR.",
+        "**Avoid fluid loading**."
+      ]},
+      {"h": "3. Fast AF", "points": [
+        "Treat fast AF with **amiodarone**.",
+        "Consider **DC cardioversion**."
+      ]},
+      {"h": "4. Easing clipping", "points": [
+        "**Furosemide 20–40 mg**: flush fluid can exceed 2 L.",
+        "**Dobutamine 2–5 µg/kg/min** or milrinone.",
+        "Moderate PEEP of 5–10 cmH₂O with **low tidal volumes of 3–6 ml/kg**.",
+        "**Make no ventilator changes while the septum is being crossed or the clip applied**."
+      ]},
+      {"h": "5. Procedure", "points": [
+        "Femoral venous access, with **heparin to an ACT of 250–300 s**.",
+        "**Transseptal puncture 4–4.5 cm above the annulus**, then steer the clip, align with 3D TOE and grasp the leaflets.",
+        "Restore awake haemodynamics before judging residual MR.",
+        "Target **MR ≤2+ with a mean gradient ≤6 mmHg**, using 1–3 clips."
+      ]}
+    ],
+    "followup": "What devices other than edge-to-edge clips are available for transcatheter mitral repair, and how are they delivered?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The procedure is complete and the patient has been extubated. Four hours later in the step-down unit she becomes hypotensive and tachycardic.",
+    "questions": [
+      "What is the normal recovery pathway after this procedure?",
+      "What complications of transcatheter mitral repair do you know?",
+      "What are the likely causes of her hypotension and how would you investigate?",
+      "When can her anticoagulation be restarted?"
+    ],
+    "answer": [
+      {"h": "1. Recovery pathway", "points": [
+        "Most patients are **extubated and fast-tracked**: PACU, then a step-down unit.",
+        "**CXR and TTE within 24 hours**.",
+        "Discharge at **24–48 hours**, some on the same day."
+      ]},
+      {"h": "2. Complications", "points": [
+        "**Major bleeding in about 3%**, which may be occult retroperitoneal bleeding from the femoral access.",
+        "**Oesophageal or gastric injury from TOE in >5%**.",
+        "**AKI in up to 18%**.",
+        "**Delayed tamponade**."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "Think **tamponade or retroperitoneal bleed** in anyone hypotensive afterwards.",
+        "Arrange an **urgent echo if she is unstable** to look for tamponade.",
+        "Consider occult retroperitoneal bleeding given femoral venous access and heparinisation."
+      ]},
+      {"h": "4. Anticoagulation", "points": [
+        "She continues on an **antiplatelet**.",
+        "The anticoagulant is **restarted the next day**."
+      ]}
+    ],
+    "followup": "What ventilatory settings help the cardiologist grasp the leaflets?"
+  }
+]

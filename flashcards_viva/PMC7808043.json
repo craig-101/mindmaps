@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are asked to become the clinical governance lead for your anaesthetic department. The examiner asks: 'What is clinical governance, and who is responsible for it?'",
+    "questions": [
+      "Define clinical governance and its purpose.",
+      "Describe the leadership structure for governance.",
+      "What is the role of guidelines and standards?",
+      "How is care assured externally?"
+    ],
+    "answer": [
+      {"h": "1. Purpose", "points": [
+        "Clinical governance is **accountability for continuous quality improvement** and high standards of care.",
+        "It aims for **safe, effective, person-centred and assured** care.",
+        "**For every patient, all of the time.**"
+      ]},
+      {"h": "2. Leadership", "points": [
+        "The **chief executive holds overall responsibility**.",
+        "The hospital governance lead is often the **medical director**.",
+        "**ACSA** requires **each department to have a governance lead**.",
+        "Governance meetings include the clinical director, managers and nurses."
+      ]},
+      {"h": "3. Guidelines and standards", "points": [
+        "Guidelines come from the **RCoA, Association of Anaesthetists, NICE and SIGN**; they **reduce unwarranted variation**.",
+        "They **support, not replace, clinical judgement**, and should be scrutinised and adapted locally.",
+        "**Standards** are consensus-based, **measurable and achievable**, and are audited (e.g. ACSA).",
+        "**QI** uses systematic change methods aiming for measurable improvement."
+      ]},
+      {"h": "4. Assured care", "points": [
+        "**Voluntary**: ACSA accreditation.",
+        "**Mandatory**: inspections by **CQC, HIW and HIS**.",
+        "Inspections may be planned or unannounced.",
+        "**Failure can lead to suspension of services.**"
+      ]}
+    ],
+    "followup": "What is a risk register and how would you use it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During an elective laparoscopic cholecystectomy, a patient receives the wrong drug from an unlabelled syringe, becomes profoundly hypotensive and is admitted unplanned to ICU. She recovers fully. A colleague says, 'No lasting harm, so there's no need to report it.'",
+    "questions": [
+      "How would you classify and report this event?",
+      "What does the duty of candour require?",
+      "How should the department learn from it?",
+      "Which cases should be selected for M&M review?"
+    ],
+    "answer": [
+      {"h": "1. Classification and reporting", "points": [
+        "An **incident** is unintended harm, loss or damage; a **near miss** is harm narrowly avoided – **near misses should be reported too**.",
+        "This caused harm, so it is an incident; most are investigated locally, but a **significant incident needs a formal root cause analysis**.",
+        "**Never events** are wholly preventable; national reporting is via **NRLS** in England.",
+        "Reporting should be **open, transparent and blame-free**. (RIDDOR covers staff injuries with >7 days off.)"
+      ]},
+      {"h": "2. Duty of candour", "points": [
+        "Be **open and honest** with the patient when harm occurs.",
+        "**Apologise and offer support**.",
+        "Explain that an **investigation will follow**.",
+        "**Share the findings**."
+      ]},
+      {"h": "3. Learning", "points": [
+        "**M&M meetings** should be multidisciplinary and safe to speak up in.",
+        "**Focus on systems, not blame**.",
+        "Review national lessons such as **SALG and HSIB** – present SALG summaries at M&M.",
+        "**Close the loop**: share the changes made after investigation, and add any unmanaged hazard to the **risk register**."
+      ]},
+      {"h": "4. M&M case selection", "points": [
+        "**Deaths after elective surgery**.",
+        "**Unplanned ICU admission or return to theatre within 14 days** – as in this case.",
+        "Deaths associated with a significant incident.",
+        "Major complications without death; deaths can also undergo **structured judgement review**."
+      ]}
+    ],
+    "followup": "Why is patient experience harder to measure in anaesthesia, and how would you handle a complaint?"
+  }
+]

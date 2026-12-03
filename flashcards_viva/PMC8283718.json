@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old man with dilated cardiomyopathy, NYHA class IV despite maximal therapy, has a durable LVAD and is anticoagulated with warfarin. He is on the urgent list and a donor heart has been offered tonight. He had his LVAD implanted via sternotomy 18 months ago.",
+    "questions": [
+      "What are the indications for heart transplantation, and why is pulmonary vascular resistance so important?",
+      "What are the key points of your preoperative assessment?",
+      "When will you induce anaesthesia, and how?",
+      "How will you manage him before bypass?"
+    ],
+    "answer": [
+      {"h": "1. Indications and PVR", "points": [
+        "**NYHA III–IV despite maximal therapy**, refractory VT/VF despite an ICD, or cardiogenic shock; peak VO₂ <12–14 ml/kg/min or Seattle Heart Failure Model 1-year survival <80%.",
+        "The **untrained donor RV fails against a high PVR**, so right-heart catheterisation assesses PVR and its reversibility.",
+        "High risk: **PA systolic >50 mmHg or PVR >3 Wood units**; **fixed pulmonary hypertension (PVR >4–5 WU)** is a contraindication.",
+        "PVR can be optimised with sildenafil, inotropes, diuretics and, as here, a **durable LVAD**."
+      ]},
+      {"h": "2. Assessment", "points": [
+        "Anticipate a **redo sternotomy** and LVAD explant.",
+        "**Reverse warfarin at LVAD explant, not before**.",
+        "**Deactivate ICD tachy therapies**.",
+        "Consent for **TOE, transfusion, ECMO and renal replacement therapy**."
+      ]},
+      {"h": "3. Timing and induction", "points": [
+        "**Only induce once the retrieval team has accepted the heart**.",
+        "Allow 1 h for anaesthesia plus 1 h for preimplantation dissection, **2 h for a redo** as in his case.",
+        "Arterial line before induction; PAC/CVC via the **left IJ, keeping the right IJ free for future biopsies**.",
+        "**Slow induction with pressors ready**; avoid N₂O, hypoxia and hypercarbia."
+      ]},
+      {"h": "4. Before bypass", "points": [
+        "**Heparin 350–450 U/kg** aiming for an ACT >400–500 s; give antithrombin if heparin resistant, plus tranexamic acid.",
+        "**Methylprednisolone** at induction and at reperfusion.",
+        "If the **LVAD low-flow alarm** sounds, give fluid and reduce the pump speed."
+      ]}
+    ],
+    "followup": "Which conditions would have made him ineligible for transplantation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The donor heart has been implanted using a bicaval technique after an ischaemic time of 4.5 hours. As you attempt to separate from bypass, the RV is dilated and poorly contracting on TOE, CVP is 18 mmHg and MAP is 58 mmHg on moderate-dose inotropes.",
+    "questions": [
+      "How should reperfusion and weaning from bypass be conducted?",
+      "Why does the denervated heart matter for your choice of drugs?",
+      "How will you manage RV failure and vasoplegia?",
+      "What is primary graft dysfunction, and when would you institute mechanical support?"
+    ],
+    "answer": [
+      {"h": "1. Reperfusion and weaning", "points": [
+        "Allow **at least 1 h of reperfusion, more than 90 min if ischaemic time exceeds 4 h**, as here; prolonged reperfusion is critical to avoid PGD.",
+        "Wean on full CPB with the heart ejecting and paced at 50–60/min, under **TOE** (four-chamber view, TR).",
+        "For VT/VF: reperfuse, defibrillate with **10–30 J**, keep **K⁺ >5**, give magnesium and amiodarone."
+      ]},
+      {"h": "2. Denervated heart", "points": [
+        "The bicaval technique causes **less AV block**.",
+        "**Atropine and neostigmine do not affect heart rate**, and **ephedrine should be avoided** because it acts indirectly.",
+        "Use **DOO pacing at 90–110/min** plus dobutamine or dopamine at 3–5 µg/kg/min."
+      ]},
+      {"h": "3. RV failure and vasoplegia", "points": [
+        "RV failure is the **commonest cause of failure to wean**; a **CVP >15 mmHg** means more fluid is unlikely to help.",
+        "Give **inhaled nitric oxide 10–20 ppm** (used routinely to protect the new RV) and milrinone.",
+        "Ventilate with **RR >15 and tidal volume 5–6 ml/kg**.",
+        "Treat vasoplegia with **noradrenaline, vasopressin and methylene blue**."
+      ]},
+      {"h": "4. PGD and ECMO", "points": [
+        "PGD is the need for **mechanical support or LVEF <45% on high inotropes within 24 h**; it affects about one-third and is the most important cause of early death.",
+        "Risk factors include **ischaemia >4 h**, donor age >60, DCD donors and **LVAD explant**, so this patient has two.",
+        "Have a **low threshold for VA ECMO** if MAP <65 mmHg, CI <2 or CVP >15 mmHg despite moderate-dose inotropes: with MAP 58 and CVP 18, he meets these criteria."
+      ]}
+    ],
+    "followup": "He is placed on peripheral VA ECMO. What is Harlequin syndrome and how would you detect it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The patient arrives on ICU after an uneventful heart transplant. He is on low-dose inotropes and is bleeding modestly from the drains. His LVAD has been explanted.",
+    "questions": [
+      "What blood products would you give and what special requirements apply?",
+      "How will you plan extubation and analgesia?",
+      "How will you manage his fluids and renal function?",
+      "What are the main causes of early and late death after heart transplantation?"
+    ],
+    "answer": [
+      {"h": "1. Blood products", "points": [
+        "Use **leucodepleted** blood, CMV-negative where indicated.",
+        "Give **desmopressin** after LVAD explant to help with bleeding."
+      ]},
+      {"h": "2. Extubation and analgesia", "points": [
+        "Aim to **extubate within 24 h**.",
+        "Use a **fentanyl PCA and avoid morphine**."
+      ]},
+      {"h": "3. Fluids and kidneys", "points": [
+        "Give **furosemide plus low-dose inotropes for at least 48 h**.",
+        "**AKI occurs in 40%** and RRT is needed in 10%, so **start RRT early** when required."
+      ]},
+      {"h": "4. Outcomes", "points": [
+        "Median survival is **over 12 years**, with 1-year survival about 90% and 5-year about 70%.",
+        "**Early deaths** are due to **PGD**, infection and rejection; **late deaths** to cardiac allograft **vasculopathy**.",
+        "About 15% of UK hearts come from DCD donors, which brings more ECMO use."
+      ]}
+    ],
+    "followup": "Why are DCD donor hearts associated with a higher risk of needing ECMO?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old hypertensive woman presents with a sudden severe headache, vomiting and neck stiffness. CT shows subarachnoid haemorrhage from an anterior communicating artery aneurysm. GCS is 14 with no focal deficit.",
+    "questions": [
+      "How is SAH graded, and what is the natural history if the aneurysm is not treated?",
+      "What complications must you anticipate in the first weeks?",
+      "How should fluids, sodium and blood pressure be managed before the aneurysm is secured?",
+      "What is the role of nimodipine?"
+    ],
+    "answer": [
+      {"h": "1. Grading and natural history", "points": [
+        "The **WFNS grades I–V** are based on GCS and focal deficit; prolonged loss of consciousness predicts poor outcome.",
+        "Untreated, **30% rebleed within 28 days** and **70% of rebleeds die**.",
+        "Overall, 15% die before hospital and 25% in hospital, with 50% recovering fully, so **early treatment of the aneurysm** is favoured."
+      ]},
+      {"h": "2. Complications", "points": [
+        "**Delayed ischaemia** occurs on days 4–12 in about 25%, due to vasospasm and endothelial inflammation, worsened by hypovolaemia and low CPP; CBF is reduced for 3 weeks.",
+        "**Hydrocephalus** in 20%, needing an external ventricular drain.",
+        "A **catecholamine surge** causes ECG changes and pulmonary oedema.",
+        "Also expanding haematoma, epilepsy, **hyponatraemia** and aspiration."
+      ]},
+      {"h": "3. Protecting perfusion", "points": [
+        "Give **at least 3 l fluid per day**, with colloid for volume; **do not fluid restrict**, as hypovolaemia worsens ischaemia.",
+        "If **Na⁺ <130**, use fludrocortisone or hypertonic saline; check sodium daily.",
+        "**Do not treat hypertension routinely**, since it may be maintaining cerebral perfusion."
+      ]},
+      {"h": "4. Nimodipine", "points": [
+        "**60 mg 4-hourly orally**.",
+        "It reduces **infarction by one-third**, but its benefit is **not via reversal of vasospasm**.",
+        "Hypotension is treated with colloid or noradrenaline rather than stopping the drug."
+      ]}
+    ],
+    "followup": "On day 7 her GCS falls and she develops a new hemiparesis. How would this 2002 review have managed it, and how has practice changed?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient comes to theatre the next day for craniotomy and clipping of the aneurysm. She has an arterial line in situ and is haemodynamically stable.",
+    "questions": [
+      "What is transmural pressure and why does it matter during anaesthesia?",
+      "How will you prevent hypertension at laryngoscopy and pin fixation?",
+      "How will you manage ICP during the procedure?",
+      "What are the blood pressure goals if a temporary clip is applied?",
+      "What analgesia will you use afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Transmural pressure", "points": [
+        "**Transmural pressure = MAP – ICP**, and it is the pressure across the aneurysm wall.",
+        "A rise in MAP or a fall in ICP increases transmural pressure and the risk of **rebleeding**.",
+        "So you must **not lower ICP without also lowering MAP**."
+      ]},
+      {"h": "2. Laryngoscopy and pins", "points": [
+        "Aim for **no rise in BP at laryngoscopy and pin insertion**.",
+        "Use an **opioid, β-blocker, lidocaine and a deep induction**.",
+        "**Avoid uncontrolled hypotension**, which risks ischaemia in a brain with reduced CBF."
+      ]},
+      {"h": "3. ICP", "points": [
+        "Keep **PaCO₂ low-normal**.",
+        "Give **mannitol and open a lumbar drain only after the skull is open**, to avoid raising transmural pressure.",
+        "Drain CSF at **no more than 5 ml/min**.",
+        "TIVA or volatile give similar outcomes; monitor with arterial line, CVP and ABGs."
+      ]},
+      {"h": "4. Temporary clipping", "points": [
+        "Maintain **normal or 10–15% higher MAP** during temporary clipping to support collateral perfusion.",
+        "Clipping allows clot removal and control of rupture; for coiling, have **protamine and mannitol ready**, as rupture during coiling does worse."
+      ]},
+      {"h": "5. Analgesia", "points": [
+        "Use **morphine if needed**, as codeine fails in about 20%.",
+        "**Don't blame morphine for a falling GCS**: look for a surgical or ischaemic cause."
+      ]}
+    ],
+    "followup": "Why should mild hypothermia be avoided in this patient unless brain oxygenation is monitored?"
+  }
+]

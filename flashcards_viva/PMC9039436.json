@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman with a BMI of 36 is listed for mastectomy and axillary clearance, followed by chemotherapy and radiotherapy. She has pain in the breast already, takes regular codeine and is very anxious and catastrophising about surgery.",
+    "questions": [
+      "How is chronic post-surgical pain defined and how common is it?",
+      "What are the mechanisms?",
+      "What risk factors does she have?",
+      "Can her risk be predicted before surgery?"
+    ],
+    "answer": [
+      {"h": "1. Definition and epidemiology", "points": [
+        "ICD-11 (2019): pain that **develops or increases after surgery or injury** and **persists ≥3 months beyond healing**, at the surgical site, nerve territory or dermatome, with other causes excluded.",
+        "It is **recognised as a disease, not a symptom**.",
+        "It affects **10–20%** overall; after **mastectomy 11–57%**.",
+        "It is **neuropathic in 35–57%**, particularly after thoracotomy and mastectomy."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Peripheral and central sensitisation**.",
+        "**Glial activation and ectopic firing**.",
+        "**Altered descending modulation**.",
+        "**Early hyperalgesia and allodynia predict CPSP**, so use DN4 to spot early neuropathic pain."
+      ]},
+      {"h": "3. Her risk factors", "points": [
+        "**Patient**: preoperative pain at the site, **anxiety (the main psychological factor)**, catastrophising, young adult, female, high BMI and **preoperative opioid use**.",
+        "**Surgical**: procedure type, nerve injury, longer duration, complications, and **radio- or chemotherapy**.",
+        "**Severe or prolonged acute pain (>5 days)** is a consistent predictor.",
+        "Risk factors operate **before, during and after** surgery."
+      ]},
+      {"h": "4. Prediction", "points": [
+        "The **Montes score** uses 6 preoperative items including procedure, age, SF-12 and pain at the site or elsewhere.",
+        "It has **sensitivity 59% and specificity 68%** — modest.",
+        "The **Meretoja breast score** includes day-7 pain.",
+        "QST and conditioned pain modulation remain **research tools only**."
+      ]}
+    ],
+    "followup": "Why might her preoperative codeine use matter, and what could be done about it before surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"Your surgical colleagues ask what anaesthetists can do to prevent chronic post-surgical pain after thoracotomy, breast and joint surgery. Let's go through the evidence.\"",
+    "questions": [
+      "What is the evidence for ketamine?",
+      "What about gabapentinoids, lidocaine and duloxetine?",
+      "Which regional techniques reduce CPSP?",
+      "How does opioid exposure affect CPSP, and what are transitional pain services?"
+    ],
+    "answer": [
+      {"h": "1. Ketamine", "points": [
+        "Ketamine **reduces acute pain and opioid use**.",
+        "It may be more useful in patients **taking opioids preoperatively**.",
+        "But there is **no certain effect on CPSP at 3–12 months**."
+      ]},
+      {"h": "2. Other drugs", "points": [
+        "**Gabapentinoids**: no reduction overall; pregabalin may have an effect in cardiac surgery and TKA.",
+        "**IV lidocaine** may help in breast surgery.",
+        "**Duloxetine** may be considered if pain sensitivity is raised.",
+        "Overall, evidence for pharmacological prevention **remains weak**."
+      ]},
+      {"h": "3. Regional anaesthesia", "points": [
+        "**Epidural reduces CPSP after thoracotomy**.",
+        "**Paravertebral** helps after thoracotomy and breast surgery.",
+        "**Wound infusion** helps after Caesarean section and iliac crest graft harvest.",
+        "Most studies are of **single-shot** techniques."
+      ]},
+      {"h": "4. Opioids and follow-up", "points": [
+        "**Halving preoperative opioids** improves knee outcomes.",
+        "**High-dose remifentanil** is linked to CPSP; **propofol TIVA with low-dose remifentanil** gives less CPSP; nociception monitors may reduce exposure.",
+        "**Transitional pain services** provide multidisciplinary follow-up for weeks after discharge, with physiotherapy and psychology.",
+        "Observational data show **less long-term opioid use**, but there are **no RCTs yet**."
+      ]}
+    ],
+    "followup": "Which surgical factors can the surgeon modify to reduce CPSP risk, and does laparoscopy always help?"
+  }
+]

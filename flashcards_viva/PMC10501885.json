@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old woman is listed for a total knee replacement. She has chronic knee pain and has taken modified-release oxycodone 40 mg twice daily for 2 years, along with pregabalin. She has a history of depression.",
+    "questions": [
+      "What harms can opioids cause?",
+      "What are her risk factors for persistent postoperative opioid use?",
+      "How would you plan her perioperative care?",
+      "How would you manage her on the ward?"
+    ],
+    "answer": [
+      {"h": "1. Harms", "points": [
+        "**ORADEs** range from pruritus to death and prolong stay.",
+        "**Persistent postoperative opioid use (>90 days) is the commonest complication** of surgery.",
+        "**OIVI** combines respiratory depression, sedation and airway obstruction.",
+        "Also opioid use disorder, tolerance, hyperalgesia, diversion and drug driving; long term: falls, infection, endocrine change and death."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "**Prior opioid use**, especially **modified-release opioids** and high doses.",
+        "**Mood or substance disorder** and **chronic pain**.",
+        "Postoperatively, the **dose and duration of the first prescription** and **repeat prescriptions** also drive persistent use."
+      ]},
+      {"h": "3. Before and during surgery", "points": [
+        "**Set expectations**; identify her as a **high-dose user at risk of PPOU**; consider supervised weaning and a **transitional pain service**.",
+        "**Opioid-sparing multimodal techniques** with **regional blocks that preserve function**.",
+        "Adjuncts: **dexamethasone, lidocaine, ketamine, magnesium**.",
+        "**Opioid-free anaesthesia has no proven benefit and may cause rebound**."
+      ]},
+      {"h": "4. On the ward", "points": [
+        "**Titrate to function** using the Functional Activity Score.",
+        "**Sedation scoring**, e.g. the Australian sedation score, because **sedation precedes OIVI**; avoid gabapentinoids and benzodiazepines alongside opioids.",
+        "**Age-related IR doses** adjusted for renal function; no new MR opioids.",
+        "Never let fear of harm **deny indicated opioids**."
+      ]}
+    ],
+    "followup": "How would you involve the surgeon and pain team if she is still taking opioids 3 months after surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old opioid-naive woman is being discharged 2 days after a laparoscopic cholecystectomy. She is breastfeeding a 4-month-old. The junior doctor has written for co-codamol and modified-release oxycodone for 2 weeks.",
+    "questions": [
+      "What is wrong with this prescription?",
+      "What would you prescribe instead, and what advice would you give?",
+      "What is an opioid stewardship programme, and what can an organisation do?",
+      "How did the opioid crisis arise?"
+    ],
+    "answer": [
+      {"h": "1. Problems", "points": [
+        "**No codeine in lactation**: ultra-rapid metabolisers put the infant at risk.",
+        "**No modified-release, compound or liquid opioids** at discharge, and avoid prodrugs.",
+        "Two weeks is too long; the **dose and duration of the first prescription** drive persistent use."
+      ]},
+      {"h": "2. Better discharge plan", "points": [
+        "**Regular paracetamol ± NSAID**.",
+        "If needed, an **IR opioid for <7 days, small pack, no repeats**.",
+        "**Reverse pain ladder**: stop opioids first.",
+        "**Safe storage and disposal, no sharing, no drug driving** (risk highest in the first 30 days); the British Pain Society leaflet covers the essentials."
+      ]},
+      {"h": "3. Stewardship", "points": [
+        "Stewardship is **coordinated interventions to improve, monitor and evaluate opioid use**, optimising benefit and minimising risk.",
+        "Organisations need **leadership, policy and a multidisciplinary team**, with **EHR decision support** and **age-based IR doses in order sets**.",
+        "**Naloxone co-prescription**, **patient education** (verbal, written, video) and **audit**.",
+        "Nationally: safe-prescribing standards, industry regulation, **MHRA 2020** advice to discuss dependence and agree an end plan, and **avoid MR opioids for non-cancer pain**."
+      ]},
+      {"h": "4. Origins", "points": [
+        "Prescribing rose from the **1990s in North America**.",
+        "Drivers: **pharmaceutical marketing and weak regulation**, misuse of the **WHO cancer ladder**, and **'pain is the fifth vital sign'**.",
+        "The cost to the US economy was **>$2.5 trillion (2015–18)**."
+      ]}
+    ],
+    "followup": "Why is oxycodone of particular concern from an abuse point of view?"
+  }
+]

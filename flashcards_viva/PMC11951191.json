@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You want to study whether patients who receive spinal anaesthesia for hip fracture surgery have less postoperative delirium than those receiving GA, using data from your hospital's records. The examiner asks about study design.",
+    "questions": [
+      "How are research studies classified, and what kind of study is this?",
+      "What observational designs could you use, and what does each measure?",
+      "What are the strengths and limitations of observational studies?",
+      "What ethical principles and frameworks govern clinical research?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "**Primary research** generates new data; **secondary research** (e.g. a systematic review) analyses existing studies.",
+        "In **observational** research the investigator does not allocate the exposure; in **experimental** research the researcher assigns the intervention, as in **James Lind's scurvy experiment of 1747**.",
+        "This is an **observational** study, because clinicians, not the researcher, chose the anaesthetic."
+      ]},
+      {"h": "2. Designs", "points": [
+        "**Case report/series**: describes novel features. **Cross-sectional**: a snapshot measuring **prevalence**.",
+        "**Cohort**: groups defined by **exposure** (spinal vs GA), measuring **incidence** and establishing **temporality**; gives a **relative risk**.",
+        "**Case-control**: groups defined by **outcome** (delirium or not), suited to **rare diseases**; gives an **odds ratio**."
+      ]},
+      {"h": "3. Strengths and limitations", "points": [
+        "Strengths: **large samples, rare outcomes and real-world** data.",
+        "They **cannot prove causation**; causation usually needs an RCT, and causal inference criteria such as **Bradford Hill** help.",
+        "**Bias is present in all observational studies** and should be minimised at the design stage.",
+        "Results should be **interpreted as association, not causation**; correlation is specifically a linear association."
+      ]},
+      {"h": "4. Ethics", "points": [
+        "The four principles: **autonomy, beneficence, non-maleficence and justice**.",
+        "Frameworks include the **Nuremberg Code (1947)**, the **Declaration of Helsinki (1964)** and **Good Clinical Practice**."
+      ]}
+    ],
+    "followup": "Which reporting guideline would you use to write up an observational study, and where would you find it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "In an observational study of rib fracture patients, those receiving epidurals appeared to have worse outcomes than those receiving paravertebral blocks overall, but when the data were stratified by number of fractures the effect reversed. The examiner explores bias and confounding.",
+    "questions": [
+      "What is this phenomenon, and why has it occurred?",
+      "Define confounder, mediator, collider and moderator.",
+      "What types of bias affect observational studies?",
+      "How can confounding be controlled?"
+    ],
+    "answer": [
+      {"h": "1. Simpson's paradox", "points": [
+        "This is **Simpson's paradox**: an **effect reverses when the data are stratified**.",
+        "Here the **number of rib fractures** acts as a confounder, linked to the choice of epidural and itself affecting outcome."
+      ]},
+      {"h": "2. Third variables", "points": [
+        "**Confounder**: associated with the exposure and **causes the outcome**, distorting the exposure–outcome relationship.",
+        "**Mediator**: lies **on the causal pathway**.",
+        "**Collider**: is **caused by both** exposure and outcome, so **don't adjust for colliders**.",
+        "**Moderator**: **modifies the size of the effect**."
+      ]},
+      {"h": "3. Bias", "points": [
+        "**Selection/attrition bias**: the sample differs from the population, or there is **loss to follow-up**.",
+        "**Measurement (information) bias**: **misclassification** and **recall bias**.",
+        "Bias is present in all observational studies and should be **minimised at the design stage**."
+      ]},
+      {"h": "4. Controlling confounding", "points": [
+        "**Matching** (individual or frequency) and **stratification**.",
+        "**Multivariable regression**, minding the **sample size**.",
+        "**Propensity scores** via matching, stratification or weighting, but they handle **only measured confounders**.",
+        "**Instrumental variables** can handle **unmeasured confounding**; work with statisticians."
+      ]}
+    ],
+    "followup": "Why does adjusting for a collider introduce bias rather than remove it?"
+  }
+]

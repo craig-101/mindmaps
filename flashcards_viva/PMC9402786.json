@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about heat and temperature. A patient is anaesthetised for a 4-hour open abdominal procedure in a theatre at 18°C.'",
+    "questions": [
+      "Define heat and temperature.",
+      "By what mechanisms does this patient lose heat, and which is the most important?",
+      "Describe the pattern of temperature change under anaesthesia.",
+      "Why does perioperative hypothermia matter?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Heat is energy transfer**, measured in joules; its rate is measured in watts (J/s).",
+        "**Temperature reflects mean molecular kinetic energy**; heat flows down temperature gradients.",
+        "Since 2019 the **kelvin is fixed to the Boltzmann constant**.",
+        "**Latent heat** is the energy needed for a phase change at constant temperature, e.g. vaporisation of water 40.7 kJ/mol."
+      ]},
+      {"h": "2. Heat loss", "points": [
+        "**Radiation 50–60%**, the main route; it follows the **Stefan–Boltzmann law (∝T⁴)** and skin emissivity is 0.97–0.99.",
+        "**Convection about 15%**, proportional to the square root of air velocity.",
+        "**Evaporation about 20%**, at 2430 J/g, roughly 1°C per 100 ml, so an open abdomen matters.",
+        "**Conduction <5%**, described by Fourier's law."
+      ]},
+      {"h": "3. Anaesthesia and heat", "points": [
+        "BMR is **80–100 W**; the naked thermoneutral range is **25–29°C**, so at 18°C radiative loss is **about 133 W**, exceeding heat production.",
+        "**Phase 1: redistribution** of heat from core to periphery.",
+        "**Phases 2–3: BMR falls by 15–40%**, so production cannot match losses.",
+        "Preventing heat loss is **more efficient than restoring it**."
+      ]},
+      {"h": "4. Consequences", "points": [
+        "Even **<1°C of hypothermia** increases **bleeding and transfusion**.",
+        "**Myocardial injury** and **altered drug handling**.",
+        "**Possibly more wound infection**.",
+        "Rewarming is costly: raising temperature by **1.5°C raises BMR by 25%**."
+      ]}
+    ],
+    "followup": "Why does a cylinder of nitrous oxide feel cold as it discharges?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a forced-air warmer, a fluid warmer and an oesophageal temperature probe, and asks how you would keep the patient warm and measure temperature.",
+    "questions": [
+      "How do the warming devices work?",
+      "Explain how a thermistor works.",
+      "What are thermocouples and infrared thermometers, and their limitations?",
+      "What is the role of specific heat capacity in thermal equipment?"
+    ],
+    "answer": [
+      {"h": "1. Warming devices", "points": [
+        "**Prewarming before induction reduces redistribution** hypothermia.",
+        "**Forced air rebuilds the boundary layer** of warm air; cover as much skin as possible.",
+        "A **space blanket reflects 97% of radiation**.",
+        "**Fluid warmers (≤42°C) are preventive only**: 1 L of room-temperature fluid lowers core temperature by about 0.25°C.",
+        "Resistive mats and water mattresses are **no better than forced air**; thermochemical blankets are about equivalent."
+      ]},
+      {"h": "2. Thermistors", "points": [
+        "A **metal oxide semiconductor** whose resistance changes with temperature.",
+        "Usually a **negative temperature coefficient** and **non-linear** response.",
+        "Used in **PA catheters and oesophageal probes**.",
+        "In contrast, a **resistance thermometer is linear but slow and bulky**."
+      ]},
+      {"h": "3. Thermocouples and infrared", "points": [
+        "Thermocouples use the **Seebeck effect**, generating **40–50 µV/°C**; a thermopile is thermocouples in series.",
+        "**Tympanic infrared tracks core temperature well**.",
+        "**Forehead readings are 2–3°C below oral**, so forehead IR should not be trusted for core temperature.",
+        "IR errors arise from **emissivity, sweat and angle**."
+      ]},
+      {"h": "4. Heat capacity and conductivity", "points": [
+        "Specific heat is in J/kg/K: **water 4184, steel about 400, plastic about 1600**.",
+        "**Steel conducts about 10,000× better than plastic**.",
+        "**Air has low heat capacity and conductivity**, which is why it is a poor medium for heat transfer.",
+        "A **copper heat sink in vaporisers** supplies latent heat to limit cooling."
+      ]}
+    ],
+    "followup": "State the second law of thermodynamics and explain its relevance to heat flow from a patient."
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with poorly controlled hypertension is having a left carotid endarterectomy under general anaesthesia (TIVA with neuromuscular block). You have placed transcranial Doppler over the left MCA, processed EEG and NIRS. Baseline MCA velocity is 46 cm/s and baseline rSO₂ is 70%.",
+    "questions": [
+      "Why is this patient at risk of cerebral hypoperfusion?",
+      "On cross-clamping, MCA velocity falls to 20 cm/s. What does this mean and what do you do?",
+      "What are the limitations of transcranial Doppler?",
+      "How would you interpret NIRS during the case?"
+    ],
+    "answer": [
+      {
+        "h": "1. Risk of hypoperfusion",
+        "points": [
+          "Hypoperfusion is a **mismatch between cerebral blood flow and metabolic demand**: low CBF, high CMRO₂ or low CaO₂.",
+          "**Carotid clamping** is a recognised indication for cerebral monitoring.",
+          "**Poorly controlled hypertension right-shifts the autoregulation curve**, so pressures normal for others may be too low for him.",
+          "Being elderly with cerebrovascular disease adds risk; outcome tracks the **depth and duration of desaturation**."
+        ]
+      },
+      {
+        "h": "2. TCD fall on clamping",
+        "points": [
+          "Normal adult MCA velocity is ~40–50 cm/s; during CEA a **fall >50% or to <25 cm/s indicates stroke risk**.",
+          "A fall from 46 to 20 cm/s meets both criteria (a 57% fall).",
+          "**Raise MAP first** when TCD velocity falls on clamping, and tell the surgeon.",
+          "TCD also detects **emboli (HITS) and shunt problems**."
+        ]
+      },
+      {
+        "h": "3. TCD limitations",
+        "points": [
+          "It is **technically challenging**, insonating the MCA through the temporal window.",
+          "**Normal velocity does not mean adequate perfusion**, and it gives **no oxygen extraction data**.",
+          "**Trends and asymmetry are more useful than absolute values**."
+        ]
+      },
+      {
+        "h": "4. NIRS",
+        "points": [
+          "NIRS uses **700–1000 nm light** to distinguish oxy- from deoxy-Hb; rSO₂ reflects **oxygen extraction**.",
+          "Normal is ~68%, but **devices are not interchangeable**, so use the patient's baseline.",
+          "Act on a **fall to <80% of baseline or <50% absolute**; here that is a fall below 56%.",
+          "Cerebral desaturation is **linked to delirium and stroke**."
+        ]
+      }
+    ],
+    "followup": "Why is processed EEG recommended when you give TIVA with neuromuscular block?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man with a traumatic brain injury is on the ICU with an intraparenchymal ICP bolt. He needs fixation of a femoral fracture. ICP is 22 mmHg, MAP 80 mmHg; his CT shows effaced basal cisterns.",
+    "questions": [
+      "What are your ICP and CPP targets?",
+      "Compare a bolt with an external ventricular drain.",
+      "What are the principles of neuroprotection during the anaesthetic?",
+      "How might TCD warn you of critically raised ICP?"
+    ],
+    "answer": [
+      {
+        "h": "1. Targets",
+        "points": [
+          "**CPP = MAP − ICP**: here 80 − 22 = 58 mmHg.",
+          "Keep CPP **>50–60 mmHg**, so he is at the lower margin.",
+          "With effaced cisterns keep **ICP <20–25 mmHg**.",
+          "ICP monitoring is key for **TBI patients having extracranial surgery**."
+        ]
+      },
+      {
+        "h": "2. Bolt vs EVD",
+        "points": [
+          "A **bolt** is easy to insert at the bedside and works even with **small ventricles**.",
+          "An **EVD** can also **drain CSF** to lower ICP, but carries a **risk of ventriculitis**.",
+          "The choice depends on ventricle size and whether **CSF drainage** is needed to control ICP."
+        ]
+      },
+      {
+        "h": "3. Neuroprotection",
+        "points": [
+          "**Prevent or rapidly correct hypoperfusion**.",
+          "Correct **hypoxia, extreme hypocapnia and hypoglycaemia**.",
+          "**Control intracranial hypertension**.",
+          "**Reduce CMRO₂** with anaesthetic depth and temperature, and treat seizures; fever and seizures raise demand, while sedation and hypothermia lower it."
+        ]
+      },
+      {
+        "h": "4. TCD and ICP",
+        "points": [
+          "**Loss of diastolic flow** on TCD suggests ICP is **at or above diastolic BP**.",
+          "TCD is best used for **trends and asymmetry** rather than absolute values.",
+          "TCD **lacks oxygen extraction data**, and normal velocity does not guarantee adequate perfusion, so it complements rather than replaces ICP monitoring."
+        ]
+      }
+    ],
+    "followup": "How long would you defer elective surgery after a stroke?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman with mild cognitive decline is having a hip hemiarthroplasty under general anaesthesia. Her family are worried about her memory after surgery. You plan to use processed EEG.",
+    "questions": [
+      "How common are adverse neurological outcomes after surgery?",
+      "What does processed EEG offer, and what is the evidence?",
+      "What is burst suppression, and why does it matter here?",
+      "During the case the BIS drops suddenly. What could this mean?"
+    ],
+    "answer": [
+      {
+        "h": "1. Scale of the problem",
+        "points": [
+          "**Silent stroke occurs in 7%** of those ≥65 yr having major non-cardiac surgery.",
+          "**POCD affects ~20% after hip surgery**, and up to 60% after cardiac surgery.",
+          "Outcome **tracks the depth and duration of cerebral desaturation**."
+        ]
+      },
+      {
+        "h": "2. Processed EEG",
+        "points": [
+          "**BIS, PSI and entropy** are derived from frontal EEG.",
+          "pEEG use was associated with **POCD falling from 14.7% to 10.2%**.",
+          "**BALANCED**: a BIS of **35–50 is a safe range**.",
+          "pEEG and NIRS may **reduce awareness, delirium and POCD**."
+        ]
+      },
+      {
+        "h": "3. Burst suppression",
+        "points": [
+          "The **suppression ratio is the % time the EEG is isoelectric**; SR ≥50% approximates maximal CMRO₂ suppression.",
+          "**Avoid deep burst suppression in the elderly**.",
+          "Learn to read the **raw EEG and spectrogram**, not just the number."
+        ]
+      },
+      {
+        "h": "4. Sudden BIS drop",
+        "points": [
+          "A sudden drop may signal **ischaemia, embolism or bleeding**, not just deep anaesthesia.",
+          "A **PSI/BIS fall >30% suggests hypoperfusion**; check MAP, oxygenation and the surgical field.",
+          "Learn the **raw EEG and spectrogram** so that a true change can be told from artefact."
+        ]
+      }
+    ],
+    "followup": "Which patient groups would you consider for cerebral monitoring during extracranial surgery?"
+  }
+]

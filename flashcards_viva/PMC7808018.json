@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a diagram of lung volumes and says: 'A patient with COPD has had spirometry and FRC measured by both helium dilution and body plethysmography. The plethysmographic FRC is considerably larger.' Let's discuss how lung volumes are measured.",
+    "questions": [
+      "What is the difference between static and dynamic lung volumes, and which volume cannot be measured by spirometry?",
+      "Describe the helium dilution technique.",
+      "How do nitrogen washout and body plethysmography work?",
+      "Explain the discrepancy in this patient and what flow–volume loops would show."
+    ],
+    "answer": [
+      {"h": "1. Static vs dynamic", "points": [
+        "**Static volumes are measured with no airflow**: VT, IRV, ERV and RV; capacities are sums of volumes.",
+        "**Spirometry cannot measure RV** (and therefore FRC or TLC), which needs dilution, washout or plethysmography.",
+        "**Dynamic volumes** measure flow against time: FVC (usually less than slow VC) and FEV₁, a good screening test; FEV₁/FVC is independent of body size.",
+        "Spirometry is **effort-dependent**, so read the technician's comments."
+      ]},
+      {"h": "2. Helium dilution", "points": [
+        "A **closed circuit** with an **inert, insoluble gas** (helium) of known concentration.",
+        "The patient is connected **at end-expiration**, so the volume measured is FRC.",
+        "**FRC = Vspiro × (FHe1 − FHe2)/FHe2**, where FHe1 and FHe2 are the initial and final helium fractions.",
+        "It **misses gas trapped behind closed airways**, which never equilibrates with helium."
+      ]},
+      {"h": "3. N₂ washout and plethysmography", "points": [
+        "**Nitrogen washout**: breathe 100% O₂ for about 7 min, collect the exhaled N₂ and correct for about **275 ml of tissue N₂**.",
+        "**Body box**: uses **Boyle's law** — the patient pants against a closed shutter and changes in box pressure give thoracic gas volume.",
+        "**FRCpleth includes trapped gas**, because it measures all compressible gas in the thorax."
+      ]},
+      {"h": "4. Interpretation", "points": [
+        "**Helium FRC smaller than plethysmographic FRC suggests gas trapping**, as expected in COPD.",
+        "Flow–volume loop: normally a sharp rise to PEFR then a linear fall; in **obstruction the expiratory limb is concave**.",
+        "A **fixed large-airway obstruction flattens both limbs**.",
+        "FEV₁ falls in both obstruction and restriction, so look at the ratio and the loop shape."
+      ]}
+    ],
+    "followup": "Why must measured volumes be converted to BTPS?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A 58-year-old woman being considered for lung resection has a TLCO of 55% predicted and an Hb of 95 g/l. Tell me about the transfer factor and about exercise testing.'",
+    "questions": [
+      "What does transfer factor measure, and why is carbon monoxide used?",
+      "Describe how single-breath TLCO is performed.",
+      "How would you interpret her low TLCO?",
+      "What exercise tests are available to assess functional capacity?"
+    ],
+    "answer": [
+      {"h": "1. Principle", "points": [
+        "Transfer factor uses **CO uptake to reflect lung parenchymal function**, with **CO as a surrogate for O₂**.",
+        "**End-capillary PCO is assumed to be zero**, so uptake depends on the diffusing pathway.",
+        "Conductance is **membrane plus reactive (blood) conductance in series**.",
+        "**TLCO = KCO × VA**."
+      ]},
+      {"h": "2. Single-breath technique", "points": [
+        "Exhale to RV, then inhale a gas containing **0.3% CO plus helium**.",
+        "**Hold the breath for 8–10 s**.",
+        "Sample after about **750 ml dead-space washout**.",
+        "**Helium dilution gives VA** (alveolar volume)."
+      ]},
+      {"h": "3. Interpretation", "points": [
+        "Predicted values vary with **age, sex, height and ethnicity**.",
+        "**TLCO is low with anaemia**, so check whether it has been **corrected to a standard Hb** — her Hb of 95 g/l will lower it.",
+        "It increases supine and is affected by COHb and FiO₂.",
+        "**Look at KCO and VA separately** to tell parenchymal disease from low lung volume."
+      ]},
+      {"h": "4. Exercise tests", "points": [
+        "**Stair climbing** predicts complications.",
+        "**6-minute walk distance** is 400–700 m in health.",
+        "**ISWT >400 m approximates VO₂max ≥15 ml/kg/min**.",
+        "**CPET is the gold standard**; 1 MET = 3.5 ml/kg/min."
+      ]}
+    ],
+    "followup": "How is airway resistance measured, and why are the interrupter technique and forced oscillation useful in different situations?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man with severe COPD is referred for lung volume reduction surgery (LVRS). He has completed pulmonary rehabilitation. HRCT shows heterogeneous, upper lobe predominant emphysema. FEV₁ 30% predicted, DLCO 30% predicted, RV 210% predicted, shuttle walk 200 m.",
+    "questions": [
+      "How does LVRS improve symptoms?",
+      "Is he a suitable candidate? What did the NETT trial teach us?",
+      "What are the contraindications?",
+      "What preoperative workup is needed?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Removing the worst lung lets the **better lung re-expand**.",
+        "The **diaphragm regains its curvature**, so it works more efficiently.",
+        "Work of breathing falls, and there is less **'tamponade'** effect from hyperinflation on the heart."
+      ]},
+      {"h": "2. Suitability", "points": [
+        "Criteria: **heterogeneous emphysema**, FEV₁ <45%, DLCO 20–40%, RV >150% predicted and shuttle walk ≥150 m after rehab. He meets them all.",
+        "NETT was the **largest RCT**: patients with FEV₁ or DLCO ≤20% had **28.6% 90-day mortality** and are now excluded.",
+        "The best results were in **upper lobe disease with low exercise capacity**, with better quality of life, FEV₁ and exercise.",
+        "Evidence-based selection has reduced mortality and morbidity compared with Brantigan's 18% mortality in 1959."
+      ]},
+      {"h": "3. Contraindications", "points": [
+        "FEV₁ or DLCO <20%.",
+        "**Homogeneous emphysema**, where there is no clearly worse target area.",
+        "Large bullae, interstitial lung disease or nodules.",
+        "**Severe pulmonary hypertension, EF <40% or coronary artery disease**."
+      ]},
+      {"h": "4. Workup", "points": [
+        "**HRCT chest** to define distribution.",
+        "**Echo and coronary angiography** to exclude cardiac contraindications.",
+        "CPET or a stress test.",
+        "**Pulmonary rehabilitation first**: multidisciplinary rehab is vital."
+      ]}
+    ],
+    "followup": "How do endobronchial valves work, and what must be shown before they are placed?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising the same patient for bilateral LVRS via VATS. After induction and placement of a double-lumen tube, airway pressures climb progressively and his BP falls from 130/70 to 70/40 mmHg. SpO₂ is 93% and ETCO₂ is rising.",
+    "questions": [
+      "How would you set up for induction and maintenance?",
+      "What is happening and how would you treat it immediately?",
+      "How would you ventilate him to prevent it?",
+      "What else could cause this picture, and how would you plan analgesia and recovery?"
+    ],
+    "answer": [
+      {"h": "1. Set-up", "points": [
+        "**No sedative premedication**; arterial line before induction; thorough preoxygenation.",
+        "**DLT or bronchial blocker**, position checked with a fibreoptic bronchoscope.",
+        "TIVA or volatile are both fine, but **avoid N₂O**.",
+        "Site the cannula on the same side as the lateral access."
+      ]},
+      {"h": "2. Gas trapping", "points": [
+        "This is **gas trapping and dynamic hyperinflation**, which raise airway pressure and cause haemodynamic instability.",
+        "Immediate treatment of hypotension: **disconnect the circuit** to let trapped gas escape.",
+        "Then resume with a ventilation strategy that allows full expiration."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "**Low tidal volume about 5 ml/kg** with a **long expiratory time**.",
+        "**Low respiratory rate** and only modest external PEEP.",
+        "Accept **permissive hypercapnia unless pH <7.2**.",
+        "Use suction to help slow deflation of the operated lung."
+      ]},
+      {"h": "4. Differential, analgesia and recovery", "points": [
+        "Consider **tension pneumothorax**, especially in the **dependent lung**, if pressures and BP change.",
+        "Analgesia: **epidural for bilateral or sternotomy** approaches, paravertebral for thoracotomy or VATS, with paracetamol, COX-2 inhibitor and gabapentin; minimise opioids.",
+        "**Extubate at the end of surgery**, sitting up, warm and with no residual block.",
+        "**Air leaks are common**, so ensure chest drains work; use NIV for respiratory failure."
+      ]}
+    ],
+    "followup": "Why does a high respiratory rate worsen gas trapping in this patient?"
+  }
+]

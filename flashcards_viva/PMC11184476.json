@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Bias is often thought of as a problem of individual attitudes. Tell me how bias shows up in anaesthesia, including in the equipment and systems we use.'",
+    "questions": [
+      "Give examples of bias affecting patients in anaesthetic practice.",
+      "How can bias be built into equipment and algorithms?",
+      "What are the components of bias, and what is implicit bias?",
+      "What does neuropsychology suggest about whether bias can be eliminated?"
+    ],
+    "answer": [
+      {"h": "1. Bias in anaesthesia", "points": [
+        "In over 5 million US anaesthetics, **Black patients received fewer antiemetics**.",
+        "Minority patients received **fewer and later epidural blood patches**.",
+        "In England, Caribbean and African women had **more general anaesthesia for elective caesarean section**.",
+        "There is **gender bias in cardiac and pain care** and a pay and promotion gap; LGBTQ+ needs are overlooked and religious minorities report discrimination."
+      ]},
+      {"h": "2. Built-in bias", "points": [
+        "**Pulse oximeters overestimate SpO₂ in dark skin**, so **occult hypoxaemia** may be missed.",
+        "**AI trained on non-diverse data** can produce algorithmic discrimination.",
+        "Using **race in diagnostic algorithms can cause harm**, because race is a social construct.",
+        "**Intersecting identities compound bias**."
+      ]},
+      {"h": "3. Components", "points": [
+        "**Cognitive**: stereotypes. **Affective**: prejudice. **Behavioural**: discrimination.",
+        "**Implicit bias** consists of spontaneously activated attitudes and beliefs.",
+        "It includes **ingroup favouritism** as well as outgroup bias."
+      ]},
+      {"h": "4. Neuropsychology", "points": [
+        "The **amygdala** rapidly codes social categories for threat and reward; the **insula** mediates visceral and empathic responses.",
+        "The **orbitofrontal and ventromedial prefrontal cortex** handle social judgement and empathy; temporal lobe and inferior frontal gyrus are involved in stereotyping.",
+        "Because bias is **likely biological**, the aim is to **control behaviour rather than erase bias**, focusing on achievable communication behaviours."
+      ]}
+    ],
+    "followup": "What practical anti-bias skill does effective use of interpreters represent?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a list, a consultant surgeon repeatedly mispronounces a Black trainee's name and jokes that she 'must be the cleaner' when she enters theatre. She laughs it off but later tells you she feels exhausted and is thinking of leaving anaesthesia.",
+    "questions": [
+      "What types of microaggression are there? Classify this one.",
+      "How should the impact of a microaggression be judged, and what are its effects?",
+      "How could you respond as an upstander?",
+      "What should you do if you realise you have committed a microaggression yourself?"
+    ],
+    "answer": [
+      {"h": "1. Types", "points": [
+        "**Microassaults**: overt discriminatory speech.",
+        "**Microinsults**: insensitive comments, such as the remark here.",
+        "**Microinvalidations**: dismissing someone's experience."
+      ]},
+      {"h": "2. Impact", "points": [
+        "Impact is **judged by the target, not by the intent** of the speaker.",
+        "Repeated microaggressions cause **chronic stress (allostatic load)**, **burnout** and even **suicidal thoughts**, which fits her exhaustion."
+      ]},
+      {"h": "3. Upstander responses", "points": [
+        "**Direct**: reflect it back ('What do you mean?') or raise awareness.",
+        "**Indirect**: communicate the impact and **reaffirm boundaries**.",
+        "**Redirect attention** and **uplift the target**.",
+        "**Focus on the behaviour, not the person**."
+      ]},
+      {"h": "4. If you commit one", "points": [
+        "**Acknowledge it**.",
+        "**Accept the feedback**.",
+        "**Thank the person** for raising it."
+      ]}
+    ],
+    "followup": "How does forum theatre help staff practise responding to situations like this?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your trust has asked you to design an anti-bias training programme for the anaesthetic department. How would you go about it?'",
+    "questions": [
+      "What educational approaches could the programme use?",
+      "What are the limitations and pitfalls of bias training?",
+      "How would you design the programme?",
+      "How would you evaluate it?"
+    ],
+    "answer": [
+      {"h": "1. Approaches", "points": [
+        "**Raise awareness**: provocative triggers, the IAT and facilitated reflection.",
+        "**Explore perspectives**: role play and cultural humility.",
+        "**Teach bias reduction**: simulation and skills practice.",
+        "**Debiasing strategies**: contact, perspective taking, individuating, stereotype replacement and counterstereotypical imaging."
+      ]},
+      {"h": "2. Limitations", "points": [
+        "There is **little evidence of change in behaviour or outcomes**; measures are mostly self-report or IAT, and effects decay.",
+        "**Telling people to suppress stereotypes can backfire**.",
+        "Apathy, cognitive dissonance and **moral licensing** blunt the effect.",
+        "Poor programmes cause **resentment and backlash**: mandatory training breeds resentment, while voluntary training reaches only the converted."
+      ]},
+      {"h": "3. Design", "points": [
+        "Follow a cycle: **needs assessment → design → implement → evaluate → revise**, considering who, how, what, why and when.",
+        "Use **trained facilitators** and ensure **psychological safety**.",
+        "Make it **longitudinal and integrated into curricula, not one-off**; longitudinal skills-based curricula are probably most effective.",
+        "**Pair it with organisational process change**."
+      ]},
+      {"h": "4. Evaluation", "points": [
+        "Go **beyond feasibility and satisfaction**.",
+        "Use **patient surveys** where feasible.",
+        "A **logic model** links individual, organisational and societal outcomes.",
+        "Aim for **objective, patient-centred metrics**."
+      ]}
+    ],
+    "followup": "How might moral licensing undermine an apparently successful training session?"
+  }
+]

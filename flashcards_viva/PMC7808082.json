@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old hypertensive man is listed for open repair of a Crawford extent II thoracoabdominal aortic aneurysm, now 6.8 cm and growing. He has diabetes and peripheral vascular disease. The surgeon plans partial left heart bypass.",
+    "questions": [
+      "What are the indications for surgery and how are these aneurysms classified?",
+      "What is his risk of paraplegia and why?",
+      "How does CSF drainage protect the spinal cord, and what are your targets?",
+      "What is the role of neuromonitoring?"
+    ],
+    "answer": [
+      {"h": "1. Indications and classification", "points": [
+        "Operate for **rupture, acute dissection or symptoms**, growth >1 cm/yr, or size **>6.5 cm** (>6 cm in connective tissue disease).",
+        "Above 6 cm there is a **14% annual risk** of rupture, dissection or death.",
+        "The **Crawford classification (extent I–IV)** describes thoracoabdominal aneurysms.",
+        "A true aneurysm is ≥50% dilatation involving all layers; a false aneurysm is a contained rupture."
+      ]},
+      {"h": "2. Paraplegia risk", "points": [
+        "Overall risk is **4–16%**, but **up to 50% in extent II**, as here.",
+        "Other risk factors: long clamp time, emergency surgery, previous aortic surgery, hypotension, age, **diabetes and PVD**.",
+        "Spinal cord perfusion pressure **SCPP = MAP − CSF pressure**, so either low MAP or high CSF pressure reduces cord perfusion."
+      ]},
+      {"h": "3. CSF drainage", "points": [
+        "A lumbar drain at **L3–5 reduces deficits by about 80%** by lowering CSF pressure and so raising SCPP.",
+        "Keep **CSF pressure 10–15 mmHg**, draining no more than **20 ml/h**.",
+        "Aim for **SCPP about 70 mmHg** with **MAP ≥80 mmHg**.",
+        "Risks include **haematoma, headache and meningitis**."
+      ]},
+      {"h": "4. Neuromonitoring", "points": [
+        "**Motor evoked potentials** monitor the anterior cord; they are **abolished by relaxants** and **depressed by volatiles**, so use TIVA and a short-acting relaxant.",
+        "A **MEP fall >50%** should prompt reimplantation of intercostal arteries.",
+        "Keep **Hb ≥100 g/L** and act within 3–5 min of a change."
+      ]}
+    ],
+    "followup": "His legs are weak 24 hours after surgery. What would you do?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient is now in theatre. You are setting up for left heart bypass. Later, the aorta is about to be cross-clamped and, after the repair, unclamped.",
+    "questions": [
+      "How would you set up lines, airway and anaesthesia?",
+      "How does left heart bypass work and what are the targets?",
+      "What happens physiologically at clamping and unclamping?",
+      "How would you manage bleeding?"
+    ],
+    "answer": [
+      {"h": "1. Set-up", "points": [
+        "**Right radial and femoral arterial lines**: right radial because the clamp may be near the left subclavian, femoral to monitor distal pressure.",
+        "**Left double-lumen tube** (a right DLT or blocker may be needed).",
+        "Left internal jugular central access and large-bore femoral access.",
+        "**TIVA** to preserve MEPs, with a short-acting relaxant."
+      ]},
+      {"h": "2. Left heart bypass", "points": [
+        "Used for the **descending aorta without arch involvement**.",
+        "Blood is drained from the **left atrium or pulmonary vein to the distal aorta**.",
+        "**Partial heparinisation (ACT 200–300 s)** and mild cooling to about 34 °C.",
+        "Targets: **proximal MAP 80–90 mmHg, distal MAP 60–70 mmHg**."
+      ]},
+      {"h": "3. Clamp and unclamp", "points": [
+        "**Clamping** raises afterload and risks **myocardial ischaemia**, while distal organs become ischaemic.",
+        "**Unclamping** causes a fall in SVR and **hypotension**.",
+        "Release the clamp **gradually** with volume and vasopressors ready."
+      ]},
+      {"h": "4. Bleeding", "points": [
+        "**Expect bleeding**.",
+        "Give an **antifibrinolytic** and use **cell salvage**.",
+        "Guide replacement with **point-of-care tests**."
+      ]}
+    ],
+    "followup": "How does arch surgery differ, and how is the brain protected during it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old man with Marfan syndrome presents with sudden tearing chest pain. CT shows an aortic dissection involving the ascending aorta. He is hoarse and has mild stridor.",
+    "questions": [
+      "How is dissection classified and why does it matter here?",
+      "What is the significance of his hoarseness and stridor?",
+      "When would you perform TOE?",
+      "How would the arch be repaired and the brain protected?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "A dissection is an **intimal tear with blood in the wall**; causes include hypertension, Marfan and Loeys–Dietz.",
+        "**Stanford A** involves the ascending aorta and is **surgical**; Stanford B is distal to the left subclavian and treated medically.",
+        "Untreated type A has **50% mortality by 2 days**, so this is an emergency."
+      ]},
+      {"h": "2. Airway signs", "points": [
+        "**Stridor or dyspnoea** suggests **airway compression**.",
+        "**Hoarseness** suggests stretch of the **recurrent laryngeal nerve**.",
+        "Document baseline neurology and obtain coronary imaging where possible."
+      ]},
+      {"h": "3. TOE timing", "points": [
+        "Perform **TOE only after induction**, because of the **risk of rupture** with an awake examination.",
+        "Preoperative diagnosis therefore relies on imaging such as CT, as in this case."
+      ]},
+      {"h": "4. Arch surgery", "points": [
+        "Requires **full CPB with deep hypothermic circulatory arrest**.",
+        "Cooling to **14–20 °C allows 20–30 min of arrest**.",
+        "Use **antegrade or retrograde cerebral perfusion**.",
+        "Monitor with **NIRS**, keeping rSO₂ within 25% of baseline."
+      ]}
+    ],
+    "followup": "What is the overall operative mortality and adverse outcome rate for thoracic aortic surgery?"
+  }
+]

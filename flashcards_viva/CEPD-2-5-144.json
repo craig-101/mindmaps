@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old recreational SCUBA diver presents to the emergency department 6 hours after a 30 m dive on a remote island. He made a rapid ascent after running low on air. He now has painful shoulders and elbows, an itchy mottled rash and tingling in both legs. He had been drinking alcohol the night before and is dehydrated.",
+    "questions": [
+      "What is the likely diagnosis and what is the underlying mechanism?",
+      "Which gas laws explain this condition?",
+      "What risk factors does he have?",
+      "How would you manage him, including transfer?"
+    ],
+    "answer": [
+      {"h": "1. Decompression sickness", "points": [
+        "This is **decompression sickness (DCS)**: nitrogen dissolves in tissues with increasing depth and time, and on rapid ascent it comes out of solution as **bubbles**, like opening a champagne cork.",
+        "Bubbles trigger **inflammation and coagulation**, not just mechanical obstruction.",
+        "Features include joint pain (**'the bends'**), skin rash and itch, CNS signs (paraesthesia, paralysis, ataxia) and lung involvement (**'the chokes'**).",
+        "Onset is usually **within 48 h**; any neurology within 2 weeks of diving should be treated as DCS until proven otherwise."
+      ]},
+      {"h": "2. Gas laws", "points": [
+        "Pressure increases by **1 ATA for every 10 m of sea water**, so at 30 m he was at 4 ATA.",
+        "**Dalton's law**: the partial pressure of nitrogen is proportional to its fraction, so it rises with total pressure.",
+        "**Henry's law**: the amount of gas dissolved is proportional to its partial pressure, so tissues load with nitrogen at depth.",
+        "Haldane's **multi-compartment tables** model this loading and unloading to guide ascent."
+      ]},
+      {"h": "3. Risk factors", "points": [
+        "**Dehydration and alcohol**, both present here.",
+        "Cold, fatigue and obesity.",
+        "Repetitive or **reverse-profile dives**.",
+        "Importantly, DCS **can occur even within table or dive computer limits**, so a 'safe' profile does not exclude it."
+      ]},
+      {"h": "4. Management", "points": [
+        "Give **100% O₂** whatever the cause, **lie him flat** and give **IV fluids**.",
+        "Arrange **transfer to a recompression chamber**; know your nearest hyperbaric unit.",
+        "**Avoid altitude**: fly below 500 m or in a cabin pressurised to sea level, because lower ambient pressure lets bubbles expand.",
+        "**Recompression** and oxygen shrink the bubbles."
+      ]}
+    ],
+    "followup": "Why does giving 100% oxygen help to shrink nitrogen bubbles?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old trainee diver held her breath during an emergency ascent from 8 m. A few minutes after surfacing she became confused with a left-sided weakness. She also has chest pain and crepitus in her neck. She has a history of asthma.",
+    "questions": [
+      "What has happened and why is the risk greatest near the surface?",
+      "Explain how the neurological signs arose.",
+      "What other forms of barotrauma can occur in divers?",
+      "Should people with asthma dive?"
+    ],
+    "answer": [
+      {"h": "1. Pulmonary barotrauma", "points": [
+        "Breath-holding (or bronchospasm) on ascent traps gas that expands as pressure falls, according to **Boyle's law** (volume ∝ 1/pressure), rupturing lung.",
+        "This causes **pneumothorax and mediastinal emphysema**, explaining her chest pain and neck crepitus.",
+        "The risk is **greatest near the surface**, where the relative change in pressure, and therefore volume, is largest.",
+        "Hence the rule: **never hold your breath** when SCUBA diving."
+      ]},
+      {"h": "2. Arterial gas embolism", "points": [
+        "Gas enters the pulmonary veins and **bubbles rise to the carotid and middle cerebral arteries**.",
+        "The presentation is **stroke-like, minutes after surfacing**.",
+        "A **patent foramen ovale (present in 25%)** allows paradoxical embolism of venous bubbles.",
+        "DCS and arterial gas embolism together are termed **decompression illness**; treatment is 100% O₂ and recompression."
+      ]},
+      {"h": "3. Non-pulmonary barotrauma", "points": [
+        "The **ear is the commonest site**; divers equalise with a Valsalva manoeuvre, and **ear plugs must not be used**.",
+        "Sinuses, the face mask, teeth and gut can also be affected.",
+        "**Decongestants can wear off** during the dive, causing a reverse squeeze on ascent."
+      ]},
+      {"h": "4. Asthma", "points": [
+        "Cold dry air, exercise and sea water can all **trigger bronchospasm**.",
+        "This risks **air trapping** and hence pulmonary barotrauma on ascent.",
+        "People with asthma are **generally advised not to dive**, and shallow dives are **not safer**, because barotrauma risk is greatest near the surface."
+      ]}
+    ],
+    "followup": "How do arterial gas embolism and decompression sickness differ in their underlying gas law and timing of onset?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"A technical diver plans a deep dive to 50 m breathing air and asks you about the risks from the gases he breathes. Let's discuss gas toxicity at depth.\"",
+    "questions": [
+      "What is nitrogen narcosis and when does it occur?",
+      "How can it be avoided on deep dives?",
+      "Describe the two forms of oxygen toxicity.",
+      "What are the warning features of CNS oxygen toxicity and what makes it worse?"
+    ],
+    "answer": [
+      {"h": "1. Nitrogen narcosis", "points": [
+        "Narcosis appears from a **PN₂ of about 3.6 ATA, roughly 35 m**.",
+        "**'Martini's law'** suggests every 15 m feels like one Martini.",
+        "It is **reversed by ascending**, as nitrogen partial pressure falls."
+      ]},
+      {"h": "2. Prevention", "points": [
+        "For deep dives, nitrogen is replaced by **helium**, as **heliox or trimix**, avoiding narcosis.",
+        "At 50 m (6 ATA) air would give a PN₂ well above the 3.6 ATA threshold."
+      ]},
+      {"h": "3. Oxygen toxicity", "points": [
+        "**Pulmonary (Lorrain Smith)** toxicity occurs with PO₂ above about **0.5 ATA** over time.",
+        "**CNS (Paul Bert)** toxicity occurs with PO₂ above about **1.2–1.6 ATA**.",
+        "Both follow from Dalton's law: oxygen partial pressure rises with depth even at a fixed fraction."
+      ]},
+      {"h": "4. CNS toxicity", "points": [
+        "Warning features are remembered as **VENTID**: vision, ears, nausea, twitching, irritability and dizziness.",
+        "It is **worse with CO₂ retention, exercise and steroids**."
+      ]}
+    ],
+    "followup": "Calculate the partial pressure of oxygen when breathing air at 40 m, and comment on the risk."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with knee osteoarthritis has failed conservative treatment and is referred for an ultrasound-guided intra-articular steroid injection. He is on the waiting list for a total knee replacement in 2 months and has had two knee injections already this year.",
+    "questions": [
+      "Why use ultrasound guidance, and what are the clinical uses of intra-articular injection?",
+      "How do corticosteroids work and what are their risks?",
+      "What would you check before injecting him, and would you proceed?",
+      "Which local anaesthetic would you choose and why?"
+    ],
+    "answer": [
+      {"h": "1. Ultrasound and uses", "points": [
+        "Practice has moved from **landmark → fluoroscopy → ultrasound**; **US and fluoroscopy are equally more accurate than palpation**.",
+        "US is **portable, real-time, radiation-free and shows soft tissue**.",
+        "Uses: **pain** (gout, OA, RA after failed conservative care), **rehabilitation** (shoulder hydrodilatation 20–40 ml), **diagnosis** (hip LA injection separates hip OA from back pain) and **regeneration** (PRP, stem cells).",
+        "Intra-articular delivery **boosts local effect and limits systemic effects**, since systemic drugs reach the joint poorly."
+      ]},
+      {"h": "2. Corticosteroids", "points": [
+        "They **suppress NF-κB/AP-1, reducing IL-1, IL-6 and TNF**.",
+        "Benefit is **best in week 1, mild at 3 months, back to baseline by 6 months**.",
+        "**Maximum 3–4 injections per joint per year**; risks are **cartilage loss, infection, HPA suppression, flare and skin atrophy**.",
+        "**NICE recommends them alongside rehabilitation**."
+      ]},
+      {"h": "3. Before injecting", "points": [
+        "Obtain **consent** and exclude **infection, allergy, fracture, prosthesis and coagulopathy**.",
+        "**No steroid within 3 months of planned arthroplasty**: his surgery is in 2 months, so steroid should not be given; this is why you must **check the arthroplasty date** first.",
+        "Ensure **resuscitation facilities**, and **pre-scan** for neurovascular structures, planning and marking the entry point."
+      ]},
+      {"h": "4. Local anaesthetic choice", "points": [
+        "**Bupivacaine and lidocaine are chondrotoxic** in a dose- and time-dependent way.",
+        "**Ropivacaine is safer for repeated injections**, which matters as he has had previous injections.",
+        "**Prolonged high-dose steroid also causes chondrocyte apoptosis.**"
+      ]}
+    ],
+    "followup": "What alternatives to steroid exist for knee OA, and what does NICE say about them?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an ultrasound image of a needle entering the suprapatellar recess and says: 'Talk me through how you perform an ultrasound-guided joint injection safely, and how you would approach some other joints.'",
+    "questions": [
+      "How do you set up and perform the injection?",
+      "How do you confirm correct placement, and what volumes do you use?",
+      "Describe the approach to the knee, hip and shoulder.",
+      "How do newer formulations extend drug action within the joint?"
+    ],
+    "answer": [
+      {"h": "1. Set-up and technique", "points": [
+        "Position the patient **reclining to avoid a vasovagal** episode.",
+        "**Strict asepsis with sterile gel**, prompted by a **Burkholderia outbreak**.",
+        "Use an **in-plane approach with the bevel facing the cartilage**.",
+        "**Archive images for diagnostic injections.**"
+      ]},
+      {"h": "2. Confirmation and volume", "points": [
+        "Correct placement is shown by **easy injection, flow away from the tip, capsular distension and Doppler**.",
+        "**Rising resistance means the capsule is full.**",
+        "Volumes: **small joints 0.5–1 ml, medium 1–5 ml, large 5–10 ml**.",
+        "Afterwards, **avoid overuse for 24 h but don't immobilise**."
+      ]},
+      {"h": "3. Large joints", "points": [
+        "**Knee: suprapatellar (100% accuracy with an effusion)** or **mid-medial subpatellar (97%)**.",
+        "**Hip: axial or sagittal oblique into the anterior recess, avoiding the femoral bundle.**",
+        "**Shoulder: posterior approach into the recess with the arm across the chest.**",
+        "SIJ: identify the S2 foramen then go medial → lateral, using Doppler."
+      ]},
+      {"h": "4. Drug delivery", "points": [
+        "Drugs are **cleared from the joint by lymphatics**, limiting duration.",
+        "**Depots** include **crystalline steroid suspensions and PLGA microspheres**.",
+        "**Liposomes (liposomal bupivacaine) and hydrogels (HA)** prolong retention.",
+        "Newer formulations **extend drug retention** in the joint."
+      ]}
+    ],
+    "followup": "How does ultrasound improve accuracy for the acromioclavicular joint, and what structure must you avoid there?"
+  }
+]

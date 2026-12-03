@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old, 80 kg woman with diabetes, heart failure (EF 30%) and CKD is on the ICU after redo mitral valve surgery with a CPB time of 210 min. Her preoperative creatinine was 100 µmol/l. On day 2 it is 210 µmol/l and her urine output has been 30 ml/h for the last 14 hours.",
+    "questions": [
+      "How do you diagnose and stage her AKI?",
+      "What are the mechanisms of cardiac surgery-associated AKI?",
+      "What risk factors does she have?",
+      "What are the limitations of creatinine and urine output, and what alternatives exist?"
+    ],
+    "answer": [
+      {"h": "1. KDIGO staging", "points": [
+        "Her creatinine has risen **2.1-fold** (100 → 210 µmol/l), which meets **KDIGO stage 2 (×2–2.9)**.",
+        "Her urine output of 30 ml/h is **0.375 ml/kg/h**, i.e. <0.5 ml/kg/h for >12 h – also **stage 2**.",
+        "Stage 1 is a rise of 26.5 µmol/l in 48 h or ×1.5 in 7 days, or UO <0.5 ml/kg/h for 6–12 h.",
+        "Stage 3 is ×3, creatinine ≥353.6 µmol/l or RRT, or UO <0.3 ml/kg/h for >24 h or anuria for 12 h.",
+        "This matters because CSA-AKI is the **second commonest cause of ICU AKI** after sepsis, carries a **5-fold risk of CKD** and increases mortality for up to 10 years."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Hypoperfusion**: low CO, hypotension, CPB and cross-clamp; **autoregulation is lost below MAP ~80 mmHg**; hypothermia, haemodilution and non-pulsatile flow; venous congestion reduces GFR.",
+        "**Hypoxia**: the medulla runs at a **PO₂ of 10–30 mmHg vs ~50 mmHg in the cortex**, so it is vulnerable; haemodilution and O₂ shunting worsen this, and hyperglycaemia increases O₂ demand.",
+        "**Neurohumoral**: sympathetic vasoconstriction; angiotensin II increases filtration fraction and lowers cortical O₂.",
+        "**Inflammation and oxidative stress**: DAMPs and CPB circuit contact; reperfusion with leucocytes and succinate generating ROS; haemolysis releasing free Hb, which **scavenges NO**."
+      ]},
+      {"h": "3. Her risk factors", "points": [
+        "Patient: **CKD/low renal reserve, age, diabetes, heart failure with low EF**, and female sex in some scores.",
+        "Surgical: **redo surgery and long CPB time**.",
+        "Others to look for: hypotension and low-flow phases, transfusion, vasoactive drugs and congestion.",
+        "Risk scores include the **Cleveland Clinic, Mehta and Simplified Renal Index**."
+      ]},
+      {"h": "4. Diagnostic limitations", "points": [
+        "**Creatinine rises late**, and urine output is confounded by fluids and diuretics.",
+        "**NephroCheck (TIMP-2·IGFBP7)** is FDA approved; **NGAL peaks at 6 h**.",
+        "KIM-1 and DKK3 remain research tools.",
+        "Other approaches: renal functional reserve, urinary PO₂ and the renal resistive index."
+      ]}
+    ],
+    "followup": "Why is the renal medulla particularly vulnerable to hypoxia during cardiopulmonary bypass?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with CKD stage 3, anaemia (Hb 105 g/l) and hypertension on ramipril is listed for elective CABG next month. The cardiac surgical team asks how they can reduce his risk of postoperative AKI.",
+    "questions": [
+      "What preoperative measures would you recommend?",
+      "Which intraoperative perfusion strategies may reduce AKI?",
+      "Which interventions have been shown not to work?",
+      "What does the KDIGO bundle involve postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative", "points": [
+        "**Treat his preoperative anaemia**, to improve renal oxygen delivery and reduce transfusion.",
+        "Plan to **stop his ACE inhibitor for the first 48 h** after surgery.",
+        "**SGLT2 inhibitors** have shown promise in a pilot RCT.",
+        "**Off-pump surgery reduces AKI**, so it is worth discussing with the surgeon."
+      ]},
+      {"h": "2. Intraoperative strategies", "points": [
+        "**Amino acid infusion reduced AKI** (26.9% vs 31.7%) in one large trial.",
+        "**Goal-directed perfusion** using DO₂ targets, and limiting transfusion.",
+        "**Vasopressin may be better than noradrenaline** because it constricts the efferent arteriole; nitric oxide via the CPB circuit has small studies only.",
+        "**Avoid rapid rewarming and hyperthermia**.",
+        "Dexmedetomidine has possible benefit; cytokine filtration has one positive trial."
+      ]},
+      {"h": "3. No benefit", "points": [
+        "**A higher MAP target** showed no benefit.",
+        "**Furosemide, steroids, bicarbonate and vitamin C** do not prevent AKI."
+      ]},
+      {"h": "4. KDIGO bundle", "points": [
+        "**Stop ACEi/ARB for the first 48 h**.",
+        "**Avoid nephrotoxins**: NSAIDs, aminoglycosides and contrast.",
+        "**Optimise volume and keep MAP ≥65 mmHg** with appropriate monitoring.",
+        "**Close monitoring of creatinine and urine output**.",
+        "Keep **glucose 6.1–8.3 mmol/l**, since hyperglycaemia increases renal O₂ demand."
+      ]}
+    ],
+    "followup": "Why might vasopressin preserve glomerular filtration better than noradrenaline?"
+  }
+]

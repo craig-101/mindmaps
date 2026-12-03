@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an EEG from a sedated patient in ICU and says: 'Before we interpret this, tell me the basics of how an EEG is recorded and what the normal rhythms are.'",
+    "questions": [
+      "What does the EEG measure, and how are the electrodes placed?",
+      "Describe the main frequency bands.",
+      "How do sedative drugs change the EEG?",
+      "What does EEG show in encephalopathy, and what are its limitations?"
+    ],
+    "answer": [
+      {"h": "1. Recording", "points": [
+        "The EEG records **potential differences between scalp electrodes**, with amplitude **20–100 µV**, filtered at **0.3–70 Hz**.",
+        "**21 electrodes** are placed using the **10–20 system**.",
+        "**Even numbers are right, odd numbers are left**, and **z is midline**."
+      ]},
+      {"h": "2. Waveforms", "points": [
+        "**Beta 13–30 Hz**, frontal.",
+        "**Alpha 8–13 Hz**, occipital, and **blocks on eye opening**.",
+        "**Theta 4–8 Hz** and **delta <4 Hz**, diffuse.",
+        "**Slower waves have higher amplitude**."
+      ]},
+      {"h": "3. Drug effects", "points": [
+        "Sedatives initially **increase beta** activity.",
+        "Propofol causes **'anteriorisation' of alpha**.",
+        "Deeper sedation causes **slowing, then burst suppression**.",
+        "**Wean sedation** to see the background more clearly."
+      ]},
+      {"h": "4. Encephalopathy", "points": [
+        "EEG is **sensitive but not specific to the cause**, so it must be combined with imaging and biochemistry.",
+        "The **earliest sign is slowing of the alpha rhythm**; slow waves making up **>50% of the record** is abnormal.",
+        "**Asymmetric slowing suggests a structural lesion**.",
+        "**FIRDA** (1.5–2.5 Hz frontal bursts) occurs in metabolic and cerebrovascular disease; **triphasic waves** occur in hepatic, toxic and hypoxic states, CJD, and with lithium, baclofen or valproate."
+      ]}
+    ],
+    "followup": "A unilateral suppression of the EEG is seen in an elderly patient after a fall. What does that suggest and what do you do?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 54-year-old woman was admitted to ICU after a 15-minute out-of-hospital cardiac arrest. On day 3 she remains comatose off sedation, normothermic, and has intermittent myoclonic jerks. The neurologists have performed an EEG and SSEPs.",
+    "questions": [
+      "What EEG features suggest a favourable or unfavourable outcome?",
+      "Describe burst suppression and suppression. What must you exclude?",
+      "How are SSEPs performed, and how are they interpreted after hypoxic brain injury?",
+      "How should these tests be used in prognosis?"
+    ],
+    "answer": [
+      {"h": "1. EEG and prognosis", "points": [
+        "Favourable: a **continuous, reactive rhythm**; reactivity means a change with an **alerting or noxious stimulus**.",
+        "Unfavourable: a **non-reactive, suppressed** record.",
+        "**Epileptiform discharges or generalised periodic discharges (GPDs)** indicate a poor prognosis."
+      ]},
+      {"h": "2. Suppression patterns", "points": [
+        "**Suppression**: voltage **<10 µV in all channels**, reflecting gross cerebral disturbance and a poor prognosis.",
+        "**Electrocerebral inactivity**: **<2 µV**.",
+        "**Burst suppression**: bursts alternating with suppression for **>50% of the record**; causes include anaesthetics, status epilepticus and HIE.",
+        "Burst suppression **with myoclonic status after HIE is grave**.",
+        "Exclude **hypothermia, hypotension and drugs**, and trial a **sedation hold** unless burst suppression is therapeutic, before calling ECI."
+      ]},
+      {"h": "3. SSEPs", "points": [
+        "The **median nerve is stimulated at the wrist**.",
+        "The **N20 cortical response** appears at about **20 ms**.",
+        "**Bilaterally absent N20 in HIE is about 100% specific** for a poor outcome.",
+        "Perform **after 24 h**, with the patient **normothermic** and **lightly sedated**."
+      ]},
+      {"h": "4. Using the tests", "points": [
+        "EEG and SSEPs give **objective measures of cerebral function**.",
+        "Combine them with **imaging and biochemistry** for prognosis after cardiac arrest or TBI.",
+        "Always **exclude reversible causes** first."
+      ]}
+    ],
+    "followup": "How is continuous EEG used to manage refractory status epilepticus?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 39-year-old man is admitted with fever and delirium. Two days later he is drowsy with no obvious seizures, although he had a generalised convulsion on admission that was treated. A CT head is unremarkable.",
+    "questions": [
+      "What must you suspect, and in whom should it be considered?",
+      "How are non-convulsive seizures and non-convulsive status defined on EEG?",
+      "What periodic discharges might you see, and what do they suggest here?",
+      "What is the role of continuous EEG?"
+    ],
+    "answer": [
+      {"h": "1. Suspicion", "points": [
+        "**Non-convulsive status epilepticus (NCSE)**: consider it in **any unexplained reduced consciousness**.",
+        "Suspect it in coma, after neurosurgery or stroke.",
+        "Also suspect it **after convulsive status seems to stop**, as here."
+      ]},
+      {"h": "2. Definitions", "points": [
+        "**NCS**: discharges **>2.5 Hz for ≥10 s**.",
+        "**NCSE**: the same for **≥30 min**.",
+        "A **response to an IV antiepileptic trial** supports the diagnosis."
+      ]},
+      {"h": "3. Periodic discharges", "points": [
+        "**LPDs (lateralised)**: stroke, tumour, HSE; about **90% seize**. **LPDs with fever and delirium: think HSE**.",
+        "**BIPDs**: HIE, hypoglycaemia, CNS infection.",
+        "**GPDs**: toxic, metabolic or HIE; poor prognosis.",
+        "**SIRPIDs** are triggered by alerting stimuli."
+      ]},
+      {"h": "4. Continuous EEG", "points": [
+        "Recorded over **hours to weeks**, often with video.",
+        "Detects **NCS/NCSE and their mimics**.",
+        "**Titrates burst suppression** in refractory status epilepticus.",
+        "It is **resource-heavy and needs expert reading**."
+      ]}
+    ],
+    "followup": "How does propofol change the EEG, and why might you wean sedation before an EEG?"
+  }
+]

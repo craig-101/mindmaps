@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old, 75 kg man is listed for an open oesophagectomy. You are siting a thoracic epidural awake in the anaesthetic room before induction using saline loss of resistance. He takes bisoprolol for hypertension.",
+    "questions": [
+      "Why does it matter so much that this catheter is correctly placed?",
+      "What checks would you make after threading the catheter?",
+      "Which test doses could you use, and how would you interpret them?",
+      "What are the pitfalls in interpreting a test dose through a multi-holed catheter?"
+    ],
+    "answer": [
+      {"h": "1. Why placement matters", "points": [
+        "A working thoracic epidural gives **segmental analgesia, less opioid use and fewer complications**, but the **failure rate is up to 30%**.",
+        "Failure is **often due to a catheter outside the epidural space**, but also the wrong level or an inadequate dose.",
+        "A misplaced catheter means the patient **wakes in pain** and other analgesic options may have been **forgone**.",
+        "**Re-siting is hard postoperatively**, because positioning may be difficult and coagulopathy may prevent it."
+      ]},
+      {"h": "2. Checks after threading", "points": [
+        "Look for a **meniscal drop**: the saline column in the held-up catheter falls; it is **absent if the catheter is in subcutaneous fat**, so watch it fall before taping.",
+        "**Aspirate** the catheter, confirming **no blood or CSF**.",
+        "Leave **about 5 cm in the space**, which reduced dislodgement from **14.5% to 5.7%** – not much more, not much less."
+      ]},
+      {"h": "3. Test doses", "points": [
+        "**Adrenaline 15 µg**: a rise in **systolic BP of 15 mmHg or heart rate of 10 beats/min** suggests intravascular placement – though his **β-blocker may mask** the heart rate response.",
+        "**Fentanyl 100 µg**: dizziness or sedation within **5 min** suggests intravascular placement.",
+        "**Lidocaine ≥45 mg**: a **dense block** suggests intrathecal placement.",
+        "In an awake patient, **3 ml of 2% lidocaine with 1:200,000 adrenaline** combines these intrathecal and intravascular tests."
+      ]},
+      {"h": "4. Multi-holed catheter pitfalls", "points": [
+        "A **slow injection exits the proximal hole first**, whereas a **fast injection exits all holes equally**.",
+        "The **distal hole may be intrathecal while the proximal hole is epidural**, so a catheter can straddle two spaces.",
+        "A slow test dose could therefore miss an intrathecal distal hole, and a **local anaesthetic test cannot be assessed under GA** at all."
+      ]}
+    ],
+    "followup": "Why is air loss of resistance thought to cause patchy blocks, and how specific is either loss-of-resistance technique?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 58-year-old woman needs a thoracic epidural for a laparotomy, but she has severe anxiety and the epidural is sited after induction of general anaesthesia. Intraoperatively, she becomes tachycardic and hypertensive at skin incision despite an epidural bolus.",
+    "questions": [
+      "How can you assess epidural function in an anaesthetised patient, and what are the limitations?",
+      "What adjunctive techniques exist to confirm epidural catheter position?",
+      "What would you advise colleagues to do to reduce epidural failure?"
+    ],
+    "answer": [
+      {"h": "1. Assessment under GA", "points": [
+        "**Tachycardia and hypertension are only surrogates** for nociception in an anaesthetised patient.",
+        "They are **masked by β-blockers and opioids**, so their absence does not prove a working block.",
+        "**Pupillometry, the surgical pleth index and the analgesia nociception index** are available but have **little outcome data**.",
+        "**A local anaesthetic test dose cannot be assessed under GA**, which is a key reason to site the epidural awake where possible."
+      ]},
+      {"h": "2. Confirmation adjuncts", "points": [
+        "**CT epidurography** confirms position but involves **radiation and slows lists**.",
+        "**Tsui electrical stimulation** has **better sensitivity** than clinical signs.",
+        "**Epidural waveform analysis** reduced failure to **2% versus 24%**.",
+        "**Colour Doppler ultrasound** is limited by **poor thoracic acoustic windows**; all these adjuncts need extra equipment."
+      ]},
+      {"h": "3. Reducing failure", "points": [
+        "Accept that **loss of resistance lacks specificity and varies by operator**.",
+        "Routinely use the **meniscal drop, negative aspiration and about 5 cm of catheter in the space**.",
+        "**Site and test the block before induction** whenever you can, so a failure can be identified and corrected early."
+      ]}
+    ],
+    "followup": "If you had sited this epidural awake, what would an absent meniscal drop after threading suggest?"
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Cardiovascular drugs can seem a bewildering list. I'd like you to give me a systematic way of classifying them, and then talk me through how they act at a receptor level.'",
+    "questions": [
+      "What framework would you use to classify cardiovascular drugs?",
+      "Where are adrenoceptors found in the cardiovascular system and what do they do?",
+      "Describe the Gs, Gi and Gq pathways with examples of receptors for each.",
+      "Give examples from each limb of the framework, including drugs that act on only one."
+    ],
+    "answer": [
+      {"h": "1. Four-part model", "points": [
+        "Cardiovascular drugs can be classified by their effect on **preload, contractility, heart rate and afterload**, because these four determine cardiac output and its cost.",
+        "**Preload** is end-diastolic fibre length or volume; **contractility** is inotropy independent of loading conditions.",
+        "**Heart rate** matters because cardiac output = stroke volume × heart rate.",
+        "**Afterload** can be described as ventricular wall stress or aortic impedance."
+      ]},
+      {"h": "2. Adrenoceptors", "points": [
+        "**α1 and α2 receptors** on arterioles and veins cause constriction, so α-agonists markedly increase afterload.",
+        "**β2 receptors in muscle beds** cause vasodilatation.",
+        "The heart contains both β1 and β2 receptors: the **β1:β2 ratio is about 60:40 in the atria and 85:15 in the ventricles**.",
+        "**Presynaptic α2 receptors** inhibit noradrenaline release, providing negative feedback on sympathetic transmission."
+      ]},
+      {"h": "3. G-protein pathways", "points": [
+        "G-proteins are the **final common pathway** for many cardiovascular drugs.",
+        "**Gs** (β1, β2, A2, D1) increases adenylyl cyclase activity → more **cAMP** → protein kinase activation and phosphorylation; PDE inhibitors amplify this by blocking cAMP breakdown.",
+        "**Gi** (α2, D2, angiotensin II) decreases adenylyl cyclase activity and so lowers cAMP.",
+        "**Gq** (α1) activates phospholipase C, which cleaves PIP2 into **IP3, which releases Ca²⁺ from intracellular stores**, and DAG, which activates protein kinase C."
+      ]},
+      {"h": "4. Examples", "points": [
+        "**Loop diuretics** produce a marked reduction in preload; they act on the Na⁺/K⁺/2Cl⁻ cotransporter in the loop of Henle, whereas thiazides act in the distal convoluted tubule.",
+        "**β1-agonists** increase both contractility and rate.",
+        "**α-agonists** markedly increase afterload; remember the **reflex bradycardia with phenylephrine**.",
+        "**Hydralazine** reduces afterload only.",
+        "Nitrates venodilate at low dose (reducing preload) and dilate arteries at higher doses."
+      ]}
+    ],
+    "followup": "Why does milrinone so often need to be paired with noradrenaline?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a blank axis and says: 'Please draw a ventricular myocyte action potential, then use it to explain how antiarrhythmic drugs work.'",
+    "questions": [
+      "Describe the phases of the ventricular action potential and the ions involved.",
+      "Outline the Vaughan Williams classification with an example of each class.",
+      "How do adenosine and digoxin work, and where does adenosine fit clinically?",
+      "What caution applies to flecainide?"
+    ],
+    "answer": [
+      {"h": "1. Action potential", "points": [
+        "**Phase 0**: fast Na⁺ influx depolarises the cell to about +30 mV.",
+        "**Phase 1**: K⁺ channels open, giving early partial repolarisation.",
+        "**Phase 2**: the **Ca²⁺ plateau**, during which the cell is absolutely refractory.",
+        "**Phase 3**: K⁺ efflux repolarises the cell; **phase 4** is the pacemaker leak that underlies automaticity."
+      ]},
+      {"h": "2. Vaughan Williams", "points": [
+        "**Class I** (Na⁺ channel): Ia disopyramide, Ib lidocaine, Ic flecainide.",
+        "**Class II** β-blockers slow phase 4 and so **reduce automaticity**.",
+        "**Class III** amiodarone **prolongs the action potential and refractoriness**.",
+        "**Class IV** verapamil slows the upstroke in the SA and AV nodes.",
+        "Despite its age, the classification is **still clinically useful**; labelling drug sites on the action potential is a good exam approach."
+      ]},
+      {"h": "3. Adenosine and digoxin", "points": [
+        "**Adenosine** acts on A1 receptors to increase K⁺ conductance, producing **transient AV nodal block**.",
+        "It therefore treats **SVT** that depends on the AV node, but is **ineffective for AF and VT**, which do not.",
+        "**Digoxin** blocks Na⁺/K⁺-ATPase, which leads to **more intracellular Ca²⁺** and hence greater contractility."
+      ]},
+      {"h": "4. Flecainide", "points": [
+        "Flecainide **increases mortality after myocardial infarction**.",
+        "It should therefore be used **only in structurally normal hearts**."
+      ]}
+    ],
+    "followup": "Which Gq-coupled step explains how an α1-agonist raises intracellular calcium in vascular smooth muscle?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man on an ACE inhibitor and a loop diuretic for hypertension and heart failure is listed for elective surgery. He has been vomiting for two days and is clinically dry. You are asked about his drugs.",
+    "questions": [
+      "Describe the renin–angiotensin system.",
+      "How do ACE inhibitors work and what are their side-effects?",
+      "Why is this patient at particular risk from his ACE inhibitor?",
+      "How do angiotensin receptor blockers compare?"
+    ],
+    "answer": [
+      {"h": "1. Renin–angiotensin system", "points": [
+        "**Renin** is released in response to low renal perfusion, low Na⁺ and β1 stimulation.",
+        "**ACE converts angiotensin I to angiotensin II** in the lung and kidney.",
+        "Angiotensin II causes **vasoconstriction, increased sympathetic drive and aldosterone release**, all of which support blood pressure."
+      ]},
+      {"h": "2. ACE inhibitors", "points": [
+        "They block formation of angiotensin II and also **reduce bradykinin breakdown**.",
+        "Side-effects include **cough, angio-oedema, hyperkalaemia and hypotension**."
+      ]},
+      {"h": "3. Hypovolaemia", "points": [
+        "ACE inhibitors are **hazardous in hypovolaemia** and in **renal artery stenosis**.",
+        "When volume is low, the patient depends on angiotensin II-mediated vasoconstriction to maintain pressure; removing it risks **marked hypotension**.",
+        "His loop diuretic adds to the problem by producing a marked fall in preload."
+      ]},
+      {"h": "4. ARBs", "points": [
+        "Angiotensin II receptor antagonists such as **losartan** are potent antihypertensives, **as effective as ACE inhibitors**.",
+        "They are described as causing **no postural drop**."
+      ]}
+    ],
+    "followup": "Which receptor pathway does angiotensin II use, and how does that link to its effect on adenylyl cyclase?"
+  }
+]

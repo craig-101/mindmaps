@@ -1,0 +1,94 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old 62 kg woman is on a day-case list for transvaginal oocyte retrieval as part of IVF. She received her hCG trigger 33 hours ago. She is fit and well, last ate 7 hours ago and drank water 3 hours ago. An embryo transfer is planned later.",
+    "questions": [
+      "Why is this procedure time-critical, and what does it involve?",
+      "Is she adequately fasted, and does she need antacid prophylaxis?",
+      "What anaesthetic technique would you use?",
+      "Which drugs would you use, and which would you avoid?"
+    ],
+    "answer": [
+      {
+        "h": "1. The procedure",
+        "points": [
+          "Stimulation is **GnRH agonist → FSH/hMG → hCG**, and retrieval must happen **34–36 h after hCG**: a narrow window, so **don't delay the list**.",
+          "A **17G needle is passed transvaginally under US guidance**, close to the **iliac vessels, bowel and bladder**.",
+          "**Immobility at key moments reduces complications**."
+        ]
+      },
+      {
+        "h": "2. Preoperative",
+        "points": [
+          "A **standard preoperative evaluation**; solids 6–8 h, clear fluids to 2 h, so she is adequately fasted.",
+          "**Routine antacid/PPI prophylaxis is not needed**, although hormones may slightly delay gastric emptying.",
+          "**Fasting matters because sedation can become GA**."
+        ]
+      },
+      {
+        "h": "3. Technique",
+        "points": [
+          "**Monitored sedation or TIVA** suits most retrievals.",
+          "Neuraxial or paracervical techniques reduce drug exposure, but a **paracervical block doesn't cover the ovaries**.",
+          "**GA** is for laparoscopy, GIFT or a non-fasted patient.",
+          "She is young and healthy: **modest IV fluids only**, routine recovery and day-case discharge."
+        ]
+      },
+      {
+        "h": "4. Drugs",
+        "points": [
+          "**Propofol is preferred**: follicular levels stay below the harmful range; volatiles are safe; **midazolam is safe** (avoid long-acting diazepam); opioids such as remifentanil, alfentanil and fentanyl.",
+          "**Avoid NSAIDs**: they **inhibit implantation**, so avoid until after embryo transfer; use paracetamol and opioids.",
+          "**Ondansetron is the antiemetic of choice**; dexamethasone 4 mg is safe; **avoid metoclopramide and droperidol** because they raise prolactin.",
+          "N₂O affects DNA synthesis, though evidence is limited; IV paracetamol is no better than oral."
+        ]
+      }
+    ],
+    "followup": "Which adjuncts might you use in a patient with obesity or opioid tolerance on this list?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Five days after oocyte retrieval in which 22 follicles were aspirated, a 29-year-old woman with PCOS presents with abdominal distension, breathlessness and dizziness. HR 118 bpm, BP 92/55 mmHg. Ultrasound shows ascites and a right pleural effusion.",
+    "questions": [
+      "What is the likely diagnosis and its pathophysiology?",
+      "How would you manage her?",
+      "What other complications of ART might you see?",
+      "Describe the different embryo transfer techniques and their anaesthetic needs."
+    ],
+    "answer": [
+      {
+        "h": "1. OHSS",
+        "points": [
+          "**Ovarian hyperstimulation syndrome**, associated with **>15 follicles**; it occurs in **<3%**.",
+          "Exogenous hormones drive **VEGF release → capillary leak**, causing **ascites, effusions and hypovolaemia**.",
+          "It results from **exogenous hormones** used for ovarian stimulation."
+        ]
+      },
+      {
+        "h": "2. Management",
+        "points": [
+          "OHSS **can be a medical emergency**.",
+          "She needs **aggressive resuscitation** of her hypovolaemia.",
+          "Watch for the triad of **ascites, effusions and hypovolaemia**: her tachycardia and hypotension reflect hypovolaemia from capillary leak."
+        ]
+      },
+      {
+        "h": "3. Other complications",
+        "points": [
+          "**Follicular rupture** causing pain or bleeding.",
+          "**Ectopic pregnancy is 5× more likely after ART**.",
+          "**Multiple pregnancy** increases morbidity; the goal is a healthy singleton."
+        ]
+      },
+      {
+        "h": "4. Transfer techniques",
+        "points": [
+          "**IVF-ET**: embryo placed in the uterus at 3–5 days with **no or minimal analgesia**.",
+          "**ZIFT and GIFT are laparoscopic and need GA**; neuraxial is poorly tolerated for laparoscopy.",
+          "In **GIFT there is no visual confirmation of fertilisation**."
+        ]
+      }
+    ],
+    "followup": "Infertility affects 1 in 6 couples. What are the main male and female causes, and what is the main determinant of ART success?"
+  }
+]

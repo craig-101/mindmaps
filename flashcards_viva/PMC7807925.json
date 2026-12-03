@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with a central left hilar bronchial carcinoma is referred for left pneumonectomy, as sleeve lobectomy is not feasible. He has hypertension and is an ex-smoker. Preoperative FEV₁ is 65% predicted and DLCO 60% predicted. He walks 450 m on the incremental shuttle walk test. The left lung contains 9 of his 19 segments.",
+    "questions": [
+      "What are the outcomes of pneumonectomy, and why is it a last resort?",
+      "How would you assess his risk according to the BTS domains?",
+      "Calculate his predicted postoperative FEV₁ and interpret his results.",
+      "What cardiac work-up does he need?"
+    ],
+    "answer": [
+      {"h": "1. Outcomes", "points": [
+        "Pneumonectomy is about **5% of lung cancer resections** and has the **highest mortality of all lung resections**.",
+        "Survival: **30-day 92%, 1-year 75%**; right worse than left.",
+        "Complications arise because the **whole cardiac output passes through one lung**; in older patients the **RV cannot cope with the rise in PVR**."
+      ]},
+      {"h": "2. BTS risk domains", "points": [
+        "**Operative mortality** (e.g. Thoracoscore).",
+        "**Perioperative cardiac events**.",
+        "**Postoperative dyspnoea**.",
+        "Scores are inaccurate, so **focus on reserve**; no single test decides."
+      ]},
+      {"h": "3. Lung function and exercise", "points": [
+        "ppoFEV₁ is calculated by **segment count out of 19**; removing the 9 left-lung segments leaves 10, so ppoFEV₁ ≈ 65 × 10/19 ≈ **34%**, and ppoDLCO ≈ 60 × 10/19 ≈ **32%**.",
+        "**ppoFEV₁ or DLCO <30%** is high risk — he is just above this; a **perfusion scan** refines borderline cases.",
+        "**Shuttle walk >400 m approximates VO₂ >15 ml/kg/min**, reassuring; VO₂ peak >20 ml/kg/min is safe, <10 is a contraindication, so CPET may help.",
+        "Counsel him about **postoperative dyspnoea and possible home oxygen**."
+      ]},
+      {"h": "4. Cardiac work-up", "points": [
+        "Active cardiac condition: **cardiologist referral**.",
+        "**RCRI ≥3 or poor functional capacity: stress test**.",
+        "**Echocardiography for all pneumonectomies**.",
+        "**Pulmonary hypertension is a relative contraindication**, as the remaining lung must accept the whole cardiac output."
+      ]}
+    ],
+    "followup": "What is the significance of the pulmonary artery clamp test, and what would make you concerned?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 70 kg man (ideal body weight 70 kg) for a right pneumonectomy. A left-sided double-lumen tube is in place and a thoracic epidural is running. After 30 min of one-lung ventilation, BP falls to 85/50 mmHg, peak airway pressure is 38 cmH₂O and SpO₂ is 99% on FiO₂ 1.0.",
+    "questions": [
+      "How would you set up for this case and achieve lung isolation?",
+      "Describe your one-lung ventilation strategy and comment on these values.",
+      "How would you manage the hypotension and his fluids?",
+      "What are the major postoperative complications and how would they present?"
+    ],
+    "answer": [
+      {"h": "1. Set-up and isolation", "points": [
+        "**Level 2 bed, 2 units crossmatched**, arterial line and CVC, thoracic epidural or paravertebral; TIVA is useful with rigid bronchoscopy.",
+        "**DLT**, or a blocker if the airway is difficult; for a **left pneumonectomy use a right-sided DLT**.",
+        "**Fibreoptic check after turning**; withdraw any blocker before stapling."
+      ]},
+      {"h": "2. One-lung ventilation", "points": [
+        "**VT 5–6 ml/kg IBW** (350–420 ml here) with **PEEP 5**.",
+        "Keep **peak <35 and plateau <25 cmH₂O** — a peak of 38 is too high, so reduce tidal volume and check tube position.",
+        "**Normal PaCO₂**.",
+        "**SpO₂ 94–98%, avoiding hyperoxia** — reduce FiO₂ from 1.0."
+      ]},
+      {"h": "3. Hypotension and fluids", "points": [
+        "Treat **epidural hypotension with a vasopressor, not fluid**.",
+        "Restrict to **≤20 ml/kg positive balance in 24 h** (≤1400 ml for 70 kg) to prevent post-pneumonectomy pulmonary oedema; postoperatively give last hour's urine + 20 ml/h.",
+        "On the **PA clamp test**, haemodynamic collapse or a CVP rise suggests **RV failure**."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**AF in up to 40%**.",
+        "**Post-pneumonectomy oedema** 2–5%, with **>50% mortality**.",
+        "**Bronchopleural fistula** 4.5–20%, commoner on the right: falling fluid level or new air–fluid level; isolate the lung fast at repair.",
+        "**Cardiac herniation** (>50% mortality): sudden shock with SVC obstruction.",
+        "The drain is clamped and released 1 min per hour; prolonged unclamping causes **mediastinal shift**."
+      ]}
+    ],
+    "followup": "Why is the chest drain kept clamped after pneumonectomy rather than on free drainage?"
+  }
+]

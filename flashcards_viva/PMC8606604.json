@@ -1,0 +1,68 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man wakes in recovery after a 5-hour robotic prostatectomy in steep Trendelenburg with shoulder braces. His right arm hangs adducted and medially rotated with the forearm pronated, and he cannot abduct the shoulder or flex the elbow. Sensation is normal.",
+    "questions": [
+      "What is the likely lesion, and how does the plexus anatomy explain it?",
+      "How might the positioning have caused it?",
+      "How could you tell a plexus injury from a root lesion?",
+      "How could such injuries be prevented?"
+    ],
+    "answer": [
+      {"h": "1. Upper trunk (Erb's) palsy", "points": [
+        "The posture is the **'waiter's tip'**: adducted, medially rotated and pronated, typical of an **upper trunk (C5/6) injury**.",
+        "The **superior trunk is formed from C5 and C6**, so the deficit is **C5/6 motor loss, usually without sensory loss**.",
+        "The plexus runs from **roots C5–T1 through the interscalene groove**, with trunks, then divisions behind the clavicle, then cords named around the axillary artery."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "The plexus is **tethered and superficial**, with an **'hourglass' pinch point between the clavicle and first rib**.",
+        "**Steep Trendelenburg with shoulder braces**, particularly with the **neck flexed away**, stretches and compresses the upper trunk.",
+        "This is why the arms should be checked after any long steep-Trendelenburg case."
+      ]},
+      {"h": "3. Plexus vs root", "points": [
+        "Examine the muscles supplied by the **long thoracic and dorsal scapular nerves** (which pass through middle scalene).",
+        "If these nerves are **spared**, the lesion lies in the **plexus rather than at the roots**."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "**Avoid prolonged Trendelenburg and shoulder compression**.",
+        "Keep **abduction ≤90°** and the **neck in a neutral position**.",
+        "**Pad the elbow** and protect the arms against screens and arm boards."
+      ]}
+    ],
+    "followup": "After a median sternotomy, a patient develops an ulnar-distribution claw hand with a Horner's syndrome: what has happened, and what is the prognosis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 35-year-old, otherwise fit man is listed for an open reduction of a fifth metacarpal fracture. A trainee proposes an interscalene block because 'it is the one I know best'.",
+    "questions": [
+      "Why is an interscalene block a poor choice for hand surgery?",
+      "Which more distal plexus blocks would you consider, and what do they target?",
+      "Describe the ultrasound anatomy of the axillary approach.",
+      "Where can the individual terminal nerves be blocked or rescued?"
+    ],
+    "answer": [
+      {"h": "1. Interscalene limitations", "points": [
+        "Interscalene block suits the **shoulder, proximal humerus and lateral clavicle**.",
+        "It is **ulnar sparing in up to 50%**, which is critical for a fifth metacarpal (ulnar territory) operation.",
+        "It also causes **phrenic palsy, reducing lung capacity by 15–30%**, an unnecessary cost for hand surgery."
+      ]},
+      {"h": "2. Supraclavicular and infraclavicular", "points": [
+        "The **supraclavicular block targets the divisions lateral to the subclavian artery** and gives a **dense block from humerus to hand**.",
+        "Seeing the **pleura on ultrasound cuts pneumothorax risk**.",
+        "The **infraclavicular block targets the cords** and is **good for catheters**."
+      ]},
+      {"h": "3. Axillary sonoanatomy", "points": [
+        "The **terminal nerves lie in the axillary sheath**, but textbook anatomy is present in only **about 65%**.",
+        "Typically the **median lies at 11–12, ulnar at 2–3 and radial at 4–6 o'clock** around the artery.",
+        "The **musculocutaneous nerve lies between biceps and coracobrachialis**, so must be found separately.",
+        "There are **multiple veins**, so **avoid probe pressure** that collapses them and risks IV injection."
+      ]},
+      {"h": "4. Terminal nerves", "points": [
+        "**Median**: medial to the brachial artery at the elbow, and **hyperechoic between FDS and FDP** in the forearm; it has no branches in the arm.",
+        "**Radial**: runs in the spiral groove and splits at the lateral epicondyle; block it **3–4 cm above the elbow crease**.",
+        "**Ulnar**: superficial behind the medial epicondyle; Guyon's canal lesions produce no claw hand."
+      ]}
+    ],
+    "followup": "Why is the ulnar nerve at the medial wrist the preferred site for train-of-four monitoring electrodes?"
+  }
+]

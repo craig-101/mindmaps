@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman with a BMI of 38 kg/m² had a category 1 caesarean section under general anaesthesia last night after a difficult intubation. On the postnatal ward she tells the midwife she remembers hearing voices and being unable to move or breathe.",
+    "questions": [
+      "Which features of her case put her at increased risk of accidental awareness?",
+      "At what stages of the anaesthetic is awareness most likely, and why?",
+      "How would you respond to her report?",
+      "What harm may she suffer?"
+    ],
+    "answer": [
+      {"h": "1. Risk factors", "points": [
+        "**Caesarean section** carried the highest risk in NAP5, about **1 in 670**, related to obstetric GA with **RSI and thiopental**.",
+        "**Neuromuscular block** raises the risk to about **1 in 8,200**, compared with about **1 in 135,900** without it.",
+        "Patient factors include **female sex, younger adult age, obesity, a difficult airway** and previous awareness: she has several.",
+        "**Emergency and out-of-hours** surgery is also higher risk.",
+        "ASA grade, race and nitrous oxide use were **not** risk factors."
+      ]},
+      {"h": "2. Timing", "points": [
+        "**Two-thirds of episodes occurred at induction or emergence**, and one-third during maintenance.",
+        "At induction, awareness occurs in **gaps during transfer or RSI**, for example when a short-acting induction drug wears off during a difficult intubation before volatile is established.",
+        "At emergence, **residual paralysis** on waking can be experienced as awareness.",
+        "Drug and equipment problems include **syringe swaps, delayed or omitted volatile** and **TIVA disconnections or pump failures**."
+      ]},
+      {"h": "3. Responding", "points": [
+        "**Listen and acknowledge** her experience; do not dismiss it.",
+        "**Document and report** the episode.",
+        "Follow a **structured support pathway** with **early psychological referral**.",
+        "Take every report seriously and **follow her up**."
+      ]},
+      {"h": "4. Harm", "points": [
+        "**Paralysis causes most distress**: being awake and unable to move or speak.",
+        "Although **75% of episodes lasted under 5 minutes**, about **half of patients were distressed**.",
+        "About **41% had longer-term harm**, and **PTSD-like symptoms** can persist.",
+        "About **6% took legal action**."
+      ]}
+    ],
+    "followup": "How would you bridge the gap after thiopental when intubation proves difficult?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the 5th National Audit Project (NAP5) on accidental awareness during general anaesthesia and how its findings have changed practice.",
+    "questions": [
+      "How was NAP5 designed?",
+      "What incidence did it find, and why does it differ from earlier studies?",
+      "What did it find about the quality of care?",
+      "What preventive measures did it recommend?"
+    ],
+    "answer": [
+      {"h": "1. Design", "points": [
+        "A **1-year registry of patient reports** of awareness from **all UK and Irish hospitals**.",
+        "A **parallel national activity survey** provided the denominator of anaesthetics given.",
+        "An **expert panel classified each case**."
+      ]},
+      {"h": "2. Incidence", "points": [
+        "Reported awareness occurred in about **1 in 19,600 general anaesthetics**.",
+        "This is **far rarer than in studies using Brice interviews**, because NAP5 relied on reports, **most of which were spontaneous**, rather than actively questioning every patient.",
+        "Reports after sedation were about **1 in 15,000**.",
+        "With **neuromuscular block** the rate was about **1 in 8,200**, and at **caesarean section** about **1 in 670**."
+      ]},
+      {"h": "3. Quality of care", "points": [
+        "Care before the event was **good in only 26%**, **poor in 39%** and **mixed in 31%**.",
+        "About **75% of cases were judged preventable**.",
+        "Contributors included syringe swaps, drug errors, **delayed or omitted volatile** and **interruptions in drug delivery**."
+      ]},
+      {"h": "4. Prevention", "points": [
+        "An **anaesthetic checklist** embedded within the WHO surgical safety checklist.",
+        "**Monitor end-tidal agent and set alarms**; **avoid gaps** at induction and transfer.",
+        "**TIVA with paralysis** carries a higher risk of unnoticed delivery failure, so NAP5 recommended **depth of anaesthesia monitoring**, a **visible cannula**, alarms and checked lines.",
+        "**Check reversal with a nerve stimulator**, and explain the risk to high-risk groups when consenting."
+      ]}
+    ],
+    "followup": "Why is the incidence of awareness so much higher when neuromuscular blocking drugs are used?"
+  }
+]

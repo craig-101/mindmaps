@@ -1,0 +1,80 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your hospital is considering buying a machine-learning tool that predicts postoperative complications. The company reports an AUROC of 0.92 from their development dataset. You have been asked to advise the procurement committee.'",
+    "questions": [
+      "What is artificial intelligence and machine learning, and how does machine learning differ from conventional statistical modelling?",
+      "How is such a model developed and validated?",
+      "Which performance metrics would you want to see, and why is an AUROC alone not enough?",
+      "What reporting guidelines are relevant to AI prediction models?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "AI is the use of **algorithms that perform human-like cognitive tasks**; machine learning is the subset that **learns from data without explicit programming**, and deep learning is a subset of ML.",
+        "**Supervised** learning uses labelled outcomes; **unsupervised** learning finds clusters.",
+        "ML learns **non-linear patterns automatically** but **needs big data to avoid overfitting**.",
+        "It is **not better than logistic regression on small tabular data**; it is best suited to images and text (deep learning for images, NLP for free text)."
+      ]},
+      {"h": "2. Development and validation", "points": [
+        "Data are **preprocessed**: cleaned, missing values imputed and outcomes labelled.",
+        "The data are split, for example **80% training and 20% testing**, which is only internal validation.",
+        "**External validation** follows, first temporal and then geographical.",
+        "Performance **usually drops** on external data, so the model may need recalibration or retraining.",
+        "There are many development studies but **few impact studies**, so I would ask whether it has been shown to change outcomes."
+      ]},
+      {"h": "3. Performance metrics", "points": [
+        "**Discrimination** (AUROC): >0.7 is acceptable and >0.8 good; complication prediction models often report AUROC >0.9.",
+        "**Accuracy misleads with imbalanced outcomes**, such as rare complications.",
+        "**Calibration**: predicted risk should equal observed risk, with a slope of 1 and intercept of 0.",
+        "**Decision-curve analysis** gives the net benefit of using the model.",
+        "Performance should be **compared with a benchmark score or clinicians**, and then clinical and economic impact studies sought."
+      ]},
+      {"h": "4. Reporting guidelines", "points": [
+        "**TRIPOD-AI** for development and validation studies.",
+        "**PROBAST-AI** for assessing risk of bias.",
+        "**DECIDE-AI** for early clinical evaluation.",
+        "**SPIRIT-AI and CONSORT-AI** for trial protocols and reports."
+      ]}
+    ],
+    "followup": "What happened when the Epic Sepsis Model was evaluated externally, and what lesson does it teach?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'AI is increasingly appearing in theatres – from ultrasound guidance to blood pressure prediction. Let's discuss where it is being used in perioperative care and what stands in the way of implementation.'",
+    "questions": [
+      "Give examples of AI applications in anaesthesia.",
+      "How is AI being applied in surgery and theatre logistics?",
+      "What are the main challenges and barriers to implementing AI clinically?",
+      "How can the implementation gap be closed?"
+    ],
+    "answer": [
+      {"h": "1. Anaesthesia", "points": [
+        "**Assistive AI for ultrasound-guided regional blocks**, using image processing.",
+        "The **Hypotension Prediction Index**, which may reduce intraoperative hypotension.",
+        "**Closed-loop** control of anaesthesia and haemodynamics.",
+        "**PK/PD modelling**, though with a risk of overfitting."
+      ]},
+      {"h": "2. Surgery, risk and logistics", "points": [
+        "**Video analysis** for detecting tools, surgical phases and cancer.",
+        "Robotic skill assessment, which remains **unproven**.",
+        "**Prediction of complications**, often with AUROC >0.9.",
+        "Theatre scheduling, predicting cancellations and length of stay.",
+        "Nursing uses: alarms, documentation and pain assessment."
+      ]},
+      {"h": "3. Barriers", "points": [
+        "**Poor generalisability**: the Epic Sepsis Model performed poorly on external validation.",
+        "The **black box**: limited explainability; post hoc explanations can reveal bias but do not prove correctness.",
+        "**Bias against under-represented groups** in the training data, so ask whether the model was subgroup-tested.",
+        "**Data standardisation and IT infrastructure**, plus regulation (MDR, FDA, MHRA, GDPR).",
+        "Large language models such as ChatGPT can be **confidently wrong**."
+      ]},
+      {"h": "4. Closing the gap", "points": [
+        "Ask whether the model is **externally validated, benchmarked and subgroup-tested**.",
+        "**Co-develop with clinicians and patients**, as recommended by the Topol review.",
+        "Use **human factors and usability testing**.",
+        "Look for **clinical and economic impact studies**, not just development studies."
+      ]}
+    ],
+    "followup": "Why can a model with high accuracy still be clinically useless when predicting a rare complication?"
+  }
+]

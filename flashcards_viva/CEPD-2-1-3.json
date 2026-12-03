@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an arterial blood gas and says: 'Let's talk about how the body handles carbon dioxide and hydrogen ions. Start by telling me why we regulate pH so tightly.'",
+    "questions": [
+      "What is the normal hydrogen ion concentration and why does it matter?",
+      "How do the lungs contribute to acid–base balance, and how is CO₂ carried in blood?",
+      "What is the role of carbonic anhydrase?",
+      "Write the Henderson–Hasselbalch equation and explain its limitations."
+    ],
+    "answer": [
+      {"h": "1. Hydrogen ion concentration", "points": [
+        "A pH of 7.35–7.45 corresponds to **H⁺ 35–45 nmol/l**, roughly **10⁶ times less than Na⁺**.",
+        "Despite this tiny concentration, **protein function depends on H⁺**, so small changes alter enzyme and cellular activity.",
+        "Intracellular pH is lower, at **7.0–7.3**.",
+        "Interest in measurement was driven by the **1952 Copenhagen polio epidemic**, leading to Astrup's pH vs log PCO₂ work, standard bicarbonate and the Siggaard-Andersen nomogram."
+      ]},
+      {"h": "2. The lungs and CO₂ carriage", "points": [
+        "The lungs excrete about **13,000 mEq of volatile acid per day as CO₂** derived from carbonic acid.",
+        "CO₂ moves down a gradient from mitochondria to alveoli, and PCO₂ is set by **CO₂ production, perfusion and ventilation**.",
+        "CO₂ is carried **dissolved** (Henry's law), **as bicarbonate (the majority)** and as **carbamino compounds on Hb**.",
+        "**Deoxyhaemoglobin carries 3.5× more carbamino CO₂**, and carbamino formation needs no carbonic anhydrase."
+      ]},
+      {"h": "3. Carbonic anhydrase", "points": [
+        "It speeds CO₂ hydration **from minutes to under 1 s**, allowing bicarbonate carriage within a single capillary transit.",
+        "It is found **in red cells but not plasma**, and also in kidney, gut and lung endothelium.",
+        "There are **seven zinc-containing isoenzymes**; CA II and CA IV are used in proximal tubular bicarbonate recovery."
+      ]},
+      {"h": "4. Henderson–Hasselbalch", "points": [
+        "**pH = pK′ + log [HCO₃⁻]/αPCO₂**, with pK′ 6.1.",
+        "Normally the HCO₃⁻:H₂CO₃ ratio is about **20:1** (using αPCO₂ for carbonic acid).",
+        "Its key limitation is that **bicarbonate is not independent of CO₂**, so HCO₃⁻ must always be interpreted alongside PCO₂.",
+        "The Stewart approach treats HCO₃⁻ as a **dependent variable rather than a cause**."
+      ]}
+    ],
+    "followup": "Why does deoxygenated blood carry more CO₂?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man has received 6 litres of 0.9% saline during a prolonged laparotomy. His postoperative gas shows a metabolic acidosis with a raised chloride and a normal lactate. His albumin is low.",
+    "questions": [
+      "How do the kidneys handle bicarbonate and excrete acid?",
+      "What role does the liver play in acid–base balance?",
+      "Explain his acidosis using the Stewart approach.",
+      "How does his low albumin affect your interpretation?"
+    ],
+    "answer": [
+      {"h": "1. Renal handling", "points": [
+        "The kidneys excrete **40–75 mmol/day of non-volatile acid**.",
+        "The **proximal tubule reclaims 90%** of filtered bicarbonate using CA IV and CA II; the distal tubule handles 10% via **H⁺/K⁺-ATPase under aldosterone** influence.",
+        "Reabsorption is near its **Tmax at HCO₃⁻ ~24–25**.",
+        "Generating **new bicarbonate needs urinary buffers**: ammonium (from glutamate in the PCT) and phosphate (titratable acid), both of which rise in acidosis.",
+        "Ammonium is reabsorbed in the thick ascending limb, secreted as NH₃ in the collecting duct and **trapped as NH₄⁺** by H⁺; total H⁺ excreted = HCO₃⁻ reclaimed + TA + NH₄⁺."
+      ]},
+      {"h": "2. The liver", "points": [
+        "**Urea synthesis consumes NH₄⁺ and HCO₃⁻**, and feedback adjusts the urea cycle to pH.",
+        "In acidosis, **less urea is made, leaving more glutamate** for renal ammonium production.",
+        "The liver also controls **albumin, a weak acid**."
+      ]},
+      {"h": "3. Stewart approach", "points": [
+        "There are **three independent variables**: PCO₂, total weak acid (albumin, phosphate) and the **strong ion difference (~42–46)**.",
+        "Large-volume saline **raises Cl⁻, so the SID falls, causing a hyperchloraemic acidosis**.",
+        "His normal lactate fits this: an **acidosis with a normal Cl⁻** would instead point to lactate or ketones.",
+        "Hence the advice to **measure chloride in every acidosis**."
+      ]},
+      {"h": "4. Low albumin", "points": [
+        "Albumin is a weak acid, so **hypoalbuminaemia produces an alkalosis**.",
+        "This can **mask a coexisting acidosis**, so the true acid load may be greater than the pH suggests."
+      ]}
+    ],
+    "followup": "Why can the kidney not generate new bicarbonate without urinary buffers?"
+  }
+]

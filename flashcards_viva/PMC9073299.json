@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws a graph of lung volumes against age, with one line for functional residual capacity and one for closing capacity, and asks you to explain it.",
+    "questions": [
+      "Define closing volume, closing capacity and FRC. How is closing volume measured?",
+      "Why do small airways close, and why do dependent airways close first?",
+      "How do age and position change the relationship between CC and FRC?",
+      "What are the consequences when CC exceeds FRC?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Closing volume (CV)** is the volume exhaled from the onset of airway closure to residual volume.",
+        "**Closing capacity (CC) = CV + RV**.",
+        "**FRC = ERV + RV**, about **30 ml/kg supine**.",
+        "CV is measured by **xenon or nitrogen washout (Fowler)**."
+      ]},
+      {"h": "2. Mechanism", "points": [
+        "Small airways are held open by **elastic tethering** and a **positive transpulmonary pressure**.",
+        "Gravity makes transpulmonary pressure **negative in dependent regions**, so **dependent airways close first**."
+      ]},
+      {"h": "3. Age and position", "points": [
+        "**CC rises with age** as RV increases; young adults have the **largest FRC–CC gap**.",
+        "CC exceeds FRC at about **44 years supine** and about **70 years upright**.",
+        "Neonates have an FRC of only ~15% of VC, so they **desaturate rapidly**.",
+        "**Supine reduces FRC ~15%**, Trendelenburg reduces it further and **induction of GA reduces it ~20%**, so supine GA pushes FRC below CC."
+      ]},
+      {"h": "4. Consequences", "points": [
+        "Closed airways give **low V/Q** and venous admixture; **hypoxaemia occurs when CC exceeds FRC**.",
+        "Airways may open and close **cyclically** with each breath.",
+        "Persistent closure leads to **absorption collapse** and shunt.",
+        "Collapse is **faster with high FiO₂** than with nitrogen, because there is no inert gas to splint the alveoli."
+      ]}
+    ],
+    "followup": "How do emphysema and asthma alter FRC and closing capacity?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old woman at 38 weeks' gestation with a BMI of 42 kg/m² needs a general anaesthetic for category 1 caesarean section. She is lying flat on the theatre table.",
+    "questions": [
+      "How do pregnancy and obesity affect FRC and closing capacity?",
+      "Why is she at high risk of rapid desaturation at induction?",
+      "How would you position her and optimise oxygenation?",
+      "What positive-pressure strategies prevent airway closure under GA?"
+    ],
+    "answer": [
+      {"h": "1. Pregnancy and obesity", "points": [
+        "**Obesity (BMI >30)** reduces FRC and ERV.",
+        "**Pregnancy reduces FRC ~20%** by the third trimester.",
+        "**CC is unchanged** in both, so the gap between FRC and CC narrows.",
+        "In about half of pregnant women, **FRC is below CC during tidal breathing**."
+      ]},
+      {"h": "2. Desaturation risk", "points": [
+        "On top of this, **supine** positioning cuts FRC ~15% and **induction of GA** a further ~20%.",
+        "FRC then falls well below CC, so dependent airways close, causing **low V/Q and shunt**.",
+        "Preoxygenation with high FiO₂ speeds **absorption atelectasis** behind closed airways."
+      ]},
+      {"h": "3. Positioning", "points": [
+        "**Avoid the supine position** in labour.",
+        "**Ramp** her head-up, as head-up or semi-recumbent positioning **increases FRC**.",
+        "**Preoxygenate head-up**, especially in the obese."
+      ]},
+      {"h": "4. Positive pressure", "points": [
+        "**CPAP** can be used awake and **PEEP** under GA; apply **PEEP from induction**.",
+        "**HFNO** provides high FiO₂ with low PEEP.",
+        "A **recruitment manoeuvre** (sustained high pressure) can reopen collapsed lung."
+      ]}
+    ],
+    "followup": "In the ICU, how do prone positioning and APRV help a patient with ARDS?"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old woman, BMI 27 kg/m², offers to donate the right lobe of her liver to her brother, who has cirrhosis with a small hepatocellular carcinoma and a low MELD score. She is fit and well. You are asked to see her in the pre-assessment clinic.",
+    "questions": [
+      "What are the advantages and drawbacks of living donor liver transplantation?",
+      "How is a living donor selected, and what would exclude her?",
+      "How is the graft sized?",
+      "How would you anaesthetise the donor?"
+    ],
+    "answer": [
+      {"h": "1. Advantages and drawbacks", "points": [
+        "LDLT allows **earlier transplant with a shorter wait**, a **healthy donor with short cold ischaemia**, and an **elective procedure with an optimised recipient**.",
+        "It **extends indications**, e.g. **HCC or low MELD**, as in her brother.",
+        "Drawbacks include **donor risk (biliary complications, pain, financial)**, technically harder surgery with short vessels, and **two specialist teams working at once**.",
+        "Results depend on **centre volume (>30 cases)**; LDLT outcomes are at least equal to deceased donor transplants."
+      ]},
+      {"h": "2. Donor selection", "points": [
+        "**Donor safety is the overriding priority**; an **MDT committee decides**.",
+        "An **independent living donor advocate (ILDA)** protects donor autonomy; there is psychological and social assessment plus **infection, cancer and cardiac screening**.",
+        "Exclusions: **age <18 or >60, BMI >30, excess steatosis, HBV/HCV/HIV, active psychiatric disease, thrombophilia and A1AT deficiency**.",
+        "Beware **rushed consent and team pressure**, particularly in expedited emergency evaluations."
+      ]},
+      {"h": "3. Graft sizing", "points": [
+        "Graft size is assessed by **CT volumetry**.",
+        "The **donor remnant must be >30%** to protect the donor.",
+        "The **graft-to-recipient weight ratio (GRWR) must be >0.8%**.",
+        "Too small a graft causes **small-for-size syndrome from portal hyperperfusion**; inflow can be modulated by splenic artery ligation."
+      ]},
+      {"h": "4. Donor anaesthesia", "points": [
+        "Donor surgery **starts before the recipient's**.",
+        "Either **volatile or TIVA** is acceptable.",
+        "A **low CVP aids dissection** during hepatectomy; use **autologous haemodilution and cell salvage**.",
+        "**Opioid-sparing multimodal analgesia**; use **ITM or plane blocks if worried about epidural and coagulopathy**."
+      ]}
+    ],
+    "followup": "Which parts of the liver can be taken from a living donor, and how is the graft prepared after removal?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Worldwide practice in liver transplantation varies widely. Tell me about the context of living donation, and then how you would anaesthetise the recipient of a living donor graft.'",
+    "questions": [
+      "Why does the use of living donation vary around the world?",
+      "What are the key surgical steps in the recipient?",
+      "How would you anaesthetise the recipient?",
+      "What are the outcomes for the donor?"
+    ],
+    "answer": [
+      {"h": "1. Global context", "points": [
+        "There are **>2 million liver deaths a year**, 62% from cirrhosis.",
+        "In the **West about 90% of grafts are from deceased donors**, while in the **East living donation dominates**.",
+        "In the US in 2019 **LDLT was only 5.9% of 8896** liver transplants.",
+        "**Societal attitudes to death** explain these differences."
+      ]},
+      {"h": "2. Recipient surgery", "points": [
+        "**Hepatic vein reconstruction onto the IVC**.",
+        "Often a **Roux-en-Y hepaticojejunostomy** for biliary drainage.",
+        "A **temporary portocaval shunt** may be used; **venovenous bypass is optional**.",
+        "**Inflow modulation, e.g. splenic artery ligation**, protects against small-for-size syndrome."
+      ]},
+      {"h": "3. Recipient anaesthesia", "points": [
+        "Anaesthesia is **the same as for deceased donor transplantation**.",
+        "A **balanced volatile technique** is used.",
+        "**Large-bore access with arterial and central lines**.",
+        "Monitoring includes **TOE, BIS and cardiac output monitoring**."
+      ]},
+      {"h": "4. Donor outcomes", "points": [
+        "Donor **mortality is <0.5%**, with **near-misses in about 1%**.",
+        "**Complications occur in about 24%**, mostly self-limiting.",
+        "The liver regenerates to about **80% by 3 months and 90% by 1 year**.",
+        "Most donors **return to work by 3 months**."
+      ]}
+    ],
+    "followup": "What particular issues arise with altruistic donors?"
+  }
+]

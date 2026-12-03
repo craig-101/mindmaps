@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old motorcyclist arrives in the emergency department after a high-speed collision. HR 130 beats/min, BP 80/50 mmHg, GCS 14. He has pelvic pain and blood at the urethral meatus; the paramedics have not applied a pelvic binder.",
+    "questions": [
+      "Why are pelvic fractures so dangerous and where does the bleeding come from?",
+      "Describe your initial management, including the pelvic binder.",
+      "How would you proceed if he responds or fails to respond to resuscitation?",
+      "What else concerns you about this patient?"
+    ],
+    "answer": [
+      {"h": "1. Burden and bleeding", "points": [
+        "Mortality is **5–15%**, higher if haemodynamically unstable; **haemorrhage is the leading cause of death**.",
+        "Most bleeding is from the **presacral venous plexus** and fracture surfaces; **arterial bleeding** is suggested by failure to respond to resuscitation.",
+        "The pelvic ring (sacrum and two innominate bones) depends on its ligaments for stability; the **pubic symphysis is the weakest point**."
+      ]},
+      {"h": "2. Initial management", "points": [
+        "**ATLS** approach with an **early pelvic binder**, which can be life-saving.",
+        "Place the binder **over the greater trochanters**; it still allows laparotomy access.",
+        "**Don't spring the pelvis** to test stability and **avoid log rolling** — use a straight lift — to avoid disrupting clot.",
+        "Two large-bore cannulae; TXA 1 g load followed by 1 g infusion."
+      ]},
+      {"h": "3. Responders vs non-responders", "points": [
+        "**Responders**: proceed to **contrast CT**; do not remove the binder for imaging.",
+        "**Non-responders**: likely arterial bleeding needing **angioembolisation or pelvic packing**.",
+        "Other stabilisation options include **external fixator** and skeletal traction.",
+        "Remove the binder **within 24 h** (NICE)."
+      ]},
+      {"h": "4. Other concerns", "points": [
+        "**Associated injuries are common** and may dictate management; TBI accounts for about 20% of early deaths.",
+        "Blood at the meatus suggests urethral injury: get **urology input before catheterising**.",
+        "Open fractures and older age worsen outcome; bowel injury may require colostomy."
+      ]}
+    ],
+    "followup": "What are the potential disadvantages of a pelvic binder?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Four days after injury, a 60-year-old woman with a lateral compression pelvic fracture and an acetabular fracture is listed for definitive fixation. She has an external fixator in place, and her Hb is 92 g/l. The surgeon plans a posterior approach to the acetabulum with her prone.",
+    "questions": [
+      "What are the classes of pelvic fracture and the surgical approaches for definitive fixation?",
+      "How would you prepare her for theatre?",
+      "What are your intraoperative considerations?",
+      "How would you manage her analgesia and thromboprophylaxis?"
+    ],
+    "answer": [
+      {"h": "1. Classification and surgery", "points": [
+        "**Young and Burgess**: anteroposterior compression (open book), **lateral compression** (rami fracture), vertical shear (hemipelvis displaced upward) and combined mechanism.",
+        "Pfannenstiel for the symphysis; **percutaneous iliosacral screws**; posterior midline for the sacrum.",
+        "Acetabulum: **ilioinguinal or Kocher–Langenbeck** approach.",
+        "Patients may lie supine, lateral or prone; an **external fixator does not prevent prone positioning**."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "**MDT discussion** of the approach and other injuries.",
+        "**Crossmatch 4–6 units**, arrange **cell salvage** and correct coagulopathy.",
+        "Ensure urology input before catheterisation if urethral injury is possible."
+      ]},
+      {"h": "3. Intraoperative", "points": [
+        "**Two large-bore cannulae and an arterial line** for major blood loss.",
+        "**Reinforced tracheal tube** when prone.",
+        "**TXA 1 g load plus 1 g infusion**.",
+        "Careful positioning and pressure care in the prone position."
+      ]},
+      {"h": "4. Analgesia and VTE", "points": [
+        "**Morphine first-line, ketamine second**; avoid NSAIDs early.",
+        "**Epidural** is useful to allow **continuous passive motion** after acetabular fixation; wound infiltration also helps.",
+        "DVT risk is **35–60%**, fatal PE 0.5–2%: start **mechanical prophylaxis early**, chemical once stable with normal clotting.",
+        "**Delay beyond 24 h increases VTE**; early surgery also reduces VTE. An IVC filter is only for selected patients, e.g. when TBI delays anticoagulation."
+      ]}
+    ],
+    "followup": "Why might a pelvic binder be harmful in a lateral compression injury?"
+  }
+]

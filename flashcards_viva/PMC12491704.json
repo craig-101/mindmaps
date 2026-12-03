@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 84-year-old woman, 60 kg, on apixaban for atrial fibrillation, fell from standing at home 3 h ago. She arrived as a non-trauma-call. GCS is 13 (her family say she is normally fully orientated), HR 82 bpm, BP 124/70 mmHg. CT shows an acute subdural haematoma and she is drowsy; the neurosurgeons plan evacuation.",
+    "questions": [
+      "Why are older trauma patients like her often under-triaged?",
+      "How does ageing physiology alter her presentation and response to injury?",
+      "How would you manage her anticoagulation and TBI medically?",
+      "How would you conduct emergency anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Under-triage", "points": [
+        "The typical major trauma patient has aged from **36 years (1990) to 64 years (2020)**.",
+        "**Falls from <2 m (including standing) are now the commonest mechanism** in adults.",
+        "**Prehospital triage misses older patients**, so use a **lower threshold to suspect major injury**."
+      ]},
+      {"h": "2. Ageing physiology", "points": [
+        "**Blunted tachycardia**, so **BP and HR may look falsely normal**, as here.",
+        "A **stiff ventricle and AF** mean **poor compensation for blood loss**.",
+        "**Brain atrophy hides large bleeds**, causing late presentation; suspect TBI with any head injury or **subtle change from baseline**, though dementia and delirium make baseline GCS hard to judge.",
+        "Increased closing volume and weak cough predispose to atelectasis and pneumonia; reduced renal blood flow lowers drug clearance."
+      ]},
+      {"h": "3. Medical management", "points": [
+        "**Reverse anticoagulants early**: DOACs such as apixaban **per local protocol**; warfarin would need PCC plus vitamin K.",
+        "**TXA 2 g IV within 2 h** for moderate–severe TBI (NICE): she is now at 3 h, so outside this window.",
+        "Early **geriatric input**."
+      ]},
+      {"h": "4. Emergency anaesthesia", "points": [
+        "A **senior anaesthetist**; **resuscitate before you intubate**.",
+        "**Ketamine is preferred**, avoiding propofol-induced hypotension; **reduce fentanyl and ketamine doses** with shock and frailty (Clinical Frailty Scale).",
+        "**Videolaryngoscope first**, with **MILS**, anticipating difficulty."
+      ]}
+    ],
+    "followup": "How would you look for occult shock in an older patient whose blood pressure appears normal?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man, 70 kg, is brought in after a car crash with bilateral rib fractures, a pelvic fracture and a splenic injury. He has a Clinical Frailty Scale score of 5. HR 95 bpm, BP 105/60 mmHg, lactate 5 mmol/l. He is taken for damage-control laparotomy.",
+    "questions": [
+      "How does damage-control resuscitation differ in older patients?",
+      "How do you choose between damage-control surgery, IR and CT?",
+      "How would you anaesthetise him for damage-control surgery?",
+      "How would you manage his analgesia and discuss prognosis with his family?"
+    ],
+    "answer": [
+      {"h": "1. Damage-control resuscitation", "points": [
+        "**Hypotensive resuscitation is relatively contraindicated** in older patients.",
+        "Look for **occult shock**: lactate, base deficit, mental state and urine output; his lactate of 5 suggests it.",
+        "Give **1:1 red cells:plasma, then platelets and fibrinogen**; **TEG/ROTEM-guided PCC and fibrinogen** limit volume.",
+        "**Avoid large crystalloid volumes**; use vasopressors only with extreme caution."
+      ]},
+      {"h": "2. DCS, IR or CT", "points": [
+        "**Damage-control surgery** for multifocal bleeding or critical instability.",
+        "**Interventional radiology** if the source is amenable and the patient is stabilised.",
+        "**CT is worth the short delay** unless time-critical.",
+        "Throughout, prevent the **lethal triad: cold, acidosis and coagulopathy**."
+      ]},
+      {"h": "3. Anaesthesia for DCS", "points": [
+        "**Lines must not delay knife-to-skin**.",
+        "It is **easy to over-anaesthetise a hypovolaemic patient**.",
+        "**'Dilate and fill'**: fentanyl **0.5–1.5 µg/kg** (35–105 µg for 70 kg) with volume.",
+        "Targets: **Hb >100 g/l, platelets >100 and a normal ROTEM**."
+      ]},
+      {"h": "4. Analgesia and prognosis", "points": [
+        "**Multimodal, opioid-sparing analgesia**, with an **epidural for bilateral rib fractures**.",
+        "**Frailty is a risk factor for death**; prognostic tools include the **Clinical Frailty Scale, GTOS and TSFI (>0.25 = frail)**.",
+        "**Don't decide on age alone**: physiological age matters more than chronological age; use advance directives and family views.",
+        "Involve **palliative care and geriatrics early** when the outcome is likely to be poor."
+      ]}
+    ],
+    "followup": "Why is the older patient particularly prone to atelectasis and pneumonia after chest trauma?"
+  }
+]

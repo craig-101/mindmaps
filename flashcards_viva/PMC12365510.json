@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Define pain for me, and then explain how the brain constructs the experience of pain and why some patients develop chronic pain.'",
+    "questions": [
+      "How is pain defined and classified?",
+      "What are the dimensions of pain, and what is the pain neuromatrix?",
+      "How does the balance of excitation and inhibition relate to pain?",
+      "What is central sensitisation and allostatic overload?"
+    ],
+    "answer": [
+      {"h": "1. Definition and classification", "points": [
+        "IASP: pain is an **aversive sensory and emotional experience linked to actual or potential tissue injury**.",
+        "**Chronic pain lasts >3 months**; **ICD-11 adds chronic primary pain as a disease** in its own right.",
+        "Types are **nociceptive, neuropathic and nociplastic**.",
+        "About **2 in 3 patients get inadequate relief**, and the **NNT is often >5 in neuropathic pain**."
+      ]},
+      {"h": "2. Dimensions and neuromatrix", "points": [
+        "Pain has **sensory-discriminative** (where, how intense), **affective-motivational** (unpleasantness) and **cognitive** (meaning, context, regulation) dimensions.",
+        "**Nociception and pain behaviour can occur without pain**, e.g. under GA or in actors.",
+        "The neuromatrix: **1st order S1, S2, posterior insula (sensation)**; **2nd order ACC, anterior insula, amygdala (emotion)**; **3rd order PFC, PCC, hippocampus (cognition)**.",
+        "It is better seen as a **dynamic mosaic with no specific 'pain centre'**."
+      ]},
+      {"h": "3. Excitation–inhibition", "points": [
+        "**Pain arises when the balance tips towards excitation.**",
+        "**Local anaesthetics, botulinum toxin, conotoxins and ketamine reduce excitation.**",
+        "**Strychnine or bicuculline block glycine/GABA inhibition and cause severe allodynia.**",
+        "**µ-opioid agonists remain the gold standard** but carry risks."
+      ]},
+      {"h": "4. Sensitisation and allostasis", "points": [
+        "**Increased neuronal excitability and LTP cause primary hyperalgesia**; **Aβ recruitment through a pathological gate causes allodynia and secondary hyperalgesia**.",
+        "**Glia and immune cells** contribute via IL-1β, TNFα, PGE2 and BDNF; **cognitive amplification** comes from nocebo, catastrophising and anxiety; clinically it is **'pain gain amplification'**.",
+        "In **allostatic overload**, persistent excitation overwhelms compensation and the system **settles into a new, more pain-reactive equilibrium**.",
+        "**Naloxone unmasks latent sensitisation**, showing it is held in check by endogenous opioids; so **treat acute pain early to limit sensitisation**."
+      ]}
+    ],
+    "followup": "Why do we need to combine drug and non-drug therapies in chronic pain?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old woman attends the pain clinic with 2 years of widespread back pain. Her mother and sister also have chronic back pain. She reports significant adversity in childhood and has been on escalating doses of opioids. She asks whether her pain is 'in her genes'.",
+    "questions": [
+      "How heritable is chronic pain?",
+      "What is the 'missing heritability' and which genes have been implicated?",
+      "How might her childhood experiences and opioid use be relevant?",
+      "Are there any treatments arising from epigenetics?"
+    ],
+    "answer": [
+      {"h": "1. Heritability", "points": [
+        "Heritability is **35–68% for spinal pain**, **35–50% for migraine** and **about 16% for chronic pain** overall.",
+        "Pain varies widely between individuals due to **biopsychosocial factors**, so genes are only part of the picture.",
+        "Genetic and epigenetic markers **may predict chronic pain**."
+      ]},
+      {"h": "2. Missing heritability and genes", "points": [
+        "**GWAS (UK Biobank) explain only 10–18%**, leaving a **'missing heritability'**.",
+        "Rare monogenic conditions include **congenital insensitivity (SCN9A, NGF)** and **erythromelalgia (SCN9A gain of function)**.",
+        "**Candidate genes include OPRM1, COMT, GCH1, TNF and ESR1.**"
+      ]},
+      {"h": "3. Epigenetics", "points": [
+        "**Adverse childhood experiences predict adult chronic pain**, so ask about them.",
+        "Mechanisms include **DNA methylation, histone acetylation and microRNAs**.",
+        "**OPRM1 becomes hypermethylated with opioid therapy**, relevant to her escalating opioid use.",
+        "**TRPA1 promoter methylation tracks neuropathic pain score.**"
+      ]},
+      {"h": "4. Epigenetic therapy", "points": [
+        "**HDAC inhibitors (givinostat) reduced pain in juvenile arthritis.**",
+        "Treatment should still **combine drug and non-drug therapies**."
+      ]}
+    ],
+    "followup": "How would you classify her pain using the ICD-11 framework?"
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet of paper and asks you to talk about the physiological control of cerebral blood flow (CBF), drawing the relevant curves as you go.",
+    "questions": [
+      "What is normal CBF and at what levels does ischaemic damage occur?",
+      "Draw and explain the relationship between CBF and mean arterial pressure.",
+      "How do PaCO₂ and PaO₂ affect CBF?",
+      "What other factors control CBF?"
+    ],
+    "answer": [
+      {"h": "1. Normal values and thresholds", "points": [
+        "Normal CBF is about **50 ml/100 g/min**.",
+        "EEG changes appear when flow falls to about **20 ml/100 g/min**, showing electrical function failing first.",
+        "**Ionic pump failure** follows at about 10 ml/100 g/min, when cells can no longer maintain membrane gradients.",
+        "Blood supply is about 70% from the internal carotids and 30% from the vertebrobasilar system, joined by the circle of Willis."
+      ]},
+      {"h": "2. Autoregulation", "points": [
+        "CBF stays **constant across a MAP of about 60–150 mmHg**, giving a flat plateau with pressure-passive flow either side.",
+        "At the low end the mechanism is mainly **metabolic**; at high perfusion pressures it is mainly **myogenic**.",
+        "In chronic hypertension the curve is **shifted to the right**, so a 'normal' MAP may be too low for that patient.",
+        "Autoregulation is impaired by head injury, stroke, volatile agents and GTN; flow then follows pressure, so a high MAP may cause oedema."
+      ]},
+      {"h": "3. Blood gases", "points": [
+        "CBF rises by about **30% per kPa rise in PaCO₂**, making carbon dioxide the most powerful everyday controller of CBF.",
+        "The curve **plateaus above 10.6 kPa and below 3.5 kPa**, so it is sigmoid rather than linear.",
+        "PaO₂ has little effect until it falls below a **threshold of about 7.5 kPa**, after which CBF rises steeply.",
+        "Clinically this is why hypoxia and hypercarbia both raise ICP."
+      ]},
+      {"h": "4. Metabolic and neurogenic control", "points": [
+        "Flow is coupled to metabolism: raised CMR (fever, fits) **increases CBF**, while hypothermia reduces it.",
+        "Sympathetic nerves constrict and parasympathetic nerves dilate cerebral vessels; **neurogenic mechanisms play a major role** in control.",
+        "**Trigeminovascular fibres** dilate vessels after ischaemia.",
+        "Haematocrit matters too: optimal is about 30%, and haemodilution raises CBF but **not oxygen delivery**."
+      ]}
+    ],
+    "followup": "Why do PEEP and the head-down position raise ICP?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old man is brought to the emergency department after a motorcycle crash with a severe isolated head injury. He has been intubated and is ventilated. BP 110/60 mmHg (MAP 77 mmHg), PaCO₂ 4.5 kPa, and an ICP bolt placed in theatre reads 20 mmHg.",
+    "questions": [
+      "What is his cerebral perfusion pressure and is it adequate?",
+      "Would you hyperventilate him?",
+      "Which anaesthetic drugs and interventions would you choose or avoid to control ICP?",
+      "What other neuroprotective measures does the article describe?"
+    ],
+    "answer": [
+      {"h": "1. CPP", "points": [
+        "**CPP = MAP − ICP**, so 77 − 20 = 57 mmHg.",
+        "The target in severe head injury is **CPP ≥70 mmHg**, so this is too low and MAP needs raising.",
+        "Because autoregulation is impaired after head injury, flow becomes pressure-passive and low CPP risks ischaemia.",
+        "Note the 2001 targets have since been revised, but this is what the review recommends."
+      ]},
+      {"h": "2. Hyperventilation", "points": [
+        "**Avoid routine hyperventilation**: excessive hypocapnia is harmful because it reduces CBF.",
+        "In head injury the review limits PaCO₂ to **3.5–4.0 kPa** when hyperventilation is used.",
+        "Below 3.5 kPa the CO₂ response curve plateaus, so there is little further benefit.",
+        "Hypocapnia may also prevent normal oxygenation of brain tissue."
+      ]},
+      {"h": "3. Drugs and interventions", "points": [
+        "IV agents (**except ketamine**) reduce CBF, ICP and CMRO₂, so they are preferred.",
+        "Volatiles and N₂O **increase CBF** and impair autoregulation.",
+        "Opioids are neutral **provided ventilation is controlled**.",
+        "Suxamethonium and etomidate movements can raise CVP and ICP.",
+        "Avoid factors that raise ICP: hypoxia, hypercarbia, coughing, PEEP, head-down or prone positioning, neck rotation, and the stimulus of laryngoscopy, intubation and extubation."
+      ]},
+      {"h": "4. Other protection", "points": [
+        "**Mild hypothermia to 34 °C** protects against ischaemia, mainly by lowering metabolic rate.",
+        "Avoid hypotonic fluids: the blood–brain barrier acts as an **osmometer**, so they increase brain water.",
+        "Treat fever and fits, which raise CMR and therefore CBF and ICP.",
+        "Aim for a haematocrit about 30%."
+      ]}
+    ],
+    "followup": "What happens to CBF if you push his MAP very high while autoregulation is impaired?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 48-year-old woman is on the neuro ICU 6 days after coiling of a ruptured anterior communicating artery aneurysm. Her CT on admission showed a large volume of subarachnoid blood. She has become drowsy with a new weakness of her left leg.",
+    "questions": [
+      "What is the likely diagnosis and why now?",
+      "What must you exclude first?",
+      "How would you manage it according to the review?",
+      "How has practice changed since this article?"
+    ],
+    "answer": [
+      {"h": "1. Vasospasm", "points": [
+        "Delayed deterioration suggests **cerebral vasospasm**, which peaks **3–10 days** after SAH.",
+        "Risk is **greater with more subarachnoid blood**, as in this patient.",
+        "Leg weakness fits ACA territory, which supplies the medial hemisphere."
+      ]},
+      {"h": "2. Exclusions", "points": [
+        "Perform a **CT scan to exclude haematoma or hydrocephalus**, which need different treatment.",
+        "Only once these are excluded should the deficit be attributed to spasm and **haemodynamic therapy** started.",
+        "Keep the general CBF principles going meanwhile: avoid hypoxia, hypercarbia, fever and fits."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "The review describes **Triple H therapy**: hypertension, hypervolaemia and haemodilution.",
+        "Try a **hypertension trial for 6 h** to see if the deficit improves.",
+        "Remember that haemodilution raises CBF but not oxygen delivery, and optimal haematocrit is about 30%."
+      ]},
+      {"h": "4. Modern view", "points": [
+        "This is a 2001 review: **Triple H and CPP 70 mmHg targets have since been revised**.",
+        "In the viva, state what the article recommended and acknowledge that guidance has moved on."
+      ]}
+    ],
+    "followup": "Which vessels supply the lateral hemispheres and the occipital lobes?"
+  }
+]

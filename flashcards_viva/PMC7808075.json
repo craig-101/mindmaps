@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man was last seen well 3 h ago and now has a dense right hemiparesis and aphasia; his NIHSS is 18. He was independent before (mRS 1). CT shows no haemorrhage and CT angiography shows a left M1 occlusion; he has received IV alteplase. The interventional neuroradiologist wants to start thrombectomy as soon as possible.",
+    "questions": [
+      "Is he a candidate for endovascular thrombectomy, and what is the evidence for it?",
+      "Why is time so important, and how does this shape your approach?",
+      "Would you use conscious sedation or general anaesthesia?",
+      "What physiological targets will you aim for during the procedure?"
+    ],
+    "answer": [
+      {"h": "1. Selection and evidence", "points": [
+        "He meets criteria: **anterior circulation large vessel occlusion (ICA, M1/M2)**, within **6 h of onset**, **NIHSS >5** and **pre-stroke mRS <3**.",
+        "IV thrombolysis alone (**alteplase 0.9 mg/kg within 4.5 h**, after CT excludes bleeding) gives a good outcome in **only 10–40% of large vessel occlusions**.",
+        "**MR CLEAN, ESCAPE and SWIFT PRIME** showed functional independence increased by **19–35%**, and the **HERMES** pooled analysis gave an **NNT of 2.6**.",
+        "EVT for anterior circulation LVO is now the **standard of care**; DAWN extended selection to 6–24 h in patients with imaging mismatch."
+      ]},
+      {"h": "2. Time is brain", "points": [
+        "The **ischaemic penumbra is salvageable for hours**, but outcome is **strongly time dependent**.",
+        "EVT should **start within 6 h** of onset.",
+        "**Anaesthesia must not delay the procedure**; preparation should run in parallel with the team.",
+        "This needs a **24/7 service** with prehospital triage, pre-alert and imaging within 20 min."
+      ]},
+      {"h": "3. Sedation vs GA", "points": [
+        "**Either is reasonable**, and the trials (**SIESTA, GOLIATH**) give mixed results.",
+        "**GA** gives a still patient and a protected airway.",
+        "**Sedation** is quicker and allows ongoing neurological assessment.",
+        "**Convert to GA if he becomes agitated or his airway is at risk**; with aphasia and a severe stroke, protect the airway if GCS is low."
+      ]},
+      {"h": "4. Physiological targets", "points": [
+        "Keep **BP within 10% of baseline**; avoid hypotension at induction and have vasopressors ready.",
+        "Aim for **normocapnia (PaCO₂ 4.5–5 kPa)** and **avoid hyperoxia**; monitor ETCO₂ even under sedation.",
+        "Keep **glucose 7.8–10 mmol/L** and maintain **normothermia**.",
+        "Use the **femoral sheath for arterial monitoring**, and **lower BP after recanalisation**."
+      ]}
+    ],
+    "followup": "What blood pressure strategy would you follow before and after recanalisation, and how would you avoid hypotension at induction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 64-year-old woman under GA for thrombectomy of a right ICA occlusion. Midway through the procedure her BP rises abruptly from 140/80 to 195/105 mmHg and her HR falls to 45 beats/min.",
+    "questions": [
+      "What must you suspect?",
+      "What other complications can occur during and after thrombectomy?",
+      "How would you assess and describe stroke severity and outcome?",
+      "Where should she be cared for afterwards?"
+    ],
+    "answer": [
+      {"h": "1. Suspect haemorrhage", "points": [
+        "A **sudden rise in BP or bradycardia should make you think of intracranial haemorrhage**.",
+        "Inform the neuroradiologist immediately, as **vessel perforation** is a recognised cause."
+      ]},
+      {"h": "2. Other complications", "points": [
+        "**Vessel perforation or dissection**.",
+        "**Distal emboli** and **reperfusion injury**.",
+        "**Groin haematoma** at the access site.",
+        "**Contrast reaction**."
+      ]},
+      {"h": "3. Stroke scales", "points": [
+        "The **NIHSS** measures stroke severity: **5–15 is moderate and >20 is severe**.",
+        "The **modified Rankin Scale** runs from **0 (no symptoms) to 6 (death)**.",
+        "An **mRS ≤2 is regarded as a good outcome**, and pre-stroke mRS <3 is a selection criterion."
+      ]},
+      {"h": "4. Post-procedure care", "points": [
+        "Plan care in a **stroke unit or ICU** depending on her condition and airway.",
+        "Continue to **monitor neurological status** and keep to BP targets.",
+        "Maintain **normoglycaemia (7.8–10 mmol/L) and normothermia**."
+      ]}
+    ],
+    "followup": "What are the advantages of conscious sedation over general anaesthesia for thrombectomy?"
+  }
+]

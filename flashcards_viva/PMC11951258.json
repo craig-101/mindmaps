@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old woman with unresectable in-transit melanoma metastases on her left leg has failed systemic therapy. She is listed for lower-limb isolated limb perfusion with TNFα and melphalan. She takes ramipril for hypertension.",
+    "questions": [
+      "What is isolated limb perfusion and how does it differ from isolated limb infusion?",
+      "How would you assess and prepare her?",
+      "What monitoring and access would you use?",
+      "Describe the sequence of the procedure."
+    ],
+    "answer": [
+      {"h": "1. ILP and ILI", "points": [
+        "Indicated for **unresectable in-transit melanoma** after failed systemic therapy, and for extremity sarcoma (limb salvage, neoadjuvant or palliation).",
+        "The tumour is exposed to **20× the systemic dose**.",
+        "**ILP** uses open vascular isolation with **oxygenator bypass** and **99mTc leak monitoring**.",
+        "**ILI** is percutaneous, with a short melphalan infusion under tourniquet."
+      ]},
+      {"h": "2. Preoperative", "points": [
+        "**ECG, FBC, U&E, LFT and group and screen**.",
+        "Optimise **haematinics and comorbidities**.",
+        "**Withhold ACEi/ARB** (so omit her ramipril) and consider stopping NSAIDs.",
+        "Functional assessment may be **limited by her disease**."
+      ]},
+      {"h": "3. Access and monitoring", "points": [
+        "**GA with ETT and ventilation**; large-bore IV and **arterial line**; CVC case by case.",
+        "A **dedicated small IV line for the radiolabelled blood**.",
+        "**Temperature, depth of anaesthesia, NMT and urometer**; cardiac output monitoring if high risk or leak-prone.",
+        "For lower-limb ILP **both arms are accessible**, unlike upper-limb ILP."
+      ]},
+      {"h": "4. Sequence", "points": [
+        "The limb is isolated, cannulated and placed on bypass with a paediatric circuit; **heparin is given before clamping** (e.g. 100 U/kg, circuit ACT about 400 s).",
+        "Tourniquet at **250–300 mmHg (about 100 mmHg above SBP)**.",
+        "**TNFα at t=0, melphalan at t=10 over 10–15 min**, perfusing to t=60.",
+        "**Washout with 3 L for the lower limb** (2 L for upper limb), losing the limb blood volume; **tourniquet release is the critical point**."
+      ]}
+    ],
+    "followup": "Why might a spinal anaesthetic be considered for lower-limb ILP, and what is the concern?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During the perfusion phase of the same case, the perfusionist reports the precordial probe shows a systemic leak of 7%. Her MAP is 65 mmHg.",
+    "questions": [
+      "How is a leak detected?",
+      "How would you manage this leak?",
+      "What are the systemic effects of TNFα and melphalan?",
+      "What happens at tourniquet release and after surgery?"
+    ],
+    "answer": [
+      {"h": "1. Leak detection", "points": [
+        "A **low dose of 99mTc-labelled RBCs (2 MBq)** is given systemically to set a baseline.",
+        "A **high dose (10 MBq)** is added to the circuit, and a **precordial scintigraphy probe** detects any rise.",
+        "**99mTc poses no risk to staff**, including pregnant staff."
+      ]},
+      {"h": "2. Management", "points": [
+        "A **leak >5% must be investigated**: **raise MAP**, reduce circuit flow, improve isolation and inform the perfusionist.",
+        "**Keep systemic pressure above circuit pressure**.",
+        "If the **leak is >10% or unresolved, stop TNFα and rinse the limb**.",
+        "Leak usually means **HDU/ICU** postoperatively."
+      ]},
+      {"h": "3. Drug toxicity", "points": [
+        "**TNFα (tasonermin)**: 2 mg for the lower limb; half-life 15–30 min; increases vascular permeability and causes tumour microvascular thrombosis.",
+        "Systemic TNFα causes **distributive shock, fever, ARDS, arrhythmia, AKI and cytopenias**.",
+        "**Melphalan** is an alkylating agent, 10 mg/L limb volume for the lower limb; mild hyperthermia increases efficacy but **toxicity rises >40°C**.",
+        "Systemic melphalan causes **myelosuppression, N&V, hepatitis, pneumonitis and alopecia**."
+      ]},
+      {"h": "4. Release and after", "points": [
+        "**Plasma TNFα peaks in the first 10 min after tourniquet release**, so be ready for shock; check ABG at baseline, during perfusion and after release.",
+        "Limb **neurovascular observations hourly for 8 h, then 2-hourly to 24 h**; watch for compartment syndrome and regional toxicity.",
+        "**Daily FBC, LFT, U&E and CK**.",
+        "**Cytotoxic PPE for body fluids for 7 days**, and perfusate into cytotoxic waste."
+      ]}
+    ],
+    "followup": "Why might an upper-limb ILP circuit need red-cell priming?"
+  }
+]

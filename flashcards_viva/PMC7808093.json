@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with progressive dysphagia and late-onset hoarseness is listed for examination under anaesthesia and biopsy of a supraglottic tumour. He has mild inspiratory stridor at rest. His CT neck is 4 weeks old.",
+    "questions": [
+      "What imaging would you want to review and what are the strengths of each modality?",
+      "What are the limitations of imaging when planning his airway?",
+      "What are the particular dangers of a supraglottic tumour?",
+      "What airway strategies would you consider?"
+    ],
+    "answer": [
+      {"h": "1. Imaging modalities", "points": [
+        "**CT** is fast and widely available with good bone detail, and suits patients who **cannot lie flat for long**; but soft-tissue resolution is limited and iodinated contrast needs allergy and renal caution.",
+        "**MRI** is the modality of choice for **superior soft-tissue** detail (T1 for fat planes, T2/STIR showing oedema and tumour bright), but it is a long scan lying flat, which a patient with airway pathology may not tolerate.",
+        "Look at **sagittal and coronal views**, not just axial, and review them **with the surgeon** before planning the airway.",
+        "Virtual endoscopy from CT can aid planning."
+      ]},
+      {"h": "2. Limits of imaging", "points": [
+        "Imaging is **static and supine**, but the airway is dynamic.",
+        "It **cannot show whether the tumour is friable, rigid or bleeds**.",
+        "**Disease may progress after the scan**, so a 4-week-old CT may be out of date.",
+        "**Repeat nasendoscopy on the day of surgery**."
+      ]},
+      {"h": "3. Supraglottic tumours", "points": [
+        "They make up **30% of laryngeal cancers** and **present late**, because hoarseness comes late.",
+        "A **pedunculated** tumour can cause **ball-valve obstruction**.",
+        "**Induction and IPPV may worsen obstruction**: a supraglottic mass may obstruct completely at induction."
+      ]},
+      {"h": "4. Airway strategy", "points": [
+        "Options include **HFNO plus GA with a Bonfils stylet**, or an **awake tracheostomy**.",
+        "Plan closely with the **head and neck MDT**, where anaesthetist attendance is very useful."
+      ]}
+    ],
+    "followup": "How would a glottic tumour differ in its presentation and airway management?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old woman who had chemoradiotherapy for an oropharyngeal tongue-base cancer 2 years ago now has worsening trismus and a new neck mass. She is listed for panendoscopy.",
+    "questions": [
+      "What are the anaesthetic implications of previous radiotherapy?",
+      "Why do tongue-base tumours make laryngoscopy difficult?",
+      "What imaging might be used to investigate recurrence or the neck mass?",
+      "Describe the relevant normal anatomy on axial imaging."
+    ],
+    "answer": [
+      {"h": "1. After radiotherapy", "points": [
+        "**Osteoradionecrosis of the jaw** worsens trismus.",
+        "**Soft-tissue fibrosis limits neck movement**.",
+        "Post-radiotherapy change is **hard to tell from recurrence**.",
+        "Radiotherapy swelling may need a temporary tracheostomy; features of inoperability include **prevertebral invasion, carotid encasement and mediastinal spread**."
+      ]},
+      {"h": "2. Oropharyngeal tumours", "points": [
+        "A tongue-base tumour **reduces submandibular compliance**, so the tongue cannot be displaced.",
+        "**Vallecular spread defeats both DL and VL**.",
+        "Large tonsillar tumours can obstruct; check **size and vallecular extension**."
+      ]},
+      {"h": "3. Other modalities", "points": [
+        "**Ultrasound ± FNA** for neck masses.",
+        "**PET-CT** tracks metabolic activity (SUV) and is used for recurrence and unknown primary.",
+        "Sentinel node imaging (Tc-99m) is used for early oral cancer.",
+        "Gadolinium for MRI carries less anaphylaxis risk than iodinated contrast."
+      ]},
+      {"h": "4. Normal anatomy", "points": [
+        "Oropharynx: **tongue base, tonsils and vallecula**.",
+        "On axial scans the **epiglottis appears before the hyoid**; the hyoid lies at C3.",
+        "The larynx runs from epiglottis to cricoid and divides into **supraglottis, glottis and subglottis**.",
+        "The hypopharynx includes the **pyriform fossae**."
+      ]}
+    ],
+    "followup": "Why is a subglottic tumour particularly hazardous when passing a tracheal tube?"
+  }
+]

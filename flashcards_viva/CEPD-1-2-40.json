@@ -1,0 +1,79 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about humidity. A patient in theatre breathes room air at 22°C and 50% relative humidity. When the same patient is intubated, they breathe almost dry pipeline gas.'",
+    "questions": [
+      "Define relative humidity, absolute humidity and dew point. What determines saturated vapour pressure?",
+      "What happens to the humidity of the room air as it is warmed to body temperature, and what is the moisture deficit?",
+      "Why does humidifying inspired gas cost the patient so much heat?",
+      "What happens to the airway if inspired gas is too dry, or too wet?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Relative humidity** is the actual vapour pressure divided by the saturated vapour pressure at that temperature.",
+        "**Absolute humidity** is the mass of water per volume of gas, in g/m³ (which equals mg/l).",
+        "The **dew point** is the temperature at which the water vapour in a gas starts to condense.",
+        "**Saturated vapour pressure depends only on temperature**: saturated gas holds about 2% water vapour at 20°C and 6% at 37°C (at 101 kPa, kPa is roughly equal to %).",
+        "Evaporation cools a liquid because the fastest molecules escape; the energy needed is the **latent heat** (massic enthalpy of evaporation)."
+      ]},
+      {"h": "2. Warming room air", "points": [
+        "Room air at 22°C and 50% RH contains about **10 g/m³** of water, with a dew point of about 11°C.",
+        "Warmed to 37°C without adding water, its relative humidity falls to only **23%**, because saturated vapour pressure rises with temperature.",
+        "Alveolar gas at BTPS holds **44 g/m³**, so the upper airway must add **44 – 10 = 34 g/m³**.",
+        "The level in the airway where inspired gas reaches full saturation at body temperature is the **isothermic saturation boundary**.",
+        "Intubation **bypasses the nose and pharynx**, and pipeline gas is almost dry, so the deficit falls on the lower airway."
+      ]},
+      {"h": "3. Heat cost", "points": [
+        "Breathing 8.4 l/min of dry gas means adding about **0.37 g of water per minute**.",
+        "Humidifying this gas costs about **14.8 W**, roughly 18% of basal heat loss, whereas warming it from 22 to 37°C costs only **2.5 W**.",
+        "So about **85% of the energy goes on evaporation**, not on warming the gas.",
+        "Overall, humidifying and warming inspired gas can account for about **20% of basal heat loss**."
+      ]},
+      {"h": "4. Too dry or too wet", "points": [
+        "Too dry: mucus becomes **viscous and the cilia stop**, failing the mucociliary elevator.",
+        "This leads to **tube occlusion, cell damage and infection**.",
+        "Too wet: **condensation and excess mucus**, so over-humidification may be as harmful as under-humidification.",
+        "Both the level and the **duration** matter: the optimal range narrows the longer a patient is intubated."
+      ]}
+    ],
+    "followup": "How does a circle system with soda lime provide some passive humidification, and what limits it?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man is on day 6 of ventilation in ICU for pneumonia. He has a heat and moisture exchanger (HME) in the circuit. He has copious, tenacious, blood-stained sputum, and the nurses report that 5 HMEs have blocked in the past 24 h. His core temperature is 36.9°C.",
+    "questions": [
+      "How does an HME work, and what are its limitations?",
+      "Would you change his humidification? What criteria guide the choice of device?",
+      "Describe a heated humidifier and how it limits rainout.",
+      "What are the hazards of each type of device?"
+    ],
+    "answer": [
+      {"h": "1. The HME", "points": [
+        "An HME is foam or paper coated with a **hygroscopic salt**: heat and water from expired gas are stored and returned on the next breath.",
+        "Its output **depends on core temperature**, because it can only return what the patient breathes out.",
+        "A pleated hydrophobic filter also retains some moisture.",
+        "ISO 8185 requires **≥33 g/m³ for intubated patients**, and few HMEs reach this."
+      ]},
+      {"h": "2. Choosing", "points": [
+        "The HME is the usual default: **cheap, simple and keeps the circuit dry**.",
+        "A heated humidifier is preferred for **bloody, copious or tenacious sputum**, which he has.",
+        "Switch to a heated humidifier if **more than 4 HMEs block in 24 h** (he has had 5) or if core temperature is **below 32°C**.",
+        "A **sputum score** can guide the choice of device.",
+        "So I would change him to a heated humidifier."
+      ]},
+      {"h": "3. Heated humidifier", "points": [
+        "Gas passes over a **heated chamber with a wick**.",
+        "Temperature **sensors at the chamber and the patient port** control the output.",
+        "A **heated wire** in the inspiratory limb limits rainout (condensation in the tubing).",
+        "If the gas is warmer at the patient end than in the chamber, it arrives **drier** (lower relative humidity)."
+      ]},
+      {"h": "4. Hazards", "points": [
+        "Heated humidifier: **scalds and melted tubing**.",
+        "HME: added **dead space raises PaCO₂**, so compensate for it in small patients.",
+        "HME: added **resistance** can make weaning harder, and a wet or blocked HME causes a **sharp rise in resistance**.",
+        "Nebulisers (gas-driven or ultrasonic, ~1 µm droplets) easily **over-humidify, causing hypoxia**, and droplets carry microbes, so sterile water is needed."
+      ]}
+    ],
+    "followup": "He needs a nebulised bronchodilator while an HME is in the circuit. What should you do, and why?"
+  }
+]

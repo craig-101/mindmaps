@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are supervising a trainee performing an ultrasound-guided popliteal sciatic block for ankle surgery in a 50-year-old man. The trainee insists on an in-plane approach because 'it is always safer', and is trying to place the needle tip right against the nerve.",
+    "questions": [
+      "Is the in-plane approach always safer than out-of-plane?",
+      "What are the advantages and drawbacks of an out-of-plane approach?",
+      "Should the nerve itself be the target?",
+      "How would you confirm needle tip position?"
+    ],
+    "answer": [
+      {"h": "1. In-plane is not proven safer", "points": [
+        "The **safety advantage of in-plane is not supported by evidence**; it is accepted rather than best practice.",
+        "An in-plane trajectory **may cross large nerves**: the dorsal scapular, long thoracic, nerve to vastus medialis and **common peroneal** are at risk.",
+        "In **deep blocks it is hard to see the needle tip and epineurium together**, eroding the theoretical benefit."
+      ]},
+      {"h": "2. Out-of-plane", "points": [
+        "**Interscalene, subsartorial and popliteal sciatic blocks are all feasible out-of-plane**.",
+        "A **perpendicular path may be safer** because it avoids crossing other nerves.",
+        "You can feel a **haptic 'click' through the fascia or paraneurium**.",
+        "The drawback is that **tip visualisation is harder**, so use hydrolocation."
+      ]},
+      {"h": "3. Aim for the space", "points": [
+        "**Operators misjudge tip position on ultrasound**, and a close approach risks **subepineural injection**.",
+        "**Nerve injury has not fallen since ultrasound was adopted**, despite better visualisation.",
+        "**Target the tissue space near the nerve**, not the nerve: ask how far away you can be, not how close.",
+        "**Needle-to-nerve contact is rarely necessary**; opening pressure monitoring may help."
+      ]},
+      {"h": "4. Hydrolocation", "points": [
+        "Inject small volumes of fluid, which act as an **acoustic window**, to reveal the tip.",
+        "This compensates for the poorer tip visibility of an out-of-plane approach."
+      ]}
+    ],
+    "followup": "Would you choose a higher or lower local anaesthetic concentration for this block, and what trade-off does that involve?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman is having a femoral nerve block for analgesia after a knee procedure. After a single injection above and lateral to the nerve, the trainee notices the local anaesthetic has not spread all round it and wants to reposition several times to create a 'doughnut'. They also ask whether to use a low-volume, high-concentration solution.",
+    "questions": [
+      "Is circumferential 'doughnut' spread necessary?",
+      "What would you do instead of repositioning?",
+      "How does local anaesthetic concentration affect the block?",
+      "How do you decide what volume to use?"
+    ],
+    "answer": [
+      {"h": "1. The doughnut", "points": [
+        "Circumferential spread gives **faster onset**, but an **efficacy benefit was shown in only one study**.",
+        "It **needs multiple manoeuvres near the nerve**, each bringing the needle back towards it.",
+        "For the **femoral nerve, injecting above and lateral only** is sufficient."
+      ]},
+      {"h": "2. Keep it simple", "points": [
+        "A **single injection is usually sufficient**, especially for analgesic blocks.",
+        "**Scan 1 cm distally**: the branches are often already covered.",
+        "**Scan proximally and distally** to judge spread, and **move the needle only if spread is inadequate**."
+      ]},
+      {"h": "3. Concentration", "points": [
+        "**Higher concentration gives faster, longer and more effective blocks**.",
+        "But it causes **more motor block and more complications**.",
+        "**Intraneural local anaesthetic may be toxic**, so concentration may matter **more than volume or pressure**."
+      ]},
+      {"h": "4. Volume", "points": [
+        "**Ultra-low volumes** need the needle closer to the nerve and give a **shorter block**, so avoid them.",
+        "**Stop once the space around the nerve is full** and use no more than necessary.",
+        "Balance volume and concentration against complications."
+      ]}
+    ],
+    "followup": "Does a low-volume interscalene block reliably spare the phrenic nerve?"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman attends pre-assessment. She describes headaches several times a month preceded by zigzag lines that spread across her vision over 20 minutes, then a pulsating one-sided headache with photophobia lasting a day. She smokes and takes the combined oral contraceptive pill.",
+    "questions": [
+      "What is the diagnosis and how is migraine classified?",
+      "Describe the four phases of a migraine attack.",
+      "How do you distinguish aura from a TIA?",
+      "What complications of migraine are relevant to her?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and classification", "points": [
+        "This is **migraine with aura**, classified by **ICHD-3 (2018)**.",
+        "Migraine is **episodic (<15 days/month) or chronic (>15 days/month)**, with or without aura; chronic migraine is a separate entity and medication overuse no longer excludes it.",
+        "Aura can include motor and brainstem symptoms; **brainstem aura replaces 'basilar migraine'**, and hemiplegic migraine includes FHM1–3 and sporadic forms.",
+        "It affects about 15% of people, is **3 times commoner in women**, and is the second leading cause of disability worldwide (first in young women)."
+      ]},
+      {"h": "2. Four phases", "points": [
+        "**Prodrome** 24–48 h before: fatigue, neck stiffness, mood change, yawning, food cravings.",
+        "**Aura** (about a third): fully reversible, **visual in 90%**, spreads gradually and resolves within 60 minutes.",
+        "**Headache** 4–72 h: unilateral, pulsating, worse with activity; photophobia 90%, phonophobia 80%.",
+        "**Postdrome 'hangover'** in 81%: neck stiffness, tiredness, cognitive change."
+      ]},
+      {"h": "3. Aura vs TIA", "points": [
+        "**Aura spreads gradually over minutes**, whereas **TIA is sudden**.",
+        "Aura is fully reversible and resolves within 60 minutes."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Aura increases ischaemic stroke risk**, especially with **smoking plus the combined OCP** – both apply to her.",
+        "**Status migrainosus** lasts >72 h and may need admission.",
+        "**Migralepsy**: seizures with migraine aura.",
+        "There is a 2–4 times risk of depression, plus anxiety, fatigue and cognitive problems."
+      ]}
+    ],
+    "followup": "Are cravings for chocolate before an attack a trigger? What are the common triggers?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Migraine used to be thought of as a vascular headache. Explain the current understanding of its pathophysiology, and how this has led to new treatments.'",
+    "questions": [
+      "What starts an attack, and what causes the aura?",
+      "Describe the trigeminovascular system.",
+      "What is the role of CGRP, and which drugs target it?",
+      "How do hormones influence migraine?",
+      "When would you image a patient with headache?"
+    ],
+    "answer": [
+      {"h": "1. Hypothalamus and aura", "points": [
+        "Functional imaging shows **hypothalamic activation during the prodrome**.",
+        "**Cortical spreading depression**, a wave moving from the occipital cortex at **2–6 mm/min**, causes the aura.",
+        "It **may activate the trigeminovascular system**."
+      ]},
+      {"h": "2. Trigeminovascular system", "points": [
+        "The **trigeminal ganglion and C1–C3 converge on the trigeminal nucleus caudalis**, explaining neck involvement.",
+        "The **ophthalmic division** produces periorbital pain.",
+        "Neuropeptides released include **CGRP**, substance P, neurokinin A and PACAP.",
+        "Projections to the thalamus and periaqueductal grey, and **parasympathetic links, produce autonomic features**."
+      ]},
+      {"h": "3. CGRP", "points": [
+        "**CGRP rises during attacks**, and **CGRP infusion triggers migraine**.",
+        "Monoclonal antibodies: **erenumab** targets the receptor; fremanezumab, eptinezumab and galcanezumab target the ligand.",
+        "**Gepants**: rimegepant, ubrogepant, atogepant.",
+        "Future targets include PACAP, VIP, amylin, nitric oxide, PDE-3/5 and ion channels."
+      ]},
+      {"h": "4. Hormones", "points": [
+        "The **fall in oestrogen at menstruation** triggers menstrual migraine.",
+        "**Prolactin promotes CGRP release**, while **oxytocin is protective**, which may explain improvement in pregnancy.",
+        "Men with migraine may have low testosterone."
+      ]},
+      {"h": "5. Diagnosis and imaging", "points": [
+        "Diagnosis is **clinical**: a thorough history and a normal neurological examination.",
+        "**Image only with red flags**: the tumour risk with isolated headache is 0.09%.",
+        "Red flags: **systemic features, focal deficit or papilloedema, age >50, thunderclap onset, Valsalva-positive** headache."
+      ]}
+    ],
+    "followup": "Why might a triptan be taken during the prodrome rather than waiting for the headache?"
+  }
+]

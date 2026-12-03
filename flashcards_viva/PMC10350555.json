@@ -1,0 +1,131 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old boy is listed for an inguinal hernia repair under general anaesthesia. His mother has read online that anaesthesia can damage the developing brain and asks whether the operation should be delayed until he is older.",
+    "questions": [
+      "Why is it plausible that anaesthetics could harm the developing brain?",
+      "What is the animal evidence?",
+      "What do human studies show?",
+      "How would you counsel his mother?"
+    ],
+    "answer": [
+      {
+        "h": "1. Plausibility",
+        "points": [
+          "Anaesthetics act **promiscuously on GABA, NMDA and other channels**.",
+          "They are given at **high concentrations**.",
+          "Their targets are **central to neurodevelopment and plasticity**."
+        ]
+      },
+      {
+        "h": "2. Animal evidence",
+        "points": [
+          "In **1999 ketamine caused neuroapoptosis in rat pups**; nearly all GABA-ergic and NMDA agents are implicated.",
+          "Harm is worse with exposure in **postnatal days 1–7**, and with **prolonged or multiple exposures and combinations**.",
+          "Lasting **learning and memory deficits** have been seen in species from worms to primates."
+        ]
+      },
+      {
+        "h": "3. Human studies",
+        "points": [
+          "The **2016 FDA warning** covered pregnancy and children under 3.",
+          "**PANDA** (sibling study): no IQ difference.",
+          "**GAS RCT**: GA vs awake-regional showed **no IQ difference at 5 yrs**; secondary outcomes differed but in no consistent domain.",
+          "**MASK**: **multiple exposures** were linked to fine motor, processing speed and ADHD differences.",
+          "Open questions: the human vulnerable window, mechanism, and the absence of a defined human phenotype."
+        ]
+      },
+      {
+        "h": "4. Counselling",
+        "points": [
+          "**A single short GA doesn't affect IQ**: the strong animal evidence has **not been convincingly replicated in humans**.",
+          "**Don't delay needed surgery**; pain and poor anaesthesia also harm.",
+          "Minimise exposure where practical and **avoid repeat anaesthetics**."
+        ]
+      }
+    ],
+    "followup": "Which anaesthetic adjuncts might protect against developmental neurotoxicity?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man with limited formal education is having a 4-hour revision hip arthroplasty. His daughter asks whether the anaesthetic will affect his memory.",
+    "questions": [
+      "What persistent neurological effects occur in older patients?",
+      "What are the risk factors and proposed mechanisms?",
+      "What anaesthetic strategies may help?",
+      "Is there clinical evidence that any anaesthetic is neuroprotective?"
+    ],
+    "answer": [
+      {
+        "h": "1. Effects",
+        "points": [
+          "**Delirium affects up to 65%** of over-65s after non-cardiac surgery.",
+          "**10% have persistent cognitive decline**.",
+          "Disturbances are linked to **long anaesthesia and complications**, which are modifiable risks."
+        ]
+      },
+      {
+        "h": "2. Risks and mechanisms",
+        "points": [
+          "Risk factors: **age, low education, long anaesthesia and complications**; he has the first three.",
+          "Proposed mechanisms: **neuroinflammation** and **cholinergic atrophy**.",
+          "**Minimising exposure** and using depth-of-anaesthesia monitoring target the modifiable factors."
+        ]
+      },
+      {
+        "h": "3. Strategies",
+        "points": [
+          "**Depth-guided anaesthesia** using depth-of-anaesthesia monitoring.",
+          "**Dexmedetomidine** (α2 agonist): anti-inflammatory and anti-apoptotic, with **less delirium after joint replacement**, though benefit may be lost at high doses.",
+          "Dexmedetomidine causes **little neuroapoptosis at clinical doses**."
+        ]
+      },
+      {
+        "h": "4. Neuroprotection",
+        "points": [
+          "In the laboratory, protection is **short-lived (1–2 weeks)**: volatile preconditioning (KATP channels, NO synthase, less excitotoxicity), barbiturates and propofol lowering CMRO₂, and ketamine after ischaemia.",
+          "Clinically, **no robust direct neuroprotection is proven**: TIVA vs volatile is inconsistent, and GA vs sedation for stroke thrombectomy is broadly similar.",
+          "A reasonable approach is **propofol or volatile <1 MAC plus remifentanil**.",
+          "**Xenon and dexmedetomidine look promising**."
+        ]
+      }
+    ],
+    "followup": "Ketamine has a rapid antidepressant effect. Describe its time course, mechanism and risks."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Xenon has been studied as a neuroprotective anaesthetic agent. Tell me about it.'",
+    "questions": [
+      "What is xenon's mechanism of action and what are its properties?",
+      "What is the clinical trial evidence for neuroprotection?",
+      "What are the practical limitations?"
+    ],
+    "answer": [
+      {
+        "h": "1. Pharmacology",
+        "points": [
+          "Xenon is an **NMDA antagonist at the glycine site**.",
+          "Its **MAC is >60%**.",
+          "It is **cardiostable, analgesic and not metabolised**."
+        ]
+      },
+      {
+        "h": "2. Evidence",
+        "points": [
+          "An **out-of-hospital cardiac arrest RCT** showed **less white matter injury on MRI**.",
+          "**TOBY-Xe** (30% for 24 h) showed **no benefit in neonatal HIE**.",
+          "**CoolXenon** is testing 50%."
+        ]
+      },
+      {
+        "h": "3. Limitations",
+        "points": [
+          "Xenon is **costly** and **needs closed circuits**.",
+          "Its **MAC is >60%**, so high inspired concentrations are needed.",
+          "Trial results are mixed, and **no robust direct neuroprotection** has been proven clinically for any agent."
+        ]
+      }
+    ],
+    "followup": "How does dexmedetomidine differ from GABA-ergic agents in its effect on the developing brain?"
+  }
+]

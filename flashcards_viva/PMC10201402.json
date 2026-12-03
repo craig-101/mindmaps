@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man with septic shock needs a central venous catheter on ICU. He has a left-sided pacemaker, an INR of 2.1 and a BMI of 34. Your CT2 trainee, who has placed about 20 lines, asks to do it.",
+    "questions": [
+      "Which site would you choose and why?",
+      "What factors make this a difficult or higher-risk insertion?",
+      "How would you use ultrasound and other methods to confirm correct placement?",
+      "Where should the catheter tip lie?"
+    ],
+    "answer": [
+      {"h": "1. Site", "points": [
+        "**IJV**: easy to scan and **compressible**, but carries carotid and airway risk.",
+        "**Subclavian**: fewer infections but **more pneumothorax and not compressible**, undesirable with coagulopathy.",
+        "**Femoral**: easy landmarks but risk of retroperitoneal bleed and infection; PICCs suit long-term use but have more thrombosis.",
+        "The bundle favours the **right IJV with the smallest catheter**; it avoids the left-sided pacing wires and the **sharp turn of the left IJV at the brachiocephalic vein**, and is compressible."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "**Inexperience (<50–100 lines)**: with about 20 lines the trainee needs close supervision.",
+        "**Coagulopathy**: use an **experienced operator and a compressible site**.",
+        "**Pacing wires**, ports and existing lines, stenosis or thrombosis: image first with duplex, CT or MRI if needed.",
+        "**More than 3 attempts gives a 6-fold rise in complications**, so limit to **≤2 attempts per operator**; large catheters and emergencies also raise risk."
+      ]},
+      {"h": "3. Confirmation", "points": [
+        "**Dynamic (real-time) ultrasound beats static**; at the IJV it increases success and reduces arterial puncture.",
+        "**Manometry**: a falling blood column confirms venous placement.",
+        "Ultrasound shows **lung sliding to exclude pneumothorax** and finds **80% of malpositions** at the bedside.",
+        "CXR: the tip should lie **near the carina / upper border of the right atrium**; fluoroscopy and TOE are used for large cannulae."
+      ]},
+      {"h": "4. Tip position", "points": [
+        "**Lower third of the SVC, parallel to the wall**.",
+        "**Outside the pericardial reflection**.",
+        "**Too deep risks perforation and tamponade**.",
+        "For femoral lines, beyond the iliac confluence."
+      ]}
+    ],
+    "followup": "What features of the practical bundle help prevent a retained guidewire, and when do these events typically happen?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Shortly after a right IJV line is inserted in a 70-year-old woman, the transducer shows a pulsatile waveform and the blood is bright red. An hour later on another patient, a 9 Fr introducer is placed and she becomes hypotensive with a bloody pleural effusion.",
+    "questions": [
+      "How would you manage a large catheter inadvertently placed in an artery?",
+      "What should make you suspect vessel injury after line insertion?",
+      "How would you manage suspected venous air embolism?",
+      "What should happen after a failed attempt, and how can training reduce complications?"
+    ],
+    "answer": [
+      {"h": "1. Arterial placement", "points": [
+        "Mechanical complications occur in **7.7%, major in 0.4%**.",
+        "**Leave the catheter in and call vascular surgery**: don't remove a large line from an artery.",
+        "For any **extravascular placement**, leave it in, obtain a **CT** and involve the surgeons."
+      ]},
+      {"h": "2. Suspecting vessel injury", "points": [
+        "**Unexplained hypotension or a bloody effusion** after a line should raise suspicion of vessel injury.",
+        "Other serious complications include **pneumothorax, haemothorax and tamponade**.",
+        "Chylothorax can occur with left-sided lines; a retained guidewire is another mechanical complication."
+      ]},
+      {"h": "3. Air embolism", "points": [
+        "Position **left lateral**, give **100% oxygen** and **aspirate** from the catheter.",
+        "**Trendelenburg positioning widens the IJV and reduces air embolism risk** during insertion."
+      ]},
+      {"h": "4. Failed attempts and training", "points": [
+        "**Escalate to a more experienced operator**, consider a two-operator approach, optimise position and mechanics, change site or add confirmation, and involve IR or surgery.",
+        "**Simulation improves skill and reduces pneumothorax**.",
+        "Use **competency-based assessment, not numbers**.",
+        "An **FMEA-based curriculum reduced retained wires 4-fold**; landmark techniques should still be taught for emergencies."
+      ]}
+    ],
+    "followup": "What catheter sizes are used for multilumen lines, introducers and dialysis, and why does this matter for complications?"
+  }
+]

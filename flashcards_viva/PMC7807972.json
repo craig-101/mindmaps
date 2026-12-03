@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are asked to anaesthetise a child for an MRI scan in a 3 tesla scanner. Let's talk about the physics of MRI and magnetism, and the hazards involved.'",
+    "questions": [
+      "Briefly explain how an MRI image is generated.",
+      "What hazards does the MRI environment pose to patients, staff and equipment?",
+      "What other uses of magnetism are relevant to anaesthesia?",
+      "How does a paramagnetic oxygen analyser exploit magnetism?"
+    ],
+    "answer": [
+      {"h": "1. MRI physics", "points": [
+        "A strong static field (**B0, 1–3 tesla**) aligns protons, which **precess at 42.6 MHz per tesla**.",
+        "So in a 3 T scanner protons precess at about **127.8 MHz**.",
+        "A **radiofrequency pulse** at that frequency produces **resonance**.",
+        "As protons return, **T1 and T2 relaxation** generate the signal used to build the image."
+      ]},
+      {"h": "2. Hazards", "points": [
+        "Ferromagnetic objects become **projectiles** in the field.",
+        "**Implants may malfunction or heat**.",
+        "**Induced currents** can cause **burns**.",
+        "**Noise** and the risk of a **quench** are further hazards; the fields endanger **patients, staff and equipment**."
+      ]},
+      {"h": "3. Other uses of magnetism", "points": [
+        "**Motors and generators** depend on magnetism.",
+        "**Transformers isolate circuits**, which is important for electrical safety.",
+        "A **mass spectrometer** separates gases by mass, but **CO₂ and N₂O both have a mass of 44 Da**, so they cannot be distinguished by mass alone."
+      ]},
+      {"h": "4. Paramagnetism", "points": [
+        "**Oxygen and nitric oxide** are **paramagnetic**: they are attracted into a magnetic field because of an **unpaired outer electron**.",
+        "**Most gases are diamagnetic**, which is why the effect can be used to measure oxygen.",
+        "This is the basis of **paramagnetic O₂ analysers**."
+      ]}
+    ],
+    "followup": "How would you prepare a patient with an implanted device for MRI, and what would concern you?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man is listed for CO₂ laser excision of a laryngeal papilloma. He is otherwise fit. The ENT surgeon asks you to set up for laser airway surgery.",
+    "questions": [
+      "What are the properties of laser light, and which lasers are used surgically?",
+      "What is the fire triad and how does it apply here?",
+      "What precautions will you take to protect the patient and staff?",
+      "What would you do differently if a different laser were used?"
+    ],
+    "answer": [
+      {"h": "1. Laser physics", "points": [
+        "Laser light is **coherent, monochromatic and collimated**.",
+        "Common surgical lasers are **CO₂, Nd:YAG, KTP and argon**; they can **cut, coagulate and vaporise** tissue.",
+        "Surgical lasers are **Class 4**, with real risks to patients and staff."
+      ]},
+      {"h": "2. Fire triad", "points": [
+        "The fire triad is **fuel, oxidiser and ignition**.",
+        "The laser is the ignition source and the tracheal tube and swabs are fuel.",
+        "Oxygen is the oxidiser, so a **low FiO₂** reduces the risk of **airway fire**."
+      ]},
+      {"h": "3. Precautions", "points": [
+        "Use a **laser-safe tracheal tube**.",
+        "Fill the cuff with **saline** and protect tissues with **wet swabs**.",
+        "Keep **FiO₂ low**.",
+        "Everyone, including the patient, needs **eye protection appropriate for the laser wavelength**."
+      ]},
+      {"h": "4. Different lasers", "points": [
+        "Eye protection must be **matched to the specific wavelength**, so goggles for the CO₂ laser are not interchangeable with those for Nd:YAG or KTP.",
+        "The other precautions against airway fire apply to all surgical lasers."
+      ]}
+    ],
+    "followup": "Describe your immediate actions if an airway fire occurs."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A patient on the ward has an SpO₂ of 99% but is confused, and was found in a house with a faulty boiler. Let's talk about light spectroscopy and pulse oximetry.'",
+    "questions": [
+      "What is the Beer–Lambert law and where is spectroscopy used in anaesthesia?",
+      "How does a pulse oximeter work?",
+      "What are the sources of error in pulse oximetry?",
+      "Why might this patient's SpO₂ be misleading, and how would you confirm it?"
+    ],
+    "answer": [
+      {"h": "1. Spectroscopy", "points": [
+        "The **Beer–Lambert law** relates absorbance of light to the substance it passes through, and absorbance varies by **wavelength**.",
+        "Spectroscopy underpins **infrared gas analysis**, **pulse oximetry** and **near-infrared cerebral oximetry**."
+      ]},
+      {"h": "2. Pulse oximetry", "points": [
+        "Light at **660 and 940 nm** is passed through tissue.",
+        "The **ratio of pulsatile absorbance** at the two wavelengths is used.",
+        "The **isobestic point is about 805 nm**.",
+        "Devices are **calibrated on volunteers**."
+      ]},
+      {"h": "3. Errors", "points": [
+        "**Carboxyhaemoglobin reads as oxyhaemoglobin**, giving a falsely high SpO₂.",
+        "**Methaemoglobin drives SpO₂ towards about 85%**.",
+        "**Dyes such as methylene blue** interfere with readings.",
+        "**Poor perfusion and motion** cause artefact."
+      ]},
+      {"h": "4. This patient", "points": [
+        "**Suspect CO poisoning** when the SpO₂ looks falsely normal in a patient who seems unwell.",
+        "**Check against the clinical picture** rather than trusting the monitor.",
+        "Use **co-oximetry** if in doubt."
+      ]}
+    ],
+    "followup": "How does the bispectral index monitor process the EEG, and what are its limitations?"
+  }
+]

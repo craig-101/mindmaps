@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old man is listed for elective knee arthroscopy. At preassessment he mentions that his uncle 'nearly died from a reaction to an anaesthetic' but he has had two uneventful general anaesthetics himself. He has no muscle symptoms.",
+    "questions": [
+      "How significant is this history, and how will you investigate it?",
+      "How should he be managed if MH susceptibility cannot be excluded before surgery?",
+      "How will you prepare the anaesthetic workstation?",
+      "What are your preoperative and recovery arrangements?"
+    ],
+    "answer": [
+      {"h": "1. Significance", "points": [
+        "MH mortality is still **4–10%**, and **previous uneventful anaesthetics do not exclude MH**.",
+        "Check notes, alert cards and the **MH unit database** (the UK unit in **Leeds** since 1970); obtain records of the uncle's episode (timing, features, treatment, ICU).",
+        "A **family tree** is needed: relatives remain at risk **unless the line is broken by a negative test**.",
+        "**Refer to a diagnostic MH unit**; testing is by **genetics or IVCT muscle biopsy**."
+      ]},
+      {"h": "2. Principles", "points": [
+        "**Treat as susceptible until proven otherwise**.",
+        "**No suxamethonium or potent volatile agents**: use regional/local anaesthesia or **TIVA**.",
+        "**Warn of the higher risk of awareness with TIVA**, and get an experienced TIVA anaesthetist to help if needed.",
+        "Have an **airway rescue plan that does not rely on sux or gas**."
+      ]},
+      {"h": "3. Workstation", "points": [
+        "Target **<5 ppm volatile**: remove vaporisers and fit a **new circuit and soda lime**.",
+        "Flushing takes **5–104 min depending on the machine**, so keep each machine's flush time in its logbook.",
+        "**Activated charcoal filters** reach <5 ppm within about **3 min**: fit to **both inspiratory and expiratory limbs**, use **FGF 3 l/min (never <1)**, and **change after 12 h**.",
+        "Prepare the machine **even if a regional technique is planned**."
+      ]},
+      {"h": "4. Pre-op and recovery", "points": [
+        "Standard assessment: **no routine CK** and **no prophylactic dantrolene**.",
+        "**Avoid serotonergic drug combinations**, which can mimic MH.",
+        "He can **recover in a normal PACU** (<1 ppm volatile)."
+      ]}
+    ],
+    "followup": "Which other conditions are associated with MH susceptibility, and which commonly confused ones are not?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman at 39 weeks' gestation is known to be MH susceptible following a positive IVCT. She is in early labour and the midwife asks for your plan. Her partner asks whether the baby could be affected and what would happen if the father were the susceptible one.",
+    "questions": [
+      "What is your analgesic and anaesthetic plan for her labour?",
+      "How would you conduct a general anaesthetic for an emergency caesarean section?",
+      "How would management differ if the father were susceptible and the mother not?",
+      "What is the genetic basis of MH susceptibility, and why can genetic testing be difficult?"
+    ],
+    "answer": [
+      {"h": "1. Labour plan", "points": [
+        "Site an **early epidural** so that it can be extended for operative delivery and GA can be avoided.",
+        "Prepare a **trigger-free workstation** in advance.",
+        "**Nitrous oxide is safe**."
+      ]},
+      {"h": "2. GA for caesarean", "points": [
+        "Use **TIVA** with a **rocuronium RSI** rather than suxamethonium.",
+        "Have **sugammadex 16 mg/kg ready** for a failed intubation.",
+        "**No volatile agents**; have an airway rescue plan without sux or gas.",
+        "The **mother's safety comes first**."
+      ]},
+      {"h": "3. Susceptible father", "points": [
+        "The fetus may be susceptible, so keep anaesthesia **trigger-free until the cord is clamped**.",
+        "After that, the mother can be managed normally.",
+        "The mother's safety still comes first."
+      ]},
+      {"h": "4. Genetics", "points": [
+        "**RYR1 variants cause about 75% of MH**, but only **gain-of-function** variants matter.",
+        "Only about **50 variants are proven pathogenic**, while **6% of healthy people carry a rare RYR1 variant**.",
+        "A **variant of unknown significance should be referred** to an MH unit; IVCT muscle biopsy is the alternative test.",
+        "Associated myopathies include **core myopathies, King–Denborough syndrome, nemaline myopathy** and **STAC3** (African and Middle Eastern populations)."
+      ]}
+    ],
+    "followup": "An MH-susceptible patient needs ECT. How would you avoid suxamethonium?"
+  }
+]

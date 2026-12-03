@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You audited perioperative hypothermia two years ago, but nothing changed. You now want to lead a quality improvement project to reduce hypothermia in your theatre suite. The examiner asks how you would make it succeed.",
+    "questions": [
+      "Why do QI projects commonly fail?",
+      "Which features of a change predict its adoption?",
+      "What is Deming's system of profound knowledge?",
+      "How would you identify and prioritise the causes of hypothermia?"
+    ],
+    "answer": [
+      {"h": "1. Why projects fail", "points": [
+        "**Ignoring local context**.",
+        "Neglecting **culture and emotion** – medicine is a **sociotechnical** system, not purely technical.",
+        "Confusing **change with transition**: change is the event, transition the psychological adjustment people must make."
+      ]},
+      {"h": "2. Predictors of success", "points": [
+        "**Relative advantage** over current practice.",
+        "**Simplicity and compatibility** with existing work.",
+        "**Trialability** – it can be tested on a small scale.",
+        "**Observability** – results can be seen."
+      ]},
+      {"h": "3. Deming", "points": [
+        "**Theory of knowledge**.",
+        "**Understanding variation**.",
+        "**Appreciating the system**.",
+        "**Psychology** – reinforcing the human dimension of change."
+      ]},
+      {"h": "4. Pareto analysis", "points": [
+        "Uses the **80/20 rule**: most of the problem comes from a few causes.",
+        "Rank causes by frequency with a **cumulative % line**, and **fix the biggest first**.",
+        "In the hypothermia example, the old audit had not been acted on; **lack of warmers and a cold waiting area caused 84%** of cases, so these were addressed first.",
+        "Pareto charts also help **justify priorities** to colleagues."
+      ]}
+    ],
+    "followup": "How does FMEA differ from Pareto analysis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "Your hypothermia project is meeting resistance from some theatre staff, and the examiner asks how you would manage the people involved and make sure the improvement lasts and spreads.",
+    "questions": [
+      "Describe a model of change you might use.",
+      "How would you understand and manage resistance?",
+      "Who should be involved and when?",
+      "How would you ensure sustainability and spread?"
+    ],
+    "answer": [
+      {"h": "1. Change models", "points": [
+        "**Lewin**: unfreeze, change, refreeze.",
+        "**Bridges**: endings, neutral zone, new start – focusing on transition.",
+        "**Kotter**: 8 stages.",
+        "All start by **making the case for change** – explain why the old way must end."
+      ]},
+      {"h": "2. Resistance", "points": [
+        "Resistance is **expected, not a sign of failure**.",
+        "It may present as **fear, anger, denial or blame**, mirroring the **Kübler-Ross grief model**.",
+        "**Name emotions openly** and **acknowledge the loss** staff feel."
+      ]},
+      {"h": "3. People", "points": [
+        "Include **frontline staff from the start**.",
+        "**Engage key people early**.",
+        "Find **champions**.",
+        "**Don't expect unanimous support** – not everyone will agree."
+      ]},
+      {"h": "4. Sustainability and spread", "points": [
+        "**Feed back data often**, with visible run charts, and **celebrate small wins** to keep momentum.",
+        "Build the change into **routine systems** – standardise and hard-wire it – with **ongoing measurement** and **ownership by the team**.",
+        "**Plan for sustainability before the project ends.**",
+        "Spread by testing in new settings, **adapting to local context**, sharing learning and using networks and collaboratives."
+      ]}
+    ],
+    "followup": "How does Bridges' model of transition differ from Lewin's model of change?"
+  }
+]

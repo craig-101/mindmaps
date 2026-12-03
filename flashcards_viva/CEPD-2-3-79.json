@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old, 80 kg man is in recovery after an open hemicolectomy. He is in pain and you plan to start morphine PCA. The surgical team ask if a background infusion would help him sleep tonight.",
+    "questions": [
+      "What is the rationale for PCA?",
+      "What settings will you prescribe and why?",
+      "What equipment features make PCA safe?",
+      "How do you respond to the request for a background infusion?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "There is a **10-fold variation in opioid requirement** between patients, which IM regimens and fixed infusions cannot accommodate.",
+        "PCA lets the **patient titrate dose to need**, keeping plasma levels **above the MEAC but below the MTC**.",
+        "Because the dose–response curve is **steep and sigmoid**, small repeated boluses cross the analgesic threshold.",
+        "**Load to comfort before starting**, as PCA maintains rather than establishes analgesia."
+      ]},
+      {"h": "2. Settings", "points": [
+        "**Morphine 1–2 mg** bolus (fentanyl 10–20 µg as an alternative).",
+        "**Lockout 5–10 min**, allowing each bolus to take effect before the next.",
+        "For example, **1 mg every 5 min allows a maximum of 12 mg/h**.",
+        "Bolus volume **≥0.5 ml** so that occlusion alarms trigger.",
+        "No opioid is better than another; use **one standard regimen per hospital** to reduce error."
+      ]},
+      {"h": "3. Equipment", "points": [
+        "**Lockable, portable and with battery back-up.**",
+        "Records doses delivered and **failed demands**, which helps troubleshoot poor analgesia.",
+        "**Anti-siphon and anti-reflux valves**, and keep the pump **not above heart level** to avoid siphoning."
+      ]},
+      {"h": "4. Background infusion", "points": [
+        "**Avoid routine background infusion**: it increases respiratory depression.",
+        "Respiratory depression with PCA under an APS is **0.1–0.8%**, compared with **1.1–3.9% with a background infusion** (IM 0.2–0.9%, IV infusion 1.7%).",
+        "Other risk factors include **bolus >1 mg**, elderly age, OSA, respiratory disease, proxy pressing, sedatives, operator error and equipment failure."
+      ]}
+    ],
+    "followup": "Why is a minimum bolus volume of 0.5 ml recommended?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On the ward round the next morning, a 68-year-old woman on morphine PCA after hip replacement complains of poor pain control and nausea. The pump history shows few demands. Her daughter says she pressed the button for her overnight while she was asleep.",
+    "questions": [
+      "Why might her analgesia be poor, and what will you do?",
+      "What are the dangers of what her daughter did?",
+      "How will you manage her nausea and other side-effects?",
+      "What is the role of the acute pain service, and what outcome benefits does PCA offer?"
+    ],
+    "answer": [
+      {"h": "1. Poor analgesia", "points": [
+        "Poor analgesia is **usually due to incorrect use of the device**, as suggested by few demands.",
+        "**Re-educate before raising the bolus.**",
+        "**About a third of patients fear overdose**, so explain the lockout safety mechanism.",
+        "**Written preoperative information** helps prevent this."
+      ]},
+      {"h": "2. Proxy pressing", "points": [
+        "**Only the patient should press the button**: the safety of PCA relies on a sedated patient stopping demanding.",
+        "**Proxy pressing is a risk factor for respiratory depression**, and she is also elderly.",
+        "**Sedation precedes respiratory depression**, so monitor sedation, RR and pain; **naloxone should be prescribed with every PCA**."
+      ]},
+      {"h": "3. Side-effects", "points": [
+        "**PONV is common and often stops PCA use.**",
+        "There is **no benefit from adding an antiemetic to the syringe**.",
+        "Add **NSAIDs or ketamine to spare opioid**, and give laxatives for constipation.",
+        "Choice of opioid does not affect side-effects."
+      ]},
+      {"h": "4. APS and outcomes", "points": [
+        "An APS provides **staff and patient education, a single standard regimen, observations (RR, sedation, pain)** and written plans for common problems.",
+        "PCA is **as good as or better than IM** analgesia and easier on busy wards.",
+        "However, **opioid use is not reduced**, and there is **no proven faster recovery or shorter stay**."
+      ]}
+    ],
+    "followup": "Which patient groups need caution or may be unsuitable for PCA?"
+  }
+]

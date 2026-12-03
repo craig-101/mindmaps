@@ -1,0 +1,108 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you the label of a patient monitor marked with a Class I symbol and a Type CF symbol, and asks you to explain how electricity can harm patients in theatre and how equipment is designed to protect them.",
+    "questions": [
+      "How can electricity cause harm in the operating theatre?",
+      "What factors determine how much harm an electric current causes?",
+      "Explain the equipment classes.",
+      "What do the B, BF and CF type designations mean?"
+    ],
+    "answer": [
+      {"h": "1. Three hazards", "points": [
+        "Electricity harms by **electrocution, burns or ignition** (fire or explosion).",
+        "UK mains is **240 V AC at 50 Hz** with live and neutral wires; the **neutral is earthed at the substation**.",
+        "So a **person in contact with earth who touches the live wire completes the circuit** and current flows through them.",
+        "Ignition risk is reduced by **spark-proof switches and sockets**."
+      ]},
+      {"h": "2. Determinants of harm", "points": [
+        "**Ohm's law (I = V/R)** governs current; for AC, impedance replaces resistance.",
+        "Hand-to-hand, **1 mA causes tingling, 15 mA tetany and 75 mA VF**.",
+        "**Current density and pathway** decide which tissue is damaged.",
+        "**50 Hz AC is the most dangerous**; above 1 kHz the risk is much less, and **longer duration causes more harm**."
+      ]},
+      {"h": "3. Equipment classes", "points": [
+        "**Class I**: the casing is earthed and protected by fuses, so a fault drives current to earth and blows the fuse.",
+        "**Class II**: double insulation, with no earth needed.",
+        "**Class III**: safety extra-low voltage (≤25 V AC or 60 V DC), though Class III is **no longer recognised**."
+      ]},
+      {"h": "4. Equipment types", "points": [
+        "**Type B**: leakage current below 100 µA; not suitable for direct cardiac connection.",
+        "**Type BF**: has a **floating (isolated) patient circuit**.",
+        "**Type CF**: leakage **below 10 µA**, safe for **direct cardiac use**.",
+        "CF examples include **ECG, pressure transducers and cardiac output computers**."
+      ]}
+    ],
+    "followup": "Why is Type CF equipment required when there is a direct electrical pathway to the heart?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man in the cardiac ICU has a pulmonary artery catheter, epicardial pacing wires and an oesophageal temperature probe. A nurse touches a faulty infusion pump and the patient at the same time, and he develops VF although the nurse felt nothing.",
+    "questions": [
+      "Explain how this could have happened.",
+      "Distinguish macroshock from microshock.",
+      "How can current flow through a patient without direct contact with a live conductor?",
+      "What measures protect patients against electrocution in theatre and ICU?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "This is **microshock**: a tiny current delivered **directly to the heart** through a low-resistance pathway.",
+        "**As little as 50 µA to the heart can cause VF**, far below the 1 mA needed to feel a tingle hand-to-hand.",
+        "**CVCs, pacing wires and oesophageal probes** provide such pathways.",
+        "**Leakage current** from faulty equipment can pass through a staff member to the patient."
+      ]},
+      {"h": "2. Macroshock vs microshock", "points": [
+        "**Macroshock** is current passing across the body, such as hand to hand, where 75 mA causes VF.",
+        "**Microshock** is current applied at the heart itself, so **current density at the myocardium is high**.",
+        "The **pathway decides which tissue is damaged**."
+      ]},
+      {"h": "3. Coupling", "points": [
+        "**Resistive coupling** is via direct contact, including leakage current.",
+        "**Capacitive coupling** occurs when the **body acts as one plate of a capacitor**.",
+        "Impedance is **proportional to distance and inversely proportional to frequency × area**, so high frequencies couple more easily.",
+        "**MRI induces currents** in conductors, which can cause burns."
+      ]},
+      {"h": "4. Protection", "points": [
+        "**Maintenance and testing** of equipment, and use of **Type CF** devices for direct cardiac connection.",
+        "**The patient must never be in contact with earth**; antistatic shoes and **equipotential bonding** of equipment stacks.",
+        "**Isolated circuits** use an isolating transformer so the patient circuit is not earthed; touching one wire then causes no current flow. In the UK this is usually per device.",
+        "**RCDs (earth leakage circuit breakers)** detect a live–neutral imbalance and **trip at 30 mA within milliseconds**, preventing serious shock."
+      ]}
+    ],
+    "followup": "How does a residual current device detect a fault, and why does it not protect against microshock?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "During a laparotomy, the surgeon is using monopolar diathermy. At the end of the case a burn is found on the patient's thigh. The examiner asks you to explain how surgical diathermy works and how burns occur.",
+    "questions": [
+      "How does monopolar diathermy work, and why does it not electrocute the patient?",
+      "How do cutting and coagulation modes differ, and what is bipolar diathermy?",
+      "How might this burn have occurred?",
+      "What precautions reduce diathermy-related harm?"
+    ],
+    "answer": [
+      {"h": "1. Monopolar diathermy", "points": [
+        "It uses **high-frequency current of 200 kHz–6 MHz**.",
+        "At **MHz frequencies current heats tissue** rather than causing electrocution, because risk falls greatly above 1 kHz.",
+        "Current flows from the active electrode, where **current density is high**, to a **large neutral plate**, where density is low and no heating occurs."
+      ]},
+      {"h": "2. Modes and bipolar", "points": [
+        "**Cutting** uses a continuous sine wave.",
+        "**Coagulation** uses a modulated waveform.",
+        "In **bipolar diathermy** current passes only **between the tips of the forceps**, so no plate is needed and current does not travel through the body."
+      ]},
+      {"h": "3. Causes of burns", "points": [
+        "**Poor plate contact** reduces the contact area, raising current density at the plate.",
+        "Contact with **earthed points** lets current take an alternative route to earth, with high density at a small contact site.",
+        "**Alcohol skin prep** that has not dried can ignite."
+      ]},
+      {"h": "4. Precautions", "points": [
+        "Place the **plate over muscle, close to the operative site**.",
+        "Ensure the **patient is not in contact with earth**.",
+        "**Let alcohol prep dry** before using diathermy.",
+        "**Use bipolar near pacemakers**, because current is confined between the forceps tips."
+      ]}
+    ],
+    "followup": "What is capacitive coupling, and why does it matter more at diathermy frequencies?"
+  }
+]

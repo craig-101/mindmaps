@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with severe degenerative mitral regurgitation is listed for minimally invasive (port-access) mitral valve repair via a right anterolateral mini-thoracotomy. He is fit and keen to return to work quickly.",
+    "questions": [
+      "What are the benefits of this approach compared with sternotomy?",
+      "What preoperative investigations does he need and why?",
+      "How does cardiopulmonary bypass differ from a conventional sternotomy?",
+      "How will you manage his airway and ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "**Less pain and bleeding**, **early mobilisation**, a **shorter stay** and **better cosmesis**, with faster return to activity.",
+        "**Mortality is the same as sternotomy**.",
+        "Within an enhanced recovery approach, **home on day 2 is possible**; frail elderly patients may also benefit, while younger patients value cosmesis."
+      ]},
+      {"h": "2. Workup", "points": [
+        "**CT of the aorta and femoral arteries**, because bypass uses femoral peripheral cannulation.",
+        "This is to **exclude atheroma and aortic dilation**, which would make retrograde perfusion or an endoballoon unsafe.",
+        "**TTE and TOE**, **coronary angiography** and **pulmonary function tests** (he will need one-lung ventilation)."
+      ]},
+      {"h": "3. Perfusion differences", "points": [
+        "**Femoral peripheral cannulation** with **vacuum-assisted venous drainage**.",
+        "Aortic occlusion uses an **endoballoon or a Chitwood transthoracic clamp**.",
+        "The surgical field is **flooded with CO₂**.",
+        "A femoral two-stage venous cannula is used, with an **SVC cannula via the IJ if the right heart is opened** to avoid an air lock, so large-bore jugular access is needed."
+      ]},
+      {"h": "4. Airway and OLV", "points": [
+        "The **right lung is isolated** using a **double-lumen tube or a single-lumen tube with bronchial blocker**.",
+        "**Check isolation after positioning**, as tubes move.",
+        "Some teams go on bypass before opening the chest."
+      ]}
+    ],
+    "followup": "What is the role of TOE in this operation, and when would an endoballoon be avoided?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During port-access mitral valve repair using an endoaortic balloon, you notice the right radial arterial trace becoming damped while the left radial trace is unchanged. Shortly afterwards the right-sided cerebral oximetry value falls.",
+    "questions": [
+      "Why are bilateral radial lines and NIRS used in this operation?",
+      "What has happened and what is the consequence?",
+      "What other complications specific to minimally invasive cardiac surgery should you know?",
+      "How must defibrillation be planned?"
+    ],
+    "answer": [
+      {"h": "1. Monitoring", "points": [
+        "**Bilateral radial lines are used with an endoballoon** because balloon position relative to the innominate artery affects the right radial pressure.",
+        "**Cerebral oximetry (NIRS)** detects reduced cerebral perfusion.",
+        "Depth of anaesthesia monitoring and bladder plus nasopharyngeal temperature are also used."
+      ]},
+      {"h": "2. Balloon migration", "points": [
+        "**Right radial damping may signal distal balloon migration**, occluding the innominate artery.",
+        "A **unilateral NIRS fall** should prompt a check of the endoballoon.",
+        "The consequence is **hemicerebral ischaemia**; TOE guides balloon position and is essential."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "**Retrograde aortic dissection** from femoral perfusion.",
+        "**Re-expansion pulmonary oedema** of the collapsed right lung.",
+        "**Limb ischaemia** from femoral cannulation and **haemolysis**.",
+        "If femoral cannula pressures are high, cooling can be used; teamwork with the perfusionist is key."
+      ]},
+      {"h": "4. Defibrillation", "points": [
+        "**External pads are mandatory** because internal paddles cannot be used through a mini-thoracotomy.",
+        "**Reinflate the right lung before shocking**: an empty lung **raises transthoracic impedance** and reduces efficacy."
+      ]}
+    ],
+    "followup": "After the repair, what specific TOE assessment would you make of the mitral valve?"
+  }
+]

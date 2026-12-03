@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man is referred to the pain clinic 8 months after a below-knee amputation. He describes burning pain in the stump, finds the touch of his clothing unbearable and has had several diagnoses over the past months. On examination the stump skin is cool, shiny and discoloured with altered sweating.",
+    "questions": [
+      "How is neuropathic pain defined, and how would you classify it?",
+      "Define the positive and negative sensory symptoms he might describe.",
+      "What signs may be found, and how can sensory function be assessed?",
+      "Why is neuropathic pain such a burden for patients and clinicians?"
+    ],
+    "answer": [
+      {"h": "1. Definition and classification", "points": [
+        "Neuropathic pain is **pain caused by a lesion or dysfunction of the nervous system**.",
+        "**Peripheral** causes include CRPS type II, phantom limb pain and diabetic neuropathy.",
+        "**Central** causes include post-stroke pain and spinal cord injury.",
+        "In **CRPS type I there is no nerve lesion**, so dysfunction is presumed."
+      ]},
+      {"h": "2. Sensory symptoms", "points": [
+        "**Allodynia** is pain from a non-painful stimulus — his intolerance of clothing.",
+        "**Hyperalgesia** is more pain from a painful stimulus; **dysaesthesia** is an unpleasant abnormal sensation.",
+        "**Hyperpathia** is explosive pain in a denervated area — pain in an area of reduced sensation.",
+        "Negative symptoms are **hypoaesthesia** (reduced sensitivity) and **hypoalgesia** (reduced pain sensitivity); they may be mixed, as in anaesthesia dolorosa.",
+        "Symptoms can be **evoked (mechanical, thermal) or spontaneous**; using the precise **IASP definitions** aids communication."
+      ]},
+      {"h": "3. Signs and assessment", "points": [
+        "**Trophic** changes: hair loss, skin thickening, ulcers.",
+        "**Vasomotor** changes in colour, temperature and oedema, and **sudomotor** changes in sweating — as in this stump.",
+        "**Musculoskeletal** changes: wasting and osteopenia.",
+        "**Quantitative sensory testing** (von Frey hairs, thermal testing) quantifies sensory change but is **mostly a research tool**.",
+        "Importantly, **symptoms do not reveal the underlying mechanism**."
+      ]},
+      {"h": "4. Burden", "points": [
+        "Neuropathic pain accounts for about **25% of pain clinic patients**.",
+        "Patients often suffer **years of misdiagnosis**, as he has.",
+        "Causes and pain types are **heterogeneous**, and response to treatment varies widely.",
+        "Patients may be **labelled troublesome or malingering**."
+      ]}
+    ],
+    "followup": "Allodynia also occurs after acute injury — can you give an everyday example?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Animal models have given new insight into how nerve injury produces persistent pain. Let us discuss the mechanisms and how they might guide treatment.'",
+    "questions": [
+      "What peripheral changes follow nerve injury?",
+      "What changes occur in the dorsal root ganglion and dorsal horn?",
+      "Explain the central rewiring thought to underlie allodynia.",
+      "Which drug targets follow from these mechanisms, and how might treatment be chosen in future?"
+    ],
+    "answer": [
+      {"h": "1. Peripheral mechanisms", "points": [
+        "**Neuromas fire ectopically**, generating impulses without a stimulus.",
+        "Nociceptors come to **express adrenoceptors**, allowing **sympathetic–sensory cross-talk**.",
+        "Expression of **TTX-resistant Na⁺ channels changes**, altering excitability."
+      ]},
+      {"h": "2. DRG and dorsal horn", "points": [
+        "There is **ectopic activity in the dorsal root ganglion**.",
+        "**Sympathetic fibres sprout into the DRG**, adding another route for sympathetic drive.",
+        "**Loss of GABA and glycine inhibition** in the dorsal horn removes a brake on transmission.",
+        "**NMDA receptor activity strengthens excitatory synapses**, amplifying signals."
+      ]},
+      {"h": "3. Central rewiring", "points": [
+        "**Aβ fibres sprout into lamina II**, a region normally receiving nociceptive input.",
+        "As a result, **light touch becomes painful** — allodynia.",
+        "This sprouting is **triggered by loss of NGF** supply.",
+        "In animals it is **prevented by intrathecal NGF**."
+      ]},
+      {"h": "4. Treatment", "points": [
+        "**Ion channel drugs**: lidocaine and mexiletine (limited by side-effects), selective TTX-R Na⁺ channel blockers, gabapentin (Ca²⁺ channel) and conus peptides (N-type Ca²⁺ blockers).",
+        "**Receptor targets**: ketamine (NMDA antagonist), selective NMDA and AMPA antagonists, GABA/glycine agonists such as intrathecal midazolam; gene therapy with antisense or viral vectors.",
+        "The future aim is to **treat the mechanism, not the diagnosis**, using **'n of 1' trials** of selective drugs; an **IV lidocaine trial predicts response**.",
+        "Meanwhile **'dirty' drugs such as TCAs may work best**; NICE now recommends **amitriptyline, duloxetine, gabapentin or pregabalin first line**."
+      ]}
+    ],
+    "followup": "What is meant by an 'n of 1' trial, and why might it suit neuropathic pain?"
+  }
+]

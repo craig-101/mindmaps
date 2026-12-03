@@ -1,0 +1,108 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old man is on the neuro ICU after a severe traumatic brain injury. He is sedated and ventilated. An intraparenchymal ICP monitor reads 26 mmHg and his MAP is 85 mmHg. The ICP waveform shows P2 higher than P1.",
+    "questions": [
+      "What is a normal ICP and what does his waveform tell you?",
+      "Compare the types of ICP monitoring device.",
+      "Calculate his CPP. How should it be measured and what is your target?",
+      "What is PRx and how might it help?"
+    ],
+    "answer": [
+      {"h": "1. ICP and waveform", "points": [
+        "Normal ICP is **10–15 mmHg in adults** and 3–4 mmHg in infants.",
+        "The waveform has **P1 (percussion), P2 (tidal) and P3 (dicrotic)** peaks.",
+        "**P2 greater than P1 suggests poor intracranial compliance**.",
+        "**Lundberg A waves** are rises to 50–100 mmHg lasting 5–20 min; in severe TBI treat ICP **>22 mmHg**, so his ICP needs treatment."
+      ]},
+      {"h": "2. Devices", "points": [
+        "**Intraventricular catheters are the gold standard** and can also **drain CSF**.",
+        "But they carry an **infection risk** and are hard to place with small ventricles.",
+        "**Intraparenchymal monitors** are common, but measure **local pressure** and **may drift**."
+      ]},
+      {"h": "3. CPP", "points": [
+        "**CPP = MAP − ICP** = 85 − 26 = **59 mmHg**.",
+        "Both transducers must be **zeroed at the external auditory meatus** for a valid CPP.",
+        "**Target CPP 60–70 mmHg**, so his is just below target."
+      ]},
+      {"h": "4. PRx", "points": [
+        "The pressure reactivity index relates ICP to arterial pressure.",
+        "A **positive PRx indicates impaired autoregulation**.",
+        "Multimodal monitoring like this allows **individualised CPP targets**."
+      ]}
+    ],
+    "followup": "What advantages would a brain tissue oxygen probe add to his monitoring, and what are its pitfalls?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"ICP and CPP alone may not tell you whether the brain is getting enough oxygen. Let's discuss monitors of cerebral oxygenation and metabolism.\"",
+    "questions": [
+      "Describe jugular bulb oximetry, its normal values and limitations.",
+      "How does near-infrared spectroscopy work and where is it used?",
+      "What does a brain tissue oxygen probe measure?",
+      "What does cerebral microdialysis measure?"
+    ],
+    "answer": [
+      {"h": "1. SjvO₂", "points": [
+        "SjvO₂ reflects the **global balance of supply and demand**.",
+        "The catheter tip should lie at **C1/C2 on a lateral X-ray**; place it on the **dominant or worst-affected side**.",
+        "Normal is **55–75%**; **<55% suggests ischaemia**; high values occur with hyperaemia, coma or infarction.",
+        "Because it is global, **a normal SjvO₂ does not exclude regional ischaemia**."
+      ]},
+      {"h": "2. NIRS", "points": [
+        "Uses **700–1000 nm light** and the **modified Beer–Lambert law**.",
+        "It is **regional and non-invasive**; normal rSO₂ is 60–75%.",
+        "Limitations: **device variability and extracranial contamination**.",
+        "It is used in **cardiac and carotid surgery**."
+      ]},
+      {"h": "3. PtiO₂", "points": [
+        "The **Licox** system places a **Clark electrode in the parenchyma**.",
+        "Normal is **20–35 mmHg**; **intervene below 15–20 mmHg**.",
+        "It is **local only**, so it can be **misleading if placed in a haematoma**; it is a useful marker of tissue hypoxia."
+      ]},
+      {"h": "4. Microdialysis", "points": [
+        "A **0.6 mm catheter samples hourly** for glucose, lactate and pyruvate.",
+        "A **raised lactate/pyruvate ratio indicates ischaemia**.",
+        "**Glycerol and glutamate rise with cell injury**.",
+        "No single monitor sees everything, so combine ICP, PtiO₂ and microdialysis, interpreting each with catheter position and clinical state."
+      ]}
+    ],
+    "followup": "Why might jugular bulb saturation be high in a patient with a large cerebral infarct?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman is on day 5 after coiling of a ruptured aneurysm causing subarachnoid haemorrhage. She becomes more drowsy. The neurointensivist asks you to perform transcranial Doppler.",
+    "questions": [
+      "How does transcranial Doppler work and what are normal values?",
+      "How would you diagnose vasospasm with TCD?",
+      "What does CT perfusion show in ischaemia?",
+      "What other techniques can measure cerebral blood flow?"
+    ],
+    "answer": [
+      {"h": "1. TCD principles", "points": [
+        "TCD uses **2 MHz pulsed-wave ultrasound** through bone windows.",
+        "Flow velocity **tracks CBF only if the vessel diameter and insonation angle stay constant**.",
+        "Normal **MCA velocity via the temporal window is 43–77 cm/s**.",
+        "The **pulsatility index** can estimate ICP."
+      ]},
+      {"h": "2. Vasospasm", "points": [
+        "Suggested by an **MCA mean flow velocity >120 cm/s**.",
+        "The **Lindegaard index (MCA/ICA velocity) of 3–6** distinguishes vasospasm from hyperaemia, which raises both velocities.",
+        "**Colour duplex** improves accuracy; TCD also detects **microemboli**.",
+        "**Use TCD daily** to screen for vasospasm after SAH."
+      ]},
+      {"h": "3. CT perfusion", "points": [
+        "**CBF = CBV / MTT**.",
+        "The **penumbra** shows **increased MTT, reduced CBF and preserved CBV**.",
+        "**Time-to-peak is sensitive to ischaemia**.",
+        "The drawback is a **high radiation dose**."
+      ]},
+      {"h": "4. Other flow imaging", "points": [
+        "**Xenon CT** using Kety–Schmidt washout.",
+        "**MRI arterial spin labelling**, which needs no contrast, and gadolinium susceptibility MRI.",
+        "**PET** with ¹⁵O water and **SPECT** with ⁹⁹ᵐTc."
+      ]}
+    ],
+    "followup": "Why is a high MCA velocity alone not enough to diagnose vasospasm?"
+  }
+]

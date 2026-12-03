@@ -1,0 +1,112 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A screening test for a rare disease has a sensitivity of 99% and a specificity of 99%. A patient tests positive. What is the probability that they have the disease?'",
+    "questions": [
+      "Define sensitivity, specificity, PPV and NPV in terms of conditional probability.",
+      "State Bayes' formula and relate its terms to diagnostic testing.",
+      "Answer the examiner's question for prevalences of 1 in 100,000, 1% and 10%.",
+      "Describe the odds form of Bayes and the likelihood ratio."
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Sensitivity = P(T+|D+)** and **specificity = P(T−|D−)**: these describe the **test**.",
+        "**PPV = P(D+|T+)** and NPV = P(D−|T−): these describe the **patient**, which is what the clinician wants.",
+        "P(A|B) is not the same as P(B|A): P(fever|lymphoma) ≠ P(lymphoma|fever).",
+        "**PPV and NPV vary with prevalence**; sensitivity and specificity do not."
+      ]},
+      {"h": "2. Bayes' formula", "points": [
+        "**P(A|B) = P(A) × P(B|A) / P(B)**.",
+        "The **prior** is the prevalence (pre-test probability).",
+        "The **information** is the sensitivity and specificity of the test.",
+        "The **posterior** is the predictive value: prior × information → posterior."
+      ]},
+      {"h": "3. Effect of prevalence", "points": [
+        "At a prevalence of **1 in 100,000, PPV is only 0.01%**: almost every positive is false.",
+        "At **1%, PPV is 50%**; at **10%, PPV is 92%**.",
+        "So **a positive result for a rare disease is usually a false positive**.",
+        "**Low specificity slashes PPV**, because false positives from the large disease-free group swamp true positives."
+      ]},
+      {"h": "4. Odds and likelihood ratio", "points": [
+        "**Post-test odds = pre-test odds × likelihood ratio**.",
+        "**Odds = P / (1 − P)**.",
+        "**LR+ = sensitivity / (1 − specificity)**; here 0.99 / 0.01 = 99.",
+        "The LR shows **how much a test shifts belief**, independent of prevalence."
+      ]}
+    ],
+    "followup": "Why does using a clinical score such as the 4T score before ordering a HIT immunoassay make the test more useful?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a small discovery trial testing a 'long-shot' hypothesis, which reports a positive result with P = 0.04. The authors conclude there is a 96% chance the drug works.",
+    "questions": [
+      "What is wrong with the authors' interpretation of the P-value?",
+      "Relate alpha, beta and power to sensitivity and specificity.",
+      "What is the false positive risk and how is it calculated?",
+      "Why do so many published findings turn out to be wrong?"
+    ],
+    "answer": [
+      {"h": "1. Meaning of P", "points": [
+        "A P-value is **P(data|H₀), not P(H₀|data)**.",
+        "It says **nothing about whether H₁ is true**.",
+        "Like sensitivity, it describes **the test, not the hypothesis**.",
+        "This confusion is a **common source of misinterpretation**."
+      ]},
+      {"h": "2. Error terms", "points": [
+        "**Alpha = P(T+|H₀)**: the type I error, analogous to 1 − specificity.",
+        "**Power = P(T+|H₁)**, analogous to sensitivity.",
+        "**Beta = 1 − power**: the type II error.",
+        "Usually alpha is 0.05 and power 0.8."
+      ]},
+      {"h": "3. False positive risk", "points": [
+        "**FPR = P(H₀|T+)**: the probability that a 'positive' trial is wrong.",
+        "**FPR = (1 − prior)α / [(1 − prior)α + prior × power]**.",
+        "With **prior 0.5 and power 0.8**, FPR is about 6% (0.025 / 0.425).",
+        "With **prior 0.2 and power 0.2**, FPR is **50%** (0.04 / 0.08)."
+      ]},
+      {"h": "4. Why findings mislead", "points": [
+        "**Small discovery trials are often underpowered**.",
+        "**Long-shot hypotheses have low priors**.",
+        "Together these make the FPR often **>50% despite P <0.05**.",
+        "This is the basis of **Ioannidis' critique**; when reading a positive trial, ask about power and prior plausibility."
+      ]}
+    ],
+    "followup": "How does a Bayesian analysis differ from a conventional frequentist one?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner mentions the EOLIA trial of ECMO in severe ARDS: mortality was 35% with ECMO vs 45% in controls, P = 0.09, and it was reported as negative.",
+    "questions": [
+      "How does Bayesian inference work?",
+      "How did a Bayesian re-analysis change the interpretation of EOLIA?",
+      "Give clinical examples of how prevalence alters the value of a test.",
+      "How should you use these ideas in day-to-day practice?"
+    ],
+    "answer": [
+      {"h": "1. Bayesian inference", "points": [
+        "**Posterior odds = prior odds × likelihood ratio**.",
+        "There is **no privileged null hypothesis**.",
+        "Belief is **updated as new data appear**.",
+        "There is **no binary positive/negative result**, only a probability distribution."
+      ]},
+      {"h": "2. EOLIA", "points": [
+        "Conventionally, P = 0.09 was 'not significant'.",
+        "But **prior evidence favoured ECMO**.",
+        "With an **enthusiastic prior**, there was a **95% probability of at least 4% benefit**.",
+        "So the **Bayesian view showed likely benefit** rather than a negative trial."
+      ]},
+      {"h": "3. Clinical tests", "points": [
+        "**Mammography** (sensitivity 87%, specificity 89%, prevalence 1%): PPV about 7%, NPV >99%.",
+        "Adding ultrasound misses fewer cancers but creates **more false alarms**.",
+        "**HIT immunoassay** (90%/40%): PPV only 1.5%; a **high 4T score lifts PPV to about 60%**, then confirm with a functional assay."
+      ]},
+      {"h": "4. Practice", "points": [
+        "**Estimate pre-test probability** before ordering a test.",
+        "Use **clinical scores** such as 4T to raise the prior.",
+        "Use **high-sensitivity tests to rule out** disease.",
+        "Remember that a P-value is not the probability that the hypothesis is false."
+      ]}
+    ],
+    "followup": "If two events are independent, how do you calculate the probability that both occur?"
+  }
+]

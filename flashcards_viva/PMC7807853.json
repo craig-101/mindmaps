@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your department has noticed that patients undergoing emergency laparotomy often arrive in theatre late. You have been asked to lead a quality improvement project. How would you go about it?'",
+    "questions": [
+      "What is quality improvement, and how does it differ from audit and research?",
+      "Describe the model for improvement.",
+      "What measures would you use?",
+      "How would you analyse and display your data?"
+    ],
+    "answer": [
+      {"h": "1. What QI is", "points": [
+        "QI improves **the system, not just individual care**, through iterative tested change; every system gets the results it is designed to get.",
+        "**Audit** provides assurance and is sporadic and retrospective; **research** generates new knowledge and requires equipoise.",
+        "**QI is continuous, prospective and uses real-world data**, collecting just enough data to show variation.",
+        "This project would sit alongside national system-level work such as **NELA**."
+      ]},
+      {"h": "2. Model for improvement", "points": [
+        "Three questions: **What are we trying to accomplish? How will we know a change is an improvement? What changes can we make?**",
+        "Changes are tested in **PDSA (plan–do–study–act) cycles**; there are **no failed tests**, as each teaches something.",
+        "**Understand the problem fully before choosing a solution**, to avoid jumping to solutions."
+      ]},
+      {"h": "3. Measures", "points": [
+        "Measures should be **simple, unambiguous and easy to use**.",
+        "Pair a **process measure** (e.g. time from decision to theatre) with an **outcome measure**.",
+        "Include a **balancing measure** to detect unintended harm elsewhere in the system, such as delays to other lists."
+      ]},
+      {"h": "4. Data", "points": [
+        "Use **run charts**, not before-and-after P-values; batched data and P-value hunting are recognised barriers.",
+        "Distinguish **common cause variation**, inherent to the system, from **special cause variation**, which is statistically distinct; each needs a different response.",
+        "The aim is to **remove unwarranted variation**."
+      ]}
+    ],
+    "followup": "Your project stalls after three months. What are the common barriers, and how might you overcome them?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks: 'How do we define quality in healthcare, and what improvement frameworks are you aware of?'",
+    "questions": [
+      "How is quality in healthcare defined?",
+      "What is lean thinking?",
+      "Describe other improvement frameworks. Is any one superior?",
+      "What is Deming's system of profound knowledge?"
+    ],
+    "answer": [
+      {"h": "1. Defining quality", "points": [
+        "The **Institute of Medicine** defines quality as care that is **safe, effective, patient-centred, timely, efficient and equitable**.",
+        "The NHS focuses on **safety, patient experience and effectiveness**; the CQC assesses services against key lines of enquiry.",
+        "The **IHI Triple Aim** is better experience, better population health and lower cost."
+      ]},
+      {"h": "2. Lean", "points": [
+        "Derived from the **Toyota Production System**, lean aims to **remove waste**, described by Ohno's seven wastes.",
+        "Its principles are **value, value stream, flow, pull and perfection**.",
+        "In healthcare it was famously adopted by **Virginia Mason Medical Center**."
+      ]},
+      {"h": "3. Other frameworks", "points": [
+        "**Six Sigma** uses DMAIC to reduce variation.",
+        "The **theory of constraints** focuses on fixing the bottleneck.",
+        "**No method is proven superior**; the key is to **adopt one method organisation-wide**."
+      ]},
+      {"h": "4. Profound knowledge", "points": [
+        "**Appreciation of a system**.",
+        "**Understanding variation**.",
+        "**Theory of knowledge**.",
+        "The **human side of change**."
+      ]}
+    ],
+    "followup": "How should QI be taught to trainees, and what evidence is there that teaching it improves patient outcomes?"
+  }
+]

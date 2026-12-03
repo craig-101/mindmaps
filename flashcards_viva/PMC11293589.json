@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man is having mitral valve repair for severe degenerative mitral regurgitation. After induction you place a 3D-capable TOE probe. The surgeon asks you to show which segment is prolapsing and to check the result after repair.",
+    "questions": [
+      "What does 3D TOE offer over 2D, and what are its limitations?",
+      "How would you use 3D to assess the mitral valve before repair?",
+      "How would you quantify the regurgitation?",
+      "What would you look for after the repair?"
+    ],
+    "answer": [
+      {"h": "1. 3D TOE overview", "points": [
+        "Clinically usable **since 2008**, it provides **rendered models with or without 3D colour Doppler**.",
+        "**Multiplanar reconstruction (MPR)** allows **any custom 2D plane** to be cut from the dataset.",
+        "The **ASE expects proficiency** for surgical and structural work.",
+        "It is **limited by complexity and spatiotemporal resolution**."
+      ]},
+      {"h": "2. Mitral valve assessment", "points": [
+        "The iconic view is the en face **'surgeon's view'**, which should be used for repair planning.",
+        "The **annulus, leaflets, chordae, LA and LV** are captured in one dataset.",
+        "**Parametric models** support repair planning.",
+        "It identifies the **mechanism and the prolapsing segment**."
+      ]},
+      {"h": "3. Quantifying regurgitation", "points": [
+        "**3D vena contracta area (VCA)** can be measured directly.",
+        "**3D PISA** avoids the hemispheric assumption of 2D PISA.",
+        "For mitral stenosis, **MPR planimetry gives the true orifice area**."
+      ]},
+      {"h": "4. After repair", "points": [
+        "Look for **residual MR and SAM**, and **reversible causes**.",
+        "If a prosthesis is placed, check for **rocking and paravalvular leak**."
+      ]}
+    ],
+    "followup": "How can 3D TOE improve the assessment of aortic stenosis and the continuity equation?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: '3D TOE is increasingly used in the cath lab and hybrid theatre. Tell me how it helps the anaesthetist and interventional cardiologist, and what it adds for the ventricles and right heart.'",
+    "questions": [
+      "What is the role of 3D TOE in interventional cardiology?",
+      "How does 3D improve assessment of ventricular function?",
+      "What are the issues with assessing the tricuspid and pulmonary valves?",
+      "How is 3D used for masses and congenital disease?"
+    ],
+    "answer": [
+      {"h": "1. Interventional cardiology", "points": [
+        "**Biplane imaging guides trans-septal puncture.**",
+        "It is used for **ASD/PFO sizing and closure**, **MitraClip/PASCAL edge-to-edge repair**, and **LAA thrombus exclusion and occluder sizing**.",
+        "**3D is mandatory for tricuspid clip procedures.**",
+        "In TAVI it helps with **annulus sizing and paravalvular leak**."
+      ]},
+      {"h": "2. Ventricles", "points": [
+        "**Biplane imaging reduces foreshortening.**",
+        "**Full-volume LV datasets give volumes and EF without geometric assumptions** (needing >20 volumes/s).",
+        "**RV volumes and EF are possible**, which 2D cannot provide; 17-segment RWMA is seen in one dataset, plus 3D speckle-tracking strain and twist.",
+        "It is **limited by trabeculae and volume rate**."
+      ]},
+      {"h": "3. Right heart valves", "points": [
+        "3D allows **all three tricuspid leaflets to be identified en face** and the annulus sized.",
+        "**TR is load-dependent under anaesthesia**, so its severity must be interpreted in that context.",
+        "The **pulmonary valve is hard to image as it is in the far field**; it is relevant in endocarditis and the Ross procedure."
+      ]},
+      {"h": "4. Masses and congenital", "points": [
+        "3D defines **mass size, shape, attachment and mobility**.",
+        "In congenital disease it clarifies **non-standard anatomy and communications**.",
+        "Datasets can produce **3D printed heart models** for planning and teaching."
+      ]}
+    ],
+    "followup": "What does the El-Khoury classification describe in aortic regurgitation, and how does 3D help?"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 16-year-old boy with osteosarcoma of the distal femur is listed for limb salvage surgery at a sarcoma hub after neoadjuvant chemotherapy with methotrexate, cisplatin and doxorubicin. His last cycle was 2 weeks ago. He has lung metastases on CT and his haemoglobin is 92 g/l.",
+    "questions": [
+      "What do you know about the common primary bone sarcomas?",
+      "What information do you need from the team and imaging before anaesthesia?",
+      "What are the anaesthetic implications of his neoadjuvant chemotherapy?",
+      "How would you minimise blood loss and transfusion?"
+    ],
+    "answer": [
+      {"h": "1. Tumour types", "points": [
+        "Primary bone sarcoma is a **rare mesenchymal cancer** (0.2% of cancers), managed in **5 specialist hubs in England**.",
+        "**Osteosarcoma**: adolescents, around the knee or shoulder, and chemosensitive. **Ewing sarcoma**: second decade, pelvis or diaphysis, chemo- and radiosensitive. Together they make up >90% of cases under 19.",
+        "**Chondrosarcoma** (~30%): over 50s, pelvis or femur, chemoresistant.",
+        "**Chordoma**: sacrum or skull base, chemo- and radioresistant."
+      ]},
+      {"h": "2. Preoperative information", "points": [
+        "Ask **what, where, how big, whether it has spread, the effects of neoadjuvant treatment and the surgical plan**.",
+        "Staging uses the **Enneking system**: grade, compartment and metastasis.",
+        "**Review the MRI** for tumour extent, which guides positioning, the resection and choice of regional block.",
+        "With **lung metastases, check his respiratory reserve**."
+      ]},
+      {"h": "3. Chemotherapy effects", "points": [
+        "**Marrow suppression**: surgical timing must be considered relative to the **nadir**.",
+        "Organ toxicity: **cardiomyopathy** (doxorubicin), **nephrotoxicity**, neuropathy and ototoxicity (relevant to cisplatin), so assess cardiac and renal function.",
+        "Repeated transfusion can produce **red-cell antibodies**, which may delay cross-matching.",
+        "**Irradiated blood** is needed if he has had a stem cell transplant."
+      ]},
+      {"h": "4. Blood management", "points": [
+        "**Treat his preoperative anaemia** before surgery.",
+        "**Preoperative embolisation** of the tumour.",
+        "**Tranexamic acid**.",
+        "**Cell salvage with a leucocyte depletion filter**.",
+        "Have major haemorrhage protocols and viscoelastic testing ready, and remember that **bleeding may continue postoperatively**."
+      ]}
+    ],
+    "followup": "How might previous radiotherapy to the tumour site affect the surgery and your anaesthetic?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old woman with a large pelvic chondrosarcoma is listed for internal hemipelvectomy. Preoperative imaging shows the mass compressing the iliac veins, and Doppler ultrasound has found a new proximal femoral vein thrombosis.",
+    "questions": [
+      "Why is she at high risk of venous thromboembolism, and how would you manage the clot before surgery?",
+      "How would you conduct the intraoperative anaesthetic?",
+      "What are the postoperative priorities?",
+      "How does chronic pain risk differ in these patients?"
+    ],
+    "answer": [
+      {"h": "1. VTE", "points": [
+        "**Pelvic and femoral masses compress veins**, causing stasis and a high VTE risk.",
+        "Postoperative VTE is **about 6 times** that seen with soft-tissue sarcoma.",
+        "A **proximal or new clot**: consider a **temporary IVC filter**.",
+        "If there were a **PE**, delay surgery if possible and use an IVC filter plus anticoagulation; a small chronic distal clot can proceed after haematology review.",
+        "If she were having an amputation with proximal clot, **early venous ligation** is an option. The aim is to balance VTE treatment against delaying cancer surgery."
+      ]},
+      {"h": "2. Intraoperative", "points": [
+        "**Complex positioning**, with repositioning between surgical stages.",
+        "**Invasive monitoring** given major blood loss.",
+        "**TIVA versus volatile**: there are no definitive outcome data.",
+        "**Regional analgesia**: epidurals or nerve catheters, chosen with MRI extent in mind.",
+        "**Opioid-sparing adjuncts**: dexamethasone, ketamine, dexmedetomidine, magnesium and lidocaine."
+      ]},
+      {"h": "3. Postoperative", "points": [
+        "Plan **HDU/ICU after hemipelvectomy or sacrectomy**.",
+        "Remember **bleeding may continue** after surgery.",
+        "**Balanced VTE prophylaxis**, weighing bleeding against her high thrombosis risk.",
+        "**Multimodal analgesia** with involvement of the pain team."
+      ]},
+      {"h": "4. Chronic pain", "points": [
+        "The risk of **chronic postsurgical pain is about 3 times** higher.",
+        "After amputation, **phantom limb pain** is a concern.",
+        "This is why multimodal, opioid-sparing analgesia, regional catheters and early pain team input are used."
+      ]}
+    ],
+    "followup": "Which chemotherapy regimen is used for Ewing sarcoma, and what toxicities would you look for preoperatively?"
+  }
+]

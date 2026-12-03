@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You see a 58-year-old woman, a professional violinist, in pre-assessment clinic before elective shoulder surgery. She asks whether you are legally obliged to tell her about rare complications, and whether she needs to sign a separate form to consent to general anaesthesia.",
+    "questions": [
+      "How has the legal standard for disclosure of risk evolved in the UK?",
+      "What did Montgomery establish, and what does 'material risk' mean for her?",
+      "What does professional guidance (GMC and AAGBI) say about consent for anaesthesia?",
+      "Does she need separate written consent for general anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Evolution of the legal test", "points": [
+        "**Hunter v Hanley (1955)** set the Scots law test and **Bolam (1957)** judged practice against a **responsible body of doctors**.",
+        "**Sidaway (1985)** applied Bolam to consent, so **disclosure was set by the doctor**.",
+        "In **Chester v Afshar (2004)** a cauda equina risk was not disclosed; the patient would have delayed surgery, and liability was found **even though she might still have consented** later, relaxing the causation test."
+      ]},
+      {"h": "2. Montgomery (2015)", "points": [
+        "The risk of shoulder dystocia was not discussed with the mother.",
+        "It established a **duty to disclose material risks and reasonable alternatives**.",
+        "A risk is material if **this particular patient would want to know it**, not what a body of doctors would disclose.",
+        "For a violinist, for example, risks affecting hand or arm function may be particularly material."
+      ]},
+      {"h": "3. Professional guidance", "points": [
+        "The **GMC** requires doctors to listen and respect views, discuss diagnosis, prognosis and options, share the information patients want and **respect their decisions**.",
+        "The **AAGBI (2017)** recommends information **early, in written or online form**, tailored to the individual.",
+        "**Document risks, benefits and alternatives**, and record questions and answers.",
+        "Consent is an **ongoing process**, so give risk information well before the day."
+      ]},
+      {"h": "4. Written consent", "points": [
+        "AAGBI guidance states that **no separate written consent is needed for GA**.",
+        "What matters is the discussion and its **documentation** in the anaesthetic record.",
+        "Ethically, consent rests on **respect for autonomy**, and treating a capacitous patient without consent may amount to **battery or assault**."
+      ]}
+    ],
+    "followup": "How did Chester v Afshar change the test of causation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 17-year-old Jehovah's Witness in England is listed for urgent laparotomy with a risk of major bleeding and refuses blood products. On the same list is a 70-year-old man with a lasting power of attorney for health, who is now confused and needs a hip fracture repair.",
+    "questions": [
+      "How do you assess capacity under the Mental Capacity Act 2005?",
+      "What is the legal position of the 17-year-old?",
+      "How do advance decisions and LPAs work for the 70-year-old?",
+      "When do the Mental Health Act and DoLS apply?"
+    ],
+    "answer": [
+      {"h": "1. Capacity", "points": [
+        "The MCA applies in **England and Wales to those over 16**.",
+        "Incapacity requires a **disturbance of mind or brain**, and capacity is **time- and decision-specific** and may fluctuate.",
+        "An **unwise decision does not mean incapacity**: patients have a right to make unwise decisions.",
+        "Case law: in **Re C** a patient with schizophrenia could still refuse treatment, whereas in **Re MB** needle phobia removed capacity.",
+        "If incapable, act in **best interests**, involving an **IMCA** where appropriate."
+      ]},
+      {"h": "2. The 17-year-old", "points": [
+        "In England, Wales and NI, **16–17-year-olds can consent but cannot necessarily refuse** treatment.",
+        "In Scotland, by contrast, **16–17-year-olds are treated as adults**.",
+        "With a 17-year-old Jehovah's Witness, **discuss early** and plan for blood refusal before an emergency arises; seek legal advice if unclear."
+      ]},
+      {"h": "3. Advance decisions and proxies", "points": [
+        "An advance decision refusing treatment must be **written and witnessed** and must state it applies **'even if life is at risk'**.",
+        "An **LPA must be registered** to be valid.",
+        "A **court-appointed deputy cannot refuse life-saving treatment**."
+      ]},
+      {"h": "4. MHA and DoLS", "points": [
+        "The **Mental Health Act** allows treatment of mental illness without consent, but **not of unrelated physical illness**; detention does not equal incapacity.",
+        "The **Court of Protection** can be approached if in doubt.",
+        "**DoLS** apply when a person lacks capacity, is under continuous supervision and is not free to leave; apply to the **local authority**.",
+        "Since 2017, **life-saving ICU care is usually exempt** from DoLS."
+      ]}
+    ],
+    "followup": "A detained patient under the Mental Health Act refuses surgery for appendicitis. Can you operate under the Act?"
+  }
+]

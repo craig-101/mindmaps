@@ -1,0 +1,79 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are working in a hospital in Scotland. An 84-year-old woman with advanced dementia has a fractured neck of femur and is listed for surgery tomorrow. She cannot retain information about the operation. Her daughter says she holds power of attorney for her mother.",
+    "questions": [
+      "Which legislation applies, and how is incapacity defined?",
+      "What principles must guide any intervention?",
+      "What must be in place before you anaesthetise her, and what if her daughter is a welfare attorney?",
+      "How would this differ if she needed emergency treatment? How does this differ from England?"
+    ],
+    "answer": [
+      {"h": "1. Legislation", "points": [
+        "The **Adults with Incapacity (Scotland) Act 2000**, which applies to adults **aged 16 and over**.",
+        "There is a **presumption of capacity**.",
+        "Incapacity means being incapable of **acting, deciding, communicating, understanding or remembering** decisions."
+      ]},
+      {"h": "2. AWI principles", "points": [
+        "The intervention must give a **benefit not otherwise achievable**.",
+        "It should be the **least restrictive option**.",
+        "Take account of her **past and present wishes**.",
+        "**Consult the guardian or welfare attorney**."
+      ]},
+      {"h": "3. Before anaesthesia", "points": [
+        "A **Section 47 certificate of incapacity** must be completed before non-emergency treatment.",
+        "Check whether the daughter holds a **welfare** power of attorney; if one has been appointed, **the welfare attorney must consent**.",
+        "Any **advance directive** has no statutory form in Scotland but counts as past wishes; courts are likely to follow it, and it can **refuse but not demand** treatment."
+      ]},
+      {"h": "4. Emergencies and differences", "points": [
+        "In an emergency, **common law** applies.",
+        "Scots law has **no 'best interests'** test.",
+        "Treating without consent is **assault, not battery**, in Scots law.",
+        "Scots law is similar to the rest of the UK but **differs in important ways**."
+      ]}
+    ],
+    "followup": "In Scotland, what test would a court apply to decide whether a doctor was negligent?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man dies unexpectedly in recovery after elective surgery in a Scottish hospital. There was a possible equipment failure during the anaesthetic. His family are very concerned. You were the anaesthetist.",
+    "questions": [
+      "Must this death be reported, and to whom?",
+      "What might the Procurator Fiscal do next?",
+      "What is a Fatal Accident Inquiry?",
+      "You are cited to give evidence. How do you prepare, and what are your rights?",
+      "If negligence is alleged, how is it judged in Scotland?"
+    ],
+    "answer": [
+      {"h": "1. Reporting", "points": [
+        "Yes: the **Procurator Fiscal (COPFS)** fills the role of the coroner in Scotland, headed by the **Lord Advocate**.",
+        "Reportable deaths include **cause unknown**, **neglect or fault**, **concern from relatives** and **equipment failure**, all relevant here.",
+        "Others include adverse drug reactions, accidents, suicide, deaths in custody and cases of public anxiety.",
+        "The **Scottish Fatalities Investigation Unit (SFIU)** investigates sudden deaths."
+      ]},
+      {"h": "2. Fiscal responses", "points": [
+        "**Accept the death certificate**.",
+        "**Allow a hospital post-mortem**.",
+        "**Request a police report**.",
+        "**Instruct a post-mortem** ('view and grant')."
+      ]},
+      {"h": "3. Fatal Accident Inquiry", "points": [
+        "Led by a **sheriff, with no jury**.",
+        "It is **fact-finding, not about blame**.",
+        "**Mandatory** for deaths in custody and at work; **discretionary** for unexpected deaths such as this."
+      ]},
+      {"h": "4. Giving evidence", "points": [
+        "You receive a **citation to attend** and give evidence **under oath**.",
+        "Contact the **health board legal office and your MDO**, and seek MDO advice **before giving statements**.",
+        "**Clear contemporaneous notes** help.",
+        "You **need not incriminate yourself**."
+      ]},
+      {"h": "5. Negligence", "points": [
+        "**Hunter v Hanley (1955)** sets the standard.",
+        "There must be a **usual and normal practice**, the doctor **did not follow it**, and the course taken is one **no doctor of ordinary skill would take**.",
+        "**Deviation from normal practice alone is not negligence**."
+      ]}
+    ],
+    "followup": "What is the Scottish criminal equivalent of manslaughter, and which courts hear civil claims?"
+  }
+]

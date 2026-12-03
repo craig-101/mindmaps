@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man, 68 kg, is listed for resection of a floor-of-mouth carcinoma with a radial forearm free flap reconstruction, expected to take 9 hours. He smokes 30 cigarettes a day, drinks heavily and had neck radiotherapy 2 years ago. Hb is 14 g/dl.",
+    "questions": [
+      "What is a free flap, and which physical principles govern flow through it?",
+      "What are your preoperative concerns?",
+      "How will you conduct the anaesthetic?",
+      "How will you manage his circulation and fluids to optimise flap perfusion?"
+    ],
+    "answer": [
+      {"h": "1. The flap and flow physics", "points": [
+        "A free flap is tissue moved **with its own vessels**, which are **re-anastomosed microvascularly** at the recipient site; it may be skin, muscle, bone or bowel.",
+        "By **Hagen–Poiseuille**, flow is proportional to **r⁴**, so small changes in vessel calibre have large effects on flow.",
+        "The flap is denervated, so its **perfusion pressure is the systemic blood pressure**.",
+        "**Viscosity rises steeply above a haematocrit of 40%**, which is why haemodilution helps.",
+        "Oedema and haematoma reduce **transmural pressure** and compromise flow; the flap has **no lymphatics**, so it is prone to oedema."
+      ]},
+      {"h": "2. Preoperative concerns", "points": [
+        "Head and neck patients are typically **smokers and drinkers**, so need a **cardiorespiratory work-up**.",
+        "Previous radiotherapy and the tumour make a **difficult airway** likely.",
+        "**Age alone is not a contraindication** to free flap surgery."
+      ]},
+      {"h": "3. Conduct", "points": [
+        "**Large-bore IV, arterial and central lines**; check the position of a peripherally placed CVC on X-ray.",
+        "**Careful positioning** and **calf compression** for a long case.",
+        "**Avoid nitrous oxide** for surgery longer than 5 hours.",
+        "Maintain with a **volatile or propofol plus remifentanil**."
+      ]},
+      {"h": "4. Circulation and fluids", "points": [
+        "Aim for a **hyperdynamic circulation**: high cardiac output, vasodilation and a wide pulse pressure, with a **normal or high MAP** at the time of anastomosis.",
+        "Classically, **hypervolaemic haemodilution** with crystalloid and colloid to a **haematocrit of about 30%**, transfusing only if **Hb < 8 g/dl**, and a CVP of 10–15 or 3–5 above baseline.",
+        "**Treat hypotension with fluids first**; avoid β-blockers and **sodium nitroprusside, which reduces flap flow**. Phenylephrine may actually improve flap flow.",
+        "Do not overload: **LV failure guarantees flap failure**.",
+        "Since the review, **goal-directed fluid therapy** has replaced liberal hypervolaemia, and starches and dextran have been largely abandoned."
+      ]}
+    ],
+    "followup": "How would you plan extubation at the end of this case, given his airway?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 52-year-old woman is having a delayed breast reconstruction with a free abdominal flap. The surgical registrar asks whether you will put in a thoracic epidural for analgesia. During the case her core temperature is 36.8°C and her toe temperature 33.5°C.",
+    "questions": [
+      "Would you use an epidural, and what are the risks to the flap?",
+      "Interpret her temperatures. How will you manage temperature during the case?",
+      "How will you manage emergence?",
+      "What happens to the flap postoperatively, and how is it monitored?"
+    ],
+    "answer": [
+      {"h": "1. Epidural analgesia", "points": [
+        "Analgesia may be **opioid-based, regional or both**.",
+        "The epidural **sympathectomy may steal flow** away from the flap.",
+        "**10% hypovolaemia combined with an epidural reduces flap flow by 40%**, so the patient must be well filled.",
+        "Start the epidural **late, once she is adequately filled**, and use it with caution."
+      ]},
+      {"h": "2. Temperature", "points": [
+        "The **core–peripheral gap (∆t) is 3.3°C**, well above the target of **< 1°C**.",
+        "∆t also **reflects volume status**, so a wide gap suggests vasoconstriction from cold or hypovolaemia; give fluid and warm her.",
+        "Keep **theatre at about 24°C** and use **forced-air warming**.",
+        "Treat **shivering** with pethidine or clonidine."
+      ]},
+      {"h": "3. Emergence", "points": [
+        "**Avoid coughing and blood pressure surges**, which can cause bleeding and haematoma that compress the flap.",
+        "Options include a **deep, cuff-down wake-up** or an **LMA exchange**.",
+        "**IV lidocaine** and **esmolol** can obtund the response.",
+        "Consider **postoperative ICU ventilation** rather than extubation."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**Flap flow halves postoperatively**, so continue the theatre measures: **fluids, warmth and analgesia**.",
+        "Monitor clinically: **colour, capillary refill and temperature**; **laser Doppler** is used for buried flaps.",
+        "**Avoid acidosis and hypocapnia**.",
+        "Flap failure is **mainly surgical**, but poor anaesthetic management can tip it into failure."
+      ]}
+    ],
+    "followup": "The flap becomes pale and cool 4 hours after surgery and her MAP is 60 mmHg. What do you do?"
+  }
+]

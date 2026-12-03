@@ -1,0 +1,82 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 34-year-old man, ASA 2, with chronic rhinosinusitis, nasal polyps and asthma is listed as a day case for functional endoscopic sinus surgery (FESS). He is on no regular medication apart from inhalers. The surgeon asks you to provide 'the best possible field'.",
+    "questions": [
+      "What are the relevant points in your preoperative assessment?",
+      "Which non-drug measures will improve the surgical field?",
+      "Which topical vasoconstrictor would you use and why?",
+      "What other drugs can reduce bleeding or improve the field?"
+    ],
+    "answer": [
+      {"h": "1. Preoperative assessment", "points": [
+        "**Mask ventilation may be difficult** because of nasal obstruction, so have an oral airway ready.",
+        "**Up to two-thirds of patients with chronic rhinosinusitis have lower airway disease**, so assess his asthma control.",
+        "The combination of **polyps and asthma raises the possibility of NSAID sensitivity**, so ask specifically before giving an NSAID.",
+        "Check for **MAOIs**, because they interact with vasoconstrictors."
+      ]},
+      {"h": "2. Non-drug haemostasis", "points": [
+        "**Reverse Trendelenburg of 10–20°** reduces venous congestion in the vascular sinonasal mucosa.",
+        "**PEEP ≤5 cmH₂O does not worsen the field**, so it can be used.",
+        "In an RCT, **the CO₂ level made no difference** to the field.",
+        "A **pterygopalatine block** constricts the sphenopalatine artery, which supplies much of the nasal cavity from the external carotid."
+      ]},
+      {"h": "3. Topical vasoconstrictor", "points": [
+        "**Cocaine (Moffett's solution) is the most cardiotoxic** option.",
+        "**Topical adrenaline is as good as cocaine**, and adding infiltration gives no extra benefit.",
+        "**Phenylephrine (co-phenylcaine) or oxymetazoline** is preferred.",
+        "Give it **right after induction**, because it takes **15–30 min** to work.",
+        "**Label it clearly and store it apart from injectables** to avoid accidental IV administration."
+      ]},
+      {"h": "4. Other drugs", "points": [
+        "**Preoperative steroids improve the field in FESS.**",
+        "**Dexamethasone** acts as an antiemetic and reduces oedema.",
+        "**IV or topical tranexamic acid** reduces bleeding.",
+        "**Levobupivacaine below 0.25%** has a vasoconstricting effect."
+      ]}
+    ],
+    "followup": "Why might adrenaline infiltration add little once a topical vasoconstrictor has been applied?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman, BMI 27, is having FESS. Her baseline BP is 130/80 mmHg and she has no cardiovascular, cerebrovascular or renal disease. The surgeon requests hypotensive anaesthesia. You plan a day-case anaesthetic.",
+    "questions": [
+      "What is hypotensive anaesthesia, and for whom is it unsafe?",
+      "How would you achieve it, and which drugs would you avoid?",
+      "TIVA or volatile: which would you choose and why?",
+      "Which airway device would you use, and would you insert a throat pack?",
+      "What are your priorities at emergence and in recovery?"
+    ],
+    "answer": [
+      {"h": "1. Definition and safety", "points": [
+        "Hypotensive anaesthesia aims for a **MAP of 50–65 mmHg or 30% below baseline**; a typical practical target is **SBP about 90 mmHg, MAP >65 mmHg and HR about 60 beats/min**.",
+        "It improves the surgical field but can cause adverse events, so **patients must be selected carefully**.",
+        "It is **unsafe in ischaemic heart disease, cerebrovascular disease, CKD and chronic hypertension**; she has none of these.",
+        "**Agree the targets at the team brief** so surgeon and anaesthetist share the same goals."
+      ]},
+      {"h": "2. Achieving it", "points": [
+        "**Vasodilators may increase mucosal blood flow and cause a reflex tachycardia**, which worsens the field.",
+        "It is better to **reduce heart rate and stroke volume**, for example with β-blockers or labetalol; a HR of about 60 beats/min gives the best field.",
+        "**Remifentanil is often the first choice.**",
+        "**α₂ agonists help but cause sedation**, which matters for a day case."
+      ]},
+      {"h": "3. TIVA vs volatile", "points": [
+        "**TIVA gives a better surgical field and less blood loss**, and **EPOS 2020 recommends TIVA**.",
+        "Downsides are that **EEG electrodes can be hard to place** around the surgical field and **emergence after propofol can be slower**."
+      ]},
+      {"h": "4. Airway and throat packs", "points": [
+        "A **reinforced flexible LMA is standard for day cases**; NAP4 advises caution with an LMA in obesity.",
+        "A **tracheal tube** is used for reflux, a difficult airway or a long or bloody case; with a south-facing RAE watch for an **endobronchial tip**.",
+        "A **retained throat pack is a Never Event**; since 2018 **routine anaesthetist-placed packs are not recommended**.",
+        "If one is needed, the **surgeon places it**, it is **radiopaque and counted**, with **one visual and one written check**."
+      ]},
+      {"h": "5. Emergence and recovery", "points": [
+        "**Suction the pharynx under deep anaesthesia** before waking her.",
+        "Always **look behind the soft palate**, where a **'coroner's clot'** can hide and be aspirated after extubation.",
+        "**Paracetamol plus an NSAID** is usually enough analgesia.",
+        "Nurse her **head-up in recovery** to reduce bleeding."
+      ]}
+    ],
+    "followup": "Describe the blood supply and sensory innervation of the nasal cavity, and where Little's area is."
+  }
+]

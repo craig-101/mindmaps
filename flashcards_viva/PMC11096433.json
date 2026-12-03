@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A fit 58-year-old man is listed for a day-case total hip arthroplasty on your ERAS pathway. He smokes 10 cigarettes a day and his preoperative Hb is 112 g/l with low ferritin; surgery is in 3 weeks. He wants to go home the same day.",
+    "questions": [
+      "What is the case for ERAS and day-case THA?",
+      "How would you optimise him before surgery?",
+      "Spinal or general anaesthesia? Which spinal drug would you choose?",
+      "Would you add intrathecal morphine?"
+    ],
+    "answer": [
+      {"h": "1. ERAS and day case", "points": [
+        "About **80 000 THAs** are done each year in England, more than half in patients over 70.",
+        "ERAS gives **shorter stay, lower mortality and less transfusion**.",
+        "Day-case THA **frees beds** and may help the backlog, but **consistent protocols** and predictable mobilisation are essential.",
+        "Same-day discharge is acceptable **without 24 h of antibiotics**."
+      ]},
+      {"h": "2. Optimisation", "points": [
+        "**Hip school** sets expectations; prehabilitation has small, uncertain benefit.",
+        "**Stop smoking for ≥4 weeks** and offer an alcohol programme where needed.",
+        "**Treat anaemia**: it raises infection, readmission and death; with **<4–6 weeks** to surgery, use **IV iron**.",
+        "**'Sip til send'** and carbohydrate drinks."
+      ]},
+      {"h": "3. Spinal versus GA", "points": [
+        "**Neuraxial** anaesthesia gives less death, pneumonia, AKI, VTE and stroke, and a better pain trajectory.",
+        "But **urinary retention is 28% vs 11%**.",
+        "**Bupivacaine 15 mg** causes **42% orthostatic intolerance at 6 h**, delaying mobilisation.",
+        "For day case, use **prilocaine (~90 min) or lidocaine 80 mg**; **chloroprocaine is too short** for THA."
+      ]},
+      {"h": "4. Intrathecal morphine", "points": [
+        "It gives only a **small benefit to 16 h** (VAS −1.2).",
+        "Side effects: **pruritus, retention, sedation**, and PONV above 100 µg; there is **no extra analgesia above 100 µg**.",
+        "**Not routine** (ERAS 2020): reserve for **complex or revision** surgery.",
+        "So for his day-case pathway, omit it."
+      ]}
+    ],
+    "followup": "How would you prevent PONV and VTE in this patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman has had a primary THA under spinal anaesthesia. Her eGFR is 72 ml/min/1.73 m². The ward asks for your analgesic plan that will let her walk the same evening.",
+    "questions": [
+      "What is the role of local infiltration analgesia?",
+      "Which nerve blocks would you consider, and which would you avoid?",
+      "What systemic multimodal analgesia would you prescribe?",
+      "How would you prescribe opioids responsibly?"
+    ],
+    "answer": [
+      {"h": "1. LIA", "points": [
+        "LIA is **surgeon-delivered** and needs no block expertise; it is the **cornerstone of many day-case pathways**.",
+        "PROSPECT 2021 found **inconsistent benefit on top of multimodal analgesia**.",
+        "Technique and mixture **vary widely**."
+      ]},
+      {"h": "2. Blocks", "points": [
+        "**ICAROS**: peripheral blocks reduce complications.",
+        "**Femoral and fascia iliaca blocks cause quadriceps weakness**, hindering mobilisation; supra-inguinal FIB reaches articular branches.",
+        "**Motor-sparing options**: **PENG** targets articular branches over the iliopubic eminence; **anterior QL** reduces opioid to 48 h; **lumbar ESP** gives fascia iliaca-level pain relief with better mobility.",
+        "**Lumbar plexus/psoas blocks are not recommended**; lateral cutaneous nerve block alone is marginal, and ESP adds nothing to full MMA + LIA."
+      ]},
+      {"h": "3. Multimodal analgesia", "points": [
+        "**Dexamethasone 8–10 mg** (± repeat at 24 h).",
+        "**Paracetamol 1 g 6-hourly**.",
+        "**Ibuprofen 400 mg 8-hourly with a PPI**, as her **eGFR is ≥60**.",
+        "**Avoid diclofenac and coxibs first-line** (CV risk); ketamine, gabapentin, clonidine and lidocaine are **not routine**."
+      ]},
+      {"h": "4. Opioid stewardship", "points": [
+        "**Immediate-release oral morphine**, dosed by age, with an **hourly titration interval**.",
+        "**No modified-release opioids and no PCA**.",
+        "Use **functional pain scores** and monitor sedation.",
+        "**Limit discharge supplies**; note tramadol response varies with CYP2D6."
+      ]}
+    ],
+    "followup": "How does PENG compare with LIA, and does it depend on whether intrathecal morphine is used?"
+  }
+]

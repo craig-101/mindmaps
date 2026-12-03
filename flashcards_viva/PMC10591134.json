@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old woman, 160 cm and 65 kg, is listed for a VATS right upper lobectomy. Her airway assessment and CT are unremarkable. You plan one-lung ventilation.",
+    "questions": [
+      "What anatomical features influence your choice of device and side?",
+      "Which device would you choose, and what are the pros and cons of DLTs versus bronchial blockers?",
+      "How would you size and insert a double-lumen tube?",
+      "How would you confirm its position?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "The trachea is 10–12 cm long. The **left main bronchus is 5.3 cm**, narrower and at a steeper angle.",
+        "The **right main bronchus is only 2.7 cm**, so the **right upper lobe orifice is easily occluded** by a right-sided tube.",
+        "Therefore a **left DLT is preferred for most cases**, including right-sided surgery like hers.",
+        "On bronchoscopy, the **RUL bronchus trifurcates**, which identifies the right side."
+      ]},
+      {"h": "2. DLT vs blocker", "points": [
+        "**DLT**: quicker to place, stable, and allows **suction and deflation of either lung**; but limited sizes and more airway trauma.",
+        "**Bronchial blocker**: easy sizing, usable with an SLT or tracheostomy, allows **lobar isolation** and easy postoperative ventilation.",
+        "But blockers are **slower, need a fibrescope and displace more often**.",
+        "Plan around airway anatomy, disease and surgery: a left DLT would be reasonable here."
+      ]},
+      {"h": "3. DLT sizing and insertion", "points": [
+        "Typical sizes are **41/39 Fr for males and 37/35 Fr for females**. **Fr ÷ 3 = outer diameter**, so a 37 Fr tube is about 12.3 mm.",
+        "Bend the distal 10 cm **60° anteriorly**, and **rotate 90° (anticlockwise for a left DLT)** once past the larynx.",
+        "Depth is about **29 cm at 170 cm height, ±1 cm per 10 cm**, so at 160 cm expect about **28 cm**.",
+        "Inflate cuffs to **20–40 cmH₂O**; under-sized DLTs tend to go too deep. Check tracheal cuff integrity after each intubation attempt."
+      ]},
+      {"h": "4. Confirming position", "points": [
+        "**Clamp the tracheal lumen**: only the left lung should ventilate. **Clamp the bronchial lumen**: the right lung should ventilate easily.",
+        "**Fibreoptic bronchoscopy finds a third of malpositions missed clinically**; use a scope of **≤3.8 mm**.",
+        "**Only the clinical check detects a leak**, so both methods are needed.",
+        "Confirm isolation systematically, and recheck after positioning."
+      ]}
+    ],
+    "followup": "In which situations would you choose a right-sided DLT, and what must you align it with?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a left thoracotomy using a left DLT, the surgeon complains that the left lung will not deflate. Shortly afterwards airway pressures rise, the capnograph trace looks obstructed and SpO₂ falls to 89%.",
+    "questions": [
+      "What are the causes of failure of lung deflation?",
+      "What malpositions occur and how do they present?",
+      "How would you correct them?",
+      "What ventilation targets would you aim for during one-lung ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Lung won't deflate", "points": [
+        "An **underfilled bronchial cuff**.",
+        "**High ventilating pressure bypassing the cuff**.",
+        "**Blood or secretions**, which should be suctioned.",
+        "**Malposition**, the commonest being a tube **not deep enough**, causing failed isolation."
+      ]},
+      {"h": "2. Malpositions", "points": [
+        "**Not deep enough**: the commonest, causing failed isolation.",
+        "**Too deep**: high pressures, an **obstructed capnograph and hypoxaemia**, which fits this picture.",
+        "**Wrong side**: isolation of the wrong lung.",
+        "Needing **>3 ml in the bronchial cuff** suggests **cuff herniation**; consider a larger DLT."
+      ]},
+      {"h": "3. Correction", "points": [
+        "**Deflate both cuffs before repositioning**.",
+        "If in the wrong side, **withdraw to the carina and re-advance** under fibreoptic guidance.",
+        "Use the fibrescope to confirm final position, as it finds malpositions missed clinically.",
+        "Before left main bronchus transection, **discuss withdrawing the left DLT** with the surgeon."
+      ]},
+      {"h": "4. Ventilation targets", "points": [
+        "Tidal volume of **4–5 ml/kg**.",
+        "Airway pressure **<25–30 cmH₂O**, which also reduces the risk of gas bypassing the cuff."
+      ]}
+    ],
+    "followup": "Why does turning the head away from the target bronchus help during insertion?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with previous laryngeal cancer treated with radiotherapy needs a VATS lung biopsy. He has limited mouth opening and the CT shows a tracheal bronchus.",
+    "questions": [
+      "How would you assess his airway for lung isolation?",
+      "What is the safest strategy for lung isolation in a difficult airway?",
+      "How would you deal with the tracheal bronchus?",
+      "How would you manage the airway if he needed postoperative ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "**Review the CT** for compression, tumour and a tracheal bronchus.",
+        "Prior **head and neck surgery or radiotherapy** predicts difficulty.",
+        "Videolaryngoscopy with a low-profile blade can be used, but there is **no proven first-pass benefit**."
+      ]},
+      {"h": "2. Strategy", "points": [
+        "The safest approach is **awake intubation with a single-lumen tube first, then a bronchial blocker**.",
+        "For a blocker: a **9 Fr blocker needs an SLT ≥8.0 mm**; types include Arndt (wire loop), Cohen (wheel) and EZ-Blocker (Y).",
+        "Position the scope 1 cm above the carina, **confirm the side aloud**, inflate **6–12 ml under vision** in the proximal bronchus, and **recheck after every position change**.",
+        "Exchanging an SLT for a DLT **fails in about 40%**; if necessary use an **11 Fr 100 cm exchange catheter, not a bougie**."
+      ]},
+      {"h": "3. Tracheal bronchus", "points": [
+        "A tracheal bronchus occurs in about **2%**.",
+        "**Avoid occluding it with the cuff**, or use **two bronchial blockers**."
+      ]},
+      {"h": "4. Postoperative ventilation", "points": [
+        "A blocker allows **easy postoperative ventilation** by simply withdrawing it, leaving the SLT.",
+        "If a DLT was used, **exchange it for an SLT over an exchange catheter**.",
+        "With a **laryngectomy stoma**, an **SLT plus a bronchial blocker** is used."
+      ]}
+    ],
+    "followup": "What device would you choose for lung isolation in a patient shorter than 150 cm?"
+  }
+]

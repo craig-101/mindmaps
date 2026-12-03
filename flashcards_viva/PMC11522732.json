@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old, 70 kg man with Parkinson's disease is listed for bilateral subthalamic deep brain stimulation. He has a good levodopa response, mild obstructive sleep apnoea and drooling. The neurosurgeon would like to use microelectrode recording (MER) and clinical testing with him awake in a stereotactic frame.",
+    "questions": [
+      "What are the indications for DBS, and which preoperative issues are important in this patient?",
+      "Compare awake/sedation and general anaesthesia techniques for DBS.",
+      "How would you provide sedation compatible with MER?",
+      "How would you manage his blood pressure intraoperatively, and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Indications and assessment", "points": [
+        "DBS is used for **Parkinson's disease, essential tremor, dystonia and refractory epilepsy**; in PD the best candidates have a **good levodopa response and minimal cognitive or psychiatric disease**, selected by an MDT.",
+        "PD brings **rigidity, autonomic dysfunction, aspiration risk, OSA and restrictive lung disease**.",
+        "**Plan PD drugs with specialists and avoid sudden withdrawal**, which risks parkinsonism–hyperpyrexia syndrome.",
+        "**Avoid metoclopramide, haloperidol and droperidol**, and avoid MAOI interactions.",
+        "The **stereotactic frame limits airway access**, so the airway must be planned and his ability to cooperate and lie still assessed."
+      ]},
+      {"h": "2. Technique choice", "points": [
+        "**No technique is superior** on meta-analysis or in the GALAXY trial; choice is centre-dependent.",
+        "**GA** gives shorter surgery, less anxiety and pneumocephalus, and faster discharge; lead position is confirmed by imaging.",
+        "**Awake/LA** allows MER and clinical testing; in the UK MER is rarely used, so most cases are under GA.",
+        "Awake/sedation carries airway complications (overall 1.6–5.5%), especially with OSA; an **LMA can be inserted without removing the frame**, and frame-removal tools should be at the head end."
+      ]},
+      {"h": "3. Sedation for MER", "points": [
+        "A **scalp block or LA infiltration is essential**.",
+        "**Dexmedetomidine** is the sedative of choice: it is **non-GABAergic** and compatible with MER.",
+        "Load **0.5 µg/kg over 10 min (35 µg)**, then **0.2–0.6 µg/kg/h (14–42 µg/h)**.",
+        "**Stop sedation during MER**, and watch for **rebound hypertension** on stopping.",
+        "**Avoid benzodiazepines**, which interfere with recordings (the GPi is most sensitive)."
+      ]},
+      {"h": "4. Blood pressure", "points": [
+        "Haemodynamic instability occurs in **up to 60%**.",
+        "**Hypertension increases the bleeding risk during electrode placement**, so aim for systolic **<140 mmHg or within 20% of baseline**.",
+        "Control contributors: **pain, temperature and bladder distension**; dexmedetomidine helps.",
+        "Hypotension may result from hypovolaemia, autonomic failure or PD drugs.",
+        "An **arterial line** allows tight BP control."
+      ]}
+    ],
+    "followup": "What postoperative neurological complications would you monitor for in recovery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old woman with Parkinson's disease and a deep brain stimulator implanted 3 years ago presents for an elective laparoscopic cholecystectomy. She is anxious about the device and mentions she may need an MRI next year.",
+    "questions": [
+      "How would you prepare for anaesthesia with an implanted DBS device?",
+      "What precautions are needed with electrosurgery and other equipment?",
+      "How would you manage her Parkinson's medication and PONV?",
+      "What advice would you give about MRI, ECT and defibrillation?"
+    ],
+    "answer": [
+      {"h": "1. Preparation", "points": [
+        "**Confirm the device, its function and the switch-off plan** with the DBS team.",
+        "**Turn it off after induction and on again before emergence**.",
+        "Assess PD features: autonomic dysfunction, aspiration risk, restrictive lung disease and OSA."
+      ]},
+      {"h": "2. Electrosurgery and equipment", "points": [
+        "**Diathermy is contraindicated** – shortwave, microwave or ultrasound diathermy.",
+        "**Use bipolar electrosurgery**, keep it away from the device, and **check the device afterwards**; avoid monopolar electrosurgery.",
+        "**Thermocautery is safe**.",
+        "The DBS may **interfere with ECG and EEG** monitoring."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**Restart PD medication promptly** after surgery, via an NG or ND tube if needed.",
+        "Levodopa withdrawal causes a **parkinsonism–hyperpyrexia syndrome**, which resembles NMS.",
+        "**Never give metoclopramide or haloperidol** (or droperidol) in PD, as they worsen parkinsonism.",
+        "Remember anticholinergic and baclofen withdrawal syndromes in patients taking these drugs."
+      ]},
+      {"h": "4. Non-surgical procedures", "points": [
+        "**MRI is possible only according to the manufacturer's protocol** – always check guidance.",
+        "**ECT** carries a contraindication or warning, with only case reports using precautions.",
+        "**Defibrillation**: turn the device off, place pads away from it and **check the device afterwards**."
+      ]}
+    ],
+    "followup": "What is the incidence of seizures after DBS insertion, and how would you treat one?"
+  }
+]

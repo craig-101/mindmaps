@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are anaesthetising a healthy 35-year-old for spinal surgery in the prone position. Let's talk about the respiratory physiology of the prone position.'",
+    "questions": [
+      "How does lung function change when a healthy person breathes spontaneously prone?",
+      "How do ventilation and perfusion distribute in the prone position?",
+      "What happens with IPPV when your patient is prone?",
+      "How does PEEP behave in the prone position?"
+    ],
+    "answer": [
+      {"h": "1. Spontaneous breathing", "points": [
+        "**FVC, FEV1, PEF and MVV are unchanged** compared with supine.",
+        "**FRC increases** compared with supine, although it remains less than upright.",
+        "**Less lung is compressed by the heart** when prone.",
+        "About **two-thirds of tidal volume comes from the intercostals**, as in the supine position."
+      ]},
+      {"h": "2. V/Q distribution", "points": [
+        "Ventilation and perfusion are both **greater in dependent regions**.",
+        "When prone, **ventilation becomes more uniform** while perfusion distribution is similar, and **lung density is more uniform**.",
+        "Gas exchange therefore improves because of **↑FRC, less lung behind the heart, more uniform density and better V/Q matching**.",
+        "There is a **small fall in diffusing capacity**, related to heart position."
+      ]},
+      {"h": "3. IPPV when prone", "points": [
+        "Supine IPPV favours the **compliant ventral regions**.",
+        "Prone, **chest wall compliance is more even**, although overall compliance falls.",
+        "There is a **smaller pleural pressure gradient** and perfusion is more even.",
+        "The **abdomen must be properly supported** so the diaphragm can move."
+      ]},
+      {"h": "4. PEEP", "points": [
+        "In healthy lungs PEEP **may redistribute perfusion more than ventilation**, so it **can worsen V/Q matching**.",
+        "In injured lungs, **recruitment usually dominates**.",
+        "Because the effect is unpredictable, **reassess and titrate PEEP after turning**."
+      ]}
+    ],
+    "followup": "Why does gas exchange improve in the prone position even though perfusion distribution changes little?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man with severe pneumonia has been intubated on ICU for 12 hours. On optimised lung-protective ventilation his PaO₂:FiO₂ ratio is 11 kPa. The consultant suggests prone positioning.",
+    "questions": [
+      "What is the evidence for prone ventilation in ARDS, and who benefits?",
+      "By what mechanisms does proning help in ARDS?",
+      "After proning his PaCO₂ rises. What does this suggest?",
+      "What do you know about awake proning and patient self-inflicted lung injury?"
+    ],
+    "answer": [
+      {"h": "1. Evidence", "points": [
+        "Prone ventilation has been used for **more than 40 years** for hypoxaemia.",
+        "**PROSEVA** showed a **16.8% reduction in 28-day mortality**.",
+        "The benefit is in **early severe ARDS with PaO₂:FiO₂ <13.3 kPa**, which applies to this patient.",
+        "Proning should be considered when lung density is very heterogeneous, **e.g. in pneumonia**."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "**Dorsal recruitment exceeds ventral derecruitment**.",
+        "**Less non-dependent overdistension**, which reduces ventilator-induced lung injury.",
+        "**More uniform perfusion**, important when hypoxic pulmonary vasoconstriction is impaired in pneumonia or COVID.",
+        "**Better secretion drainage**, which reduces pneumonia."
+      ]},
+      {"h": "3. Rising PaCO₂", "points": [
+        "PaCO₂ is normally the **same or lower** after proning.",
+        "A **rising PaCO₂ signals advanced disease** and a poor prognosis."
+      ]},
+      {"h": "4. Awake proning and P-SILI", "points": [
+        "Awake self-proning was **widely used early in COVID-19**; it improves oxygenation in many but not all, is often transient and its **effect on outcomes is uncertain**.",
+        "**P-SILI** arises from high respiratory drive (nociception, hypoxia, anxiety) producing **large transpulmonary pressure swings**, causing strain, atelectrauma and negative-pressure oedema.",
+        "Proning may **limit ventral pressure gradients**.",
+        "**Prone CPAP** may recruit dorsal units and homogenise ventilation; small series show better oxygenation and outcomes and it is established after bilateral lung transplant, but its physiology has not been formally studied."
+      ]}
+    ],
+    "followup": "Why might PEEP have a different effect after turning this patient prone compared with a healthy patient?"
+  }
+]

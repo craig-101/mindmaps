@@ -1,0 +1,135 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old 80 kg man is rescued from a house fire 2 hours ago. He has flame burns to the face, anterior trunk and both arms. His voice is hoarse, SpO₂ is 98% on 15 L/min O₂, and his lactate is rising despite fluids. He has had no first aid.",
+    "questions": [
+      "How will you manage his airway?",
+      "His SpO₂ is 98%. Is his oxygenation adequate?",
+      "What is the significance of the rising lactate?",
+      "What first aid is still relevant?"
+    ],
+    "answer": [
+      {
+        "h": "1. Airway",
+        "points": [
+          "**Hoarseness, voice change and stridor are red flags** for inhalation injury: secure the airway early.",
+          "Other indications to intubate: reduced GCS, impending obstruction, respiratory distress, and before transfer.",
+          "**Plan for a difficult airway** with a video laryngoscope; **suxamethonium is safe within 48 h**.",
+          "Use a **large, uncut tracheal tube** to allow for facial oedema and bronchoscopy."
+        ]
+      },
+      {
+        "h": "2. Carbon monoxide",
+        "points": [
+          "**SpO₂ is misleading in CO poisoning**: check COHb by **co-oximetry**.",
+          "Give **100% O₂ until COHb <3%**; hyperbaric oxygen is not recommended.",
+          "**Chest escharotomy** if circumferential eschar restricts ventilation."
+        ]
+      },
+      {
+        "h": "3. Cyanide",
+        "points": [
+          "**Unexplained lactic acidosis after a house fire: think cyanide**.",
+          "Rising lactate with cardiovascular instability → give **hydroxocobalamin**.",
+          "But **early shock is bleeding until proven otherwise**, so look for other injuries."
+        ]
+      },
+      {
+        "h": "4. First aid",
+        "points": [
+          "**SAFE** approach and stop the burning process.",
+          "**Cool running water for 20 min** is still useful **up to 3 h** after injury.",
+          "Cover with **cling film** and **keep the patient warm**."
+        ]
+      }
+    ],
+    "followup": "Which burns would you discuss with, or transfer to, a specialist burns service?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old 70 kg woman has a scald and flame burn assessed as 30% TBSA (excluding areas of simple erythema). The burn occurred 2 hours before arrival. She has no inhalation injury.",
+    "questions": [
+      "Calculate her fluid requirement for the first 24 h.",
+      "How would you assess the %TBSA and burn depth?",
+      "Describe Jackson's zones and the systemic effects of a burn this size.",
+      "What does the rest of her early care include?"
+    ],
+    "answer": [
+      {
+        "h": "1. Fluids",
+        "points": [
+          "**Parkland: 2–4 ml × kg × %TBSA**; modified Parkland uses **3 ml/kg/%**: 3 × 70 × 30 = **6300 ml** in 24 h.",
+          "**Half (3150 ml) in the first 8 h from the time of injury**, not arrival, so it is due in the next 6 h.",
+          "Use **warm balanced crystalloid** via two large-bore cannulae ± intraosseous access.",
+          "**Overestimating %TBSA causes fluid overload**."
+        ]
+      },
+      {
+        "h": "2. Size and depth",
+        "points": [
+          "%TBSA by **Lund–Browder, rule of nines or the Mersey Burns app**; **epidermal burns (erythema) are excluded**.",
+          "**Superficial partial**: pink, moist, blistered, painful; heals in 1–2 weeks.",
+          "**Deep partial**: red, dry, non-blanching, less sensate.",
+          "**Full thickness**: waxy, white or charred, painless; needs grafting. Depth reflects **dermal damage** and determines surgery."
+        ]
+      },
+      {
+        "h": "3. Pathophysiology",
+        "points": [
+          "Jackson's zones: **coagulation** (dead tissue), **stasis** (viable but at risk, so burns can deepen) and **hyperaemia** (vasodilated, expected to recover).",
+          "Burns **>25% TBSA cause a systemic inflammatory response**.",
+          "**Burn shock to 48 h**: capillary leak, hypovolaemia, myocardial depression; oedema affects airway, lungs and abdomen (compartment syndrome).",
+          "**Hypermetabolic phase from 48 h to 1 yr**: raised catecholamines and cortisol, muscle wasting and immunosuppression."
+        ]
+      },
+      {
+        "h": "4. Secondary survey and transfer",
+        "points": [
+          "Fluorescein for the eyes, tetanus, NG tube, **IV opioid analgesia**, **no routine antibiotics**.",
+          "She has a **major burn (>15% TBSA)**, so refer to a specialist burns service.",
+          "Transfer with airway and lines secured, **active warming** and an NG tube.",
+          "**Early excision within 48 h** reduces blood loss, wound sepsis and length of stay."
+        ]
+      }
+    ],
+    "followup": "What is suxamethonium's place if she later needs intubation, and does timing after the burn matter?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 85-year-old man with a 40% TBSA flame burn and confirmed inhalation injury is admitted. His family ask about his chances of survival.",
+    "questions": [
+      "How would you estimate his risk of death, and what else would you assess?",
+      "What are the epidemiological features of major burns in the UK?",
+      "Burns can be thermal, electrical or chemical. How do chemical and electrical burns differ in their early management?"
+    ],
+    "answer": [
+      {
+        "h": "1. Risk prediction",
+        "points": [
+          "**Revised Baux = age + %TBSA + 17 if inhalation injury**: 85 + 40 + 17 = **142**.",
+          "**Baux50 ≈ 110** (50% mortality) and the **point of futility ≈ 160**.",
+          "So his predicted mortality is well above 50%, though below the futility point.",
+          "Other scores include **BOBI and ABSI**.",
+          "Assess **frailty (e.g. Rockwood score)** in older patients, as it informs prognosis alongside the burn score."
+        ]
+      },
+      {
+        "h": "2. Epidemiology",
+        "points": [
+          "A major burn in adults (>16 yr) is **>15% TBSA**; there are **~300 adult major burns/yr** in England and Wales.",
+          "**Scalds are the commonest admission**, but **flame is the commonest cause of major burns**.",
+          "Burns may be thermal, electrical or chemical; **intentional injuries are more severe**."
+        ]
+      },
+      {
+        "h": "3. Chemical and electrical burns",
+        "points": [
+          "**Chemical burns need irrigation**: **45 min for acid** and **1 h for alkali**.",
+          "In **electrical burns check CK**, as part of the secondary survey.",
+          "Escharotomy or fasciotomy is performed **only if life- or limb-saving**."
+        ]
+      }
+    ],
+    "followup": "Would early burn excision be appropriate for him, and what are its benefits?"
+  }
+]

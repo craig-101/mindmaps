@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man on ICU has small bowel obstruction with large nasogastric losses and has been receiving furosemide. Lab results: Na⁺ 138 mmol/l, K⁺ 3.0 mmol/l, Cl⁻ 88 mmol/l, HCO₃⁻ 34 mmol/l, albumin 24 g/l, lactate 5 mmol/l. Arterial gas: pH 7.51, PaCO₂ 44 mmHg.",
+    "questions": [
+      "Define the terms alkalosis, alkalaemia and mixed disturbance.",
+      "Work through his results using a stepwise Stewart-based approach.",
+      "What are the causes of his metabolic alkalosis?",
+      "What harm can metabolic alkalosis cause?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Alkalosis** is a process that lowers [H⁺]; **alkalaemia** is a pH >7.45, as here.",
+        "A **mixed disturbance** has two or more primary processes.",
+        "Metabolic alkalosis is the **commonest acid–base disorder after the first ICU days**, and usually occurs as part of a mixed disturbance."
+      ]},
+      {"h": "2. Stepwise analysis", "points": [
+        "**Step 1**: albumin is low, so there is a **reduced ATOT (weak acid) alkalosis**.",
+        "**Step 2**: apparent SID ≈ Na − Cl = 138 − 88 = **50**, which is >35, so there is an **SID alkalosis**. Use laboratory, not blood gas, Na and Cl.",
+        "**Step 3**: anion gap = Na + K − Cl − HCO₃ = 138 + 3 − 88 − 34 = 19; **SIG = AG − albumin/4 = 19 − 6 = 13**, well above 2, indicating **unmeasured anions**. Lactate accounts for 5, so about 8 is due to **other anions**: a hidden metabolic acidosis.",
+        "**Step 4**: expected PaCO₂ in alkalaemia = 0.7 × HCO₃ + 20 (±2) = 0.7 × 34 + 20 = **43.8 (41.8–45.8)**, so his PaCO₂ of 44 shows **appropriate respiratory compensation**.",
+        "**Hypoalbuminaemia lowers the anion gap and can mask a metabolic acidosis**, which is why SIG is calculated."
+      ]},
+      {"h": "3. Causes", "points": [
+        "**Chloride loss from NG drainage** raises SID.",
+        "**Loop diuretics** (more than thiazides) cause chloride loss.",
+        "**Hypoalbuminaemia**, very common in ICU, reduces ATOT.",
+        "Other causes of raised SID include compensation for chronic hypercapnia, sodium gain (bicarbonate, citrate, Plasma-Lyte) and RAAS activation, Conn's or Cushing's."
+      ]},
+      {"h": "4. Harm", "points": [
+        "**Reduced ionised Ca²⁺ and K⁺** can cause arrhythmia, tetany and seizures.",
+        "A **left-shifted oxygen dissociation curve** impairs oxygen offloading.",
+        "**Reduced cerebral blood flow**.",
+        "Compensatory **hypoventilation** occurs within minutes to hours; **RAAS activation maintains the alkalosis**."
+      ]}
+    ],
+    "followup": "How does the kidney normally correct a metabolic alkalosis, and why might it fail to do so in this patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman with vomiting from gastric outlet obstruction is volume depleted with HCO₃⁻ 36 mmol/l and K⁺ 2.8 mmol/l. Separately, a ventilated COPD patient on your ICU develops a rising bicarbonate after his PaCO₂ is normalised. The examiner asks about treatment.",
+    "questions": [
+      "How do you distinguish chloride-responsive from chloride-resistant metabolic alkalosis, and how do you treat each?",
+      "How would you replace her potassium?",
+      "What is post-hypercapnic alkalosis?",
+      "How do intravenous fluids affect acid–base balance?"
+    ],
+    "answer": [
+      {"h": "1. Chloride-responsive vs resistant", "points": [
+        "**Chloride-responsive** alkalosis is **volume-contracted** (vomiting, diuretics) and is treated with **0.9% saline**, plus KCl if hypokalaemic, as in her case.",
+        "**Chloride-resistant** alkalosis is **volume-expanded or due to mineralocorticoid excess**, and is treated with **acetazolamide or spironolactone**.",
+        "Saline can be added for faster correction in chloride-resistant forms.",
+        "**HCl is not routinely recommended**."
+      ]},
+      {"h": "2. Potassium", "points": [
+        "**40 mmol KCl in 1 l saline over 2–4 h via a central line**.",
+        "**Stop if K⁺ >5 mmol/l**.",
+        "**Correct K⁺ and Mg²⁺ alongside chloride**."
+      ]},
+      {"h": "3. Post-hypercapnic alkalosis", "points": [
+        "Chronic hypercapnia is compensated by a **rise in SID** (metabolic alkalosis).",
+        "When ventilation corrects the PaCO₂, the compensatory alkalosis persists: **watch for post-hypercapnic alkalosis after ventilation**.",
+        "Renal correction via **pendrin**, which excretes HCO₃⁻, takes **3–5 days**."
+      ]},
+      {"h": "4. Fluids", "points": [
+        "A fluid with an **in vivo SID <25 acidifies; >25 alkalinises**.",
+        "**0.9% saline and 5% dextrose have an SID of 0**, so they are acidifying.",
+        "**Dilution of ATOT** (albumin) alkalinises.",
+        "**Hartmann's** is alkalinising because the lactate is metabolised; **don't chase a base deficit after saline**."
+      ]}
+    ],
+    "followup": "Why should you use laboratory rather than blood gas chloride in these calculations?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old woman with exertional angina and syncope is referred to the TAVI heart team. Echo shows an aortic valve area of 0.8 cm², peak velocity 4.3 m/s and mean gradient 46 mmHg with normal LV function. She is frail, had a CABG with patent grafts 10 years ago and is in sinus rhythm.",
+    "questions": [
+      "How is aortic stenosis graded as severe on echocardiography?",
+      "What is her prognosis without intervention and why does she have these symptoms?",
+      "Which features favour TAVI over surgical valve replacement in her?",
+      "What imaging is now standard for TAVI planning?"
+    ],
+    "answer": [
+      {"h": "1. Echo grading", "points": [
+        "Severe AS is **AVA <1.0 cm²**; normal is 2.6–3.5 cm².",
+        "**Peak velocity ≥4 m/s** and **mean gradient ≥40 mmHg** also define severe disease.",
+        "A **velocity ratio <0.25** supports severity.",
+        "She meets all of these, so this is **high-gradient severe AS**, which is severe regardless of ejection fraction."
+      ]},
+      {"h": "2. Prognosis and symptoms", "points": [
+        "**Symptomatic severe AS carries ~50% 1-year mortality**, so intervention is driven by symptoms and prognosis.",
+        "**Angina** reflects supply–demand mismatch in a hypertrophied ventricle.",
+        "**Exertional syncope** and breathlessness (from raised LA and PA pressures) are the other classic symptoms.",
+        "LVH causes **diastolic dysfunction**, so **AF is poorly tolerated** as the atrial kick is lost; eventually the LV dilates and fails."
+      ]},
+      {"h": "3. Favouring TAVI", "points": [
+        "**Age ≥75**, **previous cardiac surgery** and **frailty** all favour TAVI.",
+        "**Patent grafts** make redo sternotomy hazardous, which also favours TAVI.",
+        "Decisions are based on **symptoms and prognosis, not the risk score alone**; look beyond it to age and recovery.",
+        "Trials show TAVI is beneficial at high risk (PARTNER A/B) and **non-inferior** at intermediate (PARTNER 2, SURTAVI) and low risk (PARTNER 3)."
+      ]},
+      {"h": "4. Imaging", "points": [
+        "**ECG-gated CT** is the standard for TAVI planning and is now key for assessing intervention.",
+        "It sizes the annulus: an **annulus <18 or >30 mm** is a contraindication.",
+        "It assesses access; **transfemoral** is standard, and non-femoral routes imply more comorbidity.",
+        "**TOE is no longer routine**."
+      ]}
+    ],
+    "followup": "Which contraindications would make TAVI inappropriate even in a patient like her?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old man with breathlessness has an AVA of 0.9 cm² but a mean gradient of only 28 mmHg. His ejection fraction is 30% and his stroke volume index is 32 ml/m². The cardiologist is unsure whether this is severe aortic stenosis.",
+    "questions": [
+      "How do you interpret these discordant results?",
+      "What further investigations help distinguish true from pseudo-severe stenosis?",
+      "What features would favour surgical replacement rather than TAVI?",
+      "What does the UK TAVI service look like and who is in the heart team?"
+    ],
+    "answer": [
+      {"h": "1. Discordant grading", "points": [
+        "This is **low-flow, low-gradient AS with low EF**: low flow is defined as a **stroke volume index ≤35 ml/m²**, and his is 32 ml/m².",
+        "A weak ventricle may not generate a high gradient, so the stenosis may be **true severe** or **pseudo-severe** (the valve only appears tight because it is not fully opened).",
+        "Low-flow low-gradient AS can also occur with **preserved EF**, typically in the elderly."
+      ]},
+      {"h": "2. Further tests", "points": [
+        "**Stress echo** assesses **flow reserve**.",
+        "A **CT calcium score** helps when echo numbers are discordant: severe AS is likely at **≥2000 in men** (≥1200 in women).",
+        "**CMR** can assess myocardial fibrosis, and **BNP** is used for surveillance."
+      ]},
+      {"h": "3. Favouring surgery", "points": [
+        "A **EuroSCORE <10%** and **endocarditis** favour surgery; active endocarditis is an absolute contraindication to TAVI.",
+        "**Low coronary ostia**, an annulus out of range or unfavourable morphology favour surgery.",
+        "**LV thrombus** favours surgery.",
+        "**Other valve or coronary disease needing surgery** can be dealt with at the same operation."
+      ]},
+      {"h": "4. Service and heart team", "points": [
+        "UK TAVIs rose from **66 in 2007 to >4000 in 2017**.",
+        "BCIS standards: wait **≤18 weeks**, **>90% done without GA**, and stay of 1–5 days.",
+        "The heart team includes **cardiologists, a surgeon, imaging specialists, an anaesthetist and a geriatrician**.",
+        "The anaesthetist should join the discussion because they **see the whole patient**."
+      ]}
+    ],
+    "followup": "Why would new-onset AF be particularly dangerous in this patient while he awaits intervention?"
+  }
+]

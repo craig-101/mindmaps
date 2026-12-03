@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old man with locally recurrent rectal cancer is referred for total pelvic exenteration with possible high sacrectomy. He has had chemoradiotherapy, takes long-acting oxycodone for pelvic pain, can manage 3 METs, and has albumin 29 g/L and Hb 98 g/L.",
+    "questions": [
+      "What does pelvic exenteration involve and what are the expected outcomes?",
+      "How would you assess and select him?",
+      "How would you prepare him for surgery?",
+      "What are your monitoring considerations for this operation?"
+    ],
+    "answer": [
+      {"h": "1. Surgery and outcomes", "points": [
+        "It is a **multicompartment en bloc resection** (≥2 contiguous of central, anterior, posterior and two lateral compartments) and is usually curative for advanced/recurrent pelvic cancer.",
+        "A **high sacrectomy (above S3) needs the prone position**; lateral compartment resection is the hardest, with **R1 rates up to 28%**.",
+        "For rectal cancer, **mortality is about 1% and 5-year survival up to 66%**, but **30-day major morbidity is 8–61%** and median stay >15 days.",
+        "**Quality of life returns to baseline by 2–3 months**, physical function by 6–12 months."
+      ]},
+      {"h": "2. Assessment and selection", "points": [
+        "The aim is an **R0 resection**; **poor function and a likely R2 resection are contraindications**; **age alone is not**, so assess frailty.",
+        "**ASA/Charlson comorbidity predicts complications.**",
+        "His **albumin <30–34 g/L indicates nutritional risk**; with **<4 METs a stress test is indicated** alongside CPET.",
+        "Look for **chemotherapy effects** (cardiotoxicity, lung fibrosis, neuropathy), **correct iron/B12** for his anaemia and cross-match."
+      ]},
+      {"h": "3. Preparation", "points": [
+        "Explain the **duration, ICU stay and possible staged surgery**.",
+        "Discuss beforehand the possibility of **remaining anaesthetised on ICU**.",
+        "**Psychological preparation** for stoma, body image and sexual function.",
+        "As he is opioid tolerant, enrol him in a **pain programme**; offer **prehabilitation** where possible."
+      ]},
+      {"h": "4. Monitoring", "points": [
+        "**Large-bore, central and arterial access.**",
+        "The **bladder catheter is lost once the ureters are divided**, so plan alternative urine and temperature monitoring.",
+        "**Avoid femoral cardiac output devices**; **pulse contour analysis is limited** by an open abdomen and haemorrhage.",
+        "**TOE is useful for acute events.**"
+      ]}
+    ],
+    "followup": "If the surgeons plan intraoperative radiotherapy for a close margin, what are the anaesthetic implications?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Eight hours into the same exenteration, estimated blood loss is 6 litres. The patient has been in Lloyd-Davies with steep Trendelenburg and the surgeons now want to turn him prone for the sacrectomy.",
+    "questions": [
+      "How will you manage fluids and blood loss?",
+      "What positioning injuries are you concerned about?",
+      "What are the risks of turning him prone now?",
+      "How will you manage his analgesia and early postoperative course?"
+    ],
+    "answer": [
+      {"h": "1. Fluids and blood", "points": [
+        "**Losses can exceed 20 L.** A **restrictive strategy (RELIEF) increased AKI**, so **goal-directed therapy is recommended by consensus**.",
+        "Aim for **Hb 70–100 g/L and normal clotting at the end**.",
+        "Use **viscoelastic testing, TXA, calcium and warming**.",
+        "**Cell salvage is controversial in cancer.**"
+      ]},
+      {"h": "2. Positioning injuries", "points": [
+        "Positions progress **Lloyd-Davies → lithotomy → prone/jackknife**.",
+        "**Leg ischaemia and compartment syndrome**: lower the legs periodically; **femoral, sciatic, obturator and fibular nerves** are at risk.",
+        "**Trendelenburg** causes **facial/laryngeal oedema, ischaemic optic neuropathy and brachial plexus injury**.",
+        "Preventing pressure and positioning injury needs **planning and vigilance**."
+      ]},
+      {"h": "3. The prone turn", "points": [
+        "**Turning prone may unmask hypovolaemia**, which is likely after 6 L of loss, so resuscitate first.",
+        "Use a **non-kinking tracheal tube**."
+      ]},
+      {"h": "4. Analgesia and postoperative care", "points": [
+        "Patients are **often opioid tolerant with complex pain**: paracetamol, ketamine and lidocaine.",
+        "**Load an epidural only once haemodynamically stable**; alternatives are intrathecal morphine or plane block catheters; treat neuropathic pain with gabapentinoids or amitriptyline.",
+        "Expect **ICU, sometimes still anaesthetised**, with **distributive shock from inflammation**, leaks, stoma ischaemia, flap failure, AKI and pressure injuries.",
+        "**Ileus**: early enteral or PN, watching for refeeding; analgesic weaning is slow, with pain team referral."
+      ]}
+    ],
+    "followup": "Is there any argument for propofol TIVA over volatile in this cancer surgery?"
+  }
+]

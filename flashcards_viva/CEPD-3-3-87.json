@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old man who smokes is listed for an Ivor Lewis oesophagectomy for a lower oesophageal adenocarcinoma arising in Barrett's oesophagus. He finished neoadjuvant chemotherapy 2 weeks ago. He can climb one flight of stairs but stops at the top. CPET shows an anaerobic threshold of 9 ml/kg/min.",
+    "questions": [
+      "What does an Ivor Lewis oesophagectomy involve, and what are the outcomes of this surgery?",
+      "How would you assess his perioperative risk?",
+      "Is the timing of surgery appropriate?",
+      "What level of postoperative care does he need?"
+    ],
+    "answer": [
+      {"h": "1. Surgery and outcomes", "points": [
+        "An Ivor Lewis procedure combines a **right thoracotomy and a laparotomy**; transthoracic approaches need **one-lung ventilation**, whereas a transhiatal approach avoids thoracotomy.",
+        "Overall **morbidity is about 40% and 30-day mortality about 10%**, falling to **<5% in high-volume units** doing >50 per year.",
+        "Complications are respiratory in 25%, cardiac in 12% and anastomotic leak in 16%; 5-year survival is about 25%.",
+        "Anaesthesia **influences outcome**, so the anaesthetic team should be trained in OLV, fluid management and thoracic epidurals."
+      ]},
+      {"h": "2. Risk assessment", "points": [
+        "Risk factors include **poor cardiopulmonary function and smoking**, a low PaO₂ and a low vital capacity.",
+        "The **Bartels score** weights general, cardiac, pulmonary and hepatic function (each scored 1–3 then weighted): 11–15 is low risk (2% mortality), 22–33 is high risk (25% mortality).",
+        "Functional capacity of **≥4 METs** (a flight of stairs) is reassuring; desaturation on exercise is a warning sign.",
+        "On CPET an **anaerobic threshold <11 ml/kg/min means high risk**, so his AT of 9 ml/kg/min puts him in the high-risk group.",
+        "Pre-operative scoring is used to **guide the level of care** he will need."
+      ]},
+      {"h": "3. Timing", "points": [
+        "After neoadjuvant therapy, surgery should **wait 4–6 weeks**, so 2 weeks is too soon.",
+        "**Delaying surgery for pre-operative feeding does not improve outcome**.",
+        "Do not **start β-blockers** without a clear indication."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "He needs **at least level 2 care**, with early involvement of an intensivist.",
+        "Monitor **SpO₂ for at least 3 days** and **ECG for 2–3 days**, because tachyarrhythmias are common.",
+        "Analgesia must **allow coughing and mobilisation**, ideally with a thoracic epidural and a dedicated pain team.",
+        "**Early jejunal feeding** is part of postoperative care."
+      ]}
+    ],
+    "followup": "How has the conduct and outcome of oesophagectomy changed since this review was written?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 58-year-old woman for a two-stage transthoracic oesophagectomy. During the thoracic phase on one-lung ventilation via a double-lumen tube, her blood pressure falls to 85/50 mmHg and urine output has been 20 ml/h for the last 2 hours. She weighs 70 kg. On day 5 postoperatively she develops new atrial fibrillation and a fever.",
+    "questions": [
+      "How would you ventilate her during one-lung ventilation?",
+      "What monitoring would you use, and how would you manage her fluids intraoperatively?",
+      "What analgesic technique would you choose, and why?",
+      "What is your concern on day 5, and how would you investigate?"
+    ],
+    "answer": [
+      {"h": "1. One-lung ventilation", "points": [
+        "The DLT should be placed by **trained users** and its position **checked with a bronchoscope**.",
+        "The original review suggested **pressure-controlled ventilation with a plateau <35 cmH₂O**, or tidal volumes of 8–10 ml/kg.",
+        "Current practice is **protective ventilation with 4–6 ml/kg**, which for her would be 280–420 ml.",
+        "Set **applied PEEP equal to intrinsic PEEP**."
+      ]},
+      {"h": "2. Monitoring and fluids", "points": [
+        "Use an **arterial line and CVP**, urine output and temperature, with **cardiac output monitoring in high-risk patients**; check blood gases, Hb and K⁺.",
+        "**Fluid losses are large**, and intra-operative hypotension and hypoxaemia are risk factors for poor outcome.",
+        "Give a **fluid challenge of 100–200 ml colloid**; a CVP rise **sustained >7 above baseline** suggests she is full.",
+        "Aim for **urine output >0.5 ml/kg/h**, which for her is >35 ml/h, so 20 ml/h is inadequate."
+      ]},
+      {"h": "3. Analgesia", "points": [
+        "A **thoracic epidural is preferred** (used in 74% of units) and is **superior to IV PCA**.",
+        "Analgesia **must allow coughing and mobilising**, because respiratory complications are the commonest problem.",
+        "A **dedicated pain team** should follow her up."
+      ]},
+      {"h": "4. Day 5: anastomotic leak", "points": [
+        "**New AF after day 3 means look for a leak**; leaks typically occur on **days 3–7**.",
+        "**Half of leaks are undiagnosed**, and AF or fever may be the only signs.",
+        "Postoperative care may need **bronchoscopy or minitracheostomy** for respiratory complications, and **early jejunal feeding** supports recovery.",
+        "Early involvement of an intensivist is important."
+      ]}
+    ],
+    "followup": "How would your plan differ if the surgeon chose a transhiatal approach?"
+  }
+]

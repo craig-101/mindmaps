@@ -1,0 +1,103 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old woman with COPD (FEV₁ 55% predicted) is listed for a video-assisted thoracoscopic (VATS) right lower lobectomy. Twenty minutes into one-lung ventilation her SpO₂ falls to 88%, and the surgeon reports that the operative lung is not collapsing well.",
+    "questions": [
+      "Why is VATS preferred for her, and what are its benefits?",
+      "How would you prepare for and conduct the anaesthetic?",
+      "What causes poor lung collapse, and how can collapse be improved?",
+      "How would you manage her hypoxaemia?"
+    ],
+    "answer": [
+      {"h": "1. Why VATS", "points": [
+        "VATS avoids a thoracotomy and **rib spreading**, giving **less pain, morbidity and length of stay**.",
+        "It is **preferred for patients with poor reserve (FEV₁ < 60%)**, which includes her.",
+        "UK VATS lung resections rose from **15.7% (2005) to 47.3% (2015)**.",
+        "**Conversion** to open surgery is mainly for **bleeding**."
+      ]},
+      {"h": "2. Conduct", "points": [
+        "Site **two large-bore cannulae** if bleeding risk is significant, and an **arterial line** for major cases; a CVC is rarely needed.",
+        "**TIVA or volatile**: neither has been proven superior.",
+        "**Extreme lateral flexion** requires the patient to be secured and padded, and the **DLT position checked** afterwards.",
+        "**Recheck tube position after the final positioning**."
+      ]},
+      {"h": "3. Lung collapse", "points": [
+        "A **DLT or bronchial blocker** give similar results.",
+        "Poor collapse may be due to **tube misplacement, adhesions or COPD**, which is relevant in her case.",
+        "**Denitrogenate with 100% O₂** before isolation and **suction the operative lung** to speed collapse.",
+        "**Limit OLV time**, as it is linked to postoperative pulmonary complications; two-lung ventilate if surgery is delayed."
+      ]},
+      {"h": "4. Hypoxaemia", "points": [
+        "**Accept SpO₂ ≥ 90%**.",
+        "**Optimise ventilation of the dependent lung** and **optimise cardiac output**.",
+        "**CPAP to the operative lung** is used **last, low and slow**, because it interferes with the surgical view."
+      ]}
+    ],
+    "followup": "What analgesic options would you offer her, and how do they compare with thoracic epidural?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are anaesthetising a 63-year-old man for a robotic-assisted thoracic (RATS) lobectomy. The robot has been docked, the surgeon is at a remote console, and CO₂ is being insufflated into the chest. You have very limited access to the patient.",
+    "questions": [
+      "How does RATS differ from VATS, and what is the evidence for it?",
+      "What are the anaesthetic implications of limited access and the docked robot?",
+      "What are the effects of CO₂ insufflation?",
+      "How would you manage major bleeding or a cardiac arrest with the robot docked?"
+    ],
+    "answer": [
+      {"h": "1. RATS vs VATS", "points": [
+        "The surgeon works at a **remote console** with **360° instruments and a 3D HD view**.",
+        "Outcomes are **similar to VATS in cohort studies**, and RATS is **not routinely commissioned** by NHS England.",
+        "It costs about **$4,500 more per lobectomy** and has a **steep learning curve**, with long early cases.",
+        "It needs a **different approach from the whole team**, with defined robotic, gown and instrument assistant roles."
+      ]},
+      {"h": "2. Access and immobility", "points": [
+        "A **left DLT is preferred** as it is less prone to displacement; **confirm position after final positioning**.",
+        "Use a **clear head drape** and **secure lines** so they cannot snag.",
+        "With the robot arms fixed, the **table must not move** and **coughing or movement could be catastrophic**.",
+        "So give an **NMB infusion with quantitative monitoring**; also place a urinary catheter and IPC boots."
+      ]},
+      {"h": "3. CO₂ insufflation", "points": [
+        "Intrathoracic pressures of **5–10 cmH₂O** are used.",
+        "**Higher pressures cause hypotension and bradycardia**.",
+        "**Hypercapnia** occurs during OLV, so **avoid permissive hypercapnia if there is a risk of raised ICP**."
+      ]},
+      {"h": "4. Emergencies", "points": [
+        "**Bleeding**: the assistant controls it, then the robot is **undocked**.",
+        "**Uncontrolled bleeding**: release instruments, **undock** and convert to **thoracotomy**.",
+        "**Airway loss or arrest**: undock and **flatten the table**.",
+        "Keep a **clear path to undock the robot** and **rehearse drills as a team**, briefing roles before every list."
+      ]}
+    ],
+    "followup": "What are the relative contraindications to VATS, and which procedures remain technically difficult?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man is recovering after a VATS left upper lobectomy. Despite simple analgesia he reports severe pain on coughing, and he asks whether this procedure was meant to be 'keyhole and painless'. He is worried about long-term pain.",
+    "questions": [
+      "How painful is VATS, and what is the risk of chronic pain?",
+      "What regional techniques can be used, and what is the evidence?",
+      "When and how might a paravertebral block be placed?",
+      "What is the current status of awake, non-intubated VATS?"
+    ],
+    "answer": [
+      {"h": "1. Pain after VATS", "points": [
+        "Although VATS gives less pain than thoracotomy, **pain is still moderate to severe**.",
+        "**Chronic pain affects about 25%**, so good acute analgesia matters."
+      ]},
+      {"h": "2. Regional options", "points": [
+        "**Paravertebral block is non-inferior to thoracic epidural**.",
+        "**Serratus anterior and erector spinae plane blocks** are emerging alternatives."
+      ]},
+      {"h": "3. Placing a paravertebral", "points": [
+        "Paravertebral blocks can be **placed by the surgeon at port insertion**.",
+        "VATS uses a **utility port of 4–8 cm plus 2 ports**, or a uniportal approach, giving access for this."
+      ]},
+      {"h": "4. Awake VATS", "points": [
+        "**Non-intubated lung resection is not yet recommended**.",
+        "Success of VATS depends on **good lung isolation**, which a non-intubated technique cannot guarantee."
+      ]}
+    ],
+    "followup": "What are the risks of prolonged one-lung ventilation, and how would you limit them?"
+  }
+]

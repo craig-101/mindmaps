@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old man is brought in after a high-speed motorbike crash. HR 128, BP 82/50 mmHg, and he has not responded to 1 L of blood in the emergency department. His abdomen is difficult to assess. You are asked to perform an eFAST scan.",
+    "questions": [
+      "Why is early imaging important, and what does NICE recommend in this situation?",
+      "What does eFAST look for, and how would you perform it?",
+      "How accurate is FAST, and how should a negative scan be interpreted?",
+      "What causes false negative and false positive scans?"
+    ],
+    "answer": [
+      {"h": "1. Why image early", "points": [
+        "**Haemorrhage causes 30–40% of trauma deaths**, and clinical examination is unreliable in blunt abdominal trauma while vital signs miss hypovolaemia.",
+        "Each **3 min delay to laparotomy adds about 1% mortality**.",
+        "NICE recommends **FAST in unstable patients not responding** to resuscitation, as here; it is not a screen to decide on CT, and stable or responding patients should go to **immediate CT**."
+      ]},
+      {"h": "2. Technique", "points": [
+        "FAST looks for **haemoperitoneum and haemopericardium**; eFAST adds lung windows for **haemothorax and pneumothorax**. It takes 3–4 min at the bedside and can be repeated.",
+        "Use a **curvilinear or phased-array 3–5 MHz probe**, not a high-frequency linear probe; fresh blood is anechoic (black), clot becomes echogenic.",
+        "Start with the **RUQ (Morison's pouch)**, the most sensitive view, including the caudal liver tip; then LUQ above the spleen, pelvis (don't empty the bladder first) and subxiphoid or parasternal long axis for the pericardium.",
+        "Ask for a deep breath to see the posterior pericardium."
+      ]},
+      {"h": "3. Accuracy", "points": [
+        "Sensitivity **78.9%**, specificity **99.2%**: a positive scan **rules injury in**, a negative one **cannot rule it out**.",
+        "Sensitivity is **100% in hypotensive blunt trauma**, which is relevant to him.",
+        "Detection needs volume: about **668 ml in the RUQ supine** (444 ml head-down) and 157 ml in the pelvic view, compared with 100–250 ml on CT.",
+        "Ultrasound **beats supine CXR for pneumothorax**."
+      ]},
+      {"h": "4. Pitfalls", "points": [
+        "**False negatives**: early scan, clotted or delayed blood, **retroperitoneal bleeding**, bowel gas, obesity and surgical emphysema; serial FAST raises sensitivity from 69% to 85%.",
+        "**False positives**: ascites, dialysate, VP shunt fluid; up to 50 ml pelvic fluid can be normal in women; perinephric fat (double line sign).",
+        "For pneumothorax, bullae, adhesions and contusions can mislead.",
+        "Most errors occur in the operator's **first 10 scans**."
+      ]}
+    ],
+    "followup": "He suffers a cardiac arrest in the resuscitation room. What role does ultrasound play now?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 29-year-old woman at 30 weeks' gestation is brought in after a car crash. She is tachycardic but normotensive. A 6-year-old child from the same vehicle is also being assessed.",
+    "questions": [
+      "What are the advantages of FAST in pregnancy, and how should she be positioned?",
+      "Her FAST is negative. What else must be done?",
+      "Is FAST useful in the injured child?",
+      "What other emerging roles for eFAST exist?"
+    ],
+    "answer": [
+      {"h": "1. Pregnancy", "points": [
+        "FAST involves **no radiation or contrast**.",
+        "Scan her in **left lateral tilt** to avoid aortocaval compression.",
+        "Accuracy is **similar to non-pregnant patients**."
+      ]},
+      {"h": "2. Negative scan", "points": [
+        "A negative FAST does not rule out intra-abdominal injury, as sensitivity is limited.",
+        "Arrange an **early CTG** to look for **placental abruption**.",
+        "Interpret results alongside mechanism and repeat scans as the picture evolves."
+      ]},
+      {"h": "3. Children", "points": [
+        "Paediatric sensitivity is only **66%**, with specificity 98%.",
+        "**NICE does not advocate FAST in children**, so a negative scan offers little reassurance."
+      ]},
+      {"h": "4. Future roles", "points": [
+        "**Prehospital eFAST** has similar accuracy.",
+        "A **flat IVC** indicates a poor prognosis.",
+        "In traumatic cardiac arrest, absent cardiac motion has an **NPV of 99% for survival**."
+      ]}
+    ],
+    "followup": "Why should the bladder not be emptied before the pelvic view, and how much free fluid is needed before the pelvic view becomes positive?"
+  }
+]

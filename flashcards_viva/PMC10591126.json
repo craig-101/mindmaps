@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are working in a district hospital in sub-Saharan Africa. A 26-year-old woman at term needs a category 1 caesarean section for fetal distress. She has had antepartum bleeding and her heart rate is 135 bpm. A non-physician anaesthesia provider has prepared for a spinal.",
+    "questions": [
+      "What is the scale of the problem of maternal mortality in this setting?",
+      "Is spinal anaesthesia appropriate for her? When would you avoid it?",
+      "How would you manage hypotension after a spinal?",
+      "What dangers are associated with spinal anaesthesia in this context?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "Global maternal mortality fell from **339 to 223 per 100,000** between 2000 and 2020.",
+        "In Africa (ASOS) caesarean complications are **2–3× higher but mortality about 50× higher**.",
+        "**Haemorrhage and anaesthesia complications** drive deaths; low workforce density, non-physician providers, unsupervised juniors and unreliable electricity, oxygen and pulse oximetry contribute.",
+        "There is **little LMIC-specific evidence**, and confidential enquiries are rare."
+      ]},
+      {"h": "2. Is spinal appropriate?", "points": [
+        "Spinal is the **safest choice for most caesareans**, but is sometimes used inappropriately to avoid GA.",
+        "Avoid spinal if **hypovolaemia or major haemorrhage is expected**, or with **unexplained tachycardia >120–140**.",
+        "With bleeding and a heart rate of 135 bpm, she meets these warning criteria, so GA should be weighed carefully."
+      ]},
+      {"h": "3. Hypotension", "points": [
+        "Hypotension occurs in **>70% of cases and is severe in >20%**.",
+        "Use a **prophylactic vasopressor infusion**, ideally phenylephrine, or ephedrine, metaraminol or etilefrine.",
+        "Give **adrenaline boluses if refractory**.",
+        "**Recognise a high spinal** early."
+      ]},
+      {"h": "4. Spinal dangers", "points": [
+        "**Intrathecal tranexamic acid** given in error carries **high mortality**, presenting as seizures and arrhythmias after an apparently 'failed' spinal; prevent with **separate storage and labelling**.",
+        "**Conversion to GA** may be needed for a failed or partial block, long surgery or instability, but the **airway is harder once draped**; weigh GA risk before converting for pain.",
+        "Intrathecal morphine should be used **only with monitoring**, an example of a context-sensitive guideline."
+      ]}
+    ],
+    "followup": "Why is the caesarean section rate in many African countries considered too low?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 19-year-old primigravida at 36 weeks is brought in after an eclamptic seizure. Her GCS is 12 and BP is 175/115 mmHg. She needs urgent caesarean delivery in a hospital with limited resources.",
+    "questions": [
+      "What is the role of neuraxial anaesthesia in hypertensive disorders of pregnancy?",
+      "What are the specific anaesthetic concerns at GA for her?",
+      "How would you optimise the obstetric airway?",
+      "How can systems and training improve safety in this setting?"
+    ],
+    "answer": [
+      {"h": "1. Hypertensive disorders", "points": [
+        "Hypertensive disorders are a **leading cause of death**, often with late presentation.",
+        "**Spinal is safe in uncomplicated severe pre-eclampsia**.",
+        "**After eclampsia with GCS ≤14, GA with neuroprotection** is indicated, which applies to her."
+      ]},
+      {"h": "2. GA concerns", "points": [
+        "She has **twice the risk of desaturation at intubation**.",
+        "The **pressor response to laryngoscopy must be controlled**.",
+        "**Hypoxaemia is common during obstetric GA**, and less GA exposure leads to **deskilling**."
+      ]},
+      {"h": "3. Airway optimisation", "points": [
+        "**Head-up 25° and ramping**.",
+        "**Preoxygenate to FeO₂ >0.9** and use **apnoeic oxygenation**.",
+        "**Gentle mask ventilation ≤20 cmH₂O**.",
+        "**Release cricoid if laryngoscopy is difficult**."
+      ]},
+      {"h": "4. Systems and training", "points": [
+        "**Train doctors and non-physician providers to deliver safe GA**, using Macintosh skills, simulation and online teaching.",
+        "Address **language barriers and communication**.",
+        "**Better anaesthesia documentation** and **context-sensitive guidelines** adapted to local resources.",
+        "**Identify high-risk women early**."
+      ]}
+    ],
+    "followup": "How would you recognise an inadvertent intrathecal injection of tranexamic acid?"
+  }
+]

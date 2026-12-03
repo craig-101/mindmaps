@@ -1,0 +1,111 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old ex-smoker with COPD is listed for a right upper lobectomy for carcinoma. He becomes breathless after one flight of stairs. Spirometry: FEV₁ 1.6 l (48% predicted), FVC 62% predicted; RV/TLC 55%. Room-air arterial PaCO₂ is normal.",
+    "questions": [
+      "How would you assess his fitness for one-lung anaesthesia and resection?",
+      "Which features place him at high risk?",
+      "Describe the physiology of the lateral position and of one-lung ventilation.",
+      "How would you plan his anaesthesia and postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "Assess him **as if for a pneumonectomy**.",
+        "Poor exercise tolerance and **pulmonary hypertension** are warning features.",
+        "With an **FEV₁ < 2 l**, up to **40%** of patients develop postoperative respiratory failure.",
+        "**Hypercapnic** patients are unlikely to tolerate one-lung anaesthesia; his normal PaCO₂ is reassuring.",
+        "**No single test** predicts postoperative respiratory failure, so the overall picture matters."
+      ]},
+      {"h": "2. High-risk predictors", "points": [
+        "His **FEV₁ of 48% predicted** is below the 50% threshold.",
+        "His **RV/TLC of 55%** exceeds 50%.",
+        "Other predictors are **FVC or maximum breathing capacity < 50% predicted** and a **predicted postoperative FEV₁ < 0.85 l**."
+      ]},
+      {"h": "3. Physiology", "points": [
+        "In the lateral position about **60% of blood flow goes to the dependent lung**, but **ventilation favours the upper lung**.",
+        "Dependent lung FRC is reduced by the **weight of the mediastinum and the diaphragm**, and **opening the chest worsens V/Q mismatch**.",
+        "During OLV the theoretical shunt is up to **50%**, but **gravity and surgical compression** reduce it.",
+        "**Hypoxic pulmonary vasoconstriction halves flow** to the collapsed lung, leaving net flow to it of about **20%**."
+      ]},
+      {"h": "4. Plan", "points": [
+        "**IPPV** with **rapid-offset agents**.",
+        "TIVA spares HPV, but this has shown **little clinical gain** over volatiles.",
+        "**Thoracic epidural** reduces pulmonary complications; a **paravertebral catheter** is an alternative.",
+        "Before two-lung ventilation, **suction and re-inflate** the collapsed lung; obtain a **chest X-ray in recovery**.",
+        "He needs **HDU care** for physiotherapy, drain management and careful fluids."
+      ]}
+    ],
+    "followup": "Why might increasing cardiac output with an inotrope actually worsen his oxygenation during one-lung ventilation?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You have placed a left-sided double-lumen tube in a 58-year-old woman for a left lower lobectomy. Twenty minutes after starting one-lung ventilation in the right lateral position, her SpO₂ falls from 97% to 86%. Airway pressure is 34 cmH₂O.",
+    "questions": [
+      "Why did you choose a left-sided tube, and how is it sized and positioned?",
+      "How would you manage the hypoxaemia, in order?",
+      "How would you adjust her ventilation given the high airway pressure?",
+      "Which drugs and interventions affect hypoxic pulmonary vasoconstriction?"
+    ],
+    "answer": [
+      {"h": "1. Double-lumen tube", "points": [
+        "A **left-sided DLT** is usually used because a right-sided tube risks **occluding the right upper lobe** bronchus.",
+        "Typical sizes are **39–41 Fr in males and 37–39 Fr in females**.",
+        "Rotate it **90° after passing the cords**; depth is about 29 cm in males.",
+        "**Confirm position with a fibrescope** and **recheck after turning** the patient."
+      ]},
+      {"h": "2. Hypoxaemia sequence", "points": [
+        "Increase **FiO₂ to 1.0** and **check the tube position with the fibrescope**.",
+        "**Suction**, check the circuit and **maintain cardiac output**.",
+        "Apply **CPAP 5–10 cmH₂O to the upper (operative) lung**: this is the most effective single measure.",
+        "Then add **PEEP to the lower lung**, **re-inflate** the operative lung intermittently, or ask the surgeon to **clamp the pulmonary artery**."
+      ]},
+      {"h": "3. Ventilation", "points": [
+        "The 2002 review suggested **Vt 10 ml/kg**, but **reducing Vt if pressure exceeds 30 cmH₂O** and increasing the rate by about **20%**.",
+        "**Permissive hypercapnia** is acceptable, with careful fluid management.",
+        "Current practice is **protective ventilation with Vt 4–6 ml/kg and PEEP**."
+      ]},
+      {"h": "4. Hypoxic pulmonary vasoconstriction", "points": [
+        "**Volatiles below 1 MAC** have only a small effect; **isoflurane at 1 MAC causes about 21% inhibition**.",
+        "**Propofol, ketamine and opioids** have no effect on HPV.",
+        "**Vasodilators inhibit HPV**, increasing shunt.",
+        "**PEEP and vasopressors** applied to the ventilated lung can **divert blood towards the collapsed lung**."
+      ]}
+    ],
+    "followup": "What options exist for lung isolation in a patient with a known difficult airway, or in an emergency?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man is in the emergency department with massive haemoptysis from a known right-sided bronchiectatic cavity. He is coughing large volumes of blood and his SpO₂ is 90% on high-flow oxygen.",
+    "questions": [
+      "What are the indications for lung isolation, and where does this case fit?",
+      "What options do you have to isolate the lung in an emergency?",
+      "Would you use a bronchial blocker or a DLT if he needs ventilation postoperatively?",
+      "What are his postoperative care needs after thoracotomy?"
+    ],
+    "answer": [
+      {"h": "1. Indications", "points": [
+        "**Absolute** indications are to **isolate infection or haemorrhage**, which is his situation.",
+        "Other absolute indications include **bronchopleural fistula, giant bulla** and **lung lavage** for alveolar proteinosis.",
+        "**Relative** indications are surgical access to the lung, oesophagus, aorta or spine."
+      ]},
+      {"h": "2. Emergency isolation", "points": [
+        "A **single-lumen tube** can be advanced **endobronchially** in an emergency.",
+        "To enter the **left main bronchus**, turn the **head to the right** with the **tube concavity facing backwards**.",
+        "With a right-sided bleed, intubating the left bronchus protects the healthy left lung.",
+        "A DLT or bronchial blocker can be considered once he is stabilised."
+      ]},
+      {"h": "3. Blocker or DLT", "points": [
+        "A **bronchial blocker** is useful in children and with a difficult airway.",
+        "It also **avoids a tube change** if he needs ventilation after surgery, since a single-lumen tube remains in place.",
+        "Whatever the device, **confirm position with a fibrescope**."
+      ]},
+      {"h": "4. Postoperative care", "points": [
+        "**Suction and re-inflate** the lung before resuming two-lung ventilation.",
+        "Obtain a **chest X-ray in recovery**.",
+        "Provide **epidural or paravertebral analgesia**.",
+        "He needs **HDU care** for physiotherapy, drains and fluid management."
+      ]}
+    ],
+    "followup": "How would you check DLT position by auscultation, and what does each finding suggest?"
+  }
+]

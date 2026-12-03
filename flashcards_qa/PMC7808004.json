@@ -1,0 +1,14 @@
+[
+{"q": "What are the advantages of MRI over CT in neuroimaging?", "a": ["No ionising radiation", "Better contrast resolution", "Many different sequences available", "More sensitive, detecting more pathology"], "topic": "Why MRI"},
+{"q": "Describe the basic physical principle of MRI.", "a": "MRI images hydrogen protons, which precess at the Larmor frequency; an RF pulse brings them into phase and the signal is derived from their T1 and T2 relaxation.", "topic": "Physics basics"},
+{"q": "What are the uses of FLAIR, DWI and SWI MRI sequences?", "a": ["FLAIR: suppresses CSF signal", "DWI: detects acute ischaemia", "SWI: detects blood products (e.g. microbleeds)"], "topic": "Sequences"},
+{"q": "List the hazards of the MRI environment relevant to anaesthetists.", "a": ["Ferromagnetic projectiles", "Pacemakers and old aneurysm clips", "RF heating of implants", "Noise – ear protection needed", "Claustrophobia and long scans requiring stillness"], "topic": "Magnet hazards"},
+{"q": "How do you ensure safety when anaesthetising a patient in MRI?", "a": ["Safety checklist for everyone entering", "MR-conditional equipment only (monitors, pumps)", "Check implant cards early", "Plan sedation or GA for long scans", "Remove unstable patients from the scanner for resuscitation"], "topic": "Key points"},
+{"q": "What are the risks of gadolinium contrast?", "a": "Reactions are rare, but it can cause nephrogenic systemic fibrosis, so use caution in renal failure; avoid it in pregnancy.", "topic": "Gadolinium"},
+{"q": "Why does CT remain the first-line neuroimaging investigation?", "a": "It is fast, accessible and has few contraindications; MRI is chosen when CT cannot answer the clinical question.", "topic": "CT still first"},
+{"q": "What are the advantages of MRI in acute stroke?", "a": ["DWI becomes bright within minutes", "Better than CT for the posterior fossa", "DWI/FLAIR mismatch helps in wake-up stroke", "Detects small infarcts"], "topic": "Stroke"},
+{"q": "What is the role of MRI in traumatic brain injury?", "a": "It identifies diffuse axonal injury (SWI shows microbleeds) and brainstem injury, and helps with prognosis.", "topic": "Trauma"},
+{"q": "Which infective and inflammatory conditions are well demonstrated on MRI?", "a": ["Encephalitis (HSV affects temporal lobes)", "Abscess: restricted diffusion", "Demyelination", "PRES"], "topic": "Infection & inflammation"},
+{"q": "List the indications for urgent spinal MRI.", "a": ["Cord compression", "Epidural abscess or haematoma", "Discitis", "Urgent if there is a new neurological deficit"], "topic": "Spine"},
+{"q": "What tumour and vascular pathology does MRI help to characterise?", "a": ["Characterisation of masses", "Metastases with contrast", "Venous sinus thrombosis", "Vascular malformations"], "topic": "Tumours & vessels"}
+]

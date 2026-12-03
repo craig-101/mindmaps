@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about the inflammatory response. A patient has a deep contaminated wound on the forearm, and over the next 24 hours the area becomes red, hot, swollen and painful.'",
+    "questions": [
+      "What are the components of the inflammatory response?",
+      "What can trigger it?",
+      "Which mediators are responsible for each feature?",
+      "Which cells and mediators act in the early phase?"
+    ],
+    "answer": [
+      {"h": "1. Components", "points": [
+        "**Vasodilation** increases blood flow, giving heat and redness.",
+        "**Increased capillary permeability** allows swelling.",
+        "**Leucocyte chemotaxis and migration** brings cells to the site.",
+        "Cells and plasma enzyme systems are **activated** to deal with the insult."
+      ]},
+      {"h": "2. Triggers", "points": [
+        "**Exotoxins** secreted by replicating bacteria.",
+        "**Endotoxin (LPS)** released when bacteria lyse; endotoxin also activates complement.",
+        "Viruses that kill cells directly.",
+        "Non-infective trauma and chemical or physical injury."
+      ]},
+      {"h": "3. Mediators by action", "points": [
+        "**Permeability**: histamine, bradykinin and C5a.",
+        "**Chemotaxis**: C5a, LTB₄, IL-8 and PAF.",
+        "**Fever**: IL-1, IL-6, TNF-α and PGE₂.",
+        "**Pain**: PGE₂ and bradykinin.",
+        "Several mediators appear in more than one list, illustrating the **overlap and redundancy** of the system."
+      ]},
+      {"h": "4. Early phase", "points": [
+        "**Mast cells and platelets** are the key early cells.",
+        "**Histamine and serotonin are preformed** and released immediately.",
+        "**Arachidonic acid metabolites are synthesised** on demand.",
+        "Platelets form thrombi and promote fibrin deposition."
+      ]}
+    ],
+    "followup": "Where in the circulation does leucocyte adhesion take place, and what modulates it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner moves on: 'Compare innate and acquired immunity, then tell me about the role of cytokines. Why do you think so many anti-cytokine drugs have failed in sepsis trials?'",
+    "questions": [
+      "Compare innate and acquired immunity.",
+      "Describe the roles of T-cells and antibodies.",
+      "How do neutrophils and macrophages kill organisms?",
+      "What are cytokines, and why have anti-cytokine therapies failed in sepsis?"
+    ],
+    "answer": [
+      {"h": "1. Innate vs acquired", "points": [
+        "**Innate immunity is non-specific** and needs no prior exposure: skin and mucosal barriers, lysozyme, gastric acid, cilia, cough and vomiting.",
+        "**Acquired immunity needs prior antigen exposure** and is specific.",
+        "Both innate and acquired immunity drive inflammation."
+      ]},
+      {"h": "2. Lymphocytes and antibodies", "points": [
+        "B-cells become **plasma cells** that make antibodies of classes M, G, A, D and E.",
+        "The **Fab** portion binds antigen and the **Fc** portion carries out effector functions.",
+        "**Helper T-cells** secrete cytokines; **cytotoxic T-cells** kill virus-infected, tumour and graft cells.",
+        "**Th1** cells drive cellular immunity and **Th2** cells humoral immunity; this balance may decide sepsis outcome."
+      ]},
+      {"h": "3. Phagocytes", "points": [
+        "Neutrophils have a short blood **half-life of 4–10 h**.",
+        "They engulf organisms into a **phagolysosome**.",
+        "The **respiratory burst** uses NADPH oxidase to make superoxide; reactive oxygen species are also implicated in ARDS, hyperoxia and paraquat toxicity.",
+        "Macrophages **present antigen** and release eicosanoids."
+      ]},
+      {"h": "4. Cytokines and sepsis", "points": [
+        "Cytokines are **hormone-like messengers** acting in a paracrine or autocrine way, via receptors that alter gene transcription.",
+        "They include interleukins, TNFs, interferons, CSFs and chemokines.",
+        "**Pro-inflammatory**: TNF-α, IL-1, IL-6, IL-8; **anti-inflammatory**: IL-4, IL-10, IL-13. The balance resembles the coagulation system.",
+        "Because actions are **overlapping and redundant**, blocking a single mediator fails; anti-cytokine sepsis trials remain negative.",
+        "By contrast, **anti-TNF** therapy is used successfully in rheumatoid arthritis."
+      ]}
+    ],
+    "followup": "Name the plasma enzyme systems involved in inflammation and the anaphylatoxins of complement."
+  }
+]

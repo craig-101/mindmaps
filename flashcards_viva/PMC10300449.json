@@ -1,0 +1,78 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old, 80 kg man was admitted with an NSTEMI and treated with IV unfractionated heparin. On day 7 his platelet count has fallen from 240 to 90 × 10⁹/l and he has developed a deep vein thrombosis. Angiography shows left main stem disease and the surgeons want to perform urgent CABG.",
+    "questions": [
+      "What is the likely diagnosis and its pathophysiology?",
+      "How would you confirm the diagnosis?",
+      "How does this affect the timing of surgery and the choice of anticoagulant for bypass?",
+      "How would you use bivalirudin for his bypass?"
+    ],
+    "answer": [
+      {"h": "1. HIT type 2", "points": [
+        "This is likely **heparin-induced thrombocytopenia type 2**: IgG antibodies to the **heparin–PF4 complex**, typically appearing at 5–14 days.",
+        "It is an **immune thrombotic syndrome**, not just an antibody: platelet activation, thrombin generation and endothelial damage cause **thrombosis in 30–50%**.",
+        "Type 1 is different: non-immune, occurs at 48–72 h and is benign.",
+        "His risk factors include **IV unfractionated heparin for >4 days** (UFH carries more risk than LMWH)."
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "Calculate the **4T score**: thrombocytopenia, timing, thrombosis and other causes. A score <3 is low probability (NPV >99%); >5 is high.",
+        "An **ELISA detects the antibody but not the syndrome**, so a positive result alone does not prove HIT.",
+        "A **functional (serotonin release) assay confirms** the diagnosis.",
+        "Antiplatelet drugs can cause **false negatives** in functional testing, relevant in a cardiac patient."
+      ]},
+      {"h": "3. Timing and choice (ASH guidance)", "points": [
+        "In acute or subacute A HIT, ideally **delay surgery until the functional assay is negative** (about 100 days).",
+        "His surgery is urgent, so **bivalirudin is preferred**.",
+        "Alternatives are **plasma exchange followed by heparin**, or **heparin combined with tirofiban or iloprost**; tirofiban is given at 0.4 µg/kg/min for 30 min then 0.1 µg/kg/min.",
+        "Cangrelor is unreliable against HIT-mediated platelet activation.",
+        "Subacute B or remote HIT can receive heparin; whichever approach, **involve haematology early** and monitor platelets for 5–10 days afterwards."
+      ]},
+      {"h": "4. Bivalirudin", "points": [
+        "A **bivalent direct thrombin inhibitor**, acting on both free and clot-bound thrombin.",
+        "Dosing: **prime 50 mg, bolus 1 mg/kg (80 mg) and infusion 2.5 mg/kg/h (200 mg/h)**.",
+        "Half-life 25 min; 80% cleared by proteolysis and 20% renally. Target **ACT >2.5× baseline (>300 s)**.",
+        "There is **no reversal agent**: manage with ultrafiltration, dialysis and clotting factors.",
+        "Because it is broken down by proteolysis, **stagnant blood clots**: recirculate shunts every 15–20 min."
+      ]}
+    ],
+    "followup": "If he also had severe renal failure, which anticoagulant would you choose and what are its drawbacks?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with antiphospholipid syndrome and previous DVTs is listed for mitral valve surgery on cardiopulmonary bypass. Her baseline ACT is prolonged. On the same list is a 38-year-old man with severe haemophilia A requiring aortic valve replacement.",
+    "questions": [
+      "Why is anticoagulation for bypass difficult in antiphospholipid syndrome, and how would you manage it?",
+      "How do other inherited thrombophilias affect bypass anticoagulation?",
+      "How would you manage the patient with haemophilia A?",
+      "What problem might a haemophilia patient on emicizumab pose?"
+    ],
+    "answer": [
+      {"h": "1. Antiphospholipid syndrome", "points": [
+        "It is **thrombotic in vivo but prolongs clotting tests in vitro**, so her **baseline ACT is raised** and heparin response is unpredictable.",
+        "Use a **Celite ACT**, which is less affected than kaolin, aiming for **>480 s**.",
+        "Give **heparin 300–400 IU/kg**.",
+        "Protamine requirement is lower: often **half the calculated dose or less**."
+      ]},
+      {"h": "2. Other thrombophilias", "points": [
+        "**Factor V Leiden** is the commonest inherited thrombophilia (5% heterozygous), causing resistance to activated protein C: heterozygotes have 7×, homozygotes 80× thrombosis risk.",
+        "It carries risks of graft occlusion and stroke, but **standard heparin, ACT and protamine** are used.",
+        "**Protein C deficiency** (0.2–0.5%; homozygous 7× risk) and **protein S deficiency** (heterozygous 9× risk; homozygous lethal) also increase graft occlusion risk.",
+        "In protein C and S deficiency use standard or higher heparin; antifibrinolytic use is variable.",
+        "In general, thrombophilia **alters anticoagulant pharmacodynamics and monitoring**."
+      ]},
+      {"h": "3. Haemophilia A", "points": [
+        "Haemophilia A is factor VIII deficiency (B is factor IX); **bleeding tracks the factor level**.",
+        "**Check for factor inhibitors** before surgery.",
+        "**Replace factor to >80–100% on the morning of surgery**; restoring factor activity normalises clotting tests.",
+        "Then give heparin to an **ACT >450 s**, and use tranexamic acid.",
+        "Involve haematology early."
+      ]},
+      {"h": "4. Emicizumab", "points": [
+        "Emicizumab makes the **ACT and aPTT unpredictable**, so standard monitoring of heparin anticoagulation becomes unreliable.",
+        "This must be planned for with haematology in advance."
+      ]}
+    ],
+    "followup": "How does bleeding in haemophilia C differ from haemophilia A and B?"
+  }
+]

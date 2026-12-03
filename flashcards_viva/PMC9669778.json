@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 61-year-old man has 3 years of axial low back pain, NRS 7/10, despite physiotherapy and analgesics. He has a permanent pacemaker. Two diagnostic medial branch blocks at L4–5 and L5–S1 each gave him 85% relief. He is listed for lumbar radiofrequency denervation.",
+    "questions": [
+      "Does he meet selection criteria for RF denervation?",
+      "Explain how conventional RF lesioning works and how you would place the cannula.",
+      "Describe how you would perform the procedure.",
+      "What special precautions does his pacemaker require, and what are the risks?"
+    ],
+    "answer": [
+      {"h": "1. Selection", "points": [
+        "Facet joint pain accounts for **31–55% of back pain**; RF is used **only after conservative management fails**.",
+        "**NICE**: NRS ≥5, failed non-surgical care and **one positive block**.",
+        "**SIS**: **two blocks with ≥80% relief**, because single-block false positives reach **41%**; he meets both.",
+        "**≥70% relief on blocks predicts >50% RF success**; it is **not a cure** but can be repeated."
+      ]},
+      {"h": "2. Mechanism and placement", "points": [
+        "**RF alternating current (~500 kHz)** causes ionic friction and **heat**, denaturing protein to lesion the nerve.",
+        "Monopolar RF uses an active electrode with a **dispersive skin pad**, heating to **80–90°C for 60–90 s** (nerve damage starts from 45°C).",
+        "The lesion is **ovoid along the tip**, so the cannula must lie **parallel to the nerve**.",
+        "It is **non-selective**, so precise placement is essential; it causes Wallerian degeneration and **nerves regenerate**."
+      ]},
+      {"h": "3. Procedure", "points": [
+        "IV access; **sedation is not routine**.",
+        "**Fluoroscopy is the gold standard**, with ultrasound as an adjunct.",
+        "**Motor stimulation at 2 Hz, 1–2 V is mandatory for medial branch** lesioning; sensory testing at 50 Hz, 0.4–0.6 V.",
+        "**Inject local anaesthetic before lesioning**: it gives analgesia and a larger lesion; save images in **≥2 planes**."
+      ]},
+      {"h": "4. Pacemaker and risks", "points": [
+        "Get **cardiology input** and consider **fixed-rate mode**; place the **ground pad away from the generator**.",
+        "Spinal cord stimulators must be **switched off**; bipolar RF may be safer with implanted devices.",
+        "Risks: **bleeding, infection, intravascular injection, vasovagal** episodes and **failure** (reduced by diagnostic blocks).",
+        "Large lesions risk **root damage, skin burns and dysaesthesia**; avoid mixed nerves."
+      ]}
+    ],
+    "followup": "What does the evidence show for lumbar RF denervation, and why was the MINT trial criticised?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Radiofrequency is used in several ways. Compare conventional, cooled and pulsed RF, and tell me what affects the size of the lesion.'",
+    "questions": [
+      "What factors affect lesion size?",
+      "How do bipolar and cooled RF differ from conventional RF?",
+      "What is pulsed RF and how might it work?",
+      "Give some indications for RF techniques beyond facet joint pain."
+    ],
+    "answer": [
+      {"h": "1. Lesion size", "points": [
+        "**Charring raises impedance** and limits spread, so raise the temperature slowly.",
+        "A **larger-gauge** cannula gives exponentially more heating.",
+        "**Pre-injected LA or saline increases lesion volume** by convection.",
+        "**Scar, vessels and gravity** distort the lesion."
+      ]},
+      {"h": "2. Bipolar and cooled", "points": [
+        "**Bipolar**: two close electrodes create **strip lesions**, used for the SIJ.",
+        "**Cooled RF**: a water-cooled tip at about **60°C** avoids charring.",
+        "Cooled RF makes **larger, spherical lesions**, allowing a **perpendicular approach** (knee, hip)."
+      ]},
+      {"h": "3. Pulsed RF", "points": [
+        "**20 ms bursts with 480 ms pauses for 90 s**, keeping the tip **≤42°C**.",
+        "It is **neuromodulation, not destruction**.",
+        "Proposed mechanisms: **descending inhibition, C-fibre long-term depression, c-fos** expression.",
+        "**Fewer risks but shorter relief (≤6 months)**, and weaker evidence."
+      ]},
+      {"h": "4. Other indications", "points": [
+        "**DRG pulsed RF** for radiculopathy.",
+        "**Gasserian ganglion** for trigeminal neuralgia; **genicular nerves** for knee osteoarthritis.",
+        "**Cordotomy** for unilateral cancer pain; **splanchnic** nerves for pancreatic cancer pain."
+      ]}
+    ],
+    "followup": "A patient on an anticoagulant is listed for genicular RF. Can the anticoagulant continue?"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your department wants to understand why junior anaesthetists rarely speak up when they have safety concerns in theatre. A colleague suggests interviewing trainees and using thematic analysis. Tell me about this approach.'",
+    "questions": [
+      "Why is a qualitative approach appropriate for this question?",
+      "What is thematic analysis and what types are there?",
+      "How would you design the interviews and sample participants?",
+      "How would you address bias?"
+    ],
+    "answer": [
+      {"h": "1. Why qualitative", "points": [
+        "**Quantitative research asks what and how many**; **qualitative research asks why**, exploring social complexity.",
+        "Speaking up, drug errors and hand hygiene are typical examples where behaviour is shaped by social factors.",
+        "Thematic analysis is a **good entry point for new qualitative researchers**."
+      ]},
+      {"h": "2. Thematic analysis", "points": [
+        "Data are **coded**, codes are grouped into **themes**, and patterns and connections are sought.",
+        "It is **a method, not a methodology**, and can be combined with grounded theory or phenomenology.",
+        "It is **not content analysis**, which counts frequency.",
+        "**Inductive (general-purpose)** analysis searches open-mindedly; **applied (deductive)** analysis uses a pre-existing framework; **semantic** analysis describes explicit content."
+      ]},
+      {"h": "3. Interviews and sampling", "points": [
+        "Address **ethics**: consent, confidentiality, **power differentials** (important with trainees) and harm.",
+        "**Semi-structured interviews** are most common; **open-ended questions** give richer data, and **sensitising concepts** focus attention.",
+        "Use **purposive, non-probability sampling**, either homogeneous or maximum-variation.",
+        "Collect and analyse **concurrently**; **saturation often occurs at 12–17 interviews in a homogeneous group** — stop when new interviews add little and say how you judged that."
+      ]},
+      {"h": "4. Bias and reflexivity", "points": [
+        "**Bias is inevitable, so make it explicit**: declare the researchers' **positionality** in the methods.",
+        "Ask **reflexive questions** and use **at least two analysts**.",
+        "**Member checking** with participants confirms interpretation.",
+        "Contrasting viewpoints in the team **improve validity**."
+      ]}
+    ],
+    "followup": "What does software such as NVivo do, and what can it not do, in thematic analysis?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a published qualitative study of anaesthetists' experiences of drug errors, analysed using thematic analysis. 'You have the transcripts — talk me through how the analysis is done, then how you would judge the quality of this paper.'",
+    "questions": [
+      "Describe Braun and Clarke's six phases of thematic analysis.",
+      "How should codes be defined and managed?",
+      "Who should do the analysis?",
+      "How would you appraise the quality of a thematic analysis paper?"
+    ],
+    "answer": [
+      {"h": "1. Six phases", "points": [
+        "**1: Familiarise** — read the transcripts and note ideas; **2: Generate codes** with definitions.",
+        "**3: Search for themes** linking codes; **4: Review themes** — do the excerpts fit each theme and do the themes reflect the whole data set? Draw a **thematic map**.",
+        "**5: Define and name** themes and subthemes.",
+        "**6: Report** with **vivid participant quotes**; themes should answer the research question, with quotes in tables or supplements if word-limited."
+      ]},
+      {"h": "2. Codes", "points": [
+        "**Write a definition for every code** before applying it widely; definitions typically start 'participant describes…'.",
+        "A typical scheme has **15–50 codes**, and **early transcripts are recoded** as the scheme develops.",
+        "Interviews are audio-recorded and transcribed; NVivo, Atlas, Dedoose or Excel can help, but **software sorts — it does not analyse**. Small data sets can use pen, paper and scissors."
+      ]},
+      {"h": "3. Who analyses", "points": [
+        "Ideally the **whole team is involved**.",
+        "Practically, **one or two people code** and others read samples.",
+        "**Regular meetings** agree codes and themes, and contrasting viewpoints improve validity."
+      ]},
+      {"h": "4. Appraisal", "points": [
+        "Is the **method named and referenced** (e.g. Braun and Clarke)?",
+        "Are the **team, their biases and experience** described?",
+        "What **steps were taken for rigour**, and do **verbatim quotes support the themes**?",
+        "Use the **JBI checklist** to critique a qualitative paper; rigour, confirmability and reliability can be demonstrated with systematic approaches."
+      ]}
+    ],
+    "followup": "What is meant by data saturation and how should researchers report it?"
+  }
+]

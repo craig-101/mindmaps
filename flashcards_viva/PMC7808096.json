@@ -1,0 +1,83 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: \"A company has developed a new antiemetic that is cheaper than ondansetron. They want to show it works just as well. A previous trial comparing the two found no significant difference (p = 0.3). Can we conclude they are equivalent?\"",
+    "questions": [
+      "Can a negative superiority trial show that two drugs are the same?",
+      "Why would you use a non-inferiority design here rather than a placebo-controlled trial?",
+      "What is the non-inferiority margin, and how is it chosen?",
+      "How would you interpret the confidence interval from a non-inferiority trial?",
+      "What are the type 1 and type 2 errors in this setting?"
+    ],
+    "answer": [
+      {"h": "1. Superiority tests can't show sameness", "points": [
+        "**Absence of evidence is not evidence of absence**: a non-significant p-value does not show the drugs are the same.",
+        "**'No difference' is just one value within the confidence interval**, which may also include important differences.",
+        "**Underpowered trials give wide CIs**, so they easily fail to find a difference.",
+        "Samples **cannot prove populations identical**, so **don't read a negative superiority trial as equivalence**."
+      ]},
+      {"h": "2. Why non-inferiority", "points": [
+        "New drugs may be **cheaper or easier, not better**.",
+        "When an effective treatment exists, a **placebo comparison is unethical**.",
+        "So the new drug is compared with an **active control**, aiming to show it is **'not worse'** rather than 'better'."
+      ]},
+      {"h": "3. The margin (δ)", "points": [
+        "The **largest loss of effect we would accept** in exchange for the new drug's other advantages.",
+        "It must be **set and documented before the trial**.",
+        "It must **preserve benefit over placebo**, which may need a **meta-analysis of placebo-controlled trials** of the control drug."
+      ]},
+      {"h": "4. Interpreting the CI", "points": [
+        "**CI entirely above the margin**: non-inferior.",
+        "**CI crosses the margin**: inconclusive.",
+        "**CI wholly below the margin**: inferior.",
+        "**CIs are clearer than p-values** here; equivalence needs the CI within **−δ to +δ**, tested by **two one-sided tests (TOST)**."
+      ]},
+      {"h": "5. Error types", "points": [
+        "The **null hypothesis** is that the new drug is worse by at least the margin.",
+        "**Type 1 error**: calling an inferior drug non-inferior.",
+        "**Type 2 error**: calling a non-inferior drug inferior.",
+        "Their rates are still **α and β**."
+      ]}
+    ],
+    "followup": "If the trial shows non-inferiority, can the authors then claim the new drug is superior?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: \"You are planning a non-inferiority trial of a new analgesic against morphine, using pain score as the outcome. The standard deviation of the score is 8 and the margin you will accept is 5. You expect no true difference.\"",
+    "questions": [
+      "How would you calculate the sample size?",
+      "Why can a poorly conducted non-inferiority trial 'succeed'?",
+      "What is assay sensitivity, and how can bias favour the new drug?",
+      "What is biocreep?",
+      "Which analysis population would you use: intention-to-treat or per protocol?"
+    ],
+    "answer": [
+      {"h": "1. Sample size", "points": [
+        "**n per arm = 2(Z₁₋β + Z₁₋α)²σ² / (Δ − δ)²**, usually with **one-sided α 2.5% and power 0.9**.",
+        "With no expected difference this simplifies to **21 × (σ/δ)²**.",
+        "Here 21 × (8/5)² = 21 × 2.56 ≈ **54 per arm**."
+      ]},
+      {"h": "2. Poor trials succeed", "points": [
+        "In superiority trials sloppiness hides differences and the trial fails, but here **sloppy design favours finding non-inferiority**.",
+        "This **rewards poor practice**, so these trials **need extra rigour**."
+      ]},
+      {"h": "3. Assay sensitivity and bias", "points": [
+        "**Assay sensitivity** asks whether the trial could have detected a difference; **insensitive measures always show 'no difference'**.",
+        "**Beware surrogate outcomes**; copy the methods that originally showed the drug–placebo effect.",
+        "**Underdosing the control** or recruiting **easy-to-treat groups** favours the new drug, so ask whether the control was dosed properly.",
+        "Indirect comparison with old placebo trials needs **similar patients and doses**."
+      ]},
+      {"h": "4. Constancy and biocreep", "points": [
+        "**Constancy**: the control must work **as well as it used to**, but practice changes over decades.",
+        "**Biocreep**: successive non-inferior drugs drift, each slightly worse than the last.",
+        "We **may end up accepting a drug no better than placebo**, so look for biocreep across successive trials."
+      ]},
+      {"h": "5. ITT vs per protocol", "points": [
+        "**ITT** measures the effect of **prescribing** the drug; **per protocol** measures the effect of **taking** it.",
+        "**ITT makes the arms look alike**, which biases towards non-inferiority.",
+        "So **per protocol is preferred**, and the result is most convincing **if both analyses agree**."
+      ]}
+    ],
+    "followup": "How would the design differ if you wanted to show the two analgesics were equivalent rather than non-inferior?"
+  }
+]

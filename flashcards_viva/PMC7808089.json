@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old, 70 kg man has a severe traumatic brain injury with a post-resuscitation GCS of 6. He is sedated and ventilated on the neuro ICU with an ICP bolt; ICP has risen to 28 mmHg. His BP is 90/50 mmHg despite fluids and Na⁺ is 138 mmol/l.",
+    "questions": [
+      "Explain why ICP rises after brain injury.",
+      "How does osmotherapy reduce ICP?",
+      "Would you choose mannitol or hypertonic saline for him, and at what dose?",
+      "What does the evidence say about which agent is better?"
+    ],
+    "answer": [
+      {"h": "1. Monro–Kellie", "points": [
+        "As brain volume increases, **CSF is first displaced into the spinal space** and **venous blood is squeezed out**.",
+        "Once these compensations are exhausted, **ICP rises exponentially**.",
+        "This leads to **herniation or loss of cerebral blood flow**.",
+        "Severe TBI (GCS 3–8) has **mortality of 20–30%**, and the goal is to **prevent secondary injury**."
+      ]},
+      {"h": "2. Mechanism of osmotherapy", "points": [
+        "Both agents **raise plasma osmolality**, drawing water out and **dehydrating neurons and endothelium**.",
+        "They **lower blood viscosity**, improving oxygen delivery.",
+        "Improved delivery causes **pial vasoconstriction, which reduces cerebral blood volume** and so ICP.",
+        "HTS has a **reflection coefficient of 1.0** versus 0.9 for mannitol, so mannitol **may leak into the brain**."
+      ]},
+      {"h": "3. Choice: hypertonic saline", "points": [
+        "Choose by **volume and sodium status**: he is **hypotensive with a normal Na⁺**, which favours **HTS**.",
+        "HTS gives **sustained volume expansion**, which helps maintain **CPP in hypotension**.",
+        "Mannitol would cause a **diuresis after ~45 min**, risking further **hypotension and low CPP**.",
+        "Dose: 3% at about 2 ml/kg (**about 140 ml for 70 kg**) or 7.5% at 1–2 ml/kg; 3% can be given peripherally, but stronger solutions are usually given centrally."
+      ]},
+      {"h": "4. Evidence", "points": [
+        "**Many meta-analyses show no clear winner**.",
+        "Kamel's meta-analysis found HTS lowered ICP by **about 2 mmHg more** than mannitol.",
+        "The trials are **small and heterogeneous**.",
+        "**Effect on neurological outcome and mortality is unproven**; osmotherapy is one part of a **tiered Brain Trauma Foundation approach**."
+      ]}
+    ],
+    "followup": "When would you prefer mannitol over hypertonic saline?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman with a traumatic brain injury has received repeated doses of mannitol over 3 days for raised ICP. She has a high urine output, her Na⁺ is 152 mmol/l and K⁺ is 3.1 mmol/l. A colleague suggests switching to 7.5% saline.",
+    "questions": [
+      "Describe the pharmacology of mannitol.",
+      "What adverse effects of mannitol might explain her results?",
+      "What are the risks of hypertonic saline in her case?",
+      "How should osmotherapy be stopped and monitored?"
+    ],
+    "answer": [
+      {"h": "1. Mannitol", "points": [
+        "Mannitol is a **polyol of 182 Da** that is **filtered but not reabsorbed** by the kidney.",
+        "This produces an **osmotic diuresis after about 45 min**.",
+        "Dose is **0.25–2 g/kg over 30–60 min**, via a **large peripheral vein**.",
+        "It may also act as a **free-radical scavenger**."
+      ]},
+      {"h": "2. Mannitol harms", "points": [
+        "Diuresis causes **loss of K⁺, Mg²⁺ and phosphate**, which fits her hypokalaemia.",
+        "Fluid loss can cause **hypotension and low CPP**, so **urine losses should be replaced**.",
+        "**Hyperosmolar renal failure** can occur.",
+        "Mannitol may leak into the brain and cause **rebound oedema**."
+      ]},
+      {"h": "3. Hypertonic saline risks", "points": [
+        "HTS causes **hypernatraemia**: sodium should be capped at **about 155 mmol/l**, and she is already at 152.",
+        "**Hyperchloraemic acidosis**.",
+        "**Pulmonary oedema** in patients with heart failure.",
+        "**Theoretical myelinolysis**; 7.5% is usually given centrally and the cannula flushed afterwards."
+      ]},
+      {"h": "4. Stopping and monitoring", "points": [
+        "**Avoid an abrupt stop** after prolonged use; **wean gradually**.",
+        "**Check sodium, chloride and osmolality regularly**.",
+        "Local guidelines should **state concentration and dose**, because many formulations exist, and use **equiosmolar comparisons**."
+      ]}
+    ],
+    "followup": "Why should urine losses be replaced after giving mannitol?"
+  }
+]

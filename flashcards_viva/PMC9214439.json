@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the ED where paramedics are performing CPR on a 58-year-old man who collapsed at a shopping centre. A bystander started compression-only CPR and a public access AED delivered one shock. He remains in VF. Bag-mask ventilation is proving difficult, and two attempts at i.v. access have failed.",
+    "questions": [
+      "What does the epidemiology tell us about out-of-hospital arrest, and which links of the chain of survival matter most?",
+      "How should the airway be managed according to the 2021 ERC guidelines?",
+      "How will you give drugs, and have the drug recommendations changed?",
+      "What is the role of point-of-care ultrasound and eCPR?"
+    ],
+    "answer": [
+      {"h": "1. Epidemiology and systems", "points": [
+        "OHCA incidence in Europe is **67–170 per 100,000 per year**, and only about **8% survive to discharge**.",
+        "The **early links of the chain of survival matter most**: recognition, early call to EMS, **bystander CPR and public access defibrillation**.",
+        "So **early community response saves lives**, as this bystander and AED illustrate.",
+        "Because of COVID-19, bystanders are advised to **avoid mouth-to-mouth and give compression-only CPR plus AED**."
+      ]},
+      {"h": "2. Airway", "points": [
+        "Use a **stepwise approach: bag-mask → SGA → tracheal tube only if ventilation fails**.",
+        "In OHCA, outcomes with **BVM or i-gel are at least as good as with intubation**.",
+        "**Intubate only if the operator has a high success rate.**",
+        "**Waveform capnography is mandatory** after intubation: **no trace = wrong place**."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "Use the **intraosseous route if i.v. access fails after two attempts**, which applies here.",
+        "**Adrenaline and amiodarone recommendations are unchanged.**",
+        "BLS is also **largely unchanged from 2015**."
+      ]},
+      {"h": "4. POCUS and eCPR", "points": [
+        "POCUS should be used by **skilled operators only**, looking for **tamponade and pneumothorax**.",
+        "It must **minimise interruptions to CPR**, for example using a **subxiphoid view**.",
+        "**eCPR (VA-ECMO)** can be used when conventional CPR fails, but this is a **weak recommendation for selected patients in expert centres**."
+      ]}
+    ],
+    "followup": "How do the RCUK guidelines relate to the ERC guidelines, and why were these guidelines published in 2021 rather than 2020?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same 58-year-old man achieves ROSC after 25 minutes. His ECG shows anterior ST elevation. He remains intubated and ventilated, BP 85/50 mmHg, lactate rising. Two days later on ICU his temperature reaches 38.2°C and he has myoclonic jerks; the family ask whether he will wake up.",
+    "questions": [
+      "What are your immediate priorities after ROSC?",
+      "What haemodynamic targets would you aim for?",
+      "How will you manage temperature and seizures?",
+      "How and when will you prognosticate?"
+    ],
+    "answer": [
+      {"h": "1. Coronary intervention", "points": [
+        "He has STEMI, so he needs **emergency angiography and PCI**.",
+        "Emergency angiography should also be **considered if there is ongoing ischaemia** without ST elevation."
+      ]},
+      {"h": "2. Haemodynamic targets", "points": [
+        "Aim for a **MAP >65 mmHg**; his current BP of 85/50 gives a MAP of about 62 mmHg, which is below target.",
+        "Target **urine output 0.5 ml/kg/h**.",
+        "Aim for a **normal or falling lactate**, which his rising lactate does not meet."
+      ]},
+      {"h": "3. Neuroprotection", "points": [
+        "The **TTM trial found no difference between 33°C and 36°C**.",
+        "**Actively prevent fever >37.7°C for 72 h**, so his 38.2°C must be treated.",
+        "Treat **seizures with levetiracetam or valproate**."
+      ]},
+      {"h": "4. Prognostication", "points": [
+        "**Prognosticate no earlier than 72 h**; on day 2 it is too early to answer the family definitively.",
+        "Use a **multimodal algorithm** rather than one test.",
+        "Examination: **pupillary and corneal reflexes and myoclonus**; investigations: **NSE, SSEP, EEG and CT/MRI**.",
+        "Plan **rehabilitation and follow-up of survivors**."
+      ]}
+    ],
+    "followup": "What are the specific causes and management priorities in a traumatic cardiac arrest?"
+  }
+]

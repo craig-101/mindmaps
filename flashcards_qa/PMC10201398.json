@@ -1,0 +1,103 @@
+[
+ {
+  "q": "State the normal ranges for arterial pH, hydrogen ion concentration and PaCO₂, and describe how CO₂ is carried in blood.",
+  "a": "pH 7.35-7.45 with [H⁺] around 40 nmol/L, and PaCO₂ 4.1-6.1 kPa (unaffected by age). CO₂ is carried as bicarbonate, dissolved CO₂ and carbamino compounds, the latter about one third of transport (Haldane effect).",
+  "topic": "CO₂ basics"
+ },
+ {
+  "q": "Describe the chemoreceptor control of ventilation in response to carbon dioxide.",
+  "a": [
+   "Central chemoreceptors in the medulla provide 80% of the CO₂ response as CO₂ crosses the blood-brain barrier generating H⁺ in the ECF",
+   "Peripheral carotid body receptors respond fast and show interaction between hypoxia and CO₂",
+   "The response is linear with a slope of about 15 L/min/kPa"
+  ],
+  "topic": "Chemoreceptors"
+ },
+ {
+  "q": "What is the apnoeic threshold, and why does it matter under general anaesthesia?",
+  "a": "It is the PaCO₂ below which ventilatory drive ceases; the cortex overrides it when awake but not under general anaesthesia, so a hypocapnic anaesthetised patient remains apnoeic.",
+  "topic": "Chemoreceptors"
+ },
+ {
+  "q": "What factors modify the ventilatory response to carbon dioxide?",
+  "a": [
+   "Reduced by opioids, volatile agents, sedatives and obesity; volatiles shift the curve right and flatten the slope (not at 0.2 MAC)",
+   "Pregnancy increases sensitivity via progesterone",
+   "Chronic hypercapnia reduces sensitivity (submariners, COPD)",
+   "Doxapram increases the slope but side-effects limit its use"
+  ],
+  "topic": "Modifiers"
+ },
+ {
+  "q": "List the causes of respiratory alkalosis.",
+  "a": [
+   "Hypoxaemia - the commonest cause",
+   "Anxiety, blood in the CNS, stimulation of lung nociceptors",
+   "Iatrogenic hyperventilation, reduced by use of capnography",
+   "Altitude - hypoxic ventilatory decline then acclimatisation"
+  ],
+  "topic": "Respiratory alkalosis"
+ },
+ {
+  "q": "Classify the causes of respiratory acidosis.",
+  "a": [
+   "Increased inspired CO₂: rebreathing or equipment fault",
+   "Increased CO₂ production: sepsis, laparoscopy, malignant hyperthermia, thyrotoxicosis",
+   "Alveolar hypoventilation anywhere from respiratory centre to nerve, muscle, chest wall or airway",
+   "Increased dead space: low tidal volume, low cardiac output, pulmonary embolism, emphysema",
+   "Renal compensation occurs over hours to days"
+  ],
+  "topic": "Respiratory acidosis"
+ },
+ {
+  "q": "Describe dead space and its anaesthetic significance, particularly in children.",
+  "a": [
+   "Normal dead space is about 150 ml, roughly one third of tidal volume",
+   "Anatomical dead space is 3.3 ml/kg in infants falling to 2 ml/kg in adults",
+   "Alveolar dead space arises from high ventilation/perfusion regions",
+   "A small tidal volume makes dead space a larger fraction, and apparatus dead space matters greatly in small children"
+  ],
+  "topic": "Dead space"
+ },
+ {
+  "q": "What are the cellular effects of hypercapnia?",
+  "a": [
+   "Soluble adenylyl cyclase senses CO₂ and bicarbonate",
+   "Anti-inflammatory effects: reduced NF-κB, IL-6 and TNF",
+   "But impaired phagocytosis and bacterial killing",
+   "Reduced alveolar Na⁺/K⁺-ATPase impairing fluid clearance, and impaired alveolar epithelial repair"
+  ],
+  "topic": "Cellular effects"
+ },
+ {
+  "q": "Describe the systemic effects of acute hypercapnia.",
+  "a": [
+   "Sympathetic activation opposes direct myocardial depression; at PaCO₂ 7 kPa cardiac output rises with a small rise in blood pressure and flushing",
+   "Pulmonary vascular resistance rises by about a third, risking right ventricular strain and acute cor pulmonale",
+   "Narcosis, with unconsciousness above about 12 kPa",
+   "Right shift of the oxygen dissociation curve (Bohr effect)",
+   "Always check CO₂ production as well as ventilation when a patient becomes hypercapnic"
+  ],
+  "topic": "Organ effects"
+ },
+ {
+  "q": "How does PaCO₂ affect cerebral blood flow?",
+  "a": "Flow rises 22-45% per kPa above normal and falls 7-22% per kPa below normal, increasing until PaCO₂ of about 10 kPa; pial arterioles are the main site of control and the response is lost in severe hypotension.",
+  "topic": "Cerebral blood flow"
+ },
+ {
+  "q": "What is permissive hypercapnia, and what is the evidence for it?",
+  "a": "Accepting a PaCO₂ above 6.1 kPa as part of lung-protective ventilation, which reduces ARDS mortality; large cohorts link hypercapnia itself to increased mortality, so benefit comes only as part of lung-protective ventilation and severe hypercapnia should be avoided where possible.",
+  "topic": "Permissive hypercapnia"
+ },
+ {
+  "q": "What strategies can limit carbon dioxide accumulation in a ventilated patient with ARDS?",
+  "a": [
+   "Recruitment, PEEP and attention to driving pressure",
+   "Increasing respiratory rate; prone positioning",
+   "Bicarbonate has no proven benefit and may cause paradoxical acidosis",
+   "Extracorporeal CO₂ removal has shown no 90-day mortality benefit"
+  ],
+  "topic": "Limiting CO₂"
+ }
+]

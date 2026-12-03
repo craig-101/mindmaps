@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your department has noticed that many patients arrive in recovery cold after surgery, and you are asked to lead a quality improvement project to fix this. How would you get started?'",
+    "questions": [
+      "What framework would you use to structure the project?",
+      "How would you write the aim, and whom would you involve?",
+      "How would you understand the causes before choosing a change?",
+      "What tools can you use to map the system?"
+    ],
+    "answer": [
+      {"h": "1. Model for Improvement", "points": [
+        "Quality improvement builds on the work of **W. Edwards Deming**; the IHI **Model for Improvement** combines three questions with PDSA cycles.",
+        "The **three questions**: What are we trying to accomplish? How will we know a change is an improvement? What changes can we make?",
+        "Changes are then **tested with Plan–Do–Study–Act cycles**.",
+        "The project has a life cycle **from initiation to formal closure**."
+      ]},
+      {"h": "2. SMART aim and team", "points": [
+        "The aim should be **SMART: specific, measurable, attainable, relevant and time bound**, and should say **why the change matters**.",
+        "A SMART aim **focuses the project** and makes measurement possible.",
+        "Build a **multidisciplinary team including all key stakeholders**, and **patients where possible**.",
+        "**Articulate the case for change** to gain support."
+      ]},
+      {"h": "3. Root causes", "points": [
+        "**Don't jump to solutions** — the obvious fix may not address the real cause.",
+        "Use the **five whys** to drill down to an underlying cause.",
+        "A **fishbone (Ishikawa) diagram** groups causes under patient, staff, policy, equipment and environment."
+      ]},
+      {"h": "4. Mapping the system", "points": [
+        "Draw a **process map with the team** so that everyone sees the real pathway.",
+        "**Swim-lane diagrams** show which staff group does each step.",
+        "The **A3 method** summarises the problem and plan on a single sheet.",
+        "**Driver diagrams** link proposed changes to the aim."
+      ]}
+    ],
+    "followup": "Where do quality improvement projects most often stall, and how can you keep momentum?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Your team has decided to test active warming in the anaesthetic room for elective orthopaedic patients. How will you know whether it works?'",
+    "questions": [
+      "What types of measure would you use? Give examples.",
+      "What principles govern data collection in QI, and how does it differ from audit?",
+      "Describe how you would run a PDSA cycle.",
+      "How would you evaluate and close the project?"
+    ],
+    "answer": [
+      {"h": "1. Types of measure", "points": [
+        "**Outcome measure** — for example, surgical site infection rate; outcome measures are preferred where available.",
+        "**Process measure** — for example, the proportion of patients with **temperature >36°C on arrival** in recovery.",
+        "**Balancing measure** — for example, the **cost of warming**, to detect unintended consequences elsewhere.",
+        "**Measurement is the ruler of improvement.**"
+      ]},
+      {"h": "2. Data principles", "points": [
+        "**Agree definitions** in advance; data may be counts, percentages, ratios or intervals.",
+        "**Use existing electronic data** where possible and **collect a baseline before changing anything**.",
+        "Collect **just enough data**: frequent small samples, **not audit-style complete capture**.",
+        "**Run charts** show whether change has occurred; reduce sampling once the process is stable.",
+        "**Feed back data quickly** to maintain motivation."
+      ]},
+      {"h": "3. PDSA cycle", "points": [
+        "**Plan** a small test, with actions, expected results and who, when and where; start with **one change in one location**.",
+        "**Do** the test.",
+        "**Study** both the expected and the unexpected results.",
+        "**Act**: adapt, adopt or abandon the change; **failed tests teach as much as successes**.",
+        "Balance planning, doing and studying, and have a **communication plan**."
+      ]},
+      {"h": "4. Evaluate and close", "points": [
+        "Ask whether **the aim was met**.",
+        "Ask whether the **resources used were justified**.",
+        "**Share the learning** with others.",
+        "**Close the project formally**."
+      ]}
+    ],
+    "followup": "If the warming change works in orthopaedics, how would you go about spreading it to other specialties?"
+  }
+]

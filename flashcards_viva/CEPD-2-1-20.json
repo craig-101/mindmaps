@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 9-year-old girl with spina bifida, who has had multiple previous operations and does intermittent self-catheterisation, is listed for a revision of her ventriculoperitoneal shunt. Her mother says her hands swell when she blows up balloons and that she reacts to kiwi fruit.",
+    "questions": [
+      "Why is she at high risk of latex allergy, and what other groups are at risk?",
+      "What types of reaction to latex are there?",
+      "How would you prepare the ward and the theatre for her?",
+      "Does her allergy change your anaesthetic technique?"
+    ],
+    "answer": [
+      {"h": "1. Risk groups", "points": [
+        "Children with **spina bifida** have latex allergy rates of **up to 60%**, compared with <1% of the general population.",
+        "**Multiple operations and catheterisation** mean repeated mucosal exposure to latex.",
+        "Healthcare workers (7–14%) and women are also at higher risk.",
+        "**Cross-reacting food allergy** to banana, avocado, kiwi or chestnut is a marker, so her kiwi reaction is relevant."
+      ]},
+      {"h": "2. Reaction types", "points": [
+        "**Irritant dermatitis** is not an allergy at all.",
+        "**Type IV contact dermatitis** is a delayed reaction to the processing chemicals added during manufacture.",
+        "**Type I IgE-mediated** reactions are to the latex proteins (14 antigenic proteins from the sap of Hevea brasiliensis) and cause anaphylaxis.",
+        "Mast cells degranulate, releasing histamine and tryptase. Exposure can be airborne, IV or mucosal."
+      ]},
+      {"h": "3. Preparation", "points": [
+        "**Communicate**: label the notes, wristband, bed and door; keep latex-free gloves at the bedside; warn phlebotomy, physio and theatre; check ward BP cuffs.",
+        "Put her **first on the list**.",
+        "Remove all latex items; **latex-free gloves for everyone** is the single most useful precaution.",
+        "Use a prepared **latex-free box**, latex-free syringes and giving sets, tape over injection ports and remove rubber bungs before drawing up drugs.",
+        "Use filters and laminar flow, with signs on the theatre doors; surgical kit is the team's responsibility too."
+      ]},
+      {"h": "4. Technique", "points": [
+        "The anaesthetic **technique is unchanged** by the allergy; GA or regional are equally acceptable.",
+        "**Premedication does not prevent reactions**, so it should not give false reassurance.",
+        "The protection comes from avoiding exposure, not from the drugs chosen."
+      ]}
+    ],
+    "followup": "If her history were strong but a RAST test was negative, how would you interpret that?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old theatre nurse is undergoing a laparotomy. Forty minutes into surgery she becomes profoundly hypotensive with widespread erythema and a rise in airway pressure. No drugs have been given for 30 minutes. The surgeon has been using standard latex gloves.",
+    "questions": [
+      "Why should you suspect latex as the cause?",
+      "How will you manage the reaction?",
+      "What are the key steps after the acute event?",
+      "How should she be investigated?"
+    ],
+    "answer": [
+      {"h": "1. Suspect latex", "points": [
+        "Latex reactions typically start **20–60 min after exposure**, unlike the rapid onset after IV drugs.",
+        "She is a **healthcare worker**, a group with 7–14% prevalence.",
+        "Exposure can be airborne, IV or mucosal, and the surgeon's latex gloves are a **direct source**."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "**Stop the exposure**: everyone changes to latex-free gloves.",
+        "Give **100% oxygen**.",
+        "**Adrenaline 50–100 µg IV in increments**, titrated to response.",
+        "Then IV fluids, antihistamine and hydrocortisone; treat latex anaphylaxis like **any other anaphylaxis**, following current AAGBI guidance."
+      ]},
+      {"h": "3. After the reaction", "points": [
+        "**Check the airway before extubation**, as oedema may have developed.",
+        "Admit to **ICU/HDU for 24 h**.",
+        "After any latex reaction patients should **recover for at least 1 h** before returning to a ward, because reactions can be delayed."
+      ]},
+      {"h": "4. Investigation", "points": [
+        "Send **mast cell tryptase at 1 h**.",
+        "Refer to an allergy clinic for specialist skin prick and intradermal testing; she should wear a MedicAlert bracelet.",
+        "**RAST is safe but has about 25% false negatives**; a strong history with a negative test should still be treated as allergic.",
+        "**Challenge tests are hazardous**. Save samples of suspected items for testing.",
+        "As a healthcare worker this may also become an occupational issue."
+      ]}
+    ],
+    "followup": "What questions should be asked of every patient at preoperative assessment to screen for latex allergy?"
+  }
+]

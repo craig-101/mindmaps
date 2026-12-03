@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Tell me about the 2026 MBRRACE-UK report, Saving Lives, Improving Mothers' Care.'",
+    "questions": [
+      "What was the maternal mortality rate and how has it changed?",
+      "What were the leading causes of death?",
+      "What inequalities and characteristics of the women who died were highlighted?",
+      "What did the report find about quality of care?"
+    ],
+    "answer": [
+      {"h": "1. Headline rate", "points": [
+        "**252 women died** during or up to 6 weeks after pregnancy in 2022–24, a rate of **12.80 per 100,000 maternities** (1,969,321 women gave birth).",
+        "This is **20% higher than 2009–11**, with **no significant change** from the last report.",
+        "**Direct deaths 117 (5.94 per 100,000)**, **indirect deaths 135 (6.86 per 100,000)**, so indirect causes account for **54%**."
+      ]},
+      {"h": "2. Leading causes", "points": [
+        "**Blood clots (VTE) remain the leading cause (42)**, followed by **heart disease (39)**, **mental health conditions (35)** and **epilepsy and stroke (30)**.",
+        "Infection (excluding COVID-19) caused 26; **COVID-19 deaths fell from 30 to 6**.",
+        "**For the first time, no women died from complications of anaesthesia**.",
+        "From 6 weeks to 1 year there were **322 further deaths**, with **suicide the leading cause (61)**; mental health causes made up a third."
+      ]},
+      {"h": "3. Inequalities and characteristics", "points": [
+        "**Black women died at 2.7× the rate of White women** (32 vs 12 per 100,000); Asian women 1.3×.",
+        "The **most deprived were at 1.9× the risk** of the least deprived, and **age ≥35 nearly doubled risk** vs 25–29.",
+        "Of the women who died, **47% had known mental health problems, 61% were overweight or obese, 60% had pre-existing medical problems**, 21% experienced domestic abuse and 18% substance use."
+      ]},
+      {"h": "4. Quality of care", "points": [
+        "**178 women's care was reviewed in depth**.",
+        "**Better care may have changed the outcome in 61%**, and **care was good in only 16%**.",
+        "The key theme was **proactive, not reactive, care**."
+      ]}
+    ],
+    "followup": "What new recommendations did the report make about theatre and workforce capacity?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old woman, 2 days after caesarean section, is on a surgical ward because of bed pressures. She has re-attended once already. She is agitated with HR 125 bpm but a BP of 115/70 mmHg. You are called as the obstetric anaesthetist.",
+    "questions": [
+      "What concerns you about this presentation?",
+      "What lessons does MBRRACE-UK 2026 give on haemorrhage and sepsis?",
+      "How should early warning and critical care escalation be organised?",
+      "What are the anaesthetic lessons for antenatal planning?"
+    ],
+    "answer": [
+      {"h": "1. Concerns", "points": [
+        "**Young pregnant women compensate, then deteriorate fast**, so a normal BP is falsely reassuring.",
+        "**Tachycardia and agitation** may signal **concealed bleeding**; **hypotension is a late sign**.",
+        "**Repeat attendance is a red flag** for sepsis."
+      ]},
+      {"h": "2. Haemorrhage and sepsis", "points": [
+        "Recognise **concealed bleeding** from tachycardia and agitation.",
+        "**Trigger the MOH protocol at the decision for perimortem CS**.",
+        "**Think sepsis early**, with **rapid point-of-care access to antibiotics** and urgent prescribing processes."
+      ]},
+      {"h": "3. MEWS and critical care", "points": [
+        "Use the **maternity early warning score everywhere** the woman is in the hospital, including this surgical ward.",
+        "Have a **24/7 escalation route to ICU**.",
+        "Involve **ICU consultants in antenatal MDT planning** and appoint **named maternal critical care leads**."
+      ]},
+      {"h": "4. Anaesthetic lessons", "points": [
+        "**Plan for difficult IV access antenatally**: large-bore (>16G) access and consider IO.",
+        "Include the **obstetric anaesthetist in MDT planning**; the role is now **MDT leadership as much as technique**.",
+        "**Separate category 4 CS lists** and plan theatre capacity for rising caesarean rates."
+      ]}
+    ],
+    "followup": "What is the leading cause of maternal death between 6 weeks and 1 year after birth, and what does this imply for postnatal care?"
+  }
+]

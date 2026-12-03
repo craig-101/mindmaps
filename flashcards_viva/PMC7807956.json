@@ -1,0 +1,111 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about oxygen delivery. A patient on the ICU has a low SpO₂, another is profoundly anaemic, a third is in septic shock and a fourth was pulled from a house fire. All are hypoxic at the tissue level.'",
+    "questions": [
+      "Describe the oxygen cascade from inspired air to the mitochondria.",
+      "How would you classify hypoxia, and where do these patients fit?",
+      "Write the oxygen delivery equation and give normal adult values for delivery and consumption.",
+      "What happens to mixed venous saturation in histotoxic hypoxia, and why?"
+    ],
+    "answer": [
+      {"h": "1. The oxygen cascade", "points": [
+        "Inspired PO₂ is about **21 kPa**, falling to 19.8 kPa once the gas is humidified in the airways.",
+        "Alveolar PO₂ is around 14 kPa and arterial PO₂ around 13 kPa.",
+        "At the **mitochondria the PO₂ is only 1–2 kPa**, the final step of the cascade.",
+        "Tissue hypoxia can result from a **block anywhere in the cascade**, which is why a structured approach to causes is useful.",
+        "Alveolar PO₂ can be estimated from the alveolar gas equation, **PAO₂ ≈ PiO₂ − PACO₂/R**, and the A–a gradient helps spot V/Q or diffusion problems."
+      ]},
+      {"h": "2. Barcroft classification", "points": [
+        "**Hypoxaemic**: low arterial PO₂, for example altitude, lung disease or ARDS (the patient with a low SpO₂).",
+        "**Anaemic**: reduced carrying capacity from low Hb or a haemoglobinopathy (the anaemic patient).",
+        "**Circulatory or stagnant**: inadequate flow, as in shock of any type.",
+        "**Histotoxic**: cells cannot use the oxygen delivered, as in sepsis, cyanide or carbon monoxide (the septic and house-fire patients)."
+      ]},
+      {"h": "3. Oxygen delivery", "points": [
+        "**DO₂ = (1.34 × Hb × SaO₂ + 0.023 × PaO₂) × CO**: the bracket is arterial oxygen content and cardiac output carries it to the tissues.",
+        "Normal adult DO₂ is about **1,000 ml/min**.",
+        "Oxygen consumption (VO₂) is about **250 ml/min**, so the extraction ratio is roughly 25%.",
+        "This is why **mixed venous saturation is normally around 75%**: about a quarter of the delivered oxygen is taken up."
+      ]},
+      {"h": "4. Histotoxic hypoxia and SvO₂", "points": [
+        "In histotoxic hypoxia the tissues cannot use oxygen, so less is extracted and **SvO₂ rises**.",
+        "A high venous saturation therefore does not reassure: it can mean the cells are failing to use oxygen rather than being well supplied.",
+        "Sepsis, cyanide and carbon monoxide are the examples given, so this is relevant to both the septic and the house-fire patient."
+      ]}
+    ],
+    "followup": "Why does the kidney's erythropoietin-producing cell respond to anaemia when the carotid body does not?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A healthy volunteer breathes a hypoxic gas mixture in the laboratory. Talk me through how the body detects the hypoxaemia and how it responds.'",
+    "questions": [
+      "Describe the carotid body and how it senses hypoxia at the cellular level.",
+      "What exactly does the carotid body sense, and what does it miss?",
+      "How is the signal integrated centrally, and what is the ventilatory response over time?",
+      "Describe the cardiovascular and cerebral responses.",
+      "How do anaesthetic agents affect this system?"
+    ],
+    "answer": [
+      {"h": "1. The carotid body", "points": [
+        "The sensing cells are **type 1 glomus cells**, with afferents in the carotid sinus nerve, a branch of the glossopharyngeal nerve (IX); the aortic bodies signal via the vagus.",
+        "Hypoxia **closes TASK K⁺ channels**, causing depolarisation of the glomus cell.",
+        "Firing rises steeply once **PaO₂ falls to 8–10.5 kPa**."
+      ]},
+      {"h": "2. What it senses", "points": [
+        "The carotid body has a **very high blood flow for its metabolism**, so its venous saturation is almost the same as arterial (SvO₂ ≈ SaO₂).",
+        "As a result it senses **PaO₂ only**, not haemoglobin concentration or flow, so it does not detect anaemic or stagnant hypoxia.",
+        "In contrast, the renal EPO-producing cells sense both PaO₂ and Hb."
+      ]},
+      {"h": "3. Central integration and ventilation", "points": [
+        "Afferents synapse in the **nucleus tractus solitarius**, using glutamate acting on NMDA receptors.",
+        "The **pre-Bötzinger complex** generates the increased ventilatory drive, and the **RVLM** drives sympathetic output.",
+        "Tidal volume and rate both increase, but there is a **hypoxic ventilatory decline over about 30 minutes**.",
+        "With chronic exposure, such as at altitude, ventilation rises further."
+      ]},
+      {"h": "4. Cardiovascular and cerebral responses", "points": [
+        "Sympathetic activation raises **heart rate, blood pressure and cardiac output**.",
+        "Skin, renal and gut beds constrict while **brain, heart and skeletal muscle dilate**; in muscle, adenosine and NO cause functional sympatholysis.",
+        "Cerebral blood flow (about 0.5 ml/g/min) **nearly doubles once PaO₂ falls below 6.6 kPa**; deoxy-Hb converts nitrite to NO, and SNO-Hb and red cell ATP add to the dilation.",
+        "Hypocapnia from hyperventilation opposes this dilation, whereas asphyxia (hypoxia with hypercapnia) augments it."
+      ]},
+      {"h": "5. Anaesthetic effects", "points": [
+        "**Volatile agents blunt the carotid body response**, and anaesthetics generally blunt the hypoxic ventilatory response.",
+        "This matters postoperatively, when a patient may become hypoxaemic without mounting the expected increase in breathing."
+      ]}
+    ],
+    "followup": "How does the HIF pathway allow cells to sense oxygen, and what does it switch on in hypoxia?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the delivery suite where the CTG of a term fetus shows recurrent decelerations. Later the same day you are asked to see a 6-week-old infant on the ward who has become hypoxic and bradycardic during a respiratory illness.",
+    "questions": [
+      "What is the normal oxygen environment of the fetus?",
+      "How does the fetus respond to acute hypoxia, and how does this differ from the adult?",
+      "How do neonates and young children respond to hypoxia?",
+      "What is the significance of bradycardia in the hypoxic infant?"
+    ],
+    "answer": [
+      {"h": "1. Fetal oxygen environment", "points": [
+        "Umbilical venous PO₂ is only about **4 kPa**, with a saturation of about 50%.",
+        "The fetus therefore normally lives at oxygen tensions that would be severely hypoxaemic for an adult."
+      ]},
+      {"h": "2. Fetal response", "points": [
+        "Unlike the adult, whose main response is increased ventilation, the fetus **stops breathing movements**: its response is **cardiovascular**.",
+        "A **vagally mediated bradycardia** occurs, seen as decelerations on the CTG.",
+        "Peripheral vasoconstriction redistributes flow to the brain (**brain sparing**) and the fetus cuts its oxygen consumption.",
+        "Fetal hormones augment the vasoconstriction, and glucose and lactate rise."
+      ]},
+      {"h": "3. Neonates and children", "points": [
+        "Neonates have a **biphasic ventilatory response** and become bradycardic, reflecting immature responses.",
+        "Neonates remain vulnerable until these responses mature.",
+        "The **dive reflex** is thought to explain better survival after cold-water drowning in children."
+      ]},
+      {"h": "4. Bradycardia in a hypoxic child", "points": [
+        "**Bradycardia in a hypoxic child is ominous**: it reflects the fetal-type cardiovascular response rather than the adult tachycardia.",
+        "It should prompt immediate attention to oxygenation rather than being treated as a reassuring or isolated finding."
+      ]}
+    ],
+    "followup": "Why might a young child survive a prolonged cold-water immersion that an adult would not?"
+  }
+]

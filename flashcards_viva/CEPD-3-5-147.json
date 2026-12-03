@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old warehouse worker has had low back pain for 18 months. Scans show only minor degenerative change. He has stopped work, rests most of the day, and says his pain is 9/10. His wife now does everything for him.",
+    "questions": [
+      "Why does the medical model fail to explain his situation?",
+      "Describe the bio-psychosocial model of pain.",
+      "How can classical and operant conditioning explain his disability?",
+      "Why is a pain score alone an inadequate assessment?"
+    ],
+    "answer": [
+      {"h": "1. Medical model", "points": [
+        "It assumes **damage is proportional to pain** and that fixing the cause makes pain resolve.",
+        "This **fails in chronic pain**, where minimal pathology may coexist with severe pain and disability.",
+        "It **ignores meaning and context**."
+      ]},
+      {"h": "2. Bio-psychosocial model", "points": [
+        "A signal – nociceptive, noxious or benign – is **perceived, labelled and appraised**.",
+        "**The meaning attached drives behaviour.**",
+        "The **social environment reinforces** that behaviour.",
+        "Pain therefore combines physical, psychosocial and behavioural factors."
+      ]},
+      {"h": "3. Conditioning", "points": [
+        "**Classical**: fear of activity becomes conditioned and activity is equated with harm; muscle tension worsens pain and avoidance spreads.",
+        "**Operant**: rest initially relieves pain (**negative reinforcement**), while attention and benefits act as **positive reinforcement**.",
+        "Behaviour then **detaches from pain**, leading to the sick role.",
+        "A **caring spouse can reinforce disability**, as here."
+      ]},
+      {"h": "4. Measurement", "points": [
+        "A VAS captures a **single time point** and misses the complexity of the experience.",
+        "**Pain is not the same as disability**, so function must be assessed too.",
+        "Once disability is established, **pain relief alone is not enough**."
+      ]}
+    ],
+    "followup": "How does social learning explain why children of chronic pain patients show more illness behaviour?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old woman with fibromyalgia is referred to the pain clinic. She is tearful, says she 'always fears the worst', is angry with her employer and previous doctors, and avoids exercise because she believes it damages her.",
+    "questions": [
+      "How common is depression in chronic pain, and what is its relationship to pain?",
+      "What are fear-avoidance beliefs and catastrophising, and why do they matter?",
+      "What is self-efficacy and how can it be built?",
+      "Which coping strategies predict better outcomes?"
+    ],
+    "answer": [
+      {"h": "1. Mood", "points": [
+        "**Depression occurs in 40–50%** and is mostly a **consequence, not a cause**, of pain.",
+        "**Perceived control protects** against depression.",
+        "Anxiety increases arousal and pain report.",
+        "Anger is often **internalised** – at employers, the system or self – frustrated by failed treatment, and it **blocks rehabilitation**, so ask about it explicitly."
+      ]},
+      {"h": "2. Beliefs and catastrophising", "points": [
+        "Beliefs about cause affect **compliance** with treatment.",
+        "**Fear-avoidance leads to deconditioning**, seen in low back pain and fibromyalgia; beliefs must be addressed before rehabilitation.",
+        "**Catastrophising** ('fearing the worst') turns minor events into disasters.",
+        "It **increases pain report and predicts poor treatment outcomes**."
+      ]},
+      {"h": "3. Self-efficacy", "points": [
+        "The **belief in one's capacity to succeed**.",
+        "Built from **past performance, models and persuasion**.",
+        "Use **graded, attainable tasks**.",
+        "**Avoidance erodes** self-efficacy."
+      ]},
+      {"h": "4. Coping", "points": [
+        "**Active coping** (keeping going, distraction) is associated with better outcomes.",
+        "**Passive coping** (rest, reliance on others) is associated with worse outcomes.",
+        "Strategies may be overt or covert, and **differ for each person**.",
+        "Psychosocial management should be integrated into treatment – CBT/ACT-based pain management programmes are now standard."
+      ]}
+    ],
+    "followup": "How might pre-procedure education alter postoperative analgesic requirements?"
+  }
+]

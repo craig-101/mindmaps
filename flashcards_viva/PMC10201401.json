@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you an adult self-inflating bag-valve-mask resuscitator with its reservoir attached and asks you to talk through it.",
+    "questions": [
+      "What are the components of this device?",
+      "How do the intake valve flaps and the patient valve work?",
+      "What FiO₂ does it deliver during manual ventilation?",
+      "What are the risks of using it?"
+    ],
+    "answer": [
+      {"h": "1. Components", "points": [
+        "Developed by **Ruben and Hesse in the 1953 polio epidemic** (AMBU, Artificial Mask Bag Unit); it **ventilates without oxygen or electricity**.",
+        "An **O₂ reservoir bag** (adult ~2600 ml), O₂ inlet and **intake valve** with three flaps.",
+        "A **self-inflating ventilation bag** (adult ~1600 ml).",
+        "A **patient valve**, a paediatric pressure-relief valve and an optional **PEEP valve on the exhaust port**."
+      ]},
+      {"h": "2. Valves", "points": [
+        "The **intake disc** lets gas move only forward to the patient; the **inlet reservoir flap entrains room air** if the reservoir empties; the **outlet reservoir flap vents excess O₂ pressure**.",
+        "The patient valve is **non-rebreathing**, with separate inspiratory and expiratory paths.",
+        "The **Ambu single shutter** closes the expiratory port on inspiration; the **Laerdal duckbill** opens on inspiration.",
+        "**Reassembly errors** after cleaning reusable devices can be dangerous, so check valve assembly after reprocessing."
+      ]},
+      {"h": "3. Delivered oxygen", "points": [
+        "At **8 L/min with 400 ml × 12** breaths, delivered O₂ is ~100%.",
+        "At 8 L/min with **600 ml × 24** (14.4 L/min minute volume, exceeding the O₂ flow) FDO₂ **falls to 68%** as room air is entrained.",
+        "At **15 L/min** it is **>95% across most patterns**, so use 15 L/min with the reservoir attached.",
+        "**Lower the flow** to avoid hyperoxia after cardiac arrest."
+      ]},
+      {"h": "4. Risks", "points": [
+        "A **large bag** allows excessive volumes and flows, so watch tidal volumes.",
+        "This causes **gastric insufflation, barotrauma** and high intrathoracic pressure.",
+        "Some models limit peak flow or use smaller bags.",
+        "There is **little feedback on leak** at the mask."
+      ]}
+    ],
+    "followup": "What are the advantages and disadvantages of disposable versus reusable devices?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man in respiratory distress on the ward is breathing spontaneously at 32 breaths per minute. A nurse is holding a bag-valve-mask with reservoir and 15 L/min oxygen over his face to 'give him 100% oxygen' while you prepare to intubate.",
+    "questions": [
+      "Is he receiving a high FiO₂? Explain.",
+      "How could you improve the FiO₂ with this device?",
+      "How does a Mapleson C (Waters) circuit compare for preoxygenation?",
+      "When is the BVM the better choice?"
+    ],
+    "answer": [
+      {"h": "1. FiO₂ when spontaneously breathing", "points": [
+        "A high FiO₂ is **assumed but not always true**.",
+        "In some **duckbill designs without an expiratory valve, air is entrained via the exhaust port**.",
+        "This is **worse with high inspiratory flow**, as in respiratory distress.",
+        "**Valve design determines performance** in spontaneous breathing."
+      ]},
+      {"h": "2. Improving FiO₂", "points": [
+        "**Fit a PEEP valve to the exhaust port**, which improves FiO₂ in some models.",
+        "Ensure **15 L/min** with the reservoir attached.",
+        "Know which valve your device uses."
+      ]},
+      {"h": "3. Mapleson C", "points": [
+        "The Mapleson C is **easier to breathe through** and gives **better preoxygenation**.",
+        "It gives a **feel of compliance**, and a **leak shows as a collapsed bag**.",
+        "But it **needs high fresh gas flow to prevent rebreathing**."
+      ]},
+      {"h": "4. Role of the BVM", "points": [
+        "The BVM is **self-inflating and works without any oxygen supply**.",
+        "This makes it suited to **prehospital** use and to oxygen or power failure."
+      ]}
+    ],
+    "followup": "Why does increasing the patient's minute ventilation lower the delivered oxygen concentration at a fixed oxygen flow?"
+  }
+]

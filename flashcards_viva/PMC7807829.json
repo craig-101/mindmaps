@@ -1,0 +1,105 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg, 68-year-old man has had a laparoscopic colectomy under a deep rocuronium block. Surgery has just finished and the quantitative monitor shows a post-tetanic count of 3 with no TOF twitches. The trainee has drawn up neostigmine and glycopyrrolate.",
+    "questions": [
+      "Is neostigmine appropriate now? Explain.",
+      "How would you reverse this block with sugammadex, and at what dose?",
+      "How does sugammadex work?",
+      "What adverse effects and practical issues are there with sugammadex?"
+    ],
+    "answer": [
+      {"h": "1. Neostigmine", "points": [
+        "No: **neostigmine needs at least 2 TOF twitches** before it is given, so **don't give it into deep block**.",
+        "It takes **at least 8 min to maximal effect** and has a **ceiling effect**; excess can cause a **depolarising block**.",
+        "It must be given with **glycopyrrolate or atropine** because of **muscarinic effects: bradycardia, bronchospasm and increased gut motility**.",
+        "It is **renally excreted**, so is prolonged in renal failure, but is **very cheap (<£1 with glycopyrrolate)**."
+      ]},
+      {"h": "2. Sugammadex dosing", "points": [
+        "With only a post-tetanic count, give **4–8 mg/kg (280–560 mg for 70 kg)**.",
+        "At a **TOF count of 2, 2 mg/kg gives TOFR ≥0.9 in about 2 min**.",
+        "**16 mg/kg** is used for immediate reversal.",
+        "**Never under-dose to save money**: under-dosing risks **recurarisation**."
+      ]},
+      {"h": "3. Mechanism", "points": [
+        "Sugammadex is a **γ-cyclodextrin toroid of 8 glucose units**.",
+        "It **encapsulates aminosteroids in a 1:1 ratio**.",
+        "It has the **highest affinity for rocuronium, then vecuronium**, and **no effect on benzylisoquinoliniums**.",
+        "Correctly dosed, it **reverses any depth of rocuronium or vecuronium block**, which also allows deep block for low-pressure laparoscopy."
+      ]},
+      {"h": "4. Adverse effects and issues", "points": [
+        "**Anaphylaxis** 0.02% in Japan and **1 in 64,000 in NAP6**, higher than with neostigmine (only 6 proven cases).",
+        "**Bradycardia and cardiac arrest** have been reported, so **keep glycopyrrolate available**.",
+        "The complex is **cleared renally and persists for 20 days in CKD**.",
+        "Cost is about **£60 per 2 mg/kg dose** for 70 kg."
+      ]}
+    ],
+    "followup": "Why is sugammadex ineffective against atracurium, and what would you do if this patient had received atracurium?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "In recovery, a 75-year-old woman who had a rocuronium-based anaesthetic reversed with neostigmine is restless, has weak hand grip and her SpO₂ is 89% on 4 l/min oxygen. No neuromuscular monitoring was used; the anaesthetist judged reversal by sustained head lift.",
+    "questions": [
+      "What is the likely problem and how common is it?",
+      "What are the consequences of residual neuromuscular block?",
+      "How should neuromuscular function be assessed before extubation?",
+      "What is the evidence linking reversal agents to pulmonary complications?"
+    ],
+    "answer": [
+      {"h": "1. Residual block", "points": [
+        "This is likely **residual neuromuscular block**.",
+        "A **TOFR <0.9 is found in recovery in up to 45%** of patients.",
+        "Clinical tests and **visual or tactile assessment are inadequate** to exclude it."
+      ]},
+      {"h": "2. Consequences", "points": [
+        "**Desaturation, airway obstruction and reintubation**.",
+        "**Aspiration**.",
+        "**Impaired hypoxic ventilatory drive**, which worsens her hypoxaemia.",
+        "**Unplanned ICU admission**."
+      ]},
+      {"h": "3. Monitoring", "points": [
+        "**Quantitative TOFR monitoring is essential**, whichever reversal agent is used.",
+        "**Extubate at TOFR ≥0.9**; 0.95 may be better.",
+        "**Residual block is possible even after sugammadex**.",
+        "Use a **quantitative monitor before every extubation**."
+      ]},
+      {"h": "4. Pulmonary complications", "points": [
+        "Postoperative pulmonary complications occur in **10–12% with an NMBA versus about 4% without**.",
+        "**MPOG (45,712 patients)** found **30% fewer** pulmonary complications with sugammadex.",
+        "**POPULAR (22,000)** found **no difference** between agents.",
+        "Reversal was associated with pulmonary complications when a **TOFR 0.9 cut-off** was not achieved, reinforcing the need for monitoring."
+      ]}
+    ],
+    "followup": "What features would an ideal reversal agent have?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about new approaches to neuromuscular block and reversal that are in development, beyond neostigmine and sugammadex.",
+    "questions": [
+      "What are the chlorofumarates and how is their action terminated?",
+      "What are calabadions and how do they differ from sugammadex?",
+      "How do these compare with the ideal reversal agent?"
+    ],
+    "answer": [
+      {"h": "1. Chlorofumarates", "points": [
+        "These NMBAs are **broken down in plasma by L-cysteine**, so giving L-cysteine accelerates reversal.",
+        "**Gantacurium** caused **too much histamine release**.",
+        "**CW002 (RP1000)** has an **onset of 90 s and a duration of 34 min**, reversed by **L-cysteine 50 mg/kg**.",
+        "**CW1759-50 (RP3000)** has a **suxamethonium-like duration**."
+      ]},
+      {"h": "2. Calabadions", "points": [
+        "They are **cucurbituril molecular containers**.",
+        "Unlike sugammadex, they **reverse both aminosteroids and benzylisoquinoliniums**.",
+        "**Calabadion 2 has 89 times the rocuronium affinity of sugammadex**.",
+        "There are **animal data only**, and they are **renally excreted**."
+      ]},
+      {"h": "3. Ideal agent", "points": [
+        "It would **reverse any NMBA at any depth** with **maximal effect within minutes**.",
+        "It would have **no cardiovascular, muscarinic or allergic effects**.",
+        "It would have **no ceiling effect, be organ-independent and cheap**.",
+        "Neostigmine fails on ceiling effect, speed and muscarinic effects; sugammadex fails on spectrum, renal dependence, anaphylaxis and cost."
+      ]}
+    ],
+    "followup": "When might sugammadex be used in rocuronium anaphylaxis, and what are its limitations there?"
+  }
+]

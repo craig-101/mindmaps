@@ -1,0 +1,96 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you an ECG trace with heavy 50 Hz mains interference and a wandering baseline, recorded in theatre. 'Let's talk about how biological signals are acquired and why this trace looks like this.'",
+    "questions": [
+      "Describe the signal chain from patient to display.",
+      "What is the role of the electrode, and how would you reduce interference?",
+      "How does a differential amplifier reject mains interference?",
+      "How is the patient protected electrically?"
+    ],
+    "answer": [
+      {
+        "h": "1. Signal chain",
+        "points": [
+          "**Electrode or transducer → differential amplifier → filters → analogue processing → ADC → computer**.",
+          "Electrode signals are **tiny and need careful amplification**.",
+          "Each stage must avoid adding noise: **electrode impedance must stay low** relative to amplifier input impedance, and filters limit the band to the signal."
+        ]
+      },
+      {
+        "h": "2. Electrodes and interference",
+        "points": [
+          "The **metal–gel interface** behaves like a voltage source with a capacitor and resistor; **silver–silver chloride** is stable with low drift and noise.",
+          "**Electrode impedance must be ≪ amplifier input impedance**, because the two form a **voltage divider**.",
+          "Mains is picked up via **stray capacitance**; induced voltage = I × electrode R, so **keep R low** by abrading and cleaning skin.",
+          "Move away from or switch off mains devices, or use **battery-powered equipment**."
+        ]
+      },
+      {
+        "h": "3. Differential amplifier",
+        "points": [
+          "A **single-ended amplifier picks up mains hum and earths the patient**.",
+          "A differential amplifier **amplifies the difference between two electrodes**, so a **common-mode (mains) signal is rejected**.",
+          "**CMRR = differential gain / common-mode gain**; the ECG reference electrode is on the right leg.",
+          "Op-amps have **gain >10⁶ and input resistance >10⁶ Ω**; feedback sets gain and stability."
+        ]
+      },
+      {
+        "h": "4. Patient isolation",
+        "points": [
+          "An **isolating transformer** powers the patient side.",
+          "The signal crosses via an **opto-isolator or fibreoptic** link.",
+          "The patient circuit is **floating, not earthed**, which protects the patient."
+        ]
+      }
+    ],
+    "followup": "What is the cause of baseline wander compared with drift, and how would you remove each?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Having amplified the signal, we need to filter and digitise it. Tell me about filters and analogue-to-digital conversion.'",
+    "questions": [
+      "What is the frequency content of a biological signal?",
+      "Describe low-pass and high-pass filters.",
+      "How does analogue-to-digital conversion work, and what is the Nyquist theorem?",
+      "How does a Wheatstone bridge help measure small changes?"
+    ],
+    "answer": [
+      {
+        "h": "1. Frequency content",
+        "points": [
+          "Signals contain a **fundamental plus diminishing harmonics**.",
+          "**Baseline wander** comes from movement and respiration; **drift** is of electronic origin.",
+          "The aim is to **pass only the signal's frequency band**."
+        ]
+      },
+      {
+        "h": "2. Filters",
+        "points": [
+          "**Low pass (RC)** removes high-frequency noise, e.g. **EMG from EEG**.",
+          "**High pass (CR)** blocks **DC and drift**.",
+          "Cut-off **f = 1/(2πRC)**; a **first-order filter halves output per doubling of frequency**.",
+          "Sharp filters need **many op-amps**, and op-amp buffers stop filters loading each other."
+        ]
+      },
+      {
+        "h": "3. Digitisation",
+        "points": [
+          "The ADC **samples at fixed intervals**; **8-bit gives 0–255 levels, 16-bit ≈ 65,536**, so more bits means finer amplitude resolution.",
+          "**Nyquist: sample at more than twice the highest frequency**.",
+          "**Undersampling causes aliasing**, so the digitised signal no longer represents the original.",
+          "Digital processing then allows filtering and differentiation (B − A)."
+        ]
+      },
+      {
+        "h": "4. Wheatstone bridge",
+        "points": [
+          "Two **voltage dividers in parallel**; when balanced there is **no voltage between x and y**.",
+          "A **strain gauge** resistance change unbalances the bridge.",
+          "It **removes the resting offset** and **detects tiny changes** in resistance."
+        ]
+      }
+    ],
+    "followup": "Give examples of resistive, piezoelectric and photoelectric transducers used in anaesthesia."
+  }
+]

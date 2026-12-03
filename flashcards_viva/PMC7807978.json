@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 17-year-old boy, 62 kg, is listed for a Nuss repair of pectus excavatum. He has been bullied at school and is very anxious about surgery. He reports occasional palpitations. His CT shows a Haller index of 4.1.",
+    "questions": [
+      "What is the Haller index and how do you interpret his result?",
+      "How would you assess him cardiorespiratorily before surgery?",
+      "How would you prepare him preoperatively?",
+      "What are the key points of your intraoperative management?"
+    ],
+    "answer": [
+      {"h": "1. Haller index and selection", "points": [
+        "A **Haller index >3.25** is regarded as significant; the normal value is about 2.56, so his index of 4.1 indicates a significant deformity.",
+        "Pectus excavatum makes up about **87%** of chest wall deformities and tends to worsen during the teenage growth spurt, which fits his age.",
+        "Surgery is usually offered for symptoms or psychological impact; most patients present with **body image distress, bullying and withdrawal** rather than cardiorespiratory symptoms.",
+        "Anatomical results are good in 80–90%, but the evidence for functional benefit is weak, and NHS England decommissioned routine surgery in 2019."
+      ]},
+      {"h": "2. Cardiorespiratory work-up", "points": [
+        "**An ECG for everyone**, and because he reports palpitations a **Holter monitor** is indicated.",
+        "The sternum commonly compresses the **right ventricle** and the heart is displaced to the left, which may explain symptoms.",
+        "**Mitral valve prolapse or mitral regurgitation** occurs in 18–45% of patients with pectus excavatum, so look for it.",
+        "Pulmonary function tests are often normal or only mildly restrictive; CPET is currently a research tool only."
+      ]},
+      {"h": "3. Preparation", "points": [
+        "Bloods (FBC, U&E), ECG and review of the chest imaging.",
+        "**Psychological assessment and managing expectations** are important, as the main driver for surgery is psychological.",
+        "Consider an **anxiolytic premedication such as lorazepam** given his anxiety.",
+        "**Preoperative gabapentin** reduces opioid use and forms part of the analgesic plan."
+      ]},
+      {"h": "4. Intraoperative management", "points": [
+        "**Wide-bore IV access** because of the risk of major haemorrhage from cardiac, vascular or liver perforation; an arterial line for the critical steps; a CVC only if complex or redo.",
+        "Volatile or TIVA, **avoiding N₂O**; neuromuscular block to control the diaphragm.",
+        "Thoracoscopy needs **lung isolation and/or CO₂ insufflation**; watch for tension and mediastinal shift.",
+        "A bolster behind the thoracic spine; **limit arm abduction beyond 90°** to protect the brachial plexus.",
+        "**TOE** is useful if the heart is compressed, and bar malposition can cause **RVOT obstruction and cardiovascular collapse**."
+      ]}
+    ],
+    "followup": "What would you do at the end of the procedure to deal with residual intrapleural CO₂?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are planning analgesia for a 24-year-old woman, 58 kg, having a Nuss bar inserted for pectus excavatum. She asks what pain to expect and whether she should have an epidural.",
+    "questions": [
+      "What are the options for regional analgesia and how do they compare?",
+      "What other analgesic techniques can be used?",
+      "What would you tell her about the course of postoperative pain?",
+      "What are the main postoperative complications and how would you look for them?"
+    ],
+    "answer": [
+      {"h": "1. Neuraxial and paravertebral", "points": [
+        "A **T3–5 thoracic epidural** gives better pain scores than PCA on days 0–1, but fails in about **30%**, so it should be resited if poor.",
+        "**Bilateral paravertebral blocks** are equivalent in efficacy with fewer side-effects.",
+        "**Intrathecal morphine** is an option but lasts only about 24 h.",
+        "**No single regimen is best**, so the choice must be individualised."
+      ]},
+      {"h": "2. Other techniques", "points": [
+        "Fascial plane and local blocks: **intercostal, parasternal, PECS and serratus** blocks.",
+        "**Surgical cryoablation** of intercostal nerves gives relief lasting days to weeks.",
+        "Subpleural or wound catheters can provide continuous local anaesthetic.",
+        "**Multimodal** analgesia: paracetamol, NSAID, ketamine, lidocaine and PCA, plus preoperative gabapentin to reduce opioid use."
+      ]},
+      {"h": "3. Pain trajectory", "points": [
+        "Pain can be **worse after Nuss than after open (Ravitch) repair**.",
+        "Pain persists into **days 2–3**, so parenteral opioids **should not be de-escalated too early**.",
+        "**Adults have more chronic opioid use** than adolescents, so she needs a clear plan for weaning."
+      ]},
+      {"h": "4. Postoperative complications", "points": [
+        "**Residual pneumothorax is common**, so obtain a **chest X-ray in recovery**.",
+        "Atelectasis or pneumothorax occurs in 5–10%; pneumonia in less than 1%.",
+        "Prevent respiratory complications with **early physiotherapy, incentive spirometry and mobilisation**, which depend on good analgesia.",
+        "Bars are removed after 1–3 years; be aware of metal allergy in about 2.9%."
+      ]}
+    ],
+    "followup": "How does the Ravitch procedure differ from the Nuss procedure, and which deformities can each treat?"
+  }
+]

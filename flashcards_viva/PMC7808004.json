@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man ventilated on the neurocritical care unit after a high-speed road traffic collision has a GCS that remains low despite a CT head showing only minor changes. The neurosurgeons request an MRI brain. He has an infusion pump, invasive arterial monitoring and an old surgical scar of uncertain origin.",
+    "questions": [
+      "What are the advantages of MRI over CT, and why is CT still usually performed first?",
+      "Briefly explain how an MR image is produced and which sequences are useful.",
+      "What might MRI show in this patient that CT has missed?",
+      "What safety hazards must you consider before taking him to the scanner?"
+    ],
+    "answer": [
+      {"h": "1. MRI vs CT", "points": [
+        "MRI uses **no ionising radiation**, has **better contrast resolution** and offers many sequences, making it **more sensitive than CT**.",
+        "CT remains first line because it is **fast, accessible and has few contraindications**.",
+        "MRI is chosen to **solve diagnostic dilemmas** when CT cannot answer the clinical question, and it guides management."
+      ]},
+      {"h": "2. Physics and sequences", "points": [
+        "MRI images **hydrogen protons**, which **precess at the Larmor frequency** in the magnetic field.",
+        "A **radiofrequency pulse brings the protons into phase**; the signal as they undergo **T1 and T2 relaxation** forms the image.",
+        "**FLAIR suppresses CSF** signal; **DWI shows acute ischaemia**; **SWI is sensitive to blood products**.",
+        "Understanding basic physics helps image interpretation."
+      ]},
+      {"h": "3. Trauma findings", "points": [
+        "MRI can demonstrate **diffuse axonal injury**, which may explain a low GCS with a near-normal CT.",
+        "**SWI shows microbleeds** from shearing injury.",
+        "It also shows **brainstem injury**, poorly seen on CT.",
+        "These findings help with **prognosis**."
+      ]},
+      {"h": "4. Safety", "points": [
+        "The magnet can turn **ferromagnetic objects into projectiles**; pacemakers and **old aneurysm clips** are hazards, so **check implant cards early** and complete a **safety checklist for everyone**.",
+        "Use only **MR-conditional equipment**, including monitors and pumps.",
+        "**RF pulses can heat implants**; **noise** requires ear protection.",
+        "Scans are long and the patient must keep still, so **plan sedation or GA**.",
+        "If he becomes unstable, **remove him from the scanner for resuscitation**."
+      ]}
+    ],
+    "followup": "What precautions apply before giving gadolinium contrast?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old woman wakes with right-sided weakness and slurred speech; she was last seen well the previous evening. A non-contrast CT head is unremarkable. Two days later, a 70-year-old man in the same unit develops new leg weakness and fever after a spinal procedure.",
+    "questions": [
+      "What is the role of MRI in suspected acute stroke?",
+      "What features favour MRI in her presentation specifically?",
+      "Which spinal conditions should be imaged urgently with MRI in the second patient?",
+      "What other neurological conditions does MRI characterise well?"
+    ],
+    "answer": [
+      {"h": "1. MRI in stroke", "points": [
+        "**DWI becomes bright within minutes** of ischaemia, whereas CT may be normal early.",
+        "MRI detects **small infarcts** that CT misses.",
+        "It is **better than CT for the posterior fossa**."
+      ]},
+      {"h": "2. Wake-up stroke", "points": [
+        "When onset time is unknown, as in a **wake-up stroke**, MRI sequences can show a **mismatch pattern** that informs management.",
+        "Because **DWI is positive within minutes** and MRI is more sensitive than CT, it can confirm ischaemia when the CT is unremarkable.",
+        "This is the role of MRI: to **solve dilemmas** where CT cannot answer the clinical question."
+      ]},
+      {"h": "3. Spine", "points": [
+        "MRI shows **cord compression**, **epidural abscess or haematoma**, and **discitis**.",
+        "Imaging is **urgent if there is a new neurological deficit**, as in this man."
+      ]},
+      {"h": "4. Other indications", "points": [
+        "**Infection and inflammation**: encephalitis (HSV characteristically affects the temporal lobes), abscess (shows **restricted diffusion**), demyelination and PRES.",
+        "**Tumours**: characterising masses and detecting **metastases with contrast**.",
+        "**Vessels**: **venous sinus thrombosis** and vascular malformations."
+      ]}
+    ],
+    "followup": "Why might a patient with claustrophobia need special planning for MRI, and what options would you consider?"
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are anaesthetising a patient for mitral valve repair and the surgeon asks for a 3D TOE image of the valve. Tell me how 3D echocardiography works.'",
+    "questions": [
+      "How does a 3D probe differ from a 2D probe?",
+      "How is a 3D volume acquired, and what limits image quality?",
+      "What acquisition modes are available, and when would you use each?",
+      "How is the data processed and displayed?"
+    ],
+    "answer": [
+      {
+        "h": "1. Probe technology",
+        "points": [
+          "A 2D probe has **~128 crystals in one row**; a 3D probe has a **matrix array of thousands of crystals**.",
+          "**Beamforming steers beams in 3 dimensions**, allowing **simultaneous biplane/triplane imaging**.",
+          "It works at **2–8 MHz** and also provides M-mode, Doppler and colour.",
+          "3D is **volume-based** rather than **sector-based** scanning; matrix arrays acquire multiple 2D slices of a volume."
+        ]
+      },
+      {
+        "h": "2. Acquisition",
+        "points": [
+          "The data form a **pyramidal volume with its apex at the probe**.",
+          "The **fixed speed of sound limits volume rate**, so there is a **trade-off between spatial resolution, temporal resolution and volume size**; a smaller pyramid gives a better volume rate.",
+          "Volume rate is improved by **parallel beamforming**, **multi-beat ECG-gated stitching** and high-volume-rate single-beat mode."
+        ]
+      },
+      {
+        "h": "3. Modes",
+        "points": [
+          "**Live 3D (narrow sector)**: guidance, small pathology, interventions and arrhythmia.",
+          "**3D zoom**: a region of interest such as valves, LAA or septa, so ideal for the mitral valve.",
+          "**Full volume**: chamber quantification and a large field.",
+          "**3D colour flow**: regurgitation volumes, but it **reduces volume rate**."
+        ]
+      },
+      {
+        "h": "4. Processing",
+        "points": [
+          "Processing is a **critical multistep process**: conversion, interpolation and segmentation.",
+          "**Rendering and shading** give depth perception; **cropping/slicing** reveals the region of interest.",
+          "**Multiplanar reconstruction (MPR)** allows measurement, and semi-automated valve and ventricle models are available.",
+          "Valves are shown in standard **'en face' views**."
+        ]
+      }
+    ],
+    "followup": "Where did 3D echocardiography come from? Outline its history."
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Your 3D full-volume dataset of the left ventricle, acquired with multi-beat stitching, shows step-like discontinuities. The patient is in atrial fibrillation and diathermy is in use.'",
+    "questions": [
+      "What is this artefact and why has it occurred?",
+      "What other limitations does 3D TOE have?",
+      "How would you optimise a 3D image?",
+      "What future developments are expected?"
+    ],
+    "answer": [
+      {
+        "h": "1. Stitching artefact",
+        "points": [
+          "Multi-beat mode builds the volume from **ECG-gated sub-volumes over several beats** to improve volume rate.",
+          "**Stitching artefacts** occur with **arrhythmia, breathing and diathermy**, because the sub-volumes no longer line up.",
+          "Here a **live 3D or high-volume-rate single-beat** acquisition avoids stitching."
+        ]
+      },
+      {
+        "h": "2. Other limitations",
+        "points": [
+          "**Dropout, blurring and blooming** artefacts.",
+          "A **learning curve**, under **intraoperative time pressure**.",
+          "**3D colour flow reduces volume rate**, and spatial resolution, temporal resolution and volume size must be traded against each other."
+        ]
+      },
+      {
+        "h": "3. Optimisation",
+        "points": [
+          "**Start with an excellent 2D image**.",
+          "Use **mid-range gain and compression**.",
+          "Keep the **region of interest centred and perpendicular to the beam**.",
+          "Then adjust **3D gain, brightness and smoothing**."
+        ]
+      },
+      {
+        "h": "4. Future",
+        "points": [
+          "**5D automated echo** and **ultrafast plane-wave imaging**.",
+          "**AI automation and measurements**.",
+          "**3D printing, VR and holography**."
+        ]
+      }
+    ],
+    "followup": "Why does a smaller pyramidal volume improve the volume rate?"
+  }
+]

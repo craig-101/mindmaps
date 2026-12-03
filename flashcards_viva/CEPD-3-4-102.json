@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 82-year-old, 70 kg man with severe aortic stenosis and a low cardiac output state (ASA IV) is listed for a total knee replacement. He is anxious about a general anaesthetic and asks whether 'just numbing the leg' is possible. He is not anticoagulated.",
+    "questions": [
+      "Why might peripheral nerve blocks be an attractive option for this patient?",
+      "Which nerves supply the knee and which blocks would you choose for surgery rather than just analgesia?",
+      "Describe the classic posterior (Labat) approach to the sciatic nerve with a nerve stimulator.",
+      "Which local anaesthetic would you use, how much, and how could you prolong the block?"
+    ],
+    "answer": [
+      {"h": "1. Why peripheral blocks here", "points": [
+        "Peripheral blocks cause **no widespread sympathectomy**, so they avoid the fall in afterload that a fixed-output aortic stenosis patient tolerates so badly.",
+        "They are **more haemodynamically stable even than a unilateral spinal**, and the patient can sit upright during the procedure.",
+        "They are a recognised **alternative to GA or neuraxial block in ASA III–IV** patients.",
+        "They give **prolonged analgesia with opioid sparing** and earlier mobilisation, without the HDU care an epidural would require."
+      ]},
+      {"h": "2. Anatomy and block choice", "points": [
+        "The **lumbar plexus (L2–4)** gives the femoral, obturator and lateral cutaneous nerve of the thigh; the **sciatic nerve (L4–S3)** supplies most of the leg below the knee.",
+        "A **femoral block alone gives analgesia** for knee surgery, but **adding a sciatic block is needed for surgical anaesthesia**.",
+        "A **lumbar plexus plus sciatic combination covers most lower limb surgery**, which is why the pairing is so useful.",
+        "The saphenous nerve is the femoral contribution below the knee and supplies the medial leg, reaching the foot in about 10%."
+      ]},
+      {"h": "3. Posterior sciatic (Labat)", "points": [
+        "Position the patient **lateral with the upper leg flexed**.",
+        "Find the **midpoint of a line from the greater trochanter to the posterior superior iliac spine** and drop **4–5 cm caudad** from it.",
+        "Use a **100 mm needle**, starting the stimulator at **2 mA and reducing to 0.5 mA** while maintaining the twitch, so the tip is close to the nerve.",
+        "The desired response is **plantar flexion**; inject **15–20 ml** in 5 ml aliquots with aspiration between them."
+      ]},
+      {"h": "4. Local anaesthetic", "points": [
+        "**Ropivacaine or levobupivacaine** are preferred, and single-shot blocks last **14–18 h**.",
+        "Up to **2 mg/kg of each agent** may be used, so for this 70 kg man that is a maximum of **140 mg**.",
+        "**Clonidine 1 µg/kg (70 µg here) adds about 3 h** of block duration.",
+        "Adding **epinephrine 5 µg/ml marks an intravascular injection**, an important safeguard when large volumes are used."
+      ]}
+    ],
+    "followup": "What should you discuss with the surgeon and the patient about compartment syndrome before blocking the leg?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "A 75-year-old, 60 kg woman is listed for revision hip surgery. You plan a posterior lumbar plexus (psoas compartment) block with a perineural catheter for postoperative analgesia, and the ward asks how long it can stay in.",
+    "questions": [
+      "Why choose a posterior lumbar plexus block rather than a '3-in-1' femoral block for hip surgery?",
+      "Describe the landmark technique for the psoas compartment block.",
+      "What specific complications of this block would you warn about?",
+      "How would you run the catheter afterwards, and why use catheters at all?"
+    ],
+    "answer": [
+      {"h": "1. Posterior plexus vs '3-in-1'", "points": [
+        "Hip surgery needs the **obturator nerve**, so the posterior lumbar plexus approach is recommended for the hip.",
+        "The **'3-in-1' block uses 30 ml with distal pressure** to push local anaesthetic proximally, adding the lateral cutaneous nerve of the thigh.",
+        "However, **obturator block with the '3-in-1' is unreliable**, so the **posterior plexus approach is better**."
+      ]},
+      {"h": "2. Psoas compartment technique", "points": [
+        "At the **L4 level the entry point is 3 cm caudad and 5 cm lateral**.",
+        "Contact the transverse process and **walk off it**, advancing towards the plexus.",
+        "The end point is a **quadriceps twitch**; the plexus lies at a **depth of about 5.5 cm**.",
+        "Inject **25–30 ml** slowly in aliquots with aspiration."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Epidural spread** can occur because of the block's proximity to the neuraxis, giving bilateral or haemodynamic effects.",
+        "**Renal haematoma** is a recognised risk from a deep needle path near the kidney.",
+        "As with any femoral-territory block, **quadriceps weakness creates a fall risk**, so the patient must be warned and supervised when mobilising."
+      ]},
+      {"h": "4. Running the catheter", "points": [
+        "Perineural catheters cause **fewer side-effects than an epidural**.",
+        "A typical regimen is **ropivacaine 0.2% at 6–10 ml/h**, with **PCA boluses of 5 ml and a 30 min lock-out**.",
+        "**Perineural PCA beats systemic opioids** for analgesia.",
+        "**Home elastomeric pumps can run for up to 4 days**, allowing earlier discharge."
+      ]}
+    ],
+    "followup": "How has ultrasound changed practice since these nerve-stimulator techniques were described, and which blocks have largely replaced the femoral and '3-in-1' blocks?"
+  }
+]

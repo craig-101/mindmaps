@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man is seen at pre-assessment before an elective hip replacement. Three years ago, during a laparoscopic cholecystectomy elsewhere, he had unexplained hypotension and a widespread rash; the operation went ahead and he was never referred. He has a penicillin allergy label from childhood.",
+    "questions": [
+      "How common and how serious is perioperative anaphylaxis?",
+      "How would you manage his previous reaction at pre-assessment?",
+      "If his surgery became urgent before investigation, how would you plan the anaesthetic?",
+      "How would you approach his penicillin label and antibiotic prophylaxis?"
+    ],
+    "answer": [
+      {"h": "1. Scale of the problem", "points": [
+        "NAP6 found perioperative anaphylaxis in **1 in 11,752 anaesthetics**, which is an underestimate.",
+        "**Mortality is about 4%** and about **one-third of patients are harmed**.",
+        "**Over half need critical care.**",
+        "Mild reactions are **easily missed under the drapes**."
+      ]},
+      {"h": "2. Previous reaction", "points": [
+        "**Refer for allergy investigation**: unexplained hypotension, cardiac arrest, bronchospasm, urticaria or angioedema all warrant referral.",
+        "The **wrong culprit is blamed in 25%** of cases, so don't rely on assumptions.",
+        "**Chase the old anaesthetic chart and notes**: they are worth the effort.",
+        "**Ask specifically about chlorhexidine** — wipes, Hibiscrub, catheter gel, mouthwash — as patients rarely volunteer it and up to **80% had warning signs beforehand**."
+      ]},
+      {"h": "3. If surgery is urgent", "points": [
+        "**Avoid all drugs from the index anaesthetic.**",
+        "If there is no chart, use the **fewest drugs possible**, or a **regional or volatile technique**.",
+        "**Avoid NMBAs, chlorhexidine and latex**; if an antibiotic is suspected, avoid penicillins and cephalosporins.",
+        "**Prophylactic antihistamine or steroid is not recommended.**",
+        "Use **chlorhexidine-free boxes and bedside notices**; remember labels may say CHG or CHX."
+      ]},
+      {"h": "4. Penicillin label", "points": [
+        "**At least 10% of patients are labelled penicillin-allergic, and about 95% of labels are wrong.**",
+        "Labels **increase surgical site infection by 50%**, length of stay and mortality, because alternative antibiotics are used.",
+        "**Teicoplanin carries the highest anaphylaxis risk**; **cefazolin shares no side chain** with penicillins and has **low cross-reactivity**.",
+        "Give the **antibiotic 5–10 min before induction** so the culprit is clear if a reaction occurs."
+      ]}
+    ],
+    "followup": "What is known about allergy to the reversal agents sugammadex and neostigmine?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman is having a laparotomy. Ten minutes after induction with propofol, fentanyl and rocuronium, and after cefazolin and a gelatin colloid, her BP falls to 60/30 mmHg with bronchospasm. She is resuscitated and stabilised.",
+    "questions": [
+      "Which drugs are the likely culprits, and what is their relative risk?",
+      "How will you decide whether to continue surgery, and what immediate steps follow?",
+      "How and when would you take tryptase samples, and how are they interpreted?",
+      "What are your responsibilities after the event?"
+    ],
+    "answer": [
+      {"h": "1. Culprits", "points": [
+        "**NMBAs are a major cause**; suxamethonium has the highest risk, and in NAP6 **atracurium and rocuronium carried equal risk** — avoiding an NMBA matters more than which one.",
+        "**Antibiotics are given in half of anaesthetics and are the leading cause.**",
+        "**Gelatin colloid** risk is about 6 per 100,000, and reactions can be **delayed up to 70 min**.",
+        "Remember **chlorhexidine**, which has a delayed onset and is often misattributed."
+      ]},
+      {"h": "2. Immediate decisions", "points": [
+        "Whether to **continue or abandon** depends on the **urgency of surgery and the patient's stability**.",
+        "**Stop everything given IV within the last hour.**",
+        "Make the environment **chlorhexidine- and latex-free**.",
+        "If further relaxation is needed, use a **different NMBA class**, and **watch for fibrinolysis**."
+      ]},
+      {"h": "3. Tryptase", "points": [
+        "Take a sample **once she is stable and within 4 h**.",
+        "Take a **baseline sample at least 24 h later**.",
+        "A significant rise is a **peak ≥1.2 × baseline + 2 ng/ml**.",
+        "A **normal peak does not exclude anaphylaxis**."
+      ]},
+      {"h": "4. After the event", "points": [
+        "**Referral is the anaesthetist's responsibility**, with a clear timeline and the **full chart including dyes, gels, cement and wipes** — write down every exposure, not just IV drugs.",
+        "Testing is **unreliable for 6–8 weeks** after the reaction.",
+        "Inform her using **NAP6 follow-up packs**, with a **letter to the patient and GP** and a record in her phone's medical ID.",
+        "**Don't list all possible culprits on a MedicAlert** and **don't issue an auto-injector**."
+      ]}
+    ],
+    "followup": "What is the evidence for giving an antibiotic test dose to prevent anaphylaxis?"
+  }
+]
