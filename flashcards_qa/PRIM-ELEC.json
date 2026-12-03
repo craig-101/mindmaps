@@ -1,0 +1,14 @@
+[
+  {"q": "State Ohm's law, the equations for electrical power, and the UK mains supply.", "a": ["Ohm's law: V = IR", "Power = VI = I²R", "UK mains: 230 V, 50 Hz"], "topic": "Basics"},
+  {"q": "What is impedance and how do capacitors behave with alternating current?", "a": "Impedance is the opposition to alternating current; capacitors pass high-frequency current.", "topic": "Basics"},
+  {"q": "What are the effects of increasing 50 Hz current passed hand to hand?", "a": ["1 mA: tingle", "5 mA: pain", "15 mA: tetany ('can't let go')", "50 mA: respiratory muscle paralysis", "100 mA: VF"], "topic": "Effects of current (hand to hand, 50 Hz)"},
+  {"q": "Define microshock.", "a": "Current of about 100 µA applied directly to the heart (e.g. via catheters) that can cause VF.", "topic": "Effects of current (hand to hand, 50 Hz)"},
+  {"q": "Describe the electrical protection classes of equipment.", "a": ["Class I: earthed casing and fuses", "Class II: double insulated", "Class III: safety extra-low voltage (< 24 V)"], "topic": "Protection classes"},
+  {"q": "What are type B, BF and CF equipment, and what are the leakage current limits?", "a": ["B: body; BF: floating (isolated) patient part; CF: cardiac", "CF leakage < 10 µA (normal conditions), the lowest limit", "BF leakage < 100 µA"], "topic": "Equipment types"},
+  {"q": "List electrical safety measures used in the operating theatre besides equipment classification.", "a": ["Isolating transformer", "Equipotential earthing", "Residual current device (circuit breaker)", "Line isolation monitor"], "topic": "Other safety measures"},
+  {"q": "Why does surgical diathermy not stimulate nerves and muscle, and how does it produce heat?", "a": "It uses high-frequency current (≈ 0.5–1 MHz), which does not stimulate excitable tissue; heat comes from high current density at a small electrode.", "topic": "Diathermy"},
+  {"q": "Compare monopolar and bipolar diathermy.", "a": ["Monopolar: current returns via a large-area plate requiring good contact", "Bipolar: current passes only between forceps tips, safer with pacemakers", "Cutting uses a continuous waveform; coagulation a pulsed waveform"], "topic": "Diathermy"},
+  {"q": "What hazards are associated with surgical diathermy?", "a": ["Burns at the plate from poor contact", "Burns from alternative earth paths (ECG electrodes, metal)", "Pacemaker interference", "Fires with alcohol skin preparation"], "topic": "Burns and hazards"},
+  {"q": "How does a defibrillator work, and what is the energy stored?", "a": ["A capacitor stores charge: E = ½CV²", "An inductor shapes and prolongs the pulse", "Biphasic waveforms use lower energy and are more effective", "Transthoracic impedance ≈ 50–150 Ω, lowered by pads"], "topic": "Defibrillation"},
+  {"q": "What are the methods of temporary cardiac pacing?", "a": "Transvenous and transcutaneous; pacemaker modes are described by the generic pacemaker code (e.g. DDD).", "topic": "Pacing"}
+]

@@ -1,0 +1,14 @@
+[
+  {"q": "Compare case–control and cohort studies.", "a": ["Case–control: retrospective, suits rare diseases, gives an odds ratio", "Cohort: prospective or retrospective, gives relative risk"], "topic": "Study designs"},
+  {"q": "What type of study is best for testing an intervention?", "a": "The randomised controlled trial.", "topic": "Study designs"},
+  {"q": "List the types of bias in clinical studies and how they are reduced.", "a": ["Selection, allocation, performance, detection, attrition, reporting", "Reduced by randomisation, allocation concealment and blinding"], "topic": "Bias"},
+  {"q": "Define confounding.", "a": "A third factor linked to both the exposure and the outcome.", "topic": "Bias"},
+  {"q": "Compare intention-to-treat and per-protocol analysis.", "a": "Intention-to-treat analysis preserves randomisation; per-protocol analysis may overestimate benefit.", "topic": "Trial analysis"},
+  {"q": "Describe the hierarchy of evidence.", "a": "Meta-analysis of RCTs → RCT → cohort → case–control → case series → expert opinion; GRADE rates the certainty of evidence.", "topic": "Hierarchy of evidence"},
+  {"q": "How would you calculate absolute risk reduction, relative risk and number needed to treat?", "a": ["ARR = control risk − treatment risk", "RR = treatment risk / control risk", "NNT = 1 / ARR", "Odds ratio approximates RR when the outcome is rare"], "topic": "Measures of effect"},
+  {"q": "Define sensitivity and specificity using a 2×2 table.", "a": ["Sensitivity = TP / (TP + FN): a negative result rules out (SnNout)", "Specificity = TN / (TN + FP): a positive result rules in (SpPin)"], "topic": "Diagnostic tests (2×2 table)"},
+  {"q": "Define positive and negative predictive values. What do they depend on?", "a": "PPV = TP / (TP + FP); NPV = TN / (TN + FN); they depend on disease prevalence, unlike sensitivity and specificity.", "topic": "Diagnostic tests (2×2 table)"},
+  {"q": "Define the positive likelihood ratio and its use.", "a": "LR+ = sensitivity / (1 − specificity); it converts pre-test to post-test odds (Bayes).", "topic": "Likelihood ratios"},
+  {"q": "What does a ROC curve plot and how is the area under the curve interpreted?", "a": "Sensitivity against 1 − specificity across thresholds; AUC 0.5 is useless and 1.0 perfect.", "topic": "ROC curves"},
+  {"q": "How do you interpret a forest plot in a meta-analysis?", "a": ["Square = individual study; diamond = pooled result", "Heterogeneity assessed with I²", "Funnel plot assesses publication bias"], "topic": "Meta-analysis"}
+]

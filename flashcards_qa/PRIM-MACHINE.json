@@ -1,0 +1,13 @@
+[
+  {"q": "How are gases supplied to the anaesthetic machine?", "a": ["Pipelines at ≈ 4 bar", "Reserve cylinders on yokes with pin index", "Bourdon gauges show pipeline and cylinder pressures", "Non-return valves prevent backflow"], "topic": "Gas supply"},
+  {"q": "What is the function of pressure regulators on the anaesthetic machine?", "a": "They reduce cylinder pressure to ≈ 4 bar; second-stage regulators smooth flow at the flowmeters.", "topic": "Pressure regulators"},
+  {"q": "Describe the oxygen failure alarm.", "a": "The Ritchie whistle is powered by oxygen itself and sounds when the O₂ supply pressure falls.", "topic": "Safety features"},
+  {"q": "What is the hypoxic guard and why is the O₂ flowmeter positioned downstream?", "a": "A mechanical or electronic link prevents delivery of < 25% O₂ with N₂O; placing the O₂ flowmeter downstream in the bank also protects against hypoxic mixtures.", "topic": "Safety features"},
+  {"q": "What flow does the oxygen flush deliver and what are its hazards?", "a": "≈ 35–75 L/min, unmetered, bypassing the flowmeters and vaporisers; during IPPV it can cause barotrauma and awareness.", "topic": "Safety features"},
+  {"q": "How are the flowmeter control knobs designed for safety?", "a": "Knobs are colour-coded with fine control; the O₂ knob is larger and ridged.", "topic": "Flowmeters"},
+  {"q": "Describe the safety features of the back bar.", "a": ["Vaporiser mounting with interlock (only one on at a time)", "Pressure relief valve at ≈ 35–40 kPa to protect the machine", "Common gas outlet: 22 mm male / 15 mm female"], "topic": "Back bar"},
+  {"q": "What is the size of the scavenging connection, and what does the breathing system comprise?", "a": "Scavenging connection is 30 mm; the breathing system is a circle with absorber, APL valve and bag, plus a ventilator with a bag/ventilator switch.", "topic": "Breathing system and ventilator"},
+  {"q": "What machine-related monitoring is required by minimum standards?", "a": ["Oxygen analyser", "Capnography", "Agent monitoring", "Airway pressure and disconnection alarms", "Plus SpO₂, ECG, NIBP and others (AAGBI)"], "topic": "Monitoring (minimum standards)"},
+  {"q": "Outline the AAGBI anaesthetic machine check.", "a": ["Full check daily and a check before every case", "Power, gas supplies, O₂ analyser, vaporisers, breathing system, ventilator, scavenging, suction", "Two-bag test for the breathing system", "Self-inflating bag and alternative O₂ always available"], "topic": "Machine check (AAGBI)"},
+  {"q": "What does the two-bag test check?", "a": "The circle breathing system and its valves.", "topic": "Machine check (AAGBI)"}
+]

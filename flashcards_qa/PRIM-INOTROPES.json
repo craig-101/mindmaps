@@ -1,0 +1,13 @@
+[
+  {"q": "Describe the receptor profile, uses and side effects of adrenaline.", "a": ["α and β agonist: β effects at low dose, α at high dose", "Uses: anaphylaxis, cardiac arrest, low cardiac output states", "Side effects: hyperglycaemia, lactate rise (β₂), arrhythmias"], "topic": "Adrenaline"},
+  {"q": "What is the receptor profile of noradrenaline and its main clinical use?", "a": "Mainly α₁ with some β₁; it is the first-line vasopressor in septic shock and may cause reflex bradycardia.", "topic": "Noradrenaline"},
+  {"q": "Describe the dose-dependent receptor effects of dopamine. Does 'renal dose' dopamine protect the kidney?", "a": "D₁ (renal vasodilation) at low dose, β₁ at mid dose, α₁ at high dose; 'renal dose' gives no renal protection.", "topic": "Dopamine"},
+  {"q": "What are the receptor actions and uses of dobutamine?", "a": "A synthetic, mainly β₁ (some β₂) inotrope that may reduce SVR; used in cardiogenic shock and stress echocardiography.", "topic": "Dobutamine"},
+  {"q": "What is isoprenaline and when is it used?", "a": "A pure β agonist used as a chronotrope in heart block.", "topic": "Isoprenaline"},
+  {"q": "Compare phenylephrine and metaraminol.", "a": ["Phenylephrine: α₁ agonist; reflex bradycardia; used for obstetric spinal hypotension", "Metaraminol: mainly α₁ with some indirect action"], "topic": "Direct α agonists"},
+  {"q": "Why does ephedrine show tachyphylaxis, and when should indirect agents be avoided?", "a": "It acts indirectly via noradrenaline release (plus direct α and β action), so effects wane with repeated doses; indirect agents should be avoided with MAOIs.", "topic": "Mixed / indirect"},
+  {"q": "How do phosphodiesterase III inhibitors work and why are they useful when β-receptors are down-regulated?", "a": "Milrinone and enoximone increase cAMP, causing inotropy and vasodilation ('inodilators'); they bypass the β-receptor.", "topic": "Phosphodiesterase III inhibitors"},
+  {"q": "What is the mechanism of action of levosimendan?", "a": "A calcium sensitiser that sensitises troponin C and opens K-ATP channels.", "topic": "Calcium sensitiser"},
+  {"q": "What is the role of vasopressin in septic shock?", "a": "It causes V₁-mediated vasoconstriction, is catecholamine-sparing, and adds effect when α-receptors are acidotic or down-regulated.", "topic": "Vasopressin"},
+  {"q": "List other agents used to support the circulation and their indications.", "a": ["Calcium", "Glucagon: β-blocker overdose (bypasses β-receptors)", "Methylene blue: vasoplegia", "Thyroid hormone", "Steroids: relative adrenal insufficiency"], "topic": "Others"}
+]

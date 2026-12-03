@@ -1194,6 +1194,59 @@ def build_exams_page():
 <footer class="site">{FOOTER}</footer><script>{EXAMS_JS}</script>{THEME_JS}</body></html>""", files
 
 
+
+QA_DIR = os.path.join(ROOT, "flashcards_qa")
+_UNITS = (r"mg/kg/h|mg/kg/min|µg/kg/min|µg/kg/h|ml/kg/h|mL/kg/h|mg/kg|µg/kg|ng/ml|ng/mL|mg/l|mg/L|mmol/l|mmol/L|ml/kg|mL/kg|"
+          r"l/min|L/min|ml/min|mL/min|cmH2O|cmH₂O|mmHg|kPa|MHz|kHz|Hz|°C|mg|µg|mcg|ng|kg|g|ml|mL|l|L|mmol|mEq|mosm|mOsm|"
+          r"mA|mV|kV|V|J|W|Ω|cm|mm|nm|µm|m|%|hours?|hrs?|h|minutes?|mins?|min|seconds?|s|days?|weeks?|wk|months?|years?|yr|x|×|times|fold")
+_NUM = re.compile(r"(?<![\w\-–/.·])((?:[<>≥≤~≈]\s?)?\d+(?:[.,]\d+)?(?:\s?(?:–|-|to)\s?\d+(?:[.,]\d+)?)?(?:\s?(?:" + _UNITS + r"))?)(?![\w/])")
+_COLON = re.compile(r"^([^:]{2,45}):\s+(.{6,})$")
+
+
+def _cloze(text):
+    """Return (front_html, back_html) blanking one key fact, or None."""
+    for mt in _NUM.finditer(text):
+        tok = mt.group(1)
+        if re.fullmatch(r"(19|20)\d\d", tok) or re.fullmatch(r"\d", tok):  # years and bare single digits are poor blanks
+            continue
+        a, b = mt.span(1)
+        return (e(text[:a]) + '<span class="gap">?</span>' + e(text[b:]),
+                e(text[:a]) + f"<mark>{e(tok)}</mark>" + e(text[b:]))
+    mc = _COLON.match(text)
+    if mc and len(mc.group(2).split()) >= 2:
+        return (f'{e(mc.group(1))}: <span class="gap">?</span>', f"{e(mc.group(1))}: <mark>{e(mc.group(2))}</mark>")
+    return None
+
+
+def map_cards(m):
+    """Flashcards for one mindmap: hand-written Q&As if present, otherwise generated fill-the-gap and recall cards.
+    Each card: [id, kind, context, question_html, answer_html]."""
+    d, out = m["data"], []
+    hid = lambda t: hashlib.md5(t.encode()).hexdigest()[:8]
+    qa_file = os.path.join(QA_DIR, re.sub(r"[^A-Za-z0-9-]", "_", m["pmc"]) + ".json")
+    if os.path.exists(qa_file):
+        for c in json.load(open(qa_file)):
+            a = c["a"]
+            ah = "<ul>" + "".join(f"<li>{e(x)}</li>" for x in a) + "</ul>" if isinstance(a, list) else f"<p>{e(a)}</p>"
+            out.append(["q" + hid(c["q"]), "qa", c.get("topic", ""), e(c["q"]), ah])
+        return out
+    for b in d.get("left", []) + d.get("right", []):
+        h, items, got = b.get("h", ""), b.get("items", []), 0
+        for x in items:
+            cz = _cloze(x)
+            if cz:
+                out.append(["z" + hid(h + x), "cz", h, *cz]); got += 1
+        if items and not got:
+            out.append(["r" + hid(h), "rc", "", e(h), "<ul>" + "".join(f"<li>{e(x)}</li>" for x in items) + "</ul>"])
+    for x in d.get("keyPoints", []) + d.get("tips", []):
+        cz = _cloze(x)
+        if cz:
+            out.append(["z" + hid("kp" + x), "cz", "Key points", *cz])
+    kp = d.get("keyPoints", [])
+    if kp:
+        out.append(["k", "rc", "", "Key points", "<ol>" + "".join(f"<li>{e(x)}</li>" for x in kp) + "</ol>"])
+    return out
+
 FC_KEY = "frca-cards-v1"
 
 
@@ -1233,11 +1286,9 @@ def build_flashcard_data(maps):
             continue
         out, n = [], 0
         for m in sorted(ms, key=lambda m: m["title"].lower()):
-            d = m["data"]
-            br = [[b.get("h", ""), b.get("items", [])] for b in d.get("left", []) + d.get("right", []) if b.get("items")]
-            kp = d.get("keyPoints", [])
-            out.append([m["pmc"], m["title"], m["slug"], br, kp])
-            n += len(br) + (1 if kp else 0)
+            cs = map_cards(m)
+            out.append([m["pmc"], m["title"], m["slug"], cs])
+            n += len(cs)
         dump(f"m-{code}.json", out)
         decks.append((f"m:{code}:", "Mindmaps by section", names[code], n, f"m-{code}.json"))
     for f in os.listdir(dest):
@@ -1260,9 +1311,9 @@ const cache={};async function load(f){if(!cache[f]){const r=await fetch('assets/
 function cardsFor(f,data,only){const out=[];
 if(f==='eq.json')data.forEach(([id,sec,nm,eq,nt])=>out.push({id,kind:'eq',tag:sec,q:nm,hint:'Write out the equation',a:`<div class="feq">${eq}</div>${nt?`<p class="fnote">${nt}</p>`:''}`}));
 else if(f==='dg.json')data.forEach(([id,c,t,img])=>out.push({id,kind:'dg',tag:c,q:esc(t),hint:'Sketch it and label the key features',a:`<img src="diagrams/${img}.png" alt="${esc(t)}">`}));
-else{const code=f.slice(2,-5);data.forEach(([pmc,title,slug,br,kp])=>{if(only&&pmc!==only)return;
-br.forEach(([h,items],i)=>out.push({id:`m:${code}:${pmc}:${i}`,kind:'mm',tag:title,link:`m/${slug}.html`,q:esc(h),hint:`Recall ${items.length} point${items.length===1?'':'s'}`,a:'<ul>'+items.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>'}));
-if(kp.length)out.push({id:`m:${code}:${pmc}:k`,kind:'mm',tag:title,link:`m/${slug}.html`,q:'Key points',hint:`Recall ${kp.length} key points`,a:'<ol>'+kp.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>'})})}
+else{const code=f.slice(2,-5),H={qa:'Answer, then flip',cz:'Fill the gap'};data.forEach(([pmc,title,slug,cs])=>{if(only&&pmc!==only)return;
+cs.forEach(([cid,k,ctx,q,a])=>{const n=k==='rc'?(a.match(/<li>/g)||[]).length:0;
+out.push({id:`m:${code}:${pmc}:${cid}`,kind:'mm '+k,tag:title+(ctx?' · '+ctx:''),link:`m/${slug}.html`,q,hint:k==='rc'?`Recall ${n} point${n===1?'':'s'}`:H[k],a})})})}
 return out}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let Q=[],cur=null,done=0,title='';
@@ -1310,7 +1361,7 @@ def build_flashcards_page(decks):
             f'<span class="dn">{n} cards</span><span class="ds"></span><span class="bar"><i></i></span></button></li>')
     intro = {"Key equations": "Recall each formula from its name.",
              "Must-know diagrams": "Sketch each diagram from its title, then compare.",
-             "Mindmaps by section": "Each card is one branch of a mindmap: recall its points from the heading. You can also start flashcards from any mindmap page."}
+             "Mindmaps by section": "Questions and fill-the-gap cards drawn from every mindmap (exam-style Q&As are being added section by section). You can also start flashcards from any mindmap page."}
     for g, items in groups.items():
         body.append(f'<section class="fgrp"><h2>{e(g)}</h2><p>{e(intro[g])}</p><ul class="dgrid2">{"".join(items)}</ul></section>')
     js = FC_JS.replace("__KEY__", FC_KEY).replace("__DECKS__", json.dumps(decks, ensure_ascii=False))
@@ -1382,6 +1433,9 @@ EXTRA_CSS = r"""
 .feq .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px}
 .feq .fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}.feq .fr>span:last-child{padding:1px 3px 0}
 .feq .ov{border-top:1.5px solid currentColor;padding:0 2px}
+.mm.cz .fq,.mm.qa .fq{font-family:var(--sans);font-size:clamp(1.15rem,3.2vw,1.45rem);font-weight:600;line-height:1.4}
+.gap{display:inline-block;min-width:3.5em;border-bottom:2px solid var(--accent);color:var(--accent);text-align:center;font-weight:700}
+.fa mark{background:var(--tipbg);color:var(--ink);font-weight:700;padding:0 .15em;border-radius:3px;box-shadow:inset 0 -2px 0 var(--gold)}
 .fnote{color:var(--muted);font-size:.93rem;margin:.6rem 0 0}
 .fctl{display:flex;gap:.6rem;justify-content:center;margin:1.1rem 0 0;flex-wrap:wrap}
 .fbtn{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.7rem 1.3rem;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;min-width:7.5rem;line-height:1.2}

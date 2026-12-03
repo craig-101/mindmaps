@@ -1,0 +1,14 @@
+[
+  {"q": "Name the opioid receptors and their principal effects.", "a": ["MOP (μ): analgesia, respiratory depression, euphoria, constipation", "KOP (κ): spinal analgesia, dysphoria, diuresis", "DOP (δ): analgesia, modulates MOP", "NOP: nociceptin receptor"], "topic": "Receptors (all Gi-coupled)"},
+  {"q": "Describe the cellular mechanism of action of opioids.", "a": ["Gi-protein coupled: ↓ cAMP", "Open K⁺ channels → hyperpolarisation", "Close Ca²⁺ channels → ↓ transmitter release", "Act in brain, dorsal horn and periphery"], "topic": "Mechanism"},
+  {"q": "List the side effects of opioids.", "a": ["Respiratory depression: ↓ rate, ↓ CO₂ response", "Nausea and vomiting (CTZ), constipation, urinary retention", "Pruritus (especially neuraxial), miosis, sedation", "Chest wall rigidity (high-dose fentanyl group)", "Tolerance, dependence, opioid-induced hyperalgesia"], "topic": "Side effects"},
+  {"q": "Describe the pharmacology of morphine.", "a": ["Reference opioid; pKa 8.0; low lipid solubility", "Glucuronidated to M6G (active), which accumulates in renal failure", "Causes histamine release"], "topic": "Morphine"},
+  {"q": "Why does alfentanil have a faster onset than fentanyl?", "a": "Alfentanil has a low pKa (6.5), so it is mostly unionised at physiological pH, giving the fastest onset.", "topic": "Fentanyl group"},
+  {"q": "How is remifentanil metabolised and what is its context-sensitive half-time?", "a": "It is an ester hydrolysed by plasma esterases; CSHT ≈ 3–4 min, so a plan for postoperative analgesia is needed.", "topic": "Fentanyl group"},
+  {"q": "How potent is fentanyl relative to morphine and what happens to its context-sensitive half-time?", "a": "Fentanyl is ≈ 100 times as potent as morphine and lipid-soluble; its context-sensitive half-time rises with infusion duration.", "topic": "Fentanyl group"},
+  {"q": "Why do codeine and tramadol have variable effects, and what extra actions does tramadol have?", "a": "Both are prodrugs dependent on CYP2D6; tramadol also inhibits 5-HT and noradrenaline reuptake.", "topic": "Others"},
+  {"q": "What are the problems with pethidine?", "a": "Its metabolite norpethidine causes seizures, and it causes serotonin syndrome with MAOIs; avoid in renal failure.", "topic": "Others"},
+  {"q": "Describe the properties of methadone and buprenorphine.", "a": ["Methadone: long half-life, NMDA antagonism", "Buprenorphine: partial agonist with high receptor affinity"], "topic": "Others"},
+  {"q": "What is the mechanism of naloxone and why may renarcotisation occur?", "a": "Naloxone is a competitive antagonist with a shorter duration than many opioids, so it may need re-dosing or an infusion.", "topic": "Antagonist"},
+  {"q": "What is the equianalgesic oral dose of oxycodone to 10 mg oral morphine?", "a": "Oxycodone 5 mg (oxycodone has good oral bioavailability).", "topic": "Key points"}
+]

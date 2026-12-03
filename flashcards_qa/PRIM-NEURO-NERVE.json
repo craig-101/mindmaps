@@ -1,0 +1,14 @@
+[
+  {"q": "What is the resting membrane potential of a neurone and what determines it?", "a": "About −70 mV, set mainly by K⁺ permeability through leak channels; the Goldman equation combines ions weighted by permeability.", "topic": "Resting membrane potential"},
+  {"q": "State the Nernst equation and the equilibrium potentials for K⁺ and Na⁺.", "a": "E = (RT/zF) ln([out]/[in]); EK ≈ −90 mV and ENa ≈ +60 mV.", "topic": "Resting membrane potential"},
+  {"q": "Describe the action of the Na⁺/K⁺-ATPase.", "a": "It pumps 3 Na⁺ out and 2 K⁺ in, so it is electrogenic.", "topic": "Resting membrane potential"},
+  {"q": "Describe the ionic basis of the nerve action potential.", "a": ["Threshold ≈ −55 mV", "Fast Na⁺ channel opening depolarises to ≈ +30 mV", "Na⁺ inactivation and K⁺ efflux repolarise", "Hyperpolarisation then reset; the response is all-or-none"], "topic": "Action potential"},
+  {"q": "Define the absolute and relative refractory periods and their significance.", "a": "Absolute: Na⁺ channels are inactivated and no stimulus can fire; relative: a stronger stimulus can fire. They limit firing rate and ensure one-way conduction.", "topic": "Refractory periods"},
+  {"q": "How does myelination affect conduction velocity?", "a": "Myelinated fibres conduct by saltatory conduction between nodes of Ranvier, with velocity ≈ 6 × diameter (m/s).", "topic": "Conduction"},
+  {"q": "Classify nerve fibres by function.", "a": ["Aα: motor", "Aβ: touch", "Aγ: muscle spindle", "Aδ: fast pain", "B: preganglionic autonomic", "C: slow pain, postganglionic"], "topic": "Conduction"},
+  {"q": "Which nerve fibres are blocked first by local anaesthetics?", "a": "Small myelinated fibres (B and Aδ).", "topic": "Conduction"},
+  {"q": "Describe the sequence of events in chemical synaptic transmission.", "a": "An action potential causes Ca²⁺ entry, vesicle fusion and transmitter release; postsynaptic receptors are ligand-gated (fast) or G-protein-coupled (slow), and EPSPs and IPSPs summate temporally and spatially.", "topic": "Synaptic transmission"},
+  {"q": "What are the main excitatory and inhibitory neurotransmitters in the CNS?", "a": ["Glutamate: main excitatory (AMPA, NMDA receptors)", "GABA: main inhibitory in the brain (GABA-A Cl⁻ channel)", "Glycine: inhibitory in the spinal cord"], "topic": "Key transmitters"},
+  {"q": "What are the main molecular targets of general anaesthetics?", "a": ["GABA-A: propofol, thiopental, etomidate, benzodiazepines, volatiles", "NMDA antagonism: ketamine, N₂O, xenon", "Two-pore K⁺ channels: volatiles"], "topic": "Anaesthetic targets"},
+  {"q": "Why does hyperkalaemia reduce excitability despite depolarising cells?", "a": "Sustained depolarisation inactivates Na⁺ channels.", "topic": "Key points"}
+]

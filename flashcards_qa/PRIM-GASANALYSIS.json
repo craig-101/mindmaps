@@ -1,0 +1,12 @@
+[
+  {"q": "Which gases can be measured by infrared absorption spectroscopy, and why?", "a": "Molecules with ≥ 2 different atoms absorb infrared, e.g. CO₂, N₂O and volatile agents; O₂, N₂, He and Xe do not absorb IR.", "topic": "Infrared spectroscopy"},
+  {"q": "What factor can affect infrared measurement of CO₂ in the presence of nitrous oxide?", "a": "Collision broadening by N₂O affects infrared CO₂ readings.", "topic": "Infrared spectroscopy"},
+  {"q": "Describe the principle of the paramagnetic oxygen analyser.", "a": ["O₂ is attracted into a magnetic field because of unpaired electrons", "A switched field creates pressure differences, allowing fast breath-by-breath measurement", "Older designs used a dumbbell with nitrogen-filled spheres"], "topic": "Paramagnetic O₂ analyser"},
+  {"q": "Describe the fuel cell (galvanic) oxygen analyser.", "a": ["Lead anode, gold cathode, KOH electrolyte", "Generates current proportional to PO₂", "Slow response and finite lifespan"], "topic": "Fuel cell (galvanic)"},
+  {"q": "List other methods of gas analysis.", "a": ["Mass spectrometry: separates by mass/charge", "Raman scattering", "Piezoelectric quartz crystal (volatiles in oil coating)", "Refractometry (calibration of vaporisers)"], "topic": "Other methods"},
+  {"q": "Describe the pH electrode.", "a": ["Glass electrode sensitive to H⁺ with a reference calomel or Ag/AgCl electrode", "Potential difference ≈ 61 mV per pH unit at 37 °C", "Kept at 37 °C"], "topic": "pH electrode"},
+  {"q": "How does the Severinghaus electrode measure PCO₂?", "a": "CO₂ diffuses through a membrane into a bicarbonate solution, changing its pH, which is measured by a glass electrode; response is slow (minutes).", "topic": "Severinghaus (PCO₂) electrode"},
+  {"q": "Describe the Clark oxygen electrode.", "a": ["Platinum cathode, Ag/AgCl anode, polarising voltage ≈ 0.6 V", "O₂ is reduced at the cathode: current proportional to PO₂", "Membrane-covered; consumes O₂"], "topic": "Clark (PO₂) electrode"},
+  {"q": "Which blood gas values are derived rather than measured, and how is co-oximetry performed?", "a": "HCO₃⁻ and base excess are calculated from pH and PCO₂; co-oximetry measures haemoglobin species using multiple wavelengths.", "topic": "Derived values"},
+  {"q": "Compare alpha-stat and pH-stat blood gas management.", "a": ["Alpha-stat: uncorrected, measured at 37 °C; used in adults on bypass", "pH-stat: corrected to patient temperature, adds CO₂; used in paediatric bypass"], "topic": "Temperature correction"}
+]

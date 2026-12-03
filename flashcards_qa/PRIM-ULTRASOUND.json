@@ -1,0 +1,13 @@
+[
+  {"q": "Define ultrasound and give the clinical frequency range and speed in soft tissue.", "a": "Sound above 20 kHz; clinical ultrasound uses 2–15 MHz, and speed in soft tissue is ≈ 1540 m/s.", "topic": "Sound waves"},
+  {"q": "What equation relates the speed, frequency and wavelength of sound?", "a": "v = f × λ.", "topic": "Sound waves"},
+  {"q": "What is the piezoelectric effect and how is it used in an ultrasound probe?", "a": "A crystal (lead zirconate titanate) deforms when a voltage is applied and generates a voltage when deformed, so the same probe transmits and receives.", "topic": "Piezoelectric effect"},
+  {"q": "What is the trade-off between resolution and penetration in ultrasound?", "a": ["High frequency: better resolution, poor penetration (superficial blocks; linear probe)", "Low frequency: deep structures (abdomen, heart)", "Axial resolution depends on pulse length"], "topic": "Resolution vs penetration"},
+  {"q": "How does ultrasound interact with tissue, and why is gel used?", "a": "Reflection occurs at interfaces of differing acoustic impedance and attenuation increases with frequency; gel removes air, which has a very high impedance mismatch.", "topic": "Interactions with tissue"},
+  {"q": "Describe the ultrasound display modes.", "a": ["A-mode: amplitude", "B-mode: brightness (2D image)", "M-mode: motion over time", "Doppler: colour, pulsed-wave, continuous-wave"], "topic": "Modes"},
+  {"q": "What is the Doppler effect and what is the colour convention for flow?", "a": "A frequency shift caused by moving blood, used to measure velocity; colour Doppler uses BART: blue away, red towards.", "topic": "Doppler"},
+  {"q": "Compare pulsed-wave and continuous-wave Doppler.", "a": ["Pulsed wave: localised measurement, but aliasing at high velocity (Nyquist limit)", "Continuous wave: measures high velocities but gives no depth information"], "topic": "Doppler"},
+  {"q": "List common ultrasound artefacts.", "a": ["Acoustic shadowing (bone, calculi)", "Enhancement behind fluid", "Reverberation (A-lines in lung)", "Mirror image", "Anisotropy (nerves, tendons)"], "topic": "Artefacts"},
+  {"q": "What is anisotropy?", "a": "A change in the appearance of structures such as nerves and tendons depending on the angle of the ultrasound beam.", "topic": "Artefacts"},
+  {"q": "What are the clinical uses of ultrasound in anaesthesia?", "a": ["Vascular access", "Regional blocks", "Focused echocardiography", "Lung ultrasound (B-lines, sliding; lung sliding excludes pneumothorax at that spot)", "Gastric volume assessment"], "topic": "Clinical uses"}
+]

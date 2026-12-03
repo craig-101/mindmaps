@@ -1,0 +1,14 @@
+[
+  {"q": "How do ventilation and perfusion vary from apex to base in the upright lung?", "a": ["Both increase towards the base; perfusion increases more steeply", "V/Q ≈ 3 at the apex and ≈ 0.6 at the base", "The base is better ventilated as it lies lower on the compliance curve"], "topic": "Distribution"},
+  {"q": "What is the overall normal V/Q ratio?", "a": "About 0.8: alveolar ventilation 4 L/min and cardiac output 5 L/min.", "topic": "Distribution"},
+  {"q": "Describe the West zones of the lung.", "a": ["Zone 1: PA > Pa > Pv; no flow, alveolar dead space (not normally present)", "Zone 2: Pa > PA > Pv; flow set by Pa − PA (waterfall)", "Zone 3: Pa > Pv > PA; flow set by Pa − Pv"], "topic": "West zones"},
+  {"q": "When does West zone 1 appear?", "a": "With hypotension or high airway pressure (e.g. PEEP).", "topic": "West zones"},
+  {"q": "Why can high V/Q units not compensate for low V/Q units in terms of oxygenation, whereas CO₂ is less affected?", "a": "The sigmoid O₂ dissociation curve means high V/Q areas add little O₂ content; CO₂ has a linear content curve, and hyperventilation compensates.", "topic": "V/Q mismatch"},
+  {"q": "Define anatomical, alveolar and physiological dead space and how each is measured.", "a": ["Anatomical ≈ 2 ml/kg (≈ 150 ml): Fowler's method (single-breath N₂ or CO₂ trace)", "Alveolar: ventilated but unperfused alveoli", "Physiological = anatomical + alveolar: Bohr equation"], "topic": "Dead space"},
+  {"q": "State the Bohr equation for physiological dead space and its normal value.", "a": "VD/VT = (PaCO₂ − PECO₂) / PaCO₂ ≈ 0.3.", "topic": "Dead space"},
+  {"q": "What factors increase dead space?", "a": ["Pulmonary embolism", "Low cardiac output", "High PEEP", "Age", "Apparatus dead space"], "topic": "Dead space"},
+  {"q": "Define shunt and give physiological and pathological causes.", "a": ["Blood reaching the arterial side without passing ventilated alveoli", "Normal ≈ 2–5%: bronchial and Thebesian veins", "Pathological: atelectasis, pneumonia, ARDS, intracardiac right-to-left shunt"], "topic": "Shunt"},
+  {"q": "State the shunt equation and describe the response of shunt to oxygen.", "a": "Qs/Qt = (CcO₂ − CaO₂) / (CcO₂ − CvO₂); on the iso-shunt diagram, a shunt > 30% barely responds to increased FiO₂, whereas V/Q mismatch responds well.", "topic": "Shunt"},
+  {"q": "What is hypoxic pulmonary vasoconstriction and what inhibits it?", "a": ["Alveolar hypoxia causes pulmonary arteriolar constriction, diverting blood to better-ventilated lung and improving V/Q", "Inhibited by volatile agents (> 1 MAC), vasodilators and sepsis", "Important in one-lung ventilation"], "topic": "Hypoxic pulmonary vasoconstriction"},
+  {"q": "What happens to V/Q matching under general anaesthesia?", "a": ["Atelectasis develops within minutes in dependent lung (more with high FiO₂)", "Shunt ≈ 10%; V/Q scatter increases", "Recruitment and PEEP reduce it"], "topic": "Under anaesthesia"}
+]

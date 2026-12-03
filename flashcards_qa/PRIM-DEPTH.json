@@ -1,0 +1,13 @@
+[
+  {"q": "List the EEG frequency bands and the states with which they are associated.", "a": ["Beta (> 13 Hz): awake, alert", "Alpha (8–13 Hz): relaxed, eyes closed", "Theta (4–8 Hz) and delta (< 4 Hz): sleep, deep anaesthesia", "Burst suppression at very deep levels"], "topic": "EEG waves"},
+  {"q": "What happens to the EEG as depth of anaesthesia increases?", "a": "Amplitude increases and frequency falls; ketamine and N₂O cause little change in processed indices.", "topic": "Anaesthesia effects"},
+  {"q": "What incidence of accidental awareness did NAP5 report, and in which settings was it more common?", "a": ["≈ 1 in 19,000 general anaesthetics", "Higher with TIVA plus neuromuscular blockade, obstetrics, cardiac surgery and RSI", "Causes include drug errors and gaps in delivery"], "topic": "Awareness (NAP5)"},
+  {"q": "What are the consequences of awareness, and how is it classified?", "a": "Distress and PTSD; the Michigan awareness classification is used.", "topic": "Awareness (NAP5)"},
+  {"q": "Why are clinical signs unreliable for assessing depth of anaesthesia?", "a": "Signs such as tachycardia, hypertension, sweating and lacrimation are unreliable; Guedel's stages were described for ether and are historical.", "topic": "Clinical signs"},
+  {"q": "What does the BIS monitor process, and what range is targeted for general anaesthesia?", "a": "Bispectral analysis, burst suppression and frontal EMG, giving a 0–100 index; target 40–60.", "topic": "Processed EEG (BIS)"},
+  {"q": "When is processed EEG recommended and what are its limitations?", "a": ["Recommended with TIVA and NMBAs (NAP5, NICE)", "Limitations: EMG artefact, diathermy, ketamine (raises BIS), N₂O"], "topic": "Processed EEG (BIS)"},
+  {"q": "Name other depth of anaesthesia monitoring techniques besides BIS.", "a": ["Entropy (state and response)", "Auditory evoked potentials", "Isolated forearm technique"], "topic": "Other indices"},
+  {"q": "Describe the isolated forearm technique.", "a": "A tourniquet is inflated on the arm before the neuromuscular blocker is given, so that responsiveness can be detected.", "topic": "Isolated forearm technique"},
+  {"q": "How do anaesthetic agents affect evoked potential monitoring in spinal surgery?", "a": ["SSEPs and MEPs are used in spinal surgery", "Volatiles reduce amplitude and increase latency: TIVA preferred for MEPs", "Avoid NMBAs for MEPs"], "topic": "Evoked potentials"},
+  {"q": "What end-tidal anaesthetic concentration reduces awareness risk?", "a": "End-tidal ≥ 0.7 MAC lowers awareness risk; age-adjusted MAC alarms are used.", "topic": "MAC and depth"}
+]

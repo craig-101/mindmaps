@@ -1,0 +1,14 @@
+[
+  {"q": "Convert between common pressure units.", "a": ["1 kPa = 7.5 mmHg ≈ 10.2 cmH₂O", "1 atm = 101.3 kPa = 760 mmHg = 1.013 bar"], "topic": "Units"},
+  {"q": "Define gauge pressure.", "a": "Gauge pressure = absolute pressure − atmospheric pressure.", "topic": "Units"},
+  {"q": "Describe simple pressure measuring devices.", "a": ["Liquid manometer: P = ρgh", "Bourdon gauge: coiled tube straightens with pressure (cylinders)", "Aneroid gauge: bellows or capsule"], "topic": "Simple devices"},
+  {"q": "How does oscillometric non-invasive blood pressure measurement work?", "a": "Maximum oscillation corresponds to MAP, which is measured directly; systolic and diastolic pressures are calculated.", "topic": "Non-invasive BP"},
+  {"q": "What is the correct NIBP cuff size and what errors occur with incorrect sizing?", "a": ["Width ≈ 40% of arm circumference (≈ 120% of diameter)", "Small cuff over-reads; large cuff under-reads", "Other errors: arrhythmia, movement, extremes of BP"], "topic": "Non-invasive BP"},
+  {"q": "List the components of an invasive arterial pressure monitoring system.", "a": ["Cannula and saline-filled stiff tubing", "Transducer: strain gauge in a Wheatstone bridge", "Flush at 3 ml/h", "Zeroed to atmosphere and levelled at the right atrium (phlebostatic axis)"], "topic": "System"},
+  {"q": "What error results from incorrect transducer height?", "a": "About 7.5 mmHg per 10 cm of height difference.", "topic": "System"},
+  {"q": "What natural frequency must an invasive pressure system have, and how can it be raised?", "a": "Greater than 10 times the fundamental frequency (≈ 8–10th harmonic); short, stiff, wide tubing raises natural frequency. Fourier analysis treats the waveform as a sum of sine waves.", "topic": "Resonance and natural frequency"},
+  {"q": "Describe the effects of under- and overdamping on an arterial trace.", "a": ["Optimal damping ≈ 0.64: fast response, little overshoot", "Underdamped: overshoot, systolic over-reads", "Overdamped: slurred trace, systolic under-reads (bubbles, clots, kinks)", "MAP stays accurate in both"], "topic": "Damping"},
+  {"q": "How is damping of an arterial line assessed?", "a": "With a square-wave flush test, which should be done on every arterial line.", "topic": "Damping"},
+  {"q": "What information can be derived from the arterial waveform?", "a": ["Contractility from the upstroke", "Stroke volume from the area", "SVR from the dicrotic notch position", "Pulse pressure variation predicts fluid responsiveness", "Distal pulse amplification: higher SBP peripherally"], "topic": "Waveform information"},
+  {"q": "What is the normal CVP and what is its value in clinical practice?", "a": "0–8 mmHg; it is a poor guide to volume, but the waveform (a, c, x, v, y) helps diagnose valve and rhythm problems.", "topic": "CVP"}
+]

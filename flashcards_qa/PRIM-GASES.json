@@ -1,0 +1,14 @@
+[
+{"q": "State Boyle's, Charles' and Gay-Lussac's laws.", "a": ["Boyle: PV constant at constant temperature", "Charles: V/T constant at constant pressure", "Gay-Lussac: P/T constant at constant volume"], "topic": "Gas laws"},
+{"q": "State the ideal gas equation, Dalton's law and Avogadro's hypothesis.", "a": ["PV = nRT; 1 mole occupies 22.4 L at STP", "Dalton: total pressure = sum of partial pressures", "Avogadro: equal volumes contain equal numbers of molecules at the same T and P"], "topic": "Gas laws"},
+{"q": "Define critical temperature and give the values for oxygen and nitrous oxide.", "a": "The temperature above which a gas cannot be liquefied however great the pressure; O₂ −118 °C (gas in cylinder), N₂O 36.5 °C (liquid and vapour in cylinder).", "topic": "Critical temperature"},
+{"q": "What is the pseudo-critical temperature of Entonox and its practical significance?", "a": "≈ −5.5 °C; below this it separates, so it should be inverted and warmed before use.", "topic": "Critical temperature"},
+{"q": "Distinguish a vapour from a gas, and define boiling in terms of SVP.", "a": "A vapour is below its critical temperature; SVP depends only on temperature, and boiling occurs when SVP equals ambient pressure.", "topic": "Vapour vs gas"},
+{"q": "What are adiabatic changes and their relevance to cylinders?", "a": "Rapid compression heats a gas and rapid expansion cools it; cylinder valves can ice (N₂O, CO₂) and oil or grease creates a fire risk.", "topic": "Adiabatic changes"},
+{"q": "Why does the O₂ cylinder gauge indicate contents but the N₂O gauge does not?", "a": "O₂ is a gas (full ≈ 137 bar) so pressure falls with contents; N₂O is a liquid at ≈ 44 bar (its SVP at room temperature), so contents are measured by weight.", "topic": "Cylinders"},
+{"q": "What safety features prevent cylinder misconnection and misidentification?", "a": ["Pin index system", "Shoulder colour coding: white O₂, blue N₂O, blue/white Entonox"], "topic": "Cylinders"},
+{"q": "Define filling ratio and give the values for nitrous oxide.", "a": "Mass of gas in the cylinder divided by the mass of water it could hold; N₂O 0.75 in temperate climates, 0.67 in the tropics.", "topic": "Filling ratio"},
+{"q": "What are the pipeline pressures and connectors for piped medical gases?", "a": ["Pipeline ≈ 4 bar; air for tools 7 bar", "Schrader valves: non-interchangeable wall connectors", "Colour-coded hoses with NIST connectors to the machine"], "topic": "Piped medical gases"},
+{"q": "Describe the vacuum-insulated evaporator.", "a": ["Holds liquid O₂ at ≈ −160 °C and ≈ 10 bar (below its critical temperature)", "Heat leak evaporates liquid; superheater warms the gas", "Back-up cylinder manifold"], "topic": "Vacuum-insulated evaporator"},
+{"q": "How does an oxygen concentrator work?", "a": "A zeolite molecular sieve adsorbs N₂ by pressure swing, producing up to ≈ 95% O₂; argon is concentrated too.", "topic": "Oxygen concentrators"}
+]

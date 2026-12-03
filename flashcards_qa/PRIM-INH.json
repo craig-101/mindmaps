@@ -1,0 +1,14 @@
+[
+  {"q": "List the properties of an ideal inhalational anaesthetic agent.", "a": ["Low blood:gas solubility (fast onset and offset)", "Potent (low MAC) so high FiO₂ can be given", "Non-irritant, pleasant to breathe", "Minimal metabolism, no organ toxicity", "Stable, non-flammable, cheap, low environmental impact"], "topic": "Ideal agent"},
+  {"q": "What factors determine the speed of inhalational induction?", "a": ["Rate of rise of FA/FI", "Low blood:gas coefficient → faster rise (N₂O, desflurane)", "Increased alveolar ventilation → faster", "Increased cardiac output → slower", "Concentration and second gas effects (N₂O)"], "topic": "Uptake and distribution"},
+  {"q": "Define MAC.", "a": "The alveolar concentration, at steady state and 1 atmosphere, that prevents movement in response to a surgical incision in 50% of patients (the ED50).", "topic": "MAC"},
+  {"q": "What are MAC-awake and MAC-BAR?", "a": "MAC-awake ≈ 0.3–0.5 MAC; MAC-BAR ≈ 1.5–2 MAC. MAC itself relates to movement, not awareness.", "topic": "MAC"},
+  {"q": "State the Meyer–Overton hypothesis.", "a": "Anaesthetic potency correlates with oil:gas solubility.", "topic": "MAC"},
+  {"q": "What factors decrease, increase or do not affect MAC?", "a": ["Decrease: age (≈ 6% per decade over 40), hypothermia, pregnancy, opioids, α₂-agonists, acute alcohol", "Increase: infants (peak ≈ 6 months), hyperthermia, chronic alcohol, sympathomimetics", "No effect: sex, duration, thyroid status, K⁺"], "topic": "Factors affecting MAC"},
+  {"q": "Give the blood:gas coefficient and MAC of sevoflurane, desflurane, isoflurane and N₂O.", "a": ["Sevoflurane: B:G 0.65, MAC ≈ 2.0%", "Desflurane: B:G 0.42, MAC ≈ 6%", "Isoflurane: B:G 1.4, MAC ≈ 1.17%", "N₂O: B:G 0.47, MAC ≈ 104%"], "topic": "Sevoflurane"},
+  {"q": "What are the metabolic concerns with sevoflurane?", "a": "About 3.5% is metabolised to fluoride ions, and it forms compound A with dry soda lime (renal toxicity in rats).", "topic": "Sevoflurane"},
+  {"q": "Why does desflurane require a special vaporiser?", "a": "Its SVP is 88 kPa and it boils at 23 °C, so it requires a heated, pressurised Tec 6 vaporiser.", "topic": "Desflurane"},
+  {"q": "What is 'coronary steal' and which agent is associated with it?", "a": "Isoflurane is a coronary vasodilator and may theoretically divert blood away from ischaemic areas ('coronary steal').", "topic": "Isoflurane"},
+  {"q": "List the adverse effects of nitrous oxide.", "a": ["Expands air spaces (35× more soluble than N₂)", "Diffusion hypoxia at emergence", "PONV", "Oxidises vitamin B12 → inhibits methionine synthase"], "topic": "Nitrous oxide"},
+  {"q": "Describe the shared systemic effects of the volatile agents.", "a": ["Dose-dependent ↓SVR and ↓BP; ↑RR, ↓tidal volume", "Bronchodilation; ↓hypoxic pulmonary vasoconstriction", "↑CBF, ↓CMRO₂", "Uterine relaxation; potentiate NMBAs", "Trigger malignant hyperthermia (not N₂O)"], "topic": "Shared effects"}
+]

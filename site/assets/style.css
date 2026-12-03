@@ -288,6 +288,9 @@ a.mail{white-space:nowrap;color:inherit;font-weight:600}a.mail svg{display:inlin
 .feq .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px}
 .feq .fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}.feq .fr>span:last-child{padding:1px 3px 0}
 .feq .ov{border-top:1.5px solid currentColor;padding:0 2px}
+.mm.cz .fq,.mm.qa .fq{font-family:var(--sans);font-size:clamp(1.15rem,3.2vw,1.45rem);font-weight:600;line-height:1.4}
+.gap{display:inline-block;min-width:3.5em;border-bottom:2px solid var(--accent);color:var(--accent);text-align:center;font-weight:700}
+.fa mark{background:var(--tipbg);color:var(--ink);font-weight:700;padding:0 .15em;border-radius:3px;box-shadow:inset 0 -2px 0 var(--gold)}
 .fnote{color:var(--muted);font-size:.93rem;margin:.6rem 0 0}
 .fctl{display:flex;gap:.6rem;justify-content:center;margin:1.1rem 0 0;flex-wrap:wrap}
 .fbtn{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.7rem 1.3rem;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;min-width:7.5rem;line-height:1.2}

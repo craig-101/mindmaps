@@ -1,0 +1,13 @@
+[
+  {"q": "How are mechanical ventilators classified?", "a": ["Power source: pneumatic or electric", "Pressure or flow generator", "Cycling: time, volume, pressure or flow", "Bag-in-bottle (anaesthetic) vs piston ventilators"], "topic": "Classification"},
+  {"q": "Compare a flow generator with a pressure generator.", "a": ["Flow generator: set volume delivered despite compliance changes; pressure varies", "Pressure generator: constant pressure; volume varies with compliance and resistance"], "topic": "Flow and pressure generators"},
+  {"q": "Compare volume-controlled and pressure-controlled ventilation.", "a": ["VCV: set tidal volume; airway pressure varies", "PCV: set pressure; tidal volume varies; decelerating flow pattern"], "topic": "Modes"},
+  {"q": "What are typical initial ventilator settings for an adult?", "a": ["Tidal volume 6–8 ml/kg predicted body weight", "Rate 10–15/min; I:E 1:2", "PEEP 5+ cmH₂O", "FiO₂ titrated to target SpO₂"], "topic": "Settings"},
+  {"q": "What are the physiological effects of intermittent positive-pressure ventilation?", "a": ["↑ intrathoracic pressure → ↓ venous return and cardiac output", "↑ RV afterload, ↓ LV afterload", "V/Q mismatch: ventilation to non-dependent lung", "↓ renal and hepatic blood flow, ↑ ADH"], "topic": "Effects of IPPV"},
+  {"q": "What are the mechanisms of ventilator-induced lung injury?", "a": ["Volutrauma", "Barotrauma", "Atelectrauma", "Biotrauma"], "topic": "Ventilator-induced lung injury"},
+  {"q": "What are the targets of a lung-protective ventilation strategy?", "a": ["Low tidal volume (6–8 ml/kg predicted body weight)", "Plateau pressure < 30 cmH₂O", "Driving pressure (plateau − PEEP) < 15 cmH₂O"], "topic": "Ventilator-induced lung injury"},
+  {"q": "What does the difference between peak and plateau pressure indicate?", "a": "Peak pressure rises with airway resistance; plateau pressure rises with reduced compliance, so a large peak–plateau gap reflects airway resistance.", "topic": "Monitoring"},
+  {"q": "What is the rapid shallow breathing index and what value predicts successful weaning?", "a": "Respiratory rate divided by tidal volume (f/VT); a value < 105 favours successful weaning, alongside spontaneous breathing trials.", "topic": "Weaning"},
+  {"q": "How should patients with obstructive airways disease and ARDS be ventilated?", "a": ["Obstructive disease: long expiratory time; watch for auto-PEEP (causes hypotension)", "ARDS: low tidal volume, high PEEP, prone positioning"], "topic": "Special situations"},
+  {"q": "What is the first step if high airway pressures develop on a ventilator?", "a": "Disconnect and hand-ventilate with a bag to find the cause.", "topic": "Key points"}
+]

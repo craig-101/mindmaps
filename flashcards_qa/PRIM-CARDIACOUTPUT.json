@@ -1,0 +1,14 @@
+[
+{"q": "State the Fick principle as applied to cardiac output.", "a": "CO = VO₂ / (CaO₂ − CvO₂).", "topic": "Fick principle"},
+{"q": "What does the direct Fick method require and what is its status?", "a": "It is the gold standard and requires a mixed venous sample and measurement of VO₂; the indirect (CO₂) Fick method uses partial rebreathing (NICO).", "topic": "Fick principle"},
+{"q": "State the Stewart–Hamilton equation.", "a": "CO = amount of indicator injected / ∫ concentration dt (area under the dilution curve).", "topic": "Indicator dilution"},
+{"q": "What indicators are used in dilution methods and what problem arises with dye?", "a": "Indocyanine green dye, which shows a recirculation hump, and lithium (LiDCO calibration).", "topic": "Indicator dilution"},
+{"q": "Describe pulmonary artery thermodilution and its sources of error.", "a": ["Cold saline injected into RA; thermistor in PA", "CO from area under the temperature–time curve", "Errors: tricuspid regurgitation, shunts, injection technique"], "topic": "Thermodilution"},
+{"q": "How does transpulmonary thermodilution (PiCCO) differ from PA thermodilution?", "a": "Injection is via a central venous line and the thermistor is in a femoral artery.", "topic": "Thermodilution"},
+{"q": "State the Doppler equation and explain why beam angle matters.", "a": "Δf = 2 f v cos θ / c; the angle should be < 20° because cos 90° = 0, so error rises with angle.", "topic": "Doppler"},
+{"q": "How does oesophageal Doppler estimate cardiac output and what do FTc and peak velocity indicate?", "a": "Descending aortic flow velocity × cross-sectional area; corrected flow time reflects preload and peak velocity reflects contractility.", "topic": "Doppler"},
+{"q": "How is stroke volume calculated with echocardiography?", "a": "Velocity–time integral × LVOT area.", "topic": "Echocardiography"},
+{"q": "What is the principle of pulse contour analysis and its limitations?", "a": ["Arterial waveform area relates to stroke volume", "Calibrated (PiCCO, LiDCO) or uncalibrated (FloTrac)", "Needs a good arterial trace and regular rhythm"], "topic": "Pulse contour analysis"},
+{"q": "What is the principle of thoracic bioimpedance and its main drawback?", "a": "Thoracic impedance changes with blood volume; it is non-invasive but less accurate.", "topic": "Bioimpedance and bioreactance"},
+{"q": "What factors influence the choice of cardiac output monitor?", "a": "Accuracy versus invasiveness; trend tracking is often more useful than absolute values.", "topic": "Choosing a method"}
+]

@@ -1,0 +1,14 @@
+[
+  {"q": "Describe the ABO blood group system.", "a": "Antigens are on red cells and naturally occurring antibodies (IgM) are in plasma; group O has no antigens but anti-A and anti-B, group AB has no antibodies.", "topic": "ABO system"},
+  {"q": "Which groups are the universal red cell and universal plasma donors, and why?", "a": "Group O red cells (no A or B antigens) and group AB plasma (no anti-A or anti-B antibodies).", "topic": "ABO system"},
+  {"q": "What is the approximate UK distribution of ABO groups and RhD positivity?", "a": ["O ≈ 44%, A ≈ 42%, B ≈ 10%, AB ≈ 4%", "RhD positive ≈ 85%"], "topic": "ABO system"},
+  {"q": "Why is anti-D clinically important?", "a": "Anti-D (IgG) forms after exposure to RhD and crosses the placenta, causing haemolytic disease of the newborn.", "topic": "Rhesus"},
+  {"q": "What does a group and screen involve, and what is given in an emergency before crossmatch?", "a": ["Group and screen: ABO, RhD and antibody screen", "Crossmatch: electronic or serological", "Emergency: O negative red cells, group AB (or A) plasma"], "topic": "Compatibility testing"},
+  {"q": "How are red cells, platelets and FFP stored?", "a": ["Red cells: 35–42 days at 4 °C in SAG-M", "Platelets: 5–7 days at 22 °C, agitated (bacterial risk)", "FFP: −25 °C; dose 15 ml/kg"], "topic": "Products"},
+  {"q": "What does cryoprecipitate contain?", "a": ["Fibrinogen", "Factor VIII", "von Willebrand factor", "Factor XIII"], "topic": "Products"},
+  {"q": "Describe the storage lesion of stored red cells.", "a": ["↓ 2,3-DPG (left shift of oxyhaemoglobin curve)", "↑ K⁺", "↓ pH", "Cell lysis and microaggregates"], "topic": "Storage lesion"},
+  {"q": "List the acute complications of blood transfusion.", "a": ["Acute haemolytic reaction (ABO incompatibility): fever, hypotension, DIC", "TRALI: lung injury within 6 h due to donor antibodies", "TACO: circulatory overload, commonest serious complication", "Febrile non-haemolytic, allergic, anaphylaxis (IgA deficiency)", "Bacterial contamination (platelets)"], "topic": "Acute complications"},
+  {"q": "What are the complications of massive transfusion?", "a": ["Hypothermia", "Hypocalcaemia (citrate)", "Hyperkalaemia", "Dilutional coagulopathy and thrombocytopenia"], "topic": "Massive transfusion"},
+  {"q": "List delayed complications of transfusion and how transfusion-associated GVHD is prevented.", "a": ["Delayed haemolysis", "Transfusion-associated GVHD: prevented by irradiated products", "Iron overload", "Infection (rare)"], "topic": "Delayed complications"},
+  {"q": "What strategies are used for blood conservation (patient blood management)?", "a": ["Treat anaemia preoperatively", "Tranexamic acid", "Cell salvage", "Restrictive transfusion thresholds (Hb 70–80 g/L)"], "topic": "Blood conservation"}
+]

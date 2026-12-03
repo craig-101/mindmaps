@@ -1,0 +1,13 @@
+[
+  {"q": "Define bioavailability and how is it calculated?", "a": "F = AUC oral / AUC IV; it is reduced by first-pass metabolism in the gut wall and liver.", "topic": "Absorption"},
+  {"q": "Which routes of administration avoid first-pass metabolism?", "a": ["Sublingual", "Rectal (partly)", "Transdermal", "Intravenous"], "topic": "Absorption"},
+  {"q": "Define volume of distribution and give examples of drugs with large and small Vd.", "a": ["Vd = dose / C₀", "Large: lipid-soluble or tissue-bound drugs (fentanyl, propofol)", "Small: water-soluble or protein-bound drugs (NMBAs, warfarin)"], "topic": "Distribution"},
+  {"q": "Explain ion trapping with a clinical example.", "a": "By Henderson–Hasselbalch, only the unionised fraction crosses membranes; bases are more ionised below their pKa, so fetal acidosis traps local anaesthetics and opioids in the fetus.", "topic": "Ionisation"},
+  {"q": "Define clearance and give the equations for hepatic and renal clearance.", "a": ["CL = rate of elimination / plasma concentration", "Hepatic CL = Q × ER (hepatic blood flow × extraction ratio)", "Renal CL = (U × V) / P"], "topic": "Clearance"},
+  {"q": "Compare first-order and zero-order kinetics, with examples of zero-order drugs.", "a": ["First-order: constant fraction eliminated per unit time (most drugs)", "Zero-order: constant amount per unit time (saturated)", "Zero-order examples: ethanol, phenytoin, high-dose thiopental"], "topic": "Elimination kinetics"},
+  {"q": "How is elimination half-life related to Vd and clearance?", "a": "t½ = 0.693 × Vd / CL; steady state is reached after about 4–5 half-lives.", "topic": "Elimination kinetics"},
+  {"q": "Describe compartment models and their clinical application.", "a": ["One compartment: single exponential decline", "Two and three compartments: distribution then elimination phases", "Described by rate constants k10, k12, k21", "Underpin TCI models (Marsh, Schnider, Minto, Eleveld)"], "topic": "Compartment models"},
+  {"q": "Define context-sensitive half-time and give examples.", "a": "The time for plasma concentration to halve after stopping an infusion of a given duration; it rises with duration for fentanyl, much less for remifentanil and propofol.", "topic": "Context-sensitive half-time"},
+  {"q": "How would you calculate a loading dose and a maintenance infusion rate?", "a": ["Loading dose = Vd × target concentration", "Maintenance rate = CL × target concentration"], "topic": "Dosing"},
+  {"q": "To which proteins do acidic and basic drugs bind?", "a": "Acidic drugs bind albumin; basic drugs bind α₁-acid glycoprotein.", "topic": "Distribution"}
+]

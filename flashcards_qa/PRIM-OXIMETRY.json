@@ -1,0 +1,13 @@
+[
+  {"q": "State the Beer–Lambert law and its relevance to pulse oximetry.", "a": "Absorbance depends on the concentration of the absorbing substance and the path length; pulse oximetry uses this to compare absorption by oxy- and deoxyhaemoglobin.", "topic": "Principle"},
+  {"q": "Which wavelengths does a pulse oximeter use, and what are the isobestic points?", "a": ["Red 660 nm: deoxyHb absorbs more", "Infrared 940 nm: oxyHb absorbs more", "Isobestic points ≈ 590 and 805 nm"], "topic": "Principle"},
+  {"q": "How does a pulse oximeter isolate arterial blood and derive SpO₂?", "a": "It uses the pulsatile (AC) signal to isolate arterial blood, and the ratio of ratios is converted to SpO₂ using calibration from volunteers (down to ≈ 70–80%).", "topic": "Principle"},
+  {"q": "How do carboxyhaemoglobin, methaemoglobin and methylene blue affect pulse oximetry readings?", "a": ["COHb reads as oxyHb: over-reads (falsely normal in CO poisoning)", "MetHb: reading tends towards 85%", "Methylene blue: falsely low"], "topic": "Errors and limits"},
+  {"q": "List other sources of error and limitations of pulse oximetry.", "a": ["Poor perfusion, movement, ambient light, nail varnish", "Lag time", "Less accurate below 80%", "Darker skin may over-read (occult hypoxaemia)"], "topic": "Errors and limits"},
+  {"q": "Why is SpO₂ a poor monitor of ventilation?", "a": "SpO₂ can be normal with high CO₂ in a patient on supplemental oxygen; it is a late sign of hypoventilation and does not measure O₂ content or delivery.", "topic": "What it doesn't tell you"},
+  {"q": "What is the principle of capnography?", "a": "Infrared absorption by CO₂ at 4.3 µm, measured side-stream (sampling ≈ 150–200 ml/min) or main-stream; N₂O causes collision broadening.", "topic": "Principle"},
+  {"q": "Describe the phases of the normal capnogram.", "a": ["Phase I: dead space (zero)", "Phase II: rapid rise (mixed gas)", "Phase III: alveolar plateau; ETCO₂ measured at its end", "Phase 0: inspiratory downstroke"], "topic": "Normal trace"},
+  {"q": "What is the normal ETCO₂–PaCO₂ gradient?", "a": "Approximately 0.5 kPa.", "topic": "Normal trace"},
+  {"q": "What are the causes of abnormal capnograph traces?", "a": ["Sloping plateau: bronchospasm, COPD", "Raised baseline: rebreathing, exhausted absorbent", "Sudden loss: disconnection, oesophageal intubation, arrest", "Curare cleft: spontaneous respiratory effort", "Gradual fall: hyperventilation, falling cardiac output, PE"], "topic": "Abnormal traces"},
+  {"q": "What are the clinical uses of capnography?", "a": ["Confirms tracheal intubation (sustained trace; 'no trace = wrong place')", "CPR quality and detection of ROSC", "Monitor of ventilation, metabolism and circulation"], "topic": "Uses"}
+]

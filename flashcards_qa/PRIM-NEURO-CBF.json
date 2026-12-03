@@ -1,0 +1,14 @@
+[
+  {"q": "What is normal cerebral blood flow?", "a": "About 50 ml/100 g/min (≈ 750 ml/min, 15% of cardiac output); grey matter ≈ 80 and white matter ≈ 20 ml/100 g/min.", "topic": "Normal values"},
+  {"q": "What is the normal cerebral metabolic rate for oxygen (CMRO₂)?", "a": "About 3.5 ml/100 g/min, roughly 20% of total body oxygen consumption.", "topic": "Normal values"},
+  {"q": "At what levels of cerebral blood flow do ischaemia and infarction occur?", "a": "Ischaemia below 20 ml/100 g/min; infarction below 10 ml/100 g/min.", "topic": "Normal values"},
+  {"q": "Describe cerebral autoregulation and situations in which it is altered.", "a": ["CBF is constant for MAP ≈ 60–160 mmHg (wide individual variation)", "Right-shifted in chronic hypertension", "Lost in traumatic brain injury, stroke and with high-dose volatile"], "topic": "Autoregulation"},
+  {"q": "What is the relationship between PaCO₂ and cerebral blood flow?", "a": "CBF changes by about 15 ml/100 g/min per kPa PaCO₂, linearly between 3 and 10 kPa; hyperventilation causes vasoconstriction with risk of ischaemia.", "topic": "CO₂ and O₂"},
+  {"q": "How does PaO₂ affect cerebral blood flow?", "a": "CBF rises sharply when PaO₂ falls below about 6.7 kPa.", "topic": "CO₂ and O₂"},
+  {"q": "List other factors affecting cerebral blood flow.", "a": ["Flow–metabolism coupling", "Temperature: CMRO₂ falls about 7% per °C", "Viscosity (haematocrit)", "Drugs: volatiles dilate; propofol and thiopental reduce CMRO₂ and CBF"], "topic": "Other factors"},
+  {"q": "State the Monro–Kellie doctrine.", "a": "Within the rigid skull (brain ≈ 80%, blood ≈ 10%, CSF ≈ 10%), an increase in one component must be offset by a decrease in another; compensation is by displacing CSF to the spine and venous blood out, after which ICP rises steeply on the pressure–volume curve.", "topic": "Monro–Kellie doctrine"},
+  {"q": "What is normal intracranial pressure and how is cerebral perfusion pressure calculated?", "a": "ICP is 5–15 mmHg supine; CPP = MAP − ICP (or CVP if higher), with a target ≥ 60–70 mmHg in TBI.", "topic": "Normal ICP and CPP"},
+  {"q": "Describe the production, volume and absorption of CSF.", "a": ["≈ 500 ml/day (≈ 0.35 ml/min), mostly by choroid plexus", "Volume ≈ 150 ml, replaced about 3 times a day", "Absorbed via arachnoid granulations into venous sinuses", "Low protein and glucose (≈ 60% of plasma), little buffering"], "topic": "CSF"},
+  {"q": "List the causes and signs of raised intracranial pressure.", "a": ["Causes: mass, oedema, hydrocephalus, venous obstruction, hypercapnia", "Signs: headache, vomiting, reduced GCS, Cushing's response, papilloedema"], "topic": "Raised ICP"},
+  {"q": "How would you manage raised intracranial pressure?", "a": ["Head up 30° and avoid jugular venous obstruction", "Normocapnia (brief hyperventilation only as a bridge in herniation)", "Osmotherapy", "Sedation", "CSF drainage"], "topic": "Raised ICP"}
+]

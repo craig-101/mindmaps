@@ -1,0 +1,14 @@
+[
+  {"q": "Classify types of data, with an example of each.", "a": ["Qualitative nominal: blood group", "Qualitative ordinal: ASA grade, pain score", "Quantitative discrete: number of children", "Quantitative continuous: weight"], "topic": "Types of data"},
+  {"q": "What is the difference between interval and ratio data?", "a": "Ratio data have a true zero (e.g. Kelvin, weight); interval data do not.", "topic": "Types of data"},
+  {"q": "Define the mean, median and mode, and state when each is appropriate.", "a": ["Mean: sum / n; sensitive to outliers", "Median: middle value; robust to skew", "Mode: most frequent value; used for nominal data"], "topic": "Central tendency"},
+  {"q": "How is variance calculated, and how does standard deviation relate to it?", "a": "Variance = Σ(x − mean)² / (n − 1); standard deviation = √variance.", "topic": "Spread"},
+  {"q": "Define the standard error of the mean and explain how it differs from the standard deviation.", "a": "SEM = SD / √n; SD describes the spread of the data, whereas SEM describes the precision of the estimate of the mean.", "topic": "Spread"},
+  {"q": "What are the properties of a normal distribution?", "a": ["Symmetrical; mean = median = mode", "±1 SD contains ≈ 68%", "±1.96 SD contains ≈ 95%", "±2.58 SD contains ≈ 99%"], "topic": "Normal distribution"},
+  {"q": "What is positive skew and how does it affect the mean and median?", "a": "The tail is to the right and the mean is greater than the median because it is pulled towards the tail (e.g. hospital length of stay); log transformation may normalise it.", "topic": "Skewed distributions"},
+  {"q": "What is negative skew?", "a": "A distribution with its tail to the left, where the mean is less than the median.", "topic": "Skewed distributions"},
+  {"q": "Which distributions describe yes/no outcomes and counts of rare events?", "a": "Binomial for yes/no outcomes; Poisson for counts of rare events.", "topic": "Other distributions"},
+  {"q": "How would you calculate a 95% confidence interval for a mean, and what does it represent?", "a": "95% CI = mean ± 1.96 × SEM; it is the range likely to contain the true population value, and it narrows with larger samples.", "topic": "Confidence intervals"},
+  {"q": "How should normally distributed, skewed and ordinal data be summarised?", "a": "Normal data: mean and SD; skewed or ordinal data: median and interquartile range.", "topic": "Presenting data"},
+  {"q": "What type of data is a pain score, and how should it be summarised?", "a": "Ordinal, not continuous, so it should be summarised with median and IQR.", "topic": "Key points"}
+]

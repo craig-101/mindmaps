@@ -1,0 +1,14 @@
+[
+  {"q": "Define structural isomerism and give an anaesthetic example.", "a": "Same molecular formula but a different structure, e.g. isoflurane and enflurane.", "topic": "Structural isomers"},
+  {"q": "What is tautomerism? Give an example.", "a": "Dynamic structural isomerism, e.g. ring opening of midazolam.", "topic": "Structural isomers"},
+  {"q": "Define stereoisomerism and name its types.", "a": ["Same structure, different spatial arrangement", "Geometric (cis/trans), e.g. mivacurium isomers", "Optical (enantiomers): mirror images around a chiral centre"], "topic": "Stereoisomers"},
+  {"q": "How are enantiomers named?", "a": ["R / S: absolute configuration (Cahn–Ingold–Prelog rules)", "d (+) / l (−): direction of rotation of polarised light", "Racemic mixture: 50:50 of the two enantiomers"], "topic": "Naming enantiomers"},
+  {"q": "Give clinical examples of single-enantiomer anaesthetic drugs and their advantages.", "a": ["Levobupivacaine (S): less cardiotoxic than racemic bupivacaine", "Ropivacaine: pure S enantiomer", "S-ketamine: more potent, fewer emergence phenomena", "Cisatracurium: one of atracurium's 10 isomers; no histamine release"], "topic": "Clinical examples"},
+  {"q": "Define pKa and describe how pH affects the ionisation of weak acids and bases.", "a": "pKa is the pH at which a drug is 50% ionised. Weak acids are unionised in acid and weak bases unionised in alkali; the unionised form crosses membranes.", "topic": "Ionisation"},
+  {"q": "What is the significance of lipid solubility for drug action?", "a": "Measured by the oil:water partition coefficient; higher lipid solubility gives faster onset across the blood–brain barrier and greater potency (local anaesthetics).", "topic": "Lipid solubility"},
+  {"q": "Which plasma proteins bind acidic and basic drugs?", "a": "Albumin binds acidic drugs; α₁-acid glycoprotein binds basic drugs. Only the free drug is active.", "topic": "Protein binding"},
+  {"q": "Describe the formulations of propofol, thiopental, etomidate and diazepam.", "a": ["Propofol: lipid emulsion (risk of bacterial growth)", "Thiopental: alkaline solution (pH 10.5)", "Etomidate: propylene glycol or lipid", "Diazepam: propylene glycol (painful) or lipid"], "topic": "Formulation"},
+  {"q": "Why must thiopental not be mixed with acidic drugs?", "a": "Thiopental is an alkaline solution and precipitates with acidic drugs.", "topic": "Formulation"},
+  {"q": "What problems can excipients and preservatives cause? Give examples.", "a": "They can cause pain, allergy or toxicity, e.g. metabisulfite and benzyl alcohol.", "topic": "Excipients and preservatives"},
+  {"q": "Why must propofol be drawn up aseptically and used promptly?", "a": "Because it is a lipid emulsion that supports bacterial growth.", "topic": "Formulation"}
+]

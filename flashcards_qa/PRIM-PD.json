@@ -1,0 +1,13 @@
+[
+{"q": "Classify drug receptors with examples of each.", "a": ["Ligand-gated ion channels: nicotinic, GABA-A, NMDA, 5-HT₃", "G-protein coupled: adrenergic, muscarinic, opioid", "Tyrosine kinase-linked: insulin", "Intracellular (nuclear): steroids, thyroid hormone"], "topic": "Receptor types"},
+{"q": "Describe the G-protein subtypes, their second messengers and example receptors.", "a": ["Gs: ↑ cAMP (β-adrenoceptors)", "Gi: ↓ cAMP (α₂, M₂, opioid)", "Gq: ↑ IP₃, DAG, Ca²⁺ (α₁, M₃)"], "topic": "G proteins"},
+{"q": "List non-receptor drug targets with examples.", "a": ["Enzymes: NSAIDs, anticholinesterases", "Ion channels directly: local anaesthetics", "Transporters: SSRIs, digoxin on Na⁺/K⁺-ATPase", "Physicochemical: antacids, chelators, sugammadex"], "topic": "Non-receptor targets"},
+{"q": "Define affinity, efficacy and potency.", "a": ["Affinity: ability to bind the receptor", "Efficacy (intrinsic activity): response once bound", "Potency: dose needed for effect (EC₅₀)"], "topic": "Agonists"},
+{"q": "Distinguish full, partial and inverse agonists.", "a": "A full agonist produces maximal response; a partial agonist (e.g. buprenorphine) produces a submaximal response and can antagonise full agonists; an inverse agonist produces the opposite effect.", "topic": "Agonists"},
+{"q": "How do competitive and non-competitive antagonists affect the log dose–response curve?", "a": ["Competitive reversible: parallel right shift, same maximum (NMBAs, naloxone)", "Non-competitive / irreversible: lowered maximum (phenoxybenzamine)"], "topic": "Antagonists"},
+{"q": "What is a physiological antagonist, and what type of antagonist is sugammadex?", "a": "A physiological antagonist acts at different receptors to oppose an effect; sugammadex is a chemical (encapsulating) antagonist.", "topic": "Antagonists"},
+{"q": "What shape is the log dose–response curve and what is a quantal dose–response curve?", "a": "The log dose–response curve is sigmoid; a quantal curve shows the proportion of a population responding (ED₅₀, LD₅₀). The Hill equation describes steepness.", "topic": "Dose–response curves"},
+{"q": "Define therapeutic index.", "a": "LD₅₀ / ED₅₀: a measure of the margin of safety.", "topic": "Dose–response curves"},
+{"q": "Distinguish tachyphylaxis from tolerance.", "a": "Tachyphylaxis is a rapid loss of response; tolerance develops more slowly and requires a higher dose.", "topic": "Receptor changes"},
+{"q": "Give examples of receptor up-regulation and down-regulation.", "a": ["Up-regulation: after denervation, β-blocker withdrawal", "Down-regulation: chronic agonist exposure"], "topic": "Receptor changes"}
+]

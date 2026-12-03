@@ -1,0 +1,14 @@
+[
+  {"q": "Define cardiac output and give normal values for cardiac output and cardiac index.", "a": "CO = HR × SV ≈ 5 L/min; cardiac index ≈ 2.5–4 L/min/m². Stroke volume depends on preload, afterload and contractility.", "topic": "Basics"},
+  {"q": "Define preload and state the Frank–Starling law.", "a": "Preload is end-diastolic fibre length (approximated by EDV). Frank–Starling: increased stretch increases force of contraction, up to a limit (optimal sarcomere length ≈ 2.2 µm).", "topic": "Preload"},
+  {"q": "What factors determine preload?", "a": ["Venous return", "Atrial kick", "Ventricular compliance", "Intrathoracic pressure"], "topic": "Preload"},
+  {"q": "Define afterload and how is it calculated using Laplace's law?", "a": "Afterload is ventricular wall stress during ejection: σ = P × r / 2h; it is approximated clinically by SVR. Increased afterload reduces stroke volume, especially in a failing heart.", "topic": "Afterload"},
+  {"q": "What is contractility and what factors increase or decrease it?", "a": ["Intrinsic force of contraction independent of load", "Increased by: sympathetic stimulation, catecholamines, Ca²⁺, PDE inhibitors", "Decreased by: hypoxia, acidosis, ischaemia, β-blockers, Ca²⁺ blockers, volatiles"], "topic": "Contractility"},
+  {"q": "What are the Bowditch and Anrep effects?", "a": ["Bowditch (treppe): increased heart rate → increased contractility", "Anrep: increased afterload → delayed increase in contractility"], "topic": "Contractility"},
+  {"q": "What is the intrinsic rate of the SA node and why does excessive tachycardia reduce cardiac output?", "a": "The SA node intrinsic rate is ≈ 100 bpm, slowed at rest by vagal tone; at very fast rates ventricular filling falls, so cardiac output falls.", "topic": "Heart rate"},
+  {"q": "State Guyton's equation for venous return and the normal mean systemic filling pressure.", "a": "VR = (MSFP − RAP) / resistance to venous return; MSFP ≈ 7 mmHg, increased by volume and venoconstriction.", "topic": "Venous return (Guyton)"},
+  {"q": "Why does positive-pressure ventilation reduce venous return?", "a": "It raises right atrial pressure, reducing the gradient (MSFP − RAP) that drives venous return.", "topic": "Venous return (Guyton)"},
+  {"q": "State the Fick principle as applied to cardiac output measurement.", "a": "CO = VO₂ / (CaO₂ − CvO₂).", "topic": "Measurement"},
+  {"q": "List the methods of measuring cardiac output.", "a": ["Fick principle", "Thermodilution via PA catheter (Stewart–Hamilton)", "Indicator and lithium dilution", "Pulse contour analysis", "Oesophageal Doppler and echocardiography"], "topic": "Measurement"},
+  {"q": "How is cardiac output distributed among organs at rest?", "a": ["Liver/gut ≈ 25%", "Kidneys ≈ 20% (for 0.5% of body mass)", "Muscle ≈ 20%", "Brain ≈ 15%", "Heart ≈ 5%; skin ≈ 5–10%"], "topic": "Distribution at rest"}
+]

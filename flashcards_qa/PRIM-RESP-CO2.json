@@ -1,0 +1,14 @@
+[
+  {"q": "What is resting CO₂ production, and what are typical arterial and mixed venous PCO₂ values?", "a": "About 200 ml/min at rest (RQ ≈ 0.8); venous PCO₂ ≈ 6.1 kPa, arterial ≈ 5.3 kPa.", "topic": "Production"},
+  {"q": "In what forms is CO₂ carried in arterial blood, and in what proportions?", "a": ["Bicarbonate ≈ 90%", "Carbamino compounds (mainly Hb) ≈ 5%", "Dissolved ≈ 5% (0.23 mmol/L/kPa)"], "topic": "Forms of carriage (arterial)"},
+  {"q": "How is the arterio-venous CO₂ content difference made up?", "a": "Approximately 60% bicarbonate, 30% carbamino compounds and 10% dissolved CO₂.", "topic": "Forms of carriage (arterial)"},
+  {"q": "Describe the formation of bicarbonate in the red cell.", "a": ["CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻", "Carbonic anhydrase in red cells speeds hydration", "H⁺ is buffered by deoxygenated Hb"], "topic": "Bicarbonate formation"},
+  {"q": "What is the chloride (Hamburger) shift and what are its consequences?", "a": "HCO₃⁻ leaves the red cell in exchange for Cl⁻ entering; venous red cells swell slightly, so haematocrit is higher in veins.", "topic": "Bicarbonate formation"},
+  {"q": "Define the Haldane effect and explain its significance.", "a": "Deoxygenated Hb carries more CO₂ (better buffer and more carbamino formation); this aids CO₂ loading in tissues and unloading in the lungs and accounts for a large part of CO₂ exchange.", "topic": "Haldane effect"},
+  {"q": "How does the CO₂ dissociation curve differ from the O₂ dissociation curve?", "a": ["Almost linear over the physiological range", "Steeper: content changes greatly with PCO₂", "Venous curve lies above the arterial curve (Haldane effect)"], "topic": "CO₂ dissociation curve"},
+  {"q": "How large are the body's CO₂ stores, and how fast does PaCO₂ rise during apnoea?", "a": "About 120 L (bone, fat, tissues); PaCO₂ rises ≈ 0.4–0.8 kPa/min in apnoea, faster in the first minute.", "topic": "Body stores"},
+  {"q": "Why does PaCO₂ fall quickly with hyperventilation but recover slowly?", "a": "Large body CO₂ stores change slowly, so hyperventilation lowers PaCO₂ quickly but restoring stores takes longer.", "topic": "Body stores"},
+  {"q": "What does end-tidal CO₂ reflect, and what causes a sudden fall?", "a": ["Reflects CO₂ production, delivery to the lungs and elimination", "Sudden fall: circuit problem, embolism, low cardiac output"], "topic": "Clinical"},
+  {"q": "List causes of a rising end-tidal CO₂.", "a": ["Hypoventilation", "Malignant hyperthermia", "Sepsis", "Rebreathing", "CO₂ insufflation"], "topic": "Clinical"},
+  {"q": "What are the physiological effects of hypercapnia?", "a": ["Sympathetic stimulation", "Cerebral vasodilation", "Raised K⁺"], "topic": "Clinical"}
+]

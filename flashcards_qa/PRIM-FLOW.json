@@ -1,0 +1,13 @@
+[
+  {"q": "State the Hagen–Poiseuille equation and describe laminar flow.", "a": "Q = πPr⁴ / 8ηl; laminar flow moves in smooth parallel layers, fastest in the centre, and depends on viscosity.", "topic": "Laminar flow"},
+  {"q": "What happens to laminar flow if the radius of a tube is halved?", "a": "Flow falls 16-fold, because flow is proportional to r⁴.", "topic": "Laminar flow"},
+  {"q": "What are the characteristics of turbulent flow and when does it occur?", "a": ["Eddies and irregular flow", "Flow proportional to √P", "Depends on density", "Occurs at high flows, constrictions, bends and rough surfaces"], "topic": "Turbulent flow"},
+  {"q": "Define Reynolds number and state the values for laminar and turbulent flow.", "a": "Re = ρvd / η; below 2000 flow is laminar and above 4000 turbulent (≈ 2000 is commonly used as the switch).", "topic": "Reynolds number"},
+  {"q": "What is critical flow, and why does heliox help in upper airway obstruction?", "a": "Critical flow is the flow above which laminar becomes turbulent; heliox's low density lowers Reynolds number and resistance to turbulent flow.", "topic": "Critical flow"},
+  {"q": "What does the Bernoulli principle state, and how is it applied in a Venturi device?", "a": "At a constriction speed rises and pressure falls; a Venturi uses this to entrain air, as in fixed-performance O₂ masks, nebulisers and suction.", "topic": "Bernoulli and Venturi"},
+  {"q": "What is the Coanda effect?", "a": "The tendency of a flow to attach to a curved surface.", "topic": "Bernoulli and Venturi"},
+  {"q": "Describe the principle of a rotameter.", "a": "A bobbin in a tapered tube: a variable-orifice, constant-pressure flowmeter; at low flow it is laminar so viscosity matters, at high flow turbulent (orifice) so density matters.", "topic": "Rotameters"},
+  {"q": "List sources of error with rotameters and the safety feature of the oxygen rotameter position.", "a": ["Static electricity", "Dirt", "Tube not vertical", "Wrong gas (calibrated for one gas)", "O₂ rotameter is last (downstream) in the bank"], "topic": "Rotameters"},
+  {"q": "Give clinical applications of flow physics.", "a": ["Short wide cannulas flow fastest", "Airway resistance in small tubes and bronchospasm", "Blood viscosity rises with haematocrit and cold"], "topic": "Clinical relevance"},
+  {"q": "Describe methods of measuring gas flow other than rotameters.", "a": ["Pneumotachograph: pressure drop across a laminar resistor", "Wright respirometer: vane anemometer that over-reads at high and under-reads at low flows", "Hot-wire anemometer"], "topic": "Other flow measurement"}
+]

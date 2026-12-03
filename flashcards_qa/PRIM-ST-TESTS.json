@@ -1,0 +1,14 @@
+[
+  {"q": "Define the null hypothesis and the P value.", "a": "The null hypothesis (H₀) states there is no difference between groups; the P value is the probability of a result at least this extreme if H₀ is true.", "topic": "Null hypothesis"},
+  {"q": "Define type I and type II errors.", "a": ["Type I (α): false positive, rejecting a true H₀", "Type II (β): false negative, missing a real difference"], "topic": "Errors"},
+  {"q": "Define the power of a study and give its usual value.", "a": "Power = 1 − β, usually set at 80–90%.", "topic": "Errors"},
+  {"q": "What factors determine the sample size of a study?", "a": ["Significance level (α)", "Power", "Effect size", "Variability", "Calculated before the study; underpowered studies risk type II errors"], "topic": "Sample size"},
+  {"q": "What is the problem with multiple comparisons and how can it be corrected?", "a": "More tests increase the chance of false positives; the Bonferroni correction divides α by the number of tests.", "topic": "Multiple comparisons"},
+  {"q": "Why is statistical significance not the same as clinical significance?", "a": "Large studies can find tiny, unimportant differences; look at the effect size and confidence interval.", "topic": "Clinical vs statistical significance"},
+  {"q": "Which parametric tests are used to compare groups of normally distributed data?", "a": ["Two unpaired groups: Student's t-test", "Two paired groups: paired t-test", "More than two groups: ANOVA"], "topic": "Parametric (normal data)"},
+  {"q": "Which non-parametric tests are used to compare groups?", "a": ["Unpaired: Mann–Whitney U", "Paired: Wilcoxon signed-rank", "More than two groups: Kruskal–Wallis"], "topic": "Non-parametric"},
+  {"q": "Which tests are used for categorical data?", "a": ["Chi-squared test", "Fisher's exact test (small expected counts < 5)", "McNemar test (paired categories)"], "topic": "Categorical data"},
+  {"q": "Which correlation coefficients are used for parametric and non-parametric data?", "a": "Pearson (parametric) and Spearman (rank); correlation does not imply causation.", "topic": "Correlation and regression"},
+  {"q": "How would you assess agreement between two measurement methods or between two observers?", "a": ["Two measurement methods: Bland–Altman plot (not correlation)", "Agreement between observers: kappa"], "topic": "Agreement"},
+  {"q": "What determines the choice of statistical test?", "a": "Data type, distribution and whether the data are paired.", "topic": "Key points"}
+]

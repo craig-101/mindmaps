@@ -1,0 +1,14 @@
+[
+  {"q": "What is the purpose of drug metabolism?", "a": "To make drugs more water-soluble for excretion; it usually inactivates them but can activate prodrugs or produce toxic metabolites.", "topic": "Purpose"},
+  {"q": "What are phase I reactions and which enzymes are involved?", "a": "Oxidation, reduction and hydrolysis, mainly by cytochrome P450 (CYP3A4, 2D6, 2C9, 2C19, 1A2) and esterases.", "topic": "Phase I"},
+  {"q": "Name anaesthetic drugs metabolised by esterases.", "a": ["Suxamethonium", "Remifentanil (organ-independent metabolism)", "Esmolol", "Atracurium"], "topic": "Phase I"},
+  {"q": "What are phase II reactions? Give an example relevant to opioids.", "a": "Conjugation reactions: glucuronidation, sulfation, acetylation, methylation; morphine is conjugated to M3G (inactive) and M6G (active, renally excreted).", "topic": "Phase II"},
+  {"q": "List sites and mechanisms of extrahepatic drug metabolism.", "a": ["Plasma cholinesterase and non-specific esterases", "Hofmann degradation (atracurium, cisatracurium), dependent on pH and temperature", "Lung, kidney and gut wall"], "topic": "Extrahepatic metabolism"},
+  {"q": "Give examples of prodrugs used in anaesthetic practice.", "a": ["Codeine → morphine (via CYP2D6)", "Tramadol", "Clopidogrel", "Enalapril", "Parecoxib"], "topic": "Prodrugs"},
+  {"q": "List enzyme inducers and the effect of induction on other drugs.", "a": ["Rifampicin, carbamazepine, phenytoin, chronic alcohol, smoking (CYP1A2), St John's wort", "Reduce the effect of warfarin, contraceptives and steroids"], "topic": "Enzyme induction"},
+  {"q": "List enzyme inhibitors and anaesthetic drugs whose effect they increase.", "a": ["Erythromycin/clarithromycin, azoles, grapefruit, amiodarone, cimetidine, acute alcohol", "Increase the effect of warfarin, midazolam and fentanyl"], "topic": "Enzyme inhibition"},
+  {"q": "Classify drug interactions with an example of each.", "a": ["Pharmaceutical: precipitation of thiopental with acidic drugs", "Pharmacokinetic: protein-binding displacement", "Pharmacodynamic: synergy (propofol + opioid), serotonin syndrome"], "topic": "Other interactions"},
+  {"q": "List inherited conditions that alter response to anaesthetic drugs.", "a": ["Plasma cholinesterase variants: prolonged suxamethonium apnoea (identified by dibucaine number)", "CYP2D6 poor / ultra-rapid metabolisers: codeine", "Malignant hyperthermia (RYR1)", "Acute porphyria: triggered by thiopental, etomidate", "G6PD deficiency", "Slow acetylators: hydralazine, isoniazid"], "topic": "Pharmacogenetics"},
+  {"q": "Why is codeine an unreliable analgesic?", "a": "It is a prodrug converted to morphine by CYP2D6, and genetic variation produces poor and ultra-rapid metabolisers.", "topic": "Pharmacogenetics"},
+  {"q": "Which cytochrome P450 enzyme handles most anaesthetic drugs?", "a": "CYP3A4.", "topic": "Key points"}
+]

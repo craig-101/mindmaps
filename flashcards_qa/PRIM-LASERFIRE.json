@@ -1,0 +1,13 @@
+[
+  {"q": "What does LASER stand for and what are the properties of laser light?", "a": "Light Amplification by Stimulated Emission of Radiation; laser light is monochromatic, coherent and collimated.", "topic": "Principle"},
+  {"q": "What are the components of a laser?", "a": ["Lasing medium", "Energy source", "Optical cavity with mirrors"], "topic": "Principle"},
+  {"q": "What is the wavelength of a CO₂ laser and how is it absorbed?", "a": "10,600 nm; it is absorbed by water and used for cutting and airway surgery.", "topic": "Types"},
+  {"q": "Compare the Nd:YAG laser with argon, KTP and diode lasers.", "a": ["Nd:YAG (1064 nm): deep penetration; delivered by fibreoptic", "Argon, KTP, diode: absorbed by pigment"], "topic": "Types"},
+  {"q": "How are lasers classified for safety?", "a": "From class 1 (safe) to class 4 (surgical lasers), which are an eye, skin and fire hazard.", "topic": "Classes"},
+  {"q": "List the safety measures for laser use in theatre.", "a": ["Laser protection supervisor and controlled area", "Wavelength-specific eye protection", "Warning signs, covered windows, matt instruments", "Smoke plume evacuation"], "topic": "Safety"},
+  {"q": "Describe the fire triangle with theatre examples.", "a": ["Fuel: drapes, alcohol prep, tubes, bowel gas", "Oxidiser: O₂, N₂O", "Ignition: diathermy, laser, light sources, defibrillator"], "topic": "Fire triangle"},
+  {"q": "How would you prevent an airway fire during laser surgery?", "a": ["Laser-resistant tracheal tube with cuff filled with saline (± dye)", "Lowest possible FiO₂ (< 0.3); avoid N₂O", "Wet swabs around the field"], "topic": "Airway fire prevention"},
+  {"q": "How would you manage an airway fire?", "a": ["Stop the laser and gas flow", "Remove the tube", "Saline into the airway", "Re-intubate and perform bronchoscopy"], "topic": "Airway fire management"},
+  {"q": "Which gas mixtures are most explosive, and how is risk from alcohol skin prep reduced?", "a": "Stoichiometric mixtures are most explosive; alcohol skin prep must be allowed to dry before diathermy is used.", "topic": "Explosions"},
+  {"q": "How is the risk from static electricity reduced in theatre?", "a": "Antistatic materials and humidity above 50% (conductive flooring historically).", "topic": "Static electricity"}
+]
