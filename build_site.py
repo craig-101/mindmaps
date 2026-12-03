@@ -424,7 +424,7 @@ def slug(title, pmc):
     return f"{s}-{pmc.lower()}"
 
 
-def head(title, desc, base="", path=""):
+def head(title, desc, base="", path="", extra=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
 <meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
@@ -435,7 +435,7 @@ def head(title, desc, base="", path=""):
 <link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}assets/style.css">
 <link rel="manifest" href="{base}manifest.webmanifest"><link rel="apple-touch-icon" href="{base}assets/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="FRCA Mindmaps"><meta name="mobile-web-app-capable" content="yes">
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("{base}sw.js").catch(()=>{{}}))</script></head>"""
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("{base}sw.js").catch(()=>{{}}))</script>{extra}</head>"""
 
 
 def report_href(m):
@@ -1804,8 +1804,32 @@ TOOLS_HTML = '<ul class="tools">' + "".join(
     f'<li><a href="{h}"{dl}>{svg}<b>{t}</b><span>{d}</span></a></li>' for h, dl, t, d, svg in LANDING_TOOLS) + "</ul>"
 
 
+def landing_jsonld(n_maps, n_secs, years):
+    """schema.org description of the site and its collection of mindmaps; the collection lives at the syllabus index."""
+    home, idx = f"{SITE_URL}/", f"{SITE_URL}/maps.html"
+    graph = [
+        {"@type": "WebSite", "@id": home + "#website", "url": home, "name": SITE_TITLE, "inLanguage": "en-GB",
+         "description": "Free FRCA revision: one-page visual summaries of BJA Education articles, NAPs, MBRRACE and the "
+                        "core Primary FRCA syllabus, with flashcards, viva practice and exam-style questions."},
+        {"@type": "WebPage", "@id": home + "#webpage", "url": home, "name": SITE_TITLE, "inLanguage": "en-GB",
+         "isPartOf": {"@id": home + "#website"}, "about": {"@id": idx + "#collection"},
+         "primaryImageOfPage": f"{SITE_URL}/assets/icon-512.png"},
+        {"@type": "Collection", "@id": idx + "#collection", "url": idx, "name": f"{SITE_TITLE}: all mindmaps",
+         "description": f"{n_maps} one-page mindmaps of BJA Education articles ({years}), NAPs, MBRRACE-UK and the "
+                        f"Primary FRCA syllabus, arranged in {n_secs} sections of the RCoA curriculum.",
+         "collectionSize": n_maps, "inLanguage": "en-GB", "isAccessibleForFree": True,
+         "learningResourceType": "Mind map", "educationalUse": "Exam revision",
+         "audience": {"@type": "EducationalAudience", "educationalRole": "Anaesthesia trainee"},
+         "about": {"@type": "Thing", "name": "Fellowship of the Royal College of Anaesthetists (FRCA) examination"},
+         "isPartOf": {"@id": home + "#website"}},
+    ]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
+    return '<script type="application/ld+json">' + ld.replace("</", "<\\/") + "</script>"
+
+
 def build_landing(n_maps, n_secs, years):
-    return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.") + f"""
+    return head(SITE_TITLE, f"{n_maps} one-page visual summaries of BJA Education articles and national reports for FRCA revision, organised by the RCoA syllabus.",
+                extra=landing_jsonld(n_maps, n_secs, years)) + f"""
 <body class="landing">{THEME_BTN}<main class="hero">
 {HERO_LOGO}
 <h1>Mindmaps <em>for the</em> FRCA</h1>
