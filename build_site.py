@@ -395,16 +395,11 @@ READ_P = (f'<p class="read">{BOOK_ICON}<span><strong>Read the originals.</strong
           f'MCQs and CPD, and support the authors who wrote them.</span></p>')
 NOTICE = f'<div class="notice">{WARN_P}{READ_P}</div>'
 CAVEAT = (f'<section class="caveat" role="note" aria-labelledby="cav-h"><h2 id="cav-h">{WARN_ICON}Some content reflects older practice</h2>'
-          f'<p>Many mindmaps are drawn from older articles, including CEACCP and BJA CEPD Reviews dating back to 2001. '
-          f'The physiology, pharmacology and core principles they teach are usually still sound and remain excellent revision '
-          f'material, which is why they are included.</p>'
-          f'<p>Medicine moves on, though. Drug doses, guidelines, equipment, recommended techniques and even definitions may have '
-          f'changed since an article was written, and some advice may now be outdated or superseded. Where a change is known, the '
-          f'last tip on the map flags it (for example <em>&ldquo;2003 review: &hellip;&rdquo;</em>), but not every change will '
-          f'have been caught.</p>'
-          f'<p>Use the publication year on each map as a guide to how current it is, and always check up-to-date national '
-          f'guidance (for example the RCoA, Association of Anaesthetists, DAS, OAA, Resuscitation Council UK and NICE) and your '
-          f'local policies before applying anything in clinical practice.</p></section>')
+          f'<p>Many mindmaps come from older articles, some dating back to 2001. The core principles are usually still sound, '
+          f'so they remain useful for revision, but doses, guidelines and techniques may have changed since. Known changes are '
+          f'flagged in each map&rsquo;s last tip (e.g. <em>&ldquo;2003 review: &hellip;&rdquo;</em>), though not all will have been caught.</p>'
+          f'<p>Use the year on each map as a guide, and always check current national guidance and local policy before applying '
+          f'anything clinically.</p></section>')
 
 MISSION = (f'<section class="mission" aria-labelledby="mission-h"><h2 id="mission-h">About this project</h2>'
            f'<p>The original Mindmaps for the FRCA site has been decommissioned. In its place, this new site brings the original '
@@ -1059,9 +1054,9 @@ def build_landing(n_maps, n_secs, years):
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
 <p class="alt">or <a href="maps.html?view=mindmap">explore everything as one giant mindmap →</a><br>or <a href="diagrams.html">browse the must-know diagrams →</a><br>or <a href="downloads/frca-equations.pdf" download>download the key FRCA equations (PDF) →</a><br>or <a href="links.html">find useful anaesthesia websites →</a><br>or <a href="conferences.html">see upcoming UK &amp; European conferences →</a></p>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
-{CAVEAT}
 {MISSION}
-<div class="notice">{READ_P}</div></main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
+<div class="notice">{READ_P}</div>
+{CAVEAT}</main><p class="fineprint">{FOOTER}</p>{THEME_JS}</body></html>"""
 
 
 def main():
