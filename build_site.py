@@ -104,7 +104,7 @@ CSS = r"""
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eaf2;--muted:#9ba5b6;--paper:#0e1420;--card:#172033;--line:#28324a;--accent:#ee8a5f;--teal:#45c2b3;--gold:#eab65c;
 --soft:#1e2940;--tipbg:#231f16;--donebg:#12302d;--doneink:#a9d9cf;--track:#28324a;--ring:#4a5670;--glass:rgba(14,20,32,.9);--dot:rgba(255,255,255,.05);
 --pri-bg:#e6eaf2;--pri-fg:#0e1420;--pri-hover:#ffffff;--root:#2a3a60;color-scheme:dark}}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:124px}
 body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;font-size:1.05rem;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
@@ -148,7 +148,7 @@ radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
 .search svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted)}
 .layout{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:270px 1fr;gap:2rem;padding:1.5rem 1.25rem 4rem}
 .layout>*{min-width:0}
-.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;scrollbar-gutter:stable;padding-right:.5rem;font-size:.92rem}
+.toc{position:sticky;top:122px;align-self:start;max-height:calc(100vh - 140px);overflow:auto;scrollbar-gutter:stable;padding-right:.5rem;font-size:.92rem}
 .toc h2{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.2rem 0 .6rem}
 .toc ol{list-style:none;padding:0;margin:0}
 .toc a{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.38rem .6rem;border-radius:8px;text-decoration:none}
@@ -229,7 +229,7 @@ section.sec{margin-bottom:2.6rem}
 .rel small{display:block;color:var(--teal);font-size:.78rem;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
 .page.wide{max-width:1320px}
 .intro a{color:var(--ink);font-weight:600}
-.dtools{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin:0 0 1.2rem;position:sticky;top:62px;z-index:5;background:var(--glass);backdrop-filter:blur(8px);padding:.6rem 0}
+.dtools{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin:0 0 1.2rem;position:sticky;top:103px;z-index:5;background:var(--glass);backdrop-filter:blur(8px);padding:.6rem 0}
 .dtools .search{flex:1 1 220px;max-width:340px;margin-left:0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}
 .chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.4rem .85rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
@@ -264,7 +264,7 @@ section.sec{margin-bottom:2.6rem}
 .ljump{display:flex;flex-wrap:wrap;gap:.4rem}
 .ljump a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .8rem;font-size:.86rem;font-weight:600;text-decoration:none;white-space:nowrap}
 .ljump a:hover{border-color:var(--ink)}.ljump span{color:var(--muted);font-weight:500;margin-left:.1rem}
-.lsec{margin:0 0 2rem;scroll-margin-top:150px}.lsec h2{font-family:var(--serif);font-size:1.5rem;margin:0 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+.lsec{margin:0 0 2rem;scroll-margin-top:190px}.lsec h2{font-family:var(--serif);font-size:1.5rem;margin:0 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
 .lgrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.7rem}
 .lk a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:.7rem .9rem;text-decoration:none;transition:box-shadow .15s,transform .15s}
 .lk:nth-child(3n+2) a{border-left-color:var(--accent)}.lk:nth-child(3n) a{border-left-color:var(--gold)}
@@ -272,7 +272,7 @@ section.sec{margin-bottom:2.6rem}
 .lk b{display:block;font-weight:650;line-height:1.3}.lk b span{color:var(--muted);font-weight:500;font-size:.85em}
 .lk .d{display:block;color:var(--muted);font-size:.87rem;margin-top:.25rem;line-height:1.4}
 .lk small{display:block;color:var(--teal);font-size:.78rem;margin-top:.4rem}
-@media (max-width:760px){.ljump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;width:100%}.lsec{scroll-margin-top:200px}}
+@media (max-width:760px){.ljump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;width:100%}.lsec{scroll-margin-top:240px}}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pn a{text-decoration:none;max-width:48%}.pn a:hover b{text-decoration:underline}.pn small{display:block;color:var(--muted)}.pn .nx{text-align:right;margin-left:auto}
 @media (max-width:760px){.halves,.boxes{grid-template-columns:1fr}.topbar .nav>a.all span{display:none}}
@@ -285,7 +285,7 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem
 .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;flex:0 0 auto}
 .seg button{border:0;background:none;padding:.42rem .95rem;border-radius:999px;font:inherit;font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer}
 .seg button.on{background:var(--pri-bg);color:var(--pri-fg)}
-#mm{display:none;position:fixed;left:0;right:0;bottom:0;top:62px;background:radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
+#mm{display:none;position:fixed;left:0;right:0;bottom:0;top:103px;background:radial-gradient(var(--dot) 1px,transparent 1px) 0 0/22px 22px,var(--paper)}
 body.mapview #mm{display:block}body.mapview .layout,body.mapview footer.site{display:none}
 #mmsvg{width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;font-family:var(--sans)}
 #mm.dragging #mmsvg{cursor:grabbing}#mmsvg .serif{font-family:var(--serif)}
@@ -437,7 +437,7 @@ EXAM_JS = ("<script>(()=>{const K='frca-exam',P=" + json.dumps(PRIMARY_SECS) + "
            "set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};"
            "document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});"
            "addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});"
-           "document.addEventListener('DOMContentLoaded',paint);"
+           "document.addEventListener('DOMContentLoaded',()=>{paint();const a=document.querySelector('.sitenav [aria-current]');if(a){const c=a.parentElement;c.scrollLeft=a.offsetLeft-c.offsetLeft-(c.clientWidth-a.offsetWidth)/2}});"
            "window.frcaSit={get:()=>{try{const v=JSON.parse(localStorage.getItem('frca-sitting')||'null');return v&&v.date?v:null}catch(e){return null}},"
            "set:v=>{try{v?localStorage.setItem('frca-sitting',JSON.stringify(v)):localStorage.removeItem('frca-sitting')}catch(e){}dispatchEvent(new Event('frca-sit'))},"
            "days:()=>{const v=frcaSit.get();if(!v)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(v.date+'T00:00:00')-t)/864e5)},"
@@ -456,6 +456,18 @@ EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revi
             '<button type="button" data-x="primary" aria-pressed="false">Primary</button>'
             '<button type="button" data-x="final" aria-pressed="false">Final</button>'
             '<button type="button" data-x="mixed" aria-pressed="true">Mixed</button></div>')
+
+
+SITE_NAV = [("index.html", "Home"), ("maps.html", "Mindmaps"), ("flashcards.html", "Flashcards"), ("questions.html", "Practice test"),
+            ("progress.html", "My revision"), ("diagrams.html", "Diagrams"), ("downloads/frca-equations.pdf", "Equations (PDF)"),
+            ("exams.html", "Exam dates"), ("conferences.html", "Conferences"), ("links.html", "Useful links")]
+
+
+def site_nav(cur, base=""):
+    """Second row of the top bar on inner pages: links to every main page, the current one marked."""
+    return ('<nav class="sitenav" aria-label="Site"><div class="in2">' + "".join(
+        f'<a href="{base}{h}"{" aria-current=\"page\"" if h == cur else ""}{" download" if h.endswith(".pdf") else ""}>{t}</a>'
+        for h, t in SITE_NAV) + "</div></nav>")
 
 
 def head(title, desc, base="", path="", extra=""):
@@ -650,7 +662,7 @@ def build_maps_page(maps):
 <div class="seg" role="group" aria-label="View"><button data-view="list" class="on" aria-pressed="true">List</button><button data-view="map" aria-pressed="false">Mindmap</button></div>
 <label class="search">{search_icon}<input id="q" type="search" aria-label="Search mindmaps" placeholder="Search {len(maps)} mindmaps…" autocomplete="off"></label>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a>
-</div></div>
+</div>{site_nav("maps.html", "")}</div>
 <div class="layout"><nav class="toc" aria-label="Sections"><h2>Syllabus sections</h2><ol>{"".join(toc)}</ol></nav>
 <main><div class="intro"><h1>All mindmaps</h1><p>{len(maps)} one-page summaries of BJA Education articles, national reports and core Primary FRCA topics, grouped by RCoA syllabus area. Click a title to open it, use PDF for the printable A4 version, or download a whole section as a ZIP. To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF. Search looks inside every map, not just the titles.</p>
 <nav class="qlinks" aria-label="More revision tools"><a class="hot" href="flashcards.html">{QUIZ_ICON}Flashcards &amp; viva practice</a><a class="hot" href="questions.html">{QUIZ_ICON}Practice test (SBA)</a><a href="progress.html">My revision</a><a href="diagrams.html">Must-know diagrams</a><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a><a href="exams.html">FRCA exam dates</a><a href="conferences.html">Conferences</a><a href="links.html">Useful links</a></nav>
@@ -834,7 +846,7 @@ def build_map_pages(maps):
 <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="../maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("maps.html", "../")}</div>
 <main class="page"><p class="crumbs">{crumb}</p>
 <h1>{e(m["title"])}</h1><p class="tagline">{e(m["tagline"])}</p>
 <p class="bymeta">{e(m["source"])} · {m["year"]}</p>
@@ -1009,7 +1021,7 @@ def build_diagrams_page():
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("diagrams.html", "")}</div>
 <main class="page wide"><div class="intro"><h1>Must-know diagrams</h1>
 <p>{len(items)} diagrams and graphs that come up again and again in the FRCA: anatomy, physiology, pharmacology, physics and clinical measurement. Rescued from the original Mindmaps for the FRCA site. Tap a diagram to enlarge it; use the arrow keys or swipe to move through them. Tick the box on any diagrams you want, then download just those as a ZIP or a PDF.</p>
 <div class="acts"><a class="pri" href="downloads/must-know-diagrams.pdf" download>{DL_ICON}Download all as PDF · {pdf_mb}</a>
@@ -1067,7 +1079,7 @@ def build_links_page():
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("links.html", "")}</div>
 <main class="page wide"><div class="intro"><h1>Useful links</h1>
 <p>{len(rows)} websites worth knowing for the FRCA and beyond: colleges and guidelines, national audits, journals, exam preparation, FOAMed, specialist societies and clinical tools. All open in a new tab. Inclusion is not an endorsement, and some sites need a login or subscription. Know a good one that is missing, or found a broken link? Email {MAILTO}. Looking for meetings? See <a href="conferences.html">upcoming conferences (UK, Europe and international)</a>.</p></div>
 <div class="dtools"><nav class="ljump" aria-label="Jump to category">{"".join(chips)}</nav>
@@ -1123,7 +1135,7 @@ def build_conferences_page():
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="links.html" aria-label="Useful links">← <span>Useful links</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("conferences.html", "")}</div>
 <main class="page wide"><div class="intro"><h1>Upcoming conferences</h1>
 <p>Major UK and European meetings in anaesthesia, intensive care, pain and resuscitation, run by the colleges and societies on the <a href="links.html">useful links</a> page, plus the biggest international congresses (marked <em>International</em>). Meetings drop off this list automatically once they have finished. <span id="ccount"></span></p>
 <p><small>Dates last checked {e(data["checked"])}. Always confirm dates, venue and registration on the organiser's website before booking. Know of a meeting that is missing? Email {MAILTO}.</small></p>
@@ -1267,7 +1279,7 @@ def build_exams_page():
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("exams.html", "")}</div>
 <main class="page wide"><div class="intro"><h1>FRCA exam dates</h1>
 <p>Upcoming Primary and Final FRCA sittings with their application windows. The countdowns update each day, and sittings drop off once they have finished. Use <b>Add dates to calendar</b> to save the application deadlines and exam days to your phone or computer. <span id="xcount"></span></p>
 <p><small>Dates last checked {e(data["checked"])}. The <a href="https://www.rcoa.ac.uk/examinations/frca-examination-information/examination-calendars" target="_blank" rel="noopener">RCoA examination calendars</a> are the only authoritative source: always check there before applying. Applications open at 9am and close at 5pm on the dates shown. Spotted a wrong date? Email {MAILTO}.</small></p></div>
@@ -1714,7 +1726,7 @@ def build_test_page(secs):
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("questions.html", "")}</div>
 <main class="page wide"><div id="tsetup"><div class="intro"><h1>Practice test</h1>
 <p>{total:,} single-best-answer questions in the style of the FRCA written papers, each built from one of the mindmaps and with an explanation. Choose the sections and how many questions you want.</p></div>
 {EXAM_SEG}<div class="tform"><fieldset><legend>Sections</legend><label class="tall"><input type="checkbox" id="tall" checked> <b>All sections</b></label><div class="tsecs">{boxes}</div></fieldset>
@@ -1832,7 +1844,7 @@ def build_progress_page(maps, decks):
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("progress.html", "")}</div>
 <main class="page wide"><div class="intro"><h1>My revision</h1>
 <p>Your progress across the flashcards, practice tests and mindmaps you have marked as revised. It is all stored in this browser only, so <a href="#backup">save a backup</a> now and then, and use it to move your progress to another device.</p></div>
 {EXAM_SEG}<section class="psit" id="exam"><div class="psitf"><label for="psel">Your exam</label><select id="psel"><option value="">Choose your sitting…</option>{sit_opts}<option value="custom">Another date…</option></select><input type="date" id="pdate" aria-label="Exam date" hidden><button type="button" class="flink" id="pclr" hidden>Clear</button></div><div id="psitv"></div></section><div id="pempty" class="pempty" hidden><b>Nothing here yet.</b> Your progress appears as you use the <a href="flashcards.html">flashcards</a>, take a <a href="questions.html">practice test</a> or tick <b>Mark as revised</b> on a mindmap. Used the site on another device? <a href="#backup">Restore a backup</a>.</div>
@@ -1870,7 +1882,7 @@ def build_flashcards_page(decks):
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
 <div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
 {THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
-</div></div>
+</div>{site_nav("flashcards.html", "")}</div>
 <main class="page wide"><div id="decks"><div class="intro"><h1>Flashcards</h1>
 <p>{total:,} cards built from the key equations, the must-know diagrams and every mindmap. Pick a deck, try to recall the answer, then flip the card and say how you did. Cards you know come back less and less often (spaced repetition); ones you miss come straight back. Each session gives you the cards that are due plus up to 20 new ones.</p>
 <p><small>Progress is saved in this browser only: nothing is sent anywhere. See it all, and back it up to move it to another device, on <a href="progress.html">My revision</a>. Keys: <kbd>Space</kbd> to flip, <kbd>A</kbd>–<kbd>E</kbd> to choose an exam-question option, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> to rate, <kbd>N</kbd> or <kbd>→</kbd> for the next card, <kbd>Esc</kbd> to go back.</small></p>
@@ -2019,12 +2031,13 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 @media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.ptab th,.ptab td{padding:.5rem .55rem}}
 .fdue{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;margin:0 0 1.6rem}.fdue div{flex:1;min-width:14rem;color:var(--muted)}.fdue b{color:var(--ink)}
 .pmist{margin-top:1rem;text-decoration:none}
-.br,.box{scroll-margin-top:90px}.br:target,.box:target{box-shadow:0 0 0 3px var(--gold);animation:brflash 2.5s ease-out}@keyframes brflash{0%{background:color-mix(in srgb,var(--gold) 30%,var(--card))}100%{background:var(--card)}}
+.br,.box{scroll-margin-top:130px}.br:target,.box:target{box-shadow:0 0 0 3px var(--gold);animation:brflash 2.5s ease-out}@keyframes brflash{0%{background:color-mix(in srgb,var(--gold) 30%,var(--card))}100%{background:var(--card)}}
 .fsearch{margin:0 0 1.6rem}.fsearch .search{margin:0;max-width:none}#fres{margin-top:.8rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}.fsh{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}.fsh div{flex:1;min-width:14rem}.fsh small{display:block;color:var(--muted)}.fsh .fbtn{min-width:0;padding:.5rem 1rem;flex-direction:row;text-decoration:none}.flist{list-style:none;margin:0;padding:0;max-height:26rem;overflow:auto}.flist li{border-top:1px solid var(--line)}.flist button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:.15rem;width:100%;padding:.55rem .3rem;cursor:pointer;border-radius:6px}.flist button:hover,.flist button:focus-visible{background:color-mix(in srgb,var(--teal) 9%,transparent)}.flist b{font-weight:500;line-height:1.4}.flist small{color:var(--muted);font-size:.8rem}.flist .fin{font-size:.86rem;color:var(--muted)}.flist .fin i{font-style:normal;font-weight:600}.fk{align-self:flex-start;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--teal)}.flist mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;border-radius:3px;padding:0 .1em}.fsl{color:var(--muted);margin:.3rem 0}
 .exseg{display:inline-flex;align-items:center;gap:.2rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem;font-size:.88rem}.exseg span{padding:0 .5rem 0 .6rem;color:var(--muted);font-weight:600;white-space:nowrap}.exseg button{font:inherit;font-weight:600;border:0;background:none;color:var(--ink);border-radius:999px;padding:.3rem .8rem;cursor:pointer}.exseg button:hover{background:color-mix(in srgb,var(--teal) 12%,transparent)}.exseg button[aria-pressed=true]{background:var(--pri-bg);color:var(--pri-fg)}.exseg button:focus-visible{outline:3px solid var(--teal);outline-offset:1px}.prog{max-width:none}.prog .pt,.prog .bar{max-width:640px}.pfil{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.9rem}.prog .pfil label{margin-left:0}.pfil .exseg{font-size:.82rem}.fsearch,.tform,.pempty,.ptiles{margin-top:0}#decks>.exseg,#tsetup>.exseg,main>.exseg{margin:0 0 1rem}.exland{margin:2rem 0 0;display:flex;justify-content:center}.exland+.tools{margin-top:1rem}
 .tconf{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.9rem 0 0;padding:.7rem .8rem;border:1px dashed var(--line);border-radius:10px}.tconf span{flex-basis:100%;color:var(--muted);font-size:.88rem;font-weight:600}.tconf button{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.45rem 1rem;cursor:pointer;display:inline-flex;gap:.4rem;align-items:center}.tconf button[aria-pressed=true],.tconf button:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.cs{color:var(--teal)}.cu{color:var(--gold)}.cg{color:var(--accent)}.tconf button.cs{border-color:var(--teal)}.tconf button.cu{border-color:var(--gold)}.tconf button.cg{border-color:var(--accent)}.tcfl{margin:.6rem 0 0;font-size:.9rem;color:var(--muted)}.tcb{font-size:.75rem;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 .45rem;margin-left:.3rem}.tcal{margin:1.4rem 0}.tsw{background:color-mix(in srgb,var(--accent) 12%,transparent);border-left:4px solid var(--accent);border-radius:8px;padding:.7rem .9rem}.tsw.ok{background:color-mix(in srgb,var(--teal) 12%,transparent);border-left-color:var(--teal)}.ri.sw>summary{box-shadow:inset 3px 0 0 var(--accent)}.trev h2 label+label{margin-left:1rem}.hsw{color:var(--accent);font-style:normal;font-weight:600}
 .psit{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:0 0 1.4rem}.psitf{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.4rem}.psitf label{font-weight:700}.psitf select,.psitf input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.35rem .5rem}.psd{font-size:1.05rem;margin:.4rem 0}.psd b:first-child{font-family:var(--serif);font-size:2.2rem;color:var(--accent);margin-right:.2rem}.psit .bact{margin-top:.6rem}.psit .bact .fbtn{text-decoration:none;min-width:0;padding:.5rem 1rem}.fsit{margin:0 0 .8rem;color:var(--muted)}.fsit b{color:var(--ink)}.exland{flex-wrap:wrap;gap:.6rem;align-items:center}.sitpill{font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .9rem}.sitpill:hover{background:var(--accent);color:#fff}
 .fsitw{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 .8rem}.fsitw .fsit{margin:0;flex:1;min-width:16rem}.fsitw .fbtn{min-width:0;padding:.55rem 1.1rem;flex-direction:row}.pwl{color:var(--muted);margin:.3rem 0}.pwarn{background:color-mix(in srgb,var(--gold) 16%,transparent);border-left:4px solid var(--gold);border-radius:8px;padding:.55rem .8rem;margin:.5rem 0}.ptoday{margin:.5rem 0 0;font-size:.95rem}
+.sitenav{border-top:1px solid var(--line)}.sitenav .in2{max-width:1320px;margin:0 auto;display:flex;gap:.15rem;overflow-x:auto;padding:.3rem 1.25rem;scrollbar-width:none}.sitenav .in2::-webkit-scrollbar{display:none}.sitenav a{font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;padding:.28rem .7rem;border-radius:999px;white-space:nowrap;transition:background-color .15s,color .15s}.sitenav a:hover{color:var(--ink);background:color-mix(in srgb,var(--teal) 12%,transparent)}.sitenav a[aria-current=page]{background:var(--pri-bg);color:var(--pri-fg)}@media (max-width:860px){.sitenav .in2{padding:.3rem .9rem}}
 """
 
 
