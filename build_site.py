@@ -2364,7 +2364,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<div class="exland">{EXAM_SEG}<a class="gland" href="guide.html">New here? How to use the site →</a><a class="sitpill" id="sitpill" href="progress.html#exam" hidden></a></div>{TOOLS_HTML}<script>(()=>{{const p=document.getElementById("sitpill"),f=()=>{{const v=frcaSit.get(),d=frcaSit.days();p.hidden=!v||d<0;if(v&&d>=0)p.textContent=d?`${{d}} day${{d===1?"":"s"}} to ${{v.name}} →`:`Good luck today →`}};f();addEventListener("frca-sit",f)}})()</script>
+<div class="exland">{EXAM_SEG}<a class="sitpill" id="sitpill" href="progress.html#exam" hidden></a></div>{TOOLS_HTML}<script>(()=>{{const p=document.getElementById("sitpill"),f=()=>{{const v=frcaSit.get(),d=frcaSit.days();p.hidden=!v||d<0;if(v&&d>=0)p.textContent=d?`${{d}} day${{d===1?"":"s"}} to ${{v.name}} →`:`Good luck today →`}};f();addEventListener("frca-sit",f)}})()</script>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
