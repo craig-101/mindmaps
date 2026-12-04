@@ -456,7 +456,7 @@ EXAM_JS = ("<script>(()=>{const K='frca-exam',P=" + json.dumps(PRIMARY_SECS) + "
            "set:v=>{try{localStorage.setItem(K,v)}catch(e){}paint();dispatchEvent(new Event('frca-exam'))}};"
            "document.addEventListener('click',e=>{const b=e.target.closest('.exseg button');if(b)frcaExam.set(b.dataset.x)});"
            "addEventListener('storage',e=>{if(e.key===K){paint();dispatchEvent(new Event('frca-exam'))}});"
-           "document.addEventListener('DOMContentLoaded',()=>{paint();const a=document.querySelector('.sitenav [aria-current]');if(a){const c=a.parentElement;c.scrollLeft=a.offsetLeft-c.offsetLeft-(c.clientWidth-a.offsetWidth)/2}});"
+           "document.addEventListener('DOMContentLoaded',()=>{paint();const a=document.querySelector('.sitenav [aria-current]');if(a){const c=a.parentElement,p=a.previousElementSibling;if(a.offsetLeft+a.offsetWidth>c.offsetLeft+c.clientWidth-32)c.scrollLeft=(p?p.offsetLeft+p.offsetWidth*.45:a.offsetLeft)-c.offsetLeft}});"
            "window.frcaSit={get:()=>{try{const v=JSON.parse(localStorage.getItem('frca-sitting')||'null');return v&&v.date?v:null}catch(e){return null}},"
            "set:v=>{try{v?localStorage.setItem('frca-sitting',JSON.stringify(v)):localStorage.removeItem('frca-sitting')}catch(e){}dispatchEvent(new Event('frca-sit'))},"
            "days:()=>{const v=frcaSit.get();if(!v)return null;const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(v.date+'T00:00:00')-t)/864e5)},"
@@ -483,7 +483,7 @@ EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revi
 
 
 SITE_NAV = [("index.html", "Home"), ("guide.html", "How to use"), ("maps.html", "Mindmaps"), ("flashcards.html", "Flashcards"), ("questions.html", "Practice test"),
-            ("progress.html", "My revision"), ("diagrams.html", "Diagrams"), ("downloads/frca-equations.pdf", "Equations (PDF)"),
+            ("progress.html", "My revision"), ("notes.html", "My notes"), ("diagrams.html", "Diagrams"), ("downloads/frca-equations.pdf", "Equations (PDF)"),
             ("exams.html", "Exam dates"), ("conferences.html", "Conferences"), ("links.html", "Useful links")]
 
 
@@ -888,7 +888,7 @@ def build_map_pages(maps):
 <section class="half r"><h2>{e(d.get("rightHeading", ""))}</h2>{"".join(branch(b, _seen) for b in d.get("right", []))}</section></div>
 <div class="boxes"><section class="box kp" id="key-points"><h2>Key points</h2><ol>{"".join(f"<li>{e(x)}</li>" for x in d.get("keyPoints", []))}</ol></section>
 <section class="box tp"><h2>Exam tips</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in d.get("tips", []))}</ul></section></div>
-<section class="mynote empty" id="notes" data-s="{m["slug"]}"><h2>My notes</h2><p class="nh">Your own notes on this topic: mnemonics, local practice, things you keep forgetting. Saved in this browser only, and included in your backups.</p>
+<section class="mynote empty" id="notes" data-s="{m["slug"]}"><h2>My notes</h2><p class="nh">Your own notes on this topic: mnemonics, local practice, things you keep forgetting. Saved in this browser only, and included in your backups. <a href="../notes.html">All my notes →</a></p>
 <textarea id="ntx" rows="3" aria-label="My notes on {e(m["title"])}" placeholder="Add your notes…"></textarea><div class="nprint"></div><p class="nst" id="nst" aria-live="polite"></p></section>
 <a class="testme" href="{fc_href}">{QUIZ_ICON}<span><b>Test me on this topic</b><small>{fc_note}</small></span><span class="go" aria-hidden="true">→</span></a>
 <p class="cite">{e(m["citation"])}{f' <a href="{e(link)}" target="_blank" rel="noopener">{e(link)}</a>' if link else ""}</p>
@@ -1829,7 +1829,7 @@ const BYS={};SECS.forEach(([c,nm,ms])=>ms.forEach(m=>BYS[m[1]]=[c,nm,m[2]]));
 function paintMine(){const SMp=[...frcaStar.get('maps')].filter(x=>BYS[x]),nc=[...frcaStar.get('cards')].filter(k=>{const p=k.split(':');return p[0]!=='m'||frcaExam.ok(p[1])}).length,N=frcaNotes.all(),nk=Object.keys(N).filter(x=>BYS[x]&&N[x].t).sort((a,b)=>N[b].at-N[a].at);
 $('#pstar').innerHTML=(SMp.length?'<ul class="pweak">'+SMp.map(x=>`<li><div><a href="m/${x}.html">${esc(BYS[x][2])}</a><small>${esc(BYS[x][1])}</small></div></li>`).join('')+'</ul>':'<p class="pnone">No starred mindmaps yet. Tap <b>Star</b> on any mindmap to keep it here.</p>')+
 `<div class="bact">${nc?`<a class="fbtn pri" href="flashcards.html?starred=1">Drill ${pl(nc,'starred card')}</a>`:''}${SMp.length?`<a class="fbtn" href="maps.html?starred=1">Starred mindmaps</a>`:''}</div>`+(nc?'':'<p class="pnone">Star a flashcard while you study (the star, or <kbd>S</kbd>) to drill it again later.</p>');
-$('#pnotes').innerHTML=nk.length?'<ul class="pweak pnl">'+nk.map(x=>`<li><div><a href="m/${x}.html#notes">${esc(BYS[x][2])}</a><small>${esc(N[x].t.length>140?N[x].t.slice(0,140)+'…':N[x].t)}</small></div></li>`).join('')+'</ul><div class="bact"><button type="button" class="fbtn" id="ndl">Download my notes</button></div>'
+$('#pnotes').innerHTML=nk.length?'<ul class="pweak pnl">'+nk.slice(0,5).map(x=>`<li><div><a href="m/${x}.html#notes">${esc(BYS[x][2])}</a><small>${esc(N[x].t.length>140?N[x].t.slice(0,140)+'…':N[x].t)}</small></div></li>`).join('')+`</ul><div class="bact"><a class="fbtn pri" href="notes.html">All my notes (${nk.length})</a><button type="button" class="fbtn" id="ndl">Download my notes</button></div>`
 :'<p class="pnone">No notes yet. Every mindmap has a <b>My notes</b> box under the key points.</p>';
 const dl=$('#ndl');if(dl)dl.onclick=()=>{const txt=nk.map(x=>`${BYS[x][2]}\n${SITE}/m/${x}.html\n\n${N[x].t.trim()}\n`).join('\n----------\n\n');
 const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download=`frca-my-notes-${new Date().toISOString().slice(0,10)}.txt`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)}}
@@ -1918,6 +1918,7 @@ GUIDE = [
 <li>Open a map for the full page. Each has an <b>A4 PDF</b>, a link to the <b>original source</b>, <b>Test me on this topic</b>, related mindmaps and diagrams, and <b>Mark as revised</b> to track what you have covered.</li>
 <li><b>Star</b> any map (the ☆ on the list, or the <b>Star</b> button on the map) to keep it handy; tick <b>Starred only</b> to see just those.</li>
 <li><b>My notes</b>: every map has a notes box under the key points for your own mnemonics, local practice or things you keep forgetting. Notes are saved as you type, searched along with the maps, printed with the map, and maps with notes show a <b>Notes</b> link in the list.</li>
+<li><a href="notes.html">My notes</a> collects every note in one place: search them, sort by date, title or section, edit or delete them, and print or download the lot.</li>
 <li>To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF, or download a whole section as a ZIP.</li></ul>"""),
     ("flashcards", "Flashcards", """
 <p><a href="flashcards.html">Flashcards</a> are built from every mindmap, plus the key equations and must-know diagrams. They use spaced repetition: cards you know come back less and less often (after 3, 7, 16, 35, then 90 days); cards you miss come straight back.</p>
@@ -1969,6 +1970,59 @@ def build_guide_page():
 <p>A quick tour of everything the site can do, and a suggested way to use it for your revision.</p></div>
 <nav class="gtoc" aria-label="On this page">{toc}</nav>{body}</main>
 <footer class="site">{FOOTER}</footer>{THEME_JS}</body></html>"""
+
+
+NOTES_JS = r"""
+(()=>{const MAPS=__MAPS__,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const q=$('#nq'),so=$('#nsort'),list=$('#nlist'),cnt=$('#ncount');
+const info=k=>MAPS[k]||[k.replace(/-/g,' '),'No longer on the site',99];
+const when=t=>{const d=new Date(t);return d.toDateString()===new Date().toDateString()?'today, '+d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}):d.toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})};
+const grow=t=>{t.style.height='auto';t.style.height=Math.max(t.scrollHeight+2,64)+'px'};
+function keys(){const N=frcaNotes.all();return Object.keys(N).filter(k=>N[k]&&N[k].t&&N[k].t.trim())}
+function paint(){const N=frcaNotes.all(),ks=keys(),t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean),m=so.value;
+$('#nhas').hidden=!ks.length;$('#nempty').hidden=!!ks.length;
+let v=ks.filter(k=>{const h=(info(k)[0]+' '+info(k)[1]+' '+N[k].t).toLowerCase();return t.every(w=>h.includes(w))});
+v.sort(m==='az'?(a,b)=>info(a)[0].localeCompare(info(b)[0]):m==='sec'?(a,b)=>info(a)[2]-info(b)[2]||info(a)[0].localeCompare(info(b)[0]):(a,b)=>N[b].at-N[a].at);
+cnt.textContent=t.length?`${v.length} of ${ks.length} note${ks.length===1?'':'s'}`:`${ks.length} note${ks.length===1?'':'s'}`;
+let last='';list.innerHTML=v.length?v.map(k=>{const[ti,sn]=info(k),h=m==='sec'&&sn!==last?`<h2 class="nsec">${esc(last=sn)}</h2>`:'',live=!!MAPS[k];
+return h+`<article class="ncard" data-k="${esc(k)}"><div class="nhd"><div>${live?`<a href="m/${esc(k)}.html#notes"><b>${esc(ti)}</b></a>`:`<b>${esc(ti)}</b>`}<small>${esc(sn)} · edited ${when(N[k].at)}</small></div>
+<div class="nact">${live?`<a class="flink" href="m/${esc(k)}.html">Open mindmap</a>`:''}<button type="button" class="flink ndel">Delete</button></div></div>
+<textarea aria-label="Notes on ${esc(ti)}" rows="2">${esc(N[k].t)}</textarea><div class="np">${esc(N[k].t)}</div><p class="nst" aria-live="polite"></p></article>`}).join('')
+:(ks.length?'<p class="pnone">No notes match your search.</p>':'');
+list.querySelectorAll('textarea').forEach(grow)}
+let tm={};list.addEventListener('input',e=>{const ta=e.target.closest('textarea');if(!ta)return;const c=ta.closest('.ncard'),k=c.dataset.k;grow(ta);c.querySelector('.nst').textContent='Saving…';clearTimeout(tm[k]);
+tm[k]=setTimeout(()=>{frcaNotes.set(k,ta.value);c.querySelector('.np').textContent=ta.value;c.querySelector('.nst').textContent=ta.value.trim()?'Saved':'Note cleared: it will go when you leave this page'},400)});
+list.addEventListener('click',e=>{const b=e.target.closest('.ndel');if(!b)return;const c=b.closest('.ncard');if(confirm(`Delete your notes on “${info(c.dataset.k)[0]}”? This cannot be undone.`)){frcaNotes.set(c.dataset.k,'');paint()}});
+q.addEventListener('input',paint);so.addEventListener('change',()=>{try{localStorage.setItem('frca-notes-sort',so.value)}catch(e){}paint()});
+try{const v=localStorage.getItem('frca-notes-sort');if(v&&[...so.options].some(o=>o.value===v))so.value=v}catch(e){}
+$('#ndl').onclick=()=>{const N=frcaNotes.all(),ks=keys().sort((a,b)=>info(a)[2]-info(b)[2]||info(a)[0].localeCompare(info(b)[0]));
+const txt='My FRCA notes ('+new Date().toLocaleDateString()+')\n\n'+ks.map(k=>`${info(k)[0]}\n${info(k)[1]}${MAPS[k]?' · __SITE__/m/'+k+'.html':''}\n\n${N[k].t.trim()}\n`).join('\n----------\n\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download=`frca-my-notes-${new Date().toISOString().slice(0,10)}.txt`;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)};
+$('#nprint').onclick=()=>print();
+addEventListener('storage',e=>{if(e.key==='frca-notes-v1'&&!list.contains(document.activeElement))paint()});addEventListener('pageshow',paint);paint()})();
+"""
+
+
+def build_notes_page(maps):
+    order = {c: i for i, (c, *_r) in enumerate(SECTIONS)}
+    names = {c: n for c, n, _d, _s in SECTIONS}
+    data = {m["slug"]: [m["title"], names.get(m["sec"], "Other"), order.get(m["sec"], 98)] for m in maps}
+    js = NOTES_JS.replace("__MAPS__", json.dumps(data, ensure_ascii=False, separators=(",", ":"))).replace("__SITE__", SITE_URL)
+    return head(f"My notes · {SITE_TITLE}", "Your own notes on the FRCA mindmaps, all in one place: search, edit, print or download them.",
+                "", "notes.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div>{site_nav("notes.html", "")}</div>
+<main class="page notes"><div class="intro"><h1>My notes</h1>
+<p>Everything you have written in the <b>My notes</b> box on the mindmaps, in one place. Edit a note here and it is saved as you type. Notes are kept in this browser only: they are included in your <a href="progress.html#backup">backups</a> and when you <a href="progress.html#transfer">move your progress to another device</a>.</p></div>
+<div id="nempty" class="pempty" hidden><b>No notes yet.</b> Open any <a href="maps.html">mindmap</a> and use the <b>My notes</b> box under the key points: for mnemonics, local practice, or anything you keep forgetting. Your notes will be collected here.</div>
+<div id="nhas" hidden><div class="ntools"><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg><input id="nq" type="search" placeholder="Search your notes" aria-label="Search your notes" autocomplete="off"></label>
+<label class="nsort">Sort <select id="nsort"><option value="recent">Most recent</option><option value="az">A–Z</option><option value="sec">By section</option></select></label><span id="ncount" class="ncount"></span>
+<span class="nbtns"><button type="button" class="fbtn" id="ndl">{DL_ICON} Download</button><button type="button" class="fbtn" id="nprint">Print</button></span></div>
+<div id="nlist"></div></div></main>
+<footer class="site">{FOOTER}</footer><script>{js}</script>{THEME_JS}</body></html>"""
 
 
 def build_progress_page(maps, decks):
@@ -2180,6 +2234,17 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .pnl small{white-space:pre-line}.pcols .bact{margin-top:.8rem}.pcols .bact .fbtn{text-decoration:none;min-width:0;padding:.5rem 1rem}
 .pbk h3{font-family:var(--serif);font-size:1.15rem;margin:1.6rem 0 .3rem;padding-top:1.2rem;border-top:1px solid var(--line)}
 .bqrv svg.qr{display:block;width:min(100%,340px);height:auto;margin:1rem 0 .4rem;border-radius:8px;box-shadow:0 4px 18px rgba(20,33,61,.12)}
+.notes{max-width:900px}.ntools{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin:0 0 1.2rem}.ntools .search{flex:1 1 16rem;max-width:none}
+.nsort{display:flex;align-items:center;gap:.4rem;font-size:.9rem;color:var(--muted)}.nsort select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.35rem .5rem}
+.ncount{color:var(--muted);font-size:.88rem}.nbtns{display:flex;gap:.5rem;margin-left:auto}.nbtns .fbtn{flex-direction:row;gap:.35rem;min-width:0;padding:.45rem .9rem}
+.nsec{font-family:var(--serif);font-size:1.2rem;margin:1.4rem 0 .5rem;padding-bottom:.3rem;border-bottom:2px solid var(--ink)}
+.ncard{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:.8rem 1rem;margin:0 0 .8rem}
+.nhd{display:flex;gap:.8rem;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:.5rem}.nhd a{text-decoration:none;color:var(--ink)}.nhd a:hover b{text-decoration:underline}.nhd small{display:block;color:var(--muted);font-size:.8rem;margin-top:.1rem}
+.nact{display:flex;gap:.9rem;font-size:.85rem}.ndel:hover{color:#b3261e}
+.ncard textarea{width:100%;box-sizing:border-box;font:inherit;font-size:.95rem;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;resize:vertical}
+.ncard textarea:focus{outline:2px solid var(--teal);outline-offset:1px}.ncard .np{display:none}.ncard .nst{margin:.25rem 0 0;font-size:.78rem;color:var(--muted)}.ncard .nst:empty{display:none}.ncard textarea{display:block}.nbtns .fbtn{white-space:nowrap;flex:0 0 auto}.nact a.flink{color:var(--teal)}
+@media (max-width:600px){.nbtns{margin-left:0;width:100%}.nbtns .fbtn{flex:1 1 0}.nhd{flex-direction:column;gap:.3rem}}
+@media print{.ntools,.nact,.ncard textarea,.ncard .nst,.notes .intro p,.sitenav{display:none}.ncard .np{display:block;white-space:pre-wrap}.ncard{break-inside:avoid;border-left-width:3px}}
 .pweak{list-style:none;padding:0;margin:0}.pweak li{display:flex;align-items:center;gap:.8rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
 .pweak li div{flex:1;display:flex;flex-direction:column}.pweak li div a{color:var(--ink);font-weight:600}.pweak small{color:var(--muted)}
 .pweak .fbtn{min-width:0;padding:.35rem .9rem;font-size:.85rem;text-decoration:none}
@@ -2196,7 +2261,7 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .tconf{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.9rem 0 0;padding:.7rem .8rem;border:1px dashed var(--line);border-radius:10px}.tconf span{flex-basis:100%;color:var(--muted);font-size:.88rem;font-weight:600}.tconf button{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.45rem 1rem;cursor:pointer;display:inline-flex;gap:.4rem;align-items:center}.tconf button[aria-pressed=true],.tconf button:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.cs{color:var(--teal)}.cu{color:var(--gold)}.cg{color:var(--accent)}.tconf button.cs{border-color:var(--teal)}.tconf button.cu{border-color:var(--gold)}.tconf button.cg{border-color:var(--accent)}.tcfl{margin:.6rem 0 0;font-size:.9rem;color:var(--muted)}.tcb{font-size:.75rem;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 .45rem;margin-left:.3rem}.tcal{margin:1.4rem 0}.tsw{background:color-mix(in srgb,var(--accent) 12%,transparent);border-left:4px solid var(--accent);border-radius:8px;padding:.7rem .9rem}.tsw.ok{background:color-mix(in srgb,var(--teal) 12%,transparent);border-left-color:var(--teal)}.ri.sw>summary{box-shadow:inset 3px 0 0 var(--accent)}.trev h2 label+label{margin-left:1rem}.hsw{color:var(--accent);font-style:normal;font-weight:600}
 .psit{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:0 0 1.4rem}.psitf{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.4rem}.psitf label{font-weight:700}.psitf select,.psitf input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.35rem .5rem}.psd{font-size:1.05rem;margin:.4rem 0}.psd b:first-child{font-family:var(--serif);font-size:2.2rem;color:var(--accent);margin-right:.2rem}.psit .bact{margin-top:.6rem}.psit .bact .fbtn{text-decoration:none;min-width:0;padding:.5rem 1rem}.fsit{margin:0 0 .8rem;color:var(--muted)}.fsit b{color:var(--ink)}.exland{flex-wrap:wrap;gap:.6rem;align-items:center}.sitpill{font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .9rem}.sitpill:hover{background:var(--accent);color:#fff}
 .fsitw{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 .8rem}.fsitw .fsit{margin:0;flex:1;min-width:16rem}.fsitw .fbtn{min-width:0;padding:.55rem 1.1rem;flex-direction:row}.pwl{color:var(--muted);margin:.3rem 0}.pwarn{background:color-mix(in srgb,var(--gold) 16%,transparent);border-left:4px solid var(--gold);border-radius:8px;padding:.55rem .8rem;margin:.5rem 0}.ptoday{margin:.5rem 0 0;font-size:.95rem}
-.sitenav{border-top:1px solid var(--line)}.sitenav .in2{max-width:1320px;margin:0 auto;display:flex;gap:.15rem;overflow-x:auto;padding:.3rem 1.25rem;scrollbar-width:none}.sitenav .in2::-webkit-scrollbar{display:none}.sitenav a{font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;padding:.28rem .7rem;border-radius:999px;white-space:nowrap;transition:background-color .15s,color .15s}.sitenav a:hover{color:var(--ink);background:color-mix(in srgb,var(--teal) 12%,transparent)}.sitenav a[aria-current=page]{background:var(--pri-bg);color:var(--pri-fg)}@media (max-width:860px){.sitenav .in2{padding:.3rem .9rem}}
+.sitenav{border-top:1px solid var(--line)}.sitenav .in2{max-width:1320px;margin:0 auto;display:flex;gap:.15rem;overflow-x:auto;padding:.3rem 1.25rem;scrollbar-width:none}.sitenav .in2::-webkit-scrollbar{display:none}.sitenav a{font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;padding:.28rem .7rem;border-radius:999px;white-space:nowrap;transition:background-color .15s,color .15s}.sitenav a:hover{color:var(--ink);background:color-mix(in srgb,var(--teal) 12%,transparent)}.sitenav a[aria-current=page]{background:var(--pri-bg);color:var(--pri-fg)}@media (max-width:860px){.sitenav .in2{padding:.3rem .9rem}}@media (max-width:640px){.topbar .nav>a.all{display:none}.sitenav .in2{padding:.35rem .75rem;gap:.1rem;scroll-padding:0 2rem;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 1.1rem,#000 calc(100% - 2rem),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 1.1rem,#000 calc(100% - 2rem),transparent 100%)}.sitenav a{font-size:.82rem;padding:.3rem .65rem}.psitf select{max-width:100%;min-width:0;flex:1 1 12rem}body:not(:has(.topbar .search)) .brand span{display:inline;font-size:1.05rem;white-space:nowrap}}@media (max-width:390px){body:not(:has(.topbar .search)) .brand span{font-size:.9rem}body:not(:has(.topbar .search)) .topbar .in{gap:.45rem}}@media (max-width:330px){body:not(:has(.topbar .search)) .brand span{display:none}}
 .guide{max-width:820px}.gtoc{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.8rem}.gtoc a{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.35rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;transition:background-color .15s,color .15s,border-color .15s}.gtoc a:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.gsec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.4rem;margin:0 0 1rem;scroll-margin-top:124px}.gsec h2{margin:0 0 .6rem;font-family:var(--serif)}.gsec p,.gsec li{line-height:1.6}.gsec ul,.gsec ol{padding-left:1.2rem;margin:.4rem 0}.gsec li{margin:.35rem 0}.gsec a{color:var(--ink);font-weight:600}.gland{font-weight:600;font-size:.9rem;color:var(--ink)}
 """
 
@@ -2231,7 +2296,7 @@ def build_pwa(n_maps):
     assets = [rel("assets", "cards", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "cards")))]
     assets += [rel("assets", "sba", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "sba")))]
     assets += [rel("diagrams", f) for f in sorted(os.listdir(os.path.join(OUT, "diagrams"))) if f.endswith(".png")]
-    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "progress.html", "guide.html", "offline.html", "manifest.webmanifest", "assets/style.css",
+    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "progress.html", "notes.html", "guide.html", "offline.html", "manifest.webmanifest", "assets/style.css",
             "assets/mindmap.js", "assets/logo.svg", "assets/search.json", "assets/icon-192.png"]
     hsh = hashlib.md5()
     for x in core[1:] + assets[:40]:
@@ -2364,6 +2429,7 @@ def main():
     open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(decks))
     open(os.path.join(OUT, "progress.html"), "w").write(build_progress_page(maps, decks))
     open(os.path.join(OUT, "guide.html"), "w").write(build_guide_page())
+    open(os.path.join(OUT, "notes.html"), "w").write(build_notes_page(maps))
     open(os.path.join(OUT, "questions.html"), "w").write(build_test_page(build_test_data(maps)))
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
