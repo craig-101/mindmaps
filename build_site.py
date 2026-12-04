@@ -458,7 +458,7 @@ EXAM_SEG = ('<div class="exseg" role="group" aria-label="Which exam are you revi
             '<button type="button" data-x="mixed" aria-pressed="true">Mixed</button></div>')
 
 
-SITE_NAV = [("index.html", "Home"), ("maps.html", "Mindmaps"), ("flashcards.html", "Flashcards"), ("questions.html", "Practice test"),
+SITE_NAV = [("index.html", "Home"), ("guide.html", "How to use"), ("maps.html", "Mindmaps"), ("flashcards.html", "Flashcards"), ("questions.html", "Practice test"),
             ("progress.html", "My revision"), ("diagrams.html", "Diagrams"), ("downloads/frca-equations.pdf", "Equations (PDF)"),
             ("exams.html", "Exam dates"), ("conferences.html", "Conferences"), ("links.html", "Useful links")]
 
@@ -875,7 +875,7 @@ paint();addEventListener("pageshow",paint)}})()</script>{THEME_JS}</body></html>
     for f in os.listdir(dest):
         if f not in keep:
             os.remove(os.path.join(dest, f))
-    urls = ["", "maps.html", "diagrams.html", "links.html", "conferences.html", "exams.html", "flashcards.html", "questions.html"] + [f"m/{m['slug']}.html" for m in seq]
+    urls = ["", "guide.html", "maps.html", "diagrams.html", "links.html", "conferences.html", "exams.html", "flashcards.html", "questions.html"] + [f"m/{m['slug']}.html" for m in seq]
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
@@ -1822,6 +1822,68 @@ def sittings():
     return out
 
 
+GUIDE = [
+    ("start", "Getting started", """
+<p>The site has three parts that work together: <b>mindmaps</b> to learn a topic, <b>flashcards and practice tests</b> to check you remember it, and <b>My revision</b> to see how you are doing and what to do next.</p>
+<ol><li><b>Tell it your exam.</b> Use the <b>Revising for: Primary · Final · Mixed</b> switch (on most pages). Primary shows the basic-science sections, Final the clinical ones, Mixed everything. It applies across the whole site and is remembered.</li>
+<li><b>Set your sitting.</b> On <a href="progress.html#exam">My revision</a>, choose your exam date to get a countdown and a daily card target.</li>
+<li><b>Each day,</b> press <b>Start today’s session</b> (flashcards page or My revision), read the mindmaps for anything you get wrong, and take a <a href="questions.html">practice test</a> now and then.</li></ol>"""),
+    ("mindmaps", "Mindmaps", """
+<p><a href="maps.html">All mindmaps</a> lists every one-page summary by RCoA syllabus section.</p>
+<ul><li><b>Search</b> looks inside every map, not just the titles. Press <kbd>/</kbd> to jump to the search box and <kbd>Esc</kbd> to clear it.</li>
+<li><b>Filter</b> by year published, by exam (Primary, Final or Mixed), or tick <b>Hide revised</b>.</li>
+<li>Switch between <b>List</b> and <b>Mindmap</b> at the top to explore everything as one giant, zoomable mindmap.</li>
+<li>Open a map for the full page. Each has an <b>A4 PDF</b>, a link to the <b>original source</b>, <b>Test me on this topic</b>, related mindmaps and diagrams, and <b>Mark as revised</b> to track what you have covered.</li>
+<li>To build your own pack, tick <b>Select</b> on the maps you want and download them as one PDF, or download a whole section as a ZIP.</li></ul>"""),
+    ("flashcards", "Flashcards", """
+<p><a href="flashcards.html">Flashcards</a> are built from every mindmap, plus the key equations and must-know diagrams. They use spaced repetition: cards you know come back less and less often (after 3, 7, 16, 35, then 90 days); cards you miss come straight back.</p>
+<ul><li><b>Card type</b>: quick questions, viva scenarios (talk your answer out loud, then flip), exam questions (single best answer), or all of them.</li>
+<li>Pick a deck, try to recall the answer, flip, then rate yourself: <b>Again</b>, <b>Hard</b> or <b>Got it</b>. Each session gives your due cards plus up to 20 new ones; tick <b>Practise all cards</b> to ignore the schedule.</li>
+<li><b>Start today’s session</b> serves everything due plus your daily target of new cards. <b>Review all due</b> does just the due cards, across every deck.</li>
+<li><b>Search every question</b> (for example “sugammadex”) finds every quick question, viva and exam question on a subject. Drill the matches, or turn the exam questions into a practice test.</li>
+<li>Each card links to its mindmap, opening it at the right branch.</li>
+<li>Keys: <kbd>Space</kbd> flip · <kbd>A</kbd>–<kbd>E</kbd> choose an option · <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> rate · <kbd>N</kbd> or <kbd>→</kbd> next · <kbd>Esc</kbd> back.</li></ul>"""),
+    ("test", "Practice tests", """
+<p><a href="questions.html">Practice test</a> builds a paper of single-best-answer questions in the style of the FRCA written exams.</p>
+<ul><li>Choose the sections and how many questions (10 to all). <b>Show the answer after each question</b> is best for learning; <b>Exam style</b> marks everything at the end, with a question grid to jump around. Add a <b>2-minute-per-question timer</b> if you like.</li>
+<li><b>Rate my confidence</b> asks Sure, Unsure or Guess for each answer. The results show how well you judged yourself, and pick out answers you were sure about but got wrong: the gaps most worth fixing. Untick it to turn it off.</li>
+<li><b>Test my mistakes</b> builds a test from every exam question you got wrong last time. After a test you can retry the ones you got wrong.</li>
+<li>Answers feed into your flashcard progress, so missed questions come back. Keys: <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> confidence · <kbd>→</kbd> next.</li></ul>"""),
+    ("progress", "My revision", """
+<p><a href="progress.html">My revision</a> brings everything together.</p>
+<ul><li><b>Your exam</b>: a countdown to your sitting, how many new cards a day will get you through every card a week before it, a rough idea of the daily time, and today’s tally and streak.</li>
+<li>Your cards due, flashcards learned, mindmaps revised and recent test scores, then a table <b>by section</b> with one-click flashcards or a test for each.</li>
+<li><b>Weak spots</b>: the mindmaps whose cards you have missed most, with a <b>Drill</b> button for each.</li></ul>"""),
+    ("more", "Diagrams, equations, dates and links", """
+<ul><li><a href="diagrams.html">Must-know diagrams</a>: tap to enlarge and swipe or use the arrow keys to move through them; tick the ones you want and download them as a ZIP or PDF, or practise them as flashcards.</li>
+<li><a href="downloads/frca-equations.pdf" download>Key equations (PDF)</a>: every equation you need on one printable document (also in the flashcards).</li>
+<li><a href="exams.html">Exam dates</a> and <a href="conferences.html">conferences</a>: add any of them to your calendar with one click.</li>
+<li><a href="links.html">Useful links</a>: hand-picked anaesthesia websites and resources.</li></ul>"""),
+    ("data", "Your progress, privacy and devices", """
+<ul><li>There are no accounts. Your progress is saved <b>in this browser only</b> and nothing is sent anywhere.</li>
+<li>That means clearing your browser data, or changing phone or computer, loses it. <b>Download a backup</b> on <a href="progress.html#backup">My revision</a> now and then, and use <b>Restore from a backup</b> on your other device: restoring merges, so nothing is overwritten.</li>
+<li>Add the site to your home screen (in your browser’s share or menu, <b>Add to Home Screen</b> or <b>Install</b>) to use it like an app. Pages you have opened also work offline.</li></ul>"""),
+    ("problems", "Spotted a mistake?", """
+<p>The mindmaps and questions have not all been checked by hand, so use them as a revision aid alongside the original sources. Every mindmap and every question has a <b>Report a problem</b> link that opens a pre-filled email: please use it, and it will be put right.</p>"""),
+]
+
+
+def build_guide_page():
+    toc = "".join(f'<a href="#{k}">{e(t)}</a>' for k, t, _ in GUIDE)
+    body = "".join(f'<section class="gsec" id="{k}"><h2>{e(t)}</h2>{h}</section>' for k, t, h in GUIDE)
+    return head(f"How to use the site · {SITE_TITLE}", "How to use Mindmaps for the FRCA: mindmaps, spaced-repetition flashcards, "
+                "practice tests, exam countdown and progress tracking.", "", "guide.html") + f"""
+<body><div class="topbar"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>{SITE_TITLE}</span></a>
+<div class="nav"><a class="all" href="maps.html" aria-label="All mindmaps">← <span>All mindmaps</span></a>
+{THEME_BTN}<a class="btn kofi small" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}<span>Ko-fi</span></a></div>
+</div>{site_nav("guide.html", "")}</div>
+<main class="page guide"><div class="intro"><h1>How to use the site</h1>
+<p>A quick tour of everything the site can do, and a suggested way to use it for your revision.</p></div>
+<nav class="gtoc" aria-label="On this page">{toc}</nav>{body}</main>
+<footer class="site">{FOOTER}</footer>{THEME_JS}</body></html>"""
+
+
 def build_progress_page(maps, decks):
     names = {c: n for c, n, _d, _s in SECTIONS}
     names["OT"] = "Other"
@@ -2038,6 +2100,7 @@ kbd{font-family:var(--sans);font-size:.82em;border:1px solid var(--line);border-
 .psit{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;margin:0 0 1.4rem}.psitf{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.4rem}.psitf label{font-weight:700}.psitf select,.psitf input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.35rem .5rem}.psd{font-size:1.05rem;margin:.4rem 0}.psd b:first-child{font-family:var(--serif);font-size:2.2rem;color:var(--accent);margin-right:.2rem}.psit .bact{margin-top:.6rem}.psit .bact .fbtn{text-decoration:none;min-width:0;padding:.5rem 1rem}.fsit{margin:0 0 .8rem;color:var(--muted)}.fsit b{color:var(--ink)}.exland{flex-wrap:wrap;gap:.6rem;align-items:center}.sitpill{font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .9rem}.sitpill:hover{background:var(--accent);color:#fff}
 .fsitw{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 .8rem}.fsitw .fsit{margin:0;flex:1;min-width:16rem}.fsitw .fbtn{min-width:0;padding:.55rem 1.1rem;flex-direction:row}.pwl{color:var(--muted);margin:.3rem 0}.pwarn{background:color-mix(in srgb,var(--gold) 16%,transparent);border-left:4px solid var(--gold);border-radius:8px;padding:.55rem .8rem;margin:.5rem 0}.ptoday{margin:.5rem 0 0;font-size:.95rem}
 .sitenav{border-top:1px solid var(--line)}.sitenav .in2{max-width:1320px;margin:0 auto;display:flex;gap:.15rem;overflow-x:auto;padding:.3rem 1.25rem;scrollbar-width:none}.sitenav .in2::-webkit-scrollbar{display:none}.sitenav a{font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;padding:.28rem .7rem;border-radius:999px;white-space:nowrap;transition:background-color .15s,color .15s}.sitenav a:hover{color:var(--ink);background:color-mix(in srgb,var(--teal) 12%,transparent)}.sitenav a[aria-current=page]{background:var(--pri-bg);color:var(--pri-fg)}@media (max-width:860px){.sitenav .in2{padding:.3rem .9rem}}
+.guide{max-width:820px}.gtoc{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.8rem}.gtoc a{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.35rem .85rem;font-size:.88rem;font-weight:600;text-decoration:none;transition:background-color .15s,color .15s,border-color .15s}.gtoc a:hover{background:var(--pri-bg);color:var(--pri-fg);border-color:transparent}.gsec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.4rem;margin:0 0 1rem;scroll-margin-top:124px}.gsec h2{margin:0 0 .6rem;font-family:var(--serif)}.gsec p,.gsec li{line-height:1.6}.gsec ul,.gsec ol{padding-left:1.2rem;margin:.4rem 0}.gsec li{margin:.35rem 0}.gsec a{color:var(--ink);font-weight:600}.gland{font-weight:600;font-size:.9rem;color:var(--ink)}
 """
 
 
@@ -2071,7 +2134,7 @@ def build_pwa(n_maps):
     assets = [rel("assets", "cards", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "cards")))]
     assets += [rel("assets", "sba", f) for f in sorted(os.listdir(os.path.join(OUT, "assets", "sba")))]
     assets += [rel("diagrams", f) for f in sorted(os.listdir(os.path.join(OUT, "diagrams"))) if f.endswith(".png")]
-    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "progress.html", "offline.html", "manifest.webmanifest", "assets/style.css",
+    core = ["./", "index.html", "maps.html", "flashcards.html", "questions.html", "progress.html", "guide.html", "offline.html", "manifest.webmanifest", "assets/style.css",
             "assets/mindmap.js", "assets/logo.svg", "assets/search.json", "assets/icon-192.png"]
     hsh = hashlib.md5()
     for x in core[1:] + assets[:40]:
@@ -2139,7 +2202,7 @@ def build_landing(n_maps, n_secs, years):
 <p class="lede">One-page visual summaries of BJA Education articles, NAPs, MBRRACE and the core Primary FRCA syllabus, arranged by the RCoA curriculum. Built for revision on the go.</p>
 <div class="actions"><a class="btn primary" href="maps.html">Enter <span aria-hidden="true">→</span></a>
 <a class="btn kofi" href="{e(KOFI_URL)}" target="_blank" rel="noopener">{KOFI_CUP}Support on Ko-fi</a></div>
-<div class="exland">{EXAM_SEG}<a class="sitpill" id="sitpill" href="progress.html#exam" hidden></a></div>{TOOLS_HTML}<script>(()=>{{const p=document.getElementById("sitpill"),f=()=>{{const v=frcaSit.get(),d=frcaSit.days();p.hidden=!v||d<0;if(v&&d>=0)p.textContent=d?`${{d}} day${{d===1?"":"s"}} to ${{v.name}} →`:`Good luck today →`}};f();addEventListener("frca-sit",f)}})()</script>
+<div class="exland">{EXAM_SEG}<a class="gland" href="guide.html">New here? How to use the site →</a><a class="sitpill" id="sitpill" href="progress.html#exam" hidden></a></div>{TOOLS_HTML}<script>(()=>{{const p=document.getElementById("sitpill"),f=()=>{{const v=frcaSit.get(),d=frcaSit.days();p.hidden=!v||d<0;if(v&&d>=0)p.textContent=d?`${{d}} day${{d===1?"":"s"}} to ${{v.name}} →`:`Good luck today →`}};f();addEventListener("frca-sit",f)}})()</script>
 <ul class="stats"><li><b>{n_maps}</b>mindmaps</li><li><b>{n_secs}</b>syllabus sections</li><li><b>{years}</b>publications</li></ul>
 {MISSION}
 <div class="notice">{READ_P}</div>
@@ -2202,6 +2265,7 @@ def main():
     decks = build_flashcard_data(maps)
     open(os.path.join(OUT, "flashcards.html"), "w").write(build_flashcards_page(decks))
     open(os.path.join(OUT, "progress.html"), "w").write(build_progress_page(maps, decks))
+    open(os.path.join(OUT, "guide.html"), "w").write(build_guide_page())
     open(os.path.join(OUT, "questions.html"), "w").write(build_test_page(build_test_data(maps)))
     json.dump({m["slug"]: m["words"] for m in maps}, open(os.path.join(OUT, "assets", "search.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
