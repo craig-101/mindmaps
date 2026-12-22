@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:conf-winter-scientific-meeting-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:Winter Scientific Meeting 2027
@@ -19,7 +19,7 @@ DESCRIPTION:Association of Anaesthetists. Confirm dates and registration at
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-intensive-care-innovation-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Intensive Care Innovation 2027
@@ -32,7 +32,7 @@ DESCRIPTION:ESICM. Confirm dates and registration at https://www.esicm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-neurological-disease-and-anaesthesia-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Neurological Disease and Anaesthesia 2027
@@ -45,7 +45,7 @@ DESCRIPTION:Association of Anaesthetists & NACCS. Confirm dates and registr
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-spa-aap-pediatric-anesthesiology-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:SPA-AAP Pediatric Anesthesiology 2027
@@ -60,8 +60,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conf-7th-world-congress-on-regional-anesthesia-pain-med-2027@mindmaps-f
  or-the-frca
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20270310
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270314
 SUMMARY:7th World Congress on Regional Anesthesia & Pain Medicine
 TRANSP:TRANSPARENT
@@ -75,7 +75,7 @@ DESCRIPTION:LASRA\, ASRA & ESRA. Confirm dates and registration at https://
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-critical-care-congress-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270317
 SUMMARY:Critical Care Congress 2027
@@ -88,7 +88,7 @@ DESCRIPTION:Society of Critical Care Medicine (SCCM). Confirm dates and reg
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-49th-sca-annual-meeting-workshops-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 SUMMARY:49th SCA Annual Meeting & Workshops
@@ -101,7 +101,7 @@ DESCRIPTION:Society of Cardiovascular Anesthesiologists. Confirm dates and
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-60th-annual-scientific-meeting-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:60th Annual Scientific Meeting
@@ -114,7 +114,7 @@ DESCRIPTION:British Pain Society. Confirm dates and registration at https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-pain-in-europe-xv-efic-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270424
 SUMMARY:Pain in Europe XV (EFIC 2027)
@@ -126,8 +126,21 @@ DESCRIPTION:European Pain Federation (EFIC). Confirm dates and registration
  s-for-the-frca.onrender.com/conferences.html)
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-ra-uk-annual-scientific-meeting-2027@mindmaps-for-the-frca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:RA-UK Annual Scientific Meeting 2027
+TRANSP:TRANSPARENT
+LOCATION:ICC Belfast
+URL:https://www.ra-uk.org/
+DESCRIPTION:Regional Anaesthesia UK. Confirm dates and registration at http
+ s://www.ra-uk.org/ (listed on https://mindmaps-for-the-frca.onrender.com/c
+ onferences.html)
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-anzca-annual-scientific-meeting-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270505
 SUMMARY:ANZCA Annual Scientific Meeting 2027
@@ -142,7 +155,7 @@ DESCRIPTION:Australian and New Zealand College of Anaesthetists. Confirm da
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-anaesthesia-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:Anaesthesia 2027
@@ -156,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conf-52nd-regional-anesthesiology-acute-pain-medicine-m-2027@mindmaps-f
  or-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 SUMMARY:52nd Regional Anesthesiology & Acute Pain Medicine Meeting
@@ -168,8 +181,34 @@ DESCRIPTION:ASRA Pain Medicine. Confirm dates and registration at https://w
  for-the-frca.onrender.com/conferences.html)
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-naccs-annual-scientific-meeting-2027@mindmaps-for-the-frca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:NACCS Annual Scientific Meeting 2027
+TRANSP:TRANSPARENT
+LOCATION:Venue to be confirmed
+URL:https://naccs.org.uk/
+DESCRIPTION:Neuro Anaesthesia and Critical Care Society. Confirm dates and 
+ registration at https://naccs.org.uk/ (listed on https://mindmaps-for-the-
+ frca.onrender.com/conferences.html)
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-oaa-annual-scientific-meeting-2027@mindmaps-for-the-frca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:OAA Annual Scientific Meeting 2027
+TRANSP:TRANSPARENT
+LOCATION:Edinburgh International Conference Centre
+URL:https://www.oaa-anaes.ac.uk/events/overview
+DESCRIPTION:Obstetric Anaesthetists' Association. Confirm dates and registr
+ ation at https://www.oaa-anaes.ac.uk/events/overview (listed on https://mi
+ ndmaps-for-the-frca.onrender.com/conferences.html)
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-soap-2027-annual-meeting@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:SOAP 2027 Annual Meeting
@@ -181,8 +220,21 @@ DESCRIPTION:Society for Obstetric Anesthesia and Perinatology. Confirm date
  https://mindmaps-for-the-frca.onrender.com/conferences.html)
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-bads-conference-2027@mindmaps-for-the-frca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:BADS Conference 2027
+TRANSP:TRANSPARENT
+LOCATION:Royal Armouries Museum\, Leeds
+URL:https://daysurgeryuk.net/
+DESCRIPTION:British Association of Day Surgery. Confirm dates and registrat
+ ion at https://daysurgeryuk.net/ (listed on https://mindmaps-for-the-frca.
+ onrender.com/conferences.html)
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-annual-congress-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:Annual Congress 2027
@@ -195,7 +247,7 @@ DESCRIPTION:College of Anaesthesiologists of Ireland. Confirm dates and reg
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-euroanaesthesia-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270601
 SUMMARY:Euroanaesthesia 2027
@@ -208,7 +260,7 @@ DESCRIPTION:ESAIC. Confirm dates and registration at https://euroanaesthesi
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-lives-physiology-transbiology-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:LIVES Physiology – Transbiology 2027
@@ -221,7 +273,7 @@ DESCRIPTION:ESICM. Confirm dates and registration at https://www.esicm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-cas-annual-meeting-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 SUMMARY:CAS Annual Meeting 2027
@@ -234,7 +286,7 @@ DESCRIPTION:Canadian Anesthesiologists' Society. Confirm dates and registra
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-state-of-the-art-congress-soa27-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:State of the Art Congress (SOA27)
@@ -246,13 +298,26 @@ DESCRIPTION:Intensive Care Society. Confirm dates and registration at https
  .onrender.com/conferences.html)
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-actacc-annual-scientific-meeting-2027@mindmaps-for-the-frca
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270703
+SUMMARY:ACTACC Annual Scientific Meeting 2027
+TRANSP:TRANSPARENT
+LOCATION:Lancaster University
+URL:https://www.actacc.org
+DESCRIPTION:Association for Cardiothoracic Anaesthesia and Critical Care. C
+ onfirm dates and registration at https://www.actacc.org (listed on https:/
+ /mindmaps-for-the-frca.onrender.com/conferences.html)
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-ebpom-world-congress-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270708
 SUMMARY:EBPOM World Congress 2027
 TRANSP:TRANSPARENT
-LOCATION:Venue to be confirmed (recently London)
+LOCATION:The British Library\, London
 URL:https://ebpom.org/
 DESCRIPTION:Evidence Based Perioperative Medicine. Confirm dates and regist
  ration at https://ebpom.org/ (listed on https://mindmaps-for-the-frca.onre
@@ -260,7 +325,7 @@ DESCRIPTION:Evidence Based Perioperative Medicine. Confirm dates and regist
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-44th-esra-annual-congress-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270905
 SUMMARY:44th ESRA Annual Congress
@@ -272,7 +337,7 @@ DESCRIPTION:ESRA. Confirm dates and registration at https://esraeurope.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-anaesthesia-festival-gasfest-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:Anaesthesia Festival (GasFest) 2027
@@ -285,7 +350,7 @@ DESCRIPTION:Association of Anaesthetists. Confirm dates and registration at
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-lives-2027-40th-annual-congress@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270930
 SUMMARY:LIVES 2027 – 40th Annual Congress
@@ -298,7 +363,7 @@ DESCRIPTION:ESICM. Confirm dates and registration at https://www.esicm.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-resuscitation-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271003
 SUMMARY:Resuscitation 2027
@@ -311,7 +376,7 @@ DESCRIPTION:European Resuscitation Council. Confirm dates and registration
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-anesthesiology-2027@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:ANESTHESIOLOGY 2027
@@ -324,7 +389,7 @@ DESCRIPTION:American Society of Anesthesiologists. Confirm dates and regist
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-das-2027-annual-scientific-meeting@mindmaps-for-the-frca
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271106
 SUMMARY:DAS 2027 Annual Scientific Meeting
