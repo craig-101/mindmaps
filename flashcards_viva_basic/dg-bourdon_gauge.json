@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you the pressure gauge on an oxygen cylinder, hands you a blank sheet and asks you to draw and explain how a Bourdon pressure gauge works.",
+    "questions": [
+      "Draw a Bourdon gauge and label its parts.",
+      "Explain how it converts pressure into movement of the pointer.",
+      "What pressure does it measure, and what units are used?",
+      "Where is it used in anaesthesia, and what are its limitations?"
+    ],
+    "answer": [
+      {"h": "1. The parts", "points": [
+        "A **coiled, flattened (oval) metal tube**, the Bourdon tube, is fixed at one end, which is **open to the high-pressure gas** from the cylinder or pipeline.",
+        "The other end of the tube is **sealed and free to move**.",
+        "A **link** joins the free end to a **quadrant gear**, which turns a **pinion on the pointer spindle**.",
+        "The **pointer** moves over a **dial** calibrated in kPa or bar."
+      ]},
+      {"h": "2. How it works", "points": [
+        "When the pressure inside rises, the oval cross-section becomes **rounder**, and this makes the coil **uncurl (straighten)**.",
+        "The sealed free end therefore moves, and the movement is **proportional to the pressure**.",
+        "The gear mechanism **magnifies this small movement** into a large sweep of the pointer.",
+        "It is an **aneroid** gauge: it uses **no liquid**, so it is robust and portable."
+      ]},
+      {"h": "3. Gauge pressure", "points": [
+        "It measures **gauge pressure**, which is the pressure **above atmospheric**: it **reads zero when open to air**.",
+        "**Absolute pressure = gauge pressure + atmospheric pressure** (about 101 kPa at sea level).",
+        "Units are **kPa or bar** (1 bar = 100 kPa); for example, a full oxygen cylinder reads about **137 bar = 13 700 kPa**.",
+        "The dial on the diagram shows the pointer at this value."
+      ]},
+      {"h": "4. Uses and limitations", "points": [
+        "Used on **cylinders, pipelines and regulators** on the anaesthetic machine; the same tube principle is used in some **dial thermometers**.",
+        "For a gas stored above its critical temperature (e.g. **oxygen**), the gauge pressure **falls in proportion to the contents**, so it shows how full the cylinder is.",
+        "For **nitrous oxide** (stored as a liquid below its critical temperature), the gauge reads the **saturated vapour pressure**, which stays about constant until the liquid has gone; contents must be found by **weighing**.",
+        "Gauges for oxygen must be **free of oil and grease** because of the fire risk with high-pressure oxygen."
+      ]}
+    ],
+    "followup": "Why does the pressure in a nitrous oxide cylinder fall slightly during a long, high-flow case, even though liquid remains?"
+  }
+]

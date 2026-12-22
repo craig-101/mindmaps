@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "Having discussed the Nernst equation, the examiner asks why the resting membrane potential of a nerve is not exactly equal to the potassium equilibrium potential.",
+    "questions": [
+      "Write down the Goldman–Hodgkin–Katz equation and explain how it differs from the Nernst equation.",
+      "Why is the chloride term inverted compared with sodium and potassium?",
+      "Use the equation to explain the value of the resting membrane potential.",
+      "How does the equation explain the action potential?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**Vm = (RT / F) ln [(P_K[K⁺]ₒ + P_Na[Na⁺]ₒ + P_Cl[Cl⁻]ᵢ) / (P_K[K⁺]ᵢ + P_Na[Na⁺]ᵢ + P_Cl[Cl⁻]ₒ)]**.",
+        "It gives the **resting membrane potential** from all permeant ions, each weighted by its membrane **permeability (P)**.",
+        "The Nernst equation describes equilibrium for a single ion; GHK describes a **steady state** in which several ions move but the **net current is zero**.",
+        "If the membrane were permeable to only one ion, GHK reduces to the Nernst equation for that ion."
+      ]},
+      {"h": "2. The chloride term", "points": [
+        "Chloride carries a **negative** charge (z = −1).",
+        "Moving a negative ion inwards has the same electrical effect as moving a positive ion outwards, so its concentrations appear **inverted**: [Cl⁻]ᵢ on top, [Cl⁻]ₒ underneath.",
+        "This allows all monovalent ions to share one expression without separate valency terms.",
+        "Divalent ions such as Ca²⁺ are left out because their permeability at rest is negligible and they need a different form of the equation."
+      ]},
+      {"h": "3. Resting membrane potential", "points": [
+        "At rest, **P_K greatly exceeds P_Na** (because of K⁺ leak channels), so the K⁺ terms dominate and **Vm lies near E_K**, at about −70 to −90 mV.",
+        "The small Na⁺ permeability pulls Vm a little **less negative than E_K** (about −95 mV).",
+        "Example ignoring Cl⁻, with P_Na/P_K = 0.04, [K⁺] 4 out/140 in and [Na⁺] 140 out/14 in: Vm = 61.5 log₁₀ [(4 + 5.6) / (140 + 0.56)] = 61.5 log₁₀ (0.068) ≈ **−72 mV**.",
+        "The **Na⁺/K⁺-ATPase** maintains the gradients (and contributes a few mV directly, being electrogenic), but the potential itself arises from diffusion through leak channels."
+      ]},
+      {"h": "4. Action potential", "points": [
+        "During depolarisation, voltage-gated Na⁺ channels open and **P_Na rises far above P_K**.",
+        "The Na⁺ terms then dominate and Vm swings towards **E_Na** (positive), giving the overshoot.",
+        "Na⁺ channels then inactivate and voltage-gated K⁺ channels open, so **P_K dominates again** and Vm returns towards E_K, briefly undershooting the resting value (after-hyperpolarisation).",
+        "The equation shows that membrane potential is set by the **ratio of permeabilities** at any moment, not by large changes in concentration."
+      ]}
+    ],
+    "followup": "Why does a rise in extracellular K⁺ have a much larger effect on resting membrane potential than an equivalent rise in extracellular Na⁺?"
+  }
+]

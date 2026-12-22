@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain how an automated non-invasive blood pressure monitor measures blood pressure by oscillometry.",
+    "questions": [
+      "Draw the cuff pressure against time during a measurement, and the oscillation amplitudes beneath it.",
+      "How are mean, systolic and diastolic pressures obtained?",
+      "How do you choose the right cuff size, and what happens if it is wrong?",
+      "What are the other sources of error and the complications of NIBP?"
+    ],
+    "answer": [
+      {"h": "1. The diagram", "points": [
+        "The cuff is **inflated rapidly above systolic pressure**, then **deflated in steps**, and finally deflated completely.",
+        "Below systolic, arterial pulsation is transmitted to the cuff and appears as **small oscillations** in cuff pressure at each step.",
+        "Plotting the **oscillation amplitude** at each step against time gives a **bell-shaped envelope**.",
+        "At each step the monitor looks for **two similar oscillations** before moving on, to **reject artefact**."
+      ]},
+      {"h": "2. Mean, systolic and diastolic", "points": [
+        "**MAP is measured directly**: it is the cuff pressure at which the oscillations are **largest**.",
+        "**Systolic** is taken at the point where the oscillations **increase rapidly**, and **diastolic** where they **decrease rapidly**.",
+        "Systolic and diastolic are **calculated by the manufacturer's algorithm** (e.g. fixed fractions of the peak amplitude), so they are less reliable than MAP.",
+        "Oscillometry tends to **over-read low pressures and under-read high pressures**."
+      ]},
+      {"h": "3. Cuff size", "points": [
+        "The bladder width should be about **40% of the arm circumference** (about **20% wider than the arm diameter**), and its length at least **80% of the circumference**.",
+        "A **cuff that is too small over-reads**, because a higher pressure is needed to compress the artery through the tissue.",
+        "A **cuff that is too large under-reads**, though this error is smaller.",
+        "The cuff should be at **heart level**: a cuff below the heart over-reads by about **7.4 mmHg per 10 cm**, because 10 cm of blood exerts about 7.4 mmHg (1 cmH₂O ≈ 0.74 mmHg)."
+      ]},
+      {"h": "4. Errors and complications", "points": [
+        "Errors with **arrhythmias (especially AF)**, **movement**, **shivering**, external pressure on the cuff, and **very low or rapidly changing pressures**.",
+        "Measurements are **intermittent**, so sudden changes are missed; an arterial line is needed when beat-to-beat pressure matters.",
+        "Complications include **ulnar nerve injury**, **bruising and petechiae**, and **skin damage** with frequent cycling.",
+        "Avoid limbs with an arteriovenous fistula, a drip or lymphoedema."
+      ]}
+    ],
+    "followup": "Why is the mean arterial pressure from an oscillometric monitor more reliable than its systolic and diastolic values?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain the conduction system of the heart.",
+    "questions": [
+      "Draw the conduction system and name its parts in order.",
+      "Where exactly are the SA and AV nodes?",
+      "What are the intrinsic rates of the pacemaker sites, and why is conduction slow in the AV node?",
+      "What is the usual blood supply of the conduction system, and what is the clinical relevance?"
+    ],
+    "answer": [
+      {"h": "1. The pathway", "points": [
+        "**SA node → atrial muscle and internodal pathways** (anterior, middle and posterior), with **Bachmann's bundle** to the left atrium.",
+        "**AV node → bundle of His**, which pierces the central fibrous body, the only electrical connection through the fibrous AV ring.",
+        "**Right bundle branch** down the right side of the septum, reaching the RV free wall via the moderator band; **left bundle branch** dividing into **left anterior and left posterior fascicles**.",
+        "**Purkinje fibres** form a subendocardial network, so the ventricles depolarise from endocardium to epicardium and from apex to base."
+      ]},
+      {"h": "2. Node positions", "points": [
+        "**SA node**: in the wall of the right atrium at the **junction with the superior vena cava**, at the upper end of the crista terminalis.",
+        "**AV node**: in the lower interatrial septum, at the apex of **Koch's triangle**.",
+        "Koch's triangle is bounded by the **coronary sinus ostium**, the **tendon of Todaro** and the **septal leaflet of the tricuspid valve**; it is a landmark for ablation and for avoiding heart block during valve surgery."
+      ]},
+      {"h": "3. Rates and conduction", "points": [
+        "Intrinsic rates: **SA node 60–100/min, AV junction 40–60/min, ventricular (Purkinje) 20–40/min**.",
+        "The fastest pacemaker sets the rhythm and suppresses the others (**overdrive suppression**); lower sites take over as escape rhythms if it fails.",
+        "Conduction is **slowest in the AV node (≈ 0.05 m/s)**: small cells, few gap junctions and calcium-dependent action potentials.",
+        "The **AV nodal delay (≈ 0.1 s)** lets atrial contraction finish filling the ventricles and protects them from very fast atrial rates; **Purkinje fibres conduct fastest (≈ 2–4 m/s)** for synchronous ventricular contraction."
+      ]},
+      {"h": "4. Blood supply and clinical relevance", "points": [
+        "**SA node: right coronary artery in ≈ 60%**, circumflex in about 40%.",
+        "**AV node: right coronary artery in ≈ 80–90%** (AV nodal artery in right-dominant hearts).",
+        "The bundle branches are supplied mainly by **septal branches of the LAD**; the left posterior fascicle also gets supply from the posterior descending artery, so it is the least often blocked.",
+        "**Inferior MI (RCA)**: sinus bradycardia and AV block, often transient. **Anterior MI (LAD)**: bundle branch block, Mobitz II or complete heart block from septal damage, which carries a worse prognosis.",
+        "Anaesthetic relevance: vagal stimuli, volatile agents and drugs such as β-blockers slow the SA and AV nodes; know where pacing is needed."
+      ]}
+    ],
+    "followup": "What does bifascicular block mean on the ECG, and would you insert a temporary pacing wire before a general anaesthetic in an asymptomatic patient who has it?"
+  }
+]

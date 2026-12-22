@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "An elderly patient listed for hip replacement has an echocardiogram report stating a peak aortic valve velocity of 4 m/s. The examiner asks how this relates to the pressure gradient.",
+    "questions": [
+      "State the modified Bernoulli equation and its units.",
+      "Calculate the peak pressure gradient for this patient. What does it suggest?",
+      "Where does the factor of 4 come from, and what assumptions are made?",
+      "Where else is the equation used, and when can it be misleading?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**ΔP = 4v²**, where ΔP is the pressure gradient across a narrowing in **mmHg** and v is the peak velocity of the jet in **m/s**, measured by continuous-wave Doppler.",
+        "It is derived from the Bernoulli principle: as fluid accelerates through a narrowing, **pressure energy is converted to kinetic energy**, so pressure falls where velocity rises.",
+        "The higher the velocity across a valve, the greater the pressure drop driving it.",
+        "It allows a **non-invasive** estimate of pressure gradients that would otherwise need cardiac catheterisation."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "ΔP = 4 × 4² = 4 × 16 = **64 mmHg** peak gradient.",
+        "A peak velocity of **4 m/s or more** (with a mean gradient of 40 mmHg or more) is in the **severe aortic stenosis** range by standard echo criteria.",
+        "So LV systolic pressure is about 64 mmHg higher than aortic systolic pressure at peak flow.",
+        "Anaesthetic implications: a **fixed cardiac output** state — maintain sinus rhythm, preload and systemic vascular resistance, avoid tachycardia, and be cautious with neuraxial block."
+      ]},
+      {"h": "3. Origin of the 4 and assumptions", "points": [
+        "The kinetic energy term is **½ρv²**; with blood density about 1060 kg/m³, ½ρ ≈ 530 Pa per (m/s)², and dividing by 133 Pa/mmHg gives approximately **4 mmHg per (m/s)²**.",
+        "It assumes the velocity **proximal** to the narrowing is small enough to ignore (usually under about 1 m/s); otherwise the full form ΔP = 4(v₂² − v₁²) is used.",
+        "It ignores **viscous (frictional) losses** and the energy needed to accelerate flow.",
+        "The Doppler beam must be **aligned** with the jet; an angle underestimates velocity, and the error is magnified because v is squared."
+      ]},
+      {"h": "4. Other uses and pitfalls", "points": [
+        "**Pulmonary artery systolic pressure**: from the tricuspid regurgitant jet, PASP ≈ 4v² + right atrial pressure; e.g. v = 3 m/s gives 36 mmHg + RAP.",
+        "It is also used for mitral stenosis, regurgitant jets and shunts (e.g. VSD gradients).",
+        "The gradient depends on **flow**: with poor LV function (**low-flow, low-gradient** AS) the gradient underestimates severity, so valve area is also assessed.",
+        "High-output states (anaemia, pregnancy, sepsis) can **raise** the gradient without a worse valve."
+      ]}
+    ],
+    "followup": "Why does the peak instantaneous gradient measured by Doppler usually exceed the peak-to-peak gradient measured at cardiac catheterisation?"
+  }
+]

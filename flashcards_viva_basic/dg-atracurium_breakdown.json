@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how atracurium and cisatracurium are broken down.",
+    "questions": [
+      "Draw the breakdown pathways of atracurium and name the products.",
+      "What is Hofmann elimination, and what alters its rate?",
+      "What is laudanosine and why does it matter?",
+      "How does cisatracurium differ, and when would you choose these drugs?"
+    ],
+    "answer": [
+      {"h": "1. Pathways", "points": [
+        "Atracurium, a bisbenzylisoquinolinium diester, is broken down by two organ-independent routes: **Hofmann elimination** and **ester hydrolysis**.",
+        "**Hofmann elimination** yields **laudanosine** and a **monoquaternary acrylate**.",
+        "**Ester hydrolysis** by **non-specific plasma esterases** (not plasma cholinesterase) yields a **monoquaternary alcohol** and a **monoquaternary acid**.",
+        "The monoquaternary alcohol undergoes Hofmann elimination too, so it also yields laudanosine. The acrylate is reactive but not clinically significant."
+      ]},
+      {"h": "2. Hofmann elimination", "points": [
+        "A **spontaneous, non-enzymatic** breakdown of the quaternary ammonium compound at body temperature and pH.",
+        "It is **temperature- and pH-dependent**: **slower in acidosis and hypothermia** (prolonged block) and **faster in alkalosis and hyperthermia**.",
+        "Because it needs no liver or kidney, duration is largely **unchanged in renal or hepatic failure**.",
+        "The vials are kept **refrigerated at acidic pH** so the drug does not break down in storage."
+      ]},
+      {"h": "3. Laudanosine", "points": [
+        "A **tertiary amine**, so it is uncharged enough to **cross the blood–brain barrier**.",
+        "At high concentrations it causes **CNS excitation and seizures** (shown in animals); clinical significance in humans is doubtful.",
+        "It is cleared by **hepatic metabolism and renal excretion**, so it **accumulates in renal failure** and during **long ICU infusions**."
+      ]},
+      {"h": "4. Cisatracurium and clinical use", "points": [
+        "Cisatracurium is the **1R-cis, 1′R-cis isomer**, one of atracurium's 10 stereoisomers.",
+        "It is broken down **mainly by Hofmann elimination**, with little direct ester hydrolysis.",
+        "It is **more potent (about 3–4 times)**, so a smaller dose is given and **much less laudanosine** is produced; it also causes **negligible histamine release**, unlike atracurium.",
+        "Useful in **renal or hepatic failure**, in the critically ill and for infusions in ICU, where predictable organ-independent offset matters."
+      ]}
+    ],
+    "followup": "How would you expect cisatracurium to behave during hypothermic cardiopulmonary bypass?"
+  }
+]

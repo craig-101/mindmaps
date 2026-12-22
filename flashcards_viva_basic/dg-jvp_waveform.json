@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the normal central venous pressure waveform, timed against the ECG, and to explain what causes each part of it.",
+    "questions": [
+      "Draw the CVP (jugular venous) waveform for one cardiac cycle and line it up with the ECG.",
+      "What causes each of the waves and descents?",
+      "Which abnormal waveforms do you know, and what causes them?",
+      "What practical points matter when you measure CVP from a central line?"
+    ],
+    "answer": [
+      {"h": "1. The waveform", "points": [
+        "Axes: **right atrial pressure (mmHg) against time**, drawn under an ECG trace with atrial systole, ventricular systole and ventricular diastole marked.",
+        "There are **three positive waves (a, c, v) and two descents (x, y)** in each cycle.",
+        "The **a wave follows the P wave**, the **c wave sits just after the QRS** at tricuspid closure, and the **v wave peaks near the end of the T wave**, when the tricuspid valve opens.",
+        "The x descent falls during ventricular systole; the y descent follows tricuspid opening in early diastole, and pressure then drifts up slowly during diastolic filling until the next a wave."
+      ]},
+      {"h": "2. What causes each part", "points": [
+        "**a wave: atrial contraction**, which pushes blood into the RV and back up the veins; it comes before the carotid pulse and S1.",
+        "**c wave: the closed tricuspid valve bulging back into the RA** during isovolumetric ventricular contraction (in the neck there is also some carotid artefact).",
+        "**x descent: atrial relaxation**, then the valve ring being pulled down towards the apex as the RV contracts and empties.",
+        "**v wave: venous return filling the RA against a closed tricuspid valve**; it peaks as the valve opens.",
+        "**y descent: the tricuspid valve opens** and the RA empties passively into the RV."
+      ]},
+      {"h": "3. Abnormal waveforms", "points": [
+        "**Cannon a waves**: the atrium contracts against a closed tricuspid valve. They are **irregular in complete heart block** (AV dissociation) and **regular in junctional rhythm or VT** with retrograde atrial activation.",
+        "**Absent a waves: atrial fibrillation**, because there is no organised atrial contraction; the x descent is also smaller.",
+        "**Giant v (cv) waves: tricuspid regurgitation**, as the RV ejects back into the RA during systole; the x descent is lost and the y descent is steep.",
+        "Large a waves (without AV dissociation) occur when the RA pumps against a stiff or obstructed RV inflow, e.g. tricuspid stenosis, pulmonary hypertension or pulmonary stenosis."
+      ]},
+      {"h": "4. Measuring CVP", "points": [
+        "Zero the transducer to atmosphere and level it with the **right atrium** (roughly the mid-axillary line, 4th intercostal space, supine).",
+        "Read the value at **end-expiration**, when intrathoracic pressure is closest to atmospheric; positive-pressure ventilation and PEEP raise the reading.",
+        "A single CVP value is a poor guide to fluid responsiveness; the **trend and the response to a fluid challenge** are more useful.",
+        "Check the waveform shape, because damping or a misplaced catheter tip changes the trace, and the waveform itself gives diagnostic information about rhythm and the tricuspid valve."
+      ]}
+    ],
+    "followup": "Why do you read the CVP at end-expiration, and how does this differ between a spontaneously breathing patient and one on positive-pressure ventilation?"
+  }
+]

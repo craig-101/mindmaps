@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws two resistors on a sheet of paper, first end to end and then side by side, and asks you how to work out their total resistance.",
+    "questions": [
+      "State the rules for combining resistors in series and in parallel.",
+      "Work out the total resistance of a 2 Ω and a 3 Ω resistor in series and in parallel.",
+      "Why does adding a resistor in parallel lower the total resistance? How does current divide?",
+      "How do capacitors combine, and where do these principles apply in anaesthesia and physiology?"
+    ],
+    "answer": [
+      {"h": "1. The rules", "points": [
+        "In **series**, the same current flows through each resistor and the voltages add, so **R = R₁ + R₂ + …**.",
+        "In **parallel**, each resistor has the same voltage across it and the currents add, so **1/R = 1/R₁ + 1/R₂ + …**.",
+        "Both follow from **Ohm's law (V = IR)** and Kirchhoff's laws: current is conserved at a junction, and voltages around a loop sum to zero.",
+        "Resistance is measured in **ohms (Ω)**: 1 Ω passes 1 A when 1 V is applied."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "Series: R = 2 + 3 = **5 Ω**.",
+        "Parallel: 1/R = 1/2 + 1/3 = 3/6 + 2/6 = 5/6, so R = 6/5 = **1.2 Ω**.",
+        "Check: the parallel total is always **less than the smallest** single resistor (1.2 Ω < 2 Ω).",
+        "Shortcut for two resistors: R = (R₁ × R₂)/(R₁ + R₂) = 6/5 = 1.2 Ω; two equal resistors in parallel give **half** of one."
+      ]},
+      {"h": "3. Why parallel lowers resistance", "points": [
+        "Each parallel branch provides an **additional path** for current, so the total conductance (1/R) is the sum of the branch conductances.",
+        "**Kirchhoff's current law**: the current divides between branches in **inverse proportion to their resistance**, so most current takes the lowest-resistance path.",
+        "In the 2 Ω / 3 Ω example, the 2 Ω branch carries 3/5 of the current and the 3 Ω branch 2/5.",
+        "This is why a low-resistance path (e.g. a person touching faulty equipment while earthed) can carry a dangerous share of current."
+      ]},
+      {"h": "4. Capacitors and clinical relevance", "points": [
+        "Capacitors combine the **opposite way**: in parallel C = C₁ + C₂ + …; in series 1/C = 1/C₁ + 1/C₂ + ….",
+        "**Circulation**: the organ beds are arranged largely in **parallel**, so systemic vascular resistance is lower than any single bed; the hepatic portal and renal circulations include vascular beds in series.",
+        "**Airways**: although each small airway has high resistance, the vast number in parallel means most airway resistance lies in the medium-sized bronchi.",
+        "**Equipment**: the Wheatstone bridge (strain-gauge transducers, thermistors) relies on resistor networks, and microshock and diathermy safety depend on the resistance of the current's path through the patient."
+      ]}
+    ],
+    "followup": "What determines the resistance of a single wire, and what happens to its resistance if you double its length or halve its cross-sectional area?"
+  }
+]

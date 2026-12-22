@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the vitamin K cycle and show where warfarin acts.",
+    "questions": [
+      "Draw the vitamin K cycle.",
+      "What does reduced vitamin K do, and which proteins depend on it?",
+      "Where does warfarin act, and why does its onset carry an early procoagulant risk?",
+      "Outline warfarin's pharmacokinetics and how you would reverse it."
+    ],
+    "answer": [
+      {"h": "1. The cycle", "points": [
+        "**Vitamin K hydroquinone (KH₂)**, the reduced form, is oxidised to **vitamin K epoxide (KO)** as **γ-glutamyl carboxylase** works.",
+        "**Vitamin K epoxide reductase (VKORC1)** converts the epoxide back to **vitamin K quinone**.",
+        "The quinone is reduced back to the hydroquinone, also by VKORC1 (warfarin-sensitive) and by an **NAD(P)H-dependent quinone reductase that warfarin does not block**.",
+        "Dietary or IV vitamin K₁ enters the cycle as the quinone."
+      ]},
+      {"h": "2. γ-carboxylation", "points": [
+        "KH₂ is the cofactor for **γ-glutamyl carboxylase**, which uses CO₂ and O₂ to convert **glutamate (Glu) residues to γ-carboxyglutamate (Gla)**.",
+        "Gla residues **bind Ca²⁺**, letting the proteins attach to **phospholipid surfaces** (activated platelets), which they need in order to work.",
+        "Dependent proteins: **factors II, VII, IX and X** and the anticoagulant **proteins C and S**."
+      ]},
+      {"h": "3. Warfarin's site and onset", "points": [
+        "Warfarin **inhibits VKORC1**, so the epoxide cannot be recycled, KH₂ runs out and **under-carboxylated, inactive factors** are made.",
+        "Existing factors are unaffected and must be cleared; **factor VII and protein C have the shortest half-lives**, so they fall first.",
+        "Losing protein C before factors II, IX and X gives an **early procoagulant window**, hence **heparin bridging** in high-risk patients and the risk of **warfarin-induced skin necrosis**.",
+        "**Factor II falls slowest**, so full anticoagulation takes several days."
+      ]},
+      {"h": "4. Pharmacokinetics and reversal", "points": [
+        "Warfarin is a **racemate**; **S-warfarin is more potent** and is metabolised by **CYP2C9** (R-warfarin by other CYPs).",
+        "It is **highly protein bound** and crosses the placenta; **VKORC1 and CYP2C9 polymorphisms** and CYP2C9 interactions explain the wide variation in dose.",
+        "**IV vitamin K** reverses it over hours, because new factors must be made; the warfarin-insensitive reductase explains why high-dose vitamin K works.",
+        "**Prothrombin complex concentrate** (II, VII, IX, X) gives **immediate reversal** in major bleeding or before urgent surgery, given with vitamin K to sustain the effect."
+      ]}
+    ],
+    "followup": "Why is vitamin K given alongside prothrombin complex concentrate rather than PCC alone?"
+  }
+]

@@ -39,6 +39,8 @@ SECTIONS = [
         ("Relative humidity", f"RH = {fr('water vapour present', 'water vapour at saturation')} × 100%",
          "Absolute humidity at 37 °C, fully saturated ≈ 44 mg/L; SVP of water at 37 °C = 6.3 kPa."),
         ("Heat energy", "Q = m × c × ΔT", "c = specific heat capacity. Latent heat: Q = m × L (no temperature change)."),
+        ("Saturated vapour concentration", f"C = {fr('SVP', 'P<sub>atm</sub>')} × 100%",
+         "Isoflurane: SVP ≈ 32 kPa at 20 °C, so ≈ 32% in the vaporising chamber; the splitting ratio dilutes this to the dialled concentration."),
     ]),
     ("Flow, pressure and resistance", "#0891b2", [
         ("Hagen–Poiseuille (laminar flow)", f"Q = {fr('π P r<sup>4</sup>', '8 η l')}",
@@ -74,6 +76,10 @@ SECTIONS = [
         ("Wave equation", "c = f × λ", "Speed = frequency × wavelength."),
         ("Natural frequency of a catheter system", f"f<sub>n</sub> ∝ {fr('r', sq('ρ × l × compliance'))}",
          "Short, wide, stiff (non-compliant) tubing raises f<sub>n</sub>; air bubbles lower it. Optimal damping D = 0.64."),
+        ("Resistors in series and parallel", f"Series: R = R<sub>1</sub> + R<sub>2</sub> + …   ·   Parallel: {fr('1', 'R')} = {fr('1', 'R<sub>1</sub>')} + {fr('1', 'R<sub>2</sub>')} + …",
+         "Capacitors combine the opposite way (add in parallel). Kirchhoff: current divides between parallel paths."),
+        ("Decibels", f"dB = 10 log<sub>10</sub> {fr('I', 'I<sub>0</sub>')} = 20 log<sub>10</sub> {fr('P', 'P<sub>0</sub>')}",
+         "Logarithmic scale for sound intensity (I) or pressure (P). +3 dB ≈ double the intensity; +10 dB = 10× the intensity."),
     ]),
     ("Respiratory physiology", "#059669", [
         ("Alveolar gas equation", f"P<sub>A</sub>O<sub>2</sub> = F<sub>i</sub>O<sub>2</sub>(P<sub>B</sub> − P<sub>H<sub>2</sub>O</sub>) − {fr('P<sub>a</sub>CO<sub>2</sub>', 'RQ')}",
@@ -98,10 +104,12 @@ SECTIONS = [
          "Lung and chest wall ≈ 200 ml/cmH<sub>2</sub>O each, total ≈ 100. Specific compliance = C / FRC."),
         ("Airway resistance", f"R = {fr('ΔP', 'flow')}", "Normal ≈ 1–2 cmH<sub>2</sub>O/L/s."),
         ("Time constant of a lung unit", "τ = R × C", "Slow units (high R or C) fill and empty slowly."),
+        ("Preoxygenation (nitrogen washout)", f"τ = {fr('FRC', 'V̇<sub>A</sub>')}",
+         "Wash-in of O<sub>2</sub> into the FRC is exponential: 3τ = 95%. FRC 2.5 L, V̇<sub>A</sub> 4 L/min → τ ≈ 0.6 min, so about 2 min of tidal breathing."),
         ("Diffusing capacity", f"D<sub>L</sub>CO = {fr('V̇CO', 'P<sub>A</sub>CO')}",
          "CO uptake is diffusion-limited, so it measures the alveolar–capillary membrane."),
     ]),
-    ("Acid–base and renal", "#ea580c", [
+    ("Acid–base, renal and membranes", "#ea580c", [
         ("Henderson–Hasselbalch", f"pH = pK<sub>a</sub> + log {fr('[HCO<sub>3</sub><sup>−</sup>]', '0.23 × P<sub>a</sub>CO<sub>2</sub>')}",
          "pK<sub>a</sub> = 6.1; 0.23 mmol/L/kPa (0.03 per mmHg) is CO<sub>2</sub> solubility."),
         ("Anion gap", "AG = [Na<sup>+</sup>] − ([Cl<sup>−</sup>] + [HCO<sub>3</sub><sup>−</sup>])",
@@ -118,6 +126,10 @@ SECTIONS = [
         ("Free water clearance", "C<sub>H<sub>2</sub>O</sub> = V − C<sub>osm</sub>", "Positive: dilute urine; negative: concentrated."),
         ("Starling equation", "J<sub>v</sub> = K<sub>f</sub> [ (P<sub>c</sub> − P<sub>i</sub>) − σ(π<sub>c</sub> − π<sub>i</sub>) ]",
          "σ = reflection coefficient (0–1)."),
+        ("Nernst equation", f"E = {fr('RT', 'zF')} ln {fr('[X]<sub>o</sub>', '[X]<sub>i</sub>')}",
+         "Equilibrium potential for one ion. At 37 °C ≈ 61.5 log<sub>10</sub>([X]<sub>o</sub>/[X]<sub>i</sub>) mV for z = 1: K<sup>+</sup> (4 vs 140 mmol/L) ≈ −95 mV."),
+        ("Goldman–Hodgkin–Katz equation", f"V<sub>m</sub> = {fr('RT', 'F')} ln {fr('P<sub>K</sub>[K<sup>+</sup>]<sub>o</sub> + P<sub>Na</sub>[Na<sup>+</sup>]<sub>o</sub> + P<sub>Cl</sub>[Cl<sup>−</sup>]<sub>i</sub>', 'P<sub>K</sub>[K<sup>+</sup>]<sub>i</sub> + P<sub>Na</sub>[Na<sup>+</sup>]<sub>i</sub> + P<sub>Cl</sub>[Cl<sup>−</sup>]<sub>o</sub>')}",
+         "Resting membrane potential from all permeant ions, weighted by permeability (P). At rest P<sub>K</sub> dominates, so V<sub>m</sub> (≈ −70 to −90 mV) lies near E<sub>K</sub>."),
     ]),
     ("Cardiovascular", "#dc2626", [
         ("Cardiac output", "CO = HR × SV", "Cardiac index = CO / body surface area (normal 2.5–4 L/min/m<sup>2</sup>)."),
@@ -134,6 +146,8 @@ SECTIONS = [
         ("Cerebral perfusion pressure", "CPP = MAP − ICP", "(or − CVP if higher). Normal ICP 5–15 mmHg."),
         ("Bazett's formula", f"QTc = {fr('QT', sq('RR'))}", "Seconds. Prolonged: &gt; 0.44 s (♂), &gt; 0.46 s (♀)."),
         ("Rate–pressure product", "RPP = HR × SBP", "Index of myocardial O<sub>2</sub> demand; ischaemia risk above ≈ 12 000."),
+        ("Modified Bernoulli equation", "ΔP = 4v<sup>2</sup>",
+         "Pressure gradient (mmHg) across a valve from peak Doppler velocity v (m/s). Aortic stenosis: v = 4 m/s → peak gradient 64 mmHg."),
     ]),
     ("Pharmacokinetics and pharmacodynamics", "#db2777", [
         ("Volume of distribution", f"V<sub>d</sub> = {fr('dose', 'C<sub>0</sub>')}", "C<sub>0</sub> = back-extrapolated plasma concentration at time zero."),
@@ -157,6 +171,10 @@ SECTIONS = [
         ("Percentage solutions", "1% = 1 g/100 ml = 10 mg/ml",
          "1:1000 = 1 mg/ml; 1:10 000 = 100 μg/ml; 1:200 000 = 5 μg/ml (adrenaline)."),
         ("Infusion rate", f"μg/kg/min = {fr('rate × conc × 1000', '60 × weight')}", "Rate in ml/h, concentration in mg/ml, weight in kg."),
+        ("Approach to steady state", "Fraction of C<sub>ss</sub> = 1 − (½)<sup>n</sup>",
+         "n = number of half-lives of a constant infusion: 3 → 88%, 4 → 94%, 5 → 97%. A loading dose avoids the wait."),
+        ("Ideal and adjusted body weight", "IBW (Devine) = 50 (♂) or 45.5 (♀) + 0.91 × (height cm − 152.4)   ·   ABW = IBW + 0.4 × (TBW − IBW)",
+         "kg. TBW = total body weight. Dose lipophilic drugs (e.g. propofol infusion) on adjusted weight, non-depolarising NMBDs on ideal or lean weight; suxamethonium on total body weight."),
     ]),
     ("Statistics", "#475569", [
         ("Standard deviation", f"SD = <span class=\"rt\">√</span>{fr('Σ(x − x̄)<sup>2</sup>', 'n − 1')}", "Variance = SD<sup>2</sup>. Coefficient of variation = SD / mean."),
@@ -170,6 +188,10 @@ SECTIONS = [
         ("Absolute risk reduction and NNT", f"ARR = CER − EER   ·   NNT = {fr('1', 'ARR')}", "CER/EER = control/experimental event rates. RRR = ARR / CER."),
         ("Power", "Power = 1 − β", "β = type II error (false negative), usually 0.1–0.2. α = type I error (false positive), usually 0.05."),
         ("Chi-squared", f"χ<sup>2</sup> = Σ {fr('(O − E)<sup>2</sup>', 'E')}", "Categorical data; O = observed, E = expected."),
+        ("Post-test odds (Bayes)", "Post-test odds = pre-test odds × LR   ·   " + f"odds = {fr('p', '1 − p')}",
+         "Convert back with p = odds / (1 + odds). A positive test with LR+ 10 turns a 50% pre-test probability into ≈ 91%."),
+        ("Student's t statistic", f"t = {fr('x̄<sub>1</sub> − x̄<sub>2</sub>', 'SE of the difference')}",
+         "Compares two means of normally distributed data; compared with the t distribution for the degrees of freedom."),
     ]),
 ]
 

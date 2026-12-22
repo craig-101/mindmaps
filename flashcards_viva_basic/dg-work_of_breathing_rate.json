@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how the work of breathing changes with respiratory rate, and to explain why patients with lung disease adopt different breathing patterns.",
+    "questions": [
+      "Draw work of breathing against respiratory rate at a constant alveolar ventilation, showing its components.",
+      "Why does each component change with rate, and where is the optimum?",
+      "How does the optimum shift in restrictive and obstructive disease?",
+      "How does this help you set the ventilator for these patients?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "Axes: **work of breathing per minute against respiratory rate (breaths/min)**, with alveolar ventilation held constant.",
+        "**Elastic work falls** as rate increases; **resistive (airflow) work rises** with rate.",
+        "**Total work** is the sum of the two and is **U-shaped**, with a minimum at the **optimal rate of about 15 breaths/min** in a normal adult.",
+        "This analysis is classically attributed to **Otis**; breathing pattern is normally chosen to minimise the work done."
+      ]},
+      {"h": "2. Why the components change", "points": [
+        "**Elastic work** is done against lung and chest wall recoil; per breath it rises with the square of tidal volume, so per minute it is proportional to **VT² × f**. At a fixed ventilation, faster breathing means smaller tidal volumes and **less elastic work**.",
+        "**Resistive work** is done against airway resistance; at higher rates inspiratory flows are faster and more turbulent, so **resistive work rises**.",
+        "Very rapid shallow breathing is also limited by **dead space**: more of each breath ventilates the dead space, so total ventilation must rise to keep alveolar ventilation constant.",
+        "The optimum is where the **sum of elastic and resistive work is lowest**."
+      ]},
+      {"h": "3. Effect of disease", "points": [
+        "**Restrictive disease** (pulmonary fibrosis, obesity, chest wall disease, ↓ compliance) increases elastic work, so the optimum **shifts to a higher rate**: **rapid, shallow breathing**.",
+        "**Obstructive disease** (asthma, COPD, ↑ airway resistance) increases resistive work, so the optimum **shifts to a lower rate**: **slow, deep breathing**.",
+        "In obstruction, slow breathing also allows a **long expiratory time**, which reduces gas trapping.",
+        "In each case the total work at the new optimum is still higher than normal, which contributes to fatigue and respiratory failure."
+      ]},
+      {"h": "4. Ventilator settings", "points": [
+        "**Obstructive disease**: use a low rate, a long expiratory time (e.g. I:E of 1:3 or longer) and accept permissive hypercapnia to avoid **dynamic hyperinflation and intrinsic PEEP**.",
+        "**Restrictive disease or ARDS**: use small tidal volumes with a higher rate to limit airway pressures and lung injury.",
+        "Watch for **auto-PEEP** (expiratory flow not reaching zero before the next breath) in obstructed patients.",
+        "When weaning, a high rate with a low tidal volume (a high rapid shallow breathing index) suggests the patient is not ready."
+      ]}
+    ],
+    "followup": "Why does dead space make very rapid, shallow breathing inefficient even when the work of breathing is low?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner points to the isoflurane vaporiser on the anaesthetic machine and asks what concentration of vapour is present inside the vaporising chamber, and how the dialled concentration is produced.",
+    "questions": [
+      "What is saturated vapour pressure, and how do you calculate the saturated vapour concentration?",
+      "Work out the concentration of isoflurane in the vaporising chamber at 20 °C.",
+      "How does a plenum vaporiser reduce this to the dialled concentration?",
+      "Which factors alter the output of a vaporiser?"
+    ],
+    "answer": [
+      {"h": "1. Definitions and the equation", "points": [
+        "A vapour is the gaseous phase of a substance below its critical temperature; in a closed container, molecules leave and re-enter the liquid until **equilibrium** is reached.",
+        "The pressure exerted by the vapour at equilibrium is the **saturated vapour pressure (SVP)**; it depends only on the agent and the **temperature**, not on the ambient pressure.",
+        "By Dalton's law, the fraction of the gas mixture that is vapour equals its partial pressure divided by total pressure: **C = SVP / P_atm × 100%**.",
+        "SVP rises with temperature; when SVP equals ambient pressure the liquid **boils**."
+      ]},
+      {"h": "2. Worked example: isoflurane", "points": [
+        "Isoflurane SVP is about **32 kPa at 20 °C**; atmospheric pressure is about 101 kPa.",
+        "C = 32 / 101 × 100% ≈ **32%**: gas leaving the vaporising chamber is roughly one-third isoflurane.",
+        "This is far above any clinically useful concentration and would be lethal if delivered directly, which is why the chamber output must be **diluted**.",
+        "The same logic explains why desflurane, whose SVP is close to atmospheric at room temperature, cannot be used in a conventional variable-bypass vaporiser and needs a heated, pressurised (Tec 6-type) design."
+      ]},
+      {"h": "3. Splitting ratio", "points": [
+        "In a variable-bypass (plenum) vaporiser, fresh gas is **split**: a small portion passes through the vaporising chamber and the rest goes through the bypass.",
+        "The control dial sets the **splitting ratio**, so the saturated stream is diluted to the dialled concentration when the two streams rejoin.",
+        "Example for 1% isoflurane: 100 ml of carrier gas through the chamber leaves as about 147 ml (100 / 0.68), of which about **47 ml is vapour**; to make that 1%, total flow must be about 4.7 L, so roughly 4.55 L goes through the bypass — a ratio of about **1:45**.",
+        "Wicks and baffles increase the surface area so that the chamber gas is **fully saturated** across the working range of flows."
+      ]},
+      {"h": "4. What alters the output", "points": [
+        "**Temperature**: vaporisation causes cooling (latent heat), which lowers SVP and output; modern vaporisers have a heat sink (copper or other high-specific-heat material) and a **bimetallic strip or bellows** that adjusts the splitting ratio.",
+        "**Fresh gas flow**: output is fairly constant over normal flows but may fall at very high flows (incomplete saturation) and at very low flows.",
+        "**Ambient pressure**: at altitude SVP is unchanged, so the vaporiser delivers the same **partial pressure** (and same clinical effect) even though the percentage is higher.",
+        "**Pumping effect** from back-pressure during IPPV, carrier gas composition (e.g. nitrous oxide), and filling with the **wrong agent** can all change the output."
+      ]}
+    ],
+    "followup": "If an isoflurane vaporiser were mistakenly filled with sevoflurane, would the delivered concentration be higher or lower than dialled, and why?"
+  }
+]

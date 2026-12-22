@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the GABA-A receptor and show where anaesthetic drugs act on it.",
+    "questions": [
+      "Describe and draw the structure of the GABA-A receptor.",
+      "Where do GABA and the benzodiazepines bind, and what happens when the channel opens?",
+      "Where and how do the intravenous and volatile anaesthetics act on it?",
+      "How do benzodiazepines and barbiturates differ in their effect on the channel, and how does flumazenil work?"
+    ],
+    "answer": [
+      {"h": "1. Structure", "points": [
+        "A **pentameric ligand-gated chloride channel**, most commonly **two α, two β and one γ subunit** arranged around a central pore.",
+        "Each subunit has a large extracellular domain and **four transmembrane segments (M1–M4)**; **M2 of each subunit lines the pore**.",
+        "Drawn from above it is a ring of five subunits around the pore; drawn side-on it spans the lipid bilayer with the ligand sites in the extracellular domain."
+      ]},
+      {"h": "2. Binding sites and channel opening", "points": [
+        "There are **two GABA sites, at the β–α interfaces**; both must be occupied to open the channel.",
+        "The **benzodiazepine site is at the α–γ interface**, which is why a γ subunit is needed for benzodiazepine sensitivity.",
+        "Opening allows **Cl⁻ influx**, which **hyperpolarises** the neurone (or clamps it near the Cl⁻ equilibrium potential), so it is less likely to fire: **neuronal inhibition**."
+      ]},
+      {"h": "3. Anaesthetic agents", "points": [
+        "**Propofol and etomidate** act in the **transmembrane domain of the β subunit** (at the β–α interface); etomidate is selective for β₂/β₃-containing receptors.",
+        "**Barbiturates** bind within the transmembrane domain at separate sites.",
+        "**Volatile agents** act in transmembrane cavities of the α and β subunits; **neurosteroids** act in the α subunit transmembrane region.",
+        "All **potentiate GABA**, and propofol, etomidate, barbiturates and neurosteroids can **open the channel directly** at higher concentrations. Ketamine, nitrous oxide and xenon act mainly at NMDA receptors instead."
+      ]},
+      {"h": "4. Benzodiazepines, barbiturates and flumazenil", "points": [
+        "**Benzodiazepines increase the frequency of channel opening**; they are positive allosteric modulators that need GABA present, so there is a **ceiling effect**.",
+        "**Barbiturates increase the duration of opening** and can activate the channel directly, so there is **no ceiling**, which makes overdose more dangerous.",
+        "**Flumazenil** is a **competitive antagonist at the benzodiazepine site**; it does not reverse barbiturates or propofol.",
+        "Its half-life is shorter than that of most benzodiazepines, so **resedation** can occur."
+      ]}
+    ],
+    "followup": "Why can flumazenil precipitate seizures in some patients?"
+  }
+]

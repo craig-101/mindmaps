@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A new bedside test for postoperative pulmonary embolism is positive in a patient you think has a 50% chance of the condition. The examiner asks how likely the diagnosis now is.",
+    "questions": [
+      "What are odds, and how do they differ from probability?",
+      "What is a likelihood ratio, and how is it calculated from sensitivity and specificity?",
+      "Using Bayes' theorem, calculate the post-test probability if the test has a positive likelihood ratio of 10.",
+      "How does the pre-test probability change the result, and what does this mean clinically?"
+    ],
+    "answer": [
+      {"h": "1. Odds and probability", "points": [
+        "**Probability** p is the number of events divided by the total number of possibilities (0 to 1).",
+        "**Odds** are events divided by non-events: **odds = p / (1 − p)**; to convert back, **p = odds / (1 + odds)**.",
+        "A probability of 50% is odds of 1 (1:1); a probability of 20% is odds of 0.25 (1:4).",
+        "Odds and probability are similar for rare events but diverge greatly when events are common."
+      ]},
+      {"h": "2. Likelihood ratios", "points": [
+        "A likelihood ratio tells you how much a test result **changes the odds** of disease.",
+        "**LR+ = sensitivity / (1 − specificity)**: how much more likely a positive result is in someone with the disease than without it.",
+        "**LR− = (1 − sensitivity) / specificity**: how much a negative result lowers the odds.",
+        "Example: sensitivity 90% and specificity 91% give LR+ = 0.9 / 0.09 = **10** and LR− = 0.1 / 0.91 ≈ **0.11**. An LR+ above 10 or LR− below 0.1 is generally regarded as producing a large, often conclusive change."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "**Post-test odds = pre-test odds × LR**.",
+        "Pre-test probability 50% → pre-test odds = 0.5 / 0.5 = 1.",
+        "Post-test odds = 1 × 10 = 10.",
+        "Post-test probability = 10 / (1 + 10) = 10/11 ≈ **91%**."
+      ]},
+      {"h": "4. Effect of pre-test probability", "points": [
+        "With the same test but a **pre-test probability of 10%**: odds = 0.1 / 0.9 ≈ 0.11; × 10 = 1.11; probability = 1.11 / 2.11 ≈ **53%**.",
+        "So the same positive result is far less convincing when the condition was unlikely beforehand.",
+        "Unlike positive and negative predictive values, **likelihood ratios do not depend on prevalence**, so they can be applied to any patient once the pre-test probability is estimated.",
+        "Clinically: **clinical assessment** (e.g. a pre-test score) must come first; tests are most useful at intermediate probabilities. A Fagan nomogram does this calculation graphically."
+      ]}
+    ],
+    "followup": "Using the same test, what would be the post-test probability after a negative result (LR− 0.11) in the patient with a 50% pre-test probability?"
+  }
+]

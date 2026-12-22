@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the single-breath nitrogen washout curve and to show how it measures anatomical dead space and closing volume.",
+    "questions": [
+      "Describe how the single-breath nitrogen test is performed and draw the trace, labelling phases I to IV.",
+      "How do you measure anatomical dead space from it by Fowler's method?",
+      "Why does phase IV occur, and how are closing volume and closing capacity defined?",
+      "What changes closing capacity, and why does it matter to anaesthetists?"
+    ],
+    "answer": [
+      {"h": "1. The test and the trace", "points": [
+        "From residual volume the subject takes a **vital-capacity breath of 100% oxygen** to TLC, then breathes out slowly and fully to RV while expired N₂ concentration and volume are measured.",
+        "Axes: **expired N₂ concentration (%) against volume expired**.",
+        "**Phase I**: pure oxygen from the anatomical dead space, so no N₂.",
+        "**Phase II**: a rapid S-shaped rise as dead-space gas mixes with alveolar gas.",
+        "**Phase III**: the **alveolar plateau**, with a slight upslope; **phase IV**: an abrupt rise near the end of expiration."
+      ]},
+      {"h": "2. Fowler's method", "points": [
+        "A vertical line is drawn through phase II so that **area A (under the curve, before the line) equals area B (above the curve, below the extrapolated plateau, after the line)**.",
+        "The expired volume up to that line is the **anatomical dead space**: the volume of the conducting airways.",
+        "Normal value is about **150 ml in an adult (≈ 2 ml/kg)**.",
+        "This differs from physiological dead space, which is measured with the Bohr equation and includes alveolar dead space."
+      ]},
+      {"h": "3. Phase IV, closing volume and closing capacity", "points": [
+        "At RV, **apical alveoli are more expanded than basal ones** because of gravity, so during the oxygen breath the bases expand more and their N₂ is **diluted more**: apical N₂ ends up higher than basal N₂.",
+        "Near RV, **dependent (basal) small airways close**, so only N₂-rich apical gas is still expired and the N₂ concentration rises: this is phase IV.",
+        "**Closing volume** is the volume expired from the onset of phase IV to RV; it is often given as a % of VC (about 10% in young adults).",
+        "**Closing capacity = closing volume + residual volume**: the absolute lung volume at which small-airway closure begins."
+      ]},
+      {"h": "4. Clinical relevance", "points": [
+        "Closing capacity rises with **age** (loss of elastic recoil), **smoking** and small-airways disease.",
+        "If **closing capacity exceeds FRC**, dependent airways close during tidal breathing, causing **V/Q mismatch, shunt and hypoxaemia**.",
+        "FRC falls when supine, under general anaesthesia, and in obesity and pregnancy, so airway closure during tidal breathing becomes more likely in theatre.",
+        "PEEP, recruitment manoeuvres and head-up positioning keep lung volume above closing capacity."
+      ]}
+    ],
+    "followup": "How would the single-breath nitrogen trace change in a patient with severe COPD, and why?"
+  }
+]

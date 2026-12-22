@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A trial compares mean postoperative pain scores between two analgesic regimens and reports an unpaired t-test. The examiner asks you how the t statistic is derived and interpreted.",
+    "questions": [
+      "Write down the t statistic and explain each part.",
+      "What assumptions does the t-test make, and what would you use if they were not met?",
+      "Two groups of 25 have means of 80 and 74, each with a standard deviation of 10. Calculate t and interpret it.",
+      "How does the t distribution differ from the normal distribution, and what are degrees of freedom?"
+    ],
+    "answer": [
+      {"h": "1. The statistic", "points": [
+        "**t = (x̄₁ − x̄₂) / SE of the difference**: the difference between the two sample means divided by its standard error.",
+        "It is a **signal-to-noise ratio**: how large the observed difference is compared with the variability expected by chance.",
+        "For two independent groups, **SE of the difference = √(s₁²/n₁ + s₂²/n₂)**, so it shrinks with larger samples and less scatter.",
+        "The calculated t is compared with the **t distribution** for the appropriate degrees of freedom to obtain a p value; a larger t means a smaller p."
+      ]},
+      {"h": "2. Assumptions and alternatives", "points": [
+        "Data are **continuous and approximately normally distributed** (parametric).",
+        "Observations are **independent**, and for the standard unpaired test the two groups have **similar variances** (Welch's correction is used if not).",
+        "If the same subjects are measured twice, use a **paired t-test**, which analyses the within-subject differences.",
+        "For non-normal or ordinal data use non-parametric tests (**Mann–Whitney U** for unpaired, **Wilcoxon signed-rank** for paired); for more than two groups use **ANOVA** rather than multiple t-tests."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "SE of the difference = √(10²/25 + 10²/25) = √(4 + 4) = √8 ≈ **2.83**.",
+        "t = (80 − 74) / 2.83 = 6 / 2.83 ≈ **2.12**.",
+        "Degrees of freedom = n₁ + n₂ − 2 = **48**; the two-tailed critical value at p = 0.05 is about 2.01.",
+        "Since 2.12 > 2.01, **p < 0.05** (just), so the null hypothesis of no difference is rejected — but whether a 6-point difference is **clinically** important is a separate question."
+      ]},
+      {"h": "4. The t distribution", "points": [
+        "The t distribution is **bell-shaped and symmetrical** like the normal distribution but has **heavier tails**, because the population SD is estimated from the sample.",
+        "Its shape depends on the **degrees of freedom**: the number of values free to vary once the sample statistic is fixed (n − 1 for one sample).",
+        "With small samples, a larger t is needed for significance; as degrees of freedom increase, it **approaches the normal distribution**, and the critical value approaches 1.96.",
+        "This is why the t-test, devised by Gosset ('Student'), is suited to the small samples common in clinical research."
+      ]}
+    ],
+    "followup": "How would you calculate a 95% confidence interval for the difference in means in this example, and what would it tell you that the p value does not?"
+  }
+]

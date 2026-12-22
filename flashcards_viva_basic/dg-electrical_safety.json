@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks how patients and staff in theatre are protected from electric shock, then hands you a blank sheet and asks you to draw and explain the main safety features.",
+    "questions": [
+      "Describe Class I, II and III equipment.",
+      "Draw an isolating transformer and explain how a floating circuit protects against shock. How does a residual current device work?",
+      "What do the B, BF and CF symbols mean?",
+      "What is the difference between macroshock and microshock, and what currents are dangerous?"
+    ],
+    "answer": [
+      {"h": "1. Equipment classes", "points": [
+        "**Class I**: accessible metal casing is **connected to earth**; a fault to the casing sends current to earth and **blows the fuse** instead of making the case live. Fuses are on **both live and neutral**.",
+        "**Class II**: **double (or reinforced) insulation** of all accessible parts, a two-core cable and **no protective earth**; the symbol is a square within a square.",
+        "**Class III**: powered by **safety extra-low voltage** (SELV), e.g. a battery or SELV transformer (**≤ 24 V AC / 50 V DC**).",
+        "Even Class III equipment can cause **microshock** if connected directly to the heart."
+      ]},
+      {"h": "2. Isolating transformer and RCD", "points": [
+        "The mains supply is **earthed at the substation**, so touching live while in contact with earth completes a circuit through the body.",
+        "An **isolating transformer** couples the mains to a **secondary circuit that is not connected to earth (floating)**; touching one side gives **no return path to earth, so no shock**. A **line isolation monitor** alarms if the floating circuit becomes earthed by a fault.",
+        "A **residual current device** passes live and neutral through a **toroidal core**. Normally the currents are equal and the fluxes **cancel**.",
+        "If current **leaks to earth** (e.g. through a person), the **imbalance** induces a current in a **sensing coil**, which trips a relay and cuts the supply (e.g. at **30 mA**)."
+      ]},
+      {"h": "3. Applied part types", "points": [
+        "**Type B** (body): the applied part may be earthed; patient leakage **≤ 100 µA**; not for direct cardiac connection.",
+        "**Type BF** (body floating): the patient circuit is **isolated (floating)** from earth; leakage **≤ 100 µA**.",
+        "**Type CF** (cardiac floating), shown by a **heart in a square**: floating, with leakage **≤ 10 µA**, so it is **safe for direct cardiac connection**.",
+        "Examples of CF use: ECG and invasive pressure transducers connected to central lines."
+      ]},
+      {"h": "4. Macroshock and microshock", "points": [
+        "**Macroshock**: current passes through **intact skin**; at 50 Hz mains (hand to hand) about **1 mA** causes tingling, **5 mA** pain, **15 mA** tonic contraction (cannot let go), **50 mA** respiratory muscle spasm, and **100 mA ventricular fibrillation**.",
+        "**Microshock**: current is applied **directly to the heart** (central lines, pacing wires, saline-filled catheters), bypassing skin resistance and concentrating the current density in the myocardium.",
+        "As little as **about 100 µA** can then cause VF, which is why the **CF leakage limit is 10 µA**.",
+        "The effect depends on **current density**, its path, duration and frequency; **mains frequency (50 Hz) is particularly dangerous** for causing VF."
+      ]}
+    ],
+    "followup": "Why does surgical diathermy, which passes much larger currents through the patient, not cause ventricular fibrillation?"
+  }
+]

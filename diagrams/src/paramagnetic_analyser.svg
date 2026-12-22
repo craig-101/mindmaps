@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1600" height="1030" fill="#fff"/>
+<text x="800.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">PARAMAGNETIC OXYGEN ANALYSER</text>
+<text x="800.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">O₂ is attracted into a magnetic field (unpaired outer electrons); most other gases are weakly repelled</text>
+<rect x="40" y="120" width="740" height="600" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="410" y="156.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">DUMB-BELL (NULL-DEFLECTION) TYPE</text>
+<rect x="820" y="120" width="740" height="600" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="1190" y="156.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">DIFFERENTIAL PRESSURE TYPE</text>
+<rect x="200" y="220" width="400" height="400" rx="16" fill="#fff" stroke="#111" stroke-width="3" />
+<text x="214" y="244.0" font-size="14" font-weight="600" fill="#555" text-anchor="start">Sample chamber</text>
+<path d="M240.0,270.0 L340.0,270.0 L302.0,368.0 L278.0,368.0 Z" fill="#fca5a5" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M240.0,570.0 L340.0,570.0 L302.0,472.0 L278.0,472.0 Z" fill="#93c5fd" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="290" y="300.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">N</text>
+<text x="290" y="556.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">S</text>
+<path d="M460.0,270.0 L560.0,270.0 L522.0,368.0 L498.0,368.0 Z" fill="#fca5a5" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M460.0,570.0 L560.0,570.0 L522.0,472.0 L498.0,472.0 Z" fill="#93c5fd" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="510" y="300.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">N</text>
+<text x="510" y="556.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">S</text>
+<line x1="400.0" y1="222.0" x2="400.0" y2="618.0" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<line x1="270.0" y1="428.0" x2="530.0" y2="412.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<circle cx="265" cy="428" r="26" fill="#e0f2fe" stroke="#111" stroke-width="2.5"/>
+<circle cx="535" cy="412" r="26" fill="#e0f2fe" stroke="#111" stroke-width="2.5"/>
+<text x="265" y="434.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">N₂</text>
+<text x="535" y="418.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">N₂</text>
+<ellipse cx="400" cy="420" rx="175" ry="46" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="386" y="415" width="28" height="10" rx="0" fill="#cbd5e1" stroke="#111" stroke-width="2" />
+<circle cx="300" cy="680" r="20" fill="#fde68a" stroke="#111" stroke-width="2.5"/>
+<text x="272" y="686.0" font-size="14" font-weight="bold" fill="#111" text-anchor="end">Light source</text>
+<line x1="308.0" y1="662.0" x2="396.0" y2="426.0" stroke="#ca8a04" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 5"/>
+<line x1="404.0" y1="426.0" x2="492.0" y2="662.0" stroke="#ca8a04" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 5"/>
+<rect x="478" y="664" width="50" height="30" rx="4" fill="#1e293b" stroke="#111" stroke-width="2" />
+<text x="540" y="686.0" font-size="14" font-weight="bold" fill="#111" text-anchor="start">Photocell</text>
+<rect x="625.0" y="242.0" width="130" height="56" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5" /><text x="690" y="275.6" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Amplifier</text>
+<path d="M503,694 L503,706 L693,706 L693,300" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M625,270 L560,270 L560,390" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<circle cx="690" cy="470" r="36" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<line x1="690.0" y1="478.0" x2="712.0" y2="452.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<text x="690" y="500.0" font-size="11" font-weight="bold" fill="#111" text-anchor="middle">% O₂</text>
+<text x="690" y="214.0" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Restoring current</text>
+<text x="690" y="231.0" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">proportional to PO₂</text>
+<path d="M130,380 L198,380" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="60" y="372.0" font-size="15" font-weight="bold" fill="#059669" text-anchor="start">Sample in</text>
+<path d="M198,590 L130,590" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="60" y="574.0" font-size="15" font-weight="bold" fill="#059669" text-anchor="start">Sample out</text>
+<text x="400" y="200.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Quartz suspension (torsion thread)</text>
+<text x="120" y="470.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Glass spheres</text>
+<text x="120" y="487.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">filled with N₂</text>
+<line x1="175.0" y1="470.0" x2="238.0" y2="434.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+<text x="410" y="490.0" font-size="14" font-weight="bold" fill="#111" text-anchor="start">Mirror</text>
+<line x1="408.0" y1="476.0" x2="404.0" y2="428.0" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+<text x="120" y="290.0" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">Feedback coil</text>
+<line x1="150.0" y1="298.0" x2="232.0" y2="404.0" stroke="#ea580c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M860,300 L1050,300" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M860,540 L1050,540" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="860" y="288.0" font-size="16" font-weight="bold" fill="#059669" text-anchor="start">Sample gas</text>
+<text x="860" y="568.0" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="start">Reference gas (air)</text>
+<line x1="980.0" y1="300.0" x2="980.0" y2="380.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="980.0" y1="460.0" x2="980.0" y2="540.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="895.0" y="380.0" width="170" height="80" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5" /><text x="980" y="407.6" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Differential</text>
+<text x="980" y="425.2" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">pressure</text>
+<text x="980" y="442.9" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">transducer</text>
+<path d="M1050,300 L1200,300 L1270,400" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M1050,540 L1200,540 L1270,440" fill="none" stroke="#2563eb" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="1265" y="250" width="90" height="120" rx="6" fill="#fca5a5" stroke="#111" stroke-width="2.5" />
+<rect x="1265" y="470" width="90" height="120" rx="6" fill="#93c5fd" stroke="#111" stroke-width="2.5" />
+<line x1="1260.0" y1="270.0" x2="1360.0" y2="278.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="490.0" x2="1360.0" y2="498.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="288.0" x2="1360.0" y2="296.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="508.0" x2="1360.0" y2="516.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="306.0" x2="1360.0" y2="314.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="526.0" x2="1360.0" y2="534.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="324.0" x2="1360.0" y2="332.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="544.0" x2="1360.0" y2="552.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="342.0" x2="1360.0" y2="350.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<line x1="1260.0" y1="562.0" x2="1360.0" y2="570.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+<rect x="1265" y="380" width="90" height="80" rx="4" fill="#ecfdf5" stroke="#111" stroke-width="2" />
+<text x="1310" y="425.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">gap</text>
+<path d="M1355,420 L1460,420" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1470" y="414.0" font-size="15" font-weight="bold" fill="#111" text-anchor="start">Mixed</text>
+<text x="1470" y="432.0" font-size="15" font-weight="bold" fill="#111" text-anchor="start">gas out</text>
+<text x="1310" y="230.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Electromagnet</text>
+<text x="1310" y="616.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">switched rapidly on and off</text>
+<text x="1190" y="660.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">When the field is on, O₂ is drawn into the gap: back-pressure rises in</text>
+<text x="1190" y="678.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">each line in proportion to its O₂ content. The transducer sees an</text>
+<text x="1190" y="696.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">alternating pressure difference proportional to (sample PO₂ − reference PO₂).</text>
+<rect x="40" y="740" width="1520" height="270" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" /><text x="60" y="774.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Key points</text><text x="60" y="804.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Dumb-bell: O₂ in the sample is drawn into the strongest part of the non-uniform field and pushes the N₂-filled spheres out,</text>
+<text x="60" y="833.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">so the dumb-bell tends to rotate. A photocell senses the reflected light beam and drives a current through the feedback coil</text>
+<text x="60" y="862.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">that holds the dumb-bell in the null position: the current needed is proportional to the O₂ partial pressure.</text>
+<text x="60" y="891.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Differential pressure type: no moving parts in the gas path; responds within milliseconds, fast enough for breath-by-breath</text>
+<text x="60" y="920.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">(inspired and end-tidal) O₂ measurement in modern multigas monitors.</text>
+<text x="60" y="949.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Measures partial pressure, displayed as %: water vapour must be removed (water trap) or it dilutes and contaminates the sample.</text>
+<text x="60" y="978.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Accurate and stable; calibrated with room air (21%) and 100% O₂. Compare: fuel cell and Clark electrode are slower.</text>
+</svg>

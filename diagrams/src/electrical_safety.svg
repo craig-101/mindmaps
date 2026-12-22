@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1240" viewBox="0 0 1640 1240" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1640" height="1240" fill="#fff"/>
+<text x="820.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">ELECTRICAL SAFETY</text>
+<text x="820.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Equipment classes, the isolating transformer, the RCD and applied-part types</text>
+<rect x="40" y="120" width="510" height="330" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="295.0" y="154.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">CLASS I</text>
+<rect x="575" y="120" width="510" height="330" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="830.0" y="154.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">CLASS II</text>
+<rect x="1110" y="120" width="510" height="330" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="1365.0" y="154.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">CLASS III</text>
+<rect x="290" y="190" width="220" height="150" rx="8" fill="#e5e7eb" stroke="#111" stroke-width="4" />
+<text x="400" y="220.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Metal casing</text>
+<line x1="90.0" y1="250.0" x2="330.0" y2="250.0" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+<text x="76" y="256.0" font-size="17" font-weight="bold" fill="#92400e" text-anchor="end">L</text>
+<line x1="90.0" y1="285.0" x2="330.0" y2="285.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<text x="76" y="291.0" font-size="17" font-weight="bold" fill="#1d4ed8" text-anchor="end">N</text>
+<line x1="90.0" y1="320.0" x2="290.0" y2="320.0" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+<text x="76" y="326.0" font-size="17" font-weight="bold" fill="#16a34a" text-anchor="end">E</text>
+<rect x="190" y="241" width="44" height="18" rx="3" fill="#fff" stroke="#111" stroke-width="2" />
+<rect x="190" y="276" width="44" height="18" rx="3" fill="#fff" stroke="#111" stroke-width="2" />
+<text x="212" y="236.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">fuses</text>
+<circle cx="290" cy="320" r="6" fill="#16a34a" stroke="#111" stroke-width="1"/>
+<rect x="340" y="240" width="120" height="56" rx="6" fill="#fff" stroke="#111" stroke-width="2" />
+<text x="400" y="274.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">circuit</text>
+<text x="295" y="368.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Accessible metal earthed; a fault to the casing</text>
+<text x="295" y="387.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">blows the fuse instead of live-ing the case.</text>
+<text x="295" y="406.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Fuses in both live and neutral.</text>
+<rect x="825" y="190" width="220" height="150" rx="10" fill="#fff" stroke="#111" stroke-width="3" />
+<rect x="837" y="202" width="196" height="126" rx="8" fill="#fef9c3" stroke="#111" stroke-width="3" />
+<rect x="885" y="240" width="100" height="56" rx="6" fill="#fff" stroke="#111" stroke-width="2" />
+<text x="935" y="274.0" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">circuit</text>
+<line x1="625.0" y1="255.0" x2="885.0" y2="255.0" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+<text x="611" y="261.0" font-size="17" font-weight="bold" fill="#92400e" text-anchor="end">L</text>
+<line x1="625.0" y1="280.0" x2="885.0" y2="280.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<text x="611" y="286.0" font-size="17" font-weight="bold" fill="#1d4ed8" text-anchor="end">N</text>
+<rect x="685" y="190" width="40" height="40" rx="0" fill="#fff" stroke="#111" stroke-width="3" />
+<rect x="695" y="200" width="20" height="20" rx="0" fill="#fff" stroke="#111" stroke-width="3" />
+<text x="705" y="184.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">symbol</text>
+<text x="830" y="368.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Double (or reinforced) insulation of all</text>
+<text x="830" y="387.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">accessible parts. Two-core cable,</text>
+<text x="830" y="406.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">no protective earth.</text>
+<rect x="1170" y="220" width="120" height="90" rx="8" fill="#dcfce7" stroke="#111" stroke-width="3" />
+<text x="1230" y="260.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">SELV</text>
+<text x="1230" y="282.0" font-size="14" font-weight="600" fill="#111" text-anchor="middle">supply</text>
+<line x1="1290.0" y1="250.0" x2="1410.0" y2="250.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="1290.0" y1="280.0" x2="1410.0" y2="280.0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<rect x="1410" y="220" width="150" height="90" rx="8" fill="#fff" stroke="#111" stroke-width="3" />
+<text x="1485" y="272.0" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">device</text>
+<text x="1365" y="368.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Safety extra-low voltage, e.g. battery or</text>
+<text x="1365" y="387.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">SELV transformer (≤ 24 V AC / 50 V DC).</text>
+<text x="1365" y="406.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Can still cause microshock if applied to the heart.</text>
+<rect x="40" y="475" width="790" height="390" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="435" y="509.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">ISOLATING TRANSFORMER (FLOATING OUTPUT)</text>
+<text x="110" y="565.0" font-size="16" font-weight="bold" fill="#111" text-anchor="middle">Mains</text>
+<text x="110" y="583.0" font-size="12" font-weight="600" fill="#555" text-anchor="middle">(earthed at substation)</text>
+<path d="M110,605 L260,605 L260,635" fill="none" stroke="#92400e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,765 L260,765 L260,735" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="96" y="611.0" font-size="16" font-weight="bold" fill="#92400e" text-anchor="end">L</text>
+<text x="96" y="771.0" font-size="16" font-weight="bold" fill="#1d4ed8" text-anchor="end">N</text>
+<line x1="150.0" y1="765.0" x2="150.0" y2="787.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="150.0" y1="787.0" x2="150.0" y2="801.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="132.0" y1="801.0" x2="168.0" y2="801.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="138.0" y1="808.0" x2="162.0" y2="808.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="144.0" y1="815.0" x2="156.0" y2="815.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M260,635 A8.3,8.3 0 0,1 260,651.7 A8.3,8.3 0 0,1 260,668.3 A8.3,8.3 0 0,1 260,685.0 A8.3,8.3 0 0,1 260,701.7 A8.3,8.3 0 0,1 260,718.3 A8.3,8.3 0 0,1 260,735.0" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="300.0" y1="625.0" x2="300.0" y2="745.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<line x1="312.0" y1="625.0" x2="312.0" y2="745.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<path d="M352,635 A8.3,8.3 0 0,0 352,651.7 A8.3,8.3 0 0,0 352,668.3 A8.3,8.3 0 0,0 352,685.0 A8.3,8.3 0 0,0 352,701.7 A8.3,8.3 0 0,0 352,718.3 A8.3,8.3 0 0,0 352,735.0" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="306" y="771.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">iron core</text>
+<path d="M352,635 L352,605 L560,605" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M352,735 L352,765 L560,765" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="540.0" y="585.0" width="120" height="200" rx="10" fill="#fff" stroke="#111" stroke-width="2.5" /><text x="600" y="681.4" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Theatre</text>
+<text x="600" y="699.1" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">equipment</text>
+<line x1="540.0" y1="605.0" x2="540.0" y2="585.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540" cy="581" r="5" fill="#111" stroke="#111" stroke-width="1"/>
+<circle cx="470" cy="594.4" r="8.1" fill="#9a3412" stroke="#9a3412" stroke-width="1"/><line x1="470.0" y1="603.4" x2="470.0" y2="630.4" stroke="#9a3412" stroke-width="4.5" stroke-linecap="round"/><line x1="453.8" y1="612.4" x2="486.2" y2="612.4" stroke="#9a3412" stroke-width="4.5" stroke-linecap="round"/><line x1="470.0" y1="630.4" x2="458.3" y2="652.0" stroke="#9a3412" stroke-width="4.5" stroke-linecap="round"/><line x1="470.0" y1="630.4" x2="481.7" y2="652.0" stroke="#9a3412" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="486.0" y1="611.0" x2="536.0" y2="587.0" stroke="#9a3412" stroke-width="4" stroke-linecap="round"/>
+<line x1="470.0" y1="652.0" x2="470.0" y2="793.0" stroke="#9a3412" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="470.0" y1="793.0" x2="470.0" y2="807.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="452.0" y1="807.0" x2="488.0" y2="807.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="458.0" y1="814.0" x2="482.0" y2="814.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/><line x1="464.0" y1="821.0" x2="476.0" y2="821.0" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+<text x="490" y="685.0" font-size="40" font-weight="bold" fill="#dc2626" text-anchor="start">✗</text>
+<text x="672" y="595.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">Secondary is not</text>
+<text x="672" y="613.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">connected to earth:</text>
+<text x="672" y="631.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">touching one side</text>
+<text x="672" y="649.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">gives no return</text>
+<text x="672" y="667.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">path to earth, so</text>
+<text x="672" y="685.0" font-size="14" font-weight="600" fill="#333" text-anchor="start">no shock.</text>
+<text x="435" y="847.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">Line isolation monitor alarms if the floating circuit becomes earthed by a fault.</text>
+<rect x="855" y="475" width="765" height="390" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="1237" y="509.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">RESIDUAL CURRENT DEVICE (EARTH LEAKAGE BREAKER)</text>
+<ellipse cx="1130" cy="675" rx="50" ry="95" fill="none" stroke="#475569" stroke-width="14" />
+<path d="M900,645 L1000,645" fill="none" stroke="#92400e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1032,645 L1335,645" fill="none" stroke="#92400e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="1000" cy="645" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<circle cx="1032" cy="645" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<path d="M900,705 L1000,705" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1032,705 L1335,705" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="1000" cy="705" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<circle cx="1032" cy="705" r="4" fill="#111" stroke="#111" stroke-width="1"/>
+<text x="892" y="651.0" font-size="16" font-weight="bold" fill="#92400e" text-anchor="end">L</text>
+<text x="892" y="711.0" font-size="16" font-weight="bold" fill="#1d4ed8" text-anchor="end">N</text>
+<line x1="1000.0" y1="645.0" x2="1030.0" y2="631.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<line x1="1000.0" y1="705.0" x2="1030.0" y2="691.0" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<line x1="1015.0" y1="611.0" x2="1015.0" y2="697.0" stroke="#111" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="980" y="575" width="70" height="36" rx="6" fill="#fef3c7" stroke="#111" stroke-width="2" />
+<text x="1015" y="599.0" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">relay</text>
+<path d="M1180,615 A7.5,7.5 0 0,1 1180,630.0 A7.5,7.5 0 0,1 1180,645.0 A7.5,7.5 0 0,1 1180,660.0 A7.5,7.5 0 0,1 1180,675.0" fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1180,615 L1180,559 L1015,559 L1015,575" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1195" y="595.0" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">sensing coil</text>
+<rect x="1355.0" y="620.0" width="130" height="110" rx="10" fill="#fff" stroke="#111" stroke-width="2.5" /><text x="1420" y="680.2" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">Equipment</text>
+<text x="1130" y="791.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">toroidal core</text>
+<text x="1237" y="821.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Normally I(live) = I(neutral) and the fluxes cancel. If current leaks to earth (e.g. through a</text>
+<text x="1237" y="839.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">person) the imbalance induces a current in the sensing coil, which trips the supply (e.g. 30 mA).</text>
+<rect x="40" y="890" width="790" height="330" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" />
+<text x="435" y="924.0" font-size="20" font-weight="bold" fill="#2b3fd6" text-anchor="middle">APPLIED PART TYPES (PATIENT CONNECTION)</text>
+<circle cx="170" cy="957.4" r="12.6" fill="#111" stroke="#111" stroke-width="1"/><line x1="170.0" y1="971.4" x2="170.0" y2="1013.4" stroke="#111" stroke-width="7.0" stroke-linecap="round"/><line x1="144.8" y1="985.4" x2="195.2" y2="985.4" stroke="#111" stroke-width="7.0" stroke-linecap="round"/><line x1="170.0" y1="1013.4" x2="151.8" y2="1047.0" stroke="#111" stroke-width="7.0" stroke-linecap="round"/><line x1="170.0" y1="1013.4" x2="188.2" y2="1047.0" stroke="#111" stroke-width="7.0" stroke-linecap="round"/>
+<text x="170" y="1076.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Type B</text>
+<text x="170" y="1096.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">(Body)</text>
+<text x="170" y="1126.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Applied part may be</text>
+<text x="170" y="1145.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">earthed</text>
+<text x="170" y="1164.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">leakage ≤ 100 µA</text>
+<rect x="390" y="940" width="90" height="100" rx="0" fill="#fff" stroke="#111" stroke-width="3" />
+<circle cx="435" cy="955.5" r="11.25" fill="#111" stroke="#111" stroke-width="1"/><line x1="435.0" y1="968.0" x2="435.0" y2="1005.5" stroke="#111" stroke-width="6.25" stroke-linecap="round"/><line x1="412.5" y1="980.5" x2="457.5" y2="980.5" stroke="#111" stroke-width="6.25" stroke-linecap="round"/><line x1="435.0" y1="1005.5" x2="418.8" y2="1035.5" stroke="#111" stroke-width="6.25" stroke-linecap="round"/><line x1="435.0" y1="1005.5" x2="451.2" y2="1035.5" stroke="#111" stroke-width="6.25" stroke-linecap="round"/>
+<text x="435" y="1076.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Type BF</text>
+<text x="435" y="1096.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">(Body Floating)</text>
+<text x="435" y="1126.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Isolated (floating)</text>
+<text x="435" y="1145.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">patient circuit</text>
+<text x="435" y="1164.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">leakage ≤ 100 µA</text>
+<rect x="655" y="940" width="90" height="100" rx="0" fill="#fff" stroke="#111" stroke-width="3" />
+<path d="M700,1021.5 C657.5,991.5 672.5,956.5 700,976.5 C727.5,956.5 742.5,991.5 700,1021.5 Z" fill="#dc2626" stroke="#dc2626" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="700" y="1076.0" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Type CF</text>
+<text x="700" y="1096.0" font-size="13" font-weight="600" fill="#555" text-anchor="middle">(Cardiac Floating)</text>
+<text x="700" y="1126.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">Floating; safe for direct</text>
+<text x="700" y="1145.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">cardiac connection</text>
+<text x="700" y="1164.0" font-size="14" font-weight="600" fill="#333" text-anchor="middle">leakage ≤ 10 µA</text>
+<rect x="855" y="890" width="765" height="330" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" /><text x="875" y="924.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Macroshock and microshock (50 Hz mains, hand to hand)</text><text x="875" y="954.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Macroshock: current through intact skin</text>
+<text x="875" y="981.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">• 1 mA  tingling (threshold of perception)</text>
+<text x="875" y="1008.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">• 5 mA  pain</text>
+<text x="875" y="1035.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">• 15 mA  tonic muscle contraction: cannot let go</text>
+<text x="875" y="1062.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">• 50 mA  respiratory muscle spasm</text>
+<text x="875" y="1089.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">• 100 mA  ventricular fibrillation</text>
+<text x="875" y="1116.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Microshock: current applied directly to the heart (CVC,</text>
+<text x="875" y="1143.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">pacing wires, saline-filled catheters): ≈ 100 µA can</text>
+<text x="875" y="1170.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">cause VF, hence the CF limit of 10 µA.</text>
+</svg>

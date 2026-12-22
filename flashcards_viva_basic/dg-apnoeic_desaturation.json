@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw how oxygen saturation changes with time during apnoea after preoxygenation, for different types of patient.",
+    "questions": [
+      "Draw SpO₂ against time of apnoea after full preoxygenation for a healthy adult, a moderately ill adult, an obese adult and a 10 kg child.",
+      "Why is the curve flat at first and then falls so steeply?",
+      "Why do these patient groups desaturate at different rates?",
+      "How can you prolong the safe apnoea time in practice?"
+    ],
+    "answer": [
+      {"h": "1. The graph", "points": [
+        "Axes: **SpO₂ (%) against time of apnoea (min)**, starting from 100% after preoxygenation; the figure is after **Benumof (1997)**.",
+        "Each curve has a long, almost flat plateau, then a **sharp fall once SpO₂ reaches about 90%**.",
+        "Approximate times to SpO₂ 90%: **healthy adult ≈ 8 min, moderately ill adult ≈ 5 min, 10 kg child ≈ 3.5–4 min, obese adult ≈ 3 min**.",
+        "Below 90% the curves fall fast, and the child's curve is steepest."
+      ]},
+      {"h": "2. Shape of the curve", "points": [
+        "During apnoea, oxygen is taken from the **lung store (mainly the FRC)** at roughly the rate of oxygen consumption, so alveolar PO₂ falls steadily.",
+        "While PaO₂ is high, saturation barely changes because the patient is on the **flat upper part of the oxygen–haemoglobin dissociation curve**.",
+        "Once PaO₂ falls to about 8 kPa (SpO₂ about 90%), the patient reaches the **steep part of the dissociation curve**, so small further falls in PaO₂ cause large falls in saturation.",
+        "By then the lung store is nearly used up, so desaturation accelerates."
+      ]},
+      {"h": "3. Why the groups differ", "points": [
+        "Safe apnoea time depends on the **size of the oxygen store relative to oxygen consumption**.",
+        "After preoxygenation the FRC holds about **2.5 L × 0.87 ≈ 2 L of oxygen**, compared with a VO₂ of about **250 ml/min** in an adult.",
+        "**Obesity**: FRC is greatly reduced (and may fall below closing capacity) and VO₂ is increased.",
+        "**Children**: VO₂ per kg is roughly double the adult value, and FRC is relatively small and falls further under anaesthesia.",
+        "**Critical illness, sepsis, pregnancy and anaemia**: higher VO₂, smaller FRC or less oxygen-carrying capacity; shunt also lowers the starting PaO₂."
+      ]},
+      {"h": "4. Prolonging safe apnoea time", "points": [
+        "**Effective preoxygenation**: tight-fitting mask, 100% oxygen until the **end-tidal O₂ is about 90%** (3 min of tidal breathing or 8 vital-capacity breaths).",
+        "**Head-up or ramped position** to increase FRC, especially in obese and pregnant patients; CPAP during preoxygenation can help.",
+        "**Apnoeic oxygenation**, e.g. nasal cannulae or high-flow nasal oxygen, to keep oxygen flowing into the lungs during apnoea.",
+        "Plan for failure: Benumof's point was that **after 1 mg/kg suxamethonium, critical desaturation can occur before spontaneous breathing returns**, so waking the patient up is not a reliable rescue."
+      ]}
+    ],
+    "followup": "Why does oxygen continue to enter the alveoli during apnoea, and why does PaCO₂ rise only slowly at the same time?"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks how temperature is measured during anaesthesia, then hands you a blank sheet and asks you to draw and explain a thermocouple.",
+    "questions": [
+      "What is the Seebeck effect?",
+      "Draw a thermocouple circuit and label its parts.",
+      "What is the relationship between output voltage and temperature, and why is a reference junction needed?",
+      "How does a thermocouple compare with a thermistor and a platinum resistance thermometer?"
+    ],
+    "answer": [
+      {"h": "1. The Seebeck effect", "points": [
+        "When **two dissimilar metals** are joined, a small **voltage** is generated at the junction that depends on its temperature.",
+        "In a circuit with **two junctions at different temperatures**, a net voltage appears that depends on the **temperature difference** between them.",
+        "The thermocouple **generates its own voltage**, so it needs no excitation current.",
+        "The signal is small, in the order of **tens of µV per °C**, so it must be **amplified**."
+      ]},
+      {"h": "2. The circuit", "points": [
+        "Two metals, commonly **copper** and **constantan (a copper–nickel alloy)**, form two junctions.",
+        "The **measuring junction** is in the probe, at the temperature to be measured (T₁).",
+        "The **reference junction** is held at a **constant temperature** (T₂), either in ice or by **electronic compensation**.",
+        "The copper leads connect the two junctions to a **voltmeter or amplifier**; constantan forms the section between the junctions."
+      ]},
+      {"h": "3. Voltage and temperature", "points": [
+        "**V ≈ k (T₁ − T₂)**, where k is about **40 µV per °C** for copper–constantan.",
+        "The relationship is **nearly linear**, with slight curvature, so instruments use calibration tables to correct for it.",
+        "Because the output depends on the **difference** between the junctions, the reference junction must be at a **known, constant temperature**; otherwise changes in room temperature would appear as changes in patient temperature.",
+        "The junction can be made very small, so it responds quickly."
+      ]},
+      {"h": "4. Comparison", "points": [
+        "**Thermocouple**: tiny, robust, cheap and fast; generates its own voltage; small signal needs amplification and reference compensation.",
+        "**Thermistor**: a **metal-oxide semiconductor bead** whose resistance **falls steeply and non-linearly** with temperature; very sensitive, small and fast, but its **calibration drifts with age**.",
+        "**Platinum resistance thermometer**: resistance **rises almost linearly** with temperature; accurate and stable but bulkier and slower; read with a **Wheatstone bridge**.",
+        "Thermistors and thermocouples are both used in disposable oesophageal, nasopharyngeal and bladder probes."
+      ]}
+    ],
+    "followup": "Why would a thermocouple give a falsely low reading if its reference junction warmed up during a long operation?"
+  }
+]

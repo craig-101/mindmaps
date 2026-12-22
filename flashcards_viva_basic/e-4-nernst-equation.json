@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to explain how a concentration gradient across a cell membrane generates a voltage, and to write down the Nernst equation.",
+    "questions": [
+      "Write down the Nernst equation and define each term.",
+      "What does the equilibrium potential represent physically?",
+      "Calculate the equilibrium potential for potassium at 37 °C, with 4 mmol/L outside and 140 mmol/L inside.",
+      "What happens to the potassium equilibrium potential and the resting membrane potential in hyperkalaemia?"
+    ],
+    "answer": [
+      {"h": "1. The equation", "points": [
+        "**E = (RT / zF) ln ([X]ₒ / [X]ᵢ)**, giving the equilibrium potential of one ion, inside relative to outside.",
+        "R is the **gas constant** (8.314 J/K/mol), T the **absolute temperature** (K), z the **valency** of the ion and F **Faraday's constant** (96 485 C/mol).",
+        "[X]ₒ and [X]ᵢ are the extracellular and intracellular concentrations.",
+        "At 37 °C (310 K), RT/F ≈ 26.7 mV; converting to log₁₀ (× 2.303) gives **E ≈ 61.5 log₁₀ ([X]ₒ / [X]ᵢ) mV for z = 1**."
+      ]},
+      {"h": "2. Physical meaning", "points": [
+        "If a membrane is permeable to only one ion, that ion diffuses **down its concentration gradient**, carrying charge and creating a potential difference.",
+        "The potential builds until the **electrical force exactly balances the chemical (diffusion) force**, so there is no net movement: this is the equilibrium potential.",
+        "Very few ions need to move to set up this potential, so bulk concentrations are essentially unchanged.",
+        "The equation applies to **one ion at a time**; for a membrane permeable to several ions, the Goldman–Hodgkin–Katz equation is needed."
+      ]},
+      {"h": "3. Worked example: K⁺", "points": [
+        "E_K = 61.5 × log₁₀ (4 / 140) mV.",
+        "4 / 140 = 0.0286; log₁₀ 0.0286 = −1.54.",
+        "E_K = 61.5 × −1.54 ≈ **−95 mV** (inside negative).",
+        "By comparison, for Na⁺ with roughly a tenfold gradient (140 outside, 14 inside), E_Na = 61.5 × log₁₀ 10 ≈ **+61.5 mV**; for Ca²⁺ the slope halves because z = 2."
+      ]},
+      {"h": "4. Hyperkalaemia", "points": [
+        "Raising [K⁺]ₒ to 8 mmol/L gives E_K = 61.5 × log₁₀ (8 / 140) = 61.5 × −1.24 ≈ **−76 mV**: E_K becomes **less negative**.",
+        "Because resting membrane potential lies close to E_K, the cell is **partially depolarised**.",
+        "Partial depolarisation **inactivates some voltage-gated Na⁺ channels**, reducing excitability and conduction velocity — producing peaked T waves, widened QRS, and ultimately ventricular fibrillation or asystole.",
+        "This is why **suxamethonium**, which releases K⁺, is hazardous in at-risk patients, and why calcium is given to stabilise the myocardium."
+      ]}
+    ],
+    "followup": "How does the Nernst slope change with body temperature, and why does the valency appear in the denominator?"
+  }
+]

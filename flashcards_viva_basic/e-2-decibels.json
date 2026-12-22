@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner mentions that theatre noise levels are quoted in decibels and asks you what a decibel actually is.",
+    "questions": [
+      "What is a decibel? Write down the equation.",
+      "Why is there a factor of 10 for intensity but 20 for pressure or voltage?",
+      "What does an increase of 3 dB, 10 dB and 20 dB mean in terms of intensity?",
+      "Where else are decibels used in anaesthesia and clinical measurement?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "The decibel is a **logarithmic ratio**, not an absolute unit: it compares a quantity with a **reference** value.",
+        "For intensity (power per unit area): **dB = 10 log₁₀ (I / I₀)**.",
+        "For sound, the reference I₀ is the threshold of hearing (about **10⁻¹² W/m²**, equivalent to a sound pressure of 20 µPa), which is defined as 0 dB.",
+        "A log scale is used because the ear responds to an enormous range of intensities roughly **logarithmically**, and it compresses that range into manageable numbers."
+      ]},
+      {"h": "2. 10 versus 20", "points": [
+        "Intensity (power) is proportional to the **square** of the pressure amplitude (I ∝ P²); similarly electrical power ∝ V².",
+        "So 10 log₁₀ (P² / P₀²) = 2 × 10 log₁₀ (P / P₀) = **20 log₁₀ (P / P₀)**.",
+        "Both forms therefore give the **same decibel value** for the same sound; you use 20 log only for amplitude quantities (pressure, voltage, current).",
+        "Example: a tenfold rise in sound pressure is 20 log₁₀ 10 = 20 dB, which is a hundredfold rise in intensity."
+      ]},
+      {"h": "3. Interpreting changes", "points": [
+        "**+3 dB ≈ double the intensity**, because 10 log₁₀ 2 = 3.01; two identical 70 dB sources together give about 73 dB, not 140 dB.",
+        "**+10 dB = 10× the intensity** (perceived roughly as twice as loud).",
+        "**+20 dB = 100× the intensity** (10× the pressure); so 80 dB is 100 times the intensity of 60 dB.",
+        "Conversely −3 dB is **half the power**, which is why the −3 dB point is used to define bandwidth."
+      ]},
+      {"h": "4. Clinical uses", "points": [
+        "**Noise**: theatre noise, alarm loudness, and occupational hearing protection limits are expressed in dB (often A-weighted, dB(A), to match the ear's frequency sensitivity).",
+        "**Amplifiers**: gain is expressed in dB, and the ability of an ECG/EEG differential amplifier to reject interference is its **common-mode rejection ratio**, quoted in dB.",
+        "**Filters and bandwidth**: the frequency response of monitoring systems is described by the **−3 dB (half-power) points**.",
+        "**Ultrasound**: attenuation in tissue is described in dB per cm per MHz, and image gain is adjusted in dB."
+      ]}
+    ],
+    "followup": "A signal-to-noise ratio is quoted as 40 dB in terms of voltage. By what factor is the signal voltage larger than the noise voltage?"
+  }
+]

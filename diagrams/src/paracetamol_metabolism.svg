@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1040" viewBox="0 0 1560 1040" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+<path d="M0,1 L10,5 L0,9 Z" fill="#111"/></marker>
+<marker id="ars" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+</defs>
+<rect width="1560" height="1040" fill="#fff"/>
+<text x="780.0" y="52.0" font-size="30" font-weight="bold" fill="#2b3fd6" text-anchor="middle">PARACETAMOL METABOLISM AND NAPQI</text>
+<text x="780.0" y="84.0" font-size="18" font-weight="600" fill="#555" text-anchor="middle">Hepatic conjugation is the main route; the toxic metabolite is mopped up by glutathione</text>
+<rect x="630.0" y="138.0" width="300" height="64" rx="10" fill="#fef3c7" stroke="#111" stroke-width="2.5" /><text x="780" y="177.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">Paracetamol</text>
+<rect x="65.0" y="303.0" width="330" height="74" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5" /><text x="230" y="335.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Glucuronidation</text>
+<text x="230" y="356.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">UDP-glucuronosyltransferase, ≈ 60%</text>
+<rect x="475.0" y="303.0" width="330" height="74" rx="10" fill="#e0e7ff" stroke="#111" stroke-width="2.5" /><text x="640" y="335.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Sulphation</text>
+<text x="640" y="356.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">sulphotransferase, ≈ 30%</text>
+<rect x="1000.0" y="303.0" width="340" height="74" rx="10" fill="#fde2e2" stroke="#111" stroke-width="2.5" /><text x="1170" y="335.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Oxidation (minor)</text>
+<text x="1170" y="356.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">CYP2E1 (and CYP3A4), ≈ 5–10%</text>
+<path d="M680,202 L230,202 L230,301" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M640,202 L640,301" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M880,202 L1170,202 L1170,301" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="80.0" y="468.0" width="300" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5" /><text x="230" y="495.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Glucuronide conjugate</text>
+<text x="230" y="516.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">inactive, water soluble</text>
+<rect x="490.0" y="468.0" width="300" height="64" rx="10" fill="#f1f5f9" stroke="#111" stroke-width="2.5" /><text x="640" y="495.7" font-size="18" font-weight="bold" fill="#111" text-anchor="middle">Sulphate conjugate</text>
+<text x="640" y="516.9" font-size="14" font-weight="600" fill="#444" text-anchor="middle">inactive, water soluble</text>
+<path d="M230,379 L230,466" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M640,379 L640,466" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="215.0" y="630.0" width="440" height="60" rx="10" fill="#ecfccb" stroke="#111" stroke-width="2.5" /><text x="435" y="667.0" font-size="20" font-weight="bold" fill="#111" text-anchor="middle">Renal excretion</text>
+<text x="435" y="712.0" font-size="14" font-weight="600" fill="#555" text-anchor="middle">(with a small amount of unchanged drug)</text>
+<path d="M230,534 L230,626" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<path d="M640,534 L640,626" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="1000.0" y="463.0" width="340" height="74" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5" /><text x="1170" y="494.7" font-size="22" font-weight="bold" fill="#111" text-anchor="middle">NAPQI</text>
+<text x="1170" y="520.7" font-size="14" font-weight="600" fill="#7f1d1d" text-anchor="middle">N-acetyl-p-benzoquinone imine: highly reactive</text>
+<path d="M1170,379 L1170,461" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="795.0" y="632.0" width="330" height="96" rx="10" fill="#dcfce7" stroke="#111" stroke-width="2.5" /><text x="960" y="665.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">Glutathione (GSH) conjugation</text>
+<text x="960" y="686.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">→ cysteine and mercapturic</text>
+<text x="960" y="706.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">acid conjugates (non-toxic)</text>
+<path d="M1080,539 L1000,630" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1010" y="590.0" font-size="15" font-weight="bold" fill="#059669" text-anchor="end">normal dose</text>
+<path d="M793,670 L659,670" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="1220.0" y="632.0" width="300" height="96" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5" /><text x="1370" y="665.9" font-size="17" font-weight="bold" fill="#111" text-anchor="middle">GSH depleted:</text>
+<text x="1370" y="686.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">NAPQI binds covalently to</text>
+<text x="1370" y="706.0" font-size="14" font-weight="600" fill="#444" text-anchor="middle">hepatocyte proteins</text>
+<path d="M1260,539 L1340,630" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<text x="1330" y="590.0" font-size="15" font-weight="bold" fill="#b91c1c" text-anchor="start">overdose</text>
+<rect x="1220.0" y="810.0" width="300" height="80" rx="10" fill="#b91c1c" stroke="#7f1d1d" stroke-width="2.5" /><text x="1370" y="845.7" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">Centrilobular (zone 3)</text>
+<text x="1370" y="866.9" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">hepatic necrosis</text>
+<path d="M1370,728 L1370,808" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="761.5" y="774" width="397.0" height="30" rx="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2" /><text x="960" y="796.0" font-size="15" font-weight="bold" fill="#166534" text-anchor="middle">N-acetylcysteine: replenishes glutathione</text>
+<path d="M960,774 L960,730" fill="none" stroke="#059669" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ars)" />
+<rect x="60" y="745" width="700" height="270" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" /><text x="80" y="779.0" font-size="19" font-weight="bold" fill="#2b3fd6" text-anchor="start">Why overdose damages the liver</text><text x="80" y="811.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">1. Glucuronidation and sulphation saturate,</text>
+<text x="80" y="836.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">    so more is shunted down the CYP2E1 route.</text>
+<text x="80" y="861.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">2. NAPQI production rises and hepatic glutathione is depleted.</text>
+<text x="80" y="886.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">3. Free NAPQI binds hepatocyte proteins → cell death.</text>
+<text x="80" y="911.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Zone 3 suffers most: highest CYP2E1 activity, lowest O₂ tension.</text>
+<text x="80" y="936.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">Higher risk: CYP2E1 induction (chronic alcohol, isoniazid)</text>
+<text x="80" y="961.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">or low glutathione (malnutrition, eating disorders).</text>
+<text x="80" y="986.0" font-size="15" font-weight="600" fill="#333" text-anchor="start">NAC (cysteine donor for GSH synthesis) works best early.</text>
+<text x="800" y="950.0" font-size="15" font-weight="600" fill="#555" text-anchor="start">Treatment decisions use the current national</text>
+<text x="800" y="968.8" font-size="15" font-weight="600" fill="#555" text-anchor="start">nomogram and guidance, not memorised doses.</text>
+</svg>

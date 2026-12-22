@@ -22,7 +22,7 @@ sub,sup{font-size:70%}
 footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 </style></head><body>
 <header><h1>Key FRCA equations</h1>
-<p>92 equations for the Primary FRCA: physics, physiology, pharmacology and statistics · Mindmaps for the FRCA · mindmaps-for-the-frca.onrender.com</p></header>
+<p>103 equations for the Primary FRCA: physics, physiology, pharmacology and statistics · Mindmaps for the FRCA · mindmaps-for-the-frca.onrender.com</p></header>
 <section style="--c:#2563eb"><h2 style="background:#2563eb">Gases and the gas laws</h2><div class="grid">
 <div class="eq"><b>Boyle's law</b><div class="f">P<sub>1</sub>V<sub>1</sub> = P<sub>2</sub>V<sub>2</sub></div><div class="n">Constant temperature. Used to estimate O<sub>2</sub> cylinder contents from pressure.</div></div>
 <div class="eq"><b>Charles' law</b><div class="f"><span class="fr"><span>V</span><span>T</span></span> = constant</div><div class="n">Constant pressure; T in kelvin.</div></div>
@@ -34,6 +34,7 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Fick's law of diffusion</b><div class="f">V̇<sub>gas</sub> ∝ <span class="fr"><span>A × (P<sub>1</sub> − P<sub>2</sub>) × solubility</span><span>T × √<span class="ov">MW</span></span></span></div><div class="n">A = area, T = membrane thickness. Basis of diffusion hypoxia and the second gas effect.</div></div>
 <div class="eq"><b>Relative humidity</b><div class="f">RH = <span class="fr"><span>water vapour present</span><span>water vapour at saturation</span></span> × 100%</div><div class="n">Absolute humidity at 37 °C, fully saturated ≈ 44 mg/L; SVP of water at 37 °C = 6.3 kPa.</div></div>
 <div class="eq"><b>Heat energy</b><div class="f">Q = m × c × ΔT</div><div class="n">c = specific heat capacity. Latent heat: Q = m × L (no temperature change).</div></div>
+<div class="eq"><b>Saturated vapour concentration</b><div class="f">C = <span class="fr"><span>SVP</span><span>P<sub>atm</sub></span></span> × 100%</div><div class="n">Isoflurane: SVP ≈ 32 kPa at 20 °C, so ≈ 32% in the vaporising chamber; the splitting ratio dilutes this to the dialled concentration.</div></div>
 </div></section>
 <section style="--c:#0891b2"><h2 style="background:#0891b2">Flow, pressure and resistance</h2><div class="grid">
 <div class="eq"><b>Hagen–Poiseuille (laminar flow)</b><div class="f">Q = <span class="fr"><span>π P r<sup>4</sup></span><span>8 η l</span></span></div><div class="n">η = viscosity, l = length. Halving the radius cuts flow 16-fold.</div></div>
@@ -57,6 +58,8 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Doppler equation</b><div class="f">Δf = <span class="fr"><span>2 f<sub>0</sub> v cos θ</span><span>c</span></span></div><div class="n">Accuracy falls as θ approaches 90°. c in tissue ≈ 1540 m/s.</div></div>
 <div class="eq"><b>Wave equation</b><div class="f">c = f × λ</div><div class="n">Speed = frequency × wavelength.</div></div>
 <div class="eq"><b>Natural frequency of a catheter system</b><div class="f">f<sub>n</sub> ∝ <span class="fr"><span>r</span><span>√<span class="ov">ρ × l × compliance</span></span></span></div><div class="n">Short, wide, stiff (non-compliant) tubing raises f<sub>n</sub>; air bubbles lower it. Optimal damping D = 0.64.</div></div>
+<div class="eq"><b>Resistors in series and parallel</b><div class="f">Series: R = R<sub>1</sub> + R<sub>2</sub> + …<span class="sep"></span>Parallel: <span class="fr"><span>1</span><span>R</span></span> = <span class="fr"><span>1</span><span>R<sub>1</sub></span></span> + <span class="fr"><span>1</span><span>R<sub>2</sub></span></span> + …</div><div class="n">Capacitors combine the opposite way (add in parallel). Kirchhoff: current divides between parallel paths.</div></div>
+<div class="eq"><b>Decibels</b><div class="f">dB = 10 log<sub>10</sub> <span class="fr"><span>I</span><span>I<sub>0</sub></span></span> = 20 log<sub>10</sub> <span class="fr"><span>P</span><span>P<sub>0</sub></span></span></div><div class="n">Logarithmic scale for sound intensity (I) or pressure (P). +3 dB ≈ double the intensity; +10 dB = 10× the intensity.</div></div>
 </div></section>
 <section style="--c:#059669"><h2 style="background:#059669">Respiratory physiology</h2><div class="grid">
 <div class="eq"><b>Alveolar gas equation</b><div class="f">P<sub>A</sub>O<sub>2</sub> = F<sub>i</sub>O<sub>2</sub>(P<sub>B</sub> − P<sub>H<sub>2</sub>O</sub>) − <span class="fr"><span>P<sub>a</sub>CO<sub>2</sub></span><span>RQ</span></span></div><div class="n">P<sub>H<sub>2</sub>O</sub> = 6.3 kPa; RQ ≈ 0.8. Room air at sea level: 0.21 × 95 − 5.3/0.8 ≈ 13.3 kPa.</div></div>
@@ -72,9 +75,10 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Compliance</b><div class="f">C = <span class="fr"><span>ΔV</span><span>ΔP</span></span><span class="sep"></span><span class="fr"><span>1</span><span>C<sub>total</sub></span></span> = <span class="fr"><span>1</span><span>C<sub>lung</sub></span></span> + <span class="fr"><span>1</span><span>C<sub>chest wall</sub></span></span></div><div class="n">Lung and chest wall ≈ 200 ml/cmH<sub>2</sub>O each, total ≈ 100. Specific compliance = C / FRC.</div></div>
 <div class="eq"><b>Airway resistance</b><div class="f">R = <span class="fr"><span>ΔP</span><span>flow</span></span></div><div class="n">Normal ≈ 1–2 cmH<sub>2</sub>O/L/s.</div></div>
 <div class="eq"><b>Time constant of a lung unit</b><div class="f">τ = R × C</div><div class="n">Slow units (high R or C) fill and empty slowly.</div></div>
+<div class="eq"><b>Preoxygenation (nitrogen washout)</b><div class="f">τ = <span class="fr"><span>FRC</span><span>V̇<sub>A</sub></span></span></div><div class="n">Wash-in of O<sub>2</sub> into the FRC is exponential: 3τ = 95%. FRC 2.5 L, V̇<sub>A</sub> 4 L/min → τ ≈ 0.6 min, so about 2 min of tidal breathing.</div></div>
 <div class="eq"><b>Diffusing capacity</b><div class="f">D<sub>L</sub>CO = <span class="fr"><span>V̇CO</span><span>P<sub>A</sub>CO</span></span></div><div class="n">CO uptake is diffusion-limited, so it measures the alveolar–capillary membrane.</div></div>
 </div></section>
-<section style="--c:#ea580c"><h2 style="background:#ea580c">Acid–base and renal</h2><div class="grid">
+<section style="--c:#ea580c"><h2 style="background:#ea580c">Acid–base, renal and membranes</h2><div class="grid">
 <div class="eq"><b>Henderson–Hasselbalch</b><div class="f">pH = pK<sub>a</sub> + log <span class="fr"><span>[HCO<sub>3</sub><sup>−</sup>]</span><span>0.23 × P<sub>a</sub>CO<sub>2</sub></span></span></div><div class="n">pK<sub>a</sub> = 6.1; 0.23 mmol/L/kPa (0.03 per mmHg) is CO<sub>2</sub> solubility.</div></div>
 <div class="eq"><b>Anion gap</b><div class="f">AG = [Na<sup>+</sup>] − ([Cl<sup>−</sup>] + [HCO<sub>3</sub><sup>−</sup>])</div><div class="n">Normal ≈ 8–12 mmol/L (≈ 12–16 if K<sup>+</sup> is included). Falls by ≈ 2.5 for each 10 g/L fall in albumin.</div></div>
 <div class="eq"><b>Strong ion difference (apparent)</b><div class="f">SID<sub>a</sub> = ([Na<sup>+</sup>] + [K<sup>+</sup>] + [Ca<sup>2+</sup>] + [Mg<sup>2+</sup>])<span class="sep"></span>− ([Cl<sup>−</sup>] + [lactate])</div><div class="n">Normal ≈ 40–42 mEq/L. Low SID → acidosis (e.g. hyperchloraemia after 0.9% saline).</div></div>
@@ -84,6 +88,8 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Filtration fraction</b><div class="f">FF = <span class="fr"><span>GFR</span><span>RPF</span></span></div><div class="n">Normal ≈ 0.2. RBF = RPF / (1 − Hct).</div></div>
 <div class="eq"><b>Free water clearance</b><div class="f">C<sub>H<sub>2</sub>O</sub> = V − C<sub>osm</sub></div><div class="n">Positive: dilute urine; negative: concentrated.</div></div>
 <div class="eq"><b>Starling equation</b><div class="f">J<sub>v</sub> = K<sub>f</sub> [ (P<sub>c</sub> − P<sub>i</sub>) − σ(π<sub>c</sub> − π<sub>i</sub>) ]</div><div class="n">σ = reflection coefficient (0–1).</div></div>
+<div class="eq"><b>Nernst equation</b><div class="f">E = <span class="fr"><span>RT</span><span>zF</span></span> ln <span class="fr"><span>[X]<sub>o</sub></span><span>[X]<sub>i</sub></span></span></div><div class="n">Equilibrium potential for one ion. At 37 °C ≈ 61.5 log<sub>10</sub>([X]<sub>o</sub>/[X]<sub>i</sub>) mV for z = 1: K<sup>+</sup> (4 vs 140 mmol/L) ≈ −95 mV.</div></div>
+<div class="eq"><b>Goldman–Hodgkin–Katz equation</b><div class="f">V<sub>m</sub> = <span class="fr"><span>RT</span><span>F</span></span> ln <span class="fr"><span>P<sub>K</sub>[K<sup>+</sup>]<sub>o</sub> + P<sub>Na</sub>[Na<sup>+</sup>]<sub>o</sub> + P<sub>Cl</sub>[Cl<sup>−</sup>]<sub>i</sub></span><span>P<sub>K</sub>[K<sup>+</sup>]<sub>i</sub> + P<sub>Na</sub>[Na<sup>+</sup>]<sub>i</sub> + P<sub>Cl</sub>[Cl<sup>−</sup>]<sub>o</sub></span></span></div><div class="n">Resting membrane potential from all permeant ions, weighted by permeability (P). At rest P<sub>K</sub> dominates, so V<sub>m</sub> (≈ −70 to −90 mV) lies near E<sub>K</sub>.</div></div>
 </div></section>
 <section style="--c:#dc2626"><h2 style="background:#dc2626">Cardiovascular</h2><div class="grid">
 <div class="eq"><b>Cardiac output</b><div class="f">CO = HR × SV</div><div class="n">Cardiac index = CO / body surface area (normal 2.5–4 L/min/m<sup>2</sup>).</div></div>
@@ -97,6 +103,7 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Cerebral perfusion pressure</b><div class="f">CPP = MAP − ICP</div><div class="n">(or − CVP if higher). Normal ICP 5–15 mmHg.</div></div>
 <div class="eq"><b>Bazett's formula</b><div class="f">QTc = <span class="fr"><span>QT</span><span>√<span class="ov">RR</span></span></span></div><div class="n">Seconds. Prolonged: &gt; 0.44 s (♂), &gt; 0.46 s (♀).</div></div>
 <div class="eq"><b>Rate–pressure product</b><div class="f">RPP = HR × SBP</div><div class="n">Index of myocardial O<sub>2</sub> demand; ischaemia risk above ≈ 12 000.</div></div>
+<div class="eq"><b>Modified Bernoulli equation</b><div class="f">ΔP = 4v<sup>2</sup></div><div class="n">Pressure gradient (mmHg) across a valve from peak Doppler velocity v (m/s). Aortic stenosis: v = 4 m/s → peak gradient 64 mmHg.</div></div>
 </div></section>
 <section style="--c:#db2777"><h2 style="background:#db2777">Pharmacokinetics and pharmacodynamics</h2><div class="grid">
 <div class="eq"><b>Volume of distribution</b><div class="f">V<sub>d</sub> = <span class="fr"><span>dose</span><span>C<sub>0</sub></span></span></div><div class="n">C<sub>0</sub> = back-extrapolated plasma concentration at time zero.</div></div>
@@ -117,6 +124,8 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Therapeutic index</b><div class="f">TI = <span class="fr"><span>LD<sub>50</sub></span><span>ED<sub>50</sub></span></span></div><div class="n">Certain safety factor = LD<sub>1</sub> / ED<sub>99</sub>.</div></div>
 <div class="eq"><b>Percentage solutions</b><div class="f">1% = 1 g/100 ml = 10 mg/ml</div><div class="n">1:1000 = 1 mg/ml; 1:10 000 = 100 μg/ml; 1:200 000 = 5 μg/ml (adrenaline).</div></div>
 <div class="eq"><b>Infusion rate</b><div class="f">μg/kg/min = <span class="fr"><span>rate × conc × 1000</span><span>60 × weight</span></span></div><div class="n">Rate in ml/h, concentration in mg/ml, weight in kg.</div></div>
+<div class="eq"><b>Approach to steady state</b><div class="f">Fraction of C<sub>ss</sub> = 1 − (½)<sup>n</sup></div><div class="n">n = number of half-lives of a constant infusion: 3 → 88%, 4 → 94%, 5 → 97%. A loading dose avoids the wait.</div></div>
+<div class="eq"><b>Ideal and adjusted body weight</b><div class="f">IBW (Devine) = 50 (♂) or 45.5 (♀) + 0.91 × (height cm − 152.4)<span class="sep"></span>ABW = IBW + 0.4 × (TBW − IBW)</div><div class="n">kg. TBW = total body weight. Dose lipophilic drugs (e.g. propofol infusion) on adjusted weight, non-depolarising NMBDs on ideal or lean weight; suxamethonium on total body weight.</div></div>
 </div></section>
 <section style="--c:#475569"><h2 style="background:#475569">Statistics</h2><div class="grid">
 <div class="eq"><b>Standard deviation</b><div class="f">SD = <span class="rt">√</span><span class="fr"><span>Σ(x − x̄)<sup>2</sup></span><span>n − 1</span></span></div><div class="n">Variance = SD<sup>2</sup>. Coefficient of variation = SD / mean.</div></div>
@@ -130,5 +139,7 @@ footer{margin-top:12px;font-size:8.5pt;color:#777;text-align:center}
 <div class="eq"><b>Absolute risk reduction and NNT</b><div class="f">ARR = CER − EER<span class="sep"></span>NNT = <span class="fr"><span>1</span><span>ARR</span></span></div><div class="n">CER/EER = control/experimental event rates. RRR = ARR / CER.</div></div>
 <div class="eq"><b>Power</b><div class="f">Power = 1 − β</div><div class="n">β = type II error (false negative), usually 0.1–0.2. α = type I error (false positive), usually 0.05.</div></div>
 <div class="eq"><b>Chi-squared</b><div class="f">χ<sup>2</sup> = Σ <span class="fr"><span>(O − E)<sup>2</sup></span><span>E</span></span></div><div class="n">Categorical data; O = observed, E = expected.</div></div>
+<div class="eq"><b>Post-test odds (Bayes)</b><div class="f">Post-test odds = pre-test odds × LR<span class="sep"></span>odds = <span class="fr"><span>p</span><span>1 − p</span></span></div><div class="n">Convert back with p = odds / (1 + odds). A positive test with LR+ 10 turns a 50% pre-test probability into ≈ 91%.</div></div>
+<div class="eq"><b>Student's t statistic</b><div class="f">t = <span class="fr"><span>x̄<sub>1</sub> − x̄<sub>2</sub></span><span>SE of the difference</span></span></div><div class="n">Compares two means of normally distributed data; compared with the t distribution for the degrees of freedom.</div></div>
 </div></section>
 <footer>Check against your own sources before the exam. Corrections welcome via the site.</footer></body></html>

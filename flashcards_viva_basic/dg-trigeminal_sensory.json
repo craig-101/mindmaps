@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the sensory distribution of the trigeminal nerve on the face, and to show where you would block its branches.",
+    "questions": [
+      "Draw the face and shade the areas supplied by each division of the trigeminal nerve.",
+      "Which area of the face is not supplied by the trigeminal nerve, and what supplies it?",
+      "Where do the terminal branches emerge, and how would you block them?",
+      "Where is the trigeminal ganglion, and how does each division leave the skull?"
+    ],
+    "answer": [
+      {"h": "1. The three divisions", "points": [
+        "**Ophthalmic (V1)**: forehead and scalp back to the vertex, upper eyelid and the **dorsum of the nose down to the tip** (external nasal branch).",
+        "**Maxillary (V2)**: lower eyelid, cheek, side (ala) of the nose, **upper lip** and the anterior temple.",
+        "**Mandibular (V3)**: **lower lip, chin**, skin over the body of the mandible, and in front of the ear up to the temple (auriculotemporal nerve).",
+        "Roughly, the V1/V2 boundary runs along the palpebral fissure and the V2/V3 boundary along the line of the mouth, sweeping back towards the temple."
+      ]},
+      {"h": "2. Not trigeminal", "points": [
+        "**The angle of the jaw** is supplied by the **great auricular nerve (C2, C3)** from the cervical plexus, not by V3.",
+        "The back of the scalp is supplied by the **greater occipital nerve (C2)**, and the neck by the cervical plexus (C2–C4).",
+        "This is a classic way to tell a trigeminal lesion from a non-organic sensory loss: genuine V3 loss spares the angle of the jaw."
+      ]},
+      {"h": "3. Foramina and blocks", "points": [
+        "The **supraorbital notch, infraorbital foramen and mental foramen lie in a vertical line through the pupil**.",
+        "**Supraorbital (± supratrochlear) block (V1)**: at the supraorbital notch on the orbital rim; used for forehead surgery and as part of a **scalp block** for craniotomy.",
+        "**Infraorbital block (V2)**: just below the orbital rim, by a skin or intraoral route; covers the lower lid, cheek, side of the nose and upper lip, so it is used for **cleft lip repair** in infants.",
+        "**Mental block (V3)**: at the mental foramen below the second premolar; covers the lower lip and chin.",
+        "Inject beside the foramen, not into the canal, to avoid nerve injury."
+      ]},
+      {"h": "4. Ganglion and exits", "points": [
+        "The **trigeminal (Gasserian) ganglion** lies in **Meckel's cave** near the apex of the petrous temporal bone; it is the sensory ganglion.",
+        "**V1 → superior orbital fissure**; **V2 → foramen rotundum**; **V3 → foramen ovale**.",
+        "V1 and V2 are purely sensory; **V3 also carries the motor root** to the muscles of mastication.",
+        "In **trigeminal neuralgia**, the ganglion can be blocked or lesioned (radiofrequency, glycerol) through the foramen ovale under imaging."
+      ]}
+    ],
+    "followup": "Which branches would you block for awake surgery on the scalp, and which of them are not branches of the trigeminal nerve?"
+  }
+]

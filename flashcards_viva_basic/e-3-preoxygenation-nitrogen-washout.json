@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You are about to perform a rapid sequence induction. The examiner asks why you preoxygenate and how long it takes.",
+    "questions": [
+      "What is the purpose of preoxygenation, and what is being washed out?",
+      "Write down the time constant for nitrogen washout and explain the exponential.",
+      "Work out how long preoxygenation takes for an adult with an FRC of 2.5 L and alveolar ventilation of 4 L/min.",
+      "Which patients preoxygenate faster or slower, and how do you know it has been effective?"
+    ],
+    "answer": [
+      {"h": "1. Purpose", "points": [
+        "Preoxygenation replaces the **nitrogen in the FRC** with oxygen, turning the FRC into an **oxygen reservoir** for the period of apnoea.",
+        "Breathing air, the FRC contains mostly nitrogen; after effective preoxygenation it contains roughly 2 L of oxygen.",
+        "With an adult oxygen consumption of about 250 ml/min, this can extend safe apnoea time to around **8 minutes** in a healthy adult, compared with 1–2 minutes breathing air.",
+        "It buys time to secure the airway and is especially important where mask ventilation is avoided (RSI) or difficulty is expected."
+      ]},
+      {"h": "2. Time constant", "points": [
+        "Washout follows an **exponential**: in each time interval a constant **fraction** of the remaining nitrogen is removed.",
+        "The time constant is **τ = FRC / V̇A**: the volume being washed out divided by the flow washing it.",
+        "After 1τ the change is **63%** complete, after 2τ 86%, after **3τ 95%** and after 4τ 98%.",
+        "τ is also the time the process would take to finish if the initial rate continued unchanged."
+      ]},
+      {"h": "3. Worked example", "points": [
+        "τ = 2.5 L / 4 L/min = **0.625 min (about 0.6 min, or 38 s)**.",
+        "95% completion = 3τ = 3 × 0.625 ≈ **1.9 min**, so about **2 minutes** of tidal breathing is needed.",
+        "In practice, **3 minutes** of tidal breathing, or 8 vital-capacity breaths over 60 seconds, is commonly used to allow a margin.",
+        "This only works with a **tight-fitting mask** and adequate fresh gas flow; any leak entrains air and nitrogen."
+      ]},
+      {"h": "4. Variation and endpoint", "points": [
+        "**Faster** washout (smaller τ) occurs with a small FRC or high alveolar ventilation, e.g. **pregnancy** and children — but these patients also **desaturate faster** because the reservoir is smaller and oxygen consumption higher.",
+        "**Slower** washout occurs with a large FRC or poor ventilation, and with uneven ventilation (e.g. COPD), where slow lung units take longer.",
+        "Obesity reduces FRC, so the reservoir is small; head-up positioning and CPAP improve preoxygenation.",
+        "Effectiveness is judged by an **end-tidal oxygen fraction of at least 0.9** on the gas analyser."
+      ]}
+    ],
+    "followup": "Why can end-tidal oxygen never reach 100% even with perfect preoxygenation on 100% oxygen?"
+  }
+]

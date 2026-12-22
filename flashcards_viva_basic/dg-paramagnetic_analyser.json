@@ -1,0 +1,40 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw and explain a paramagnetic oxygen analyser, such as the one in the gas monitor on your anaesthetic machine.",
+    "questions": [
+      "What is paramagnetism, and why is oxygen paramagnetic?",
+      "Draw and label the classic dumb-bell (null-deflection) analyser and explain how it works.",
+      "How does the modern differential pressure analyser work, and what are its advantages?",
+      "What practical points affect its accuracy and use?"
+    ],
+    "answer": [
+      {"h": "1. Paramagnetism", "points": [
+        "A paramagnetic substance is **attracted into a magnetic field**, towards its strongest part.",
+        "Oxygen is paramagnetic because it has **two unpaired electrons in its outer orbitals**, which align with an applied field.",
+        "Most other respiratory and anaesthetic gases (e.g. nitrogen, nitrous oxide, CO₂) are **diamagnetic**: very weakly repelled.",
+        "So the magnetic behaviour of a gas mixture depends almost entirely on its **O₂ partial pressure**, which makes the effect a specific way to measure oxygen."
+      ]},
+      {"h": "2. The dumb-bell analyser", "points": [
+        "Two **glass spheres filled with nitrogen** form a dumb-bell, hung on a **quartz suspension (torsion thread)** in the sample chamber, between **wedge-shaped pole pieces** that create a **non-uniform magnetic field**.",
+        "O₂ in the sample is drawn into the strongest part of the field and **pushes the spheres out**, so the dumb-bell tends to **rotate**.",
+        "A **mirror** at the centre reflects a beam from a **light source** onto a **photocell**, which detects any rotation.",
+        "The photocell signal is amplified and drives a current through a **feedback coil** round the dumb-bell that **holds it in the null position**.",
+        "The **restoring current is proportional to the O₂ partial pressure**, and is displayed as % O₂."
+      ]},
+      {"h": "3. The differential pressure analyser", "points": [
+        "The **sample gas** and a **reference gas (room air)** flow in two lines that meet in the gap of an **electromagnet that is switched rapidly on and off**.",
+        "When the field is on, O₂ is drawn into the gap, raising the **back-pressure** in each line in proportion to its O₂ content.",
+        "A **differential pressure transducer** between the two lines sees an **alternating pressure difference proportional to (sample PO₂ − reference PO₂)**.",
+        "There are **no moving parts in the gas path**, and the response is fast enough for **breath-by-breath** measurement of inspired and end-tidal O₂."
+      ]},
+      {"h": "4. Practical points", "points": [
+        "It measures **partial pressure**, displayed as a percentage, so a change in total (e.g. atmospheric) pressure alters the reading.",
+        "**Water vapour must be removed** (water trap), as it dilutes the sample and can contaminate the cell.",
+        "It is **accurate and stable**, and is calibrated with **room air (21%) and 100% O₂**.",
+        "It is faster than the **fuel cell** and the **Clark (polarographic) electrode**, which are too slow for breath-by-breath use."
+      ]}
+    ],
+    "followup": "Why can nitric oxide in the sample gas cause a small error in a paramagnetic oxygen analyser?"
+  }
+]

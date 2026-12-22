@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a blank sheet and asks you to draw the metabolism of paracetamol and explain how it becomes toxic in overdose.",
+    "questions": [
+      "Draw the main routes of paracetamol metabolism.",
+      "What is NAPQI, how is it formed and how is it normally made safe?",
+      "Explain what happens in overdose and why the damage is centrilobular.",
+      "How does N-acetylcysteine work, and which patients are at higher risk?"
+    ],
+    "answer": [
+      {"h": "1. Main routes", "points": [
+        "Paracetamol is metabolised mainly in the liver by **conjugation**: **glucuronidation** (UDP-glucuronosyltransferase, roughly 60%) and **sulphation** (sulphotransferase, roughly 30%).",
+        "Both conjugates are **inactive and water soluble** and are excreted by the kidney.",
+        "A small amount is excreted unchanged in the urine.",
+        "The remaining **minor fraction (about 5–10%) is oxidised by CYP2E1** (and CYP3A4)."
+      ]},
+      {"h": "2. NAPQI", "points": [
+        "Oxidation produces **N-acetyl-p-benzoquinone imine (NAPQI)**, a highly reactive electrophile.",
+        "At normal doses it is immediately **conjugated with glutathione (GSH)**.",
+        "The glutathione conjugate is processed to **cysteine and mercapturic acid conjugates**, which are non-toxic and excreted renally.",
+        "So at therapeutic doses the liver has ample glutathione and NAPQI does no harm."
+      ]},
+      {"h": "3. Overdose", "points": [
+        "**Glucuronidation and sulphation saturate**, so a larger share of the drug is shunted down the CYP2E1 route and NAPQI production rises.",
+        "Hepatic **glutathione is depleted**; free NAPQI then **binds covalently to hepatocyte proteins**, causing oxidative injury and cell death.",
+        "Necrosis is **centrilobular (zone 3)** because zone 3 hepatocytes have the **highest CYP2E1 activity** and the **lowest oxygen tension**.",
+        "Liver injury is not apparent clinically at first; transaminases and INR rise over the following days."
+      ]},
+      {"h": "4. N-acetylcysteine and risk factors", "points": [
+        "**N-acetylcysteine** is a cysteine donor that **replenishes glutathione**, so NAPQI is conjugated again.",
+        "It is most effective when given **early**, before NAPQI has bound to hepatocyte proteins; the decision to treat follows the current national nomogram and guidance.",
+        "Higher risk with **CYP2E1 induction** (chronic alcohol excess, isoniazid), which makes more NAPQI.",
+        "Higher risk with **low glutathione stores** (malnutrition, eating disorders, chronic alcohol excess), which leave less capacity to detoxify it."
+      ]}
+    ],
+    "followup": "Why does a staggered overdose or a late presentation make the treatment decision harder?"
+  }
+]

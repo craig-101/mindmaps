@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "A man who is 175 cm tall and weighs 120 kg is listed for a laparoscopic cholecystectomy. The examiner asks which weight you will use to calculate your drug doses.",
+    "questions": [
+      "What weight scalars do you know? Give the formulae for ideal and adjusted body weight.",
+      "Calculate this patient's BMI, ideal body weight and adjusted body weight.",
+      "Why do drug doses not scale with total body weight in obesity?",
+      "Which weight would you use for common anaesthetic drugs and for ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Weight scalars", "points": [
+        "**Total body weight (TBW)**: actual measured weight.",
+        "**Ideal body weight (Devine)**: IBW = 50 kg (male) or 45.5 kg (female) **+ 0.91 × (height in cm − 152.4)**.",
+        "**Adjusted body weight**: ABW = IBW + 0.4 × (TBW − IBW), adding 40% of the excess weight to allow for the extra lean tissue and blood volume that accompany obesity.",
+        "**Lean body weight** (fat-free mass, e.g. by the Janmahasatian formula) is also used and correlates well with cardiac output and clearance."
+      ]},
+      {"h": "2. Worked example", "points": [
+        "BMI = 120 / 1.75² = 120 / 3.06 ≈ **39 kg/m²** (class II obesity).",
+        "IBW = 50 + 0.91 × (175 − 152.4) = 50 + 0.91 × 22.6 = 50 + 20.6 ≈ **70.6 kg**.",
+        "Excess weight = 120 − 70.6 = 49.4 kg; 0.4 × 49.4 ≈ 19.8 kg.",
+        "ABW = 70.6 + 19.8 ≈ **90.3 kg**."
+      ]},
+      {"h": "3. Why not total body weight", "points": [
+        "In obesity, much of the extra weight is **fat**, which has a low blood flow and contributes little to drug clearance.",
+        "Cardiac output, blood volume and lean mass increase, but **not in proportion** to total weight.",
+        "Dosing hydrophilic drugs on TBW therefore risks **overdose**, because they distribute mainly into lean tissue.",
+        "Highly **lipophilic** drugs have a larger volume of distribution, and with prolonged infusion can accumulate in fat, prolonging recovery."
+      ]},
+      {"h": "4. Practical dosing", "points": [
+        "**Propofol**: induction on lean body weight; maintenance infusion on adjusted (or total) weight, titrated to effect.",
+        "**Non-depolarising NMBDs** (e.g. rocuronium): ideal or lean body weight; **suxamethonium** on total body weight, because pseudocholinesterase activity and ECF volume rise with weight.",
+        "**Sugammadex**: total body weight is commonly recommended.",
+        "**Ventilation**: tidal volume 6–8 ml/kg of **ideal (predicted) body weight**, because lung size is related to height, not weight."
+      ]}
+    ],
+    "followup": "What would the ideal body weight be for a woman of the same height, and why does the Devine formula become unreliable in very short patients?"
+  }
+]

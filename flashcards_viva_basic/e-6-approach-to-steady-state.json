@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "You start a constant-rate infusion of a drug with a half-life of 6 hours. The examiner asks when the plasma concentration will reach steady state.",
+    "questions": [
+      "What is steady state, and what determines the steady-state concentration?",
+      "Write down the expression for the fraction of steady state reached after n half-lives and work through it.",
+      "So when will this infusion be at steady state, and does a faster infusion get there sooner?",
+      "How can you reach the target concentration more quickly?"
+    ],
+    "answer": [
+      {"h": "1. Steady state", "points": [
+        "Steady state is reached when the **rate of elimination equals the rate of administration**, so plasma concentration no longer changes.",
+        "For first-order kinetics, elimination rate = clearance × concentration, so **Css = infusion rate / clearance**.",
+        "Css therefore depends on **dose rate and clearance**, not on volume of distribution.",
+        "As the concentration rises, elimination rises with it until the two balance."
+      ]},
+      {"h": "2. The equation", "points": [
+        "**Fraction of Css = 1 − (½)ⁿ**, where n is the number of elapsed half-lives.",
+        "After 1 half-life: 1 − ½ = **50%**; after 2: 1 − ¼ = **75%**.",
+        "After 3: 1 − 1/8 = **87.5% (≈ 88%)**; after 4: 1 − 1/16 = **93.75% (≈ 94%)**; after 5: 1 − 1/32 = **96.9% (≈ 97%)**.",
+        "It is the mirror image of exponential decline: in each half-life the concentration closes **half of the remaining gap** to Css."
+      ]},
+      {"h": "3. Applying it", "points": [
+        "Steady state is conventionally taken as **4–5 half-lives**: 6 h × 4–5 = **24–30 hours** for this drug.",
+        "The **time** to steady state depends only on the **half-life**, not on the infusion rate.",
+        "Doubling the rate doubles Css but it still takes the same number of half-lives to get there.",
+        "The same time course applies after any **change in rate** or when the infusion is stopped (for a one-compartment drug)."
+      ]},
+      {"h": "4. Getting there faster", "points": [
+        "Give a **loading dose = target concentration × volume of distribution**, followed by the maintenance infusion.",
+        "This is essential for drugs with a long half-life, e.g. **amiodarone, digoxin, phenytoin**.",
+        "Alternatively use a stepped infusion (e.g. BET regimen) or **target-controlled infusion**, which calculates the bolus and changing infusion rates from a pharmacokinetic model.",
+        "In multicompartment drugs (e.g. propofol), redistribution means the time to steady state is longer than the simple elimination half-life suggests."
+      ]}
+    ],
+    "followup": "If the same drug showed zero-order (saturable) kinetics, as phenytoin can at higher doses, what would happen to the time to steady state and to Css when the dose is increased?"
+  }
+]
