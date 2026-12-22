@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 76-year-old man with COPD and ischaemic heart disease has an incidentally found 62 mm infrarenal AAA. The vascular team suggest endovascular repair (EVAR) in the radiology suite.",
+    "questions": [
+      "Why repair it, and what makes him suitable for EVAR?",
+      "What are the advantages and disadvantages of EVAR over open repair?",
+      "How would you anaesthetise him?",
+      "What intraoperative issues do you anticipate?"
+    ],
+    "answer": [
+      {"h": "1. Indication and suitability", "points": [
+        "Repair is indicated at **>55 mm AP diameter**: rupture risk is <1%/yr below 55 mm but **>17%/yr above 60 mm**.",
+        "Only ~1/3 of AAAs are anatomically suitable.",
+        "Needs a **straight neck >15 mm with minimal plaque**, disease-free iliac landing zones, and **one femoral artery >8 mm**.",
+        "The stent graft (metal skeleton with Dacron) aims to **exclude the sac from the circulation**."
+      ]},
+      {"h": "2. Pros and cons", "points": [
+        "**No laparotomy, so less stress response**; ambulation next day and stay reduced by 50%.",
+        "**Blood loss 650 vs 1600 ml** and transfusion 12% vs 40% compared with open.",
+        "But costly (£4500–5000 per graft), **revision 10–20% within 3 years**, and long-term durability uncertain."
+      ]},
+      {"h": "3. Anaesthesia", "points": [
+        "Assess as for open repair and **consent for possible open conversion**.",
+        "**LA, regional (spinal/CSE) or GA**: no outcome difference LA/RA vs GA.",
+        "Sedation with low-dose propofol or midazolam; **be ready to convert to GA** if restless or axillary access is needed.",
+        "**Arterial line is essential** for deployment; CVP rarely needed; urinary catheter."
+      ]},
+      {"h": "4. Intraoperative", "points": [
+        "Usually ≤2 h; **heparin 5000 IU IV**.",
+        "**Breath-holding** is needed for wire placement.",
+        "Hyoscine 20 mg IV reduces gut motility for DSA images.",
+        "Site lines in the right arm in case left axillary access is required."
+      ]}
+    ],
+    "followup": "What is an endoleak and how often does it occur?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On day 2 after EVAR, a 72-year-old woman has a temperature of 38.4°C, raised CRP and WCC, and a creatinine that has risen from baseline. Her groins are clean.",
+    "questions": [
+      "What is the likely cause of her fever?",
+      "Why might her renal function have deteriorated and how is it prevented?",
+      "What other complications of EVAR do you know?",
+      "How do outcomes compare with open repair?"
+    ],
+    "answer": [
+      {"h": "1. Fever", "points": [
+        "**Post-implantation syndrome**: fever, raised CRP and WCC.",
+        "It lasts **2–10 days and is treated with NSAIDs**."
+      ]},
+      {"h": "2. Renal function", "points": [
+        "**Contrast nephropathy** from the angiography.",
+        "**Hydrate** patients peri-procedure; there is **no evidence for routine diuretics**."
+      ]},
+      {"h": "3. Other complications", "points": [
+        "**Endoleak** (flow in the sac outside the graft) in 5–10%, up to 18%.",
+        "**Conversion to open ~2%**.",
+        "**Late rupture ~1% per year**; stented sacs may still grow 1–2 mm/yr.",
+        "Post-op needs continuous BP monitoring for several hours; groin bupivacaine gives excellent analgesia."
+      ]},
+      {"h": "4. Outcomes", "points": [
+        "**Perioperative mortality ~4–6%**, similar to open in the 2004 data.",
+        "EUROSTAR showed device problems falling from 21.7% to 7.3%.",
+        "EVAR 1/2 later showed **early but not late survival benefit**, and NICE now favours open repair if fit."
+      ]}
+    ],
+    "followup": "Why does EVAR require close teamwork between anaesthetist, surgeon and radiologist?"
+  }
+]

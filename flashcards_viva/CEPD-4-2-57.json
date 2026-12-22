@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old, 80 kg man is admitted to the burns unit with mixed-depth flame burns to both legs and his abdomen, about 25% TBSA. He has no inhalational injury. He arrived surprisingly comfortable but is now in severe pain. He has been given intramuscular morphine in the emergency department.",
+    "questions": [
+      "Why might his pain have changed over the first few hours, and why do burns of different depth hurt differently?",
+      "How would you provide early analgesia?",
+      "What types of burn pain will he experience during his admission?",
+      "What analgesic options are there for his grafting surgery and donor sites?"
+    ],
+    "answer": [
+      {"h": "1. Mechanisms", "points": [
+        "**Stress-induced analgesia** occurs in the first few hours, accompanied by a stress response (noradrenaline, cortisol, aldosterone).",
+        "**Deeper burns destroy more nerve endings and hurt less**; superficial burns are very painful. Mixed depths mean **all patients have pain**.",
+        "Mediators (histamine, 5-HT, bradykinin, prostaglandins) cause **primary hyperalgesia** in the sensitised wound and **secondary hyperalgesia** (spinal) in unburned skin.",
+        "Pain is carried by **Aδ fibres (fast) and C fibres (slow/chronic)** via the dorsal horn and lateral spinothalamic tract."
+      ]},
+      {"h": "2. Early analgesia", "points": [
+        "**IV morphine in 1–2 mg boluses**, titrated, is the gold standard.",
+        "**IM absorption is unpredictable**, so the ED morphine may not have worked.",
+        "**NSAIDs** need caution if shocked or elderly; **tramadol** if NSAIDs are contraindicated. Keep it simple.",
+        "**Cool the burn but warm the patient**. Early pain control **shapes his later pain experience**."
+      ]},
+      {"h": "3. Types of pain", "points": [
+        "**Procedural**: short and intense, e.g. dressing changes.",
+        "**Resting/background**: dull and prolonged, and **under-appreciated**.",
+        "**Breakthrough**: short episodes on top of background pain.",
+        "**New or changed pain** may herald a complication: not all pain is the burn (fracture, compartment syndrome, infection)."
+      ]},
+      {"h": "4. Surgery and donor sites", "points": [
+        "**Opioid-based balanced analgesia**.",
+        "An **epidural** suits legs and abdomen, but **coagulopathy** may preclude neuraxial block, and infection, sepsis and poor catheter fixation limit regional techniques; clonidine prolongs blocks.",
+        "**Graft haematoma risk limits NSAIDs**.",
+        "**0.5% bupivacaine with gel** on donor sites; **PCA** is an option, but not if his hands are burned, and it falls off during sleep."
+      ]}
+    ],
+    "followup": "Which long-term symptoms are common after burns, and how would you treat neuropathic pain and itch?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old, 15 kg girl with scalds to her chest and arms needs regular dressing changes on the burns unit. The first large dressing change is expected to take over an hour. The nurses note she lies very quietly in her cot.",
+    "questions": [
+      "How would you assess her pain?",
+      "How would you manage her first dressing change, and later ones?",
+      "What other measures reduce distress in children with burns?",
+      "How would you manage her background pain and itch on the ward?"
+    ],
+    "answer": [
+      {"h": "1. Assessment", "points": [
+        "**Quiet inactivity in a toddler is abnormal**: it suggests pain, so give analgesia.",
+        "Use a **behavioural or faces scale such as CHEOPS**.",
+        "Background pain is **under-appreciated**, and burn pain is often undertreated.",
+        "45% of admitted burns are children."
+      ]},
+      {"h": "2. Dressing changes", "points": [
+        "A **large dressing change of 1–2 h needs GA or deep sedation**.",
+        "Doing the **first procedure under GA reduces later aversion**.",
+        "For later changes: **pre-dose with opioid**; Entonox for short ones; alfentanil or fentanyl with **propofol TCI 1–2 µg/ml**.",
+        "**Ketamine plus a benzodiazepine** reduces hallucinations."
+      ]},
+      {"h": "3. Other measures", "points": [
+        "A **play specialist**.",
+        "**Biobrane** reduces the number of dressing changes.",
+        "Non-drug methods: **hypnosis, CBT, relaxation, virtual reality**.",
+        "**PCA can be used from about 4 years**, so is not yet an option for her."
+      ]},
+      {"h": "4. Ward pain and itch", "points": [
+        "**Regular low-dose oral opioid plus NSAID**.",
+        "**Pruritus**: antihistamine, NSAID and cooling.",
+        "**Neuropathic pain**: amitriptyline or gabapentin.",
+        "Long term, tingling (58%) and stiffness (52%) are common; pain is worsened by infection."
+      ]}
+    ],
+    "followup": "Why is pre-emptive multimodal analgesia considered the best approach in burns?"
+  }
+]

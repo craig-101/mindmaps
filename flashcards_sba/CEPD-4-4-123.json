@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Oxygen delivery",
+  "stem": "A postoperative patient has a haemoglobin of 100 g/L, SaO₂ 97% and PaO₂ 12 kPa. His cardiac output is 5 L/min. Use CaO₂ = (1.31 × Hb × SaO₂) + (0.23 × PaO₂).",
+  "lead": "What is his approximate oxygen delivery?",
+  "options": [
+   "130 ml/min",
+   "635 ml/min",
+   "650 ml/min",
+   "670 ml/min",
+   "6500 ml/min"
+  ],
+  "answer": 2,
+  "explanation": "CaO₂ = (1.31 × 100 × 0.97) + (0.23 × 12) = 127.1 + 2.8 ≈ 130 ml/L, and DO₂ = 5 × 130 ≈ 650 ml/min. 635 ml/min omits dissolved oxygen, 670 ml/min ignores the saturation, and 130 is the content rather than the delivery."
+ },
+ {
+  "topic": "Types of hypoxia",
+  "stem": "A patient with severe sepsis has a normal haemoglobin, SaO₂ of 98% and a high cardiac output. Despite this his central venous oxygen saturation is high and his lactate continues to rise.",
+  "lead": "Which type of hypoxia best explains these findings?",
+  "options": [
+   "Anaemic hypoxia",
+   "Hypoxic hypoxia",
+   "Cytopathic hypoxia",
+   "Stagnant hypoxia",
+   "Hypoxia from shunt"
+  ],
+  "answer": 2,
+  "explanation": "Cytopathic hypoxia is abnormal cellular use of oxygen, as in sepsis (nitric oxide, cytokines) or cyanide, so oxygen is delivered but not extracted and venous saturation stays high. Raising DO₂ is futile in this situation; anaemic, hypoxic and stagnant hypoxia are failures of supply."
+ },
+ {
+  "topic": "Transfusion threshold",
+  "stem": "A 60-year-old man on the ICU with pneumonia is haemodynamically stable with no active bleeding and no history of ischaemic heart disease. His haemoglobin is 75 g/L.",
+  "lead": "What is the most appropriate transfusion management?",
+  "options": [
+   "Transfuse to keep Hb above 100 g/L",
+   "Do not transfuse; use a threshold of 70 g/L",
+   "Transfuse to keep Hb above 90 g/L",
+   "Transfuse two units now and recheck",
+   "Transfuse only when Hb falls below 50 g/L"
+  ],
+  "answer": 1,
+  "explanation": "The TRICC trial showed a restrictive strategy (70–90 g/L) was at least as good as a liberal one (100–120 g/L), so most stable ICU patients are transfused at 70 g/L. About 50 g/L is the critical haemoglobin in healthy volunteers, not a transfusion trigger, and severe ischaemic heart disease warrants a higher threshold."
+ },
+ {
+  "topic": "Response to anaemia",
+  "stem": "A healthy woman undergoes acute normovolaemic haemodilution, with her haemoglobin falling from 130 to 80 g/L while blood volume is maintained. Her cardiac output rises substantially while heart rate changes little.",
+  "lead": "Which mechanism best explains the rise in cardiac output?",
+  "options": [
+   "Increased myocardial contractility from catecholamines",
+   "Right shift of the oxyhaemoglobin curve from 2,3-DPG",
+   "Reflex tachycardia from baroreceptor unloading",
+   "Increased dissolved oxygen in plasma",
+   "Reduced blood viscosity, increasing preload and reducing afterload"
+  ],
+  "answer": 4,
+  "explanation": "In acute normovolaemic anaemia, reduced viscosity increases venous return and lowers afterload, raising cardiac output, while heart rate and contractility contribute little. A rise in 2,3-DPG is a chronic adaptation and does not raise cardiac output."
+ }
+]

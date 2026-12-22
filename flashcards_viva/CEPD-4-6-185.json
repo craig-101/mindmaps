@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A 100 m sprinter and a marathon runner both rely on muscle contraction. Tell me how skeletal muscle obtains energy during exercise.'",
+    "questions": [
+      "What is the immediate energy source for contraction?",
+      "How is ATP regenerated in the first seconds of a sprint?",
+      "Compare anaerobic and aerobic metabolism and the role of fat.",
+      "How do muscle fibre types differ?"
+    ],
+    "answer": [
+      {"h": "1. ATP", "points": [
+        "**ATP + H₂O → ADP + Pi + energy**, releasing 7.3 kcal (30.7 kJ) per mole.",
+        "**Stored ATP lasts only 1–2 s**.",
+        "Adenylate kinase regenerates some: 2 ADP → ATP + AMP."
+      ]},
+      {"h": "2. Phosphocreatine", "points": [
+        "**PCr + ADP → ATP + Cr**, catalysed by creatine kinase.",
+        "The **main source in the first 10 s of sprinting**.",
+        "Rapidly depleted, it **buffers until other pathways activate**."
+      ]},
+      {"h": "3. Glycolysis and fat", "points": [
+        "Glycogen → 2 pyruvate; **without O₂ pyruvate → lactate** (LDH).",
+        "**Anaerobic yield: 3 ATP per glycogen unit; aerobic (Krebs + ETC): 39 ATP**.",
+        "**β-oxidation**: palmitate yields 129 ATP; fat is the preferred substrate at rest but **too slow for high-intensity work**.",
+        "Protein is used only in starvation or ultra-endurance."
+      ]},
+      {"h": "4. Fibre types", "points": [
+        "**Type I**: slow twitch, red, peak tension ~110 ms, high capillaries, myoglobin and mitochondria; aerobic, endurance and posture.",
+        "**Type II**: fast twitch, white, peak tension ~50 ms, few mitochondria, anaerobic.",
+        "Type I are recruited for low-intensity work; **type II are added as force or speed rise**.",
+        "Proportions are partly hereditary; the marathon runner relies on type I, the sprinter on type II."
+      ]}
+    ],
+    "followup": "Why does doubling muscle mitochondria not double VO₂max?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A trained athlete runs on a treadmill to exhaustion. Describe her cardiorespiratory responses.'",
+    "questions": [
+      "How does ventilation change and what drives it?",
+      "What happens to arterial blood gases?",
+      "How do cardiac output and regional blood flow change?",
+      "What limits VO₂max, and how is heat handled?"
+    ],
+    "answer": [
+      {"h": "1. Ventilation", "points": [
+        "Rises from **5–6 to >100 L/min** via both tidal volume and rate.",
+        "VO₂ rises from 250 ml/min at rest to **5000 ml/min in athletes**.",
+        "The **abrupt initial rise** comes from motor cortex and proprioceptor input.",
+        "**Breathing capacity never limits** exercise in health."
+      ]},
+      {"h": "2. Blood gases", "points": [
+        "Changes are usually small and **Hb stays saturated**; PaO₂ may rise slightly with hyperventilation.",
+        "**Lactate stimulates ventilation, lowering PaCO₂**.",
+        "**pH stays nearly constant** in moderate exercise."
+      ]},
+      {"h": "3. Cardiac output and flow", "points": [
+        "**CO rises in proportion to VO₂** via sympathetically driven increases in HR and SV.",
+        "Athletes **raise CO through stroke volume**: SV 100 ml at rest to 160 ml; HR 50 at rest, max 180.",
+        "**BP rises only moderately** because SVR falls.",
+        "Muscle flow rises from 2–4 to ~100 ml/100 g/min via adenosine, H⁺ and K⁺; the ODC shifts right; cerebral flow is constant, splanchnic falls and skin rises."
+      ]},
+      {"h": "4. VO₂max and heat", "points": [
+        "VO₂max is the **plateau of O₂ uptake despite increasing work**.",
+        "In healthy people it is **limited by cardiovascular O₂ delivery**: β-blockade lowers it, blood doping raises it up to 10%.",
+        "Lungs limit VO₂max only at altitude or with lung disease.",
+        "Muscle is only **20–25% efficient**, so most energy becomes heat, lost by skin vasodilatation and sweating; failure in hot humid conditions causes heat stroke."
+      ]}
+    ],
+    "followup": "How is exercise physiology applied in cardiopulmonary exercise testing before surgery?"
+  }
+]

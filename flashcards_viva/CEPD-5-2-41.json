@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old (12 kg) presents with a 10-day history of cough and wheeze after choking on peanuts. The chest X-ray shows hyperinflation of the right lung on the expiratory film. The ENT surgeon plans rigid bronchoscopy.",
+    "questions": [
+      "What features of this presentation are typical of an inhaled foreign body?",
+      "How will you prepare for this case?",
+      "Describe your anaesthetic technique.",
+      "What complications may occur and how would you manage post-extraction stridor?"
+    ],
+    "answer": [
+      {"h": "1. Presentation", "points": [
+        "**Up to 30% present more than a week later**, as here.",
+        "Most foreign bodies are **radiolucent**, so **inspiratory/expiratory films** are used to show air trapping.",
+        "Expiratory stridor suggests an intrathoracic lesion; inspiratory stridor an extrathoracic one."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "**Two anaesthetists**; ideally a tertiary centre.",
+        "IV anticholinergic to reduce **bradycardia and secretions**; dexamethasone 0.6 mg/kg (max 12 mg) if the airway is narrowed.",
+        "Topical lidocaine 1–2% spray, **max 4 mg/kg** — 48 mg for this child.",
+        "Select the Storz size: the correct size allows an **audible leak at 20–25 cmH₂O**."
+      ]},
+      {"h": "3. Technique", "points": [
+        "**Sevoflurane with spontaneous ventilation** via the T-piece on the side port; **avoid N₂O because of air trapping**.",
+        "Use the **rigid scope, not an ETT, first**.",
+        "Give a **small relaxant or propofol dose just before extraction**.",
+        "**Re-examine the airway for a second foreign body**."
+      ]},
+      {"h": "4. Complications", "points": [
+        "Trauma to lips, teeth, tongue base and larynx.",
+        "**Hypoxia** from endobronchial placement, suction or spasm: **assume bradycardia is hypoxia until proved otherwise**.",
+        "**Air trapping → barotrauma and reduced CO**; get a CXR afterwards.",
+        "Stridor: **nebulised adrenaline 0.5 ml/kg of 1:1000 (max 5 ml)** — 5 ml here; dexamethasone acts in 1–2 h."
+      ]}
+    ],
+    "followup": "If you had to use controlled ventilation through the bronchoscope, how would you avoid air trapping?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a Storz ventilating bronchoscope and asks about equipment and physiology relevant to bronchoscopy in a 2 kg ex-premature infant with suspected tracheomalacia.",
+    "questions": [
+      "Which features of infant anatomy and physiology matter for bronchoscopy?",
+      "How does the Storz ventilating bronchoscope work, and what are its pitfalls?",
+      "What are the alternatives: Venturi and fibreoptic?",
+      "How would you anaesthetise a very small infant?"
+    ],
+    "answer": [
+      {"h": "1. Infant anatomy and physiology", "points": [
+        "Large tongue, long narrow posterior epiglottis, **cricoid narrowest**; obligate nasal breathers to 5 months.",
+        "**Ex-premature infants are at risk of apnoea up to 60 weeks PCA**.",
+        "Tidal volume is fixed, so minute ventilation rises by rate; diaphragm fatigues (fewer type I fibres).",
+        "**FRC is below closing capacity** and metabolic rate is high, so **hypoxia develops rapidly**."
+      ]},
+      {"h": "2. Storz scope", "points": [
+        "The **telescope seals the tube** and gas flows through the annular space from a T-piece on the side port.",
+        "**Nominal ID is less than actual** (a 2.5 is 3.2 mm); too large an OD causes mucosal oedema.",
+        "The 30 cm 3.5 has **3–4× the resistance** of the 20 cm; the telescope raises work of breathing and CO₂.",
+        "**Side holes 5 cm from the tip** ventilate the other lung."
+      ]},
+      {"h": "3. Alternatives", "points": [
+        "**Venturi (Sanders jet)**: TIVA only, for children > 40 kg; risks CO₂ retention and barotrauma.",
+        "**Fibreoptic (Olympus BF N20, 1.8–2.2 mm, no suction)**: wider view including upper lobes.",
+        "Via an LMA, **the cords may look immobile**."
+      ]},
+      {"h": "4. Very small infants", "points": [
+        "1–2 kg: **size 2.5 scope with an apnoeic technique**.",
+        "Pre-oxygenate, then O₂ at 1 l/min with the expiratory limb open.",
+        "Under 1 kg: the **telescope alone (OD 2.7 mm)**.",
+        "Capnography as spot checks; shoulder roll for positioning."
+      ]}
+    ],
+    "followup": "When can a child eat or drink after topical lidocaine to the airway?"
+  }
+]

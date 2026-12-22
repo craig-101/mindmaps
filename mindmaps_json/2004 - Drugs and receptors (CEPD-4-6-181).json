@@ -1,0 +1,138 @@
+{
+ "title": "Drugs and receptors",
+ "source": "CEACCP",
+ "citation": "Lambert DG. Contin Educ Anaesth Crit Care Pain 2004;4(6):181–184.",
+ "doi": "10.1093/bjaceaccp/mkh049",
+ "tagline": "Receptor classes, affinity, potency, efficacy, agonists, antagonists and inverse agonists",
+ "centre": [
+  "Drugs &",
+  "Receptors"
+ ],
+ "leftHeading": "Receptors & binding",
+ "rightHeading": "Agonists & antagonists",
+ "left": [
+  {
+   "h": "Drug targets",
+   "items": [
+    "Enzymes: neostigmine → AChE",
+    "Carriers: TCAs → uptake-1",
+    "Ion channels: nimodipine → VG Ca²⁺",
+    "Receptors: silent when unbound"
+   ]
+  },
+  {
+   "h": "Receptor classes",
+   "items": [
+    "Ligand-gated ion channel: ion flux",
+    "Tyrosine kinase: insulin, EGF",
+    "Intracellular steroid: gene transcription",
+    "GPCR: 2nd messengers"
+   ]
+  },
+  {
+   "h": "Ligand-gated channels",
+   "items": [
+    "Nicotinic AChR: NMBDs; Na⁺ influx",
+    "Multiple subunits form aqueous pore",
+    "GABA_A: Cl⁻ influx → hyperpolarisation",
+    "Alphaxalone acts at GABA_A, not steroid R"
+   ]
+  },
+  {
+   "h": "GPCRs",
+   "items": [
+    "Gi (opioid, α₂): ↓cAMP, ↓Ca²⁺, ↑K⁺",
+    "Gs (β₁): ↑cAMP → ↑cardiac contraction",
+    "Gq (α₁): PLC → ↑IP₃/DAG → vasoconstriction",
+    "G-protein α, β, γ subunits"
+   ]
+  },
+  {
+   "h": "Affinity: K_D",
+   "items": [
+    "Conc occupying 50% of receptors",
+    "Saturation binding → Bmax, then K_D",
+    "Low K_D = high affinity",
+    "pK_D = −log K_D (1 nM → 9)"
+   ]
+  },
+  {
+   "h": "Receptor reserve",
+   "items": [
+    "Response curve left of occupancy curve",
+    "5–10% occupancy may give full response",
+    "~90% are spare receptors",
+    "Spare = surplus, not hidden or pooled"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Potency vs efficacy",
+   "items": [
+    "Potency: dose range; ED50",
+    "Efficacy: size of response; Emax",
+    "Not interchangeable",
+    "Affinity ≠ efficacy (antagonist = 0)"
+   ]
+  },
+  {
+   "h": "Full & partial agonists",
+   "items": [
+    "Full: maximum response of system",
+    "Partial: lower Emax even at 100% occupancy",
+    "Partial can be more potent than full",
+    "Morphine (µ), clonidine (α₂) agonists"
+   ]
+  },
+  {
+   "h": "Partial agonist clinically",
+   "items": [
+    "Partial agonist antagonises full agonist",
+    "Buprenorphine → more morphine needed",
+    "Buprenorphine wanes → morphine effects ↑",
+    "Watch respiratory depression"
+   ]
+  },
+  {
+   "h": "Competitive antagonist",
+   "items": [
+    "Same site; reversible, surmountable",
+    "Parallel right shift, Emax unchanged",
+    "Shift ∝ antagonist affinity and dose",
+    "Naloxone at all opioid receptors"
+   ]
+  },
+  {
+   "h": "Non-competitive",
+   "items": [
+    "Different site; insurmountable",
+    "Depresses maximum response",
+    "Ketamine: NMDA channel pore",
+    "Irreversible: same site, covalently bound"
+   ]
+  },
+  {
+   "h": "Mixed & inverse agonists",
+   "items": [
+    "Pentazocine: µ antagonist, δ/κ agonist",
+    "Constitutive activity without agonist",
+    "Inverse agonist: negative efficacy",
+    "Benzodiazepine, cannabinoid receptors"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "LGICs and GPCRs are the key receptors in anaesthesia",
+  "K_D measures affinity; ED50 potency; Emax efficacy",
+  "Agonists can be full, partial or inverse",
+  "Competitive antagonism: parallel right shift, same maximum",
+  "Non-competitive antagonism depresses the maximum response"
+ ],
+ "tips": [
+  "Draw log dose–response curves to explain agonist types",
+  "Receptor reserve: full response at low occupancy",
+  "Inverse agonist effects are reversed by competitive antagonists",
+  "2004 review: core pharmacology unchanged; check current texts for receptor nomenclature"
+ ]
+}

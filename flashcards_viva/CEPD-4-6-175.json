@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old smoker with diabetes presents with 3 hours of central chest pain that GTN eases but does not abolish. His ECG shows 3 mm ST elevation in V2–V4. He had a laparotomy 2 weeks ago.",
+    "questions": [
+      "What is the pathophysiology of his presentation?",
+      "What does his ECG tell you about the culprit vessel and prognosis?",
+      "What are the criteria for reperfusion and why does timing matter?",
+      "Is thrombolysis appropriate for him, and what are the alternatives?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "Risk factors (smoking, hypertension, lipids, diabetes, obesity, family history) drive **plaque formation**: macrophages build a lipid core under a fibrous cap.",
+        "**Rupture or fissure** of the plaque exposes lipid and collagen, and ADP, 5-HT and thromboxane A2 activate platelets.",
+        "The final common pathway is **GP IIb/IIIa binding fibrinogen**, forming thrombus.",
+        "Thrombosis usually occurs on a **non-significant stenosis**, so a previously silent plaque can cause an infarct.",
+        "Pain lasting hours, eased but not abolished by GTN, suggests **MI rather than angina**: duration of pain best separates the two."
+      ]},
+      {"h": "2. The ECG", "points": [
+        "**Total occlusion causes ST elevation**; partial occlusion gives ST depression or T inversion.",
+        "V2–V4 is an **anterior MI from the LAD**, which carries a worse prognosis than inferior MI and more heart failure.",
+        "ST deviation >1 mm doubles the risk of death or MI at 1 year.",
+        "Remember up to 20% of MIs have a normal or near-normal ECG, and ST elevation also occurs with spasm (Prinzmetal)."
+      ]},
+      {"h": "3. Reperfusion criteria and timing", "points": [
+        "Criteria: **ST elevation of 2 mm in anterior or 1 mm in inferior leads**, new LBBB, or true posterior MI.",
+        "**Time to reperfusion determines benefit**: 1.6 deaths per 1000 are lost for each hour of delay, up to 24 h.",
+        "Aspirin 300 mg given early reduces mortality by a similar amount to lysis."
+      ]},
+      {"h": "4. Lysis or PCI", "points": [
+        "**Major surgery within 3 weeks is a contraindication to thrombolysis**, so his recent laparotomy rules it out.",
+        "Other contraindications: previous haemorrhagic stroke, any stroke <2 months, intracranial tumour, bleeding <1 month, aortic dissection.",
+        "**Primary PCI** reduces re-infarction and haemorrhagic stroke compared with lysis, and is now the UK default for STEMI.",
+        "Secondary prevention: β-blocker, ACE inhibitor and statin."
+      ]}
+    ],
+    "followup": "If he were eligible for lysis, when would you choose rt-PA over streptokinase?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman on the surgical ward has rest pain lasting 20 minutes with ST depression in the lateral leads. She is listed for elective hip replacement tomorrow. Troponin is raised.",
+    "questions": [
+      "How do you classify her acute coronary syndrome?",
+      "How would you interpret the troponin result?",
+      "Outline the medical management of NSTEMI/unstable angina.",
+      "What does this mean for her surgery?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "UA, NSTEMI and STEMI **share plaque rupture and thrombosis**, forming a spectrum.",
+        "Unstable angina is **pain at rest, usually <30 min**; pain >30–45 min suggests occlusion or micro-emboli.",
+        "ST depression implies **partial occlusion**; with a raised troponin this is an NSTEMI."
+      ]},
+      {"h": "2. Troponin", "points": [
+        "Troponin I/T is **very sensitive and cardiac-specific**, and persists for up to 10 days.",
+        "It rises with **any myocardial damage**, including sepsis, PE, renal failure and vasopressor use in critical illness.",
+        "So it must be **interpreted with the history and ECG**.",
+        "CK-MB helps with timing and infarct size."
+      ]},
+      {"h": "3. Management", "points": [
+        "**Aspirin reduces death/MI in UA by 50%**.",
+        "**Enoxaparin is better than UFH** at reducing MI and needs no APTT monitoring.",
+        "High risk: GP IIb/IIIa antagonists; clopidogrel reduces events by 20%; PCI if high risk.",
+        "**Thrombolysis is harmful** in NSTEMI/UA and has no benefit."
+      ]},
+      {"h": "4. Surgery", "points": [
+        "MI, PCI or CABG within 6 weeks, and unstable angina, are **major perioperative risk factors**, increasing perioperative risk 5-fold.",
+        "Elective surgery should be postponed: proceed with **emergency surgery only**.",
+        "**Involve cardiology** early in planning."
+      ]}
+    ],
+    "followup": "Why might a dobutamine stress echo 2–10 days after an infarct be useful?"
+  }
+]

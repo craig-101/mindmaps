@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A previously well 3-year-old, 15 kg boy is brought to the emergency department with fever, a purpuric rash and drowsiness. He has cold peripheries, a capillary refill time of 5 s, HR 180 beats/min and a BP of 90/55 mmHg.",
+    "questions": [
+      "Is he in shock? How do children with sepsis differ from adults?",
+      "What are your immediate priorities?",
+      "How would you give fluid, and how much might he need?",
+      "After 60 ml/kg he remains shocked. What next?"
+    ],
+    "answer": [
+      {"h": "1. Recognition", "points": [
+        "Yes: fever, altered mental state and cold extremities indicate shock, which in children must be **recognised before hypotension** develops.",
+        "**Children die of cardiac failure (low cardiac output)**, whereas adults die of vasomotor paralysis.",
+        "**Profound hypovolaemia** is common.",
+        "A **low cardiac output, not SVR, predicts mortality**; DO₂ determines VO₂ in children."
+      ]},
+      {"h": "2. Immediate steps", "points": [
+        "**Airway** and **high-flow oxygen**.",
+        "**IV or intraosseous access**.",
+        "**Antibiotics** early, e.g. cefotaxime.",
+        "**Correct hypoglycaemia**, a common cause of myocardial depression."
+      ]},
+      {"h": "3. Fluids", "points": [
+        "**20 ml/kg boluses** (300 ml for him), titrated to clinical signs.",
+        "Children usually need **40–60 ml/kg**, and up to **200 ml/kg in meningococcal disease**.",
+        "Giving **> 40 ml/kg in the first hour increases survival** without increasing ARDS.",
+        "With **5% albumin**, meningococcal mortality fell from 50% to < 5%. (Current paediatric Surviving Sepsis guidance is more cautious, with 10–20 ml/kg boluses.)"
+      ]},
+      {"h": "4. Fluid-resistant shock", "points": [
+        "**Intubate if 60 ml/kg is needed**; ventilate with Vt 6–7 ml/kg IBW, PEEP ≥ 8–9 cmH₂O and permissive hypercapnia.",
+        "Insert **central venous and arterial lines**; keep **Hb ≥ 10 g/dl**.",
+        "Start **dopamine** (but infants < 12 months may be dopamine-resistant); in **cold shock titrate epinephrine**.",
+        "Guide therapy with **lactate, base excess, pH and ScvO₂** (early goal-directed therapy; Rivers reduced mortality from 46.5% to 30.5%)."
+      ]}
+    ],
+    "followup": "His haemodynamics change and he becomes warm and vasodilated. How would your management change?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A child with septic shock on PICU has a low cardiac output with a high systemic vascular resistance despite an adequate blood pressure. Let's talk about vasoactive drugs and adjuncts.'",
+    "questions": [
+      "Describe the dose-dependent effects of dopamine.",
+      "How do you choose between catecholamines in cold and warm shock?",
+      "What is the role of vasodilators here?",
+      "What adjunctive therapies have been tried, and with what evidence?"
+    ],
+    "answer": [
+      {"h": "1. Dopamine", "points": [
+        "**< 5 µg/kg/min**: D1 receptor effects.",
+        "**5–10 µg/kg/min**: β effects; **> 10 µg/kg/min**: α₁ effects.",
+        "It **increases cardiac index mainly by increasing stroke volume**.",
+        "Children **under 12 months may be dopamine-resistant**."
+      ]},
+      {"h": "2. Catecholamines", "points": [
+        "**Cold shock**: titrate **epinephrine**.",
+        "**Warm shock**: titrate **norepinephrine**.",
+        "Shock refractory to norepinephrine: **vasopressin**.",
+        "Give **hydrocortisone** if there is a risk of adrenal insufficiency; reassess often, as the haemodynamic state changes in the first 48 h."
+      ]},
+      {"h": "3. Vasodilators", "points": [
+        "Indicated with **low cardiac output and high SVR when BP is maintained**, as here.",
+        "**Nitroprusside is first-line** because of its rapid offset.",
+        "Then **milrinone or enoximone** (PDE III inhibitors).",
+        "Give PDE inhibitors **by infusion only** and stop if BP or SVR falls. Targets: **CI 3.3–6.0 L/min/m²** and VO₂ > 200 ml/min/m²."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "**Activated protein C** (PROWESS) gave RRR 19.4% and ARR 6.1%, but caused **2.5% intracranial haemorrhage** and was withdrawn in 2011.",
+        "**Tight glucose control (4.4–6.1 mmol/l)** was studied in adults only.",
+        "**Low-dose steroids, IVIG and haemofiltration** are unproven.",
+        "PA catheters should only be used in centres that use them frequently."
+      ]}
+    ],
+    "followup": "What happens to the pulmonary circulation of a septic neonate who becomes acidotic and hypoxic?"
+  }
+]

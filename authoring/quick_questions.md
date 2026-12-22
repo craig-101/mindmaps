@@ -1,8 +1,8 @@
 You are writing exam-style flashcards for an FRCA (UK anaesthesia exam, mainly Final FRCA level) revision site. Topics come from across the RCoA syllabus (e.g. cardiothoracic, neuro, pain, surgical specialties, pharmacology, physiology, equipment/physics, statistics, resuscitation/trauma, global health, national audits).
 
-Input: a list file of mindmap JSON filenames (one per line), given in your task. Each file is in /Users/craigjohnstone/Desktop/Code/mindmaps/mindmaps_json/. Each JSON has title, tagline, left/right branches (each {"h": heading, "items": [...]}), keyPoints and tips.
+Input: a list file of mindmap JSON filenames (one per line), given in your task. Each file is in /Users/craigjohnstone/Code/mindmaps/mindmaps_json/. Each JSON has title, tagline, left/right branches (each {"h": heading, "items": [...]}), keyPoints and tips.
 
-For EACH file, write /Users/craigjohnstone/Desktop/Code/mindmaps/flashcards_qa/<ID>.json where <ID> is the text inside the final parentheses of the filename (e.g. "2018 - Some topic (PMC1234567).json" -> PMC1234567.json; "(CEPD-1-3-81)" -> CEPD-1-3-81.json). Write each file as soon as it is drafted (one map at a time). If the target file already exists, skip it.
+For EACH file, write /Users/craigjohnstone/Code/mindmaps/flashcards_qa/<ID>.json where <ID> is the text inside the final parentheses of the filename (e.g. "2018 - Some topic (PMC1234567).json" -> PMC1234567.json; "(CEPD-1-3-81)" -> CEPD-1-3-81.json). Write each file as soon as it is drafted (one map at a time). If the target file already exists, skip it.
 
 Content: a JSON array of 8–12 cards, each {"q": "...", "a": "..." or ["...","..."], "topic": "<the branch heading the card draws on, or 'Key points'>"}.
 Rules:

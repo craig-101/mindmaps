@@ -1,0 +1,138 @@
+{
+ "title": "Fluid resuscitation",
+ "source": "CEACCP",
+ "citation": "Al-Khafaji A, Webb AR. Contin Educ Anaesth Crit Care Pain 2004;4(4):127–131.",
+ "doi": "10.1093/bjaceaccp/mkh031",
+ "tagline": "Recognising hypovolaemia, haemodynamic and perfusion monitoring, the fluid challenge and choice of fluid",
+ "centre": [
+  "Fluid",
+  "Resuscitation"
+ ],
+ "leftHeading": "Diagnosing hypovolaemia",
+ "rightHeading": "Giving fluid",
+ "left": [
+  {
+   "h": "Hypovolaemia",
+   "items": [
+    "ECF 35–40% of total body water",
+    "Regulated: RAAS, SNS, ANP",
+    "Absolute: haemorrhage, burns, GI, polyuria",
+    "Relative: capillary leak, effusion, vasodilatation"
+   ]
+  },
+  {
+   "h": "Clinical assessment",
+   "items": [
+    "Turgor, oliguria, ↑HR, ↓BP: late signs",
+    "Absence does not exclude hypovolaemia",
+    "Clinicians right in only ~50%",
+    "Leg raise or ↓BP with sedatives: clues"
+   ]
+  },
+  {
+   "h": "Blood volume",
+   "items": [
+    "Measurement is the gold standard",
+    "Indicator dilution: ⁵¹Cr-labelled RBCs",
+    "CO-labelled RBCs more promising",
+    "Not practical; lower in obesity"
+   ]
+  },
+  {
+   "h": "CVP & PAWP",
+   "items": [
+    "Normal CVP does not exclude hypovolaemia",
+    "Unreliable: RV, valve, pulmonary disease",
+    "Trends matter, not single values",
+    "PAWP falsely ↑ by ↑ITP; needs CO too"
+   ]
+  },
+  {
+   "h": "Cardiac output",
+   "items": [
+    "PAC: complications, misinterpretation",
+    "Bioimpedance: electrode, leak errors",
+    "CO₂ rebreathing: 3 min lag, ventilated",
+    "Pulse contour: lithium/thermodilution cal."
+   ]
+  },
+  {
+   "h": "Doppler & perfusion",
+   "items": [
+    "ODM: quick, nurse-placed, few CIs",
+    "ODM CI: coarctation, IABP, oesophageal",
+    "Lactate: liver dysfunction confounds",
+    "Gastric tonometry, sublingual PCO₂"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Fluid challenge",
+   "items": [
+    "Titrate to need, not fixed end-points",
+    "200 ml colloid rapidly",
+    "Watch SV and CVP/PAWP response",
+    "Monitor SV not CO (HR may fall)"
+   ]
+  },
+  {
+   "h": "Interpreting",
+   "items": [
+    "Underfilled: SV ↑, CVP rise < 3 mmHg",
+    "CVP/PAWP ↑ 3 mmHg: probably adequate",
+    "Neither ↑: filled veins only → repeat",
+    "Repeat while SV ↑ or CVP static"
+   ]
+  },
+  {
+   "h": "ODM algorithm",
+   "items": [
+    "Challenge if SV ↑ > 10%: responsive",
+    "Repeat until no further SV rise",
+    "Restart if SV falls > 10%",
+    "Length of stay ↓ 30–40%"
+   ]
+  },
+  {
+   "h": "Crystalloids",
+   "items": [
+    "Only ~25% stays intravascular",
+    "Hartmann's first-line: physiological",
+    "0.9% saline → hyperchloraemic acidosis",
+    "Cheap, non-allergenic; tissue oedema"
+   ]
+  },
+  {
+   "h": "Colloids",
+   "items": [
+    "Faster, longer expansion; smaller volumes",
+    "Risks: cost, coagulopathy, allergy",
+    "Gelatin: cheap first choice",
+    "Colloid intra-op: less PONV, pain"
+   ]
+  },
+  {
+   "h": "HES, albumin, dextran",
+   "items": [
+    "High MW HES ↓ VIII, vWF, platelets",
+    "HES better retained in capillary leak",
+    "Albumin: may do more harm than good",
+    "Dextran ↓ viscosity but causes bleeding"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Hypovolaemia can lead to MODS and death",
+  "Clinical diagnosis of hypovolaemia is unreliable",
+  "Both colloid and crystalloid correct hypovolaemia",
+  "Minimally invasive CO monitors aid early correction",
+  "Fluid challenge reliably diagnoses and corrects it"
+ ],
+ "tips": [
+  "Maintenance needs ~1500–2000 ml/day",
+  "FFP is for coagulopathy, never volume replacement",
+  "Restoring volume is more urgent than O₂ capacity",
+  "2004 review: HES now suspended (MHRA 2013/2022 after 6S, CHEST); NICE CG174 favours balanced crystalloids"
+ ]
+}

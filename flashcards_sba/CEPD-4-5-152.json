@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Scaling concepts",
+  "stem": "A 180 cm man weighing 150 kg needs a propofol maintenance infusion, which is to be calculated on corrected body weight. Ideal body weight for men is height (cm) − 100.",
+  "lead": "What is his corrected body weight?",
+  "options": [
+   "80 kg",
+   "94 kg",
+   "108 kg",
+   "122 kg",
+   "150 kg"
+  ],
+  "answer": 2,
+  "explanation": "IBW = 180 − 100 = 80 kg; excess weight = 150 − 80 = 70 kg; corrected weight = 80 + 0.4 × 70 = 108 kg. 122 kg comes from adding 60% of the excess instead of 40%, and 80 kg is IBW alone, which suits propofol induction but not maintenance."
+ },
+ {
+  "topic": "Opioids",
+  "stem": "A morbidly obese woman is given a remifentanil infusion calculated on her total body weight. Shortly after induction she develops severe bradycardia and hypotension.",
+  "lead": "Which dosing weight should have been used for remifentanil?",
+  "options": [
+   "Ideal body weight or lean body mass",
+   "Total body weight",
+   "Total body weight plus 20%",
+   "Corrected weight using 0.8 × excess",
+   "Weight-independent fixed dose"
+  ],
+  "answer": 0,
+  "explanation": "Remifentanil is lipophilic, but its volume of distribution does not change in obesity, so it is dosed on IBW or lean body mass and never TBW. Dosing on TBW risks apnoea, rigidity, bradycardia and hypotension. The IBW + 20% rule applies to hydrophilic drugs such as non-depolarising relaxants."
+ },
+ {
+  "topic": "Neuromuscular drugs",
+  "stem": "A 130 kg patient with a BMI of 45 needs a rapid sequence induction for emergency laparotomy.",
+  "lead": "Which of these drugs should be dosed on total body weight?",
+  "options": [
+   "Rocuronium",
+   "Propofol for induction",
+   "Suxamethonium",
+   "Morphine",
+   "Remifentanil"
+  ],
+  "answer": 2,
+  "explanation": "Suxamethonium is dosed on TBW (with a maximum of 120–140 mg above 140 kg), as is neostigmine. Rocuronium, morphine and propofol induction are dosed on IBW, and remifentanil on IBW or LBM."
+ },
+ {
+  "topic": "Midazolam",
+  "stem": "An obese ICU patient was given a midazolam loading dose based on total body weight. The team plans a maintenance infusion and is warned not to base it on total body weight.",
+  "lead": "Which pharmacokinetic feature best explains basing the infusion on ideal body weight?",
+  "options": [
+   "Volume of distribution is unchanged in obesity",
+   "Elimination half-life is shortened in obesity",
+   "Protein binding is markedly reduced",
+   "Midazolam is very hydrophilic",
+   "Clearance is unchanged despite increased volume of distribution"
+  ],
+  "answer": 4,
+  "explanation": "In obesity, midazolam's volume of distribution and half-life increase but clearance does not. The initial dose is therefore given by TBW to fill the larger volume, but the infusion rate, which depends on clearance, is given by IBW. A large dose leads to prolonged sedation."
+ }
+]

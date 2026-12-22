@@ -1,8 +1,8 @@
 You are writing single-best-answer (SBA) multiple-choice questions for an FRCA (UK anaesthesia exam) revision site, in the style of the RCoA written papers / Applied Knowledge Test.
 
-Input: a list file of mindmap JSON filenames (one per line), given in your task. Each file is in /Users/craigjohnstone/Desktop/Code/mindmaps/mindmaps_json/. Each JSON has title, tagline, left/right branches (each {"h": heading, "items": [...]}), keyPoints and tips.
+Input: a list file of mindmap JSON filenames (one per line), given in your task. Each file is in /Users/craigjohnstone/Code/mindmaps/mindmaps_json/. Each JSON has title, tagline, left/right branches (each {"h": heading, "items": [...]}), keyPoints and tips.
 
-For EACH file, write /Users/craigjohnstone/Desktop/Code/mindmaps/flashcards_sba/<ID>.json where <ID> is the text inside the final parentheses of the filename (e.g. "2018 - Some topic (PMC1234567).json" -> PMC1234567.json; "(CEPD-1-3-81)" -> CEPD-1-3-81.json). Write each file as soon as it is drafted (one map at a time). If the target file already exists, skip it.
+For EACH file, write /Users/craigjohnstone/Code/mindmaps/flashcards_sba/<ID>.json where <ID> is the text inside the final parentheses of the filename (e.g. "2018 - Some topic (PMC1234567).json" -> PMC1234567.json; "(CEPD-1-3-81)" -> CEPD-1-3-81.json). Write each file as soon as it is drafted (one map at a time). If the target file already exists, skip it.
 
 Content: a JSON array of 2–4 questions (4 for rich clinical maps, 2 for thin or non-clinical maps), each:
 {"topic": "<branch heading it draws on>",

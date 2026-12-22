@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Blood pressure is controlled by several interacting systems. Tell me about them, and what goes wrong in essential hypertension.'",
+    "questions": [
+      "How is blood pressure controlled neurally and by the renin–angiotensin system?",
+      "What humoral and endothelial factors are involved?",
+      "How do the haemodynamics of hypertension differ between young and old patients?",
+      "What mechanisms underlie essential hypertension?"
+    ],
+    "answer": [
+      {"h": "1. Neural and RAAS", "points": [
+        "The **nucleus tractus solitarius** integrates baroreceptor input; baroreceptor firing reduces sympathetic and increases vagal outflow.",
+        "**Renin** from the juxtaglomerular apparatus is increased by β and decreased by α stimulation.",
+        "**Angiotensin II via AT1 receptors** causes vasoconstriction and aldosterone release.",
+        "The final common pathway is a **rise in cytosolic Ca²⁺ in vascular smooth muscle**."
+      ]},
+      {"h": "2. Humoral and endothelial", "points": [
+        "**ANP** causes natriuresis and reduces renin and aldosterone.",
+        "**Bradykinin** vasodilates; ACE inhibitors reduce its breakdown.",
+        "In hypertension there is **reduced NO, prostacyclin and EDHF**.",
+        "**Endothelin-1** is the most powerful vasoconstrictor."
+      ]},
+      {"h": "3. Haemodynamics", "points": [
+        "**BP = CO × SVR**.",
+        "In the young, hypertension is mainly due to **raised cardiac output**; in the elderly, to **raised SVR and arterial stiffness**.",
+        "With ageing the **reflected pressure wave returns in late systole**, widening pulse pressure.",
+        "Isolated systolic hypertension rises from 20% of hypertensives under 40 to 95% over 80; in the elderly **systolic pressure and wide pulse pressure predict risk**."
+      ]},
+      {"h": "4. Mechanisms", "points": [
+        "**Increased noradrenaline release and sensitivity**, with resetting of the baroreflex.",
+        "**Low-renin** hypertension is seen in the elderly and black patients; **high-renin** hypertension carries more MI and cardiovascular events.",
+        "**Reset pressure natriuresis** produces salt sensitivity.",
+        "Raised SVR, vascular stiffness and responsiveness are central."
+      ]}
+    ],
+    "followup": "How does moxonidine lower blood pressure?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old man with type 2 diabetes is found at a preoperative assessment clinic to have a BP of 168/102 mmHg, confirmed on repeat readings over several weeks. ECG shows left ventricular hypertrophy. His GP asks for advice on treatment.",
+    "questions": [
+      "How would you stage his hypertension and what are the treatment thresholds?",
+      "What target organ damage should you look for?",
+      "Which drug would you choose first for him and why?",
+      "Outline the other drug classes and their main problems."
+    ],
+    "answer": [
+      {"h": "1. Staging and thresholds", "points": [
+        "By **JNC VI**, 160–179/100–109 mmHg is **stage 2** (stage 1 140–159/90–99; stage 3 > 180/> 110).",
+        "In general practice the **treatment threshold is 140/90**; the HOT target was 140/85.",
+        "BNF: **> 220/120 treat immediately**; 200–219/110–119 confirm over 1–2 weeks; **160–199/100–109 confirm over 3–4 weeks**, as was done here.",
+        "Only **25% of hypertensives are well controlled**, and there is no threshold below which raised BP is harmless."
+      ]},
+      {"h": "2. Target organ damage", "points": [
+        "**Concentric LVH** reduces diastolic function and is an **independent risk factor for sudden death**.",
+        "**Coronary artery disease** and ischaemia; diastolic progressing to systolic heart failure.",
+        "**Stroke**.",
+        "**Renal**: microalbuminuria is the first sign. Morbidity and mortality result from target organ involvement."
+      ]},
+      {"h": "3. First choice for him", "points": [
+        "**ACE inhibitors are first choice in diabetes** and heart failure; check for bilateral renal artery stenosis, a contraindication.",
+        "**HOPE**: ramipril reduced events even without hypertension.",
+        "**LIFE**: losartan was better than atenolol, reducing stroke and LVH, relevant to his ECG.",
+        "Newer agents are **not more effective overall** than diuretics and β-blockers; two or more agents are often needed for greater efficacy and fewer side-effects, with lifestyle measures (less Na⁺, weight and alcohol; more exercise)."
+      ]},
+      {"h": "4. Other classes", "points": [
+        "**Low-dose thiazides** reduce stroke, CHD and mortality; adding K⁺-sparing agents reduces hypokalaemia, hypomagnesaemia and sudden death.",
+        "**β-blockers** suit angina, previous MI or high sympathetic tone, but cause fatigue, depression and sexual dysfunction.",
+        "**Calcium channel blockers**: short-acting dihydropyridines cause reflex tachycardia; they suit the elderly, Raynaud's, PVD and asthma; verapamil and diltiazem are contraindicated in heart failure.",
+        "**α₁-blockers** (doxazosin) cause postural hypotension; hydralazine causes a lupus syndrome and minoxidil hirsutism."
+      ]}
+    ],
+    "followup": "When would you add aspirin and a statin for a hypertensive patient?"
+  }
+]

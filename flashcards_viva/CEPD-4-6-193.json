@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "An 86-year-old woman (50 kg) is admitted with a fractured neck of femur after a fall. She has mild cognitive impairment and hypertension. She was found on the floor after several hours. SpO₂ is 93% on air.",
+    "questions": [
+      "How would you optimise and time her surgery?",
+      "Spinal or general anaesthesia: what is the evidence?",
+      "Her BP falls from 150/80 to 95/55 mmHg after the spinal. How will you manage this?",
+      "What are your postoperative priorities?"
+    ],
+    "answer": [
+      {"h": "1. Optimisation and timing", "points": [
+        "Mean age is 80; **multidisciplinary care** is needed.",
+        "Surgery **within 24 h**; delay beyond 48 h increases morbidity.",
+        "Expect **500–1000 ml occult blood loss** at the fracture; the elderly tolerate deficit or excess poorly, so resuscitate early with a **catheter and accurate fluid chart**.",
+        "A **triple or lateral femoral cutaneous nerve block** reduces morphine use."
+      ]},
+      {"h": "2. Choice of technique", "points": [
+        "**Regional reduces 30-day mortality and DVT**, but the benefit is **lost by 3–6 months**.",
+        "There is **no respiratory benefit** of RA over GA, and sedation negates its cognitive benefit.",
+        "Confusion and deafness can limit regional; a **larger spinal needle is acceptable** because PDPH is less common."
+      ]},
+      {"h": "3. Spinal hypotension", "points": [
+        "BP falls by more than 25% in **25–50% of elderly patients** — hers has fallen by more than a third.",
+        "Preload cautiously: **maximum 8 ml/kg during onset** (here 400 ml).",
+        "Give a pressor if BP falls > 25% or SBP < 90 mmHg; **ephedrine is weak in the elderly** because β-responses are reduced, while α-agonist responses are preserved, so use **metaraminol or phenylephrine**."
+      ]},
+      {"h": "4. Postoperative", "points": [
+        "**Oxygen for ≥ 12 h**, plus 3 nights if SpO₂ is low.",
+        "Prevent hypothermia from theatre entry with forced air, and **ensure normal core temperature before leaving recovery**.",
+        "Watch for apnoeas after opioids and benzodiazepines, as hypoxic and CO₂ drives are reduced."
+      ]}
+    ],
+    "followup": "Why does the elderly patient respond poorly to ephedrine and atropine?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man is having a TURP under spinal anaesthesia. After 70 minutes of resection he becomes confused and restless, and his BP rises. The irrigation bag is hung high.",
+    "questions": [
+      "What is happening and why was a spinal useful here?",
+      "How does the severity relate to volume absorbed, and how can it be prevented?",
+      "What pharmacokinetic and pharmacodynamic changes of ageing affect your drug choice?",
+      "How do neuromuscular blockers behave in the elderly?"
+    ],
+    "answer": [
+      {"h": "1. TUR syndrome", "points": [
+        "Confusion during TURP suggests **TUR syndrome** from irrigant absorption; blood loss is also **hidden by irrigant**.",
+        "**A spinal lets you watch mental state**, so you detect TUR syndrome early.",
+        "Watch for hypotension when the **legs are lowered from lithotomy**."
+      ]},
+      {"h": "2. Volume and prevention", "points": [
+        "Absorption of **1–2 l gives mild features; > 2 l cardiovascular; > 3 l CNS** features.",
+        "Prevent by **limiting bag height and resection time**, and warming the irrigant."
+      ]},
+      {"h": "3. Ageing pharmacology", "points": [
+        "**Elimination half-lives are prolonged** for opioids, IV agents and benzodiazepines: larger Vd (more fat) and reduced organ elimination; benzo premed gives prolonged sedation.",
+        "Reduce induction doses (small blood volume, less binding) and **inject slowly** because of the slow arm–brain time.",
+        "**MAC falls by 20–40%**; insoluble agents are excreted by the lungs predictably.",
+        "Reduced baroreflex causes induction hypotension; **etomidate spares contractility**."
+      ]},
+      {"h": "4. NMBs", "points": [
+        "**Extrajunctional receptors offset reduced muscle mass**, so dose requirements are similar.",
+        "**Slower onset** because of reduced cardiac output.",
+        "**Longer duration** because of reduced metabolism; reversal is similar to younger adults."
+      ]}
+    ],
+    "followup": "Which regional techniques can be used for cataract surgery, and why might GA be needed?"
+  }
+]

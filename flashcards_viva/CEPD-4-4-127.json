@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old woman is on the ward 1 day after a hemicolectomy. HR is 105, BP 110/70 mmHg, urine output 20 ml/h for 4 hours. CVP is 6 mmHg. The surgical team asks whether she is 'dry'.",
+    "questions": [
+      "How reliable is clinical assessment of hypovolaemia?",
+      "What does the CVP tell you?",
+      "How would you perform and interpret a fluid challenge?",
+      "Which fluid would you choose and why?"
+    ],
+    "answer": [
+      {"h": "1. Clinical assessment", "points": [
+        "Poor turgor, oliguria, tachycardia and hypotension are **late signs**, and **their absence does not exclude hypovolaemia**.",
+        "Clinicians are right in only **about 50%** of cases.",
+        "Useful clues: the response to a **passive leg raise**, or hypotension with sedatives."
+      ]},
+      {"h": "2. CVP", "points": [
+        "A **normal CVP does not exclude hypovolaemia**.",
+        "It is unreliable with **RV, valvular or pulmonary disease**.",
+        "**Trends matter, not single values.**"
+      ]},
+      {"h": "3. Fluid challenge", "points": [
+        "Titrate fluid to need rather than to fixed end-points: give **200 ml colloid rapidly** and watch the stroke volume and CVP response.",
+        "**Underfilled**: SV rises and CVP rises by less than 3 mmHg — repeat.",
+        "A **CVP rise of 3 mmHg** suggests filling is probably adequate; if neither rises, only the veins have filled, so repeat.",
+        "**Monitor SV rather than CO**, because HR may fall as filling improves."
+      ]},
+      {"h": "4. Choice of fluid", "points": [
+        "**Both crystalloid and colloid correct hypovolaemia.**",
+        "Crystalloid: only **about 25% stays intravascular**; **Hartmann's is first-line** as it is physiological, whereas 0.9% saline causes **hyperchloraemic acidosis**.",
+        "Colloid expands faster and longer in smaller volumes, but costs more and risks coagulopathy and allergy; **gelatin is the cheap first choice**.",
+        "**FFP is for coagulopathy, never for volume replacement.**"
+      ]}
+    ],
+    "followup": "What problems are associated with high molecular weight hydroxyethyl starch?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to discuss the methods available for monitoring the circulation to guide fluid therapy, starting with the oesophageal Doppler.",
+    "questions": [
+      "What is the gold standard for measuring blood volume, and why is it not used?",
+      "Describe an oesophageal Doppler-guided fluid algorithm and its benefit.",
+      "What are the limitations of other cardiac output monitors?",
+      "Which markers of tissue perfusion can be used?"
+    ],
+    "answer": [
+      {"h": "1. Blood volume measurement", "points": [
+        "**Measuring blood volume is the gold standard**, by indicator dilution with ⁵¹Cr-labelled red cells; CO-labelled red cells are more promising.",
+        "It is **not practical** at the bedside, and volume is lower in obesity."
+      ]},
+      {"h": "2. Doppler algorithm", "points": [
+        "Give a fluid challenge: if **SV rises > 10% the patient is responsive**.",
+        "**Repeat until there is no further rise** in SV; restart if SV falls > 10%.",
+        "This approach has reduced **length of stay by 30–40%**.",
+        "The probe is quick and nurse-placed with few contraindications: **coarctation, IABP and oesophageal disease**."
+      ]},
+      {"h": "3. Other CO monitors", "points": [
+        "**PAC**: complications and misinterpretation; PAWP is falsely raised by high intrathoracic pressure and needs CO measured too.",
+        "**Bioimpedance**: electrode and leak errors.",
+        "**CO₂ rebreathing**: a 3 min lag and requires ventilation.",
+        "**Pulse contour**: needs lithium or thermodilution calibration."
+      ]},
+      {"h": "4. Perfusion markers", "points": [
+        "**Lactate**, although liver dysfunction confounds it.",
+        "**Gastric tonometry** and **sublingual PCO₂**."
+      ]}
+    ],
+    "followup": "Why is restoring circulating volume more urgent than restoring oxygen-carrying capacity?"
+  }
+]

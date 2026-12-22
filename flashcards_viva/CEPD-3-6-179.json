@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "At the end of a long night shift, a tired trainee anaesthetist under pressure to start a delayed emergency list draws up and gives the wrong drug from a similar-looking ampoule. The patient comes to no lasting harm. The trainee is distressed and unsure whether to report it.",
+    "questions": [
+      "How would you classify this error?",
+      "Use a model of accident causation to explain how it happened.",
+      "What individual and organisational factors contributed?",
+      "Should it be reported, and what stops people reporting?"
+    ],
+    "answer": [
+      {"h": "1. Classification (Reason)", "points": [
+        "Error is an **unintended act of omission or commission**, or an act that fails to achieve its intended outcome.",
+        "This is a **skill-based error (a slip)**, the commonest type, arising from fast 'auto-pilot' **schemata**.",
+        "**Rule-based errors** apply a wrong or inadequate rule; **knowledge-based errors** follow loss of situation awareness; together these are 'mistakes'.",
+        "**Human error contributes to 70%** of anaesthetic adverse events; equipment failure only 4%."
+      ]},
+      {"h": "2. Swiss cheese model", "points": [
+        "There are **layers of defence**: assessment, checks, alarms.",
+        "**No defence is absolute**; each has holes.",
+        "Harm occurs when the **holes line up**.",
+        "Adverse outcomes need **active failures (the drug error) plus latent errors** hidden in the system."
+      ]},
+      {"h": "3. Contributing factors", "points": [
+        "**Fatigue** features in high-profile errors; **stress** arises from lack of control and unpredictability.",
+        "Conscious thought is **slow and fails under stress**.",
+        "**Production pressure** to avoid list delays encourages short cuts and violations (it contributed to Chernobyl).",
+        "**Fix latent system flaws**: removing individuals rarely helps."
+      ]},
+      {"h": "4. Reporting", "points": [
+        "Yes: **value the near miss**, report and learn from it.",
+        "Reporting needs a **fair, confidential, blame-free system**, as aviation has used since 1975; under-reporting is estimated at **50–96%**.",
+        "**Fear of litigation encourages concealment**: manslaughter charges rose 8-fold in a decade.",
+        "Error is often seen as **personal failure**, causing guilt and isolation, so the trainee needs support. A statutory duty of candour now applies."
+      ]}
+    ],
+    "followup": "How could simulation training reduce this type of error?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Medical error is said to be one of the leading causes of death in hospital. How big is the problem, and what can the system do about it?'",
+    "questions": [
+      "What is the scale of medical error?",
+      "What is the role of protocols?",
+      "What system responses have been introduced?",
+      "Describe the use of simulation in anaesthesia."
+    ],
+    "answer": [
+      {"h": "1. Scale", "points": [
+        "In the USA, error causes **44 000–100 000 deaths a year** at a cost of $29 billion: the **8th commonest cause of hospital death**.",
+        "Adverse events: **USA 3.6%** (studied using a legal compensation model), **Australia 17%** of episodes, **UK (London) 11%** of patients.",
+        "**One-third of UK events were fatal or disabling**.",
+        "Claims take about **5 years** and cost **£400 million in 1999–2000**."
+      ]},
+      {"h": "2. Protocols", "points": [
+        "**Lack of standardisation increases adverse events**.",
+        "But **excessive rules encourage rule violation**.",
+        "**Breach of a protocol may be judged negligence**.",
+        "Protocols can only cover **predictable events**."
+      ]},
+      {"h": "3. System responses", "points": [
+        "The **National Patient Safety Agency** (abolished 2012; now PSIRF).",
+        "A **blame-free incident database with feedback**.",
+        "**Clinical negligence law reform**.",
+        "The aviation approach: **assume error is inevitable**. For individuals, the **Sick Doctor Scheme** (1.3% of Australian registrars reported drug abuse) and prompt investigation."
+      ]},
+      {"h": "4. Simulation", "points": [
+        "**Part-task and low-fidelity trainers**.",
+        "**Intermediate fidelity**: ACCESS, SimMan.",
+        "**High fidelity**: a physiological manikin.",
+        "**Video debriefing** develops teamwork, leadership and stress management; simulation **may reduce adverse events**."
+      ]}
+    ],
+    "followup": "Why might day-of-surgery admission increase the risk of error?"
+  }
+]

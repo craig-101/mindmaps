@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 22-year-old motorcyclist with an isolated head injury has GCS 7 (M4) and a CT showing contusions and diffuse swelling. He is intubated in a district general hospital and needs transfer to the regional neurosurgical centre.",
+    "questions": [
+      "What is the difference between primary and secondary brain injury?",
+      "What physiological targets will you aim for during transfer and in the ICU?",
+      "What are the key points for a safe transfer?",
+      "Why avoid hyperventilation?"
+    ],
+    "answer": [
+      {"h": "1. Primary vs secondary", "points": [
+        "**Primary injury occurs at the scene; secondary injury is preventable**.",
+        "The **GCS motor score is most predictive**.",
+        "Contusions swell to a **peak up to 72 h**; DAI causes shearing with loss of grey/white differentiation."
+      ]},
+      {"h": "2. The five 'normos'", "points": [
+        "**Normotension**: a single SBP <90 mmHg worsens outcome; fluids then noradrenaline, MAP ≥70 mmHg.",
+        "**Normoxia**: avoid SpO₂ <90%, prioritising brain over lung.",
+        "**Normocapnia**, **normothermia** (avoid >37°C) and **normoglycaemia** (4–8 mmol/L with insulin, no dextrose)."
+      ]},
+      {"h": "3. Transfer", "points": [
+        "Indicated for severe injury, focal signs or need for ventilation/ICP monitoring.",
+        "**Secure airway, ETCO₂ 4–4.5 kPa**, adequate BP with pressors, CT copies.",
+        "**Complete within 4 h** and don't delay for a CVC."
+      ]},
+      {"h": "4. Hyperventilation", "points": [
+        "**CBF is roughly halved early** after injury, so the brain is already at **risk of ischaemia**.",
+        "So avoid hyperventilation, **especially in the first 24 h**; reserve brief hyperventilation for ICP crises."
+      ]}
+    ],
+    "followup": "How does the prognosis of an extradural haematoma compare with a subdural haematoma?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On ICU the same patient has an intraparenchymal ICP monitor. ICP is 28 mmHg and MAP 85 mmHg despite sedation and ventilation.",
+    "questions": [
+      "What is his CPP, and what are the indications for ICP monitoring?",
+      "Compare the CPP-targeted and Lund approaches.",
+      "What medical measures would you use to lower ICP?",
+      "What surgical options exist?"
+    ],
+    "answer": [
+      {"h": "1. CPP and monitoring", "points": [
+        "**CPP = MAP − ICP = 85 − 28 = 57 mmHg**.",
+        "ICP monitoring is indicated in **severe TBI with an abnormal CT** (BTF); treat ICP >20 mmHg.",
+        "Intraparenchymal probes have **lower infection risk**; an EVD (right frontal) can also drain CSF.",
+        "Interpret with care if the probe sits in a contusion."
+      ]},
+      {"h": "2. Protocols", "points": [
+        "**Rosner**: CPP >70 mmHg with noradrenaline or phenylephrine; mortality 29% in 158 patients; most widely used but no RCT.",
+        "**Lund**: argues high CPP causes vasogenic oedema; uses clonidine, metoprolol, thiopental, DHE; mortality 8% vs historic controls.",
+        "Cruz SjvO₂-guided therapy: mortality 9% vs 30% with CPP alone.",
+        "BTF now targets CPP 60–70 mmHg."
+      ]},
+      {"h": "3. Medical ICP control", "points": [
+        "**30° head-up** once the spine is cleared; deep sedation, NMB if muscle activity.",
+        "**PaCO₂ 4–4.5 kPa**, brief hyperventilation only.",
+        "**Mannitol 20% 100 ml** to osmolality 300–310; prevent seizures (EEG if paralysed).",
+        "**Thiopental to EEG burst suppression**; cooling lowers ICP but outcome benefit unclear, and <35°C may impair brain tissue O₂."
+      ]},
+      {"h": "4. Surgical", "points": [
+        "**CSF drainage** if hydrocephalus; lumbar drain only on neurosurgical advice.",
+        "**Bifrontal decompressive craniectomy**."
+      ]}
+    ],
+    "followup": "When is nimodipine indicated in traumatic subarachnoid haemorrhage?"
+  }
+]

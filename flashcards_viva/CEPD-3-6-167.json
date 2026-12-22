@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 3-year-old boy (14 kg) with Treacher Collins syndrome is listed for dental extractions. His records show a previous difficult intubation. He has a small mandible and limited mouth opening.",
+    "questions": [
+      "Why are children more challenging to manage when the airway is difficult?",
+      "How will you assess and prepare him?",
+      "Describe your induction technique.",
+      "What will you do if problems arise during induction?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy and physiology", "points": [
+        "Infants have a **large tongue and a high larynx at C2–3** (adult C4–5), with a floppy, Ω-shaped epiglottis; the **cricoid ring is the narrowest point**.",
+        "Oxygen consumption is high (**neonate ~7 ml/kg/min vs adult ~3.5**), so obstruction causes **rapid hypoxia**.",
+        "A **small reduction in diameter causes a large rise in resistance**.",
+        "Treacher Collins involves **mandibular and malar hypoplasia**."
+      ]},
+      {"h": "2. Assessment and preparation", "points": [
+        "Mallampati is often impossible; look **AP and lateral** for dysmorphism, ears and jaw, and check teeth and mouth opening.",
+        "Old records may **understate progressive disease**.",
+        "Atropine **20 µg/kg** oral or IM (here 280 µg); use sedatives with care.",
+        "Full airway range including LMA and McCoy, a **second anaesthetist**, and cricothyrotomy kit ready."
+      ]},
+      {"h": "3. Induction", "points": [
+        "**Keep spontaneous ventilation**: gas induction with sevoflurane or halothane in **100% oxygen**.",
+        "If obstruction occurs, position **lateral or semi-prone** and insert a nasal airway (better tolerated than oral).",
+        "**No muscle relaxant until the airway is secure.**"
+      ]},
+      {"h": "4. If problems", "points": [
+        "Apnoea: apply **CPAP rather than assisting ventilation**.",
+        "If he cannot be got deep enough, **insert an LMA** as a rescue device.",
+        "If all fails: **wake him up or proceed to a surgical airway**.",
+        "Intubation aids: bougies, stylets, McCoy, often fibreoptic."
+      ]}
+    ],
+    "followup": "How do the airway problems of Pierre Robin sequence and mucopolysaccharidoses differ as the child grows?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "In the same child, an LMA is in place and he is breathing spontaneously under sevoflurane. You plan fibreoptic intubation. Later, discuss what you would do if you lost the airway completely.",
+    "questions": [
+      "Which fibreoptic scope and tube sizes are compatible?",
+      "How do you intubate through an LMA?",
+      "How would you oxygenate via a needle cricothyrotomy?",
+      "What options exist for the neonate with a predicted impossible airway?"
+    ],
+    "answer": [
+      {"h": "1. Scopes", "points": [
+        "A scope with a suction channel is **3.5–4 mm and needs an ETT ≥ 4.0–4.5**.",
+        "An **ultrathin 2.2 mm** scope fits a 2.5 ETT but has no suction.",
+        "Nasal route gives a good angle but bleeds; it helps with TMJ problems. **Oral via an LMA is now most common.**"
+      ]},
+      {"h": "2. Intubation via LMA", "points": [
+        "Topical **lidocaine via the suction channel**.",
+        "Railroading an ETT directly: **size is critical** and removing the LMA is hard.",
+        "Alternative: pass a **J-wire, then a Cook exchange catheter**, railroad the tube and **confirm CO₂**; the exchange catheter makes ETT size less critical.",
+        "Or use an ultrathin scope with a size 11 Cook catheter."
+      ]},
+      {"h": "3. Needle cricothyrotomy", "points": [
+        "A **self-inflating bag cannot drive gas** through a cannula.",
+        "Set **O₂ flow (l/min) = age in years** via a Y-piece — here 3 l/min; occlude for 1 s, and increase by 1 l/min if no chest rise.",
+        "With **complete upper airway obstruction use only 1–2 l/min**, because **expiration must occur via the upper airway**."
+      ]},
+      {"h": "4. Neonates", "points": [
+        "Awake intubation with atropine and an oxyscope raises BP and **risks IVH**.",
+        "Alternatives: GA with an ultrathin scope (lower volatile doses), or a **Storz ventilating bronchoscope** with bougie.",
+        "**EXIT procedure**: placental gas exchange maintained for up to 60 min while the airway is secured."
+      ]}
+    ],
+    "followup": "Why is a straight blade preferred in infants?"
+  }
+]

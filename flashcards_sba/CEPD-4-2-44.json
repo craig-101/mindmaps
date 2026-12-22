@@ -1,0 +1,20 @@
+[
+{"topic": "Outcome trials",
+ "stem": "A 68-year-old man with chronic obstructive pulmonary disease is listed for open abdominal aortic aneurysm repair. The surgeon asks whether a thoracic epidural will reduce his risk of dying after the operation, citing the large multicentre MASTER trial.",
+ "lead": "Which reply best reflects the trial evidence?",
+ "options": ["It reduces mortality by about 30%", "It reduces mortality only in low-risk patients", "It increases mortality through hypotension", "It does not reduce mortality but reduces respiratory failure", "It reduces cardiac deaths but not respiratory complications"],
+ "answer": 3,
+ "explanation": "MASTER found no difference in mortality but fewer pulmonary and thromboembolic complications with epidural analgesia. The 30% mortality reduction came from a meta-analysis of 141 smaller trials, and benefit favours high-risk patients undergoing major surgery."},
+{"topic": "Epidural failure",
+ "stem": "On the first evening after a laparotomy a patient's thoracic epidural gives a patchy, one-sided block. She has needed four top-ups since returning to the ward and each has caused a fall in blood pressure, yet she still has pain on coughing.",
+ "lead": "What is the most appropriate management?",
+ "options": ["Resite the epidural catheter early", "Continue regular top-ups with larger volumes", "Add IV morphine PCA alongside further top-ups", "Withdraw all analgesia until the block recedes", "Tolerate the pain until the next day's review"],
+ "answer": 0,
+ "explanation": "Poorly working epidurals should be resited early: blocks that need many top-ups cause more hypotension without achieving dynamic analgesia. Persisting with top-ups repeats the hypotension, and combining routes or withholding analgesia loses the benefit of complete dynamic pain relief."},
+{"topic": "Gut & nutrition",
+ "stem": "A 60-year-old woman has an epidural with local anaesthetic and opioid after a colectomy. She passes flatus on the second day and tolerates enteral feeding early, earlier than patients managed with opioid PCA.",
+ "lead": "Which mechanism best explains the earlier return of gut function?",
+ "options": ["Increased parasympathetic blockade of the colon", "Systemic absorption of local anaesthetic causing prokinetic effects", "Block of inhibitory sympathetic reflexes with opioid sparing", "Reduced fibrinolysis improving bowel perfusion", "Activation of the stress response increasing motility"],
+ "answer": 2,
+ "explanation": "Epidural local anaesthetic blocks the sympathetic reflexes that cause ileus and reduces systemic opioid requirement, allowing early enteral feeding. Epidurals obtund rather than activate the stress response, and they increase fibrinolysis rather than reducing it."}
+]

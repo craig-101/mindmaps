@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Let's talk about the coronary circulation. The heart has a high oxygen demand and a very particular blood supply.'",
+    "questions": [
+      "Give me some key figures for coronary blood flow and oxygen extraction.",
+      "What determines coronary perfusion pressure, and when does the left ventricle receive its flow?",
+      "How is coronary blood flow regulated?",
+      "What is the role of the endothelium?"
+    ],
+    "answer": [
+      {"h": "1. Key figures", "points": [
+        "Resting flow is about **250 ml/min (0.8 ml/min/g)**, about **5% of cardiac output**.",
+        "**O₂ extraction is 70–80%**, compared with 25% for the body as a whole.",
+        "Because extraction is already near maximal, extra demand must be met by **increasing flow**, which can rise 5-fold in exercise.",
+        "Venous drainage is via the coronary sinus; **Thebesian veins** drain directly into the chambers and act as a shunt."
+      ]},
+      {"h": "2. Perfusion pressure and timing", "points": [
+        "**CPP = aortic diastolic pressure − LVEDP**.",
+        "**LV flow occurs mainly in diastole**, because contraction compresses intramural vessels; the **subendocardium is most compressed** in systole.",
+        "Systolic time is roughly fixed at ~0.2 s and diastole takes the rest, so **a rise in heart rate shortens diastole more than systole**.",
+        "The LCA (LAD and circumflex) supplies the anterolateral LV; the RCA supplies the RV, posterior LV and posterior third of the septum."
+      ]},
+      {"h": "3. Regulation", "points": [
+        "**Local O₂ demand** sets tone: hypoxia releases adenosine and opens K-ATP channels.",
+        "**Autoregulation** over a MAP of 60–140 mmHg, with a fast myogenic and slower metabolic component.",
+        "**Neural**: epicardial α-receptors constrict and intramural β₂ receptors dilate; sympathetic stimulation causes a net increase in flow through increased metabolism.",
+        "**Humoral**: angiotensin II and endothelin constrict; ANP, VIP and CGRP dilate via the endothelium."
+      ]},
+      {"h": "4. Endothelium", "points": [
+        "The endothelium is the **final common pathway** for coronary tone.",
+        "Dilators: **NO (EDRF), prostacyclin, bradykinin**.",
+        "Constrictors: **endothelin, thromboxane A₂**.",
+        "**ACh dilates only if the endothelium is intact**, which shows its central role."
+      ]}
+    ],
+    "followup": "Why does sympathetic stimulation behave differently in diseased coronary arteries?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man with known coronary artery disease is in recovery after a hernia repair. He is in pain, his BP is 180/95 mmHg, HR 120 beats/min, and his estimated LVEDP is 15 mmHg. The ECG shows new ST depression.",
+    "questions": [
+      "Calculate his endocardial viability ratio and interpret it.",
+      "Why is his myocardium especially vulnerable?",
+      "How do anti-anginal drugs improve the supply–demand balance?",
+      "What is the effect of anaesthetic agents and regional techniques on coronary flow?"
+    ],
+    "answer": [
+      {"h": "1. EVR", "points": [
+        "**CPP = 95 − 15 = 80 mmHg**. At HR 120 the cycle lasts 0.5 s; with systole fixed at ~0.2 s, diastole is 0.3 s.",
+        "**DPTI (supply) = CPP × diastolic time = 80 × 0.3 = 24**; **TTI (demand) = systolic pressure × systolic time = 180 × 0.2 = 36**.",
+        "**EVR = DPTI/TTI = 24/36 = 0.67**.",
+        "EVR is normally ≥ 1; **below 0.7 predicts subendocardial ischaemia**, consistent with his ST depression."
+      ]},
+      {"h": "2. Vulnerability in CAD", "points": [
+        "A stenosis becomes critical at about **50% diameter**; resting flow falls at 80%.",
+        "The **distal bed is maximally dilated**, so flow becomes **pressure-dependent**.",
+        "**Coronary steal** can divert flow into a parallel dilated bed.",
+        "Sympathetic stimulation **constricts diseased coronaries**; the key aims are to **maintain CPP and avoid tachycardia**."
+      ]},
+      {"h": "3. Drugs", "points": [
+        "**β-blockers** slow the heart, prolonging diastolic perfusion, and blunt stress-induced rises in contractility.",
+        "**Nitrates** release NO, reducing preload and LVEDP (raising CPP), though reflex tachycardia offsets this.",
+        "**Nifedipine** gives more dilation and less AV block; **nicorandil** is a K⁺ channel opener; **ACE inhibitors** dilate without reflex tachycardia.",
+        "Pressors restore CPP but **increase O₂ demand**; POISE (2008) showed starting β-blockers routinely perioperatively increased stroke and death, so continue them but don't start them."
+      ]},
+      {"h": "4. Anaesthesia", "points": [
+        "**Volatiles open K-ATP channels**, producing preconditioning.",
+        "**Isoflurane** carries a theoretical risk of steal that has not been seen clinically.",
+        "**Sevoflurane** causes no tachycardia or steal.",
+        "**Neuraxial block** blunts the stress response but may reduce CPP."
+      ]}
+    ],
+    "followup": "How does left ventricular hypertrophy or heart failure affect the coronary supply–demand balance?"
+  }
+]

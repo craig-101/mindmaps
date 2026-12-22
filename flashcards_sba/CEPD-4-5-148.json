@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Caudal single shot",
+  "stem": "A 4 kg, 2-month-old infant is having an inguinal hernia repair under general anaesthesia. A single-shot caudal block with bupivacaine is planned, aiming for a block height of T10.",
+  "lead": "What volume should be injected?",
+  "options": [
+   "1.5 ml",
+   "2 ml",
+   "3 ml",
+   "4 ml",
+   "6 ml"
+  ],
+  "answer": 2,
+  "explanation": "Caudal volume of 0.75 ml/kg reaches T10, so 0.75 × 4 = 3 ml. 0.5 ml/kg (2 ml) gives a sacral/lumbar block and 1 ml/kg (4 ml) reaches T8; no additives should be used under 6 months because of apnoea."
+ },
+ {
+  "topic": "Penile & infraorbital",
+  "stem": "A 10-month-old boy is having a circumcision under general anaesthesia. A dorsal penile nerve block is planned for postoperative analgesia.",
+  "lead": "Which local anaesthetic solution is most appropriate?",
+  "options": [
+   "Lidocaine 1% with adrenaline 1:200 000",
+   "Bupivacaine 0.5% with adrenaline 1:200 000",
+   "Prilocaine 3% with felypressin",
+   "Plain bupivacaine 0.5%",
+   "Lidocaine 2% with adrenaline 1:80 000"
+  ],
+  "answer": 3,
+  "explanation": "Penile blocks use plain bupivacaine 0.5% (0.1 ml/kg each side) and must never contain a vasoconstrictor. The block lasts 6–18 hours."
+ },
+ {
+  "topic": "Toxicity risk",
+  "stem": "A 3-week-old neonate has a caudal epidural catheter with a bupivacaine infusion after major abdominal surgery. After 30 hours of infusion the baby has a sudden ventricular arrhythmia with no prior drowsiness or other warning signs.",
+  "lead": "Which factor best explains the neonate's increased susceptibility to this complication?",
+  "options": [
+   "Greater lipid solubility of bupivacaine at birth",
+   "Higher plasma protein binding in neonates",
+   "Reduced protein binding and hepatic clearance",
+   "Faster absorption from the larger epidural space",
+   "Increased first-pass uptake in the neonatal lung"
+  ],
+  "answer": 2,
+  "explanation": "Neonates have reduced protein binding and hepatic clearance, so free local anaesthetic rises after about 6 hours of infusion, and toxicity may present first as fits, apnoea or arrhythmia. Infusions should be limited to about 36 hours and the rate cut by a third after 24 hours."
+ },
+ {
+  "topic": "Awake spinal / caudal",
+  "stem": "A former 29-week premature baby, now 6 weeks old, needs bilateral inguinal hernia repair. The parents are concerned about the risk of breathing problems after the anaesthetic.",
+  "lead": "Which anaesthetic technique is most likely to reduce postoperative apnoea?",
+  "options": [
+   "General anaesthesia with tracheal intubation and a caudal",
+   "Awake spinal anaesthesia",
+   "General anaesthesia with a laryngeal mask and morphine",
+   "Inhalational anaesthesia by facemask",
+   "General anaesthesia with a caudal containing clonidine"
+  ],
+  "answer": 1,
+  "explanation": "Awake regional anaesthesia (spinal or caudal) reduces apnoea and bradycardia in ex-premature infants compared with general anaesthesia and intubation. Caudal additives should be avoided under 6 months because of apnoea, and opioids add respiratory risk."
+ }
+]

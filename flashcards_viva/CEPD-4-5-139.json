@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 62-year-old man attends preoperative assessment before an elective inguinal hernia repair. His BP is 186/114 mmHg, unchanged on repeat readings. He takes bendroflumethiazide and ramipril, and his potassium is 3.1 mmol/l with a normal ECG.",
+    "questions": [
+      "What are the anaesthetic risks of hypertension, and what is the evidence?",
+      "Would you proceed with his surgery?",
+      "What would you look for in your assessment?",
+      "How would you manage his medication and potassium?"
+    ],
+    "answer": [
+      {"h": "1. Risks and evidence", "points": [
+        "Problems include **exaggerated hypotension at induction**, an **excessive pressor response** to laryngoscopy, incision and extubation, postoperative hypertension, arrhythmia, ischaemia and stroke.",
+        "A **meta-analysis of 30 studies gave an OR of 1.31**: only a weak association with cardiac risk.",
+        "**Admission BP is not linked to outcome**, but poor control is associated with **silent postoperative ischaemia**.",
+        "ACC/AHA consider uncontrolled hypertension a **minor predictor**."
+      ]},
+      {"h": "2. Proceed?", "points": [
+        "He has **stage 3 hypertension (> 180/110 mmHg)**, which **should be treated before elective surgery**, so postpone.",
+        "Stage 2 (160–179/100–109) with target organ damage would also warrant preoperative treatment; stage 1 is optional.",
+        "If surgery were **urgent**, you would **proceed with vasoactive drugs available**.",
+        "Current AAGBI/BHS 2016 guidance is to proceed if **clinic BP is < 160/100**."
+      ]},
+      {"h": "3. Assessment", "points": [
+        "Is it **primary or secondary** (phaeochromocytoma, Conn's, renal)?",
+        "Is it **severe**? Repeat readings exclude white-coat hypertension.",
+        "**Target organs**: coronary disease, stroke, renal disease, LVH, heart failure.",
+        "Other **risk factors**: age, smoking, diabetes, lipids. Preoperative assessment is a chance to detect target organ damage."
+      ]},
+      {"h": "4. Medication and potassium", "points": [
+        "**Continue most antihypertensives**; β-blockers give stability and reduce ischaemia.",
+        "**ACE inhibitors taken on the morning of surgery** cause hypotension; **ARBs should be stopped the day before** because of refractory hypotension.",
+        "Hypokalaemia is **common with diuretics**; rapid correction may increase arrhythmia risk.",
+        "With **no U-waves or arrhythmia** it may not need replacing; if there are ECG changes, **replace slowly over days**."
+      ]}
+    ],
+    "followup": "What is the role of clonidine as a premedicant in hypertensive patients?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old hypertensive woman is having an urgent laparotomy. After induction her BP falls to 85/50 mmHg (baseline 170/95). At extubation it rises to 230/120 mmHg with a heart rate of 115 beats/min.",
+    "questions": [
+      "Why is she prone to these swings, and how would you manage the hypotension at induction?",
+      "How could the pressor response to laryngoscopy and extubation be attenuated?",
+      "Why is the hypertensive episode dangerous?",
+      "Which drug would you choose for her, and for other scenarios?"
+    ],
+    "answer": [
+      {"h": "1. Induction hypotension", "points": [
+        "Hypertensive patients have **exaggerated hypotension at induction**.",
+        "This **reduces coronary and cerebral perfusion**.",
+        "Give **vasopressors as needed**, aiming to keep **MAP within 20% of baseline**.",
+        "Use an **arterial line** for major procedures, with monitoring continued into the postoperative period until stable."
+      ]},
+      {"h": "2. Attenuating the pressor response", "points": [
+        "**LA spray is ineffective** for the intubation response.",
+        "**Esmolol, labetalol, GTN and fentanyl** blunt it.",
+        "BP surges develop within **5–10 beats**, so **no IV drug acts fast enough** to treat them once started: prevention is key.",
+        "Clonidine premedication reduces sympathoadrenal activity and anaesthetic requirement."
+      ]},
+      {"h": "3. Hypertensive crisis", "points": [
+        "A **rise of > 20% above the preoperative value is dangerous**; hers is far greater.",
+        "It risks **suture-line bleeding, stroke and MI**.",
+        "The **mortality of such events is up to 50%**.",
+        "It is caused by **sympathetic activation increasing SVR**; postoperatively also consider pain and bladder distension."
+      ]},
+      {"h": "4. Drug choice", "points": [
+        "With **tachycardia**, as here: **esmolol or labetalol**.",
+        "Severe acute hypertension: **sodium nitroprusside**; with ischaemia: **GTN infusion**.",
+        "Phaeochromocytoma: **phentolamine, labetalol, doxazosin**.",
+        "Avoid **hydralazine** (tachycardia) and **sublingual nifedipine** (hard to control). Have IV antihypertensives immediately available."
+      ]}
+    ],
+    "followup": "What is known about the perioperative significance of isolated systolic hypertension?"
+  }
+]

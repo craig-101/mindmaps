@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old diabetic man is listed for a below-knee amputation for peripheral vascular disease. He has had severe ischaemic foot pain for 3 months. He asks whether an epidural before surgery will stop him getting 'phantom pain'.",
+    "questions": [
+      "What painful and non-painful phenomena occur after amputation?",
+      "What are his risk factors for phantom limb pain?",
+      "What does the evidence say about pre-emptive epidural analgesia?",
+      "What are the proposed mechanisms of phantom pain?"
+    ],
+    "answer": [
+      {"h": "1. Three phenomena", "points": [
+        "**Phantom sensation**: any non-painful sensation in the absent part; virtually all amputees, sometimes 'telescoping'.",
+        "**Stump pain**: acute nociceptive pain that settles as the wound heals, but **persists in 13–71%**.",
+        "**Phantom pain**: incidence **~50–78%**, usually within the first week; shooting, burning or cramping, felt distally.",
+        "Phantom pain lasting **more than 6 months has poor spontaneous recovery**."
+      ]},
+      {"h": "2. Risk factors", "points": [
+        "**Pre-amputation pain**, although recall bias may contribute.",
+        "**Persistent stump pain**.",
+        "**Lower limb and bilateral amputation**.",
+        "It is less common in children and congenital absence."
+      ]},
+      {"h": "3. Pre-emptive epidural", "points": [
+        "Early small trials suggested epidurals **reduced phantom pain**.",
+        "These were **flawed: small, unblinded and poorly randomised**.",
+        "A **well-designed trial showed no reduction**, so there is no evidence for routine pre-op epidural to prevent it.",
+        "Perineural catheters provide **analgesia only**."
+      ]},
+      {"h": "4. Mechanisms", "points": [
+        "Peripheral: **ectopic firing from neuromas and the DRG** due to increased Na⁺ channels.",
+        "Spinal: **Aβ fibre sprouting into laminae 1–2** and **central sensitisation** via NMDA and substance P.",
+        "Cortical: **remapping**, e.g. the face area invading the hand area."
+      ]}
+    ],
+    "followup": "Why should you warn an amputee that a spinal anaesthetic may provoke phantom pain, even decades later?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Eight months after a right above-knee amputation, a 50-year-old woman is referred to the pain clinic with burning and cramping pain in her absent foot and intermittent stump pain. Her prosthesis is uncomfortable.",
+    "questions": [
+      "How would you assess her stump pain?",
+      "What drug treatments may help?",
+      "What physical and psychological therapies are available?",
+      "Is there a role for surgery or neuromodulation?"
+    ],
+    "answer": [
+      {"h": "1. Stump pain assessment", "points": [
+        "Look for **local pathology**: spurs, skin problems, ischaemia or osteomyelitis; consider neuropathic causes and diabetes.",
+        "**Check the prosthesis fit** and liaise with limb-fitting and rehabilitation services.",
+        "**Without local pathology, treat stump pain like phantom pain.**"
+      ]},
+      {"h": "2. Drugs", "points": [
+        "Paracetamol and NSAIDs are useful **post-op only**.",
+        "Opioids help acute pain and some neuropathic pain.",
+        "**Amitriptyline and gabapentin** for neuropathic pain.",
+        "Others: NMDA antagonists, calcitonin and β-blockers."
+      ]},
+      {"h": "3. Physical and psychological", "points": [
+        "Heat, cold, ultrasound, **TENS**, massage and prosthesis adjustment; acupuncture has case reports only.",
+        "A **mirror box** for phantom spasm.",
+        "Explanation and reassurance, hypnosis, psychotherapy and **CBT**.",
+        "**Multidisciplinary, multimodal care** is essential."
+      ]},
+      {"h": "4. Surgery and SCS", "points": [
+        "**Stump revision only for localised pathology.**",
+        "Most other surgical procedures have been **abandoned**.",
+        "**Spinal cord stimulation helps some**, but there are no RCTs."
+      ]}
+    ],
+    "followup": "How common is phantom breast pain after mastectomy, and how does it typically behave?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a reusable laryngoscope blade, a fibreoptic bronchoscope and a BP cuff and says: 'Tell me how each of these should be decontaminated.'",
+    "questions": [
+      "Define decontamination, disinfection and sterilisation.",
+      "How does the Spaulding classification guide the method?",
+      "Why is cleaning so important and how is it done?",
+      "How would you decontaminate the fibreoptic scope?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Bioburden**: the viable organisms on a device.",
+        "**Decontamination = cleaning plus disinfection or sterilisation**.",
+        "**Disinfection kills all organisms except bacterial spores**; sterilisation destroys all microbial life."
+      ]},
+      {"h": "2. Spaulding (1968)", "points": [
+        "**Critical** items enter sterile tissue or vessels and must be **sterilised**.",
+        "**Semi-critical** items contact mucosa and need **high-level disinfection**: the laryngoscope blade and bronchoscope.",
+        "**Non-critical** items contact intact skin and need **cleaning**: the BP cuff, cleaned daily."
+      ]},
+      {"h": "3. Cleaning", "points": [
+        "**The most important step**, because it reduces bioburden.",
+        "Use **cool water and detergent at ≤45°C**: hotter water coagulates protein, which shields microbes.",
+        "Not in the anaesthetic room: **send to the SSD**, where washer disinfectors give consistent results and protect staff.",
+        "Ultrasonic baths use cavitation to clean crevices, but not all items tolerate them."
+      ]},
+      {"h": "4. Endoscopes", "points": [
+        "Risk organisms include **Pseudomonas, Klebsiella and mycobacteria**.",
+        "Clean, brush and flush the channels after use; **leak test before immersion**.",
+        "**Glutaraldehyde 2% for ≥20 min**, then rinse, dry and store to prevent recontamination.",
+        "Glutaraldehyde is an irritant and has largely been abandoned for toxicity."
+      ]}
+    ],
+    "followup": "Which infections have been linked to anaesthetic equipment?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Surgical instruments come back from the SSD with indicator tape on the packs. Tell me about sterilisation.'",
+    "questions": [
+      "What is the preferred method and what are its parameters?",
+      "What options exist for heat-sensitive items?",
+      "How is the sterilisation process quality-controlled?",
+      "What are the rules for common anaesthetic equipment?"
+    ],
+    "answer": [
+      {"h": "1. Steam", "points": [
+        "**Steam autoclave is preferred** if the device tolerates heat and moisture.",
+        "It aims for a **sterility assurance level of 10⁻⁶**: one in a million survival.",
+        "**121°C for 15 min or 134°C for 3 min**, with dry saturated steam and air removed."
+      ]},
+      {"h": "2. Low temperature", "points": [
+        "**Ethylene oxide** alkylates at 29–65°C over 5–12 h, but is flammable, toxic and needs aeration; rare in the UK.",
+        "**Glutaraldehyde 2% for >10 h** achieves sterilisation.",
+        "**Gas plasma** is dry and non-toxic with a 75-minute cycle."
+      ]},
+      {"h": "3. Quality control", "points": [
+        "Mechanical: cycle thermometers.",
+        "Chemical: indicator tape and Browne-type tubes; **tape only shows the item was processed, not that it is sterile**.",
+        "**Biological spore indicators are most accurate**."
+      ]},
+      {"h": "4. Equipment rules", "points": [
+        "**Airways, ETTs and catheter mounts are single use**.",
+        "**LMA maximum 40 uses; bougie maximum 5**.",
+        "**Circuits changed weekly with a new filter per patient**, because hepatitis C has been transmitted via circuits.",
+        "vCJD risk from airway devices supports single-use equipment where appropriate."
+      ]}
+    ],
+    "followup": "What is pasteurisation and why does it not achieve sterilisation?"
+  }
+]

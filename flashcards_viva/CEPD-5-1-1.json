@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 78-year-old man is listed for elective total hip replacement. He has had two episodes of exertional syncope. He has a slow-rising pulse and a harsh ejection systolic murmur radiating to the carotids. Echo 3 years ago showed a peak aortic jet velocity of 4 m/s and an aortic valve area of 0.7 cm².",
+    "questions": [
+      "What is the likely diagnosis and cause, and what do his symptoms mean for prognosis?",
+      "Interpret his echo. What are the limitations of Doppler gradients?",
+      "How would you proceed before surgery?",
+      "How would you plan his anaesthetic and postoperative care?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis and prognosis", "points": [
+        "**Aortic stenosis**, most likely **degenerative calcific** disease, the commonest cause in the UK over 70 years; it shares coronary disease risk factors.",
+        "Bicuspid valves (~2% of the population) account for 50% of AVRs under 70 years but 25% over 70.",
+        "Symptoms are angina, syncope and dyspnoea, and **correlate poorly with severity**.",
+        "With **angina or syncope survival is 2–3 years**; with heart failure 18 months."
+      ]},
+      {"h": "2. Echo", "points": [
+        "By the modified Bernoulli equation **maximum gradient = 4v² = 4 × 4² = 64 mmHg**.",
+        "An AVA of 0.7 cm² is **severe** (0.6–0.8 cm², mean gradient 40–50 mmHg); critical is < 0.6 cm² or > 50 mmHg.",
+        "The gradient is **flow-dependent**: a failing LV produces a low gradient that underestimates severity, while AR or pregnancy (high flow) overestimate it; the Doppler maximum is not the same as the catheter peak-to-peak gradient.",
+        "AVA falls by about **0.1 cm²/year**, so a scan over 2 years old should be repeated; area is calculated by the continuity equation (AVA = CSA × VTI_LVOT/VTI_AV)."
+      ]},
+      {"h": "3. Before surgery", "points": [
+        "**Repeat the echo**, assessing severity and LV function.",
+        "Because surgery is elective, **discuss aortic valve replacement first** with cardiology and the surgeons; TAVI is now an option.",
+        "Note that half of patients with angina in critical AS have significant coronary disease.",
+        "Patients without an echo should be treated as having **at least moderate AS**."
+      ]},
+      {"h": "4. Anaesthetic plan", "points": [
+        "**Invasive monitoring** if AVA < 1.0 cm² or mean gradient > 30 mmHg: arterial line for early BP changes, CVC for a vasoconstrictor infusion; TOE helps assess filling and contractility; a PA catheter is relatively contraindicated (arrhythmias).",
+        "**Neuraxial block only with extreme caution**, e.g. titrated via a catheter; limb blocks have less sympathetic effect.",
+        "An **uncemented hip prosthesis** is preferred.",
+        "Postoperatively **HDU** (NCEPOD 2001: AVA < 1 cm²), excellent analgesia, maintained BP and filling, and **no NSAIDs** because of the risk of renal dysfunction."
+      ]}
+    ],
+    "followup": "Why does the murmur of aortic stenosis become quieter as the disease progresses?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 75-year-old woman with known severe aortic stenosis (AVA 0.7 cm²) is having an urgent laparotomy under general anaesthesia. After induction her blood pressure falls from 140/80 to 75/45 mmHg and the ECG shows new fast atrial fibrillation.",
+    "questions": [
+      "Why is hypotension so dangerous in this patient?",
+      "How would you treat the hypotension?",
+      "How would you manage the atrial fibrillation, and why does rhythm matter?",
+      "What other physiological targets would you aim for?"
+    ],
+    "answer": [
+      {"h": "1. Pathophysiology", "points": [
+        "Concentric **LVH produces a stiff ventricle** with diastolic dysfunction.",
+        "The hypertrophied muscle has **increased O₂ demand and reduced supply**, so angina occurs even with normal coronary arteries.",
+        "Hypotension causes **ischaemia, which reduces contractility, which worsens hypotension**: a downward spiral.",
+        "AS increases perioperative morbidity and mortality."
+      ]},
+      {"h": "2. Treating hypotension", "points": [
+        "Treat promptly with a **vasoconstrictor**: norepinephrine, phenylephrine or metaraminol.",
+        "An **infusion is better than boluses**, ideally via a CVC.",
+        "Aim for her **normal pre-anaesthetic BP**.",
+        "An **arterial line** shows early BP changes."
+      ]},
+      {"h": "3. Atrial fibrillation", "points": [
+        "The **atrial kick provides 40% of LVEDV** in AS (normally 20%), so losing it causes a large fall in filling and output.",
+        "New AF should be **cardioverted**, especially in an anaesthetised patient.",
+        "**Tachycardia shortens diastole**, reducing coronary perfusion of the hypertrophied ventricle.",
+        "Keep **K⁺ normal** to reduce arrhythmias."
+      ]},
+      {"h": "4. Other targets", "points": [
+        "Maintain **sinus rhythm and adequate filling**.",
+        "**TOE** is useful to guide filling and assess contractility.",
+        "Avoid tachycardia.",
+        "Continue invasive monitoring and HDU care postoperatively, particularly if ejection fraction is reduced."
+      ]}
+    ],
+    "followup": "How would you manage a parturient with severe aortic stenosis needing caesarean section?"
+  }
+]

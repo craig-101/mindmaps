@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "The equation",
+  "stem": "A patient breathing air has an inspired PO₂ (PIO₂) of 20 kPa, a PaCO₂ of 5 kPa and a respiratory quotient of 0.8. Use the short form of the alveolar gas equation.",
+  "lead": "What is the alveolar PO₂?",
+  "options": [
+   "4 kPa",
+   "13.75 kPa",
+   "15 kPa",
+   "16 kPa",
+   "26.25 kPa"
+  ],
+  "answer": 1,
+  "explanation": "PAO₂ = PIO₂ − PaCO₂/R = 20 − 5/0.8 = 20 − 6.25 = 13.75 kPa. 15 kPa ignores R, 16 kPa multiplies by R instead of dividing, and 26.25 kPa adds the CO₂ term instead of subtracting it."
+ },
+ {
+  "topic": "Practical message",
+  "stem": "A patient in recovery is hypoventilating from residual opioid while breathing air, with a PaCO₂ of 9 kPa and falling SpO₂. He is not intubated.",
+  "lead": "Which intervention will most effectively raise his alveolar PO₂?",
+  "options": [
+   "Increase the inspired oxygen fraction",
+   "Encourage him to breathe deeply",
+   "Change his diet to lower his respiratory quotient",
+   "Sit him upright",
+   "Wait for PaCO₂ to fall spontaneously"
+  ],
+  "answer": 0,
+  "explanation": "PAO₂ varies linearly with PIO₂ with a gradient of 1, so increasing FIO₂ raises PAO₂ far more effectively than other measures. Hyperventilation gives only a modest gain, and in a non-intubated patient PACO₂ is hard to control. R can be changed only by diet, which is slow and unpredictable."
+ },
+ {
+  "topic": "Apnoeic oxygenation",
+  "stem": "A thoroughly preoxygenated patient becomes apnoeic during a difficult bronchoscopy. The airway is patent and connected to 100% oxygen, and SpO₂ stays at 100% for many minutes.",
+  "lead": "Which factor ultimately limits the safe duration of apnoea?",
+  "options": [
+   "Falling PAO₂ from nitrogen re-entry",
+   "Loss of FRC from absorption atelectasis",
+   "Exhaustion of the oxygen supply",
+   "Progressive rise in PaCO₂",
+   "Fall in respiratory quotient to zero"
+  ],
+  "answer": 3,
+  "explanation": "During apnoea, oxygen is drawn into the lungs by bulk flow (about 0.24 L/min), because only about 10 ml/min of CO₂ enters the FRC. PaCO₂ rises by 0.3–0.7 kPa per minute, so in a preoxygenated patient the limit is hypercapnia, not hypoxia. This principle is used in brainstem death testing."
+ },
+ {
+  "topic": "Validity",
+  "stem": "Using the alveolar gas equation with an FIO₂ of 0.05 and a normal PaCO₂ gives a negative alveolar PO₂.",
+  "lead": "What best explains this absurd result?",
+  "options": [
+   "The equation ignores water vapour pressure",
+   "The equation assumes a steady state that cannot be maintained at such a low FIO₂",
+   "The respiratory quotient becomes greater than 1 when hypoxic",
+   "PACO₂ and PaCO₂ differ greatly in hypoxia",
+   "Dalton's law does not apply at low FIO₂"
+  ],
+  "answer": 1,
+  "explanation": "The equation is derived assuming a steady state with constant PaCO₂ and VO₂. At very low FIO₂ the required VO₂ cannot be supplied, so FAO₂ falls over time and the steady state breaks down. CO₂ is highly diffusible, so PACO₂ ≈ PaCO₂ is still a valid assumption."
+ }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner writes PAO₂ = PIO₂ − PaCO₂/R on the board and says: 'Tell me about this equation. A patient breathing air has a PaCO₂ of 5 kPa; take PIO₂ as 20 kPa and R as 0.8.'",
+    "questions": [
+      "What is the alveolar PO₂ in this patient?",
+      "What assumptions underlie the equation?",
+      "Outline how it is derived.",
+      "What are its limits of validity?"
+    ],
+    "answer": [
+      {"h": "1. Calculation", "points": [
+        "**PAO₂ = 20 − 5/0.8 = 20 − 6.25 = 13.75 kPa**.",
+        "**R = VCO₂/VO₂**, the respiratory exchange ratio, usually ~0.8.",
+        "PIO₂ is ~20 kPa when breathing air (humidified)."
+      ]},
+      {"h": "2. Assumptions", "points": [
+        "**Steady state**: PaCO₂ is unchanging and VCO₂ (~200 ml/min) is constant.",
+        "**PACO₂ ≈ PaCO₂** because CO₂ is highly diffusible.",
+        "**Dalton's law**: fraction = partial pressure/total pressure."
+      ]},
+      {"h": "3. Derivation", "points": [
+        "CO₂ balance: **VCO₂ = FACO₂ × VA**, so PACO₂ = VCO₂ × PI/VA; with PI 100 kPa and PaCO₂ 5 kPa, FACO₂ = 0.05.",
+        "O₂ balance: input VA × FIO₂ = output VO₂ + VA × FAO₂, so **VO₂ = VA (FIO₂ − FAO₂)**.",
+        "Substituting both into R = VCO₂/VO₂ gives the **short alveolar gas equation**."
+      ]},
+      {"h": "4. Validity", "points": [
+        "**Valid only while steady state holds**.",
+        "At **low FIO₂ the VO₂ cannot be supplied**, so FAO₂ falls with time and the patient becomes hypoxic.",
+        "Hence the absurd prediction of a **negative PAO₂ at FIO₂ 0.05**.",
+        "The FIO₂ at which it breaks down is ill-defined by the model; it is reasonable above a PIO₂ of ~8–9 kPa."
+      ]}
+    ],
+    "followup": "What extra term appears in the full alveolar gas equation, and why can it usually be ignored?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A patient in recovery breathing air is hypoxic because of hypoventilation. Using the alveolar gas equation, how could you raise his PAO₂? And what happens if he becomes apnoeic after preoxygenation?'",
+    "questions": [
+      "Which variables in the equation could you change, and how easily?",
+      "Describe the relationship between PAO₂ and PIO₂, and between PAO₂ and alveolar ventilation.",
+      "What is the practical message?",
+      "Explain apnoeic (mass-transfer) oxygenation."
+    ],
+    "answer": [
+      {"h": "1. Variables", "points": [
+        "**PIO₂ is very easy to manipulate** by adding O₂.",
+        "PACO₂ is easy to change only if the patient is ventilated.",
+        "R can be altered only by diet: slow and unpredictable.",
+        "**Breathing air, hyperventilation is the only option**."
+      ]},
+      {"h": "2. Graphs", "points": [
+        "**PAO₂ vs PIO₂ is linear with a gradient of 1** (y = mx + c) and a negative intercept of −PACO₂/R; it is a graph of the equation, not physiology.",
+        "**PAO₂ vs VA is non-linear, an inverted hyperbola**: PAO₂ = PIO₂ − (VCO₂ × PI)/(VA × R).",
+        "R <1 amplifies the curve, and very low VA also predicts a negative PAO₂.",
+        "PaCO₂ vs VA is a rectangular hyperbola."
+      ]},
+      {"h": "3. Practical message", "points": [
+        "**Increasing FIO₂ raises PAO₂ far more effectively** than hyperventilation, which gives a modest gain.",
+        "**Hypoventilation in air quickly lowers PAO₂**, so give O₂.",
+        "Use the equation only where it is valid."
+      ]},
+      {"h": "4. Apnoeic oxygenation", "points": [
+        "With R = 0.8, **VO₂ 250 exceeds VCO₂ 200 ml/min**; FRC volume stays constant, so the 50 ml shortfall is made up by **passive bulk inflow**.",
+        "In apnoea **only ~10 ml/min CO₂ enters the FRC**, and O₂ is drawn in by bulk flow at ~0.24 L/min.",
+        "**PaCO₂ rises 0.3–0.7 kPa/min**, so if preoxygenated the limit is **CO₂ accumulation, not hypoxia**.",
+        "Used in brainstem death testing and bronchoscopy, and now via high-flow nasal O₂."
+      ]}
+    ],
+    "followup": "Why is FIO₂ rather than PIO₂ used in the extra term of the full equation?"
+  }
+]

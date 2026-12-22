@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 38-year-old woman with a catastrophic subarachnoid haemorrhage has fixed dilated pupils. An hour ago she was hypertensive and bradycardic; she is now hypotensive (BP 75/40 mmHg) with a urine output of 400 ml/h.",
+    "questions": [
+      "Explain the haemodynamic changes she has shown.",
+      "What is causing her polyuria and what other endocrine changes occur?",
+      "How would you approach organ donation with her family?",
+      "How common are the physiological complications after brainstem death?"
+    ],
+    "answer": [
+      {"h": "1. Haemodynamics", "points": [
+        "Early **hypertension with bradycardia** reflects rising ICP.",
+        "A **catecholamine surge** (sympathetic storm) raises HR, BP, CO and SVR, causing **LV ischaemia, necrosis and arrhythmias**.",
+        "This is followed by **vasodilatation**, progressing to asystole within ≤72 h without support."
+      ]},
+      {"h": "2. Endocrine", "points": [
+        "**Loss of ADH causes diabetes insipidus**, with rising Na⁺ and osmolality.",
+        "**Free T3 falls** (T4 is not converted), reducing contractility and raising lactate.",
+        "Cortisol falls, with hyperglycaemia and hypothermia.",
+        "Brainstem death also **increases organ immunogenicity and rejection**."
+      ]},
+      {"h": "3. The family", "points": [
+        "Diagnose brainstem death regardless of donation; **death is at completion of the first set of tests**.",
+        "**Check the organ donor register first**; explain brainstem death carefully.",
+        "Raise donation after the first tests, formally after the second.",
+        "**Refer all potential donors**; contraindications are often relative. Coroner permission is rarely refused."
+      ]},
+      {"h": "4. Incidence", "points": [
+        "**Hypotension 81%**, **diabetes insipidus 65%**.",
+        "DIC 28%, arrhythmias 27%.",
+        "Pulmonary oedema 18%, acidosis 11%."
+      ]}
+    ],
+    "followup": "Why should donation-directed treatment not start before the first brainstem tests?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "Brainstem death has been confirmed in a 50-year-old, 70 kg man and his family consent to donation of heart, lungs, liver and kidneys. He is on noradrenaline, MAP 60 mmHg, CVP 12 mmHg, PaO₂ 35 kPa on FiO₂ 1.0 with PEEP 5.",
+    "questions": [
+      "What are the principles of donor management?",
+      "How would you ventilate him?",
+      "What fluid and haemodynamic targets would you use?",
+      "Describe hormone resuscitation."
+    ],
+    "answer": [
+      {"h": "1. Principles", "points": [
+        "**Continue full ICU care** after brainstem death; optimal care increased organs retrieved by ~60% in one study.",
+        "**Organ needs conflict** (fluids for kidneys vs dry lungs), so tailor to the organs being considered."
+      ]},
+      {"h": "2. Ventilation", "points": [
+        "The lung test is **PaO₂ ~50 kPa on FiO₂ 1.0 with PEEP 5**; his 35 kPa falls short.",
+        "**VT 6–8 ml/kg** (420–560 ml for him); avoid 12–15 ml/kg.",
+        "**PEEP 5–10 cmH₂O**: >10 harms and lowers BP.",
+        "Use the lowest FiO₂ achieving PaO₂ >10 kPa in lung donors."
+      ]},
+      {"h": "3. Fluids and haemodynamics", "points": [
+        "CVP monitoring is mandatory; **CVP >6 worsens the A–a gradient** in lung donors, whereas CVP/PAOP 10–12 is acceptable if lungs are not used.",
+        "Targets: **CI 2.2–2.5 and MAP 70 mmHg**.",
+        "**Low-dose vasopressin is first line**, then dopamine, then low-dose noradrenaline, because **catecholamines deplete myocardial ATP**.",
+        "Vasopressin >2.5 U/h causes adverse effects."
+      ]},
+      {"h": "4. Hormone resuscitation", "points": [
+        "**Vasopressin 1 U then 0.5–2.5 U/h**; add DDAVP if DI persists.",
+        "**T3 4 µg bolus then 3 µg/h**.",
+        "**Methylprednisolone 15 mg/kg** (1050 mg for him).",
+        "**Insulin ≥1 U/h**; UNOS data showed 22% more organs."
+      ]}
+    ],
+    "followup": "What other supportive measures are needed before retrieval?"
+  }
+]

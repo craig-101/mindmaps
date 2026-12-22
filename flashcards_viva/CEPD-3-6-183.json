@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old man (80 kg) is ventilated on ICU after an emergency laparotomy for perforated diverticulum. He has acute kidney injury (creatinine 280 µmol/l) and is grimacing and tachycardic during turns. He is on a morphine infusion.",
+    "questions": [
+      "How common is pain in ICU and why does it matter?",
+      "How would you assess his pain?",
+      "Is morphine a good choice here? What alternatives are there?",
+      "What non-opioid adjuncts would you consider?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "**49–64% of ICU patients report severe pain**, from disease, suction, lines and immobility.",
+        "Pain **increases sympathetic drive and O₂ consumption** and promotes atelectasis.",
+        "**Staff underestimate pain**: in Whipple's study 95% of doctors thought pain was controlled while 74% of patients had moderate or severe pain."
+      ]},
+      {"h": "2. Assessment", "points": [
+        "**Verbal report is best** if the patient can communicate (VAS, NRS, verbal scales, Wong–Baker faces).",
+        "He cannot, so use **non-verbal signs**: sympathetic responses and behaviour such as grimacing.",
+        "**Sedation scores do not address pain**; a **standardised algorithm improves accuracy**."
+      ]},
+      {"h": "3. Opioid choice", "points": [
+        "Give opioids **IV, because IM/SC absorption is unpredictable** with poor perfusion.",
+        "**Morphine has renal metabolites**, releases histamine and raises ADH, so is a poor choice in AKI.",
+        "**Alfentanil** (t½ 1.6 h, > 90% hepatic) at 25–50 µg/kg/h — 2–4 mg/h for him; fentanyl (1–4 µg/kg/h) accumulates on infusion.",
+        "**Remifentanil** is metabolised by esterases (t½ 10–20 min), at 0.1–0.25 µg/kg/min, but is costly."
+      ]},
+      {"h": "4. Non-opioids", "points": [
+        "**Paracetamol** via NG or PR.",
+        "**Avoid NSAIDs** given his AKI (renal, GI and platelet risk); COX-2 inhibitors have the **same renal risk**.",
+        "**Dexmedetomidine**: α2 agonist, cardiovascularly stable and opioid sparing.",
+        "Give **analgesia before turning and physiotherapy**."
+      ]}
+    ],
+    "followup": "Why would you avoid pethidine, and is it better in pancreatitis?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman is admitted to ICU after an oesophagectomy with a thoracic epidural. She is on prophylactic LMWH. On day 3 there is erythema at the catheter site. Her platelets are 95 × 10⁹/l.",
+    "questions": [
+      "What are the benefits of epidural analgesia in critical care?",
+      "What are the infection risks and how will you manage this site?",
+      "What coagulation precautions apply to removing the catheter?",
+      "What are the long-term pain consequences of an ICU stay?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "Fewer **pulmonary, GI, cardiovascular and VTE complications**.",
+        "After oesophagectomy: **ICU stay 2.5 days shorter and hospital stay 7 days shorter**.",
+        "SMR fell from **1.41 to 0.46** with neuraxial block; a thoracic level uses less drug and allows mobility."
+      ]},
+      {"h": "2. Infection", "points": [
+        "Darchy found **5.3% catheter infection** in 75 patients, with no epidural space infection.",
+        "**Erythema plus discharge predicts infection.**",
+        "Catheters are often removed at about **3 days**; avoid epidurals if septic."
+      ]},
+      {"h": "3. Coagulation and removal", "points": [
+        "Requirements: normal APTT and INR with **platelets > 100 000** — hers are 95 × 10⁹/l, below this threshold.",
+        "**LMWH: 10–12 h before puncture or removal, and 4 h after**; UFH 4 h before.",
+        "**60% of haematomas occur at catheter removal**, so timing matters as much as insertion."
+      ]},
+      {"h": "4. Long term", "points": [
+        "Critical illness polyneuropathy affects **58–96% of long-stay patients**: amitriptyline 10–25 mg or gabapentin (renally adjusted).",
+        "**40% with severe pain are still in pain at 6 months.**",
+        "**Pain in hospital is the strongest predictor of chronic pain** after ICU."
+      ]}
+    ],
+    "followup": "Which peripheral nerve block catheter avoids sympathetic block, and when is intrapleural analgesia difficult?"
+  }
+]

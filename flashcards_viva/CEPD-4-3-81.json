@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a syringe driver and a 50 ml syringe and says: 'You need to start a noradrenaline infusion on ICU. Talk me through setting it up safely.'",
+    "questions": [
+      "How are infusion devices and therapies categorised?",
+      "What factors affect the accuracy of a syringe driver?",
+      "How would you prepare, prime and start the infusion?",
+      "Why do valves matter?"
+    ],
+    "answer": [
+      {"h": "1. Categories", "points": [
+        "Two device types: **syringe drivers and volumetric pumps**; most MHRA-reported incidents are **human error**.",
+        "**Category A**: narrow therapeutic margin, short t½ drugs and all neonatal infusions; needs a fast occlusion alarm and small bolus.",
+        "**Category B**: other drugs, and TPN/fluids if volume-sensitive; **Category C**: TPN, fluids and transfusion in others."
+      ]},
+      {"h": "2. Accuracy", "points": [
+        "**Rate = drive rate (mm/h) × barrel area**, and **bore differs between syringe brands**, so the driver must match the syringe.",
+        "Volumetric pumps must use the manufacturer's set; accuracy depends on tubing diameter.",
+        "**Height changes alter delivery** because of compliance."
+      ]},
+      {"h": "3. Prepare and start", "points": [
+        "Estimate the dose, then **second-person check**; watch mg vs µg and decimal errors (e.g. 1:1000 = 0.1% = 1 mg/ml).",
+        "Use **dilute solutions at higher rates (>10 ml/h)** for faster response, as dead space delays onset.",
+        "**Load the syringe before connecting to the patient**, then **purge to take up mechanical backlash**: without purging, onset at low rates can be delayed >1 h.",
+        "Label and colour-code, and recheck volume and settings at 10 min; pre-filled syringes significantly reduce risk."
+      ]},
+      {"h": "4. Valves", "points": [
+        "An **anti-siphon valve** on syringe drivers: siphoning occurs if the pump is >100 cm above the patient, or at any height with a cracked syringe.",
+        "**Never place a syringe driver above the patient**.",
+        "An **anti-reflux valve** is needed in any secondary line."
+      ]}
+    ],
+    "followup": "How can an inadvertent bolus occur when changing over syringes?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A neonate's dopamine infusion at 0.5 ml/h has alarmed for occlusion. The nurse finds a clamped three-way tap.'",
+    "questions": [
+      "What determines the pressure in an infusion line?",
+      "How do occlusion alarms work and what are their pitfalls?",
+      "What happens when the occlusion is released, and how is it prevented?",
+      "What organisational measures improve infusion safety?"
+    ],
+    "answer": [
+      {"h": "1. Line pressure", "points": [
+        "Normal working pressure is **≥150 mmHg in adults and ~50 mmHg in neonates**.",
+        "**ΔP ∝ viscosity × flow × length / diameter⁴**, so narrow tubing has a large effect."
+      ]},
+      {"h": "2. Alarms", "points": [
+        "Alarms are set ~150 mmHg above working pressure: **default 300 mmHg in adults, 100 mmHg in neonates**.",
+        "A **high limit means a long time without therapy**, and **low rates take longer to alarm**, as here.",
+        "A **clamped line is the commonest occlusion**.",
+        "**Extravasation barely raises pressure**, so you must look at the site."
+      ]},
+      {"h": "3. Post-occlusion bolus", "points": [
+        "**Line compliance stores volume** during occlusion, which is delivered as a bolus when released.",
+        "The bolus is **bigger with high alarm settings**.",
+        "**Vent the pressure before relieving the occlusion**; a 'back-off' function helps but may preclude an anti-siphon valve."
+      ]},
+      {"h": "4. Organisation", "points": [
+        "**Standardise**: one driver type and one pump type; equipment libraries (NPSA).",
+        "**Competency training** with 3-yearly refreshers.",
+        "Air detectors catching 0.1 ml bubbles; locks against tampering.",
+        "Every hospital needs a **multidisciplinary devices group**; non-Luer connectors prevent wrong-route neuraxial infusions."
+      ]}
+    ],
+    "followup": "Why can residual remifentanil in a cannula cause problems in recovery?"
+  }
+]

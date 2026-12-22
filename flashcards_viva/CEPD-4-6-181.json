@@ -1,0 +1,113 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Drugs act on a limited number of targets. Tell me about them, and about the receptors most relevant to anaesthesia.'",
+    "questions": [
+      "What are the main drug targets? Give an example of each.",
+      "Classify receptors.",
+      "Describe a ligand-gated ion channel relevant to anaesthesia.",
+      "How do G-protein-coupled receptors work? Give examples of each type."
+    ],
+    "answer": [
+      {"h": "1. Drug targets", "points": [
+        "**Enzymes**: neostigmine inhibits acetylcholinesterase.",
+        "**Carriers**: tricyclic antidepressants block uptake-1.",
+        "**Ion channels**: nimodipine blocks voltage-gated Ca²⁺ channels.",
+        "**Receptors**, which are silent when unbound."
+      ]},
+      {"h": "2. Receptor classes", "points": [
+        "**Ligand-gated ion channels**: binding causes ion flux.",
+        "**Tyrosine kinase-linked**: e.g. insulin, EGF.",
+        "**Intracellular steroid receptors**: alter gene transcription.",
+        "**GPCRs**: act through second messengers. LGICs and GPCRs are the key receptors in anaesthesia."
+      ]},
+      {"h": "3. Ligand-gated channels", "points": [
+        "Multiple subunits form an **aqueous pore**.",
+        "The **nicotinic ACh receptor** is the target of neuromuscular blockers; opening allows Na⁺ influx.",
+        "**GABA_A** opening allows Cl⁻ influx, producing **hyperpolarisation**.",
+        "Alphaxalone acts at **GABA_A, not a steroid receptor**, despite being a steroid."
+      ]},
+      {"h": "4. GPCRs", "points": [
+        "The G-protein has **α, β and γ subunits**.",
+        "**Gi** (opioid, α₂): reduces cAMP, reduces Ca²⁺ entry and increases K⁺ conductance.",
+        "**Gs** (β₁): increases cAMP, increasing cardiac contraction.",
+        "**Gq** (α₁): activates phospholipase C, raising IP₃ and DAG, causing vasoconstriction."
+      ]}
+    ],
+    "followup": "What is constitutive receptor activity, and how does an inverse agonist act on it?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you a pen and paper and says: 'Draw me log dose–response curves for a full agonist, a partial agonist, and a full agonist in the presence of competitive and non-competitive antagonists.'",
+    "questions": [
+      "Define affinity and how it is measured.",
+      "Distinguish potency from efficacy.",
+      "What is receptor reserve?",
+      "How do competitive and non-competitive antagonists change the curve?"
+    ],
+    "answer": [
+      {"h": "1. Affinity", "points": [
+        "**K_D** is the concentration that occupies **50% of receptors**.",
+        "Saturation binding studies give **Bmax and then K_D**.",
+        "A **low K_D means high affinity**.",
+        "**pK_D = −log K_D**, so 1 nM gives a pK_D of 9."
+      ]},
+      {"h": "2. Potency vs efficacy", "points": [
+        "**Potency** describes the dose range over which a drug acts, measured as **ED50**.",
+        "**Efficacy** is the size of the maximal response, **Emax**; the terms are not interchangeable.",
+        "Affinity is not efficacy: an **antagonist has affinity but zero efficacy**.",
+        "A **partial agonist** has a lower Emax even at 100% occupancy, yet can be **more potent** than a full agonist."
+      ]},
+      {"h": "3. Receptor reserve", "points": [
+        "The **response curve lies to the left of the occupancy curve**.",
+        "**5–10% occupancy** may produce a full response.",
+        "So **~90% of receptors are spare**.",
+        "'Spare' means **surplus**, not hidden or pooled receptors."
+      ]},
+      {"h": "4. Antagonists", "points": [
+        "A **competitive antagonist** binds reversibly at the same site and is surmountable: a **parallel right shift with Emax unchanged**.",
+        "The shift is proportional to the antagonist's **affinity and dose**; naloxone is an example at all opioid receptors.",
+        "A **non-competitive antagonist** acts at a different site and is insurmountable, **depressing the maximum response**: e.g. ketamine in the NMDA channel pore.",
+        "**Irreversible antagonists** bind covalently at the same site."
+      ]}
+    ],
+    "followup": "How can inverse agonist effects be reversed?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old, 80 kg man maintained on buprenorphine for opioid dependence is having an emergency laparotomy. In recovery he is in severe pain despite morphine doses that would usually be adequate.",
+    "questions": [
+      "Explain his poor response to morphine in receptor terms.",
+      "What risk arises over the next few days and why?",
+      "What is a mixed agonist–antagonist? Give an example.",
+      "How could you reverse opioid-induced respiratory depression, and how would the antagonist behave?"
+    ],
+    "answer": [
+      {"h": "1. Partial agonism", "points": [
+        "Buprenorphine is a **partial agonist**: it produces a lower Emax even at 100% occupancy.",
+        "A partial agonist occupying receptors **antagonises a full agonist** such as morphine (a µ agonist).",
+        "So **more morphine is needed** to achieve analgesia.",
+        "Draw the curves: the partial agonist's maximum is lower than that of the full agonist."
+      ]},
+      {"h": "2. Risk as it wears off", "points": [
+        "As **buprenorphine wanes**, morphine effects increase.",
+        "The large morphine doses then act unopposed at the receptors.",
+        "**Watch closely for respiratory depression**.",
+        "Monitoring must continue beyond the immediate postoperative period."
+      ]},
+      {"h": "3. Mixed agonist–antagonist", "points": [
+        "A drug with different actions at different receptor subtypes.",
+        "**Pentazocine** is a µ antagonist but a δ and κ agonist.",
+        "This differs from a **partial agonist**, which has submaximal efficacy at one receptor.",
+        "Clonidine is an example of an agonist at α₂ receptors."
+      ]},
+      {"h": "4. Reversal", "points": [
+        "**Naloxone** is a competitive antagonist at all opioid receptors.",
+        "It binds at the **same site, reversibly**, so its effect is surmountable.",
+        "It produces a **parallel right shift** of the opioid dose–response curve with the maximum unchanged.",
+        "The degree of shift depends on its **affinity and dose**."
+      ]}
+    ],
+    "followup": "How does a non-competitive antagonist such as ketamine differ in its effect on a dose–response curve?"
+  }
+]

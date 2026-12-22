@@ -1,5 +1,5 @@
 import json, os, re, collections, sys
-D = "/Users/craigjohnstone/Desktop/Code/mindmaps/flashcards_sba"
+D = "/Users/craigjohnstone/Code/mindmaps/flashcards_sba"
 want = [re.search(r"\(([^()]*)\)\.json$", l).group(1) for l in open(sys.argv[1]).read().split("\n") if l.strip()]
 bad, n, pos, missing = [], 0, collections.Counter(), []
 for i in want:

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old woman on ICU receiving TPN through a non-tunnelled internal jugular CVC inserted 8 days ago develops a fever of 38.9°C and rising inflammatory markers. There is no obvious exit-site infection. She has poor peripheral venous access.",
+    "questions": [
+      "How likely is catheter-related bloodstream infection, and what are her risk factors?",
+      "How would you diagnose it, ideally without removing the line?",
+      "Which organisms are likely and how do they colonise the catheter?",
+      "How would you manage the line and choose antibiotics?"
+    ],
+    "answer": [
+      {"h": "1. Likelihood and risk", "points": [
+        "CRBSI is the **commonest nosocomial bacteraemia**, complicating ~3% of CVCs (up to 16%), at 2–30 episodes per 1000 catheter days.",
+        "Risk is low for the **first 3–4 days**, so at day 8 she is at risk.",
+        "Her risk factors: **critical illness (immunosuppression), the ICU environment, TPN** and frequent access; IJ carries more risk than subclavian but less than femoral.",
+        "But **80% of CVCs removed for fever alone are sterile**, so proof is needed."
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "The **gold standard is the same organism in blood culture and on the catheter**; tip roll or broth culture is sensitive but poorly specific and requires removal.",
+        "In situ: **quantitative culture with CVC count ≥ 5 × the peripheral count**.",
+        "**Differential time to positivity**: CVC culture positive **≥ 2 h before** the peripheral culture suggests CRBSI.",
+        "Endoluminal brushing and acridine orange staining are other in situ options; clinical support comes from **resolution after CVC removal**."
+      ]},
+      {"h": "3. Organisms and pathogenesis", "points": [
+        "**Coagulase-negative staph 37%**, **S. aureus 22%**, enteric Gram-negatives 12.4%, yeasts 9.3%, Pseudomonas 5.5%.",
+        "A **fibrin/protein sheath** coats the CVC immediately.",
+        "Organisms migrate **from skin along the track or from the hub down the lumen**; colonisation occurs within hours and the endoluminal route is key.",
+        "Staphylococci and Candida form **biofilm ('slime')**."
+      ]},
+      {"h": "4. Management", "points": [
+        "With suspected CRBSI **generally remove the CVC**; a 'precious' line may be treated in situ, as she has poor access; guidewire exchange is possible but resite if the tip is positive.",
+        "Antibiotics are **guided by cultures with microbiology**; blind therapy should cover **MRSA and resistant Gram-negatives**.",
+        "Treat for **1 week if the catheter is removed**, **2 weeks for S. aureus or fungi**.",
+        "If it does not resolve, look for **deep-seated infection** (thrombus > 30%, septic thrombosis, endocarditis, septic arthritis); mortality is 3–25%."
+      ]}
+    ],
+    "followup": "Which features would mandate immediate removal of the catheter, whatever the access difficulty?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Your ICU wants to reduce its rate of catheter-related bloodstream infection. What measures would you introduce?'",
+    "questions": [
+      "How would you choose the catheter and insertion site?",
+      "What precautions would you take at insertion and during care?",
+      "Should CVCs be routinely replaced?",
+      "What is the role of antimicrobial-coated catheters?"
+    ],
+    "answer": [
+      {"h": "1. Catheter and site", "points": [
+        "Use a **single-lumen catheter** unless more ports are essential, with a **dedicated lumen or CVC for TPN**.",
+        "**Tunnelled or implanted** catheters if needed for > 30 days.",
+        "Infection risk by site is **subclavian < IJ < femoral**: use subclavian unless contraindicated, weighing it against pneumothorax risk.",
+        "Consider a **PICC**."
+      ]},
+      {"h": "2. Insertion and care", "points": [
+        "**Full sterile barrier**: gown, gloves and drapes.",
+        "**Alcoholic chlorhexidine**, allowed to dry; 2% CHX in 70% alcohol is now standard.",
+        "**Disinfect hubs before access**, as the hub-to-lumen route is key; use sterile gauze or transparent dressings.",
+        "**Review the need for the CVC at least daily** and remove aggressively; care bundles (e.g. Keystone, Matching Michigan) are now standard."
+      ]},
+      {"h": "3. Replacement", "points": [
+        "There should be **no routine replacement** of non-tunnelled CVCs.",
+        "**Guidewire exchange is acceptable if there is no infection**.",
+        "An **exit-site or track infection mandates removal**.",
+        "Risk rises with time after the first 3–4 days, which is why daily review matters."
+      ]},
+      {"h": "4. Coated catheters", "points": [
+        "Options are **chlorhexidine/silver or minocycline/rifampicin** coatings.",
+        "Benefit is seen when catheters stay **> 1 week**.",
+        "There are concerns about **antibiotic resistance**.",
+        "Catheter trials need **> 200 patients per arm**, and few have been adequately powered."
+      ]}
+    ],
+    "followup": "Why is a dedicated lumen or catheter recommended for TPN?"
+  }
+]

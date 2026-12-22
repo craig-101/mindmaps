@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old man arrives after a high-speed road traffic collision. GCS is 7, HR 125, BP 80/45 mmHg despite 2 litres of crystalloid. There is a fractured femur and a distended abdomen. A cervical spine injury has not been excluded.",
+    "questions": [
+      "How will you secure his airway?",
+      "What are your ventilation and fluid goals?",
+      "Where is the hypotension coming from, and how will you investigate?",
+      "What is your management plan if he remains unstable?"
+    ],
+    "answer": [
+      {"h": "1. Airway", "points": [
+        "**Intubate because GCS is ≤ 8**; assume a full stomach and perform an **RSI**.",
+        "Use **manual in-line stabilisation** to protect the cervical spine.",
+        "Give a **small dose of induction agent** to avoid hypotension, which would worsen secondary brain injury.",
+        "Suxamethonium 1 mg/kg is acceptable as its ICP rise is **transient**; lidocaine 1 mg/kg blunts the intubation response. Avoid a nasal tube if base of skull fracture is possible."
+      ]},
+      {"h": "2. Ventilation and fluids", "points": [
+        "The aim is to **prevent secondary neuronal damage**: hypoxaemia and hypotension **double mortality** in severe head injury.",
+        "Aim for **mild hypocapnia, but not below 4 kPa**, with sedation and paralysis.",
+        "**Fluid volume matters more than type**; avoid glucose-containing fluids and treat hyperglycaemia with insulin."
+      ]},
+      {"h": "3. Source of hypotension", "points": [
+        "**Hypotension should prompt a search for blood loss elsewhere**: chest, long bones/pelvis and abdomen.",
+        "The CXR shows the chest; the **abdomen is the hardest to diagnose**.",
+        "A **young RTA victim with hypotension and tachycardia most likely has an abdominal injury**.",
+        "CT head and abdomen takes 30–60 min, so is only for a patient stable with ongoing resuscitation; **DPL is sensitive** but causes excess laparotomies; **ultrasound is bedside** but cannot localise bleeding."
+      ]},
+      {"h": "4. If unstable", "points": [
+        "**Immediate laparotomy**: up to half of preventable deaths are from missed bleeding.",
+        "Lateralising signs or a depressed fracture mean a **craniotomy is needed too**, although both at once is rarely needed.",
+        "With a suspected head injury, place an **ICP monitor intraoperatively**.",
+        "A subdural not evacuated **within 4 h** carries a poor outcome."
+      ]}
+    ],
+    "followup": "Why is the pupillary response so important in a sedated head-injured patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man with a severe head injury (GCS 6 on admission) is ventilated on ICU with an ICP monitor. He has a closed tibial fracture and a maxillary fracture. On day 1 the orthopaedic surgeons request fixation of the tibia.",
+    "questions": [
+      "What is his risk of raised ICP?",
+      "What are the arguments for and against early fracture fixation?",
+      "When would you agree to proceed, and what would you consider?",
+      "How will you control ICP intraoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Risk of raised ICP", "points": [
+        "With GCS < 9, **about 25% develop raised ICP even without a surgical lesion**.",
+        "**Age over 40** makes raised ICP more likely.",
+        "By contrast, only 10–20% with GCS 9–13 and under 3% with GCS 14–15 progress to coma.",
+        "**ICP monitoring is indicated in all severe head injuries**."
+      ]},
+      {"h": "2. For and against early fixation", "points": [
+        "Early fixation (< 24 h) **reduces ARDS and fat embolism**.",
+        "But early surgery brings **more episodes of hypotension and hypoxaemia**, which worsen secondary brain injury.",
+        "**Cerebral oedema peaks at 48–72 h**, the time of greatest vulnerability."
+      ]},
+      {"h": "3. Timing", "points": [
+        "Prefer fixation **after 48–72 h**; facial fractures can wait up to 72 h.",
+        "Judge readiness on **GCS, CT, ICP, PaO₂/FiO₂ and the presence of hypotension**.",
+        "Meanwhile, **debride compound fractures** and use a Thomas splint for femoral fractures."
+      ]},
+      {"h": "4. Intraoperative ICP control", "points": [
+        "**10–15° head up**; avoid head down.",
+        "Anticipate **tourniquet release**, which raises CO₂ and lowers MAP.",
+        "**Hyperventilate only if herniating**, as aggressive hyperventilation worsens ischaemia when CBF may be 50% of normal.",
+        "Give **mannitol** for herniation or raised ICP; actively cool fever. Use a CVP because mannitol makes urine output unreliable."
+      ]}
+    ],
+    "followup": "If a liver injury is being managed conservatively, what cerebral perfusion pressure would you accept?"
+  }
+]

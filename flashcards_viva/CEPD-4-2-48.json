@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old woman is listed for elective total knee replacement. You plan a spinal with an epidural catheter for postoperative analgesia. She takes aspirin and clopidogrel, and the surgeons plan enoxaparin 40 mg once daily for thromboprophylaxis.",
+    "questions": [
+      "What is the main risk you are concerned about, and how common is it?",
+      "Can you proceed with her current antiplatelet drugs?",
+      "How would you time the LMWH around the block and catheter removal?",
+      "Why were there so many more haematomas with enoxaparin in the USA than in Europe?"
+    ],
+    "answer": [
+      {"h": "1. Vertebral canal haematoma", "points": [
+        "It causes **paraplegia unless evacuated within 6–8 h**.",
+        "Spontaneous haematoma occurs about 1 in a million per year; Vandermeulen found **61 cases from 1906 to 1994**.",
+        "Risk factors: **disordered coagulation, difficult or traumatic insertion, epidural catheters more than spinals**, and **catheter removal is as risky as insertion**.",
+        "Fear must not **deny patients either the block or thromboprophylaxis**."
+      ]},
+      {"h": "2. Antiplatelets", "points": [
+        "With **aspirin, NSAIDs or dipyridamole** alone you can proceed, but beware interactions with LMWH.",
+        "**Clopidogrel must be stopped ≥ 7 days before**.",
+        "GP IIb/IIIa inhibitors: tirofiban or eptifibatide **8 h**, abciximab **24–48 h**.",
+        "**Beware combinations** of drugs such as NSAIDs and aspirin with anticoagulants."
+      ]},
+      {"h": "3. LMWH timing", "points": [
+        "With prophylactic **enoxaparin 20–40 mg once daily**, perform the block (or remove the catheter) **≥ 12 h after a dose**.",
+        "Give the **first dose shortly after the block or catheter removal** (ASRA: 2 h after the block; 24 h if traumatic).",
+        "Peak effect is **4–6 h after a dose**, which is the time to avoid manipulation.",
+        "Plan the timing to create a **safe window**, and agree it with the surgeons."
+      ]},
+      {"h": "4. USA vs Europe", "points": [
+        "There were **over 40 US cases** on enoxaparin: risk about **1 in 14 000 in the USA vs 1 in 2.25 million in Europe**.",
+        "Europe used **40 mg once daily starting 12 h preoperatively**.",
+        "The USA used **30 mg twice daily from 1 h postoperatively**.",
+        "Twice-daily dosing left **no safe window** for catheter removal."
+      ]}
+    ],
+    "followup": "The block is difficult with a bloody tap. What would you do?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man on warfarin for atrial fibrillation (INR 2.8) is listed for a transurethral resection of the prostate in 2 weeks. He has severe chronic lung disease and the urologist asks whether a spinal anaesthetic would be possible.",
+    "questions": [
+      "How would you manage his warfarin to allow a spinal?",
+      "If he needs an urgent operation instead, what are the options?",
+      "How do unfractionated heparin and fondaparinux affect regional block timing?",
+      "What non-drug thromboprophylaxis is available?"
+    ],
+    "answer": [
+      {"h": "1. Warfarin", "points": [
+        "The **INR must be ≤ 1.5** for the block (and for catheter removal).",
+        "It takes **about 4 days off warfarin** for the INR to reach 1.5.",
+        "**Bridge with UFH or LMWH** once the INR is < 2.",
+        "**Surgeon–anaesthetist communication** is essential to plan the timing."
+      ]},
+      {"h": "2. Emergency reversal", "points": [
+        "In an emergency, **factor IX concentrate ± factor VIIa** can be given.",
+        "Clotting should be **near normal at the time of the block**.",
+        "A **gentle technique** by a skilled operator matters.",
+        "If in doubt, trainees should **seek consultant advice**."
+      ]},
+      {"h": "3. UFH and fondaparinux", "points": [
+        "**UFH 5000 u SC 2–3 times daily** usually leaves the APTT normal; perform the block ≥ 4–6 h after a dose, or give the dose after the block.",
+        "**HIT occurs in ~3%**, so check platelets if heparin has been given for > 48 h.",
+        "**Fondaparinux** is a synthetic pentasaccharide inhibiting Xa via antithrombin III; its half-life is **17 h (21 h in the elderly)** and longer in renal failure.",
+        "It is given **6 h postoperatively** and catheters should not be removed within 24 h."
+      ]},
+      {"h": "4. Mechanical prophylaxis", "points": [
+        "**Calf compression boots and foot pumps**.",
+        "They are an **effective alternative to drugs** when pharmacological prophylaxis is to be avoided.",
+        "Epidural analgesia itself **reduces hypercoagulation and DVT**; epidural plus aspirin ± calf compression gives low DVT rates.",
+        "The same timing rules apply to catheter removal whatever the prophylaxis."
+      ]}
+    ],
+    "followup": "What should you document for a parturient on prophylactic anticoagulation who requests an epidural?"
+  }
+]

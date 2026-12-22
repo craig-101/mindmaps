@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A patient in your chronic pain clinic asks whether cannabis would help their pain. Before answering, tell me about the endocannabinoid system.'",
+    "questions": [
+      "Describe the cannabinoid receptors and where they are found.",
+      "How do they signal?",
+      "What are the endocannabinoids and how are they made and removed?",
+      "Where in the pain pathway do cannabinoids act?"
+    ],
+    "answer": [
+      {"h": "1. Receptors", "points": [
+        "**CB1 is among the most abundant neuronal receptors**: hippocampus (memory impairment), basal ganglia and cerebellum (movement).",
+        "CB1 in the **PAG, RVM, dorsal horn and primary afferents** mediates analgesia.",
+        "**CB2 is mainly on immune cells** (macrophages, lymphocytes, NK and mast cells) and curtails inflammatory pain.",
+        "Antagonists: SR141716A at CB1 and SR144528 at CB2."
+      ]},
+      {"h": "2. Signalling", "points": [
+        "Both are **Gi-coupled**: they inhibit adenylate cyclase and reduce cAMP.",
+        "CB1 **inhibits voltage-gated Ca²⁺ channels** and increases inward rectifying K⁺ conductance.",
+        "The result is **hyperpolarisation and reduced transmitter release**."
+      ]},
+      {"h": "3. Endocannabinoids", "points": [
+        "**Anandamide (AEA)**, 'bliss' in Sanskrit, acts at CB1; at high dose it activates VR1.",
+        "**2-AG** is present at 100× AEA levels and prefers CB2; PEA has an 'entourage' effect.",
+        "They are **made on demand from membrane phospholipids**, not stored, triggered by depolarisation and Ca²⁺ influx.",
+        "They act **retrogradely** (post- to presynaptic CB1), then undergo reuptake and **FAAH hydrolysis**."
+      ]},
+      {"h": "4. Sites of action", "points": [
+        "**Supraspinal**: PAG and RVM, activating descending inhibition.",
+        "**Spinal**: intrathecal analgesia in the superficial dorsal horn.",
+        "**Peripheral**: reduced substance P release and formalin response; CB2 reduces mast cell degranulation without CNS effects."
+      ]}
+    ],
+    "followup": "Why might cannabinoids be relatively more useful than opioids after nerve injury?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Your patient has read that cannabinoids are good painkillers. What does the evidence say?'",
+    "questions": [
+      "What is the animal evidence?",
+      "What is the clinical evidence?",
+      "Describe the pharmacokinetics of THC by different routes.",
+      "What future directions might improve their usefulness?"
+    ],
+    "answer": [
+      {"h": "1. Animal evidence", "points": [
+        "Effective in **inflammatory, visceral and neuropathic pain** models.",
+        "After nerve injury **opioid receptors fall but CB1 is spared**.",
+        "They **selectively reduce hyperalgesia**."
+      ]},
+      {"h": "2. Clinical evidence", "points": [
+        "Mostly **case reports**, some showing hyperalgesia; variable THC content confounds older reports.",
+        "A systematic review of 9 RCTs found them **roughly equivalent to codeine 60 mg**.",
+        "**Central side effects**: sedation and drowsiness.",
+        "**No support for widespread clinical use**; NICE now advises against cannabis-based medicines for chronic pain."
+      ]},
+      {"h": "3. Pharmacokinetics", "points": [
+        "Cannabis contains >400 chemicals and 60 cannabinoids; **Δ⁹THC is the main psychoactive one**.",
+        "**Smoked: 50% absorbed**, effect within minutes.",
+        "**Oral: large first-pass**, slow and variable, with a narrow therapeutic window.",
+        "Aerosol and sublingual routes were in development."
+      ]},
+      {"h": "4. Future", "points": [
+        "THC is only a **partial agonist**; cannabidiol–THC blends were under trial.",
+        "**Synergy with µ-opioids** and FAAH inhibitors.",
+        "**Spinal/peripheral delivery and CB2 agonists** could avoid central effects."
+      ]}
+    ],
+    "followup": "What licensed cannabinoid preparations exist and what are they used for?"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 66-year-old man with septic shock is ventilated on ICU with PEEP 12 cmH₂O, on noradrenaline 0.3 µg/kg/min. He has a radial arterial line and a central line. Radial MAP is 60 mmHg and CVP 14 mmHg. The registrar suggests he is 'full' and does not need fluid.",
+    "questions": [
+      "How reliable is the radial MAP in this patient?",
+      "What does the CVP tell you about his preload?",
+      "What are the sources of error in reading the CVP?",
+      "How would you interpret a calculated SVR in this patient?"
+    ],
+    "answer": [
+      {"h": "1. Radial MAP", "points": [
+        "On vasopressors, **radial MAP is lower than central MAP**, so it **underestimates organ perfusion**.",
+        "A femoral line reduced noradrenaline requirement by **30%**, showing the risk of over-treating a radial reading.",
+        "Invasive pressure only gives true systolic and diastolic values if **optimally damped**; MAP is derived from the area under the curve."
+      ]},
+      {"h": "2. CVP and preload", "points": [
+        "CVP correlates with **RV end-diastolic pressure, not RV end-diastolic volume**, and has **no correlation with LV preload**.",
+        "**Preload depends on transmural, not chamber, pressure**: by Lamé, wall stress ∝ (P1 − P2) × R / w, and PEEP raises the extraventricular pressure P2.",
+        "So a CVP of 14 on PEEP does not mean he is 'full'. CVP best predicts a **fall in cardiac output when intrathoracic pressure rises**, and a high CVP is protective in ventilation."
+      ]},
+      {"h": "3. CVP errors", "points": [
+        "The mean value approximates **end-expiratory RVEDP**.",
+        "**Large respiratory swings distort the display**.",
+        "**Tricuspid regurgitation is common** in ventilated patients and makes the displayed value differ from end-diastolic pressure."
+      ]},
+      {"h": "4. SVR", "points": [
+        "**SVR is not synonymous with afterload**: resistance ∝ viscosity × length / r⁴, whereas impedance ∝ density × elastance / r².",
+        "Noradrenaline can **raise SVR but lower afterload**, so they may diverge.",
+        "The normal range assumes normothermia and Hct ~0.45; **in anaemic or febrile patients, ignoring viscosity underestimates SVR**, risking vasopressor over-infusion."
+      ]}
+    ],
+    "followup": "Why can stroke work index misrepresent true ventricular work in a stiff, weak left ventricle?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you to critically appraise the measurements obtained from a pulmonary artery catheter and an oesophageal Doppler in a ventilated patient.",
+    "questions": [
+      "When does the PAOP reflect left atrial pressure, and how do you check?",
+      "What are the limitations of thermodilution cardiac output?",
+      "What are the sources of error with oesophageal Doppler?",
+      "What is pulmonary capillary pressure and when is it useful?"
+    ],
+    "answer": [
+      {"h": "1. PAOP", "points": [
+        "PAOP estimates LAP only if the vascular path is patent, i.e. the tip is in **zone III**.",
+        "**Zone check: the change in PAOP should be less than half the change in airway pressure.**",
+        "Zones I/II enlarge with **high airway pressure and hypovolaemia**, so re-check after ventilator or volume changes.",
+        "With **high PEEP, PAOP diverges from LVEDV**."
+      ]},
+      {"h": "2. Thermodilution", "points": [
+        "It shows **no agreement with Fick or ultrasound methods**.",
+        "Random injection timing gives a **coefficient of variation 2.5× greater**; injecting at the **same respiratory phase or during a 15 s apnoea** improves it.",
+        "**Significant TR, present in about half of ventilated patients, invalidates** the measurement."
+      ]},
+      {"h": "3. Oesophageal Doppler", "points": [
+        "It measures **velocity, not flow**; cross-sectional area comes from a nomogram.",
+        "A 45° probe with a 15° error in aortic angle causes errors of **−20% to +40%**.",
+        "CSA may fall by **31% in extreme hypotension**, and **turbulent flow invalidates even trends**."
+      ]},
+      {"h": "4. Pulmonary capillary pressure", "points": [
+        "Measured with a **high-fidelity transducer at occlusion**, during diastole, from the **first 200 ms** of the decay.",
+        "It is **better than PAOP when PVR is high**.",
+        "It is **unproven with fluid-filled catheters**."
+      ]}
+    ],
+    "followup": "Which component of arterial pressure does oscillometric NIBP measure most and least accurately?"
+  }
+]

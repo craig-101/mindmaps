@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner draws three connected buckets and says: 'Use this model to explain what happens when we give a drug by intravenous infusion.'",
+    "questions": [
+      "Define the terms elimination, distribution, redistribution and excretion, and explain the compartment model.",
+      "In a one-compartment model, what determines the steady-state concentration and how long does it take to reach it?",
+      "Why do lipid-soluble drugs behave differently?",
+      "What is the effect site and why does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Terms and compartments", "points": [
+        "**Elimination** is anything removing drug from plasma; **distribution** is temporary uptake into tissues; **redistribution** is release back to plasma; **excretion** is metabolism plus loss of unchanged drug.",
+        "V1 is the central compartment; **Vss = V1 + V2 + V3**; drug enters and leaves only via the central compartment.",
+        "Inter-compartment clearance: **V1·k12 = V2·k21**; excretion clearance = **V1 × k10**.",
+        "In the **hydraulic analogy**, the height of fluid represents concentration."
+      ]},
+      {"h": "2. One-compartment", "points": [
+        "**Css = infusion rate / clearance**.",
+        "The rise is a **negative exponential**, taking about **5 half-lives** to reach steady state.",
+        "A **loading bolus = target concentration × V** gets there immediately.",
+        "The IV route gives the **most predictable plasma concentrations**."
+      ]},
+      {"h": "3. Multi-compartment", "points": [
+        "Lipid-soluble drugs such as **propofol and fentanyl have V3 much larger than V1**; charged drugs such as pancuronium behave as two-compartment.",
+        "With a fixed-rate infusion, steady state takes **hours**.",
+        "Rapid distribution into a large V3 means **slow redistribution** back out when the infusion stops.",
+        "Kinetic parameters **change in critical illness**."
+      ]},
+      {"h": "4. Effect site", "points": [
+        "Effect relates to the **effect-site concentration**, which lags behind plasma: the lag is described by **t½ keo**.",
+        "This **delays both onset and offset**.",
+        "t½ keo: **alfentanil 1.1 min, propofol 2.6 min, fentanyl 5.8 min**.",
+        "Either plasma or effect site can be targeted by TCI; **effect-site targeting is faster but gives a higher peak plasma concentration**."
+      ]}
+    ],
+    "followup": "How does a TCI pump respond when you reduce the target concentration?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner shows you a graph of context-sensitive half-times for propofol, fentanyl, alfentanil and remifentanil, and says: 'Explain this graph and how it influences your choice of drugs for a 6-hour TIVA case.'",
+    "questions": [
+      "What is the context-sensitive half-time?",
+      "Explain the curves for fentanyl and alfentanil.",
+      "Why are propofol and remifentanil suitable for long infusions?",
+      "What other measures of offset are there, and what are the limitations of TCI?"
+    ],
+    "answer": [
+      {"h": "1. Definition", "points": [
+        "The **time for plasma concentration to fall by 50%** after stopping an infusion; the **context is infusion duration**.",
+        "Longer infusions leave **less scope for distribution** to lower the concentration.",
+        "The maximum, after equilibrium, approaches the **terminal half-life**.",
+        "These are **half-times, not constant half-lives**."
+      ]},
+      {"h": "2. Fentanyl vs alfentanil", "points": [
+        "Alfentanil has a **pKa of 6.4 vs 8.5 for fentanyl**, so alfentanil is about **100 × more un-ionised**.",
+        "**Fentanyl has the shorter CSHT for infusions < 2 h**.",
+        "**Alfentanil's CSHT reaches its maximum at ~90 min**.",
+        "After a long infusion **fentanyl becomes long-acting**, so it is unsuitable for a 6-hour case."
+      ]},
+      {"h": "3. Propofol and remifentanil", "points": [
+        "Propofol's CSHT rises only from **~3 min to ~18 min after 12 h**: despite a large V3, **excretion exceeds redistribution** (clearance ~1900 ml/min).",
+        "**Remifentanil** undergoes ester hydrolysis with **very high clearance** and has a small Vss, so its **CSHT is nearly constant**.",
+        "Remifentanil **needs a postoperative analgesia plan**.",
+        "By contrast, **thiopental** infusions saturate metabolism (zero-order), produce active pentobarbital, and have a very prolonged offset."
+      ]},
+      {"h": "4. Offset measures and TCI", "points": [
+        "**Decrement times** describe any percentage fall (the 50% decrement time is the CSHT); the Diprifusor displays time to a set wake-up concentration.",
+        "Opioids alter wake-up time, so these are **only a guide**; Bailey's **mean effect time** is pharmacodynamically based.",
+        "TCI: enter weight and target; the pump **gives a bolus to fill V1, then a falling infusion rate**.",
+        "TCI parameters are **population averages**, so actual plasma concentrations vary."
+      ]}
+    ],
+    "followup": "Why does thiopental have such a prolonged offset after a burst-suppression infusion?"
+  }
+]

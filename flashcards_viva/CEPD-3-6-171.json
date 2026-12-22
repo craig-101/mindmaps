@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 40-year-old driver is brought in after a head-on collision. He has a seat-belt mark across his chest and abdomen. SpO₂ is 86% on 15 l/min oxygen, BP 75/40 mmHg, HR 135. The trachea is deviated to the left, the right chest is hyper-resonant and his neck veins are distended.",
+    "questions": [
+      "What is the diagnosis and what will you do immediately?",
+      "What is the significance of the seat-belt sign?",
+      "How would you recognise and manage a massive haemothorax?",
+      "How would you recognise and manage cardiac tamponade?"
+    ],
+    "answer": [
+      {"h": "1. Tension pneumothorax", "points": [
+        "Hypoxia, hypotension, tracheal deviation, **hyper-resonance and raised neck veins** indicate a right tension pneumothorax.",
+        "**Treat clinically: don't wait for a CXR.**",
+        "**Needle decompression, then a chest drain.**",
+        "Hypoxia is the **most serious effect** of chest trauma; protect the C-spine when managing the airway."
+      ]},
+      {"h": "2. Seat-belt sign", "points": [
+        "It carries a **4× risk of chest and 8× risk of abdominal injury**.",
+        "It is also associated with **myocardial contusion**, along with sternal fracture.",
+        "Injuries are often occult, so **repeat clinical and radiological assessment**."
+      ]},
+      {"h": "3. Massive haemothorax", "points": [
+        "Shock with **absent breath sounds and a dull percussion note**.",
+        "Less than **200 ml is not seen on CXR**.",
+        "Treat with **volume and a chest drain**.",
+        "Surgery if **> 1500 ml drains or 150–200 ml/h continues**."
+      ]},
+      {"h": "4. Cardiac tamponade", "points": [
+        "**Beck's triad: hypotension, raised CVP and muffled heart sounds**; a globular heart on CXR.",
+        "Give volume and perform **urgent pericardiocentesis**.",
+        "**Then thoracotomy**."
+      ]}
+    ],
+    "followup": "What are the ECG and laboratory findings of myocardial contusion?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old motorcyclist has a high-speed deceleration injury. He has a fractured sternum and scapula, a left flail segment and is hypoxic. The CXR shows a widened mediastinum and a left apical cap.",
+    "questions": [
+      "What is the concern, and why does it matter?",
+      "How will you confirm the diagnosis?",
+      "How would you manage his flail chest and lung contusion?",
+      "What are the principles of his ICU ventilation?"
+    ],
+    "answer": [
+      {"h": "1. Aortic injury", "points": [
+        "Traumatic aortic injury is the **second commonest cause of RTA death after head injury**, from deceleration; the **isthmus is involved in 90–98%**.",
+        "**85% die pre-hospital** and half the rest die within 48 h.",
+        "Clues: **sternal or scapular fracture** and paraplegia.",
+        "Craniotomy or laparotomy for bleeding takes priority **before aortic repair**."
+      ]},
+      {"h": "2. Diagnosis", "points": [
+        "CXR: wide mediastinum and apical cap, but **haemomediastinum on CXR has a poor PPV**.",
+        "**Aortography remains the gold standard.**",
+        "**Helical CT: sensitivity ~100%, specificity 83%**; TOE is also used."
+      ]},
+      {"h": "3. Flail chest and contusion", "points": [
+        "Flail: **≥ 3 ribs broken in ≥ 2 places**, with paradoxical movement and **always lung contusion**.",
+        "Lung contusion is the **commonest potentially lethal chest injury**.",
+        "O₂ and analgesia; **an epidural is safe and improves oxygenation**; CPAP/BiPAP; rib fixation if bilateral.",
+        "**Careful fluids**, because extravascular lung water is linked to mortality."
+      ]},
+      {"h": "4. ICU ventilation", "points": [
+        "Risks: **VAP, air leaks, empyema and ARDS**.",
+        "**Vt 6–8 ml/kg with higher PEEP**; HFOV is an option.",
+        "**Avoid prolonged neuromuscular blockade** because of polyneuropathy.",
+        "A persistent air leak with pneumothorax suggests **bronchial injury**: bronchoscopy, and a DLT can isolate the injured lung."
+      ]}
+    ],
+    "followup": "Which side does diaphragmatic rupture usually affect, and how is it diagnosed?"
+  }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Echo",
+  "stem": "A 78-year-old man with an ejection systolic murmur is referred for echocardiography before a hip replacement. Continuous-wave Doppler shows a peak transaortic velocity of 4 m/s.",
+  "lead": "What is the estimated peak pressure gradient across the aortic valve?",
+  "options": [
+   "8 mmHg",
+   "16 mmHg",
+   "32 mmHg",
+   "64 mmHg",
+   "128 mmHg"
+  ],
+  "answer": 3,
+  "explanation": "The modified Bernoulli equation gives the maximum gradient as 4v² = 4 × 16 = 64 mmHg. 16 mmHg results from omitting the constant (v²), and 32 or 128 mmHg from doubling errors."
+ },
+ {
+  "topic": "Avoid hypotension",
+  "stem": "A 75-year-old woman with severe aortic stenosis (AVA 0.7 cm²) has a general anaesthetic for a laparotomy. After induction her blood pressure falls from 150/80 to 85/50 mmHg with a heart rate of 70 beats per minute in sinus rhythm. An arterial line and central venous catheter are in place.",
+  "lead": "What is the most appropriate management?",
+  "options": [
+   "Repeated boluses of ephedrine",
+   "A glyceryl trinitrate infusion",
+   "Atropine to increase the heart rate",
+   "A phenylephrine infusion titrated to her baseline pressure",
+   "Insertion of a pulmonary artery catheter"
+  ],
+  "answer": 3,
+  "explanation": "Hypotension in AS starts a spiral of ischaemia and reduced contractility, so it should be treated promptly with a vasoconstrictor such as phenylephrine, norepinephrine or metaraminol, ideally by infusion, targeting the normal pre-anaesthetic pressure. Ephedrine and atropine cause tachycardia, which shortens diastolic coronary perfusion, and a PA catheter risks arrhythmias."
+ },
+ {
+  "topic": "Rhythm & volume",
+  "stem": "A 70-year-old man with severe aortic stenosis is anaesthetised for a bowel resection. He develops new atrial fibrillation with a ventricular rate of 130 beats per minute and his systolic pressure falls to 70 mmHg.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "Synchronised DC cardioversion",
+   "Intravenous digoxin loading",
+   "Fluid restriction and diuresis",
+   "Observation until the end of surgery",
+   "Anticoagulation then rate control"
+  ],
+  "answer": 0,
+  "explanation": "Patients with AS have a stiff hypertrophied ventricle that relies on atrial contraction for up to 40% of filling, so new AF should be cardioverted, especially under anaesthesia. Slow rate control or observation leaves the patient without atrial kick and tachycardic, worsening ischaemia."
+ },
+ {
+  "topic": "Echo",
+  "stem": "An 81-year-old woman with breathlessness has an echocardiogram before a colectomy. Her aortic valve area by the continuity equation is 0.7 cm², but the mean gradient is only 25 mmHg. The left ventricular ejection fraction is 25%.",
+  "lead": "What is the best interpretation of these findings?",
+  "options": [
+   "Mild aortic stenosis with an incidental cardiomyopathy",
+   "Moderate stenosis that needs no special precautions",
+   "Overestimation of severity caused by high flow",
+   "Measurement error, so the valve area should be ignored",
+   "Severe stenosis with the gradient underestimated by the failing ventricle"
+  ],
+  "answer": 4,
+  "explanation": "The pressure gradient is flow-dependent and falls when the left ventricle fails, so a low gradient underestimates severity; the valve area of 0.7 cm² indicates severe stenosis. High-flow states such as pregnancy or aortic regurgitation overestimate severity from the gradient, the opposite of this situation."
+ }
+]

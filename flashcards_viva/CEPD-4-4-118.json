@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A radiology nurse asks for your advice. A 4-year-old, 16 kg boy with autism needs a 45-minute MRI brain scan. The radiologist suggests oral sedation given by the ward team. He snores heavily at night.",
+    "questions": [
+      "Define sedation and distinguish conscious from deep sedation.",
+      "Why is sedating children for imaging difficult?",
+      "Are there any contraindications to sedation here?",
+      "What sedative options exist and how successful are they?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "**Sedation**: drowsy or asleep but rousable; **anaesthesia**: unrousable, and protective reflexes may fail.",
+        "**Conscious sedation**: responds to verbal command; deep sedation (US definition): purposeful response only to pain.",
+        "In the UK, **non-anaesthetists should give conscious sedation only**, with a wide margin of safety; deep sedation by non-anaesthetists is not advised."
+      ]},
+      {"h": "2. Difficulties", "points": [
+        "Sedation **calms but does not gain assent**; an uncooperative child needs restraint or sleep.",
+        "For imaging, **proving rousability defeats the aim** of keeping the child still.",
+        "Anaesthetic drugs have a **narrow sedation margin**; safer sedatives are less potent, may fail, are long-acting and unpredictable, and can cause paradoxical distress.",
+        "Play, hypnosis and play specialists help."
+      ]},
+      {"h": "3. Contraindications (SIGN)", "points": [
+        "**Sleep apnoea**, abnormal airway, raised ICP, reduced consciousness.",
+        "Respiratory or cardiac failure, neuromuscular disease, bowel obstruction.",
+        "Active RTI, allergy, refusal or distress.",
+        "His heavy snoring raises concern for sleep apnoea, so he may be better managed by an anaesthetist."
+      ]},
+      {"h": "4. Options", "points": [
+        "MRI needs immobility for up to 90 min; sedation succeeds in **80–97%**.",
+        "**Chloral up to 100 mg/kg** (1.6 g for him), or triclofos which is milder.",
+        "**Temazepam 1 mg/kg plus droperidol: 70% MRI success**; melatonin 2–10 mg: 55% for MRI, 80% for EEG.",
+        "Propofol is the best IV agent but causes apnoea, so it is for anaesthetists only."
+      ]}
+    ],
+    "followup": "How would you approach imaging in an infant under 3 months?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "In the emergency department a 6-year-old, 20 kg girl needs a forearm fracture manipulated. The ED team propose intranasal midazolam and fentanyl. She has been taking clarithromycin for a chest infection.",
+    "questions": [
+      "What are the risks of combining benzodiazepines and opioids?",
+      "Describe the doses of midazolam and its reversal.",
+      "What are the alternatives, nitrous oxide and ketamine?",
+      "What organisational standards should be in place?"
+    ],
+    "answer": [
+      {"h": "1. Combinations", "points": [
+        "Opioids **improve success and calm without sedating**, but add respiratory depression.",
+        "With **midazolam plus fentanyl, 5% needed naloxone**.",
+        "**Macrolides such as clarithromycin prolong midazolam action**.",
+        "Conscious sedation needs cooperation, which is **unlikely if the procedure is painful**."
+      ]},
+      {"h": "2. Midazolam and reversal", "points": [
+        "**Oral 0.5 mg/kg (max 20 mg)**: 10 mg for her.",
+        "**Intranasal 0.2 mg/kg** (4 mg): rapid but apnoea is possible.",
+        "**Flumazenil 20–30 µg/kg** with a risk of re-sedation; **naloxone 10 µg/kg IV**, repeated."
+      ]},
+      {"h": "3. Alternatives", "points": [
+        "**N₂O: 80% success** in ~8000 cases; above 50% or with other sedatives, loss of consciousness is possible.",
+        "**Ketamine** risks laryngospasm and apnoea, so be ready to manage laryngospasm.",
+        "Ketamine PONV 15–33%, hallucinations 3%."
+      ]},
+      {"h": "4. Organisation (Intercollegiate 2001)", "points": [
+        "Define **safe techniques per specialty**.",
+        "Staff must receive **sedation training**; appoint lead consultants.",
+        "Enforce **maximum doses and discharge criteria**.",
+        "Safety and success depend on staff skill and judgement."
+      ]}
+    ],
+    "followup": "Why do dental sedationists avoid a mouth gag when using nitrous oxide?"
+  }
+]

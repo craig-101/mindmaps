@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 55-year-old man with a BMI of 34 and treated hypertension is having a laparoscopic cholecystectomy. As CO₂ insufflation begins his HR falls from 70 to 35 beats/min. Ten minutes later, with an intra-abdominal pressure of 14 mmHg and 20° head-up tilt, his BP is 160/95 mmHg.",
+    "questions": [
+      "Why did he become bradycardic and what would you do?",
+      "Explain the cardiovascular effects of the pneumoperitoneum.",
+      "What are the respiratory effects and how does positioning alter them?",
+      "Why is CO₂ used, and what are the consequences of its absorption?"
+    ],
+    "answer": [
+      {"h": "1. Bradycardia", "points": [
+        "**Peritoneal stretch** causes vagal bradycardia, even asystole; it is **most likely at the start of insufflation**.",
+        "Routine atropine is not given; **treat bradycardia when it occurs**, and ask the surgeon to stop insufflating."
+      ]},
+      {"h": "2. Cardiovascular effects", "points": [
+        "IAP < 10 mmHg causes **autotransfusion, raising venous return and CO**.",
+        "IAP 10–20 mmHg **compresses the IVC, lowering venous return and CO**.",
+        "**SVR rises** from IAP and catecholamines, and rises more than CO falls, so **BP is maintained or rises** — as here.",
+        "IAP > 20 mmHg: CO and BP fall with a risk of ischaemia. Head-up tilt further reduces venous return, CO and BP, worse if hypovolaemic."
+      ]},
+      {"h": "3. Respiratory and positioning", "points": [
+        "The diaphragm shifts up so **FRC falls below closing volume**, causing V/Q mismatch, raised airway pressure and lower compliance.",
+        "Head down worsens FRC and atelectasis and can cause **endobronchial intubation**, so check tube position after tilting.",
+        "Head down raises venous return, poorly tolerated with a **stiff LV**.",
+        "Also: reduced renal blood flow and GFR, increased regurgitation risk, raised ICP and lower CPP."
+      ]},
+      {"h": "4. CO₂", "points": [
+        "CO₂ is **non-flammable, colourless and highly soluble in blood**, which limits the harm of gas embolism.",
+        "It is **absorbed from the peritoneum, raising PaCO₂**.",
+        "Direct and catecholamine effects raise HR and contractility, **worsening myocardial O₂ supply:demand**.",
+        "Increase minute ventilation guided by EtCO₂, but the **EtCO₂–PaCO₂ gap is unpredictable**, so check an ABG."
+      ]}
+    ],
+    "followup": "How would you recognise and manage CO₂ gas embolism?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A fit 28-year-old woman is listed as a day case for diagnostic laparoscopy. She asks if she can 'just have the mask' instead of a breathing tube, and is worried about sickness and shoulder pain.",
+    "questions": [
+      "When is an LMA acceptable, and what are its drawbacks?",
+      "What is your anaesthetic technique?",
+      "How will you provide analgesia?",
+      "Does regional or local anaesthesia have a role?"
+    ],
+    "answer": [
+      {"h": "1. LMA", "points": [
+        "An LMA is only for **short cases with low IAP and no reflux or obesity**.",
+        "It provides **no aspiration protection and no control of CO₂**.",
+        "**ETT with IPPV is safest**, particularly for long cases or reflux, and all cases may convert to open."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Benzodiazepine premed only if anxious; **H2 blocker or PPI if reflux or obesity**.",
+        "Avoid gastric distension; pass an orogastric tube if needed.",
+        "**Propofol infusion reduces PONV** for day cases; N₂O is controversial because of bowel distension and PONV.",
+        "Monitor EtCO₂ to keep normocapnia, and use a nerve stimulator to **avoid sudden movement**."
+      ]},
+      {"h": "3. Analgesia", "points": [
+        "**Paracetamol, NSAID and local anaesthetic** at port sites; remifentanil intraoperatively.",
+        "**Shoulder tip pain is not relieved by regional** techniques.",
+        "Intraoperative colloid has been associated with **less PONV and pain**."
+      ]},
+      {"h": "4. Regional and local", "points": [
+        "Epidural needs a **T2–T4 block**.",
+        "LA alone suits diagnostic procedures, using **N₂O as the gas, so no diathermy** can be used.",
+        "Laparoscopy gives **better FVC/FEV₁ and less ileus**, but keep monitoring in recovery."
+      ]}
+    ],
+    "followup": "Which patients have relative contraindications to laparoscopic surgery?"
+  }
+]

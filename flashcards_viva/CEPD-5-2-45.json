@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old woman (70 kg) with small bowel obstruction has been vomiting for 2 days. She is listed for an emergency laparotomy. HR 110, BP 105/65 mmHg. She has an NG tube in place.",
+    "questions": [
+      "What are her risk factors for aspiration, and how common is it?",
+      "How will you prepare for the RSI?",
+      "Describe your sequence of induction.",
+      "How is cricoid pressure applied correctly, and when should it be released?"
+    ],
+    "answer": [
+      {"h": "1. Aspiration risk", "points": [
+        "**Bowel obstruction, ileus and abdominal pathology**; other risks include delayed emptying (pain, opioids, alcohol), hiatus hernia, pregnancy and reduced consciousness.",
+        "Incidence is about **1 in 343 in ASA III–IV vs 1 in 8000 in ASA I–II**.",
+        "Acid aspiration causes **bronchospasm and pneumonitis**; solids cause **obstruction and lobar collapse** (Mendelson 1946)."
+      ]},
+      {"h": "2. Preparation", "points": [
+        "A **trained assistant** and full monitoring including **capnography**.",
+        "Suction and a **tipping trolley**.",
+        "**Wide-bore cannula** with a running drip.",
+        "A **planned failed intubation drill**: 50% of difficult intubations are not predicted."
+      ]},
+      {"h": "3. Sequence", "points": [
+        "**Pre-oxygenate for 3–5 min or until FEO₂ > 85%**.",
+        "Give a **pre-calculated induction dose followed by the NMB**; given her hypotension, **etomidate** (cardiovascularly stable) or **ketamine in shock** may be chosen over propofol, which drops BP.",
+        "Apply **cricoid before loss of consciousness**.",
+        "Place a cuffed tube, **confirm with ETCO₂, then release cricoid**; no IPPV before the cuff is inflated."
+      ]},
+      {"h": "4. Cricoid pressure", "points": [
+        "Press the **cricoid against the body of C5**.",
+        "**20 N (2 kg) while awake, rising to 20–40 N** after loss of consciousness.",
+        "**Hold until the cuff is inflated**, but **release if she actively vomits**.",
+        "It may **distort the view** or cause oesophageal tear; the assistant must be trained."
+      ]}
+    ],
+    "followup": "How would you extubate her at the end of surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'RSI has been taught for decades. Let's discuss the evidence for it and the choice of drugs.'",
+    "questions": [
+      "What is the history and evidence base for RSI?",
+      "Compare suxamethonium and rocuronium for RSI.",
+      "What is the role of opioids and other adjuncts?",
+      "What are the complications of RSI and how do you handle failed intubation?"
+    ],
+    "answer": [
+      {"h": "1. History and evidence", "points": [
+        "AAGBI 1950 reported **43 aspiration deaths**; suxamethonium arrived in 1951 and **Sellick described cricoid pressure in 1961**.",
+        "**No RCTs show that RSI reduces morbidity or mortality.**",
+        "Aspiration mortality is around **1 in 71,829** (Warner)."
+      ]},
+      {"h": "2. Sux vs rocuronium", "points": [
+        "**Suxamethonium** is fast on and off but has many side-effects: hyperkalaemia, myalgia, bradycardia, MH, and raised IOP, ICP and intragastric pressure.",
+        "Sux apnoea occurs in **0.001–0.03%**, lasting 20 min to hours.",
+        "**Rocuronium > 0.6 mg/kg gives conditions like sux**, better with an opioid, but lasts **much longer**.",
+        "**ORG-25969**, a chelating reversal agent, was in trials."
+      ]},
+      {"h": "3. Opioids and adjuncts", "points": [
+        "Opioids **reduce the pressor response and awareness**; an opioid is often appropriate.",
+        "**Alfentanil and remifentanil** are short-acting; naloxone is available if apnoea follows failed intubation.",
+        "Lidocaine 1.5 mg/kg or esmolol are alternatives.",
+        "Thiopental 3–7 mg/kg is the **fastest** induction agent, used where aspiration risk is highest; anaphylaxis 1 in 20,000."
+      ]},
+      {"h": "4. Complications", "points": [
+        "**Cannot ventilate a paralysed patient** — the key hazard.",
+        "Failed intubation: **wake the patient, maintaining cricoid pressure**.",
+        "Anaphylaxis and **awareness**.",
+        "Cricoid pressure can distort the view or cause oesophageal tear."
+      ]}
+    ],
+    "followup": "Why do solid and liquid aspiration produce different clinical pictures?"
+  }
+]

@@ -1,0 +1,20 @@
+[
+{"topic": "Buprenorphine",
+ "stem": "In a dose-ranging study, buprenorphine gives increasing analgesia at low and moderate doses, but analgesia falls when the dose is increased further.",
+ "lead": "Which mechanism best explains this bell-shaped dose–response curve?",
+ "options": ["Saturation of KOP receptors causing dysphoria", "High-dose activation of NOP receptors producing anti-analgesia", "Rapid MOP receptor down-regulation within minutes", "Blockade of voltage-gated sodium channels", "Conversion to an active MOP antagonist metabolite"],
+ "answer": 1,
+ "explanation": "Buprenorphine is a partial agonist at MOP and NOP receptors: at low to moderate doses MOP-mediated analgesia predominates, while at high doses NOP activation causes anti-analgesia. Supraspinal NOP activation is pronociceptive and anti-analgesic. Naloxone has no affinity for NOP."},
+{"topic": "KOP",
+ "stem": "A novel opioid agonist in early trials gives analgesia without respiratory depression. Volunteers report sedation, marked diuresis and unpleasant dysphoria.",
+ "lead": "At which receptor is this drug most likely acting?",
+ "options": ["MOP", "DOP", "NOP", "KOP", "Sigma"],
+ "answer": 3,
+ "explanation": "KOP agonists cause sedation, diuresis and dysphoria without respiratory depression; side effects have limited drugs such as spiradoline and enadoline. MOP and DOP activation both depress respiration. Sigma is no longer classed as an opioid receptor because it is not naloxone-sensitive."},
+{"topic": "Partial agonists",
+ "stem": "A patient taking high-dose sublingual buprenorphine for opioid dependence has a fractured femur. Standard doses of intravenous morphine give much less analgesia than expected.",
+ "lead": "Which mechanism best explains the poor response to morphine?",
+ "options": ["Buprenorphine occupies MOP receptors as a partial agonist and antagonises the full agonist", "Buprenorphine induces hepatic enzymes that metabolise morphine", "Morphine acts mainly at NOP receptors, which buprenorphine blocks", "Buprenorphine is a pure MOP antagonist", "Morphine cannot cross the blood–brain barrier in the presence of buprenorphine"],
+ "answer": 0,
+ "explanation": "Partial agonists such as buprenorphine can antagonise a full agonist by occupying the receptor while producing a smaller maximal effect. Clinical opioid analgesia is mediated mainly by MOP, not NOP. Buprenorphine is a partial agonist, not a pure antagonist."}
+]

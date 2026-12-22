@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 71-year-old man with an 85% symptomatic left internal carotid stenosis after a TIA is listed for carotid endarterectomy. He wishes to be awake. He has hypertension and ischaemic heart disease.",
+    "questions": [
+      "What are the risks and benefits of surgery?",
+      "What are the options for monitoring cerebral perfusion?",
+      "Describe the regional blocks you could use.",
+      "What complications of the blocks must you warn about?"
+    ],
+    "answer": [
+      {"h": "1. Risk and benefit", "points": [
+        "Surgery benefits **symptomatic stenosis >70%**.",
+        "**Perioperative stroke 2.2% overall**: 1.7% without prior CVA, 4.2% with prior stroke.",
+        "Combined MI and stroke mortality is <2%; GALA later found **no outcome difference between LA and GA**."
+      ]},
+      {"h": "2. Perfusion monitoring", "points": [
+        "At cross-clamping, the ipsilateral hemisphere **relies on the circle of Willis**.",
+        "**Awake neurological assessment is the gold standard**, e.g. squeezing a squeaky toy in the contralateral hand.",
+        "Alternatives: **stump pressure >50 mmHg** (no shunt needed), TCD, NIRS, EEG.",
+        "Awake monitoring **reduces shunt use to ~10%**, and shunts may increase microembolic stroke."
+      ]},
+      {"h": "3. Blocks", "points": [
+        "Need **C2–C4 dermatomes**.",
+        "**Deep cervical plexus**: line from mastoid to C6, marks every 1.5 cm; 22 G needle posterior and caudad 1–2 cm; **3 ml 0.5% bupivacaine at C2, C3, C4**.",
+        "**Superficial**: 10 ml 0.5% bupivacaine along the posterior border of SCM; easier and safer with the same supplementation and satisfaction.",
+        "Supplementation is needed in 53%: surgeon infiltrates lidocaine 0.5%, including the carotid sheath and behind the angle of the jaw."
+      ]},
+      {"h": "4. Block complications", "points": [
+        "Deep block: **intrathecal/epidural or intra-arterial injection**.",
+        "**Ipsilateral phrenic palsy in 60%**.",
+        "Expected: recurrent laryngeal nerve palsy and Horner's.",
+        "Superficial: haematoma and IV injection, which is why there is a trend to superficial blocks."
+      ]}
+    ],
+    "followup": "What would you do if he becomes unresponsive immediately after cross-clamping?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During carotid endarterectomy under superficial cervical plexus block, the patient is restless, his BP is 190/100 mmHg and he complains of pain at the angle of the jaw. Two hours after surgery the recovery nurse reports neck swelling.",
+    "questions": [
+      "How would you manage sedation and monitoring during awake CEA?",
+      "How do you manage his pain and blood pressure?",
+      "What practical measures keep the awake patient comfortable?",
+      "How would you manage the neck swelling?"
+    ],
+    "answer": [
+      {"h": "1. Sedation and monitoring", "points": [
+        "Benzodiazepine anxiolysis while **avoiding oversedation**.",
+        "Propofol for dissection but **awake at clamping**; small-dose opioid, remifentanil popular.",
+        "Monitor ECG, arterial line, SpO₂, ETCO₂ and neurology."
+      ]},
+      {"h": "2. Pain and BP", "points": [
+        "Retractor pain behind the angle of the jaw needs **local infiltration by the surgeon**.",
+        "**Control hypertension pre-operatively**; consider β-blockers for stroke/cardiac risk.",
+        "Treat the cause of hypotension and use vasopressors; give **fluids only to replace haemorrhage**."
+      ]},
+      {"h": "3. Comfort", "points": [
+        "Drape **'tent' over the face**; no heated mattress.",
+        "Arm board for the contralateral arm.",
+        "**Void beforehand**: no catheter needed; fluid rarely >1000 ml and avoid glucose."
+      ]},
+      {"h": "4. Neck swelling", "points": [
+        "**Haematoma threatens the airway and the carotid repair** and is an airway emergency.",
+        "Patients are observed for 3 h; only 2.3% need ITU/HDU.",
+        "New neurological deterioration needs **urgent ultrasound and re-exploration**."
+      ]}
+    ],
+    "followup": "What are your aims if CEA is performed under general anaesthesia instead?"
+  }
+]

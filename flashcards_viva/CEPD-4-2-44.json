@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 72-year-old man with ischaemic heart disease and chronic lung disease is listed for an open upper abdominal cancer resection. You propose a thoracic epidural. He asks whether it will make the operation safer or just less painful.",
+    "questions": [
+      "What are the physiological benefits of epidural analgesia after major surgery?",
+      "What does the trial evidence show about outcome?",
+      "Why have trials struggled to show a mortality benefit?",
+      "What risks would you discuss with him?"
+    ],
+    "answer": [
+      {"h": "1. Physiological benefits", "points": [
+        "Epidural **LA plus opioid gives complete dynamic analgesia**, controlling pain on movement, which opioid PCA does less predictably, and allows early mobilisation.",
+        "It **obtunds the surgical stress response** (neural, metabolic and endocrine activation that triggers coagulation and inflammation and leads to MI, VTE, ileus, catabolism and confusion).",
+        "**Pulmonary**: less atelectasis and chest infection, better postoperative oxygenation, because he can breathe deeply, cough and do physiotherapy, and reflex diaphragm inhibition is blocked.",
+        "**Cardiovascular**: reduced sympathetic activity improves myocardial O₂ supply:demand and reduces postoperative MI; **gut**: blocking sympathetic reflexes reduces ileus and allows early enteral feeding."
+      ]},
+      {"h": "2. Outcome trials", "points": [
+        "**Yeager 1987** showed reduced mortality but was small and stopped early.",
+        "A **meta-analysis of 141 RCTs** suggested a 30% reduction in mortality.",
+        "The **MASTER trial (Rigg)** found no mortality difference but fewer pulmonary and VTE events.",
+        "So there is **no convincing mortality benefit**, but complications are reduced; benefit favours **high-risk patients having major surgery**, like him."
+      ]},
+      {"h": "3. Why no mortality benefit", "points": [
+        "**Low baseline mortality** means trials are underpowered.",
+        "Better end-points might be **quality of recovery** or length of stay as a surrogate.",
+        "**Epidural failure** dilutes the effect: in MASTER only 50% were satisfactory on intention to treat; McLeod found one-third of 600 failed.",
+        "**Analgesia alone is not enough**: the benefit is greatest as part of a multimodal enhanced recovery programme."
+      ]},
+      {"h": "4. Risks", "points": [
+        "**Dural puncture 0.32–1.23%**.",
+        "**Epidural haematoma 0.0004–0.03%** and **abscess 0.01–0.05%**.",
+        "**Hypotension 3–30%** and motor block 3%.",
+        "He should not have an epidural if he has a coagulopathy, and thromboprophylaxis timing must follow protocols."
+      ]}
+    ],
+    "followup": "How does an epidural affect blood coagulation and graft patency after vascular surgery?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the ward on day 1 after a laparotomy. The patient's thoracic epidural has needed repeated top-ups overnight; he now has a unilateral block, pain on coughing and a blood pressure of 85/50 mmHg. The catheter dressing is wet.",
+    "questions": [
+      "Why do epidurals fail, and how common is it?",
+      "How would you manage this situation?",
+      "When would you avoid an epidural or remove the catheter?",
+      "What other elements of perioperative care improve recovery?"
+    ],
+    "answer": [
+      {"h": "1. Failure", "points": [
+        "Failure is common: **McLeod found one-third of 600 epidurals failed**; in MASTER only **50% were satisfactory** on intention to treat.",
+        "Causes include **leaks, dislodgement, patchy and unilateral blocks**, all suggested here.",
+        "System factors include **lack of HDU beds and pain team time**.",
+        "Failed epidurals undermine any outcome benefit."
+      ]},
+      {"h": "2. Management", "points": [
+        "**Resite a poorly working epidural early** rather than persisting.",
+        "Poor blocks needing **many top-ups cause more hypotension**, as here.",
+        "Treat the hypotension (incidence 3–30% with epidurals) while sorting out the analgesia.",
+        "If the epidural cannot be made to work, he needs an alternative, e.g. **opioid PCA**, though this is less predictable for pain on movement."
+      ]},
+      {"h": "3. Selection and removal", "points": [
+        "**Avoid if coagulopathy**, and follow protocols for timing with thromboprophylaxis.",
+        "Epidurals are **contraindicated in overt sepsis**.",
+        "**Catheters left > 3 days increase abscess risk** (abscess 0.01–0.05%).",
+        "Haematoma is rare (0.0004–0.03%), but anticoagulant timing should follow ASRA/ESRA guidance."
+      ]},
+      {"h": "4. Enhanced recovery (Kehlet)", "points": [
+        "**Minimal surgical injury and normothermia**.",
+        "Avoid **opioids, fluid and Na⁺ excess, and long fasts**.",
+        "**Early feeding** and sitting out on the day of surgery.",
+        "With this approach, median stay after colectomy was **2 days**; ERAS now often favours laparoscopy with spinal or wound catheters over routine epidurals."
+      ]}
+    ],
+    "followup": "Why is length of hospital stay used as a surrogate outcome measure in epidural trials?"
+  }
+]

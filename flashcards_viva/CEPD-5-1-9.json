@@ -1,0 +1,113 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70 kg primigravida in early labour on a midwife-led unit asks for pain relief. The midwife plans to give intramuscular pethidine. She has severe pregnancy-induced hypertension.",
+    "questions": [
+      "What dose of pethidine would a midwife give, and how effective is it?",
+      "Why is pethidine a poor choice for this woman?",
+      "What are the effects of pethidine on the fetus and neonate?",
+      "What non-drug measures have evidence behind them?"
+    ],
+    "answer": [
+      {"h": "1. Dose and efficacy", "points": [
+        "Midwives give **1 mg/kg IM, maximum 150 mg**, so 70 mg for her.",
+        "Pethidine is the **most used opioid despite poor efficacy**: its **sedation is often mistaken for analgesia**.",
+        "It **delays gastric emptying**.",
+        "Combined with Entonox it causes **desaturation** (hypoventilation)."
+      ]},
+      {"h": "2. Severe PIH", "points": [
+        "Its metabolite **normeperidine (norpethidine) is a convulsant**.",
+        "Pethidine should therefore be **avoided in severe PIH**, where the seizure threshold matters.",
+        "Alternatives include **morphine 2–5 mg IV or 5–10 mg IM**, or fentanyl (75–100 × morphine, no active metabolites).",
+        "Nalbuphine, meptazinol and tramadol are other options; diamorphine gave poor relief in about 50% compared with pethidine."
+      ]},
+      {"h": "3. Fetal and neonatal effects", "points": [
+        "Maternal–fetal **equilibrium occurs within 6 min**.",
+        "The **peak fetal level is 2–3 h after an IM dose**, so delivery at that time is most affected.",
+        "**Ion trapping** concentrates it in the fetus, worse when the fetus is acidotic.",
+        "Neonatal half-life is **13 h, and 62 h for norpethidine**."
+      ]},
+      {"h": "4. Non-drug measures", "points": [
+        "**Continuous support** (Cochrane, 15 RCTs, 12 791 women) reduces intrapartum analgesia use, operative birth and dissatisfaction, with no disadvantages.",
+        "**TENS** works by gate theory but 8 RCTs found no analgesic effect; **immersion** is popular but does not reduce pain (Cochrane).",
+        "**Water blocks**: 0.1 ml injected at 4 sacral points, lasting 45–90 min; hypnosis fails in the 10–20% not susceptible.",
+        "Clear information **increases her sense of control**; satisfaction depends on good relief and pain matching expectations."
+      ]}
+    ],
+    "followup": "Why does fetal acidosis increase the amount of pethidine in the fetus?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old, 80 kg woman in established labour requests analgesia, but neuraxial block is contraindicated. The obstetric team asks you to set up a remifentanil PCA.",
+    "questions": [
+      "Why is remifentanil suited to labour analgesia?",
+      "What regimen would you use?",
+      "What are the risks and how would you monitor her?",
+      "How does fentanyl PCA compare?"
+    ],
+    "answer": [
+      {"h": "1. Pharmacology", "points": [
+        "Remifentanil is **hydrolysed by red cell and tissue esterases**.",
+        "This metabolism is **non-saturable, so it does not accumulate**.",
+        "Its **terminal half-life is < 10 min**.",
+        "Its **context-sensitive half-time is 3 min** compared with 44 min for alfentanil, so its effect wears off quickly."
+      ]},
+      {"h": "2. Regimen", "points": [
+        "**Bolus 0.25–0.5 µg/kg**, i.e. 20–40 µg for her.",
+        "**Lockout 2 min**.",
+        "**Avoid a background infusion**, which increases maternal side-effects.",
+        "It is particularly useful when an **epidural is contraindicated**."
+      ]},
+      {"h": "3. Risks and monitoring", "points": [
+        "**Maternal desaturation** and transient fetal heart rate changes occur.",
+        "She needs **close monitoring ± supplemental oxygen**.",
+        "Current UK (OAA) guidance requires **1:1 midwifery care and continuous SpO₂**.",
+        "Opioid PCA needs close **maternal and neonatal** monitoring."
+      ]},
+      {"h": "4. Fentanyl PCA", "points": [
+        "**Load 50 µg, bolus 20 µg, lockout 5 min**.",
+        "It is **less effective than epidural** but satisfaction is similar.",
+        "Neonates may have **SpO₂ < 90% in the first 12 h**.",
+        "Fentanyl has **no active metabolites**, unlike pethidine."
+      ]}
+    ],
+    "followup": "How would you recognise and respond to maternal desaturation during remifentanil PCA?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner hands you an Entonox cylinder and says: 'This is the most widely used inhalational analgesic on the delivery suite. Tell me about it.'",
+    "questions": [
+      "What is Entonox and how quickly does it work?",
+      "How should women be taught to use it?",
+      "What are its side-effects and hazards?",
+      "Can volatile agents be used in labour, and what about staff exposure?"
+    ],
+    "answer": [
+      {"h": "1. Properties", "points": [
+        "Entonox is **50% N₂O in O₂**.",
+        "N₂O has a low **blood:gas coefficient of 0.47**, so onset is rapid.",
+        "Peak effect takes **about 10 breaths or 50 s**.",
+        "It gives **no or only slight analgesia in 25–48%** of women."
+      ]},
+      {"h": "2. Technique", "points": [
+        "Because peak effect takes about 50 s, inhalation must be **timed so that effect coincides with the peak of the contraction**.",
+        "Train women to **start before the contraction peaks**.",
+        "Clear information improves the sense of control.",
+        "Adding **isoflurane 0.2–0.25%** to Entonox improves the analgesia it provides."
+      ]},
+      {"h": "3. Hazards", "points": [
+        "**Drowsiness and nausea**; loss of consciousness in 0.4%.",
+        "**Hyperventilation reduces uterine blood flow**.",
+        "With **pethidine** it causes hypoventilation and desaturation.",
+        "N₂O **inactivates vitamin B12**, inhibiting methionine synthase."
+      ]},
+      {"h": "4. Volatiles and exposure", "points": [
+        "**Isoflurane 0.2–0.25% added to Entonox** gives better analgesia.",
+        "**Desflurane** caused amnesia in 23% versus 0%; **sevoflurane 2–3%** must be given by an anaesthetist.",
+        "**HSE exposure limits**: N₂O 100 ppm, isoflurane 50 ppm.",
+        "Delivery suites should be **scavenged** to meet these limits."
+      ]}
+    ],
+    "followup": "What is the mechanism by which prolonged nitrous oxide exposure affects vitamin B12?"
+  }
+]

@@ -1,0 +1,138 @@
+{
+ "title": "Paediatric ventilatory support",
+ "source": "CEACCP",
+ "citation": "Stewart D. Contin Educ Anaesth Crit Care Pain 2004;4(6):197–201.",
+ "doi": "10.1093/bjaceaccp/mkh053",
+ "tagline": "Lung mechanics in ALI, lung-protective ventilation, PRVC, HFOV, liquid ventilation and adjuncts in children",
+ "centre": [
+  "Paediatric",
+  "Ventilation"
+ ],
+ "leftHeading": "Lung mechanics & protection",
+ "rightHeading": "Modes & adjuncts",
+ "left": [
+  {
+   "h": "Ventilator lung injury",
+   "items": [
+    "PPV triggers inflammation even in normal lung",
+    "Overdistension above upper inflection point",
+    "Shear injury from cyclical derecruitment",
+    "Amato 1993: lung protection ↓ mortality"
+   ]
+  },
+  {
+   "h": "Three alveolar groups",
+   "items": [
+    "Normal: normal compliance and surfactant",
+    "Recruitable: ↓ compliance, shorter Tc",
+    "Unrecruitable: no gas exchange",
+    "Normal alveoli overdistend preferentially"
+   ]
+  },
+  {
+   "h": "Pressure limits",
+   "items": [
+    "Max transalveolar gradient 30–35 cmH₂O",
+    "Mortality ↑ above peak ~32 cmH₂O",
+    "Normal Vt needs 8–12 cmH₂O gradient",
+    "Lungs 2, chest wall 6–10 cmH₂O"
+   ]
+  },
+  {
+   "h": "PV loops",
+   "items": [
+    "Recruitable loop shifted to right",
+    "Diverging loops narrow safe pressure band",
+    "Composite LIP reflects sick alveoli",
+    "Separate loops → HFO; insufficient → ECMO"
+   ]
+  },
+  {
+   "h": "Physiological response",
+   "items": [
+    "Grunting generates intrinsic PEEP",
+    "Tachypnoea keeps MV with small Vt",
+    "Normal Vt too costly, overdistends",
+    "Kussmaul: large-Vt effortless tachypnoea"
+   ]
+  },
+  {
+   "h": "Open lung concept",
+   "items": [
+    "PEEP at/above LIP of normal alveoli",
+    "Limit Vt below elastic limit",
+    "Pressure control: decelerating flow",
+    "Permissive hypercapnia as Vt falls"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Patient–ventilator fit",
+   "items": [
+    "Chasing normal gases ↑ pressure, damage",
+    "Cytokine cascade → multiorgan failure",
+    "Tune to needs: ↓ sedation, ↓ LOS",
+    "Short Ti very unpleasant; long Ti tolerated"
+   ]
+  },
+  {
+   "h": "PRVC",
+   "items": [
+    "Pressure control + guaranteed volume",
+    "Breath-by-breath compliance calculation",
+    "Always ≥ 1 breath behind; leak problems",
+    "Best when strict MV needed (brain injury)"
+   ]
+  },
+  {
+   "h": "HFO principles",
+   "items": [
+    "CPAP + oscillation, Vt < dead space",
+    "Recruit to top of PV loop, then ↓ MAP",
+    "Ventilate on deflation limb",
+    "Use early, not as rescue"
+   ]
+  },
+  {
+   "h": "HFO settings",
+   "items": [
+    "Oxygenation ← MAP",
+    "CO₂ clearance ← amplitude (ΔP)",
+    "↓ Frequency ↑ Vt and CO₂ clearance",
+    "I:E 1:2; 1:1 ↑ CO₂ loss but gas trapping"
+   ]
+  },
+  {
+   "h": "HFO gas exchange",
+   "items": [
+    "Radial convection: most significant",
+    "Asymmetric velocity profiles, Taylor dispersal",
+    "Pendelluft, cardiogenic mixing, diffusion",
+    "ΔP: piston ≤ 130, trachea 10–15 cmH₂O"
+   ]
+  },
+  {
+   "h": "Other adjuncts",
+   "items": [
+    "iNO 20 ppm; continue if PaO₂ ↑ > 20%",
+    "iNO best in pulmonary hypertension",
+    "PLV: perfluorocarbon to FRC, experimental",
+    "TGI washes dead space; antioxidants"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Ventilate between lower and upper inflection points",
+  "Keep peak/transalveolar pressure below ~30–32 cmH₂O",
+  "Pressure control's decelerating flow protects normal alveoli",
+  "HFO: MAP controls oxygenation, amplitude controls CO₂",
+  "Adjuncts do not replace a lung protection strategy"
+ ],
+ "tips": [
+  "Avoid muscle relaxation on HFO where possible",
+  "Withdraw iNO promptly if no response: avoids dependence",
+  "TGI ineffective if hypercarbia is from low pulmonary flow",
+  "2004 review: PALICC (2015, 2023) now guides paediatric ARDS; HFOV benefit unproven, ARDSNet-style limits standard"
+ ]
+}

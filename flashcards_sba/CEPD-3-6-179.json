@@ -1,0 +1,20 @@
+[
+{"topic": "Reason's classification",
+ "stem": "An experienced anaesthetist, busy on a fast-moving list and distracted by a question from a colleague, draws up the wrong drug from an ampoule that looks similar to the intended one. He knows exactly which drug he meant to use.",
+ "lead": "Which type of error does this represent in Reason's classification?",
+ "options": ["Rule-based mistake", "Knowledge-based mistake", "Violation", "Skill-based slip", "Latent error"],
+ "answer": 3,
+ "explanation": "Skill-based slips and lapses, the commonest errors, occur during automatic 'auto-pilot' processing when attention is diverted, even though the intention is correct. Rule-based and knowledge-based errors are mistakes in the plan itself, and a latent error is a hidden system flaw rather than the act at the sharp end."},
+{"topic": "Swiss cheese model",
+ "stem": "An investigation into a drug error finds that similar-looking ampoules were stored side by side, there was no second check, staffing was short and the list was overrunning. The trainee who gave the drug is shaken and the department asks how to prevent a recurrence.",
+ "lead": "Which response is most likely to reduce the risk of recurrence?",
+ "options": ["Correct the latent system flaws identified", "Suspend the trainee from clinical duties", "Issue a written warning to all staff", "Add a detailed protocol for every drug", "Refer the case for legal review"],
+ "answer": 0,
+ "explanation": "In the Swiss cheese model harm follows when an active failure lines up with latent errors in the system, so fixing the latent flaws is most effective; removing individuals rarely helps. Excess rules encourage violations, and blame encourages concealment."},
+{"topic": "Reason's classification",
+ "stem": "A trainee faces a sudden, unfamiliar intraoperative crisis that none of her protocols cover. Under stress she fixates on one possible cause, loses track of the overall situation and fails to notice a worsening trend on the monitor.",
+ "lead": "Which type of error best describes this?",
+ "options": ["Skill-based slip", "Skill-based lapse", "Rule-based mistake", "Violation", "Knowledge-based mistake"],
+ "answer": 4,
+ "explanation": "Knowledge-based errors arise in novel situations requiring slow conscious reasoning, which fails under stress, with loss of situation awareness. Rule-based mistakes involve applying a wrong or inadequate rule to a familiar problem, and slips and lapses occur in automatic skilled actions."}
+]

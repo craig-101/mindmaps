@@ -1,0 +1,20 @@
+[
+{"topic": "Signalling",
+ "stem": "A cannabinoid agonist is applied to a dorsal horn slice preparation, and release of excitatory neurotransmitter from primary afferent terminals falls.",
+ "lead": "Which mechanism best explains this effect of CB1 receptor activation?",
+ "options": ["Gs coupling increasing cAMP and opening chloride channels", "Direct opening of a ligand-gated sodium channel", "Activation of NMDA receptors on the presynaptic terminal", "Gi coupling reducing cAMP, inhibiting voltage-gated Ca²⁺ channels and increasing K⁺ conductance", "Inhibition of fatty acid amide hydrolase"],
+ "answer": 3,
+ "explanation": "CB1 is Gi-coupled: it inhibits adenylate cyclase, blocks voltage-gated Ca²⁺ channels and increases inwardly rectifying K⁺ conductance, so the terminal hyperpolarises and releases less transmitter. FAAH inhibition raises anandamide levels but is not the receptor mechanism. CB1 is a G protein-coupled receptor, not a ligand-gated channel."},
+{"topic": "Sites of action",
+ "stem": "A drug company wants a cannabinoid analgesic for inflammatory pain that avoids sedation, memory impairment and other central side effects.",
+ "lead": "Which receptor target is most suitable?",
+ "options": ["Centrally acting CB1 agonist", "Selective CB2 agonist", "CB1 antagonist", "VR1 (capsaicin receptor) agonist", "Partial CB1 agonist such as THC"],
+ "answer": 1,
+ "explanation": "CB2 receptors are found mainly on immune cells; agonists reduce mast cell degranulation and inflammatory pain without CNS effects. CB1 receptors are abundant in the hippocampus, basal ganglia and cerebellum, which causes the cognitive and motor side effects. THC is a partial CB1 agonist with central effects."},
+{"topic": "Animal evidence",
+ "stem": "In animal models of peripheral nerve injury, opioids lose much of their analgesic potency, but cannabinoids still reduce hyperalgesia.",
+ "lead": "Which finding best explains this difference?",
+ "options": ["Nerve injury down-regulates opioid receptors but spares CB1 receptors", "Cannabinoids are full agonists, whereas opioids are partial agonists", "Nerve injury up-regulates FAAH, raising anandamide levels", "Cannabinoids act only on CB2 receptors on immune cells", "Cannabinoids block sodium channels like local anaesthetics"],
+ "answer": 0,
+ "explanation": "After nerve injury, opioid receptors are reduced while CB1 receptors are spared, so cannabinoids keep their efficacy in neuropathic models. THC is only a partial agonist. FAAH breaks anandamide down, so more FAAH would lower anandamide levels, not raise them."}
+]

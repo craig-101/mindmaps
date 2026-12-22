@@ -1,0 +1,20 @@
+[
+{"topic": "Surveillance",
+ "stem": "A 60-year-old man has been ventilated on the ICU for 6 days after emergency surgery. He has a central venous catheter, an arterial line and a urinary catheter. He develops a fever and blood cultures grow a Gram-positive organism.",
+ "lead": "What is the most likely source of the bacteraemia?",
+ "options": ["Urinary catheter", "Central venous catheter", "Surgical wound", "Ventilator-associated pneumonia", "Peripheral arterial line"],
+ "answer": 1,
+ "explanation": "About two-thirds of hospital-acquired bacteraemias come from intravascular devices, with central venous catheters the commonest source. Gram-positive organisms such as S. aureus and coagulase-negative staphylococci now predominate, and CoNS cause 39% of bloodstream infections."},
+{"topic": "Hand hygiene",
+ "stem": "A doctor examines a patient with MRSA in a side room on the ICU while wearing gloves and an apron. She removes them and is about to examine the next patient in the bay.",
+ "lead": "What is the most important action before she examines the next patient?",
+ "options": ["Put on a new pair of gloves only", "Change her apron only", "Decontaminate her hands with soap and water or alcohol gel", "Wear a HEPA mask", "Nothing further, as gloves were worn"],
+ "answer": 2,
+ "explanation": "Hand washing is the best single preventive measure, and gloves are not a substitute; hands must be washed after gloves are removed. Poor hand hygiene accounts for about 40% of transmission. HEPA masks are for smear-positive tuberculosis."},
+{"topic": "Stewardship strategies",
+ "stem": "A ventilated patient who has had several courses of antibiotics develops severe ventilator-associated pneumonia with septic shock. There is a high local rate of multi-resistant organisms. Cultures have been sent but will take 48 hours.",
+ "lead": "Which antibiotic strategy is most appropriate?",
+ "options": ["Wait for culture results before starting antibiotics", "Start a narrow-spectrum agent and broaden if he deteriorates", "Rely on selective digestive decontamination alone", "Start a carbapenem plus a glycopeptide and narrow once sensitivities are known", "Rotate to whichever class the unit is cycling this month"],
+ "answer": 3,
+ "explanation": "Early appropriate antibiotic therapy reduces mortality, and up to 30% of VAP is treated inadequately. De-escalation, starting broad with a carbapenem and glycopeptide then narrowing when sensitivities are known, is reserved for the sick patient at risk of multi-resistant infection. SDD reduces pneumonia but not survival."}
+]

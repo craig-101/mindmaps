@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 64-year-old, 75 kg man with COPD (FEV₁ 1.4 litres) is listed for right upper lobectomy via posterolateral thoracotomy. He is anxious about pain.",
+    "questions": [
+      "Why is thoracotomy so painful, and what is the nerve supply involved?",
+      "Why does good analgesia matter in this patient?",
+      "What are the principles of post-thoracotomy analgesia?",
+      "Discuss thoracic epidural analgesia, including its drawbacks."
+    ],
+    "answer": [
+      {"h": "1. Sources of pain", "points": [
+        "Posterolateral is the most common incision, giving most access, and spans **T3 to T7–8 (~6 dermatomes)**; lung surgery uses the 5th ICS.",
+        "**Intercostals** supply skin, muscle and parietal pleura; the **vagus** lung and mediastinum; the **phrenic** diaphragmatic pleura; lat dorsi/serratus C5–C7.",
+        "Rib retraction causes **intercostal neuritis**; drains at 8th–9th ICS often lie outside the block.",
+        "Costovertebral ligament damage, costochondral dislocation, shoulder pain and anxiety add to it."
+      ]},
+      {"h": "2. Why it matters", "points": [
+        "Poor analgesia causes **shallow breaths and weak cough → atelectasis**, hypoxaemia, hypercapnia and respiratory failure.",
+        "It increases **sympathetic tone, MVO₂ and arrhythmias**.",
+        "It delays mobility, raising DVT risk and prolonging stay.",
+        "**Only dynamic analgesia consistently reduces respiratory complications**."
+      ]},
+      {"h": "3. Principles", "points": [
+        "Aim for **dynamic analgesia**: free movement, deep breathing and effective cough.",
+        "**Numerical rating scores** are most reproducible.",
+        "**Pre-op counselling** reduces the psychological component, important for him.",
+        "Regional/neuraxial techniques are best if not contraindicated, within a balanced multimodal approach."
+      ]},
+      {"h": "4. Thoracic epidural", "points": [
+        "**Gold standard**, sited at the midpoint of the incision; thoracic beats lumbar through **LA–opioid synergy**.",
+        "Levobupivacaine with fentanyl or diamorphine as infusion and/or PCEA, boosted before physio.",
+        "Drawbacks: **failure up to 15%**; **bilateral sympathectomy → hypotension**.",
+        "**Intercostal motor block can impair cough when FEV₁ is low**, relevant to him; contraindicated in sepsis (e.g. empyema)."
+      ]}
+    ],
+    "followup": "Which component of post-thoracotomy pain escapes a working epidural, and why?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old, 60 kg woman is having a thoracotomy for lung resection. She declines a thoracic epidural after a bad experience with one previously.",
+    "questions": [
+      "Describe paravertebral block for thoracotomy.",
+      "How would you use intrathecal morphine, and what dose would you give?",
+      "What are the risks of intrathecal morphine and how would you monitor her?",
+      "What other techniques and adjuncts could you use?"
+    ],
+    "answer": [
+      {"h": "1. Paravertebral", "points": [
+        "The paravertebral space is a **wedge lateral to the intervertebral foramen**.",
+        "It produces **unilateral sympathetic and motor block**, so **less hypotension and better lung function**.",
+        "**Bupivacaine 0.25–0.5% at 10–15 ml/h**.",
+        "It is now favoured over epidural in many thoracic guidelines."
+      ]},
+      {"h": "2. Intrathecal morphine", "points": [
+                "**Low lipid solubility** lets it spread rostrally to the thoracic segments.",
+        "Dose **10–15 µg/kg for over-70s** (600–900 µg for her); 15–20 µg/kg under 70.",
+        "**Onset 1–2 h, lasting 12–24 h**: cover intra-op with remifentanil or fentanyl, and plan for when it wears off."
+      ]},
+      {"h": "3. Risks and monitoring", "points": [
+        "**Delayed respiratory depression needing intubation in 1–2%**.",
+        "Milder depression (PaCO₂ >7 kPa, RR <6) **in up to 25%**.",
+        "**Monitor RR and sedation every 30–60 min for ≥24 h**.",
+        "Itch, urinary retention, PONV and headache."
+      ]},
+      {"h": "4. Others", "points": [
+        "**Intercostal blocks** are short-lived and miss the posterior division.",
+        "**Interpleural** LA pools and is lost via drains.",
+        "Cryoneurolysis lasts 3 months but causes neuralgia; rare now.",
+        "**Multimodal**: paracetamol, NSAID (watch renal function in 'dry' thoracic patients), PCA."
+      ]}
+    ],
+    "followup": "How does a muscle-sparing thoracotomy alter postoperative pain compared with a posterolateral approach?"
+  }
+]

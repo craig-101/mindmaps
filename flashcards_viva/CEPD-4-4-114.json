@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 28-year-old primigravida in established labour at term requests an epidural. Her partner has read that epidurals slow labour, increase the chance of a caesarean section and cause long-term back pain, and asks you to explain the risks.",
+    "questions": [
+      "What is the evidence that epidurals affect the caesarean section and instrumental delivery rates?",
+      "What effect do epidurals have on the duration of labour?",
+      "What about back pain and the baby?",
+      "Why is the evidence in this area difficult to interpret?"
+    ],
+    "answer": [
+      {"h": "1. Mode of delivery", "points": [
+        "Epidurals give **superior analgesia** to other methods, though not always greater maternal satisfaction.",
+        "RCTs show **no increase in caesarean section rate**, and impact studies show no increase in operative delivery.",
+        "An RCT meta-analysis found an **odds ratio of 2.19 for instrumental delivery**, but impact studies of 37 000 women found no increase; obstetric management is a major factor.",
+        "**Low-dose techniques reduce instrumental delivery**: in COMET, mobile regimens gave a 25% reduction."
+      ]},
+      {"h": "2. Duration of labour", "points": [
+        "The **first stage is about 42 min longer** and the **second stage about 14 min longer**.",
+        "A prolonged second stage is defined as **> 3 h in primiparae and > 2 h in multiparae**.",
+        "More **oxytocin augmentation** is used.",
+        "A **fluid preload can reduce contractions for up to 1 h**, and it does not prevent low-dose hypotension anyway."
+      ]},
+      {"h": "3. Back pain and fetus", "points": [
+        "RCTs show **no increase in postpartum back pain**.",
+        "About **50% of women have back pain at 6 months** regardless.",
+        "There is **no consistent change in fetal pH or Apgar scores**.",
+        "A **transient fetal bradycardia** can occur after onset of the block."
+      ]},
+      {"h": "4. Evidence problems", "points": [
+        "**Retrospective studies** suffer from **selection bias**, as women who choose epidurals differ from those who do not.",
+        "**Impact studies** (before and after an epidural service starts) are confounded by changes over time.",
+        "**RCTs** are hard to blind and have high crossover.",
+        "About 25% of UK women and 66% in the USA have epidurals."
+      ]}
+    ],
+    "followup": "She develops a temperature of 38.2°C after 14 hours of labour with an epidural. How would you interpret this?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are setting up a labour epidural service. Talk me through your choice of drugs, the regimen you would use and what the COMET trial showed.'",
+    "questions": [
+      "What did the COMET trial compare and show?",
+      "Which local anaesthetic would you use and why?",
+      "What do neuraxial opioids add, and at what cost?",
+      "How would you establish and maintain the block, and can she walk?"
+    ],
+    "answer": [
+      {"h": "1. COMET (2001)", "points": [
+        "**1054 primiparae** randomised to traditional **bupivacaine 0.25%**, **CSE** or **low-dose infusion (LDI)**.",
+        "The mobile (low-dose) groups had a **25% reduction in instrumental delivery**.",
+        "There was **no increase in caesarean section** rate.",
+        "LDI used **twice as much fentanyl as CSE**."
+      ]},
+      {"h": "2. Local anaesthetic", "points": [
+        "**Levobupivacaine** has an MLAC potency ratio of 0.98 to bupivacaine and is about **50% safer**.",
+        "**Ropivacaine** has a potency 0.6 that of bupivacaine; ropivacaine 0.15% equals bupivacaine 0.1% for motor block, so it has **no true sensory–motor advantage**.",
+        "A typical low-dose mix is **bupivacaine 0.1% with fentanyl 2 µg/ml**.",
+        "For theatre, **lidocaine 1.5–2% with adrenaline**."
+      ]},
+      {"h": "3. Neuraxial opioids", "points": [
+        "They are **LA-sparing and reduce motor block**.",
+        "**Pruritus** affects up to 48%, with 17% needing treatment.",
+        "**Intrathecal fentanyl 5 µg** is about as effective as 15–25 µg, with less itch.",
+        "Low-dose LA plus opioid reduces motor block and instrumental delivery."
+      ]},
+      {"h": "4. Regimens and mobility", "points": [
+        "**CSE**: intrathecal bupivacaine 2.5 mg + fentanyl 25 µg gives very rapid onset with less motor block, but **no reduction in interventions**; no increase in meningitis or PDPH has been shown.",
+        "**Maintenance**: low-dose top-ups of 10 ml every 30–60 min; LDI 8–16 ml/h uses more total drug; **PCEA 3–5 ml with 10–15 min lockout**; programmed intermittent bolus with PCEA is now favoured.",
+        "**Mobile epidurals**: check Bromage score, straight leg raise and proprioception before she walks, and she must be **accompanied** (falls risk).",
+        "Walking itself has **no proven effect on outcome**."
+      ]}
+    ],
+    "followup": "What features predict epidural-related pyrexia, and what are its consequences?"
+  }
+]

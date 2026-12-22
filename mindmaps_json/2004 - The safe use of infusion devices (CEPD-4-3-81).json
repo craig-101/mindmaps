@@ -1,0 +1,138 @@
+{
+ "title": "The safe use of infusion devices",
+ "source": "CEACCP",
+ "citation": "Keay S, Callander C. Contin Educ Anaesth Crit Care Pain 2004;4(3):81–85.",
+ "doi": "10.1093/bjaceaccp/mkh022",
+ "tagline": "Choosing, setting up and running syringe drivers and volumetric pumps safely, and the organisation behind them",
+ "centre": [
+  "Infusion",
+  "Devices"
+ ],
+ "leftHeading": "Starting the infusion",
+ "rightHeading": "Delivery & organisation",
+ "left": [
+  {
+   "h": "Background",
+   "items": [
+    "Most MHRA-reported incidents: human error",
+    "Two types: syringe drivers, volumetric pumps",
+    "NPSA: standardise, train, equipment libraries",
+    "Pre-filled syringes/bags ↓ risk"
+   ]
+  },
+  {
+   "h": "MHRA categories",
+   "items": [
+    "A: narrow margin, short t½, all neonatal",
+    "A needs fast occlusion alarm, small bolus",
+    "B: other drugs, TPN/fluids if volume-sensitive",
+    "C: TPN, fluids, transfusion; others"
+   ]
+  },
+  {
+   "h": "Device & syringe",
+   "items": [
+    "Use manufacturer's set in volumetric pumps",
+    "Rate = drive rate (mm/h) × barrel area",
+    "Bore differs between syringe brands",
+    "Pump accuracy depends on tubing diameter"
+   ]
+  },
+  {
+   "h": "Valves",
+   "items": [
+    "Anti-siphon valve on syringe drivers",
+    "Siphon if pump >100 cm above patient",
+    "Cracked syringe siphons at any height",
+    "Anti-reflux valve in any secondary line"
+   ]
+  },
+  {
+   "h": "Priming & rate",
+   "items": [
+    "Dead space delays onset",
+    "Aim >10 ml/h (e.g. 0.5 mg/ml at 20 ml/h)",
+    "Residual remifentanil → bolus in recovery",
+    "Lower rates if fluid overload risk"
+   ]
+  },
+  {
+   "h": "Setting up",
+   "items": [
+    "Estimate, then second-person check",
+    "1:1000 = 0.1% = 1 mg/ml",
+    "Upside-down 5 ml/h reads 0.5; 2.25 → 22.5",
+    "Check mg vs µg; label, colour-code"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Activating",
+   "items": [
+    "Purge syringe driver: removes backlash",
+    "No purge → onset delay >1 h at low rates",
+    "Volumetric: open roller clamp, check no flow",
+    "Recheck volume and settings at 10 min"
+   ]
+  },
+  {
+   "h": "Inadvertent bolus",
+   "items": [
+    "Load syringe before connecting to patient",
+    "Disconnect line when changing pumps",
+    "Lifting removed syringe → bolus",
+    "Height changes alter delivery (compliance)"
+   ]
+  },
+  {
+   "h": "Occlusion",
+   "items": [
+    "Normal adult pressure ≥150 mmHg; neonate 50",
+    "ΔP ∝ viscosity × flow × length / diameter⁴",
+    "Alarm ~150 above working: default 300",
+    "Neonatal default 100 mmHg"
+   ]
+  },
+  {
+   "h": "Alarm pitfalls",
+   "items": [
+    "High limit → long time without therapy",
+    "Low rates take longer to alarm",
+    "Clamped line commonest occlusion",
+    "Extravasation barely ↑ pressure: look at site"
+   ]
+  },
+  {
+   "h": "Post-occlusion bolus",
+   "items": [
+    "Line compliance stores volume",
+    "Bigger with high alarm settings",
+    "Vent pressure before relieving occlusion",
+    "'Back-off' function; may preclude anti-siphon"
+   ]
+  },
+  {
+   "h": "Organisation",
+   "items": [
+    "Air detectors catch 0.1 ml bubbles",
+    "Lock against tampering",
+    "Standardise: one driver, one pump type",
+    "Competency training, 3-yr refreshers"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "MHRA describes three therapy categories (A, B, C) for devices",
+  "Pre-filled syringes and bags significantly reduce risk",
+  "Purge lines after loading to take up mechanical slack",
+  "Releasing an occlusion can deliver a significant bolus",
+  "Every hospital needs a multidisciplinary devices group"
+ ],
+ "tips": [
+  "Never place a syringe driver above the patient",
+  "Use dilute solutions at higher rates for faster response",
+  "Luer misconnections have caused fatal wrong-route infusions",
+  "2004 review: non-Luer NRFit (ISO 80369-6) connectors now mandated for neuraxial; smart pumps with drug libraries"
+ ]
+}

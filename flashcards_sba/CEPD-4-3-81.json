@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Valves",
+  "stem": "During transfer, a syringe driver containing a noradrenaline infusion is hung on a drip stand about 1.5 m above the patient. The patient becomes suddenly hypertensive, and the syringe is found to be cracked.",
+  "lead": "Which measure would best have prevented this event?",
+  "options": [
+   "Higher occlusion alarm setting",
+   "Using a more concentrated solution",
+   "Anti-siphon valve and keeping the driver no higher than the patient",
+   "Running the infusion through a volumetric pump giving set without a clamp",
+   "Purging the syringe driver before starting"
+  ],
+  "answer": 2,
+  "explanation": "A driver more than 100 cm above the patient can siphon, and a cracked syringe can siphon at any height. Anti-siphon valves are fitted to syringe drivers, and drivers should never be placed above the patient. Purging removes mechanical slack but does not prevent siphoning."
+ },
+ {
+  "topic": "Activating",
+  "stem": "A syringe driver running a dilute vasopressor at 1 ml/h is connected and started. Forty minutes later there is still no change in blood pressure, although the line is patent.",
+  "lead": "What is the most likely cause of the delayed effect?",
+  "options": [
+   "Anti-reflux valve failure",
+   "Line occlusion with a high alarm limit",
+   "Air in the line detected by the pump",
+   "Siphoning back into the syringe",
+   "Mechanical slack in the driver not taken up by purging"
+  ],
+  "answer": 4,
+  "explanation": "Syringe drivers should be purged after loading to take up mechanical backlash; without this, onset at low rates can be delayed by more than an hour. Dead space also delays onset, which is why higher rates of dilute solutions are preferred. An occlusion would eventually trigger the alarm, although low rates take longer to alarm."
+ },
+ {
+  "topic": "Post-occlusion bolus",
+  "stem": "A syringe driver alarms for occlusion because a three-way tap on the infusion line has been left closed. The infusion contains a potent vasoactive drug.",
+  "lead": "What is the safest way to relieve the occlusion?",
+  "options": [
+   "Open the tap immediately to restart therapy",
+   "Release the pressure in the line, for example by venting or disconnecting, before opening the tap",
+   "Increase the occlusion alarm limit and continue",
+   "Give a manual bolus to clear the line",
+   "Lift the syringe out of the driver and then open the tap"
+  ],
+  "answer": 1,
+  "explanation": "Line compliance stores volume during an occlusion, so opening the tap delivers a significant bolus, and this is larger with high alarm settings. The pressure should be released first (some pumps have a back-off function). Lifting a syringe out of the driver can itself cause a bolus."
+ },
+ {
+  "topic": "Setting up",
+  "stem": "A nurse draws up 5 ml of adrenaline 1:1000 and dilutes it to a total volume of 50 ml in a syringe.",
+  "lead": "What is the final concentration of adrenaline?",
+  "options": [
+   "1 µg/ml",
+   "10 µg/ml",
+   "50 µg/ml",
+   "100 µg/ml",
+   "1 mg/ml"
+  ],
+  "answer": 3,
+  "explanation": "1:1000 is 0.1%, which is 1 mg/ml, so 5 ml contains 5 mg. 5 mg in 50 ml is 0.1 mg/ml, or 100 µg/ml. 10 µg/ml and 1 µg/ml are factor-of-ten slips, and 1 mg/ml is the undiluted concentration."
+ }
+]

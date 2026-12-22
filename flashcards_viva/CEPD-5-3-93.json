@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old highly myopic man (axial length 29 mm) is listed for vitrectomy under regional anaesthesia. He takes warfarin with an INR of 2.4 and lies flat comfortably.",
+    "questions": [
+      "What features of orbital anatomy are relevant to eye blocks?",
+      "Why does his myopia matter?",
+      "Which block would you choose and how would you perform it?",
+      "Which drugs and volumes would you use?"
+    ],
+    "answer": [
+      {"h": "1. Anatomy", "points": [
+        "The orbit is a pyramid with its apex towards the middle cranial fossa; **rim to optic foramen 42–54 mm**.",
+        "The recti form a **muscle cone**; ciliary nerves, III and VI lie inside it; **superior oblique (IV) lies outside, so is hardest to block**.",
+        "Sensation is via the ciliary nerves from the nasociliary branch of Va; **the optic nerve runs medially**, so avoid deep medial injection.",
+        "The central retinal artery is an end-artery; inferotemporal and medial quadrants are less vascular."
+      ]},
+      {"h": "2. Myopia", "points": [
+        "Normal axial length is 20–25 mm; **myopes have longer eyes with staphylomata**.",
+        "This raises the risk of **globe perforation**, which is commoner in myopic eyes.",
+        "Myopia is listed as a **relative contraindication** to regional eye blocks."
+      ]},
+      {"h": "3. Sub-Tenon's", "points": [
+        "**Sub-Tenon's suits myopic or anticoagulated patients**; many block on warfarin if INR is in the therapeutic range.",
+        "Topical LA, adrenaline drops and **iodine 5%**.",
+        "Incise **inferonasally 5–7 mm from the limbus**; a **blunt 19G 25 mm cannula hugs the sclera**."
+      ]},
+      {"h": "4. Drugs", "points": [
+        "**Lidocaine 2%: 4 ml for anaesthesia, 6 ml for akinesia** in sub-Tenon's.",
+        "Lidocaine 2% lasts ~90 min, with or without bupivacaine 0.75% and hyaluronidase.",
+        "Injected volume **raises IOP**; check for proptosis and palpate; a Honan balloon at 20–30 mmHg (not >30) can help."
+      ]}
+    ],
+    "followup": "How does LA blockade affect the oculocardiac reflex?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During a peribulbar block for cataract surgery in an 80-year-old woman, the eye rapidly becomes proptosed and tense with the lids tight. A colleague nearby has just given a retrobulbar block and the patient became unresponsive and apnoeic within minutes.",
+    "questions": [
+      "Compare the techniques of peribulbar and modified retrobulbar block.",
+      "What is happening to the first patient and how would you manage it?",
+      "What has happened to the second patient and why?",
+      "What other complications of eye blocks do you know?"
+    ],
+    "answer": [
+      {"h": "1. Techniques", "points": [
+        "**Peribulbar**: 16 mm 25G needle inferotemporally, **extraconal**, staying anterior to the posterior globe border; 5–10 ml.",
+        "**Retrobulbar**: 24 mm 25G inferotemporally with gaze ahead, past the equator then up and medially **into the cone**; 4–5 ml; never cross the globe's central axis.",
+        "Assess akinesia at 5 min; avoid upward-inward gaze.",
+        "**Needles >25 mm increase optic nerve risk**; blunt needles are not proven safer."
+      ]},
+      {"h": "2. Retrobulbar haemorrhage", "points": [
+        "A tense proptosed eye suggests **retrobulbar haemorrhage (1–2%)**.",
+        "**Tell the surgeon and reduce IOP urgently**.",
+        "Rapid chemosis alone, by contrast, means the needle was too superficial."
+      ]},
+      {"h": "3. Brainstem anaesthesia", "points": [
+        "**LA has spread via the optic nerve dural sheath to the brainstem**.",
+        "**Intradural injection can cause cardiorespiratory arrest**, so full resuscitation equipment must be available."
+      ]},
+      {"h": "4. Other complications", "points": [
+        "**Globe perforation <1%**, commoner in myopes: pain, a soft eye and vitreous haemorrhage.",
+        "**Optic nerve damage <1%**.",
+        "Chemosis is common, muscle palsy uncommon; corneal abrasion."
+      ]}
+    ],
+    "followup": "What are the absolute contraindications to regional anaesthesia for eye surgery?"
+  }
+]

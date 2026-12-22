@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "CO₂, temp, glucose",
+  "stem": "A 24-year-old with severe TBI is ventilated on ICU 6 hours after injury. ICP is 15 mmHg, and arterial gases show PaCO₂ 3.4 kPa and PaO₂ 14 kPa.",
+  "lead": "What is the most appropriate ventilatory adjustment?",
+  "options": [
+   "Keep ventilation unchanged to protect against ICP rises",
+   "Increase minute ventilation to lower PaCO₂ further",
+   "Increase PEEP to 15 cmH₂O",
+   "Increase FiO₂",
+   "Reduce minute ventilation to bring PaCO₂ to 4–4.5 kPa"
+  ],
+  "answer": 4,
+  "explanation": "Hyperventilation should be avoided, especially in the first 24 hours, when cerebral blood flow is about halved and hypocapnic vasoconstriction risks ischaemia. With a normal ICP, PaCO₂ should be raised to 4–4.5 kPa. Brief hyperventilation is reserved for acute ICP crises."
+ },
+ {
+  "topic": "ICP monitoring",
+  "stem": "A ventilated patient with severe TBI and contusions on CT has a mean arterial pressure of 85 mmHg and an intraparenchymal ICP of 25 mmHg.",
+  "lead": "What is the cerebral perfusion pressure?",
+  "options": [
+   "25 mmHg",
+   "60 mmHg",
+   "70 mmHg",
+   "85 mmHg",
+   "110 mmHg"
+  ],
+  "answer": 1,
+  "explanation": "CPP = MAP − ICP = 85 − 25 = 60 mmHg. 110 mmHg comes from adding instead of subtracting. An ICP above 20 mmHg also needs treatment in its own right."
+ },
+ {
+  "topic": "CO₂, temp, glucose",
+  "stem": "On day 1 after severe TBI, a ventilated patient has a blood glucose of 14 mmol/L. He is normothermic and receiving a balanced crystalloid.",
+  "lead": "What is the most appropriate management of his glucose?",
+  "options": [
+   "No treatment, as stress hyperglycaemia is protective",
+   "Change maintenance fluid to 5% dextrose",
+   "Start an insulin infusion aiming for 4–8 mmol/L",
+   "Give oral hypoglycaemic drugs via the NG tube",
+   "Aim for a glucose of 2–4 mmol/L"
+  ],
+  "answer": 2,
+  "explanation": "Normoglycaemia is one of the five 'normos'; glucose should be kept at 4–8 mmol/L with insulin, and dextrose-containing fluids avoided. Untreated hyperglycaemia worsens secondary brain injury, and hypoglycaemia is equally harmful."
+ },
+ {
+  "topic": "BP & oxygen",
+  "stem": "A 30-year-old with isolated severe TBI arrives on ICU with a systolic pressure of 82 mmHg despite 2 litres of crystalloid. Cardiac output monitoring suggests he is now fluid-replete.",
+  "lead": "What is the most appropriate next step?",
+  "options": [
+   "Further 2 litres of crystalloid",
+   "Accept the BP until ICP monitoring is in place",
+   "Mannitol to reduce ICP",
+   "Noradrenaline to keep MAP at least 70 mmHg",
+   "Hyperventilation to raise BP"
+  ],
+  "answer": 3,
+  "explanation": "A single systolic pressure below 90 mmHg worsens outcome after TBI. Fluids come first, then a vasopressor such as noradrenaline to keep MAP at or above 70 mmHg. Mannitol would worsen hypotension through diuresis, and hyperventilation does not treat low BP."
+ }
+]

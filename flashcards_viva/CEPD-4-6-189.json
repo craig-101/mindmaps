@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 42-year-old right-handed teacher has a low-grade glioma adjacent to Broca's area. The neurosurgeon wants to resect it with the patient awake for language mapping. She takes levetiracetam for seizures and is anxious.",
+    "questions": [
+      "Why do this awake, and what are the indications?",
+      "Who is not suitable?",
+      "What would you cover at the pre-op visit?",
+      "How will you anaesthetise the scalp and dura?"
+    ],
+    "answer": [
+      {"h": "1. Why awake", "points": [
+        "It allows **neurological assessment during surgery**: cortical stimulation maps resection margins for **eloquent-cortex lesions**.",
+        "Other indications: **deep brain stimulation** (e.g. STN in Parkinson's) and epilepsy surgery with ECoG.",
+        "The trade-off is **loss of ventilation control and no guarantee of immobility**.",
+        "It may allow day case or one overnight stay."
+      ]},
+      {"h": "2. Contraindications", "points": [
+        "**Absolute: confusion and severe dysphasia**.",
+        "Relative: extreme anxiety, low occipital lesions (prone), dural involvement, inability to lie still for hours, a junior surgeon.",
+        "**Careful patient selection is the key to success**; her anxiety needs exploring."
+      ]},
+      {"h": "3. Pre-op visit", "points": [
+        "Document **deficits and seizure pattern**; check and continue anticonvulsants.",
+        "**No premed**, and no benzodiazepines if ECoG is planned.",
+        "Warn her about **dural opening, nausea and seizures**, and that early noise and drilling is the most distressing part."
+      ]},
+      {"h": "4. Local anaesthesia", "points": [
+        "**The skull has no sensation; scalp and dura do**.",
+        "Scalp: blocks of the **trigeminal branches** or field block with lidocaine plus bupivacaine with adrenaline.",
+        "Dura is supplied by **V1–3, the vagus and upper cervical roots**.",
+        "**Avoid adrenaline around the middle meningeal artery**."
+      ]}
+    ],
+    "followup": "How would you set up the theatre and position this patient?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are using an asleep–awake–asleep technique with propofol and remifentanil and an LMA for an awake craniotomy. During cortical mapping the patient has a focal seizure, followed by snoring and falling SpO₂.",
+    "questions": [
+      "Compare sedation with an asleep–awake–asleep technique.",
+      "What airway strategy is best?",
+      "What are the main complications of awake craniotomy?",
+      "How would you manage loss of the airway?"
+    ],
+    "answer": [
+      {"h": "1. Techniques", "points": [
+        "Old sedation used fentanyl ± droperidol; **propofol plus remifentanil is now the technique of choice**.",
+        "Patient-controlled propofol reduces seizures but increases respiratory depression.",
+        "**α₂-agonists** (dexmedetomidine) give sedation reversible by voice with no respiratory depression.",
+        "Asleep–awake–asleep with propofol–remifentanil is fast and reliable; **BIS-guided TCI improves safety**; reducing remifentanil after dural opening restores spontaneous ventilation."
+      ]},
+      {"h": "2. Airway", "points": [
+        "The **lateral position causes least obstruction**.",
+        "An **LMA during the asleep phases only** is best; ProSeal allows IPPV and PaCO₂ control.",
+        "LMA throughout or ETT causes **more coughing**."
+      ]},
+      {"h": "3. Complications", "points": [
+        "**Seizures 16–18%**, mostly in epilepsy surgery.",
+        "**Nausea and vomiting 8–50%**; dysphoria.",
+        "**Respiratory depression raises PaCO₂ and causes brain swelling**.",
+        "Airway obstruction, air embolism and aspiration; loss of airway and ventilation control drives most complications."
+      ]},
+      {"h": "4. Airway rescue", "points": [
+        "**Emergency airway kit always ready** with constant airway access through clear drapes.",
+        "Options: **LMA**, direct laryngoscopy, blind or fibreoptic nasal intubation.",
+        "Conversion to GA is needed in only 2–6%, and >1000 patients show no anaesthetic mortality."
+      ]}
+    ],
+    "followup": "Why should benzodiazepines be avoided in epilepsy surgery with ECoG?"
+  }
+]

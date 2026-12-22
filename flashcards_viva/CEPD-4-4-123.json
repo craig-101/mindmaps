@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man is on ICU after a laparotomy complicated by bleeding. His haemoglobin is 75 g/L, cardiac output 5 L/min, SaO₂ close to 100% breathing air. He is otherwise stable, with no history of ischaemic heart disease. The surgical team want to increase his FIO₂ to 1.0 to 'improve his oxygen delivery'.",
+    "questions": [
+      "Write the equations for oxygen delivery and content. What is his DO₂, and how does it compare with normal?",
+      "Will breathing 100% oxygen help?",
+      "How does the body compensate for acute normovolaemic anaemia?",
+      "Should he be transfused?"
+    ],
+    "answer": [
+      {"h": "1. DO₂", "points": [
+        "**DO₂ = CO × CaO₂**, and **CaO₂ = (1.31 × Hb × SaO₂) + (0.23 × PaO₂)** (Hüfner's constant is 1.39 in theory, 1.31 ml/g in practice).",
+        "Normally CaO₂ is about **200 ml/L**, giving a DO₂ of about **1000 ml/min**.",
+        "With Hb 75 g/L, CaO₂ is about **101 ml/L** and DO₂ about **505 ml/min**: roughly halved.",
+        "More than **98% of O₂ is carried on Hb**; dissolved O₂ is < 2% on air."
+      ]},
+      {"h": "2. 100% oxygen", "points": [
+        "Breathing 100% O₂ raises dissolved oxygen from about **3 to 19 ml/L**.",
+        "This raises DO₂ only to about **585 ml/min**.",
+        "So in anaemia, 100% O₂ raises CaO₂ by **only ~16%**: oxygen adds little.",
+        "Raising DO₂ is in any case **futile in cytopathic hypoxia** (e.g. cyanide or sepsis)."
+      ]},
+      {"h": "3. Compensation", "points": [
+        "**Cardiac output rises** because reduced viscosity increases preload and reduces afterload; HR and contractility contribute little if normovolaemic.",
+        "**O₂ extraction increases** (normally O₂ER = VO₂/DO₂ = 0.2–0.3), and flow is redirected to heart and brain.",
+        "In chronic anaemia **2,3-DPG rises**, shifting the curve to the right.",
+        "VO₂ is **supply-independent above a critical DO₂** (~4 ml/kg/min); below it, metabolism becomes anaerobic with lactate. The critical Hb in healthy normovolaemic humans is about **50 g/L**."
+      ]},
+      {"h": "4. Transfusion", "points": [
+        "**TRICC**: a restrictive strategy (70–90 g/L) was at least as good as a liberal one (100–120 g/L).",
+        "For most stable ICU and perioperative patients, the **trigger is 70 g/L**, aiming for 70–90 g/L; this is now NICE NG24 standard.",
+        "So at 75 g/L and stable, he **does not need transfusion now**.",
+        "The threshold would be higher, about **90–100 g/L, with severe ischaemic heart disease**, because the heart's O₂ER (~0.6) makes it sensitive to reduced DO₂."
+      ]}
+    ],
+    "followup": "How would you measure his oxygen consumption?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Tissue hypoxia is the final common pathway of many critical illnesses. Let's discuss its causes, the relationship between oxygen supply and demand, and how we might detect and treat it.'",
+    "questions": [
+      "Classify the types of hypoxia.",
+      "What increases and decreases oxygen consumption?",
+      "Describe the relationship between DO₂ and VO₂.",
+      "How can tissue hypoxia be monitored, and what is the role of goal-directed therapy?"
+    ],
+    "answer": [
+      {"h": "1. Types of hypoxia", "points": [
+        "**Anaemic**: low Hb, carboxyhaemoglobin, methaemoglobin.",
+        "**Hypoxic**: low FIO₂, V/Q mismatch, shunt.",
+        "**Stagnant/ischaemic**: reduced flow.",
+        "**Cytopathic**: cyanide, sepsis (NO, cytokines), where cells cannot use the oxygen delivered."
+      ]},
+      {"h": "2. VO₂ modifiers", "points": [
+        "**Increased by** surgery, sepsis, burns, fever, shivering, seizures, pain, weaning and adrenergic drugs.",
+        "**Decreased by** sedation, paralysis, hypothermia, mechanical ventilation, antipyretics and starvation.",
+        "Physiotherapy and turning cause **VO₂ spikes** in critical illness.",
+        "VO₂ = CO × (CaO₂ − CvO₂) by the reverse Fick principle, or by respiratory gas analysis."
+      ]},
+      {"h": "3. Supply–demand curve", "points": [
+        "Above a **critical DO₂**, VO₂ is **supply-independent**.",
+        "As DO₂ falls, **O₂ER rises** until it is maximal.",
+        "The critical DO₂ is about **4 ml/kg/min** in humans; below it metabolism becomes anaerobic and lactate rises.",
+        "'Pathological supply dependency' in critical illness is **overstated**: apparent coupling is often physiological, from a raised metabolic rate. The gut is prone to abnormal extraction."
+      ]},
+      {"h": "4. Monitoring and goal-directed therapy", "points": [
+        "Global DO₂ and VO₂ are **insensitive**; lactate and acidosis are **non-specific**; gastric tonometry and NIRS are indirect; there is **no reliable organ-level monitor**.",
+        "GDT targets CO, DO₂ and SvO₂/ScvO₂, often to **supranormal** values.",
+        "It benefits **high-risk patients before organ failure** and **early sepsis**.",
+        "In **established organ failure** it gives no benefit or causes harm."
+      ]}
+    ],
+    "followup": "What happened to cardiac output, oxygen consumption and lactate when healthy volunteers were made acutely anaemic to around 50 g/L?"
+  }
+]

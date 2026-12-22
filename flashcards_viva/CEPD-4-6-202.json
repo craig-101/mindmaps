@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old woman attends your ICU follow-up clinic 2 months after a 3-week admission with ARDS. Her lung function is 80% of predicted, but she cannot climb stairs, has lost a lot of weight and has nightmares about being 'bagged'.",
+    "questions": [
+      "Why do ICUs run follow-up clinics?",
+      "What physical problems may she have and why?",
+      "Describe her psychological problems and how they arise.",
+      "How would you help her?"
+    ],
+    "answer": [
+      {"h": "1. Rationale", "points": [
+        "There is **'more to life than measuring death'**: sepsis mortality extends beyond 14 days, so a 28-day RCT end-point is too short.",
+        "Follow-up gives **insight into the quality of ICU care** and feedback for research.",
+        "Post-MODS patients **fall between specialties**; the clinic allows targeted referrals.",
+        "Reading model: ICU stay ≥4 days seen at 2 months, 6 months and 1 year, costing about 1% of ICU budget."
+      ]},
+      {"h": "2. Physical problems", "points": [
+        "PFTs may **underplay global disability**: an ARDS survivor at '80% lung capacity' can still be disabled.",
+        "**ARDS survivors lose ~20% body weight**; full mobility rarely returns before 9–12 months.",
+        "Causes include **critical illness polyneuropathy, ICU myopathy, entrapment neuropathy** and heterotopic ossification.",
+        "Also skin and hair changes, pruritus, tracheostomy stenosis and sexual dysfunction (39%)."
+      ]},
+      {"h": "3. Psychological", "points": [
+        "**~70% cannot describe their ICU stay**, and many have **delusional memories** ('bagged' interpreted as body bag).",
+        "**PTSD affects ~15% of ICU survivors and 27.5% after ARDS**.",
+        "The PTSD triad is **flashbacks, avoidance and hyperarousal**.",
+        "**Factual memories are protective**."
+      ]},
+      {"h": "4. Help", "points": [
+        "**ICU diaries** and revisiting the unit fill memory gaps and reduce PTSD.",
+        "**Guided/graded exercise** helps mobility and fatigue.",
+        "Community support: GP, district nurse, OT and physio home visits; ICSS 6-week package.",
+        "Targeted referral for specific physical problems."
+      ]}
+    ],
+    "followup": "How would you measure health-related quality of life in ICU survivors, and what are the limitations?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 60-year-old man seen 6 months after a prolonged ICU stay with sepsis and a percutaneous tracheostomy reports breathlessness on exertion, itching, persistent fatigue and, when asked, erectile problems. He remains MRSA positive.",
+    "questions": [
+      "How would you assess his breathlessness in relation to his tracheostomy?",
+      "How would you address his skin symptoms and MRSA status?",
+      "How would you approach his sexual dysfunction?",
+      "How would you manage his fatigue?"
+    ],
+    "answer": [
+      {"h": "1. Tracheostomy", "points": [
+        "**Percutaneous tracheostomy causes less stenosis than surgical**, and the overall incidence is low.",
+        "Reading performed **routine MRI to detect stenosis >15%**.",
+        "Tethering of the scar can be revised by ENT under local anaesthetic."
+      ]},
+      {"h": "2. Skin and MRSA", "points": [
+        "Rashes, hair loss and nail ridging are common: **reassure**.",
+        "**Severe pruritus may last up to 6 months** and was linked to older starch solutions.",
+        "**MRSA clearance may take up to 9 months** and carries stigma."
+      ]},
+      {"h": "3. Sexual dysfunction", "points": [
+        "Incidence 39% in one series of 57 patients but **often unreported from embarrassment**, so **ask directly**.",
+        "**Exclude diabetes and drugs** such as β-blockers and TCAs.",
+        "It is **not always psychological**; in men it presents as impotence."
+      ]},
+      {"h": "4. Fatigue", "points": [
+        "Chronic fatigue at 6 months **without a medical cause** resembles CFS.",
+        "A **graded exercise programme** is beneficial."
+      ]}
+    ],
+    "followup": "What quality drivers have pushed the development of ICU follow-up services?"
+  }
+]

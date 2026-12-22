@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Catecholamine choice",
+  "stem": "A 3-year-old with meningococcal sepsis has received 60 ml/kg of fluid, been intubated and started on dopamine through a central line. She remains shocked with cold, mottled peripheries, prolonged capillary refill and a low cardiac output.",
+  "lead": "What is the most appropriate next drug?",
+  "options": [
+   "Norepinephrine",
+   "Vasopressin",
+   "Milrinone",
+   "Nitroprusside",
+   "Epinephrine"
+  ],
+  "answer": 4,
+  "explanation": "Dopamine-resistant cold shock is treated with titrated epinephrine, while warm (vasodilated) shock is treated with norepinephrine. Vasopressin is reserved for shock refractory to norepinephrine, and vasodilators are used only once blood pressure is maintained."
+ },
+ {
+  "topic": "Fluid resuscitation",
+  "stem": "A 15 kg child arrives in the emergency department with fever, a non-blanching rash, cool peripheries and tachycardia but a normal blood pressure. High-flow oxygen is given and intraosseous access is obtained.",
+  "lead": "What is the appropriate volume of the first fluid bolus?",
+  "options": [
+   "75 ml",
+   "150 ml",
+   "300 ml",
+   "600 ml",
+   "900 ml"
+  ],
+  "answer": 2,
+  "explanation": "Fluid is given in 20 ml/kg boluses titrated to clinical signs, so 20 × 15 = 300 ml. Shock should be recognised and treated before hypotension develops, and most children need 40–60 ml/kg in total."
+ },
+ {
+  "topic": "Paediatric pathophysiology",
+  "stem": "A paediatric intensive care unit reviews the haemodynamic profiles of children who died of septic shock compared with survivors. The pattern differs from that seen in adults.",
+  "lead": "Which haemodynamic feature best predicts mortality in septic children?",
+  "options": [
+   "Low cardiac output",
+   "Low systemic vascular resistance",
+   "High cardiac output with vasoplegia",
+   "Raised pulmonary capillary wedge pressure",
+   "High central venous pressure"
+  ],
+  "answer": 0,
+  "explanation": "Children with septic shock die of cardiac failure, and low cardiac output rather than low SVR predicts mortality. Adults, by contrast, more often die of vasomotor paralysis."
+ },
+ {
+  "topic": "Vasodilators",
+  "stem": "A 6-year-old with septic shock has been fluid resuscitated and is on epinephrine. Her blood pressure is now normal, but she has a low cardiac index, cold peripheries and a high systemic vascular resistance.",
+  "lead": "What is the most appropriate first-line addition?",
+  "options": [
+   "Norepinephrine",
+   "Vasopressin",
+   "Further 20 ml/kg fluid bolus",
+   "Nitroprusside",
+   "Milrinone by loading bolus"
+  ],
+  "answer": 3,
+  "explanation": "Low output with high SVR and maintained blood pressure is treated with a vasodilator, nitroprusside first-line because of its rapid offset, followed by a PDE III inhibitor. Milrinone should be given by infusion only and stopped if blood pressure or SVR falls; vasoconstrictors would worsen the afterload."
+ }
+]

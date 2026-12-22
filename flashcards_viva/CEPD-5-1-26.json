@@ -1,0 +1,73 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old, 80 kg man is having a total knee replacement. You plan a femoral nerve catheter for postoperative analgesia alongside a spinal anaesthetic. He has no coagulopathy.",
+    "questions": [
+      "What are the benefits of continuous peripheral nerve blockade here?",
+      "How would you site the catheter safely?",
+      "What infusion would you prescribe and what is the maximum rate?",
+      "What failure rates should you warn him about?"
+    ],
+    "answer": [
+      {"h": "1. Benefits", "points": [
+        "**Better analgesia than opioids with less PONV**.",
+        "**Faster functional recovery** after joint replacement.",
+        "Compared with a knee epidural, analgesia is **equal with fewer side-effects**, and it can be managed on the ward or even at home."
+      ]},
+      {"h": "2. Insertion", "points": [
+        "Master single-shot blocks first; in adults site **sedated rather than under GA** so intraneural pain is reported.",
+        "**Prophylactic antibiotics and sterile technique as for an epidural**, with full AAGBI monitoring.",
+        "Insulated needle and nerve stimulator: aim for **0.5–0.25 mA** with slow, low-pressure injection; stop and reposition for pain, resistance or blood.",
+        "Bolus LA to create a space, then advance the catheter **5–8 cm past the needle tip** (no LA dilation with a stimulating catheter).",
+        "Fix with adhesive spray, paper sutures and a clear dressing."
+      ]},
+      {"h": "3. Infusion", "points": [
+        "**Bupivacaine, levobupivacaine or ropivacaine 0.1–0.25%**; levobupivacaine and ropivacaine have a better safety profile.",
+        "Femoral regimen: **30 ml bolus then 4–6 ml/h**.",
+        "Maximum **0.6 mg/kg/h** of levobupivacaine or ropivacaine, i.e. 48 mg/h for him.",
+        "Analgesia only needs Aδ/C fibre block, so dilute solutions suffice; opioids add nothing to the block."
+      ]},
+      {"h": "4. Failure", "points": [
+        "**Primary failure 5–10%** and secondary failure at 24 h ~10%.",
+        "Up to **15–20% have no analgesia at 24 h**.",
+        "A **dedicated pump** aids recognition."
+      ]}
+    ],
+    "followup": "When is local anaesthetic toxicity most likely with a nerve catheter, and how does that change your practice?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "You are called to the orthopaedic ward at 02:00. A patient who had shoulder surgery yesterday under GA with an interscalene catheter (bolus then infusion at 4 ml/h) is now in severe pain about 12 hours after the block.",
+    "questions": [
+      "Why might he be in pain now?",
+      "How would you manage his pain on the ward?",
+      "How can the regimen be improved?",
+      "What complications and contraindications must you consider?"
+    ],
+    "answer": [
+      {"h": "1. Cause", "points": [
+        "The **'analgesia gap'**: pain at ~12 h as the initial bolus wears off before the infusion is established.",
+        "Alternatively the catheter has failed (secondary failure ~10% at 24 h).",
+        "Nerve block **does not stop peripheral inflammation**, so multimodal analgesia is still needed."
+      ]},
+      {"h": "2. Ward management", "points": [
+        "Managed by the **acute pain service** with multimodal analgesia.",
+        "Check for a block; if absent with poor analgesia, give a **bolus of 10–20 ml 0.25% LA and review at 30 min**.",
+        "If still severe, give **IV opioid then PCA**."
+      ]},
+      {"h": "3. Improving the regimen", "points": [
+        "An **NSAID or COX-2 inhibitor greatly reduces the gap**.",
+        "**PCRA (bolus plus background)** increases satisfaction, efficacy and safety.",
+        "Adrenaline 1:400 000 only in the bolus; clonidine is unnecessary with a catheter.",
+        "Under GA use **0.25% rather than 0.5%** for the initial bolus."
+      ]},
+      {"h": "4. Complications", "points": [
+        "Contraindications: **infection, sepsis, coagulopathy, neuropathy**.",
+        "There is a **risk of compartment syndrome**.",
+        "**Toxicity is most likely with the initial bolus**, peaking at 20–30 min, so delay starting the infusion.",
+        "At non-compressible sites follow ASRA anticoagulation rules."
+      ]}
+    ],
+    "followup": "How would your approach to siting a nerve catheter differ in a child?"
+  }
+]

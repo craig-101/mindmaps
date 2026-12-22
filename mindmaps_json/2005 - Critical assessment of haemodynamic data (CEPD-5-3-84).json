@@ -1,0 +1,138 @@
+{
+ "title": "Critical assessment of haemodynamic data",
+ "source": "CEACCP",
+ "citation": "Wigfull J, Cohen AT. Contin Educ Anaesth Crit Care Pain 2005;5(3):84–88.",
+ "doi": "10.1093/bjaceaccp/mki023",
+ "tagline": "Sources of error in arterial, CVP, PAC, thermodilution, SVR, stroke work and oesophageal Doppler data",
+ "centre": [
+  "Haemodynamic",
+  "Data"
+ ],
+ "leftHeading": "Loading & pressures",
+ "rightHeading": "Derived & flow data",
+ "left": [
+  {
+   "h": "Loading conditions",
+   "items": [
+    "Preload: force on myocyte before contraction",
+    "Afterload: load moved during shortening",
+    "Lamé: σ ∝ (P1 − P2) × R / w",
+    "P2 = extraventricular; PEEP influences it"
+   ]
+  },
+  {
+   "h": "Arterial pressure",
+   "items": [
+    "NIBP oscillometry: MAP most accurate",
+    "NIBP diastolic least accurate",
+    "IBP true S/D if optimally damped",
+    "Vasopressors: radial MAP < central"
+   ]
+  },
+  {
+   "h": "Femoral vs radial",
+   "items": [
+    "Radial underestimates organ perfusion",
+    "Femoral line ↓ noradrenaline need 30%",
+    "Small site differences in health",
+    "MAP from area under curve"
+   ]
+  },
+  {
+   "h": "CVP",
+   "items": [
+    "Correlates with RVEDP, not RVEDV",
+    "No correlation with LV preload",
+    "Best predicts CO fall with ↑ITP",
+    "High CVP is protective in ventilation"
+   ]
+  },
+  {
+   "h": "CVP errors",
+   "items": [
+    "Mean ≈ end-expiratory RVEDP",
+    "Large respiratory swings distort display",
+    "TR common in ventilated patients",
+    "TR → display ≠ end-diastolic pressure"
+   ]
+  },
+  {
+   "h": "PAOP",
+   "items": [
+    "Estimates LAP if path patent (zone III)",
+    "Zone check: ΔPAOP < ½ Δairway pressure",
+    "Zones I/II ↑ with ↑Paw, hypovolaemia",
+    "High PEEP: PAOP diverges from LVEDV"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Pulmonary capillary P",
+   "items": [
+    "High-fidelity transducer at occlusion",
+    "Occlude in diastole; first 200 ms",
+    "Better than PAOP if high PVR",
+    "Unproven with fluid-filled catheters"
+   ]
+  },
+  {
+   "h": "Thermodilution CO",
+   "items": [
+    "No agreement with Fick or ultrasound",
+    "Random timing: CV 2.5× greater",
+    "Same phase or 15 s apnoea improves",
+    "Significant TR (~half ventilated) invalidates"
+   ]
+  },
+  {
+   "h": "Stroke work index",
+   "items": [
+    "SWI = SVI × MAP (or mean PAP)",
+    "Kinetic energy < 5% external work",
+    "PVA (external + internal) ∝ MVO₂",
+    "Stiff, weak LV: SWI ≠ true work"
+   ]
+  },
+  {
+   "h": "SVR vs impedance",
+   "items": [
+    "Resistance ∝ viscosity × length / r⁴",
+    "Impedance ∝ density × elastance / r²",
+    "SVR ≠ afterload; may diverge",
+    "Noradrenaline: SVR ↑ but afterload ↓"
+   ]
+  },
+  {
+   "h": "SVR & viscosity",
+   "items": [
+    "Normal range: normothermic, Hct ~0.45",
+    "Hct, protein, temperature alter viscosity",
+    "Uncorrected SVR underestimates tone",
+    "Anaemic, febrile → vasopressor over-infusion"
+   ]
+  },
+  {
+   "h": "Oesophageal Doppler",
+   "items": [
+    "Measures velocity, not flow; CSA nomogram",
+    "45° probe; 15° aortic angle → −20%/+40%",
+    "CSA may ↓ 31% in extreme hypotension",
+    "Turbulent flow invalidates even trends"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Accuracy of any derived index in a patient is unknown",
+  "Preload depends on transmural, not chamber, pressure",
+  "Radial MAP underestimates perfusion on vasopressors",
+  "SVR is not synonymous with afterload",
+  "Ignoring viscosity underestimates SVR"
+ ],
+ "tips": [
+  "Inject thermodilution boluses at the same respiratory phase",
+  "Re-check PAC zone after ventilator or volume changes",
+  "No cardiac output monitor has known confidence intervals",
+  "2005 review: PAC use has fallen (PAC-Man 2005); check current guidance on CO monitors and dynamic indices"
+ ]
+}

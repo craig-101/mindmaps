@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 74-year-old diabetic smoker has rest pain and ulceration of his right foot with proven arterial occlusion. Angioplasty has failed and he is listed for femoro-distal bypass. He had an MI 4 years ago and cannot walk more than 20 metres because of claudication.",
+    "questions": [
+      "What is his risk, and how does it compare with aortic surgery?",
+      "How would you assess his cardiac risk?",
+      "How would you optimise him?",
+      "Would you choose GA or regional anaesthesia?"
+    ],
+    "answer": [
+      {"h": "1. Risk", "points": [
+        "Critical limb ischaemia is **rest pain, ulcers or gangrene with objectively proven occlusion**.",
+        "Only 8% have normal coronaries and **60% have serious CAD**, often masked because claudication limits exertion.",
+        "It is ACC/AHA high-risk surgery (cardiac death/MI >5%), with **30-day mortality 5–8% and 12-month ~35%**.",
+        "This is **worse than AAA repair** (6–8% and 10–15%)."
+      ]},
+      {"h": "2. Assessment", "points": [
+        "ACC/AHA predictors: his old MI, diabetes and age >70 are intermediate and minor predictors.",
+        "Major predictors would be UA/MI <30 days, decompensated CCF, significant arrhythmia or severe valve disease.",
+        "**<4 METs → non-invasive testing**; **DSE is probably the test of choice** as he cannot exercise.",
+        "Local expertise matters most when choosing the test."
+      ]},
+      {"h": "3. Optimisation", "points": [
+        "Stop smoking; statin and antiplatelet; BP <140/80; diabetic control.",
+        "**Stop ACEI/ARB 24–48 h pre-op**.",
+        "β-blockers: the review advised titrating to HR 50–60 started early, but **POISE showed harm from starting them pre-op**, so now only continue them.",
+        "**Statins improve long-term outcome**; delay 4–6 weeks after PCI, stent or CABG."
+      ]},
+      {"h": "4. GA vs regional", "points": [
+        "**Quality of care matters more than the specific technique**.",
+        "Regional reduces the stress response, improves respiratory outcome and epidural may reduce hypercoagulability.",
+        "Recent trials show **no difference in graft or cardiac outcome**.",
+        "Use a continuous catheter for long surgery; contraindications include anticoagulation, refusal and inability to lie still."
+      ]}
+    ],
+    "followup": "He is on prophylactic LMWH. When can you site and remove an epidural catheter?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 68-year-old woman in AF presents with a cold, pale, pulseless, paraesthetic left leg of 4 hours' duration. She ate 2 hours ago and is on warfarin. The vascular surgeons want to perform embolectomy now.",
+    "questions": [
+      "How urgent is this and what is the risk?",
+      "What anaesthetic technique would you choose?",
+      "What happens at reperfusion and how would you manage it?",
+      "What are your intraoperative and postoperative goals?"
+    ],
+    "answer": [
+      {"h": "1. Urgency", "points": [
+        "Acute limb ischaemia: **pale, pulseless, paralysed, paraesthetic**.",
+        "**Flow must be restored within 6 h**; mortality exceeds 25%.",
+        "Acute limb ischaemia **precludes prolonged cardiac work-up**."
+      ]},
+      {"h": "2. Technique", "points": [
+        "She is **anticoagulated, contraindicating neuraxial block**, and unstarved.",
+        "So **GA with RSI** is appropriate."
+      ]},
+      {"h": "3. Reperfusion", "points": [
+        "Reperfusion releases metabolites: **hyperkalaemia, acidosis, cardiac arrest and AKI**.",
+        "**Check K⁺ and acid–base** during reperfusion.",
+        "Treat with bicarbonate, calcium and insulin as indicated."
+      ]},
+      {"h": "4. Goals", "points": [
+        "**Haemodynamic stability, avoid tachycardia**; arterial line, multi-lead ST monitoring if high risk.",
+        "**Normothermia and normovolaemia** for graft perfusion; GTN only to treat ischaemia, not as prophylaxis.",
+        "Post-op: monitored O₂ ≥24 h; **silent ischaemia is common**, so do serial ECGs.",
+        "Perioperative MI carries 10–15% mortality: treat with aspirin and β-blocker."
+      ]}
+    ],
+    "followup": "What is the commonest cause of graft occlusion after revascularization?"
+  }
+]

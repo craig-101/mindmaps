@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 45-year-old man, height 175 cm and weight 150 kg (BMI 49), is listed for laparoscopic cholecystectomy. You are planning drug doses for a general anaesthetic with intubation.",
+    "questions": [
+      "Why is drug dosing in obesity difficult?",
+      "Calculate his ideal and corrected body weight.",
+      "What determines whether a drug is dosed on total or ideal weight?",
+      "How would you dose his induction agent and neuromuscular blockers?"
+    ],
+    "answer": [
+      {"h": "1. The problem", "points": [
+        "Doses are **derived from normal-weight PK data** and package inserts scale to TBW.",
+        "**Above IBW, TBW overestimates lean mass**: only 20–40% of excess weight is lean.",
+        "Comorbidity alters liver and renal elimination.",
+        "In the super-obese (BMI >55) guidance is unreliable, so **titrate to effect**."
+      ]},
+      {"h": "2. Weights", "points": [
+        "**IBW = height (cm) − 100 for men** = 175 − 100 = **75 kg**.",
+        "Excess weight = 150 − 75 = 75 kg.",
+        "**Corrected weight = IBW + 0.4 × excess** = 75 + 30 = **105 kg**.",
+        "Lean body mass (men) = 1.1W − 128(W/H)², with H in cm."
+      ]},
+      {"h": "3. Lipophilicity and Vd", "points": [
+        "**Very lipophilic drugs** (barbiturates, benzodiazepines) have an **increased Vd** in obesity.",
+        "Less lipophilic drugs show little Vd change; **hydrophilic drugs dose on IBW + 20%** (e.g. NDMRs).",
+        "Exception: **remifentanil is lipophilic but its Vd is unchanged**."
+      ]},
+      {"h": "4. Induction and NMBs", "points": [
+        "**Propofol induction by IBW** (75 kg); maintenance by TBW or corrected weight.",
+        "Thiopental 7.5 mg/kg IBW because of the raised cardiac output; Vd and t½ rise but clearance is unchanged.",
+        "**Suxamethonium by TBW** (max 120–140 mg above 140 kg).",
+        "**Rocuronium and vecuronium by IBW**; atracurium, cisatracurium and mivacurium by TBW; **neostigmine by TBW**, as residual block is lethal."
+      ]}
+    ],
+    "followup": "What are the risks of programming a Marsh propofol TCI with his total body weight?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are running a remifentanil infusion and planning postoperative analgesia for a 140 kg patient. Talk me through dosing opioids and other drugs in obesity, and the choice of volatile agent.'",
+    "questions": [
+      "How would you dose the opioids in obesity?",
+      "What happens if remifentanil is dosed on total body weight?",
+      "How should paracetamol, morphine and midazolam be dosed?",
+      "Which volatile agent would you choose and why?"
+    ],
+    "answer": [
+      {"h": "1. Opioids", "points": [
+        "**Fentanyl PK is unaffected**: dose on IBW or corrected weight.",
+        "Alfentanil: IBW or corrected weight.",
+        "**Remifentanil: IBW or LBM, never TBW**.",
+        "Sufentanil: Gepts TCI with no weight correction."
+      ]},
+      {"h": "2. Remifentanil on TBW", "points": [
+        "Overdose causes **apnoea, rigidity, severe bradycardia and hypotension**.",
+        "Because its **Vd is unchanged** in obesity, TBW grossly overestimates the dose required."
+      ]},
+      {"h": "3. Other drugs", "points": [
+        "**Paracetamol**: Vd and clearance rise, but **dose by IBW**; TBW dosing risks toxicity.",
+        "**Morphine: IBW**.",
+        "**Midazolam**: Vd and t½ rise, clearance unchanged; **initial dose by TBW, infusion by IBW**, as large boluses prolong sedation."
+      ]},
+      {"h": "4. Volatiles", "points": [
+        "Modern volatile PK is **barely affected by obesity**.",
+        "**Desflurane has the lowest fat solubility, giving fast recovery**; sevoflurane and desflurane have rapid onset and offset.",
+        "Older agents: halothane deposits in fat with reductive metabolism, raising **halothane hepatitis** risk; enflurane fluoride rises 2× faster.",
+        "Some favour isoflurane because it produces less fluoride."
+      ]}
+    ],
+    "followup": "How do the Schnider and Gepts TCI models handle body size compared with Marsh?"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 25-year-old man (80 kg) had an emergency appendicectomy with an RSI using thiopental and suxamethonium 100 mg. Two hours later he remains apnoeic and the nerve stimulator shows no twitches. His mother 'had trouble waking up' after an operation.",
+    "questions": [
+      "How does suxamethonium produce neuromuscular block?",
+      "What is the likely cause of his prolonged block?",
+      "How do the genetic variants affect duration?",
+      "What is Phase II block and how would you manage this patient?"
+    ],
+    "answer": [
+      {"h": "1. Mechanism", "points": [
+        "Suxamethonium is **two ACh molecules joined**, acting as an **agonist at both α-subunits**.",
+        "Na⁺ channels **remain inactivated** so the membrane cannot repolarise: **Phase I block**; fasciculation reflects a prejunctional action.",
+        "Dose 1.0–1.5 mg/kg (~3× ED95) gives profound block in **< 60 s**; recovery starts at 3 min, complete by 12–15 min.",
+        "It is hydrolysed by **plasma cholinesterase**, so little reaches the NMJ."
+      ]},
+      {"h": "2. Likely cause", "points": [
+        "**Atypical plasma cholinesterase**, suggested by a family history.",
+        "The gene is on **chromosome 3**; the atypical variant results from **Asp70→Gly**.",
+        "Reduced cholinesterase activity is also seen in liver disease and with neostigmine."
+      ]},
+      {"h": "3. Duration by genotype", "points": [
+        "**Heterozygote**: about 30 min.",
+        "**Homozygote**: more than 2 h.",
+        "**Silent homozygote**: several hours."
+      ]},
+      {"h": "4. Phase II block and management", "points": [
+        "Phase II follows **repeated doses or infusion**, or a single dose with atypical cholinesterase; the receptor becomes **desensitised** to agonist.",
+        "It shows **TOF fade, tetanic fade and post-tetanic potentiation**, like competitive block.",
+        "**Allow spontaneous recovery**: keep him sedated and ventilated until full recovery is confirmed.",
+        "Screen him and his family afterwards."
+      ]}
+    ],
+    "followup": "What happens to potassium after suxamethonium, and in which patients is the rise dangerous?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Compare the non-depolarising neuromuscular blocking drugs. Start with how they work, and then tell me about the two main chemical groups.'",
+    "questions": [
+      "How do competitive blockers work, and what receptor occupancy is needed?",
+      "Describe the benzylisoquinolinium compounds.",
+      "Describe the aminosteroid compounds.",
+      "Why does rocuronium have a fast onset?"
+    ],
+    "answer": [
+      {"h": "1. Competitive block", "points": [
+        "They **bind the α-subunit without causing a conformational change**.",
+        "Twitch height falls only when **70–80% of receptors are occupied**; complete block needs **≥ 92%**, giving a wide margin of safety.",
+        "**Prejunctional block causes TOF and tetanic fade.**",
+        "All NMBDs are **quaternary ammonium compounds**; bisquaternary agents are more potent, and acidosis increases potency by protonation."
+      ]},
+      {"h": "2. Benzylisoquinoliniums", "points": [
+        "**Organ-independent breakdown but histamine release**; no vagolysis.",
+        "**Atracurium 0.5 mg/kg**: 45% Hofmann degradation, plus ester hydrolysis.",
+        "**Cisatracurium**: 4× as potent as atracurium, no histamine, 77% Hofmann and less laudanosine.",
+        "**Mivacurium** is hydrolysed by cholinesterase at 88% of the suxamethonium rate; above 0.2 mg/kg histamine release causes hypotension."
+      ]},
+      {"h": "3. Aminosteroids", "points": [
+        "Androstane skeleton, **little histamine release**, but depend on liver or kidney and may have **active metabolites**.",
+        "**Pancuronium**: 60% renal excretion; vagolytic, raising HR and BP.",
+        "**Vecuronium**: its **3-desacetyl metabolite has 80% potency and accumulates in renal failure**."
+      ]},
+      {"h": "4. Rocuronium", "points": [
+        "**Less potent drugs have a faster onset**: rocuronium is 6–8× less potent than vecuronium, so more molecules are given, reaching the NMJ faster.",
+        "**0.6 mg/kg allows intubation in 60–90 s**.",
+        "It is excreted in bile, and is more often linked with anaphylactoid reactions than vecuronium."
+      ]}
+    ],
+    "followup": "Which drugs can produce closed-channel or open-channel block?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 67-year-old man has been ventilated on ICU for 8 days after an emergency laparotomy. He has a CVC, urinary catheter and is on stress-ulcer prophylaxis. He develops a new fever, rising WCC and purulent tracheal secretions. MRSA was isolated from a nasal swab on admission.",
+    "questions": [
+      "Is this a nosocomial infection, and how is that defined?",
+      "What risk factors does he have?",
+      "Which organisms are likely?",
+      "How will you choose and monitor antibiotic therapy?"
+    ],
+    "answer": [
+      {"h": "1. Definition and burden", "points": [
+        "Nosocomial infection arises **more than 48 h after admission**, or within 3 days of discharge or 30 days of surgery.",
+        "**One in ten inpatients** acquires one: 5000 deaths a year in the UK, £1 billion a year, with stays 2.5× longer.",
+        "ICU has the **highest prevalence**: 20.6% in the EPIC study of over 4500 patients."
+      ]},
+      {"h": "2. His risk factors", "points": [
+        "**Endotracheal tube, CVC and urinary catheter** (all EPIC risk factors).",
+        "**Stress-ulcer prophylaxis and length of stay** (EPIC risk factors).",
+        "**Surgery**, recumbent position and recent antibiotics.",
+        "Host factors such as age, malnutrition and diabetes also contribute."
+      ]},
+      {"h": "3. Organisms", "points": [
+        "**Gram-positives now predominate**; S. aureus is the main pathogen, with **MRSA up to 60% in ICU**.",
+        "Coagulase-negative staphylococci cause 39% of bloodstream infections; **two-thirds of bacteraemias come from IV devices**, CVCs most often.",
+        "Emerging threats: VRE, VRSA and multi-resistant Acinetobacter."
+      ]},
+      {"h": "4. Antibiotic therapy", "points": [
+        "**Early appropriate therapy reduces mortality**; up to 30% of VAP is treated inadequately, causing poor outcome and resistance.",
+        "Cultures take 48 h and blood cultures are positive in only a third, so start empirically and **narrow once sensitivities are known**.",
+        "**De-escalation** (carbapenem plus glycopeptide) is reserved for the sick, multi-resistant patient.",
+        "Monitor temperature, WCC, CRP and **procalcitonin (earlier and more specific than CRP)**, plus falling ventilator and inotrope needs; daily rounds with a microbiologist."
+      ]}
+    ],
+    "followup": "What is selective decontamination of the digestive tract and what is its effect on outcome?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are the new ICU lead for infection control. Tell me how you would reduce nosocomial infection on your unit.'",
+    "questions": [
+      "What proportion of infections is preventable, and how is infection control organised?",
+      "Why is hand hygiene so important, and how can it be improved?",
+      "What other barrier and line measures would you use?",
+      "What antibiotic stewardship strategies are available?"
+    ],
+    "answer": [
+      {"h": "1. Preventability and organisation", "points": [
+        "The SENIC study showed **one-third of nosocomial infections are preventable**.",
+        "The infection control team (microbiologist, nurse, manager) **reports to the Trust Chief Executive**.",
+        "Its work: **education, policy, surveillance and audit**; NINSS (1996) surveys SSI and bacteraemia, and MRSA and C. difficile reporting has been mandatory since 2000."
+      ]},
+      {"h": "2. Hand hygiene", "points": [
+        "**Poor hand hygiene accounts for 40% of transmission**; hand washing is the best preventive measure.",
+        "**Alcohol gel improves compliance** and is broad-acting.",
+        "Doctors wash less than nurses; commonly missed areas are the **backs of hands, fingertips, webs and thumbs**."
+      ]},
+      {"h": "3. Barriers and lines", "points": [
+        "Gloves and aprons, but **gloves are not a substitute for hand washing**: wash after removal.",
+        "**HEPA mask** for smear-positive TB; isolate MRSA, C. difficile, VRE and resistant Gram-negatives.",
+        "CVCs: **subclavian preferred over IJ or femoral**, tunnelling, antimicrobial catheters and strict asepsis."
+      ]},
+      {"h": "4. Stewardship", "points": [
+        "**Rotation (cycling)** reduces selective pressure.",
+        "**Restrictive policies and automatic stop dates**.",
+        "De-escalation for the sickest patients.",
+        "**SDD reduces pneumonia but not survival**; it uses polymyxin E, tobramycin and amphotericin plus cefotaxime."
+      ]}
+    ],
+    "followup": "What is the bacteraemia rate on ICU compared with the hospital as a whole?"
+  }
+]

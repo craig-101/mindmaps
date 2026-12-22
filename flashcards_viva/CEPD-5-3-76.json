@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-month-old, 7 kg boy with Pierre Robin Sequence is listed for cleft palate repair tomorrow. He was nursed prone with a nasopharyngeal airway as a neonate. He has a runny nose today.",
+    "questions": [
+      "What is Pierre Robin Sequence and how does a sequence differ from a syndrome?",
+      "What are your pre-operative concerns?",
+      "How will you induce anaesthesia and secure his airway?",
+      "What will you do if you cannot intubate?"
+    ],
+    "answer": [
+      {"h": "1. PRS", "points": [
+        "**Micrognathia, glossoptosis and cleft palate**: the primary defect is micrognathia, which pushes the tongue back.",
+        "Neonatal airway management is **prone first, then a nasopharyngeal airway**; tracheostomy is rare.",
+        "A **sequence** has one initiating anomaly with many causes; a **syndrome** has the same aetiology in all (e.g. trisomy 18).",
+        "PRS may coexist with an underlying syndrome, so keep a **high suspicion for other anomalies**.",
+        "PRS becomes **easier to intubate with age**, unlike Treacher Collins, which gets harder."
+      ]},
+      {"h": "2. Pre-operative", "points": [
+        "Lip repair is typically at ~3 months and palate at ~6 months.",
+        "**URTI is common and increases airway complications**.",
+        "Antibiotics for nasal infection reduce post-operative pyrexia.",
+        "Check for anaemia, and counsel parents about the nasopharyngeal airway and analgesia."
+      ]},
+      {"h": "3. Induction and airway", "points": [
+        "**Inhalational induction with sevoflurane in 100% O₂**, keeping spontaneous ventilation if difficulty is expected.",
+        "**Confirm mask ventilation before giving NMB**; give none if ability to ventilate is in doubt.",
+        "**Difficult laryngoscopy is commoner than difficult mask ventilation**: the blade falls into the (right) alveolar cleft.",
+        "Pack the cleft with gauze, use a straight blade and a molar approach.",
+        "Secure a preformed RAE tube centrally on the lower lip."
+      ]},
+      {"h": "4. Failed airway", "points": [
+        "Turn **lateral or semi-prone** with an oral or nasal airway.",
+        "**LMA as rescue and as a conduit for a fibrescope**; LMA alone is usable but bulky and less secure.",
+        "Consider **waking him and deferring surgery**.",
+        "A surgical airway is difficult in infants, so it is a last resort."
+      ]}
+    ],
+    "followup": "Which syndromes associated with clefts carry cardiac or cervical spine concerns?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-month-old, 7.5 kg girl has had a 90-minute cleft palate repair under GA with a RAE tube. Surgery is complete and you are planning extubation.",
+    "questions": [
+      "How would you have provided analgesia?",
+      "What are the risks at extubation and how do you minimise them?",
+      "How would you manage airway obstruction in recovery?",
+      "What maintenance issues arise with a shared airway?"
+    ],
+    "answer": [
+      {"h": "1. Analgesia", "points": [
+        "**Fentanyl 1–2 µg/kg plus surgical LA infiltration** (7.5–15 µg for her).",
+        "**Morphine boluses of 20 µg/kg** (150 µg) titrated; codeine is unreliable and now contraindicated in under-12s.",
+        "Paracetamol, and **NSAIDs from 6 months** of age.",
+        "An infraorbital nerve block is used for lip, rather than palate, repair."
+      ]},
+      {"h": "2. Extubation", "points": [
+        "**Reverse NMB and extubate fully awake**.",
+        "Obstruction may result from **clot, a retained pack, laryngospasm or swelling**.",
+        "Remove the throat pack (if used) and clots before extubation; palate repairs usually have no pack, lip repairs do."
+      ]},
+      {"h": "3. Obstruction in recovery", "points": [
+        "Position **lateral or prone** and apply CPAP.",
+        "**A nasopharyngeal airway will not damage the palate repair** and is effective.",
+        "**Close monitoring for the first 12 h**."
+      ]},
+      {"h": "4. Shared airway", "points": [
+        "Risks of **tube occlusion and accidental extubation** with the gag and surgical access.",
+        "Fix the RAE tube centrally on the lower lip; position with head ring and shoulder roll and protect the eyes.",
+        "Surgery typically lasts 1–2 h."
+      ]}
+    ],
+    "followup": "Why is cleft lip and palate care best delivered by a multidisciplinary team?"
+  }
+]

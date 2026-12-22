@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A 60-year-old man is 6 hours into an open abdominal aortic aneurysm repair. His blood glucose is 13 mmol/l although he is not diabetic. Tell me about the endocrine and metabolic response to surgery.'",
+    "questions": [
+      "How is the stress response initiated?",
+      "Which hormones change, and in which direction?",
+      "Describe the changes in cortisol and their effects.",
+      "Why is he hyperglycaemic, and does it matter?"
+    ],
+    "answer": [
+      {"h": "1. Initiation", "points": [
+        "**Somatic and autonomic afferents** from the site of injury activate the **hypothalamic–pituitary–adrenal axis and the sympathetic system**.",
+        "**Normal feedback fails**: high cortisol does not suppress ACTH.",
+        "The size of the response is **proportional to the severity of surgical trauma**."
+      ]},
+      {"h": "2. Hormone changes", "points": [
+        "**Increased**: GH, ACTH, β-endorphin, prolactin, AVP, catecholamines, cortisol, aldosterone, glucagon and renin.",
+        "**Decreased**: insulin, testosterone, oestrogen and T3 — so **catabolic hormones rise and anabolic hormones fall**.",
+        "TSH, LH and FSH are **unchanged**.",
+        "Renin → angiotensin II → **aldosterone, which reabsorbs Na⁺ at the distal tubule**; AVP stays raised for 3–5 days, producing concentrated urine."
+      ]},
+      {"h": "3. Cortisol", "points": [
+        "Rises from about **400 to > 1500 nmol/l within 4–6 h**, and is **not abolished by giving corticosteroids**.",
+        "Effects: **proteolysis, lipolysis and an anti-insulin effect**.",
+        "Na⁺ and water retention with K⁺ loss; it is **anti-inflammatory and limits cytokine production**."
+      ]},
+      {"h": "4. Hyperglycaemia", "points": [
+        "Glucose rises from **increased production and decreased utilisation**, driven by catecholamines and cortisol.",
+        "Insulin falls early through **α2-adrenergic inhibition of β-cells**; later there is **insulin resistance from a receptor defect**.",
+        "Glucose infusions and blood products worsen it.",
+        "Levels **> 12 mmol/l are associated with poor wound healing and increased infection**."
+      ]}
+    ],
+    "followup": "How can nitrogen loss be estimated after major surgery, and how much lean mass may be lost?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'Now tell me about the cytokine response, and what we as anaesthetists can do to modify the stress response.'",
+    "questions": [
+      "Describe the cytokine and acute phase response.",
+      "What are the effects on protein and lipid metabolism?",
+      "How do opioids and induction agents modify the response?",
+      "What is the effect of regional anaesthesia and other strategies?"
+    ],
+    "answer": [
+      {"h": "1. Cytokines", "points": [
+        "**IL-6 is the most important**, peaking at **12–24 h**; its size reflects the degree of tissue damage.",
+        "IL-6 drives the **acute phase response**: CRP, fibrinogen and serum amyloid A rise.",
+        "Cortisol limits cytokine production."
+      ]},
+      {"h": "2. Protein and lipid", "points": [
+        "Up to **0.5 kg/day of lean mass** may be lost after major abdominal surgery.",
+        "Acute phase proteins rise while **albumin falls**.",
+        "**Nutrition fails to stop the catabolism**.",
+        "Lipolysis releases glycerol, free fatty acids and ketone bodies."
+      ]},
+      {"h": "3. Opioids and drugs", "points": [
+        "**Fentanyl > 50 µg/kg abolishes the response** to pelvic and abdominal surgery, but delays recovery, and cardiopulmonary bypass overrides it.",
+        "**Etomidate 0.3 mg/kg blocks 11β-hydroxylase**, so there is no cortisol rise for up to 8 h.",
+        "Clonidine reduces sympathetic activity."
+      ]},
+      {"h": "4. Regional and other methods", "points": [
+        "Neuraxial block **reduces glucose, ACTH, cortisol, GH and adrenaline**, but **leaves the cytokine response unaltered**.",
+        "It is abolished only if **autonomic afferents are blocked**, and an outcome benefit has not been consistently shown, although regional still helps analgesia, VTE, lungs and ileus.",
+        "**Laparoscopic surgery reduces cytokine release**; enteral immunonutrition improves recovery.",
+        "Other options: GH, anabolic steroids, insulin infusions and **maintaining normothermia**."
+      ]}
+    ],
+    "followup": "Why does prolactin rise after surgery?"
+  }
+]

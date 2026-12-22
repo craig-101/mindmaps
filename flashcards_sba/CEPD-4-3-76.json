@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "Fentanyl vs alfentanil",
+  "stem": "A 45-year-old woman is having a 60-minute laparoscopic procedure with total intravenous anaesthesia. The anaesthetist wants the opioid infusion whose plasma concentration will fall by 50% most quickly once stopped, and is choosing between fentanyl and alfentanil.",
+  "lead": "Which choice is best supported by context-sensitive half-times?",
+  "options": [
+   "Alfentanil, because it is always shorter-acting",
+   "Fentanyl, because its CSHT is shorter for infusions under 2 hours",
+   "Alfentanil, because its CSHT peaks at 90 minutes",
+   "Fentanyl, because it has no active metabolites",
+   "Either, because CSHT depends only on terminal half-life"
+  ],
+  "answer": 1,
+  "explanation": "For infusions shorter than about 2 hours fentanyl has a shorter context-sensitive half-time than alfentanil, whose CSHT peaks at about 90 minutes. After long infusions fentanyl becomes long-acting; CSHT reflects distribution as well as elimination, so it is not a constant half-life."
+ },
+ {
+  "topic": "One-compartment",
+  "stem": "A drug that behaves according to a one-compartment model has an elimination half-life of 4 hours. It is started as a constant-rate infusion without a loading dose.",
+  "lead": "Approximately how long will it take to reach steady-state plasma concentration?",
+  "options": [
+   "4 hours",
+   "8 hours",
+   "12 hours",
+   "20 hours",
+   "40 hours"
+  ],
+  "answer": 3,
+  "explanation": "Plasma concentration rises as a negative exponential, reaching steady state after about 5 half-lives, so 5 × 4 = 20 hours. A loading bolus (target concentration × volume) shortens the time to reach the target."
+ },
+ {
+  "topic": "Propofol",
+  "stem": "A ventilated adult on the ICU is to be sedated with propofol at a steady-state plasma concentration of 3 µg/ml. Assume a clearance of 1900 ml/min.",
+  "lead": "What maintenance infusion rate will be needed at steady state?",
+  "options": [
+   "0.57 mg/min",
+   "0.63 mg/min",
+   "1.9 mg/min",
+   "5.7 mg/min",
+   "57 mg/min"
+  ],
+  "answer": 3,
+  "explanation": "At steady state, rate = Css × clearance = 3 µg/ml × 1900 ml/min = 5700 µg/min = 5.7 mg/min. 0.63 results from dividing clearance by concentration instead of multiplying, and 0.57 or 57 from slipping a factor of ten."
+ },
+ {
+  "topic": "Remifentanil",
+  "stem": "A 60-year-old man is having an 8-hour spinal operation with propofol TIVA. The anaesthetist wants an opioid infusion whose offset will remain rapid and predictable however long the operation lasts.",
+  "lead": "Which opioid is most appropriate, and what must be planned?",
+  "options": [
+   "Fentanyl, with no further analgesia needed",
+   "Alfentanil, with early extubation guaranteed",
+   "Remifentanil, with a postoperative analgesia plan",
+   "Morphine, titrated to respiratory rate",
+   "Fentanyl, stopped 30 minutes before the end"
+  ],
+  "answer": 2,
+  "explanation": "Remifentanil is hydrolysed by esterases with very high clearance and a small volume, so its CSHT is nearly constant regardless of duration, but its rapid offset means postoperative analgesia must be planned. Fentanyl becomes long-acting after long infusions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "O₂ balance: EVR",
+  "stem": "A 65-year-old man with ischaemic heart disease is tachycardic and hypertensive at emergence. His blood pressure is 180/95 mmHg, heart rate 120 beats per minute and LVEDP 15 mmHg. Assume systolic time is fixed at 0.2 s and diastole occupies the rest of the cardiac cycle.",
+  "lead": "What is his endocardial viability ratio (DPTI/TTI)?",
+  "options": [
+   "0.30",
+   "0.67",
+   "0.79",
+   "1.00",
+   "1.50"
+  ],
+  "answer": 1,
+  "explanation": "Cycle length is 0.5 s, so diastole is 0.3 s; DPTI = (95 − 15) × 0.3 = 24 and TTI = 180 × 0.2 = 36, giving EVR = 0.67, below 0.7 and so predicting subendocardial ischaemia. 0.79 results from forgetting to subtract LVEDP, 0.30 from swapping systolic and diastolic times, and 1.50 from inverting the ratio."
+ },
+ {
+  "topic": "Determinants",
+  "stem": "A patient with known coronary artery disease develops ST depression when his heart rate rises from 70 to 110 beats per minute during surgery, although his blood pressure is unchanged. Ischaemia is greatest in the subendocardium of the left ventricle.",
+  "lead": "Which mechanism best explains why tachycardia causes this ischaemia?",
+  "options": [
+   "Increased coronary sinus pressure reduces venous drainage",
+   "Diastole is shortened more than systole, reducing perfusion time",
+   "Tachycardia causes coronary steal through Thebesian veins",
+   "Raised heart rate lowers aortic systolic pressure",
+   "Sympathetic β₂ stimulation constricts epicardial vessels"
+  ],
+  "answer": 1,
+  "explanation": "Left ventricular coronary flow occurs mainly in diastole, and a rising heart rate shortens diastole much more than systole, which stays roughly fixed. The subendocardium is most compressed in systole and so is most dependent on diastolic perfusion time; β₂ receptors dilate rather than constrict intramural vessels."
+ },
+ {
+  "topic": "Coronary artery disease",
+  "stem": "A 72-year-old woman with severe three-vessel coronary disease is anaesthetised for a hip fracture. Her blood pressure falls to 80/40 mmHg with a heart rate of 65 beats per minute, and new ST depression appears in the lateral leads.",
+  "lead": "What is the most appropriate immediate treatment?",
+  "options": [
+   "A glyceryl trinitrate infusion",
+   "Deepening anaesthesia with isoflurane",
+   "Repeated boluses of ephedrine",
+   "A vasoconstrictor to restore diastolic pressure",
+   "Atropine to increase the heart rate"
+  ],
+  "answer": 3,
+  "explanation": "Beyond a critical stenosis the distal bed is maximally dilated, so flow becomes pressure-dependent and coronary perfusion pressure (aortic diastolic pressure − LVEDP) must be restored with a vasoconstrictor, accepting some rise in O₂ demand. Nitrates lower diastolic pressure further, and ephedrine or atropine cause tachycardia that shortens diastolic perfusion."
+ },
+ {
+  "topic": "Anaesthesia",
+  "stem": "Volatile anaesthetic agents given before a period of myocardial ischaemia reduce the size of the resulting infarct in experimental models, mimicking the effect of brief ischaemic episodes.",
+  "lead": "Which mechanism best explains this protective effect?",
+  "options": [
+   "Blockade of L-type calcium channels",
+   "Coronary steal towards ischaemic regions",
+   "Inhibition of nitric oxide synthase",
+   "Stimulation of epicardial α-receptors",
+   "Opening of ATP-sensitive potassium channels"
+  ],
+  "answer": 4,
+  "explanation": "Volatile agents open K-ATP channels, producing anaesthetic preconditioning. Coronary steal diverts flow away from, not towards, ischaemic regions, and with isoflurane it is theoretical and not seen clinically."
+ }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old, 12 kg child with severe pneumonia is intubated on PICU. On volume control with a tidal volume of 120 ml the peak pressure is 38 cmH₂O, and despite FIO₂ 0.8 the oxygenation is poor. The registrar wants to increase the tidal volume to normalise the PaCO₂.",
+    "questions": [
+      "Why is chasing normal blood gases harmful here?",
+      "What are the safe pressure limits, and how can pressure–volume loops guide you?",
+      "How would you set up an open-lung strategy?",
+      "What is PRVC and when would you use it?"
+    ],
+    "answer": [
+      {"h": "1. Ventilator-induced lung injury", "points": [
+        "Positive pressure ventilation **triggers inflammation even in normal lung**.",
+        "Injury comes from **overdistension above the upper inflection point** and **shear from cyclical derecruitment**.",
+        "The lung contains normal, recruitable and unrecruitable alveoli; **normal alveoli overdistend preferentially**.",
+        "Chasing normal gases **raises pressure and damage**, triggering a cytokine cascade and multiorgan failure; Amato (1993) showed lung protection reduced mortality."
+      ]},
+      {"h": "2. Pressure limits and PV loops", "points": [
+        "The **maximum transalveolar gradient is 30–35 cmH₂O**; mortality rises above a peak of ~32 cmH₂O, so 38 cmH₂O is too high.",
+        "A normal Vt needs only an **8–12 cmH₂O** gradient (lungs 2, chest wall 6–10 cmH₂O).",
+        "The **recruitable alveoli's loop is shifted to the right**; diverging loops narrow the safe pressure band, and the composite lower inflection point reflects the sick alveoli.",
+        "Widely separate loops suggest **HFO**; if even that is insufficient, **ECMO**."
+      ]},
+      {"h": "3. Open lung", "points": [
+        "Set **PEEP at or above the lower inflection point** of the normal alveoli.",
+        "**Limit Vt below the elastic limit** (ventilate between the lower and upper inflection points).",
+        "Use **pressure control**: its decelerating flow protects normal alveoli.",
+        "Accept **permissive hypercapnia** as Vt falls."
+      ]},
+      {"h": "4. PRVC", "points": [
+        "**Pressure control with a guaranteed volume**.",
+        "Compliance is calculated **breath by breath**.",
+        "It is **always at least one breath behind** and has problems with leaks.",
+        "Best when **strict minute ventilation is needed**, e.g. brain injury."
+      ]}
+    ],
+    "followup": "Why do children with stiff lungs grunt and breathe fast, and what does that tell you about ventilator settings?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'Despite a lung-protective strategy, the child's oxygenation is deteriorating and the consultant decides to change to high-frequency oscillation. Tell me about HFO.'",
+    "questions": [
+      "What are the principles of HFO and how would you start it?",
+      "How do you control oxygenation and CO₂ clearance?",
+      "How does gas exchange occur when tidal volume is smaller than dead space?",
+      "What other adjuncts are available?"
+    ],
+    "answer": [
+      {"h": "1. Principles", "points": [
+        "HFO is **CPAP plus oscillation** with a **Vt smaller than dead space**.",
+        "**Recruit to the top of the PV loop, then reduce the MAP**, so ventilation occurs on the **deflation limb**.",
+        "**Use it early**, not as rescue.",
+        "Avoid muscle relaxation where possible."
+      ]},
+      {"h": "2. Settings", "points": [
+        "**Oxygenation is controlled by MAP**.",
+        "**CO₂ clearance is controlled by amplitude (ΔP)**.",
+        "**Reducing frequency increases Vt** and CO₂ clearance.",
+        "I:E is usually **1:2**; 1:1 increases CO₂ loss but risks gas trapping. The ΔP of up to 130 at the piston is attenuated to 10–15 cmH₂O in the trachea."
+      ]},
+      {"h": "3. Gas exchange", "points": [
+        "**Radial convection** is the most significant mechanism.",
+        "**Asymmetric velocity profiles and Taylor dispersion**.",
+        "**Pendelluft and cardiogenic mixing**.",
+        "**Molecular diffusion**."
+      ]},
+      {"h": "4. Adjuncts", "points": [
+        "**iNO 20 ppm**: continue only if PaO₂ rises > 20%, and withdraw promptly if not, to avoid dependence; best in pulmonary hypertension.",
+        "**Partial liquid ventilation** with perfluorocarbon to FRC is experimental.",
+        "**Tracheal gas insufflation** washes out dead space but is ineffective if hypercarbia is due to low pulmonary flow; antioxidants have been tried.",
+        "Adjuncts **do not replace a lung protection strategy**."
+      ]}
+    ],
+    "followup": "What are the advantages of tailoring the ventilator to the patient rather than the patient to the ventilator?"
+  }
+]

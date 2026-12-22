@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old man was admitted to ICU 3 days ago after a traumatic brain injury. Sedation (propofol and fentanyl) was stopped 48 h ago. He has fixed dilated pupils, no cough on suction and BP 85/50 mmHg with HR 120. Temperature is 35.8°C and sodium 154 mmol/l with high urine output.",
+    "questions": [
+      "What preconditions must be met before brainstem death testing?",
+      "Who may perform the tests and how are they carried out?",
+      "Describe the cranial nerve tests.",
+      "How is the apnoea test performed?"
+    ],
+    "answer": [
+      {"h": "1. Preconditions", "points": [
+        "There must be an **identifiable cause of irreversible brain damage**.",
+        "**Exclude sedative drugs and hypothermia (T < 35°C)**, and reversible metabolic or endocrine causes.",
+        "He must be apnoeic on the ventilator, with **neuromuscular blockade excluded using a nerve stimulator**.",
+        "His high sodium and urine output suggest **diabetes insipidus**, a late sign, which must be corrected rather than ignored."
+      ]},
+      {"h": "2. Doctors and timing", "points": [
+        "**Two doctors, GMC registered for more than 5 years, one a consultant**, and neither from the transplant team.",
+        "**Two sets of tests** are done; there is no fixed interval.",
+        "Legal **time of death is at the first set** of tests."
+      ]},
+      {"h": "3. Cranial nerve tests", "points": [
+        "**Pupils fixed to light** (II, III); **no corneal reflex** (V, VII).",
+        "**No cranial motor response to painful stimulus** (V, VII).",
+        "**No gag** (IX) and **no cough to carinal suction** (X).",
+        "Calorics: **≥ 50 ml ice-cold water over 1 min** with the head at 30°, after seeing the eardrum; no eye movement (VIII, III)."
+      ]},
+      {"h": "4. Apnoea test", "points": [
+        "**Pre-oxygenate** and ensure PaCO₂ is about **5.0 kPa before disconnection**.",
+        "Observe for **no respiratory effort as PaCO₂ rises above 6.65 kPa**.",
+        "Spinal reflex movements can occur and do not invalidate the diagnosis: **warn relatives and staff**."
+      ]}
+    ],
+    "followup": "When would you consider confirmatory tests, and which ones are available?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks you about the physiology and pathophysiology leading to brainstem death, and how you would care for a confirmed brainstem-dead organ donor.",
+    "questions": [
+      "Why is the brain so vulnerable to ischaemia?",
+      "Describe the mechanisms leading to brainstem death.",
+      "What clinical signs occur as coning develops and after brainstem death?",
+      "How would you manage the donor?"
+    ],
+    "answer": [
+      {"h": "1. Vulnerability", "points": [
+        "CMRO₂ is **3.5 ml/100 g/min, about 20% of total body oxygen consumption**.",
+        "Cerebral blood flow is about **750 ml/min, roughly 15% of cardiac output**.",
+        "**Consciousness is lost within 10 s** of no cerebral blood flow; the cortex is most sensitive, while the brainstem is more resistant."
+      ]},
+      {"h": "2. Mechanisms", "points": [
+        "Causes include **trauma, subarachnoid haemorrhage, hypoxia and meningitis**.",
+        "**Direct** injury: shearing or vertebrobasilar ischaemia.",
+        "**Indirect** injury: posterior fossa or extradural clot.",
+        "**Global rise in ICP leads to uncal herniation and coning**."
+      ]},
+      {"h": "3. Clinical signs", "points": [
+        "**VI nerve palsy** is a false localising sign; III nerve stretch causes **pupil constriction then dilatation**.",
+        "**Cushing's response: hypertension with bradycardia**.",
+        "After brainstem death: **hypotension and tachycardia**, a tendency to hypothermia and diabetes insipidus with hypovolaemia and high sodium."
+      ]},
+      {"h": "4. Donor care", "points": [
+        "**Sympathetic communication** with relatives and time to discuss.",
+        "**Ventilate** and maintain normal fluid balance, acid–base and temperature.",
+        "Hormone therapy: **DDAVP, T3 and corticosteroids**.",
+        "Ethical debate continues about awareness and the use of general anaesthesia during retrieval."
+      ]}
+    ],
+    "followup": "What did the 1976 Royal Colleges definition establish as the essence of brainstem death?"
+  }
+]

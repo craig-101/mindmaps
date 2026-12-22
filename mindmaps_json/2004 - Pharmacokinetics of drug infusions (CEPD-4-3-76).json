@@ -1,0 +1,138 @@
+{
+ "title": "Pharmacokinetics of drug infusions",
+ "source": "CEACCP",
+ "citation": "Hill SA. Contin Educ Anaesth Crit Care Pain 2004;4(3):76–80.",
+ "doi": "10.1093/bjaceaccp/mkh021",
+ "tagline": "Compartment models, TCI, context-sensitive half-times and offset of IV infusions",
+ "centre": [
+  "Infusion",
+  "Kinetics"
+ ],
+ "leftHeading": "Models & starting",
+ "rightHeading": "Stopping & specific drugs",
+ "left": [
+  {
+   "h": "Terms",
+   "items": [
+    "Elimination: anything removing drug",
+    "Distribution: temporary tissue uptake",
+    "Redistribution: release back to plasma",
+    "Excretion: metabolism + unchanged loss"
+   ]
+  },
+  {
+   "h": "Volumes & clearance",
+   "items": [
+    "V1 central; Vss = V1 + V2 + V3",
+    "Inter-compartment Cl: V1·k12 = V2·k21",
+    "Excretion Cl = V1 × k10",
+    "Drug enters/leaves via central only"
+   ]
+  },
+  {
+   "h": "One-compartment",
+   "items": [
+    "Css = infusion rate / clearance",
+    "Rise is negative exponential",
+    "~5 half-lives to reach steady state",
+    "Loading bolus = Ce × V"
+   ]
+  },
+  {
+   "h": "Multi-compartment",
+   "items": [
+    "Lipid-soluble (propofol, fentanyl): V3 ≫ V1",
+    "Charged (pancuronium): 2-compartment",
+    "Fixed rate: hours to steady state",
+    "Hydraulic analogy: height = conc"
+   ]
+  },
+  {
+   "h": "Effect site",
+   "items": [
+    "t½ keo: plasma–effect equilibration lag",
+    "Delays onset and offset",
+    "keo: alfentanil 1.1, propofol 2.6 min",
+    "Fentanyl t½ keo 5.8 min"
+   ]
+  },
+  {
+   "h": "Target-controlled infusion",
+   "items": [
+    "Enter weight and target concentration",
+    "Bolus fills V1, then falling infusion rate",
+    "↓ target: pump pauses, then lower rate",
+    "Effect-site targeting: faster, ↑ peak Cp"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Context-sensitive half-time",
+   "items": [
+    "Time to 50% fall; context = duration",
+    "Longer infusion → less distribution",
+    "Max after equilibrium: near terminal t½",
+    "Half-times, not constant half-lives"
+   ]
+  },
+  {
+   "h": "Propofol",
+   "items": [
+    "CSHT ~3 min → ~18 min after 12 h",
+    "Large V3 but excretion > redistribution",
+    "Suitable for long infusions",
+    "Clearance ~1900 ml/min"
+   ]
+  },
+  {
+   "h": "Fentanyl vs alfentanil",
+   "items": [
+    "pKa 8.5 vs 6.4: alfentanil 100× un-ionised",
+    "Fentanyl shorter CSHT if < 2 h",
+    "Alfentanil max CSHT at ~90 min",
+    "Fentanyl long-acting after long infusion"
+   ]
+  },
+  {
+   "h": "Remifentanil",
+   "items": [
+    "Ester hydrolysis: very high clearance",
+    "Small Vss: near-constant CSHT",
+    "Distribution not dominant at start",
+    "Needs post-op analgesia plan"
+   ]
+  },
+  {
+   "h": "Thiopental",
+   "items": [
+    "Burst suppression infusions",
+    "Saturation → zero-order metabolism",
+    "Active metabolite pentobarbital",
+    "Very prolonged offset"
+   ]
+  },
+  {
+   "h": "Offset measures",
+   "items": [
+    "Decrement time: any % fall (50% = CSHT)",
+    "Diprifusor: time to wake-up concentration",
+    "Opioids alter wake time: guide only",
+    "Mean effect time (Bailey): PD-based"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "IV route gives the most predictable plasma concentrations",
+  "Pharmacodynamic effect relates to plasma (effect-site) concentration",
+  "Plasma or effect compartment can be targeted",
+  "The context in context-sensitive half-time is infusion duration",
+  "Propofol suits long infusions; fentanyl does not"
+ ],
+ "tips": [
+  "Kinetic parameters change in critical illness",
+  "Rapid distribution with large V3 means slow redistribution",
+  "TCI parameters are population averages: actual Cp varies",
+  "2004 review: check current TCI models (Marsh, Schnider, Eleveld, Minto) in current practice"
+ ]
+}

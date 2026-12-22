@@ -1,0 +1,138 @@
+{
+ "title": "The alveolar gas equation",
+ "source": "CEACCP",
+ "citation": "Cruickshank S, Hirschauer N. Contin Educ Anaesth Crit Care Pain 2004;4(1):24–27.",
+ "doi": "10.1093/bjaceaccp/mkh008",
+ "tagline": "Deriving the alveolar gas equation, its graphs and limits, the full form and apnoeic mass-transfer oxygenation",
+ "centre": [
+  "Alveolar Gas",
+  "Equation"
+ ],
+ "leftHeading": "Derivation",
+ "rightHeading": "Meaning & refinements",
+ "left": [
+  {
+   "h": "The equation",
+   "items": [
+    "PAO₂ = PIO₂ − PaCO₂/R",
+    "Variables: FIO₂, FACO₂, R",
+    "R = VCO₂/VO₂ (~0.8)",
+    "FIO₂ 0.05 → absurd negative PAO₂"
+   ]
+  },
+  {
+   "h": "Assumptions",
+   "items": [
+    "Steady state: PaCO₂ unchanging",
+    "VCO₂ ~200 ml/min, constant",
+    "PACO₂ ≈ PaCO₂ (CO₂ highly diffusible)",
+    "Dalton: fraction = partial/total pressure"
+   ]
+  },
+  {
+   "h": "CO₂ balance",
+   "items": [
+    "VCO₂ = FACO₂ × VA",
+    "PACO₂ = VCO₂ × PI / VA",
+    "PI 100 kPa, PaCO₂ 5 → FACO₂ 0.05",
+    "PaCO₂ vs VA: rectangular hyperbola"
+   ]
+  },
+  {
+   "h": "O₂ balance",
+   "items": [
+    "Input = VA × FIO₂",
+    "Output = VO₂ + VA × FAO₂",
+    "VO₂ = VA (FIO₂ − FAO₂)",
+    "Substitute into R → short AGE"
+   ]
+  },
+  {
+   "h": "Validity",
+   "items": [
+    "Only valid while steady state holds",
+    "Low FIO₂: VO₂ can't be supplied",
+    "FAO₂ then falls with time: hypoxia",
+    "Breakdown FIO₂ ill-defined by model"
+   ]
+  },
+  {
+   "h": "Which variable to change",
+   "items": [
+    "PIO₂: very easy to manipulate",
+    "PACO₂: easy only if ventilated",
+    "R: diet only, slow, unpredictable",
+    "Breathing air: hyperventilation only option"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "PAO₂ vs PIO₂",
+   "items": [
+    "Linear, gradient 1 (y = mx + c)",
+    "Intercept −PACO₂/R (negative)",
+    "Graph of equation, not physiology",
+    "Reasonable above ~8–9 kPa PIO₂"
+   ]
+  },
+  {
+   "h": "PAO₂ vs ventilation",
+   "items": [
+    "Non-linear: inverted hyperbola",
+    "PAO₂ = PIO₂ − (VCO₂ × PI)/(VA × R)",
+    "R < 1 amplifies the curve",
+    "Very low VA also predicts negative PAO₂"
+   ]
+  },
+  {
+   "h": "Practical message",
+   "items": [
+    "↑ FIO₂ raises PAO₂ far more effectively",
+    "Hyperventilation gives modest gain",
+    "PIO₂ ~20 kPa on air (wet)",
+    "Use equation only where valid"
+   ]
+  },
+  {
+   "h": "Full AGE",
+   "items": [
+    "Adds + FIO₂ × PaCO₂ × (1 − R)/R",
+    "From West's Respiratory Physiology",
+    "Barely apparent if FIO₂ < 0.5",
+    "Clinically trivial; can be ignored"
+   ]
+  },
+  {
+   "h": "Origin of extra term",
+   "items": [
+    "VO₂ 250 > VCO₂ 200 when R = 0.8",
+    "FRC volume constant → 50 ml shortfall",
+    "Made up by passive bulk inflow",
+    "Vp = VO₂ − VCO₂ (PV = nRT)"
+   ]
+  },
+  {
+   "h": "Apnoeic oxygenation",
+   "items": [
+    "Apnoea: PaCO₂ ↑ 0.3–0.7 kPa/min",
+    "Only ~10 ml/min CO₂ enters FRC",
+    "O₂ drawn in by bulk flow ~0.24 L/min",
+    "Limited by CO₂, not hypoxia, if preoxygenated"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "AGE relates PAO₂ to PIO₂, PACO₂ and R",
+  "Linear or non-linear depending on which variable changes",
+  "Predicts negative PAO₂ at low PIO₂ – an absurdity",
+  "Derivation limits validity to non-hypoxic FIO₂",
+  "The full AGE's extra term (passive inflow when R < 1) is trivial clinically"
+ ],
+ "tips": [
+  "Mass-transfer oxygenation used in brainstem death tests and bronchoscopy",
+  "Use FIO₂ (not PIO₂) in the extra term: avoids pressure²",
+  "Hypoventilation in air quickly lowers PAO₂: give O₂",
+  "2004 review: physics unchanged; apnoeic oxygenation now used clinically via high-flow nasal O₂ (THRIVE)"
+ ]
+}

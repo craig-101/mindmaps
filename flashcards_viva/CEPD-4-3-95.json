@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 30-year-old woman with mitral stenosis from rheumatic heart disease is 24 weeks pregnant. She was NYHA class 2 before pregnancy but is now breathless walking up one flight of stairs. She is referred to the obstetric anaesthetic clinic to plan delivery.",
+    "questions": [
+      "Why has her condition deteriorated at this stage of pregnancy?",
+      "How would you plan her antenatal care?",
+      "How would you provide labour analgesia, and what are the dangers at delivery?",
+      "If she needs a caesarean section, what anaesthetic would you choose?"
+    ],
+    "answer": [
+      {"h": "1. Cardiovascular changes", "points": [
+        "**Cardiac output rises by up to 40%, peaking at 20–28 weeks**, so this is when the risk of cardiac decompensation peaks.",
+        "HR rises by 10–20 beats/min and SVR and PVR fall by 25–30%.",
+        "In labour CO rises a further **25–30%**.",
+        "**Supine hypotension** can reduce CO by up to 20%."
+      ]},
+      {"h": "2. Antenatal care", "points": [
+        "Consider the **effect of pregnancy on the disease**; ideally she would have had pre-pregnancy counselling.",
+        "Grade her with **NYHA class**: class 1–2 usually tolerate pregnancy, but she is deteriorating.",
+        "Severe disease needs **review every 1–2 weeks**.",
+        "A **multidisciplinary delivery plan** is essential; rheumatic disease is becoming less common, while congenital and ischaemic disease is increasing."
+      ]},
+      {"h": "3. Labour", "points": [
+        "An **epidural removes the stress of labour** and reduces afterload; use low-dose **bupivacaine 0.1% with fentanyl**.",
+        "Keep her in the **left lateral position**.",
+        "Give **slow, dilute Syntocinon**.",
+        "In the third stage, **autotransfusion can precipitate pulmonary oedema**, so monitor closely and plan **HDU** care."
+      ]},
+      {"h": "4. Caesarean section", "points": [
+        "With fixed-output lesions **avoid a sudden fall in SVR**.",
+        "Use a **slow incremental epidural or CSE**; in the most severe fixed-output lesions, intrathecal or epidural opioid only.",
+        "If GA is needed, an **opioid-based modified RSI**.",
+        "Give **endocarditis prophylaxis** where indicated (routine prophylaxis was later stopped by NICE in 2008) and arrange HDU postoperatively."
+      ]}
+    ],
+    "followup": "Which antiarrhythmic drug can cause fetal hypothyroidism?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "On the delivery suite you have three women to review: a primigravida with a BMI of 48 in early labour; a woman with brittle asthma; and a woman with immune thrombocytopenia who wants an epidural.",
+    "questions": [
+      "What are the anaesthetic problems of the obese parturient, and how would you manage her labour analgesia?",
+      "How would you manage the woman with asthma?",
+      "What are the issues with haematological disease, and what if regional analgesia is not possible?",
+      "Which other medical conditions need antenatal anaesthetic planning?"
+    ],
+    "answer": [
+      {"h": "1. Obesity", "points": [
+        "Increased risk of **diabetes, pre-eclampsia, VTE and caesarean section**, plus wound infection, PE and cardiomyopathy.",
+        "There is a **high epidural failure rate**, so **site the epidural early, test it and reassess**.",
+        "**CSE may help**.",
+        "The **risks of GA are significant**, which is why a working epidural matters."
+      ]},
+      {"h": "2. Asthma", "points": [
+        "Asthma affects **1% of pregnancies**; 10% of these are admitted.",
+        "**Continue maintenance inhalers**.",
+        "Minute ventilation rises **40–50%** and FRC falls to 80% at term, so **GA is poorly tolerated**.",
+        "**Encourage an epidural**."
+      ]},
+      {"h": "3. Haematological disease", "points": [
+        "Conditions may reduce O₂ carriage (**sickle cell**), cause clotting (**thrombophilia**) or bleeding (**ITP, von Willebrand**).",
+        "Pregnancy is **hypercoagulable**, with raised fibrinogen and factors VII, VIII and XIII; **VTE was the commonest direct cause of death** (1997–99).",
+        "Post-caesarean deaths fell with prophylaxis guidance.",
+        "If regional is not possible, **offer opioid PCA**."
+      ]},
+      {"h": "4. Other conditions", "points": [
+        "**Diabetes**: GDM is diagnosed by OGTT, insulin needs rise up to 50% at term, PIH, polyhydramnios and preterm labour are more common; an epidural allows a 'stress-free' delivery.",
+        "**Neurological**: spina bifida (tethered cord, scoliosis; consider MRI), myasthenia, epilepsy and MS need analgesia planned antenatally.",
+        "**Severe kyphoscoliosis**: check heart and lungs and assess the possibility of vaginal delivery; obtain antenatal consent for interventions.",
+        "**Psychiatric history** needs an antenatal plan. Regional analgesia is usually appropriate."
+      ]}
+    ],
+    "followup": "What did the OAA High Risk Registry contribute to the management of these women?"
+  }
+]

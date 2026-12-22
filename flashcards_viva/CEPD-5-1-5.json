@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 2-year-old (12 kg) is brought to the emergency department 40 minutes after drinking from an oven cleaner bottle. He is drooling, has a hoarse cry and early inspiratory stridor. There are no obvious burns on his lips.",
+    "questions": [
+      "What type of injury does an alkali cause, and why is it so damaging?",
+      "What is your immediate management?",
+      "What must you NOT do?",
+      "How will you manage his airway?"
+    ],
+    "answer": [
+      {"h": "1. Alkali injury", "points": [
+        "Oven cleaners contain **NaOH/KOH**; alkalis cause **liquefactive necrosis with saponification**, which penetrates deeply, whereas acids cause self-limiting coagulative necrosis.",
+        "**Alkalis mainly injure the oesophagus**; acids mainly the stomach.",
+        "Severity depends on **concentration, volume and contact time**, and is worst when **pH > 12**.",
+        "**Injury evolves over hours to days**, and the absence of oral burns does not exclude oesophageal injury."
+      ]},
+      {"h": "2. Immediate management", "points": [
+        "**ABC**: early dyspnoea or stridor means an **urgent airway** is needed.",
+        "Staff protection: **gloves, gowns and goggles**; expose fully and irrigate any skin or eye splashes.",
+        "**Keep the container** and record time, amount and substance; contact the Poisons Unit.",
+        "IV opioids for pain."
+      ]},
+      {"h": "3. Do not", "points": [
+        "**No gastric lavage or induced vomiting**, which re-expose the oesophagus.",
+        "**Never neutralise**: the heat generated worsens the injury.",
+        "Blind NG tube placement is controversial because of the risk of a **false passage**.",
+        "Water only if he can swallow and there is no severe injury."
+      ]},
+      {"h": "4. Airway", "points": [
+        "Lip, pharyngeal and oesophageal oedema progress, so **anticipate a progressively difficult intubation and intubate early**.",
+        "The initial airway appearance can look **deceptively harmless**.",
+        "Use a **cuffed reinforced tube** with meticulous suction; consider early elective tracheostomy if there are airway burns.",
+        "Document mucosal colour and oedema at each laryngoscopy."
+      ]}
+    ],
+    "followup": "Where should you look for splash burns in a toddler that are easily missed?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same child is now stable and extubated. The gastroenterologists ask about the timing of endoscopy, the role of steroids and his long-term outlook. Ten weeks later he is listed for oesophageal dilatation.",
+    "questions": [
+      "When should endoscopy be performed, and when should it be avoided?",
+      "How are the burns graded?",
+      "What supportive treatment does he need, and do steroids help?",
+      "What are the late complications, and how will you anaesthetise him for reconstructive surgery?"
+    ],
+    "answer": [
+      {"h": "1. Endoscopy timing", "points": [
+        "**Within 24 h, even if asymptomatic**, because the absence of oral burns does not mean no oesophageal injury.",
+        "**Avoid at 5–15 days**, when the tissue is friable and perforation risk is highest."
+      ]},
+      {"h": "2. Grading", "points": [
+        "**Grade 1**: erythema.",
+        "**Grade 2**: ulceration.",
+        "**Grade 3**: transmural necrosis."
+      ]},
+      {"h": "3. Supportive care and steroids", "points": [
+        "**Broad-spectrum antibiotics** and stress ulcer prophylaxis.",
+        "Nutrition by **gastrostomy or PN via a tunnelled line**.",
+        "**Steroids have no proven benefit** (Oakes, 14 studies); they may be considered in grade 2 burns within 48 h, with caution in grade 3."
+      ]},
+      {"h": "4. Late sequelae and anaesthesia", "points": [
+        "**Strictures** develop from 14–21 days, most by 2 months; treated by dilatation, stenting or mitomycin C, or oesophagectomy with colonic or gastric interposition.",
+        "**Cancer risk is increased up to 1000×**, and 50% develop behavioural problems, so involve psychology and speech therapy.",
+        "Laryngoscopy becomes **harder over days to weeks**; a **gas induction** is used for reconstructive surgery."
+      ]}
+    ],
+    "followup": "Which group of patients ingesting caustics has the highest mortality, and why?"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 65-year-old man with ischaemic heart disease is listed for an open right hemicolectomy. You plan a thoracic epidural combined with general anaesthesia. The trainee asks why not use a lumbar epidural, as it is easier.",
+    "questions": [
+      "What are the aims and benefits of a thoracic epidural?",
+      "Why is a lumbar epidural inappropriate for abdominal surgery?",
+      "How would you identify the level and insert a mid-thoracic epidural?",
+      "Where would you site it for this incision, and how does local anaesthetic spread?"
+    ],
+    "answer": [
+      {"h": "1. Aims and benefits", "points": [
+        "Block pain fibres from the surgical site and produce a **bilateral selective thoracic sympathectomy**, so the patient can cough, breathe, drink and mobilise.",
+        "**Cardiac**: surgery raises HR and BP and causes silent ischaemia; TEA **dilates stenotic coronaries, lowers HR and improves O₂ balance**.",
+        "**Gut**: reduced ileus and increased bowel flow, with **no increase in anastomotic dehiscence**.",
+        "**Metabolic**: blocks catecholamines, reducing glucose and protein loss."
+      ]},
+      {"h": "2. Why not lumbar", "points": [
+        "The block is **hard to maintain** for abdominal incisions and causes **motor block**.",
+        "**Leg sympathectomy limits compensation**, giving bigger falls in MAP and SVR after haemorrhage.",
+        "More **Bezold–Jarisch** reflexes; so lumbar epidurals should be avoided for abdominal and thoracic surgery."
+      ]},
+      {"h": "3. Insertion", "points": [
+        "Insert lightly sedated, so **pain warns of nerve damage**.",
+        "Landmarks: **spine of scapula T3, inferior angle T7**; check by counting up from L3/4.",
+        "Midline is fine at low thoracic levels, but spines are steep mid/high, so use a **paramedian approach**: 1 cm lateral to the tip of the spinous process above, 15° to midline and 60–65° from coronal, with the **lamina below as a depth finder**.",
+        "**LOR to saline** reduces dural puncture and avoids air embolism."
+      ]},
+      {"h": "4. Level and spread", "points": [
+        "For low thoracic blocks, **insert at the midpoint of the incision**; high thoracic catheters spread mainly caudally, so site them relatively cranial to the incision.",
+        "The space widens from **1–1.5 mm at C5 to 2.5–3 mm at T6 and 5–6 mm at L2**.",
+        "Thoracic fat is sparse so LA spreads in **rivulets**; spread is greater in the elderly and does not rise linearly with volume.",
+        "A **unilateral block is usually catheter malposition**, not anatomy."
+      ]}
+    ],
+    "followup": "Which segments carry the cardiac sympathetic outflow?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient's epidural was topped up with bupivacaine 0.75% before induction with propofol. His BP falls from 145/85 to 80/45 mmHg. Postoperatively, the night nurse calls because his MAP is 60 mmHg and he is in pain on coughing.",
+    "questions": [
+      "Why did he become hypotensive and how would you prevent this?",
+      "How would you treat epidural-related hypotension?",
+      "What postoperative infusion would you prescribe?",
+      "What does audit tell us about complications and the organisation of epidural services?"
+    ],
+    "answer": [
+      {"h": "1. Cause and prevention", "points": [
+        "**Splanchnic sympathetic block causes venodilation**; induction then drops BP further, especially with **propofol and hypovolaemia**.",
+        "Prevent with **fluid preload, etomidate** for induction and an **arterial line**.",
+        "Intraoperative top-ups of **3–5 ml of 0.75%** or an infusion."
+      ]},
+      {"h": "2. Treating hypotension", "points": [
+        "**Treat MAP with a vasopressor, not excess fluid.**",
+        "**Ephedrine or metaraminol**."
+      ]},
+      {"h": "3. Infusion", "points": [
+        "**LA plus opioid** gives the best analgesia on movement and **halves ileus**.",
+        "For example **bupivacaine 0.1% with diamorphine 25 µg/ml at 8–20 ml/h**; optimal is around bupivacaine 8–13 mg/h with fentanyl 25–30 µg/h.",
+        "Clonidine and adrenaline are adjuncts; **a bolus reduces regression**.",
+        "Use the pain-free window to **remove drains and start feeding**."
+      ]},
+      {"h": "4. Audit", "points": [
+        "Giebler (4185 patients): **no permanent damage**; failure 1:93, nerve lesion 1:174, dural tap 1:140.",
+        "**Over one in five have severe pain or hypotension**, and **1 in 8 catheters is removed at night**.",
+        "Safety needs **trained staff and hourly protocol checks**; **staffing, not HDU beds, limits epidural services**."
+      ]}
+    ],
+    "followup": "Why is the thoracic epidural space different from the lumbar space?"
+  }
+]

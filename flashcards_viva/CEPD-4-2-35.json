@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 58-year-old Jehovah's Witness is listed for elective major abdominal surgery in 6 weeks. Her Hb is 10.2 g/dl and she takes aspirin and warfarin. She tells you she will not accept blood under any circumstances, but is unsure about other products.",
+    "questions": [
+      "What is the legal position if she refuses transfusion?",
+      "Which products and techniques may be acceptable, and how will you establish this?",
+      "How will you plan and optimise her before surgery?",
+      "How would you use recombinant erythropoietin?"
+    ],
+    "answer": [
+      {"h": "1. The law", "points": [
+        "A **competent adult may refuse treatment, even if refusal is fatal**, and transfusing her against that refusal is unlawful.",
+        "A **valid advance directive is legally binding**, so it must be respected even if she later loses capacity.",
+        "When consent is restricted, it should be documented with an **independent witness** present.",
+        "For elective cases, an anaesthetist unwilling to work within these limits **may refer her to a willing colleague**."
+      ]},
+      {"h": "2. Acceptable products", "points": [
+        "Witnesses refuse **whole blood, red cells and plasma**, and also **autologous pre-donation**, because that blood is stored.",
+        "Platelets, clotting factors, albumin and the cell saver are matters of **individual conscience**, so each must be discussed.",
+        "Usually acceptable: cardiopulmonary bypass, renal dialysis, acute hypervolaemic haemodilution, **recombinant EPO** and **recombinant factor VIIa**.",
+        "**Document each product she accepts or refuses**, so the team knows exactly what is permitted."
+      ]},
+      {"h": "3. Planning and optimisation", "points": [
+        "A **senior team with bloodless-surgery experience**; consider non-operative or staged surgery.",
+        "Inform haematology, ICU and theatre in advance and **book an ICU bed**.",
+        "**Stop anticoagulants and antiplatelets** (her warfarin and aspirin) to reduce surgical bleeding.",
+        "Give iron, folate, B12, vitamin K and optimise nutrition; **functional iron deficiency needs IV iron**."
+      ]},
+      {"h": "4. Erythropoietin", "points": [
+        "rEPO given **before and after surgery can avoid transfusion**, and is generally acceptable to Witnesses.",
+        "Its effect starts after about **3 days**.",
+        "It produces roughly **1 unit of blood per 7 days, or 5 units in 28 days**, so the 6-week lead time is valuable."
+      ]}
+    ],
+    "followup": "Why is acute normovolaemic haemodilution often unacceptable when acute hypervolaemic haemodilution is not?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "During the same patient's laparotomy, blood loss is heavier than expected. She has consented to cell salvage provided the circuit remains continuous. The surgeon asks what you can do to limit further loss.",
+    "questions": [
+      "What anaesthetic measures reduce blood loss?",
+      "Which drugs and haemostatic techniques can help?",
+      "Discuss cell salvage: when to use it, its advantages and contraindications.",
+      "What Hb can be tolerated and how will you manage her postoperatively?"
+    ],
+    "answer": [
+      {"h": "1. Anaesthetic measures", "points": [
+        "Avoid **venous congestion, high intrathoracic pressure and hypercapnia**, all of which increase surgical bleeding.",
+        "**Warm the patient and fluids**, because hypothermia worsens coagulopathy.",
+        "**Hypotensive anaesthesia** can reduce blood loss by up to 50%.",
+        "Regional anaesthesia reduces loss, but **avoid it if she is coagulopathic**."
+      ]},
+      {"h": "2. Drugs and surgical techniques", "points": [
+        "**Aprotinin, tranexamic acid and DDAVP** reduce blood loss; ethamsylate also reduces loss.",
+        "**Recombinant factor VIIa** can achieve haemostasis in profuse bleeding.",
+        "Surgical options: **argon beam diathermy, spray coagulation**, collagen/cellulose pads and fibrin sealants.",
+        "**Avoid large packs if cell salvaging**, since they soak up blood that could be returned."
+      ]},
+      {"h": "3. Cell salvage", "points": [
+        "Often acceptable because the **circuit stays in continuity with the patient and blood is not stored**.",
+        "Indicated if expected loss is **more than 20% of blood volume**.",
+        "Returned blood is **warm with normal 2,3-DPG**, so oxygen delivery is preserved.",
+        "Contraindications: **sepsis, bowel contents, malignancy and sickle cell disease**."
+      ]},
+      {"h": "4. Tolerance and after surgery", "points": [
+        "Hb **7–9 g/dl is safe in ICU (TRICC trial)**.",
+        "**Maximise oxygen delivery** by optimising cardiac output and FiO₂; survival has been reported down to Hb 2.8 g/dl.",
+        "Postoperatively: **ICU care, iron, folate and EPO** to restore red cell mass.",
+        "**Do not cool** her, because hypothermia impairs coagulation."
+      ]}
+    ],
+    "followup": "Why do free haemoglobin-based oxygen carriers cause hypertension?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 12-year-old child of Jehovah's Witness parents is brought in after a road traffic collision with a ruptured spleen and falling blood pressure. The parents refuse blood on his behalf.",
+    "questions": [
+      "What is the legal position regarding transfusion in children?",
+      "What do you do if there is no time to go to court?",
+      "How should you act in an emergency adult when Witness status is unknown?"
+    ],
+    "answer": [
+      {"h": "1. Children and the law", "points": [
+        "Under 16, a child who is **Gillick competent may consent** to treatment.",
+        "**The courts may overrule parental refusal**, typically through a **specific issue order**.",
+        "Seeking legal backing protects the child and the team when there is time."
+      ]},
+      {"h": "2. No time for court", "points": [
+        "**Life-saving blood is given to a child if there is no time to get a court order.**",
+        "All blood-conservation measures should still be used to minimise what is needed.",
+        "Document the reasoning and discussions carefully."
+      ]},
+      {"h": "3. Emergency adult", "points": [
+        "If Witness status is unknown and there is **no written document, blood should be given**.",
+        "If a patient retracts refusal, record this in a **contemporaneous, witnessed note**.",
+        "A valid advance directive, if found, remains legally binding."
+      ]}
+    ],
+    "followup": "What haemodynamic changes occur during acute hypervolaemic haemodilution, and in whom would you avoid it?"
+  }
+]

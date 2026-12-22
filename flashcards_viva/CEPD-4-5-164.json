@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'At the end of a laparotomy under rocuronium, you plan to reverse neuromuscular block with neostigmine. Let's talk about anticholinesterases.'",
+    "questions": [
+      "Describe the cholinesterases and the active site of acetylcholinesterase.",
+      "How are anticholinesterases classified?",
+      "Give the pharmacology of neostigmine and when you would give it.",
+      "Why give an antimuscarinic, and which one?"
+    ],
+    "answer": [
+      {"h": "1. Cholinesterases", "points": [
+        "**True AChE** is found in the synaptic cleft, red cells and CSF; **butyrylcholinesterase** (plasma, pseudo) is in plasma.",
+        "Plasma cholinesterase metabolises suxamethonium, mivacurium, ester LAs, diamorphine and aspirin; FFP is rich in it.",
+        "The AChE active site has an **anionic site (glutamate)** and an **esteratic site (serine –OH plus imidazole)**.",
+        "The acetyl group is transferred to serine; each site hydrolyses **~10 000 ACh molecules per second**."
+      ]},
+      {"h": "2. Classification", "points": [
+        "**Prosthetic**: bind the anionic site reversibly (edrophonium).",
+        "**Acid-transferring**: carbamylate the enzyme, medium duration (neostigmine).",
+        "**Irreversible**: organophosphates phosphorylate the esteratic site."
+      ]},
+      {"h": "3. Neostigmine", "points": [
+        "**0.05–0.07 mg/kg IV**: onset 1 min, peak 10 min, lasting 20–30 min; t½ 77 min.",
+        "**60% renally excreted**, so prolonged in renal failure.",
+        "**Reverse only once spontaneous recovery has begun** (twitch >20% or TOF count 2), monitoring with a nerve stimulator throughout.",
+        "Deeper block reverses more slowly; overdose can cause a **depolarising block**; it has no effect on Phase I block.",
+        "Contraindicated in bowel obstruction or peritonitis because it **increases GI motility**."
+      ]},
+      {"h": "4. Antimuscarinic", "points": [
+        "Anticholinesterases cause **bradycardia, bronchospasm, secretions, GI hypermotility, PONV and miosis**.",
+        "**Neostigmine pairs with glycopyrronium**; edrophonium, being faster, pairs with atropine.",
+        "Glycopyrronium 3–10 µg/kg is **quaternary with no CNS effects**, and an antisialogogue 5× atropine lasting 8 h.",
+        "Atropine 5–20 µg/kg gives marked tachycardia and central effects, and may cause transient bradycardia first (M2 block)."
+      ]}
+    ],
+    "followup": "What is Org 25969 and how does it differ in mechanism from neostigmine?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old farmer is brought to ED after spraying crops. He is sweating, salivating, wheezy and has pinpoint pupils with HR 45. He is agitated and his SpO₂ is 89% on air.",
+    "questions": [
+      "What is the likely diagnosis and mechanism?",
+      "Describe the time course of this poisoning.",
+      "How would you treat him?",
+      "How does organophosphate inhibition differ from neostigmine's?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Organophosphate poisoning** causing a cholinergic crisis.",
+        "Organophosphates **phosphorylate the esteratic site** of AChE, causing excess ACh: bradycardia, bronchospasm, secretions and miosis."
+      ]},
+      {"h": "2. Time course", "points": [
+        "**Cholinergic phase lasts 24–48 h**.",
+        "An **intermediate syndrome** occurs at 4–18 days.",
+        "**Delayed polyneuropathy** at 7–14 days."
+      ]},
+      {"h": "3. Treatment", "points": [
+        "**ICU support** with airway and ventilatory care.",
+        "**Atropine boluses to effect**: target dry skin, big pupils and HR >80.",
+        "**Pralidoxime 15–30 mg/kg early**, repeated at 4 h, before the enzyme ages.",
+        "Pyridostigmine pretreatment is used for at-risk staff."
+      ]},
+      {"h": "4. Mechanism", "points": [
+        "The phosphorylated enzyme undergoes **'ageing'**, so recovery **needs new enzyme synthesis**.",
+        "Neostigmine instead **carbamylates** the enzyme, which recovers in a medium time frame."
+      ]}
+    ],
+    "followup": "How would you diagnose and treat a central anticholinergic syndrome after hyoscine?"
+  }
+]

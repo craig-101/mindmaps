@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A fit 35-year-old man is listed as a day case for knee arthroscopy and asks for a spinal. He wants to go home the same afternoon. A colleague suggests 2% lidocaine for a quick block.",
+    "questions": [
+      "Which needle would you choose and why?",
+      "Why would you avoid lidocaine?",
+      "Which drug and dose would you use for a day-case spinal?",
+      "What criteria must he meet before discharge?"
+    ],
+    "answer": [
+      {"h": "1. Needle", "points": [
+        "**Smaller needles reduce PDPH**, but at **≤ 29G technical failure becomes common**.",
+        "**Pencil-point needles reduce PDPH to 0–2%**; they are blunt and inserted deeper before CSF appears, with more cord/root contact.",
+        "A 25G Whitacre gives faster CSF flow and fewer symptoms than a 26G Atraucan (cutting tip, double bevel)."
+      ]},
+      {"h": "2. Lidocaine and TNS", "points": [
+        "Lidocaine at **any concentration causes transient neurological symptoms**: buttock and leg pain after an uneventful spinal.",
+        "It is different from cauda equina syndrome; **most resolve within 72 h**, few last > 1 week.",
+        "Risk is up to **25% in lithotomy**; TNS is rare with prilocaine and bupivacaine.",
+        "So **spinal lidocaine is not recommended**."
+      ]},
+      {"h": "3. Drug and dose", "points": [
+        "**Heavy bupivacaine 6–8 mg** ± opioid.",
+        "A **unilateral technique**: lateral for 15–30 min with **6 mg bupivacaine works well for knee arthroscopy**, aiming to reduce cardiovascular effects and allow earlier mobilisation — though no truly unilateral block is proven.",
+        "**Hyperbaric ropivacaine** gives faster recovery and suits day cases."
+      ]},
+      {"h": "4. Discharge", "points": [
+        "**Full motor recovery**: ankle, knee and hip flexion.",
+        "Balance may lag, so **test independent walking**.",
+        "**Voiding is usually required before discharge.**",
+        "PDPH is **not increased** in the day-case setting."
+      ]}
+    ],
+    "followup": "What advantages does a spinal have over GA for day-case surgery?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner asks: 'Which local anaesthetics can be used intrathecally in the UK, and how do baricity and formulation affect the block?'",
+    "questions": [
+      "Which drugs are available and licensed for spinal use?",
+      "What are the properties of levobupivacaine?",
+      "Compare hyperbaric ropivacaine with hyperbaric bupivacaine.",
+      "How do baricity and posture affect spread?"
+    ],
+    "answer": [
+      {"h": "1. Available drugs", "points": [
+        "Only **preservative-free** solutions: lidocaine, bupivacaine, levobupivacaine and ropivacaine.",
+        "**Only hyperbaric bupivacaine and plain levobupivacaine are licensed** intrathecally.",
+        "Ropivacaine is **not licensed**; plain ropivacaine has variable spread and intermediate duration, with less motor block than bupivacaine."
+      ]},
+      {"h": "2. Levobupivacaine", "points": [
+        "The **S(−) enantiomer** of bupivacaine.",
+        "**Plain levobupivacaine is hypobaric at 37°C**, so spread is variable.",
+        "It is labelled as **free base rather than HCl salt**, so 0.5% contains **11% more molecules** than 0.5% bupivacaine."
+      ]},
+      {"h": "3. Ropivacaine vs bupivacaine (hyperbaric)", "points": [
+        "Adding glucose (10 or 50 mg/ml) to ropivacaine gives a **reliable block**.",
+        "Duration at T10: **56.5 vs 118 min**; motor block **90 vs 180 min**.",
+        "Hypotension: **15% vs 70%**.",
+        "This allows **earlier mobilisation and micturition**."
+      ]},
+      {"h": "4. Baricity", "points": [
+        "**Gravity has no effect on isobaric spread**, and glucose-free solutions give blocks of **variable extent**.",
+        "**Glucose solutions give a predictable block.**",
+        "Posture cannot reliably control hyperbaric spread, and **block can migrate for up to 1 h** in the lateral position."
+      ]}
+    ],
+    "followup": "What drove the development of new spinal needle designs?"
+  }
+]

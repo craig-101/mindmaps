@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'The UK has one of the longest-running national audits in medicine, the Confidential Enquiry into Maternal Deaths. Tell me about maternal mortality and what it has taught anaesthetists.'",
+    "questions": [
+      "How is maternal death defined and classified?",
+      "How are the data collected, and how does the UK compare with the rest of the world?",
+      "What are the leading causes of maternal death in the UK?",
+      "Why have anaesthetic deaths fallen?"
+    ],
+    "answer": [
+      {"h": "1. Definitions", "points": [
+        "Death **while pregnant or within 42 days** of the end of pregnancy.",
+        "**Direct**: from a complication of pregnancy or its care. **Indirect**: from disease aggravated by pregnancy.",
+        "**Fortuitous** deaths are unrelated; **late** deaths occur from 42 days to 1 year.",
+        "Rates are expressed per 100 000 **maternities** (live births plus stillbirths after 24 weeks)."
+      ]},
+      {"h": "2. Data and global burden", "points": [
+        "The **CEMD** has been a triennial UK audit since 1952 and finds close to **100% of deaths**; the USA may miss up to 50%. It is now MBRRACE-UK and annual.",
+        "There are about **600 000 maternal deaths per year**, more than one per minute, **98% in the developing world**.",
+        "Lifetime risk is **1 in 6 in Sierra Leone** versus **1 in 4600 in the UK**.",
+        "Near misses and ICU admissions are alternative indicators where deaths are few."
+      ]},
+      {"h": "3. Causes (1997–99)", "points": [
+        "Direct deaths 5.0 per 100 000 maternities: **thromboembolism 32%** is commonest, then early pregnancy 16%, PIH 14% and sepsis 13%; post-caesarean VTE fell after the 1995 RCOG guidance.",
+        "**Indirect deaths (6.4 per 100 000) now exceed direct**.",
+        "**Cardiac disease** is the commonest indirect cause; pulmonary hypertension carries 30–52% mortality.",
+        "**Suicide** is the third commonest cause overall."
+      ]},
+      {"h": "4. Anaesthetic deaths", "points": [
+        "There were **30–50 per triennium before 1981**, but **3 in the 1997–99 report**.",
+        "**GA carries 17 × the mortality of regional**, typically from **failed airway plus aspiration**, often together.",
+        "Improvements: **consultant-led obstetric anaesthesia**, regional anaesthesia for 77% of emergency and 91% of elective caesareans, and better awareness of at-risk women.",
+        "This is despite the CS rate rising from **3% in the 1950s to 21.3% in 2000**."
+      ]}
+    ],
+    "followup": "What risk factors for maternal death has the Confidential Enquiry identified?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 32-year-old woman with significant congenital heart disease is 24 weeks pregnant and has just been referred to your antenatal anaesthetic clinic by her local hospital. She is planning to deliver at her local unit.",
+    "questions": [
+      "How should women with significant coexisting disease be managed during pregnancy?",
+      "What cardiovascular changes are relevant, and how would you plan her delivery?",
+      "What are the hazards of oxytocin in this setting?",
+      "What themes of substandard care has the Confidential Enquiry highlighted?"
+    ],
+    "answer": [
+      {"h": "1. Coexisting disease plan", "points": [
+        "Ideally **pre-conception optimisation and counselling**.",
+        "**Antenatal multidisciplinary care in a specialist centre**: refer early, not late, so her plan to deliver locally should be reconsidered.",
+        "Plan the **best method, people, place and time** for delivery.",
+        "**Anticipate postpartum HDU or ICU** care."
+      ]},
+      {"h": "2. Cardiac delivery", "points": [
+        "Cardiac output **rises by 50% in the first and second trimesters**.",
+        "**Vaginal delivery is often safer**, with a **short second stage, instrumental delivery and no Valsalva**.",
+        "Use a **careful epidural**, and plan the **anticoagulant window**.",
+        "Provide **theatre-standard monitoring** and a delivery-suite HDU."
+      ]},
+      {"h": "3. Oxytocin", "points": [
+        "Oxytocin causes **vasodilation, hypotension and tachycardia**.",
+        "These can be dangerous in a woman with limited cardiac reserve.",
+        "Give it as a **slow IV bolus of ≤ 5 IU**, or as an infusion.",
+        "The Enquiry's tip: **give oxytocin slowly**."
+      ]},
+      {"h": "4. Substandard care", "points": [
+        "**Lack of senior input**.",
+        "**Poor communication** between teams.",
+        "**Late invasive monitoring** and **poor postoperative care**.",
+        "Anaesthetic responses: antenatal anaesthetic clinics, **protocols for failed intubation and haemorrhage**, and using every GA as a training opportunity."
+      ]}
+    ],
+    "followup": "Why is general anaesthesia so much more dangerous than regional anaesthesia for caesarean section?"
+  }
+]

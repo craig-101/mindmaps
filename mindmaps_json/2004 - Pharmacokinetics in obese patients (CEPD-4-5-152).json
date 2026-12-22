@@ -1,0 +1,139 @@
+{
+ "title": "Pharmacokinetics in obese patients",
+ "source": "CEACCP",
+ "citation": "De Baerdemaeker LEC, Mortier EP, Struys MMRF. Contin Educ Anaesth Crit Care Pain 2004;4(5):152–155.",
+ "doi": "10.1093/bjaceaccp/mkh042",
+ "tagline": "Which weight to dose by: TBW, IBW, LBM or corrected weight, for volatile, IV, opioid and NMB drugs in obesity",
+ "centre": [
+  "Obesity",
+  "Pharmaco-",
+  "kinetics"
+ ],
+ "leftHeading": "Weights & principles",
+ "rightHeading": "Drug-by-drug dosing",
+ "left": [
+  {
+   "h": "The problem",
+   "items": [
+    "Doses derived from normal-weight PK data",
+    "Comorbidity alters liver/renal elimination",
+    "Super-obese (BMI >55): guidance unreliable",
+    "Titrate to pharmacodynamic effect"
+   ]
+  },
+  {
+   "h": "Weight definitions",
+   "items": [
+    "TBW = actual weight",
+    "IBW = height (cm) − 100 (M) or −105 (F)",
+    "LBM (M) = 1.1W − 128(W/H)²",
+    "LBM (F) = 1.07W − 148(W/H)²"
+   ]
+  },
+  {
+   "h": "Scaling concepts",
+   "items": [
+    "Package inserts scale to TBW",
+    "Above IBW, TBW overestimates LBM",
+    "Corrected wt = IBW + 0.4 × excess",
+    "20–40% of excess weight is lean mass"
+   ]
+  },
+  {
+   "h": "Lipophilicity & Vd",
+   "items": [
+    "Very lipophilic (barbiturates, BZDs): ↑ Vd",
+    "Less lipophilic: little Vd change",
+    "Remifentanil: lipophilic but Vd unchanged",
+    "Hydrophilic: IBW + 20% (e.g. NDMRs)"
+   ]
+  },
+  {
+   "h": "Older volatiles",
+   "items": [
+    "Halothane: fat deposition, reductive metabolism",
+    "↑ Halothane hepatitis risk",
+    "Enflurane: fluoride rises 2× faster",
+    "→ fluoride nephrotoxicity risk"
+   ]
+  },
+  {
+   "h": "Modern volatiles",
+   "items": [
+    "PK barely affected by obesity",
+    "Sevo/des: rapid onset and offset",
+    "Desflurane: lowest fat solubility, fast recovery",
+    "Some favour isoflurane: less fluoride"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "Induction agents",
+   "items": [
+    "Thiopental: ↑ Vd, ↑ t½, Cl unchanged",
+    "Thiopental 7.5 mg/kg IBW (↑ cardiac output)",
+    "Propofol induction: IBW",
+    "Propofol maint: TBW or corrected weight"
+   ]
+  },
+  {
+   "h": "Propofol TCI",
+   "items": [
+    "Marsh (Diprifusor): weight-proportional",
+    "Risk of overdose using TBW",
+    "Schnider: weight, height, LBM covariates",
+    "Gepts: use IBW + 0.4 × excess"
+   ]
+  },
+  {
+   "h": "Midazolam",
+   "items": [
+    "Vd and t½ ↑ with weight; Cl unchanged",
+    "Initial dose by TBW",
+    "Infusion by IBW",
+    "Large bolus → prolonged sedation"
+   ]
+  },
+  {
+   "h": "Opioids",
+   "items": [
+    "Fentanyl PK unaffected: IBW/corrected wt",
+    "Alfentanil: IBW or corrected weight",
+    "Remifentanil: IBW/LBM, never TBW",
+    "Sufentanil: Gepts TCI, no weight correction"
+   ]
+  },
+  {
+   "h": "Neuromuscular drugs",
+   "items": [
+    "Suxamethonium: TBW (max 120–140 mg >140 kg)",
+    "Rocuronium and vecuronium: IBW",
+    "Atracurium, cisatracurium, miva: TBW",
+    "Neostigmine: TBW; residual block lethal"
+   ]
+  },
+  {
+   "h": "Other drugs",
+   "items": [
+    "Paracetamol: ↑ Vd and Cl; dose by IBW",
+    "TBW paracetamol dosing → toxicity risk",
+    "Morphine: IBW",
+    "Remi TBW → apnoea, rigidity, brady, ↓ BP"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Obesity alters the pharmacokinetics of many IV anaesthetic drugs",
+  "Modern volatile agents are only slightly affected by obesity",
+  "IBW suits dosing of many (not all) anaesthetic drugs",
+  "Suxamethonium and neostigmine are dosed on TBW",
+  "Newer TCI models use age, sex, weight and height covariates"
+ ],
+ "tips": [
+  "Corrected weight = IBW + 0.4 × (TBW − IBW)",
+  "Remifentanil by TBW risks severe bradycardia and hypotension",
+  "Propofol: induction by IBW, maintenance by TBW/corrected",
+  "2004 review: now AAGBI/SOBA 2015 guidance; LBW for induction agents and opioids, Eleveld propofol model in newer TCI"
+ ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 6-year-old, 20 kg girl needs extraction of several carious primary teeth. She is very anxious and an attempt at treatment under local anaesthesia by her dentist has failed. She has had a runny nose on and off all winter and snores at night.",
+    "questions": [
+      "Is general anaesthesia justified, and where should it be done?",
+      "How would you induce anaesthesia?",
+      "How would you manage her airway?",
+      "How would you manage her recovery and analgesia?"
+    ],
+    "answer": [
+      {"h": "1. Indications and setting", "points": [
+        "GA is justified when **adequate LA is impossible**, when age or disability prevents safe treatment, or when treatment would induce or prolong dental phobia.",
+        "GA is **not a first-line means of anxiety control**: always consider LA ± conscious sedation (inhalational N₂O is the choice in children) first.",
+        "After Poswillo (1990), dental GA has been allowed **only in hospital since 31 December 2001**, with a dedicated assistant and the same standards as any other setting.",
+        "Children of 4–10 years having simple exodontia are a typical GA group; note that children often have **large tonsils and adenoids and URTIs**, relevant to her snoring and runny nose."
+      ]},
+      {"h": "2. Induction", "points": [
+        "Use **EMLA or Ametop** for IV cannulation; premedication is rarely needed (a short-acting benzodiazepine if so).",
+        "**IV propofol** is the choice for day cases.",
+        "If inhalational, **sevoflurane** is preferred because it is fast with fewer arrhythmias; halothane causes arrhythmias.",
+        "**Avoid suxamethonium** because of myalgia; alfentanil up to 30 µg/kg can be used."
+      ]},
+      {"h": "3. Airway", "points": [
+        "This is a **shared airway** with the dentist, at risk of soiling with blood and debris.",
+        "The **LMA** is now the choice for simple exodontia; a nasal mask (Goldman or McKesson) is the traditional alternative.",
+        "Place a **pack and bite-block on the opposite side**; a nasopharyngeal airway is a useful adjunct.",
+        "Pressure for mandibular extractions can obstruct the airway, so the **dentist should support the jaw**."
+      ]},
+      {"h": "4. Recovery and analgesia", "points": [
+        "**Remove the pack**, suction, and recover her lateral ± head-down.",
+        "**Deep extubation increases the risk of aspirating blood**.",
+        "Give paracetamol, adding an NSAID and dexamethasone for more extensive work, and LA to the sockets.",
+        "**Avoid morphine** in day cases; if pain is uncontrolled after simple analgesia, consider admission."
+      ]}
+    ],
+    "followup": "Why is the sitting position avoided for dental general anaesthesia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You are anaesthetising a healthy 70 kg adult for dental extractions. Shortly after the dentist starts, the ECG shows ventricular ectopics.' The discussion moves on to dental local anaesthetics.",
+    "questions": [
+      "Why do arrhythmias occur during dental anaesthesia?",
+      "How does the choice of volatile agent affect this?",
+      "What is the maximum dose of lidocaine with adrenaline you could give this patient?",
+      "What other dental local anaesthetics do you know and what are their limits?"
+    ],
+    "answer": [
+      {"h": "1. Causes of arrhythmias", "points": [
+        "**Trigeminal stimulation** by the surgery triggers arrhythmias.",
+        "They are made worse by **hypoxia, hypercarbia and halothane**, so oxygenation and ventilation must be checked first.",
+        "**Anxious patients** have raised autonomic activity, with arrhythmias and vasovagal episodes.",
+        "Patients with learning difficulties may also have **cardiovascular disease**, epilepsy and reflux."
+      ]},
+      {"h": "2. Volatile agents", "points": [
+        "Reported arrhythmia rates: **halothane 32%, isoflurane 14%, enflurane 10%**.",
+        "**Halothane** causes ventricular ectopics, whereas isoflurane causes benign SVTs.",
+        "**Sevoflurane or TCI propofol** have superseded halothane; sevoflurane is now the agent of choice.",
+        "Keep the patient supine ± head-up."
+      ]},
+      {"h": "3. Lidocaine with adrenaline", "points": [
+        "Lidocaine with 1:80 000 adrenaline has a maximum of **7 mg/kg**, so **490 mg** for 70 kg.",
+        "The map quotes this as **about 10 cartridges** for an adult; a 2.2 ml cartridge of 2% (20 mg/ml) contains 44 mg, so 10 cartridges is 440 mg.",
+        "**Plain 2% lidocaine** is limited to 3 mg/kg, about 4 × 2.2 ml cartridges.",
+        "So adding adrenaline more than **doubles the permitted dose** compared with plain lidocaine."
+      ]},
+      {"h": "4. Other agents", "points": [
+        "**Prilocaine 3% with felypressin**, maximum 6 mg/kg; it can cause **methaemoglobinaemia**.",
+        "**Articaine 4%**, maximum 7 mg/kg.",
+        "**Bupivacaine**, maximum 2 mg/kg.",
+        "LA ± conscious sedation should always be considered before GA."
+      ]}
+    ],
+    "followup": "What are the requirements when intravenous or oral conscious sedation is used for dental treatment?"
+  }
+]

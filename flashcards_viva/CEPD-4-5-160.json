@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 70-year-old, obese man is having a 6-hour laparoscopic anterior resection in the Lloyd Davies position with steep head-down tilt. On the first postoperative day he complains of numbness in his little finger and severe pain in his left calf.",
+    "questions": [
+      "What are the physiological effects of steep head-down tilt?",
+      "What specific hazards does the lithotomy or Lloyd Davies position carry?",
+      "What is the likely cause of his calf pain and what are the risk factors?",
+      "Discuss his hand symptoms."
+    ],
+    "answer": [
+      {"h": "1. Trendelenburg", "points": [
+        "Classic Trendelenburg is **45° head-down**.",
+        "**Reduced FRC**, increased atelectasis and V/Q mismatch.",
+        "**Raised ICP and IOP**, and regurgitation.",
+        "Reverse tilt does the opposite: lowers ICP but causes **hypotension and risks venous air embolism**."
+      ]},
+      {"h": "2. Lithotomy hazards", "points": [
+        "The **ETT moves cephalad**, risking bronchial intubation.",
+        "**Fingers can be crushed** when the table leg section is moved.",
+        "Nerve injury: **sciatic and obturator stretch, femoral compression, common peroneal at the fibular neck**.",
+        "**Flex both legs together** into lithotomy."
+      ]},
+      {"h": "3. Compartment syndrome", "points": [
+        "**Calf compression** risks both VTE and compartment syndrome.",
+        "**Perfusion falls when the limb is elevated above the heart**.",
+        "**Duration is the most consistent factor**.",
+        "For cases **over 5 h, consider compartment monitoring**; this was a 6-hour case."
+      ]},
+      {"h": "4. Ulnar neuropathy", "points": [
+        "Nerve injury is the **second commonest ASA closed claim (16%)**; the **ulnar nerve accounts for over a quarter**.",
+        "It is **3 × more common in males**, and the mechanism (stretch, compression, ischaemia, metabolic) is identified in < 10%.",
+        "Ulnar neuropathy occurs **equally with GA, regional anaesthesia and sedation**, so it is not simply due to positioning under GA.",
+        "Prevention: **avoid a pronated hand** and arm abduction > 90°; many positioning complications appear days later."
+      ]}
+    ],
+    "followup": "How would you protect the brachial plexus in a supine patient?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'A patient is to be turned prone for lumbar spine surgery, and later in the list you have a patient for a posterior fossa craniotomy in the sitting position. Talk me through the hazards.'",
+    "questions": [
+      "How would you transfer and position a patient prone safely?",
+      "What are the physiological effects and specific risks of the prone position?",
+      "What are the specific risks of the sitting position?",
+      "What are the hazards of the lateral position?"
+    ],
+    "answer": [
+      {"h": "1. Safe transfer", "points": [
+        "**Plan roles** with enough skilled staff, and assess joint movement limitations before induction.",
+        "**Secure the ETT, lines and catheters** before moving.",
+        "**Recheck all equipment after every move**.",
+        "Use an **ABCDE repositioning checklist**."
+      ]},
+      {"h": "2. Prone", "points": [
+        "Keep the **abdomen free** to avoid IVC compression and reduced compliance.",
+        "FRC **increases**; in 70–80% of early ARDS, prone positioning improves oxygenation.",
+        "**Arms abducted < 90°** with no axillary pressure; protect eyes, nose, breasts, knees and feet.",
+        "**Pressure on the globe causes retinal ischaemia**; vision loss after prone surgery is linked to long spine cases and blood loss. Corneal abrasion is the commonest eye injury, prevented by tape, not ointment."
+      ]},
+      {"h": "3. Sitting", "points": [
+        "**Venous pooling** causes resistant hypotension.",
+        "**Neck flexion may obstruct the neck veins**.",
+        "**Venous air embolism** is the most feared complication, especially in craniotomy.",
+        "This is because the **veins are subatmospheric** and **dural sinuses are held open**."
+      ]},
+      {"h": "4. Lateral", "points": [
+        "The **dependent lung is under-ventilated and over-perfused**.",
+        "It has the **most ocular complications**, affecting both eyes.",
+        "An **axillary roll protects the neurovascular bundle**.",
+        "A **pad between the legs** protects the peroneal and saphenous nerves."
+      ]}
+    ],
+    "followup": "What are the physiological effects of the supine position on respiration and the circulation?"
+  }
+]

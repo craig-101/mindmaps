@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner says: 'You give morphine to a patient after surgery. Tell me about the receptors it acts on.'",
+    "questions": [
+      "Name and classify the opioid receptors.",
+      "Describe their cellular mechanism of action.",
+      "What are the endogenous ligands?",
+      "Where are MOP receptors found and what do they do?"
+    ],
+    "answer": [
+      {"h": "1. Classification", "points": [
+        "IUPHAR names: **MOP (mu), KOP (kappa), DOP (delta) and NOP**.",
+        "All are **7-transmembrane GPCRs coupled to Gi/o**.",
+        "Sigma was dismissed because it is **not naloxone-sensitive**.",
+        "Naloxone has no affinity for NOP."
+      ]},
+      {"h": "2. Cellular actions", "points": [
+        "**Close voltage-sensitive Ca²⁺ channels**.",
+        "**Increase K⁺ efflux**, causing hyperpolarisation.",
+        "**Inhibit adenylyl cyclase**, reducing cAMP.",
+        "Net effect: **reduced excitability and transmitter release**."
+      ]},
+      {"h": "3. Endogenous peptides", "points": [
+        "Pro-enkephalin → **met/leu-enkephalin (DOP)**.",
+        "Pro-dynorphin → **dynorphin A/B (KOP)**.",
+        "POMC → **β-endorphin (MOP, KOP, DOP)**.",
+        "**Endomorphin 1/2 (MOP)** and **N/OFQ (NOP)**."
+      ]},
+      {"h": "4. MOP", "points": [
+        "Found in cortex, amygdala, densely in caudate putamen; **presynaptic in the dorsal horn, reducing glutamate release**.",
+        "In the **PAG it removes GABA-ergic tone**, activating descending inhibition.",
+        "**Clinical opioid analgesia is mainly via MOP**; knockout mice lose morphine analgesia and respiratory effects.",
+        "Respiratory depression is via **reduced CO₂ chemosensitivity**; peripheral effects include constipation, retention and itch."
+      ]}
+    ],
+    "followup": "How can peripheral opioid side effects such as constipation be blocked without losing analgesia?"
+  },
+  {
+    "topic": "Structured viva",
+    "stem": "The examiner continues: 'A patient on high-dose buprenorphine patches needs emergency surgery. Let's discuss partial agonists and the other opioid receptors.'",
+    "questions": [
+      "What is a partial agonist and what are the clinical consequences?",
+      "Explain the pharmacology of buprenorphine.",
+      "Compare the effects of DOP and KOP receptors.",
+      "What is the NOP receptor and why is it of interest?"
+    ],
+    "answer": [
+      {"h": "1. Partial agonists", "points": [
+        "Examples: **buprenorphine and pentazocine**.",
+        "A partial agonist **can antagonise a full agonist**.",
+        "If the partial agonist is cleared faster, the patient may be left with a **full agonist overdose**.",
+        "Pentazocine is a MOP antagonist and KOP/DOP partial agonist."
+      ]},
+      {"h": "2. Buprenorphine", "points": [
+        "**Partial agonist at MOP and NOP**.",
+        "It has a **bell-shaped dose–analgesia curve**.",
+        "Low/mid doses give MOP analgesia; **high doses activate NOP, causing anti-analgesia**."
+      ]},
+      {"h": "3. DOP vs KOP", "points": [
+        "**DOP**: first cloned, least widespread (olfactory bulb, cortex, nucleus accumbens); analgesia, reduced GI motility and respiratory depression; knockouts show anxiety and low mood.",
+        "**KOP**: **no respiratory depression**, but sedation, diuresis and dysphoria.",
+        "KOP agonists (spiradoline, enadoline) are limited by side effects; possible neuroprotection via reduced glutamate.",
+        "In the NRM, **KOP and NOP on primary cells act as anti-opioids**."
+      ]},
+      {"h": "4. NOP", "points": [
+        "Ligand is **N/OFQ**; supraspinally it is **pronociceptive and anti-analgesic**.",
+        "Spinally, high doses are analgesic and low doses cause hyperalgesia.",
+        "**NOP antagonists are analgesic in animals** and NOP blockade **reduces morphine tolerance**."
+      ]}
+    ],
+    "followup": "How does morphine acting in the nucleus raphe magnus produce analgesia?"
+  }
+]

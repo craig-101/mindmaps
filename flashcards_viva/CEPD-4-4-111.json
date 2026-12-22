@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 35-year-old woman is having a laparoscopic cholecystectomy. Five minutes after induction with propofol, fentanyl and suxamethonium, the lungs become difficult to inflate, she is flushed and the BP is unrecordable. She has never had an anaesthetic.",
+    "questions": [
+      "What is the likely diagnosis, and does lack of prior exposure exclude it?",
+      "Describe your immediate management.",
+      "How would you give IV adrenaline?",
+      "What subsequent drugs would you give?"
+    ],
+    "answer": [
+      {"h": "1. Diagnosis", "points": [
+        "**Anaphylaxis**: the commonest first features are no pulse/hypotension (28%), difficulty inflating the lungs (26%) and flushing (21%).",
+        "**Previous exposure is not necessary**: over 50% of NMB reactions occur on first exposure, probably due to sensitisation by **quaternary ammonium groups in cosmetics**.",
+        "**NMBs cause about 70%** of anaesthetic cases, suxamethonium 43%; they are **5–10× commoner in females**.",
+        "Anaphylactoid reactions are clinically identical but involve direct mast cell release or complement, without IgE."
+      ]},
+      {"h": "2. Immediate drill", "points": [
+        "**Stop the trigger and call for help.**",
+        "Maintain the airway with **100% oxygen**; lie her flat with legs elevated.",
+        "Adrenaline IM **0.5–1 mg, repeated every 10 min** as needed.",
+        "Give **2–4 litres IV fluid**, avoiding an allergenic colloid."
+      ]},
+      {"h": "3. IV adrenaline", "points": [
+        "With cardiovascular collapse give **50–100 µg IV over 1 min** (0.5–1 ml of 1:10,000), titrated to response.",
+        "**Never give 1:1000 undiluted IV.**",
+        "An infusion of **0.05–0.1 µg/kg/min** may be needed."
+      ]},
+      {"h": "4. Subsequent drugs", "points": [
+        "**Chlorphenamine 10–20 mg** slow IV.",
+        "**Hydrocortisone 100–500 mg** slow IV.",
+        "Ranitidine 50 mg IV (benefit unproven).",
+        "**Bicarbonate 0.5–1 mmol/kg** if acidotic."
+      ]}
+    ],
+    "followup": "What is the difference between an anaphylactic and an anaphylactoid reaction?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient has been resuscitated and the operation abandoned. You are asked about further investigation. Six months later she returns for the cholecystectomy.",
+    "questions": [
+      "Which blood tests will you send, and when?",
+      "How do you interpret the tryptase result?",
+      "What follow-up does she need?",
+      "How would you plan her next anaesthetic?"
+    ],
+    "answer": [
+      {"h": "1. Tryptase sampling", "points": [
+        "**Mast cell tryptase** has a half-life of about 3 h (histamine only 3 min), peaking within 1 h, so it is the practical marker.",
+        "Take samples **after treatment, at 1 h and at 6–24 h**.",
+        "Use a **clotted tube**, stored at 4°C if analysed within 48 h, otherwise at −20°C."
+      ]},
+      {"h": "2. Interpretation", "points": [
+        "Basal tryptase is **0.8–1.5 ng/ml**; a level **> 20 ng/ml suggests an IgE-mediated** reaction.",
+        "**Tryptase defines the mechanism, not the causative agent**, so further testing is required."
+      ]},
+      {"h": "3. Follow-up", "points": [
+        "Observe in **critical care because of the risk of a biphasic reaction**.",
+        "Refer to a **Regional Allergy Centre** for skin prick or intradermal testing, and RAST or CAP tests.",
+        "Report via the **Yellow Card** scheme, write to the GP and advise a **Medic-Alert** bracelet.",
+        "Screening the general population has no value."
+      ]},
+      {"h": "4. Next anaesthetic", "points": [
+        "**Identify the agent** from allergy testing and avoid it; consider regional anaesthesia.",
+        "Premedicate with **hydrocortisone, H1 and H2 blockers and a β-agonist**.",
+        "Site a **≥ 18 G cannula** and have adrenaline ready.",
+        "Choose agents of lower risk: **volatiles, etomidate, fentanyl and benzodiazepines**."
+      ]}
+    ],
+    "followup": "A patient reports a severe penicillin reaction. Would you give a cephalosporin, and why?"
+  }
+]

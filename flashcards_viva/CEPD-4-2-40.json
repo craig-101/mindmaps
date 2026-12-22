@@ -1,0 +1,69 @@
+[
+  {
+    "topic": "Clinical scenario",
+    "stem": "A 24-year-old woman is admitted 3 days after a deliberate paracetamol overdose. She is jaundiced and increasingly drowsy and confused (grade III encephalopathy). INR is 6.5, pH 7.24, lactate 4.2 mmol/l, creatinine 320 µmol/l, BP 85/40 mmHg.",
+    "questions": [
+      "How is acute liver failure defined and classified?",
+      "Does she meet transplant criteria?",
+      "Outline your initial organ support.",
+      "What specific therapy would you give?"
+    ],
+    "answer": [
+      {"h": "1. Definition and classification", "points": [
+        "**Encephalopathy, coagulopathy and jaundice in a previously normal liver**; Trey and Davidson: encephalopathy within 8 weeks.",
+        "King's classification by the **jaundice-to-encephalopathy interval**: hyperacute ≤ 7 days (typical of UK paracetamol), acute 8–28 days, subacute 5–26 weeks (worst prognosis).",
+        "In the UK, **paracetamol is the commonest cause**, then seronegative hepatitis."
+      ]},
+      {"h": "2. Transplant criteria", "points": [
+        "King's College Hospital criteria for paracetamol: **pH < 7.30**, or PT > 100 s plus creatinine > 300 µmol/l plus grade III encephalopathy.",
+        "Her **pH of 7.24 meets the criteria**, so she should be referred to a specialist centre urgently.",
+        "A **lactate > 3 at 12 h** performs about as well as the KCH criteria; they have a PPV of 0.98 and NPV of 0.82.",
+        "Contraindications: **sepsis, refractory hypotension and fixed brain injury**."
+      ]},
+      {"h": "3. Organ support", "points": [
+        "**Intubate at grade III/IV encephalopathy**, nurse 20° head-up, keep normocapnia, cautious physio and suction.",
+        "**Aggressive fluid** resuscitation (avoid excess 5% dextrose), then **noradrenaline first-line** for the sepsis-like low SVR.",
+        "Renal failure is common (75% in paracetamol ALF): **continuous filtration** with bicarbonate-buffered fluid; paracetamol-only ARF usually recovers.",
+        "Glucose 2-hourly, bloods 12-hourly; CVC, arterial line and CO monitor; **early enteral feeding**."
+      ]},
+      {"h": "4. Specific therapy", "points": [
+        "**N-acetylcysteine early, even > 24 h after overdose**: 150 mg/kg then 100 mg/kg until INR < 2.",
+        "**Prophylactic piperacillin–tazobactam and fluconazole**, because infection is proven in up to 80%, Candida in ~30%, and fever and raised WCC are absent in a third.",
+        "Lactulose and gut decontamination have **no role**."
+      ]}
+    ],
+    "followup": "Why are patients with acute liver failure so prone to infection?"
+  },
+  {
+    "topic": "Clinical scenario",
+    "stem": "The same patient is now ventilated with an ICP monitor. ICP has been 30 mmHg for 15 minutes, MAP 75 mmHg, serum Na⁺ 138 mmol/l. She is on CVVH. Jugular bulb SjO₂ is 85%.",
+    "questions": [
+      "How common is cerebral oedema in ALF and how is it monitored?",
+      "What is her CPP and is it acceptable?",
+      "Outline your stepwise management of her raised ICP.",
+      "What precautions apply to ICP monitoring and mannitol in this setting?"
+    ],
+    "answer": [
+      {"h": "1. Cerebral oedema", "points": [
+        "Occurs in **up to 80%**, worst in hyperacute and acute ALF; **herniation is found in 30% at post-mortem**.",
+        "Clinical signs and CT are **late and insensitive**, so **ICP monitoring with jugular bulb SjO₂** is used."
+      ]},
+      {"h": "2. CPP", "points": [
+        "CPP = MAP − ICP = 75 − 30 = **45 mmHg**.",
+        "The target is **CPP > 50 mmHg**, so it is too low."
+      ]},
+      {"h": "3. Stepwise management (ICP > 25 mmHg for > 10 min)", "points": [
+        "**Mannitol 20% 0.5–1 g/kg over 20 min**, or 30% saline 20 ml.",
+        "**Keep Na⁺ 145–150 mmol/l** (key point: 140–150) — her Na⁺ of 138 is too low.",
+        "**SjO₂ > 80% indicates hyperaemia**, so here hyperventilating to **PaCO₂ 3.5 kPa** is appropriate.",
+        "Then **cool to 34°C** and give thiopental."
+      ]},
+      {"h": "4. Precautions", "points": [
+        "**Correct coagulopathy before inserting the ICP bolt.**",
+        "On CVVH, after mannitol **remove twice the volume given**.",
+        "Suspect **subclinical seizures** if ICP rises with a low SjO₂."
+      ]}
+    ],
+    "followup": "What is MARS and how does it work?"
+  }
+]

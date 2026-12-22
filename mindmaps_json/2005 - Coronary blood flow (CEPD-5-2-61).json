@@ -1,0 +1,138 @@
+{
+ "title": "Coronary blood flow",
+ "source": "CEACCP",
+ "citation": "Ramanathan T, Skinner H. Contin Educ Anaesth Crit Care Pain 2005;5(2):61–64.",
+ "doi": "10.1093/bjaceaccp/mki012",
+ "tagline": "Coronary anatomy, determinants and control of flow, O₂ balance, disease, drugs and anaesthetic effects",
+ "centre": [
+  "Coronary",
+  "Blood Flow"
+ ],
+ "leftHeading": "Physiology & control",
+ "rightHeading": "Disease, drugs & anaesthesia",
+ "left": [
+  {
+   "h": "Key numbers",
+   "items": [
+    "Resting flow ~250 ml/min (0.8 ml/min/g)",
+    "5% of cardiac output",
+    "O₂ extraction 70–80% (body 25%)",
+    "Flow ↑ 5-fold in exercise"
+   ]
+  },
+  {
+   "h": "Anatomy",
+   "items": [
+    "Ostia from sinuses of Valsalva",
+    "LCA → LAD + circumflex: anterolateral LV",
+    "RCA: RV, posterior LV, posterior 1/3 septum",
+    "Coronary sinus; Thebesian veins = shunt"
+   ]
+  },
+  {
+   "h": "Determinants",
+   "items": [
+    "CPP = aortic DBP − LVEDP",
+    "LV flow mainly in diastole",
+    "Subendocardium most compressed in systole",
+    "↑ HR shortens diastole more than systole"
+   ]
+  },
+  {
+   "h": "Metabolic & autoregulation",
+   "items": [
+    "Tone set by local O₂ demand",
+    "Hypoxia: adenosine, K-ATP channel opening",
+    "Autoregulation MAP 60–140 mmHg",
+    "Myogenic (fast) + metabolic (slow)"
+   ]
+  },
+  {
+   "h": "Neural & humoral",
+   "items": [
+    "Epicardial α: constrict; intramural β₂: dilate",
+    "Sympathetic: net ↑ flow via metabolism",
+    "Angiotensin II and endothelin constrict",
+    "ANP, VIP, CGRP dilate via endothelium"
+   ]
+  },
+  {
+   "h": "Endothelium",
+   "items": [
+    "Final common pathway for tone",
+    "Dilators: NO/EDRF, prostacyclin, bradykinin",
+    "Constrictors: endothelin, thromboxane A₂",
+    "ACh dilation needs intact endothelium"
+   ]
+  }
+ ],
+ "right": [
+  {
+   "h": "O₂ balance: EVR",
+   "items": [
+    "DPTI = CPP × diastolic time (supply)",
+    "TTI = systolic pressure × systolic time",
+    "EVR = DPTI/TTI, normally ≥ 1",
+    "EVR < 0.7: subendocardial ischaemia"
+   ]
+  },
+  {
+   "h": "Coronary artery disease",
+   "items": [
+    "Critical stenosis: ~50% diameter",
+    "Resting flow ↓ at 80% stenosis",
+    "Distal bed maximally dilated → pressure-dependent",
+    "Coronary steal into parallel dilated bed"
+   ]
+  },
+  {
+   "h": "LVH & heart failure",
+   "items": [
+    "LVH: ↓ capillary density",
+    "↑ Intramyocardial pressure, ↑ O₂ demand",
+    "Failure: ↑ LVEDP → ↓ CPP",
+    "Vasoconstriction ↑ afterload and demand"
+   ]
+  },
+  {
+   "h": "Anti-anginal drugs",
+   "items": [
+    "Nitrates: NO; ↓ preload, ↓ LVEDP",
+    "Nitrates: reflex tachycardia offsets",
+    "Nifedipine: more dilation, less AV block",
+    "Nicorandil: K⁺ channel opener"
+   ]
+  },
+  {
+   "h": "β-blockers & others",
+   "items": [
+    "↓ HR prolongs diastolic perfusion",
+    "Blunt stress ↑ contractility",
+    "ACEI: dilation without reflex tachycardia",
+    "Pressors restore CPP but ↑ O₂ demand"
+   ]
+  },
+  {
+   "h": "Anaesthesia",
+   "items": [
+    "Volatiles open K-ATP: preconditioning",
+    "Isoflurane: theoretical steal, not seen",
+    "Sevoflurane: no tachycardia or steal",
+    "Neuraxial block: blunts stress, may ↓ CPP"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "LV coronary flow occurs mainly in diastole",
+  "Flow is determined mainly by local O₂ demand",
+  "Endothelium is the final common pathway for tone",
+  "EVR (DPTI/TTI) < 0.7 → subendocardial ischaemia",
+  "In CAD: maintain CPP and avoid tachycardia"
+ ],
+ "tips": [
+  "Worked EVR: BP 180/95, HR 120, LVEDP 15 → 0.67",
+  "Systolic time fixed ~0.2 s; diastole takes the rest",
+  "Sympathetic stimulation constricts diseased coronaries",
+  "2005 review: POISE (2008) showed routine perioperative β-blocker starts ↑ stroke and death; continue, don't start"
+ ]
+}
